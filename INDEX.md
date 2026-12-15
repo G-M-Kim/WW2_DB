@@ -1,7 +1,5 @@
 # 번호별 카테고리 자료
 
-01~22번 모두 7개국의 정식 조사 번호입니다(총 154개). 과거 첫 방문 133건은 역사적 완성을 의미하지 않습니다.
-
 | 번호 | 카테고리 | 독일 | 프랑스 | 영국 | 미국 | 일본 | 이탈리아 | 소련 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | 전차장비, 무장, 성능 | [독일](germany/01-tanks.md) | [프랑스](france/01-tanks.md) | [영국](united-kingdom/01-tanks.md) | [미국](united-states/01-tanks.md) | [일본](japan/01-tanks.md) | [이탈리아](italy/01-tanks.md) | [소련](soviet-union/01-tanks.md) |
@@ -26,5 +24,3 @@
 | 20 | 육군 교리 | [독일](germany/20-army-doctrine.md) | [프랑스](france/20-army-doctrine.md) | [영국](united-kingdom/20-army-doctrine.md) | [미국](united-states/20-army-doctrine.md) | [일본](japan/20-army-doctrine.md) | [이탈리아](italy/20-army-doctrine.md) | [소련](soviet-union/20-army-doctrine.md) |
 | 21 | 해군 교리 | [독일](germany/21-naval-doctrine.md) | [프랑스](france/21-naval-doctrine.md) | [영국](united-kingdom/21-naval-doctrine.md) | [미국](united-states/21-naval-doctrine.md) | [일본](japan/21-naval-doctrine.md) | [이탈리아](italy/21-naval-doctrine.md) | [소련](soviet-union/21-naval-doctrine.md) |
 | 22 | 공군 교리 | [독일](germany/22-air-doctrine.md) | [프랑스](france/22-air-doctrine.md) | [영국](united-kingdom/22-air-doctrine.md) | [미국](united-states/22-air-doctrine.md) | [일본](japan/22-air-doctrine.md) | [이탈리아](italy/22-air-doctrine.md) | [소련](soviet-union/22-air-doctrine.md) |
-
-[국가별 문서와 조사 장부](README.md) · [시설 규모 평가 기준](INFRASTRUCTURE_RATING.md) · [독일 Panzer I 검증 현황](germany/01-tanks.md#panzer-i-verification) · [Panzer I 차대 파생형](germany/02-other-armored-vehicles.md#panzer-i-derivatives)
