@@ -220,9 +220,16 @@ function sanitizeNodeTree(rootEl) {
   }
 }
 
+function escapeSingleTildes(mdBody) {
+  // Prevent GFM single-tilde strikethrough on Korean date/number ranges (e.g. "2025~2026년 사이 5~8월")
+  // while preserving double-tilde ~~strikethrough~~ and ~~~ fenced code blocks.
+  return mdBody.replace(/(?<!~)~(?!~)/g, "&#126;");
+}
+
 function renderSafeMarkdownToFragment(rawMd, enableRefLinking = true) {
   const bodyMd = stripYamlFrontmatter(rawMd);
-  const prepared = enableRefLinking ? preprocessInternalRefs(bodyMd) : bodyMd;
+  const withRefs = enableRefLinking ? preprocessInternalRefs(bodyMd) : bodyMd;
+  const prepared = escapeSingleTildes(withRefs);
   const html = window.marked
     ? window.marked.parse(prepared, { gfm: true, breaks: false })
     : `<pre>${escapeHtml(prepared)}</pre>`;
@@ -242,6 +249,45 @@ function renderSafeMarkdownToFragment(rawMd, enableRefLinking = true) {
 }
 
 // ==================== Verification Block Collapsible Upgrade ====================
+
+const EMPTY_BODY_VERIFY_HEADING_RE =
+  /^(?:\d+(?:\.\d+)?\.?\s*)?\[?\s*(?:공통\s*하단\s*검증\s*블록|출처\s*및\s*사료\s*검증|수치[·.\s/]*사료\s*불일치\s*분석|미해결\s*과제\s*및\s*검증\s*필요\s*항목)\s*\]?(?:\s*\([^\)]*\))?$/;
+
+function removeEmptyBodyVerificationHeadings(articleEl) {
+  // Hide empty duplicate verification headings in the main body (wiki display only;
+  // full consolidated verification data lives in the bottom collapsible #verification-blocks).
+  const headings = Array.from(articleEl.querySelectorAll("h2, h3, h4")).filter(
+    (h) => !h.closest("#verification-blocks")
+  );
+  for (const h of headings) {
+    const txt = (h.textContent || "").trim();
+    if (!EMPTY_BODY_VERIFY_HEADING_RE.test(txt)) continue;
+
+    // Check if there is any non-empty content before the next heading / hr / verification block
+    let next = h.nextElementSibling;
+    while (next && next.tagName === "P" && !next.textContent.trim()) {
+      next = next.nextElementSibling;
+    }
+    const isEmptySection =
+      !next ||
+      /^H[1-6]$/.test(next.tagName) ||
+      next.tagName === "HR" ||
+      next.id === "verification-blocks";
+
+    if (isEmptySection) {
+      // Also remove immediately preceding empty <a id="..."></a> anchor (or <p><a id="..."></a></p>)
+      const prev = h.previousElementSibling;
+      if (prev) {
+        if (prev.tagName === "A" && prev.id && !prev.textContent.trim()) {
+          prev.remove();
+        } else if (prev.tagName === "P" && !prev.textContent.trim() && prev.querySelector("a[id]")) {
+          prev.remove();
+        }
+      }
+      h.remove();
+    }
+  }
+}
 
 function transformVerificationBlocks(articleEl) {
   const h2List = Array.from(articleEl.querySelectorAll("h2"));
@@ -602,6 +648,7 @@ async function openDocument(docPathOrId, anchor = "", pushHistory = true) {
     articleEl.innerHTML = "";
     articleEl.appendChild(fragment);
     transformVerificationBlocks(articleEl);
+    removeEmptyBodyVerificationHeadings(articleEl);
     buildRightToc(articleEl, canonicalPath);
 
     // Wire internal [참조: ...] links inside article
