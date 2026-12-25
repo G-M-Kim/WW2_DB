@@ -585,3 +585,18 @@ def test_real_repository_ci_gates_and_wiki_build():
     assert wiki_res["docs"] == 154
     assert wiki_res["entities"] > 1000
     assert wiki_res["place_aliases"] > 100
+    assert wiki_res["photos_summary"]["total_entries"] > 0
+
+
+def test_wiki_dist_contains_nojekyll_marked_and_relative_paths():
+    res = build_and_verify_wiki(REPO_ROOT, check_only=False)
+    assert res["built_dist"] is True
+    dist_dir = REPO_ROOT / "web" / "wiki" / "dist"
+    assert (dist_dir / ".nojekyll").exists()
+    assert (dist_dir / "vendor" / "marked.min.js").exists()
+    assert (dist_dir / "data" / "entity_photos.json").exists()
+    assert (dist_dir / "data" / "supplements.json").exists()
+    assert (dist_dir / "data" / "backlinks.json").exists()
+    photos_json = json.loads((dist_dir / "data" / "entity_photos.json").read_text(encoding="utf-8"))
+    assert photos_json["summary"]["auto_fetched"] > 0
+
