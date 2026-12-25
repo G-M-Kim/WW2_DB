@@ -1,89 +1,145 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WW2_Archive — 제2차 세계대전 역사 백과사전 위키</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;700&family=Oswald:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./vendor/marked.min.js"></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <h1>WW2_Archive Wiki</h1>
-      <span class="subtitle">제2차 세계대전 7개국 × 22카테고리 (154개 정본) 무손실 데이터베이스</span>
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <button
+          id="mobileMenuBtn"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="탐색 메뉴 열기"
+          aria-expanded="false"
+        >☰</button>
+        <a href="./index.html" class="brand-link" id="homeBrandLink">
+          <span class="brand-title">WW2_Archive</span>
+          <span class="brand-badge">WIKI v1</span>
+        </a>
+        <span class="brand-sub desktop-only">제2차 세계대전 7개국 × 22카테고리 무손실 백과사전</span>
+      </div>
+
+      <div class="topbar-right">
+        <nav class="top-nav" aria-label="주요 메뉴">
+          <a href="./index.html" class="nav-pill active">위키</a>
+          <a
+            href="./timeline/index.html"
+            class="nav-pill nav-pill-soon"
+            title="조사 A(1936~1945) 완료 후 연결 예정"
+          >
+            인터랙티브 타임라인
+            <span class="soon-tag">조사 A 후 연결</span>
+          </a>
+        </nav>
+        <button
+          id="themeToggleBtn"
+          class="theme-btn"
+          type="button"
+          aria-label="다크/라이트 테마 전환"
+          title="아카이브 다크 모드 ↔ 라이트 독서 모드"
+        >
+          <span id="themeIcon">☀</span>
+          <span id="themeLabel" class="theme-label">라이트 모드</span>
+        </button>
+      </div>
     </div>
-    <nav class="nav-links">
-      <a href="./index.html" class="active">위키 검색 (Track B)</a>
-      <a href="../timeline/index.html">인터랙티브 타임라인 (Track A · 2단계)</a>
-    </nav>
   </header>
 
-  <main class="container">
-    <section class="search-panel">
-      <div class="search-row">
-        <input
-          id="searchInput"
-          type="search"
-          placeholder="한국어·원어·당시지명/현대지명 검색 (예: 쾨니히스베르크, 칼리닌그라드, Tiger, 만슈타인, 루르)..."
-          autocomplete="off"
-        />
-        <button id="clearBtn" type="button">초기화</button>
-      </div>
-      <div class="filters">
-        <select id="countryFilter">
-          <option value="">전체 국가 (7개국)</option>
-          <option value="germany">독일 (DE)</option>
-          <option value="france">프랑스 (FR)</option>
-          <option value="united-kingdom">영국 (GB)</option>
-          <option value="united-states">미국 (US)</option>
-          <option value="japan">일본 (JP)</option>
-          <option value="italy">이탈리아 (IT)</option>
-          <option value="soviet-union">소련 (SU)</option>
-        </select>
-        <select id="categoryFilter">
-          <option value="">전체 카테고리 (01~22)</option>
-        </select>
-        <select id="entityTypeFilter">
-          <option value="all">전체 보기 (문서 + 엔티티 + 지명)</option>
-          <option value="docs">정본 문서 (154)</option>
-          <option value="equipment">장비·기술 (01~06)</option>
-          <option value="person">인물 (07~09)</option>
-          <option value="speech_video">영상자료 (10)</option>
-          <option value="company">군수기업 (11)</option>
-          <option value="historical_place">당시↔현대 지명 (13)</option>
-          <option value="facility">공업단지·군사기지 (16~19)</option>
-        </select>
-      </div>
-      <div id="statsBar" class="stats-bar">데이터 로딩 중...</div>
-      <div id="synonymBanner" class="synonym-banner hidden"></div>
-    </section>
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
 
-    <section class="country-browser" id="countryBrowser">
-      <div class="browser-header">
-        <h2>국가별 카테고리 목록 (7개국 × 22카테고리)</h2>
-        <div id="countryTabs" class="country-tabs"></div>
-      </div>
-      <div id="categoryGrid" class="category-grid"></div>
-    </section>
-
-    <section class="workspace">
-      <div class="results-col">
-        <div id="aliasResults" class="card-group hidden"></div>
-        <div id="entityResults" class="card-group"></div>
-        <div id="docResults" class="card-group"></div>
-      </div>
-
-      <aside id="detailPane" class="detail-pane">
-        <div class="empty-detail">
-          <h2>문서 또는 엔티티를 선택하세요</h2>
-          <p>
-            상단 <strong>국가별 카테고리 목록</strong>에서 문서를 선택하거나,
-            한국어 명칭·원어 명칭·<strong>당시 지명 ↔ 현대 지명 동의어</strong>로 즉시 교차 검색할 수 있습니다.
-          </p>
+  <div class="app-shell">
+    <!-- Left Sidebar: Search + Filters + 7-Country & Category Explorer -->
+    <aside id="leftSidebar" class="left-sidebar" aria-label="위키 탐색 및 검색">
+      <div class="sidebar-sticky">
+        <div class="sidebar-mobile-head mobile-only">
+          <strong>위키 탐색기</strong>
+          <button id="mobileCloseBtn" class="icon-btn" type="button" aria-label="닫기">✕</button>
         </div>
-      </aside>
-    </section>
-  </main>
+
+        <div class="search-box">
+          <div class="search-input-wrap">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="한국어 · 원어 · 당시/현대 지명 검색..."
+              autocomplete="off"
+              aria-label="위키 검색"
+            />
+            <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="검색어 지우기">✕</button>
+          </div>
+          <div id="indexStatsBar" class="index-stats">인덱스 로딩 중...</div>
+        </div>
+
+        <div class="filter-section">
+          <label class="filter-label" for="countryFilter">국가 필터 (7개국)</label>
+          <select id="countryFilter" class="filter-select">
+            <option value="">전체 국가 (7개국 · 154문서)</option>
+            <option value="germany">독일 (DE)</option>
+            <option value="france">프랑스 (FR)</option>
+            <option value="united-kingdom">영국 (GB)</option>
+            <option value="united-states">미국 (US)</option>
+            <option value="japan">일본 (JP)</option>
+            <option value="italy">이탈리아 (IT)</option>
+            <option value="soviet-union">소련 (SU)</option>
+          </select>
+
+          <div class="filter-label" style="margin-top:0.65rem;">카테고리군 필터</div>
+          <div id="catGroupPills" class="cat-group-pills">
+            <button type="button" class="group-pill active" data-group="all">전체</button>
+            <button type="button" class="group-pill" data-group="equipment">장비 (01~06)</button>
+            <button type="button" class="group-pill" data-group="people_media">인물·영상 (07~10)</button>
+            <button type="button" class="group-pill" data-group="society_geo">기업·지명·자원 (11~15)</button>
+            <button type="button" class="group-pill" data-group="facilities">시설·기지 (16~19)</button>
+            <button type="button" class="group-pill" data-group="doctrine">군사 교리 (20~22)</button>
+          </div>
+        </div>
+
+        <div id="synonymBanner" class="synonym-banner hidden"></div>
+
+        <div id="searchResultsArea" class="nav-list-area hidden"></div>
+        <div id="docExplorerArea" class="nav-list-area"></div>
+      </div>
+    </aside>
+
+    <!-- Center Main Reader -->
+    <main id="mainReader" class="main-reader">
+      <div id="docHeader" class="doc-header"></div>
+
+      <!-- Deep-Research Verified Supplement Override Callout (hidden when empty) -->
+      <section id="supplementSection" class="supplement-section hidden" aria-label="검증 완료 보충 사료"></section>
+
+      <!-- Archive Photo Gallery for Active Document (hidden when empty) -->
+      <section id="photoGallerySection" class="photo-gallery-section hidden" aria-label="아카이브 사진 갤러리"></section>
+
+      <!-- Rendered Canonical Markdown Body + Collapsible Verification Cards -->
+      <article id="articleBody" class="wiki-article">
+        <div class="loading-state">정본 문서를 불러오는 중입니다...</div>
+      </article>
+
+      <!-- Track A Related Timeline Backlinks Slot (hidden when empty) -->
+      <section id="backlinksSection" class="backlinks-section hidden" aria-label="관련 연표 사건 (조사 A)"></section>
+    </main>
+
+    <!-- Right Sidebar: Auto-generated H2~H3 Table of Contents -->
+    <aside id="rightToc" class="right-toc" aria-label="문서 목차">
+      <div class="toc-sticky">
+        <div class="toc-title">목차 (On this page)</div>
+        <nav id="tocList" class="toc-list"></nav>
+      </div>
+    </aside>
+  </div>
 
   <script type="module" src="./app.js"></script>
 </body>
