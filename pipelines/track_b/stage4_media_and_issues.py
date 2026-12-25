@@ -10,15 +10,27 @@ Responsibilities:
    prompt template targeting content/supplements/track_b/{ISSUE-ID}_verified.md).
 3. Generate issues/unverified_backlog.{json,md}, issues/discrepancies.md,
    state/sync_manifest.json, and reports/edit_lookup_index.json.
+
+Standalone CLI usage:
+  python pipelines/track_b/stage4_media_and_issues.py --fetch-photos [--workers 4] [--delay 0.15]
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+
+import yaml
+
+# Allow standalone execution via `python pipelines/track_b/stage4_media_and_issues.py`
+_REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
 
 from pipelines.common.audit import build_global_reports
 from pipelines.common.markdown_utils import format_yaml_frontmatter
@@ -32,41 +44,68 @@ from pipelines.common.wikimedia import (
 PHOTO_ELIGIBLE_CATEGORIES = {f"{i:02d}" for i in range(1, 10)} | {"16", "17", "18", "19"}
 
 COUNTRY_EN_NAMES = {
-    "germany": "Germany World War II",
-    "france": "France World War II",
-    "united-kingdom": "British World War II",
-    "united-states": "United States World War II",
-    "japan": "Japan World War II",
-    "italy": "Italy World War II",
-    "soviet-union": "Soviet Union World War II",
+    "germany": "Germany",
+    "france": "France",
+    "united-kingdom": "British",
+    "united-states": "United States",
+    "japan": "Japan",
+    "italy": "Italy",
+    "soviet-union": "Soviet",
 }
+
+
+def _normalize_wikimedia_term(raw: str) -> str:
+    """Normalize military abbreviations and punctuation for high Wikimedia Commons recall."""
+    s = re.sub(r"\s*\([^\)]*\)", "", raw or "").split("/")[0].split(";")[0].strip()
+    s = re.sub(r"\bPz\.?\s*Kpfw\.?\s*", "Panzer ", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bSd\.?\s*Kfz\.?\s*", "SdKfz ", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bAusf\.?\s*", "Ausf ", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+", " ", s).strip(" ,.-·:")
+    return s
 
 
 def _build_search_keywords(ent: Dict[str, Any]) -> List[str]:
     kws: List[str] = []
-    c_en = COUNTRY_EN_NAMES.get(ent.get("country_slug", ""), "World War II")
-    native = (ent.get("native_name") or "").strip()
-    name = (ent.get("name") or "").strip()
+    c_en = COUNTRY_EN_NAMES.get(ent.get("country_slug", ""), "")
+    native_raw = (ent.get("native_name") or "").strip()
+    name_raw = (ent.get("name") or "").strip()
+
     for arch_id in ent.get("archive_photo_ids") or []:
         if arch_id and arch_id not in kws:
             kws.append(arch_id)
-    if native:
-        # Clean parentheses/extra notes for better Wikimedia search precision
-        clean_nat = re.sub(r"\s*\([^\)]*\)", "", native).split("/")[0].strip()
-        if clean_nat:
-            kws.append(f"{clean_nat} WWII")
-            if clean_nat != name:
-                kws.append(f"{clean_nat} {c_en}")
-    elif name:
-        clean_n = re.sub(r"\s*\([^\)]*\)", "", name).split("/")[0].strip()
-        if clean_n:
-            kws.append(f"{clean_n} {c_en}")
+
+    clean_nat = _normalize_wikimedia_term(native_raw)
+    clean_name = _normalize_wikimedia_term(name_raw)
+
+    # Guard against 1-2 char parenthetical tokens like "(t)" or "(f)" from Pz.Kpfw. 35(t)
+    name_has_latin = bool(re.search(r"[A-Za-z]{2,}", clean_name))
+    nat_is_usable = len(clean_nat) >= 3 and bool(re.search(r"[A-Za-z0-9가-힣]{3,}", clean_nat))
+
+    primary = ""
+    if name_has_latin and (not nat_is_usable or len(clean_nat) < 4):
+        primary = clean_name
+    elif nat_is_usable:
+        primary = clean_nat
+    elif clean_name:
+        primary = clean_name
+
+    if primary:
+        # Primary: clean term directly (best recall for Bundesarchiv / IWM / NARA filenames)
+        kws.append(primary)
+        # Fallback: add country/WWII context or alternate latin name
+        if name_has_latin and clean_name != primary and len(clean_name) >= 3:
+            kws.append(clean_name)
+        elif c_en:
+            kws.append(f"{primary} {c_en}")
+        else:
+            kws.append(f"{primary} World War II")
+
     # Deduplicate preserving order
     out: List[str] = []
     for k in kws:
-        if k and k not in out:
+        if k and len(k.strip()) >= 2 and k not in out:
             out.append(k)
-    return out[:4]
+    return out[:3]
 
 
 def _resolve_related_github_path(related_doc: str, doc_lookup: Dict[str, Dict[str, Any]]) -> str:
@@ -154,16 +193,22 @@ def run_stage4_media_and_issues(
     sync_meta: Dict[str, Any],
     repo_root: str | Path = REPO_ROOT,
     fetch_photos: bool = False,
-    fetch_delay: float = 0.6,
+    fetch_delay: float = 0.15,
     max_fetch: int = 0,
+    workers: int = 4,
 ) -> Dict[str, Any]:
     """Run Stage B4: entity_photos.yaml + Track B issue tickets + global backlogs."""
     root = Path(repo_root)
     ensure_workspace_dirs(root)
 
-    # 1. Build media/entity_photos.yaml (preserving verified lock!)
+    # 1. Build media/entity_photos.yaml (preserving verified lock & existing auto_fetched!)
     entity_yaml_path = root / "media" / "entity_photos.yaml"
     verified_existing = load_verified_media_yaml(entity_yaml_path)
+    existing_all: Dict[str, Any] = {}
+    if entity_yaml_path.exists():
+        loaded = yaml.safe_load(entity_yaml_path.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict):
+            existing_all = loaded
 
     photo_entries: Dict[str, Dict[str, Any]] = {}
     for ent in entities_index.get("entities", []):
@@ -173,6 +218,7 @@ def run_stage4_media_and_issues(
         if eid in verified_existing:
             photo_entries[eid] = verified_existing[eid]
             continue
+        prev = existing_all.get(eid) if isinstance(existing_all.get(eid), dict) else {}
         photo_entries[eid] = {
             "entity_id": eid,
             "entity_type": ent["entity_type"],
@@ -183,32 +229,37 @@ def run_stage4_media_and_issues(
             "anchor_id": ent.get("anchor_id", ""),
             "name": ent.get("name", ""),
             "native_name": ent.get("native_name", ""),
-            "status": "pending_fetch",
+            "status": prev.get("status", "pending_fetch") if prev.get("image_url") else "pending_fetch",
             "archive_photo_ids": ent.get("archive_photo_ids") or [],
             "search_keywords": _build_search_keywords(ent),
-            "image_url": None,
-            "source_page_url": None,
-            "wikimedia_archive_id": None,
-            "credit": None,
-            "license": None,
+            "image_url": prev.get("image_url"),
+            "source_page_url": prev.get("source_page_url"),
+            "wikimedia_archive_id": prev.get("wikimedia_archive_id"),
+            "credit": prev.get("credit"),
+            "license": prev.get("license"),
         }
 
+    header_comment = "media/entity_photos.yaml — Track B 엔티티(01~09, 16~19) 아카이브 사진 매니페스트"
     fetch_stats = {"auto_fetched": 0, "kept_verified": len(verified_existing), "pending_fetch": len(photo_entries), "errors": 0}
     if fetch_photos:
+        def _ckpt(cur_entries: Dict[str, Dict[str, Any]], _st: Dict[str, int]) -> None:
+            write_media_yaml(cur_entries, entity_yaml_path, header_comment=header_comment)
+
         fetch_stats = fetch_photos_for_manifest(
             photo_entries,
             verified_keys=set(verified_existing.keys()),
             delay=fetch_delay,
             max_fetch=max_fetch,
+            workers=workers,
+            on_checkpoint=_ckpt,
         )
 
     preserved_verified_count = write_media_yaml(
         photo_entries,
         entity_yaml_path,
-        header_comment="media/entity_photos.yaml — Track B 엔티티(01~09, 16~19) 아카이브 사진 매니페스트",
+        header_comment=header_comment,
     )
 
-    # Ensure media/timeline_photos.yaml exists (preserving any verified entries)
     timeline_yaml_path = root / "media" / "timeline_photos.yaml"
     if not timeline_yaml_path.exists():
         write_media_yaml(
@@ -227,7 +278,6 @@ def run_stage4_media_and_issues(
     resolved_ticket_ids = {p.stem for p in resolved_dir.glob("*.md")}
     tickets_created: List[Dict[str, Any]] = []
 
-    # Collect Track B issues from master_issues_map (authoritative) + doc-only issues
     combined_tb_issues: Dict[str, Dict[str, Any]] = {}
     for iid, rec in sorted(master_issues_map.items()):
         is_tb = "B" in str(rec.get("track", "")).upper() or iid.startswith("ISSUE-")
@@ -275,7 +325,6 @@ def run_stage4_media_and_issues(
         )
         tickets_created.append(ticket)
 
-    # Remove stale tickets from pending_dir that are now resolved
     for old_f in list(pending_dir.glob("ISSUE-*.md")) + list(pending_dir.glob("ISSUE-*.json")):
         if old_f.stem not in active_pending_ids:
             old_f.unlink()
@@ -295,7 +344,6 @@ def run_stage4_media_and_issues(
         json.dumps(lookup_json, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
-    # Build consolidated issues/discrepancies.md across all Track B docs
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     disc_lines = [
         f"# WW2_Archive 수치·사료 불일치 통합 기록 ({now_iso})",
@@ -323,3 +371,108 @@ def run_stage4_media_and_issues(
         "discrepancies_total": disc_total,
         "backlog_summary": backlog_json["summary"],
     }
+
+
+def fetch_photos_standalone(
+    repo_root: Path = REPO_ROOT,
+    delay: float = 0.15,
+    workers: int = 4,
+    max_fetch: int = 0,
+    refresh_keywords: bool = True,
+) -> Dict[str, Any]:
+    """Standalone Wikimedia Commons photo enrichment for media/entity_photos.yaml + wiki_search_index.json."""
+    entity_yaml_path = repo_root / "media" / "entity_photos.yaml"
+    entities_index_path = repo_root / "data" / "track_b" / "entities_index.json"
+    wiki_index_path = repo_root / "dist_data" / "wiki_search_index.json"
+
+    verified_existing = load_verified_media_yaml(entity_yaml_path)
+    entries: Dict[str, Dict[str, Any]] = {}
+    if entity_yaml_path.exists():
+        loaded = yaml.safe_load(entity_yaml_path.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict):
+            entries = loaded
+
+    if refresh_keywords and entities_index_path.exists():
+        ei = json.loads(entities_index_path.read_text(encoding="utf-8"))
+        for ent in ei.get("entities", []):
+            eid = ent["entity_id"]
+            if eid in verified_existing:
+                entries[eid] = verified_existing[eid]
+                continue
+            if eid in entries and str(entries[eid].get("status", "")).lower() != "verified":
+                entries[eid]["search_keywords"] = _build_search_keywords(ent)
+
+    header_comment = "media/entity_photos.yaml — Track B 엔티티(01~09, 16~19) 아카이브 사진 매니페스트"
+
+    def _ckpt(cur_entries: Dict[str, Dict[str, Any]], _st: Dict[str, int]) -> None:
+        write_media_yaml(cur_entries, entity_yaml_path, header_comment=header_comment)
+
+    stats = fetch_photos_for_manifest(
+        entries,
+        verified_keys=set(verified_existing.keys()),
+        delay=delay,
+        max_fetch=max_fetch,
+        workers=workers,
+        skip_auto_fetched=True,
+        checkpoint_every=250,
+        on_checkpoint=_ckpt,
+    )
+    preserved = write_media_yaml(entries, entity_yaml_path, header_comment=header_comment)
+
+    # Sync updated photo_status & image_url into dist_data/wiki_search_index.json
+    if wiki_index_path.exists():
+        wiki_data = json.loads(wiki_index_path.read_text(encoding="utf-8"))
+        for went in wiki_data.get("entities", []):
+            eid = went.get("entity_id")
+            if eid in entries:
+                went["photo_status"] = entries[eid].get("status")
+                went["image_url"] = entries[eid].get("image_url")
+                went["source_page_url"] = entries[eid].get("source_page_url")
+        wiki_index_path.write_text(json.dumps(wiki_data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Compute final status distribution
+    final_counts: Dict[str, int] = {}
+    for rec in entries.values():
+        if isinstance(rec, dict):
+            st = str(rec.get("status", "pending_fetch"))
+            final_counts[st] = final_counts.get(st, 0) + 1
+
+    return {
+        "total_entries": len(entries),
+        "verified_preserved": preserved,
+        "fetch_stats": stats,
+        "final_counts": final_counts,
+    }
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="Stage B4: Entity photo fetcher (Wikimedia Commons)")
+    parser.add_argument("--repo-root", default=str(REPO_ROOT))
+    parser.add_argument("--fetch-photos", action="store_true", help="Fetch candidate photo URLs from Wikimedia Commons")
+    parser.add_argument("--delay", type=float, default=0.12, help="Minimum delay (sec) between API requests")
+    parser.add_argument("--workers", type=int, default=4, help="Concurrent polite worker threads (1..8)")
+    parser.add_argument("--max-fetch", type=int, default=0, help="Optional cap on entities to fetch (0 = all)")
+    args = parser.parse_args(argv)
+
+    root = Path(args.repo_root).resolve()
+    if not args.fetch_photos:
+        print("Use --fetch-photos to enrich media/entity_photos.yaml via Wikimedia Commons API.")
+        return 0
+
+    print(f"[Stage B4] Starting Wikimedia Commons photo fetch (workers={args.workers}, delay={args.delay}s)...", flush=True)
+    res = fetch_photos_standalone(
+        repo_root=root,
+        delay=args.delay,
+        workers=args.workers,
+        max_fetch=args.max_fetch,
+    )
+    print(
+        f"[Stage B4 DONE] total={res['total_entries']:,} | verified_preserved={res['verified_preserved']} | "
+        f"final_counts={res['final_counts']} | run_stats={res['fetch_stats']}",
+        flush=True,
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
