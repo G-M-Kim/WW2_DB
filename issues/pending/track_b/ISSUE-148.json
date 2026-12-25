@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-148",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_22-air-doctrine",
+  "topic": "L.Dv. 16 Luftkriegführung(1935/1940, S1, BA-MA RL 3) 핵심 조항 번호·1940년 개정 변동 원문 대조",
+  "detail": "작전적 공중전(제공권·전장 차단·CAS·전략 타격) 기본 교범 조항 및 베버 우랄폭격기 취소 경위를 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "BA-MA RL 3/RL 2 원문 직접 열람으로 조항 번호·1940년 개정판 변동·페이지 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-148_verified.md"
+}

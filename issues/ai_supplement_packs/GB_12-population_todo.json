@@ -1,0 +1,290 @@
+{
+  "doc_id": "GB_12-population",
+  "seq": 56,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/12-population.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_12-population",
+      "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "a2f3d3f30968dde0"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-374",
+      "doc_id": "GB_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-374] 영국 중앙통계청 공식 정사(CSO Statistical Digest, S1)·GRO 연보(S2) 원문 대조를 통한 1939~1946년 영국 본토 연도별 총인구(해외 파병군 포함 vs 국내 상주 민간인 분리 시계열) 및 1939-09-29 국가등록(TNA Kew RG 101, S8) 정확 집계 수치 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-375",
+      "doc_id": "GB_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-375] 1946년 영국 의회 백서 Cmd. 6832(S5)와 CWGC 최신 데이터베이스 원문 대조를 통한 영국 본토 정규군 군종별 전투사망(264,443명) 대 전체 군사사망(383,700명) 차액 내역 및 상선선원(30,248 vs 36,749명 — 라스카르·식민지 선원 포함 비중) 정밀 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-376",
+      "doc_id": "GB_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "linked_sources": [
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-376] 영국 노동부 공식 정사(Parker, S3) 및 TNA Kew(LAB 8) 원문 대조를 통한 1939~1945년 여성 동원 인력(시간제 기혼 여성 2:1 환산 기준 vs 실제 인원수 800만 명), 베빈 보이즈 정확 징집 수(약 48,000명) 및 중립국 아일랜드 출신 영국군 자원병(4만 vs 7만 명)·본토 이주 노동자(15만 vs 20만 명) 통계 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-377",
+      "doc_id": "GB_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-377] 1940-06 독일 점령 하 채널제도 잔류·대피·강제이송(독일 본토 억류 2,000여 명) 정확 통계와, 1943~44년 벵골 대기근 초과사망자(Woodhead 150만 vs Dyson 210만 vs Sen 300만) 및 말라야·버마·홍콩 등 영국 식민지 민간인 전쟁 사망자 1차 인구학 문헌 원문 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Statistical Digest of the War (History of the Second World War: UK Civil Series 공식 통계 정사)",
+      "author": "Central Statistical Office (CSO)",
+      "date": "1951",
+      "url_or_id": "HMSO (London)",
+      "locator": "원문 표 1~40(총인구·연령·군종별 병력·산업별 인력·여성 동원·영아사망률·사상자) 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Statistical Digest of the War (History of the Second World War: UK Civil Series 공식 통계 정사)",
+        "작성 주체": "Central Statistical Office (CSO)",
+        "작성일": "1951",
+        "URL 또는 식별자": "HMSO (London)",
+        "페이지·표·문서번호": "원문 표 1~40(총인구·연령·군종별 병력·산업별 인력·여성 동원·영아사망률·사상자) 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Problems of Social Policy (UK Civil Series 공식 정사) & Registrar General's Statistical Review of England and Wales (1939–1946)",
+      "author": "Richard M. Titmuss / General Register Office (GRO)",
+      "date": "1950 / 1946~51",
+      "url_or_id": "HMSO",
+      "locator": "원문 1939-09-29 국가등록·3차 대피(Operation Pied Piper)·런던 인구 401만→232만·출생률 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Problems of Social Policy (UK Civil Series 공식 정사) & Registrar General's Statistical Review of England and Wales (1939–1946)",
+        "작성 주체": "Richard M. Titmuss / General Register Office (GRO)",
+        "작성일": "1950 / 1946~51",
+        "URL 또는 식별자": "HMSO",
+        "페이지·표·문서번호": "원문 1939-09-29 국가등록·3차 대피(Operation Pied Piper)·런던 인구 401만→232만·출생률 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "British War Economy / Manpower: A Study of War-time Policy and Administration (UK Civil Series)",
+      "author": "W. K. Hancock & M. M. Gowing / H. M. D. Parker",
+      "date": "1949 / 1957",
+      "url_or_id": "HMSO",
+      "locator": "원문 1941-12 여성 법적 징집·유보직종·베빈 보이즈 4.8만·WLA 8만·아일랜드 노동자 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "British War Economy / Manpower: A Study of War-time Policy and Administration (UK Civil Series)",
+        "작성 주체": "W. K. Hancock & M. M. Gowing / H. M. D. Parker",
+        "작성일": "1949 / 1957",
+        "URL 또는 식별자": "HMSO",
+        "페이지·표·문서번호": "원문 1941-12 여성 법적 징집·유보직종·베빈 보이즈 4.8만·WLA 8만·아일랜드 노동자 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The People's War: Britain 1939–1945 & Rich Relations: The American Occupation of Britain 1942–1945",
+      "author": "Angus Calder / David Reynolds",
+      "date": "1969 / 1995",
+      "url_or_id": "Jonathan Cape / HarperCollins",
+      "locator": "원문 대피 사회사·1940 적성국 외국인 억류 2.7만~3만·미군 주둔 정점 150만~163만 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The People's War: Britain 1939–1945 & Rich Relations: The American Occupation of Britain 1942–1945",
+        "작성 주체": "Angus Calder / David Reynolds",
+        "작성일": "1969 / 1995",
+        "URL 또는 식별자": "Jonathan Cape / HarperCollins",
+        "페이지·표·문서번호": "원문 대피 사회사·1940 적성국 외국인 억류 2.7만~3만·미군 주둔 정점 150만~163만 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Strength and Casualties of the Armed Forces and Auxiliary Services of the UK 1939–1945 (Cmd. 6832) & Commonwealth War Graves Commission (CWGC) Annual Reports",
+      "author": "UK Government (HMSO) / CWGC",
+      "date": "1946 / 2014~20",
+      "url_or_id": "HMSO Cmd. 6832 / CWGC Debt of Honour",
+      "locator": "원문 Cmd. 6832 전투사망(264,443) vs CWGC 전체 군사사망(383,700)·상선·영연방 대조 필요",
+      "read_status": "2차 인용 / 메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Strength and Casualties of the Armed Forces and Auxiliary Services of the UK 1939–1945 (Cmd. 6832) & Commonwealth War Graves Commission (CWGC) Annual Reports",
+        "작성 주체": "UK Government (HMSO) / CWGC",
+        "작성일": "1946 / 2014~20",
+        "URL 또는 식별자": "HMSO Cmd. 6832 / CWGC Debt of Honour",
+        "페이지·표·문서번호": "원문 Cmd. 6832 전투사망(264,443) vs CWGC 전체 군사사망(383,700)·상선·영연방 대조 필요",
+        "열람 상태": "2차 인용 / 메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Fighting with Allies / Ireland and the Second World War / The Polish Resettlement Act & Windrush",
+      "author": "David Reynolds / Brian Girvin / Peter Fryer",
+      "date": "1984 ~ 2006",
+      "url_or_id": "Oxford Univ. Press / Allen Lane / Pluto Press",
+      "locator": "원문 북아일랜드 징병 면제·아일랜드 자원병 4만~7만·폴란드 정주 15만~20만·윈드러시 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Fighting with Allies / Ireland and the Second World War / The Polish Resettlement Act & Windrush",
+        "작성 주체": "David Reynolds / Brian Girvin / Peter Fryer",
+        "작성일": "1984 ~ 2006",
+        "URL 또는 식별자": "Oxford Univ. Press / Allen Lane / Pluto Press",
+        "페이지·표·문서번호": "원문 북아일랜드 징병 면제·아일랜드 자원병 4만~7만·폴란드 정주 15만~20만·윈드러시 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Poverty and Famines (벵골 대기근 고전 연구) & Churchill's Secret War / India's War",
+      "author": "Amartya Sen / Madhusree Mukerjee / Srinath Raghavan",
+      "date": "1981 ~ 2016",
+      "url_or_id": "Oxford Univ. Press / Basic Books / Allen Lane",
+      "locator": "원문 1943~44년 벵골 대기근 초과사망(150만 vs 210만~300만 명) 인구학적 재추산 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Poverty and Famines (벵골 대기근 고전 연구) & Churchill's Secret War / India's War",
+        "작성 주체": "Amartya Sen / Madhusree Mukerjee / Srinath Raghavan",
+        "작성일": "1981 ~ 2016",
+        "URL 또는 식별자": "Oxford Univ. Press / Basic Books / Allen Lane",
+        "페이지·표·문서번호": "원문 1943~44년 벵골 대기근 초과사망(150만 vs 210만~300만 명) 인구학적 재추산 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The National Archives (TNA Kew RG 28·RG 101 1939 Register / LAB 8 / CAB 66 / HO 199 / WO 165)",
+      "author": "GRO / Ministry of Labour / Home Office / War Office",
+      "date": "1939 ~ 1946",
+      "url_or_id": "TNA Kew RG 101 · LAB 8 · HO 199",
+      "locator": "1939 국가등록 원부 및 부처별 월간 인력·공습 사상자 공식 보고서 원문 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_12-population",
+        "drive_url": "https://docs.google.com/document/d/1DW_Q1V3g4iDgooDvMgzhedpsjaYTTDXOQpuKIawTJrw/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew RG 28·RG 101 1939 Register / LAB 8 / CAB 66 / HO 199 / WO 165)",
+        "작성 주체": "GRO / Ministry of Labour / Home Office / War Office",
+        "작성일": "1939 ~ 1946",
+        "URL 또는 식별자": "TNA Kew RG 101 · LAB 8 · HO 199",
+        "페이지·표·문서번호": "1939 국가등록 원부 및 부처별 월간 인력·공습 사상자 공식 보고서 원문 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

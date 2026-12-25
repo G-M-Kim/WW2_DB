@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-397",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_17-industrial-centers-end",
+  "topic": "1939~1945년 권역별 심부탄·노천탄 채굴 하락폭(S5) 및 영연방 자치령(20번 null) 1945년 도시별 군수 고용 검증",
+  "detail": "전국 심부탄 -24.5%(2.31억t->1.75억t)·노천탄 포함 -21.0%(1.83억t), 사우스웨일스 -35~40% 급락 vs 노팅엄·더비셔 유지 수치 원문 미대조; 영연방(캐나다·호주·인도·남아공) 도시별 1945년 군수 고용 1차 통계 결여로 null 유지",
+  "method": "Court Coal(S5) 원문 표 및 자치령 공식전사 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-397_verified.md"
+}

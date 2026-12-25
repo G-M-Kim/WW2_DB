@@ -1,0 +1,478 @@
+{
+  "doc_id": "FR_11-military-industry",
+  "seq": 33,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "fd00ad08d06e6997"
+    },
+    {
+      "title": "FR_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "c3ac590370a97cc5"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-232",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-232: Part 1 수록 프랑스 국영 조병창(MAS·MAC·MAT·ABS·APX·AMX·ARL·ARE·ATS) 및 중공업·화기·기갑·자동차 기업 15개 항목의 연도별 정확한 무기·차량 생산량, 고용 인원 및 주요 저작(Frank, Crémieux-Brilhac, Fridenson, Rochebrune, Joly, Milward, Loubet, Archives nationales F 12/AJ 40) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-233",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-233: Part 1 수록 주요 군수공장(빌랑쿠르 세갱섬·르 크뢰조·소쇼·생투앙·생테티엔 MAS·베니시외)의 공식 아카이브 사진 식별자(ECPAD, Archives nationales, Musée des Blindés, Archives Renault/Peugeot/Citroën 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-234",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-234: 1940~1944년 르노·시트로엥·푸조·베를리에 4사의 독일군 납품 정확한 연도별 인도 대수(완성차 대 수리차 구분), 1942-03-03 빌랑쿠르 RAF 폭격 최종 사망자 실측치, 및 1943-11-05 푸조 소쇼 공장 SOE 사보타주 피해 보고서 1차 아카이브 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-235",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-235: Part 2 수록 국유화 항공 6대 공단(SNCA)·민간 항공/엔진사(히스파노-수이자·그놈-에-론·블로슈·브레게·포테즈·모란-솔니에·아미오·라테코에르·라티에·메시에), 국영 해군공창(DCAN 4개소)·민간 조선소(페노에·ACL 등) 및 전자·광학·알루미늄·화학·화약 기업군(CSF·OPL·SOM·페시네·위진·생고뱅·쿨만·국영 화약공사) 14개 항목의 정확한 연도별 생산·고용·수탈 수치에 대해 주요 저작(Chadeau, Abzac-Epezy, Jordan/Dumas, Blanchard, Milward, Joly, Archives nationales F 12/AJ 40) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-236",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-236: Part 2 수록 핵심 군수시설(툴루즈 SNCASE·부아콜롱브 히스파노·리모주/켈러만 그놈-에-론·브레스트/로리앙/툴롱 해군공창·생나제르 페노에 노르망디 도크·가르단/생장드모리엔 페시네 공장)의 공식 아카이브 사진 식별자(ECPAD, Archives nationales, Musée de l'Air, SHD Marine, IWM 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-237",
+      "doc_id": "FR_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-237: 1940~1944년 프랑스 항공공장 대독 인도 항공기(3,500~4,000기)·엔진(9,000~11,000기)·아미오 Ju 52(320~370기)의 신조 대 수리·압수 구분 원표, 페시네·위진의 연도별 대독 보크사이트/알루미늄 인도 톤수, 및 1941-11 쿨만-IG 파르벤 프랑콜로르(Francolor) 협정 원문과 해방 후 경제숙청위원회(Comités de confiscation des profits illicites) 최종 환수액 통계 1차 아카이브 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Le Prix du réarmement français (1935–1939) & Les Français de l'an 40 (프랑스 재무장·1936 국유화·주40시간·도트리 군수동원)",
+      "author": "Robert Frank (Frankenstein) / Jean-Louis Crémieux-Brilhac",
+      "date": "1982 / 1990",
+      "url_or_id": "Publications de la Sorbonne / Gallimard",
+      "locator": "1936-08 국유화법 대상 공장 목록·1938~40년 월별 전차/화포 생산 지수·숙련공 소환 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Le Prix du réarmement français (1935–1939) & Les Français de l'an 40 (프랑스 재무장·1936 국유화·주40시간·도트리 군수동원)",
+        "작성 주체": "Robert Frank (Frankenstein) / Jean-Louis Crémieux-Brilhac",
+        "작성일": "1982 / 1990",
+        "URL 또는 식별자": "Publications de la Sorbonne / Gallimard",
+        "페이지·표·문서번호": "1936-08 국유화법 대상 공장 목록·1938~40년 월별 전차/화포 생산 지수·숙련공 소환 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "France 1940: L'armement terrestre & The Encyclopedia of French Tanks and Armoured Fighting Vehicles (DEFA 조병창·AMX·호치키스·SOMUA·FCM·파나르·로렌·라플리)",
+      "author": "Stéphane Ferrard / François Vauvillier / Pierre Touzin",
+      "date": "1995~2014",
+      "url_or_id": "E.T.A.I. / Histoire & Collections",
+      "locator": "MAS·MAC·APX·AMX·호치키스·SOMUA·FCM·파나르·로렌·라플리 기종별 최종 납품 대수 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "France 1940: L'armement terrestre & The Encyclopedia of French Tanks and Armoured Fighting Vehicles (DEFA 조병창·AMX·호치키스·SOMUA·FCM·파나르·로렌·라플리)",
+        "작성 주체": "Stéphane Ferrard / François Vauvillier / Pierre Touzin",
+        "작성일": "1995~2014",
+        "URL 또는 식별자": "E.T.A.I. / Histoire & Collections",
+        "페이지·표·문서번호": "MAS·MAC·APX·AMX·호치키스·SOMUA·FCM·파나르·로렌·라플리 기종별 최종 납품 대수 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Renault: Un siècle de création / Louis Renault (르노 빌랑쿠르·AMX 국유화·1940~44 대독 트럭 납품·1942-03 폭격·1945 RNUR 국유화)",
+      "author": "Patrick Fridenson / Gilbert Hatry / Emmanuel Chadeau",
+      "date": "1972~1998",
+      "url_or_id": "Éditions du Seuil / Plon / Fayard",
+      "locator": "르노 1940~44년 독일군 납품 트럭 총량(32,000~34,000대)·1942-03-03 폭격 사상자·1944-10 사망 경위 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Renault: Un siècle de création / Louis Renault (르노 빌랑쿠르·AMX 국유화·1940~44 대독 트럭 납품·1942-03 폭격·1945 RNUR 국유화)",
+        "작성 주체": "Patrick Fridenson / Gilbert Hatry / Emmanuel Chadeau",
+        "작성일": "1972~1998",
+        "URL 또는 식별자": "Éditions du Seuil / Plon / Fayard",
+        "페이지·표·문서번호": "르노 1940~44년 독일군 납품 트럭 총량(32,000~34,000대)·1942-03-03 폭격 사상자·1944-10 사망 경위 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Les Patrons sous l'Occupation / L'Épuration économique en France (슈네데르·르노·시트로엥·푸조·베를리에 점령기 경영 및 숙청)",
+      "author": "Renaud de Rochebrune & Jean-Claude Hazera / Hervé Joly / Marc Bergère",
+      "date": "1995~2008",
+      "url_or_id": "Odile Jacob / CNRS Éditions / Presses Univ. de Rennes",
+      "locator": "불랑제 시트로엥 태업·1943-11 푸조 SOE 소쇼 사보타주·1944~49 베를리에 노동자 자주관리 및 1946 판결 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Les Patrons sous l'Occupation / L'Épuration économique en France (슈네데르·르노·시트로엥·푸조·베를리에 점령기 경영 및 숙청)",
+        "작성 주체": "Renaud de Rochebrune & Jean-Claude Hazera / Hervé Joly / Marc Bergère",
+        "작성일": "1995~2008",
+        "URL 또는 식별자": "Odile Jacob / CNRS Éditions / Presses Univ. de Rennes",
+        "페이지·표·문서번호": "불랑제 시트로엥 태업·1943-11 푸조 SOE 소쇼 사보타주·1944~49 베를리에 노동자 자주관리 및 1946 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "L'Économie française sous l'Occupation / Les Entreprises françaises sous l'Occupation (점령비·Unteraufträge·로렌 드 방델 강제몰수)",
+      "author": "Alan S. Milward / Arne Radtke-Delacor / Michel Margairaz",
+      "date": "1970~2006",
+      "url_or_id": "Oxford Univ. Press / IGPDE / Armand Colin",
+      "locator": "1940~44년 독일 발주(Unteraufträge) 총액·로렌 철강 생산 70%+ 상실 통계·독일군 트럭 점유율 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "L'Économie française sous l'Occupation / Les Entreprises françaises sous l'Occupation (점령비·Unteraufträge·로렌 드 방델 강제몰수)",
+        "작성 주체": "Alan S. Milward / Arne Radtke-Delacor / Michel Margairaz",
+        "작성일": "1970~2006",
+        "URL 또는 식별자": "Oxford Univ. Press / IGPDE / Armand Colin",
+        "페이지·표·문서번호": "1940~44년 독일 발주(Unteraufträge) 총액·로렌 철강 생산 70%+ 상실 통계·독일군 트럭 점유율 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Les Constructeurs automobiles français et l'Allemagne 1940–1944 / L'Affaire Berliet (프랑스 자동차 4사 대독 납품 통계 비교)",
+      "author": "Jean-Louis Loubet / Talbot Imlay / Marcel Peyrenet",
+      "date": "1995~2009",
+      "url_or_id": "E.T.A.I. / Oxford Univ. Press / Éditions Sociales",
+      "locator": "르노·시트로엥·푸조·베를리에 1940~44년 연도별 대독 인도 대수·전후 국사원(1949) 베를리에 반환 판결 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Les Constructeurs automobiles français et l'Allemagne 1940–1944 / L'Affaire Berliet (프랑스 자동차 4사 대독 납품 통계 비교)",
+        "작성 주체": "Jean-Louis Loubet / Talbot Imlay / Marcel Peyrenet",
+        "작성일": "1995~2009",
+        "URL 또는 식별자": "E.T.A.I. / Oxford Univ. Press / Éditions Sociales",
+        "페이지·표·문서번호": "르노·시트로엥·푸조·베를리에 1940~44년 연도별 대독 인도 대수·전후 국사원(1949) 베를리에 반환 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Archives nationales (F 12 산업부·AJ 40 독일군정청·3 W 경제숙청), SHD Vincennes(DEFA 기록) 소장 원사료",
+      "author": "Archives nationales / SHD Vincennes",
+      "date": "1936~1949",
+      "url_or_id": "프랑스 국립 아카이브·국방사료원 소장 원사료 (P1-S1~S6 간접 인용)",
+      "locator": "1936년 국유화 수용 대장, 브랑트·SACM·MAB·FCM·파나르 1940~44년 생산 장부 원문 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Archives nationales (F 12 산업부·AJ 40 독일군정청·3 W 경제숙청), SHD Vincennes(DEFA 기록) 소장 원사료",
+        "작성 주체": "Archives nationales / SHD Vincennes",
+        "작성일": "1936~1949",
+        "URL 또는 식별자": "프랑스 국립 아카이브·국방사료원 소장 원사료 (P1-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "1936년 국유화 수용 대장, 브랑트·SACM·MAB·FCM·파나르 1940~44년 생산 장부 원문 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "L'Industrie aéronautique en France 1900–1950 & De l'industrie aéronautique à l'aérospatiale (1936 SNCA 6대 공단·히스파노·그놈-에-론·라티에·메시에 병목)",
+      "author": "Emmanuel Chadeau / Claude Carlier",
+      "date": "1987 / 1995",
+      "url_or_id": "Fayard / Economica",
+      "locator": "1936-08 SNCA 국유화 재편·1939~40년 월별 항공기/엔진 출고 및 프로펠러·착륙장치 미장착 대기 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "L'Industrie aéronautique en France 1900–1950 & De l'industrie aéronautique à l'aérospatiale (1936 SNCA 6대 공단·히스파노·그놈-에-론·라티에·메시에 병목)",
+        "작성 주체": "Emmanuel Chadeau / Claude Carlier",
+        "작성일": "1987 / 1995",
+        "URL 또는 식별자": "Fayard / Economica",
+        "페이지·표·문서번호": "1936-08 SNCA 국유화 재편·1939~40년 월별 항공기/엔진 출고 및 프로펠러·착륙장치 미장착 대기 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "L'Industrie aéronautique française 1940–1944 / Les Entreprises aéronautiques sous l'Occupation (SNCA·그놈-에-론·아미오·히스파노 대독 납품 및 1945 SNECMA 국유화)",
+      "author": "Claude d'Abzac-Epezy / Patrick Facon / Philippe Burrin",
+      "date": "1997~2004",
+      "url_or_id": "Economica / Perrin / Seuil",
+      "locator": "1940~44년 독일 루프트바페 인도 항공기(3,500~4,000기)·엔진(1만 기)·Ju 52(320~370기)·1945-05-29 SNECMA 국유화 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "L'Industrie aéronautique française 1940–1944 / Les Entreprises aéronautiques sous l'Occupation (SNCA·그놈-에-론·아미오·히스파노 대독 납품 및 1945 SNECMA 국유화)",
+        "작성 주체": "Claude d'Abzac-Epezy / Patrick Facon / Philippe Burrin",
+        "작성일": "1997~2004",
+        "URL 또는 식별자": "Economica / Perrin / Seuil",
+        "페이지·표·문서번호": "1940~44년 독일 루프트바페 인도 항공기(3,500~4,000기)·엔진(1만 기)·Ju 52(320~370기)·1945-05-29 SNECMA 국유화 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Les Marines de guerre françaises 1939–1945 / French Battleships 1922–1956 / La Construction navale française (DCAN 4대 공창·페노에·ACL·생나제르 채리엇 작전)",
+      "author": "John Jordan & Robert Dumas / Philippe Masson / Jean Moulin",
+      "date": "1991~2009",
+      "url_or_id": "Seaforth Publishing / Tallandier / Marines Éditions",
+      "locator": "Richelieu·Jean Bart 탈출, 1942-03-28 채리엇 작전 노르망디 도크 피해 및 대서양 공창 유보트 기지 전환 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Les Marines de guerre françaises 1939–1945 / French Battleships 1922–1956 / La Construction navale française (DCAN 4대 공창·페노에·ACL·생나제르 채리엇 작전)",
+        "작성 주체": "John Jordan & Robert Dumas / Philippe Masson / Jean Moulin",
+        "작성일": "1991~2009",
+        "URL 또는 식별자": "Seaforth Publishing / Tallandier / Marines Éditions",
+        "페이지·표·문서번호": "Richelieu·Jean Bart 탈출, 1942-03-28 채리엇 작전 노르망디 도크 피해 및 대서양 공창 유보트 기지 전환 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Les Origines du Radar en France / Histoire de Thomson-CSF / L'Optique militaire française (CSF·SFR·LMT·OPL·SOM)",
+      "author": "Yves Blanchard / Pierre Griset / Maurice Ponte",
+      "date": "1988~2004",
+      "url_or_id": "Ellipses / CNRS Éditions",
+      "locator": "CSF 남부 분산·텔레풍켄 압박 방어, LMT 전차 무전기 납기 지연 및 SOM/OPL 광학 납품 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Les Origines du Radar en France / Histoire de Thomson-CSF / L'Optique militaire française (CSF·SFR·LMT·OPL·SOM)",
+        "작성 주체": "Yves Blanchard / Pierre Griset / Maurice Ponte",
+        "작성일": "1988~2004",
+        "URL 또는 식별자": "Ellipses / CNRS Éditions",
+        "페이지·표·문서번호": "CSF 남부 분산·텔레풍켄 압박 방어, LMT 전차 무전기 납기 지연 및 SOM/OPL 광학 납품 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The New Order and the French Economy / L'Économie française sous l'Occupation / Histoire de Pechiney & Francolor (점령비·Unteraufträge·페시네 알루미늄·쿨만 IG 파르벤 합작)",
+      "author": "Alan S. Milward / Arne Radtke-Delacor / Ivan Grinberg / Annie Lacroix-Riz",
+      "date": "1970~2007",
+      "url_or_id": "Oxford Univ. Press / IGPDE / Armand Colin",
+      "locator": "일일 점령비(4억→5억 프랑)·독일 점령지 수탈 비중(40% 내외)·페시네 대독 알루미늄/보크사이트 인도량·Francolor 51% 협정 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The New Order and the French Economy / L'Économie française sous l'Occupation / Histoire de Pechiney & Francolor (점령비·Unteraufträge·페시네 알루미늄·쿨만 IG 파르벤 합작)",
+        "작성 주체": "Alan S. Milward / Arne Radtke-Delacor / Ivan Grinberg / Annie Lacroix-Riz",
+        "작성일": "1970~2007",
+        "URL 또는 식별자": "Oxford Univ. Press / IGPDE / Armand Colin",
+        "페이지·표·문서번호": "일일 점령비(4억→5억 프랑)·독일 점령지 수탈 비중(40% 내외)·페시네 대독 알루미늄/보크사이트 인도량·Francolor 51% 협정 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "L'Épuration économique en France / Les Patrons sous l'Occupation / L'Affaire Gnome et Rhône (해방 후 경제숙청·초과이득 환수·국유화 심사)",
+      "author": "Hervé Joly / Marc Bergère / Renaud de Rochebrune & Jean-Claude Hazera",
+      "date": "1995~2008",
+      "url_or_id": "CNRS Éditions / Presses Univ. de Rennes / Odile Jacob",
+      "locator": "그놈-에-론 폴-루이 웨이에르 축출 및 SNECMA 국유화, 아미오·페시네·슈네데르 초과이득 환수 심사 판정 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "L'Épuration économique en France / Les Patrons sous l'Occupation / L'Affaire Gnome et Rhône (해방 후 경제숙청·초과이득 환수·국유화 심사)",
+        "작성 주체": "Hervé Joly / Marc Bergère / Renaud de Rochebrune & Jean-Claude Hazera",
+        "작성일": "1995~2008",
+        "URL 또는 식별자": "CNRS Éditions / Presses Univ. de Rennes / Odile Jacob",
+        "페이지·표·문서번호": "그놈-에-론 폴-루이 웨이에르 축출 및 SNECMA 국유화, 아미오·페시네·슈네데르 초과이득 환수 심사 판정 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Archives nationales (F 12 산업부·AJ 40 독일군정청·3 W 경제숙청), SHD Vincennes(Air/Marine), Archives SAFRAN·Airbus·Thales 소장 원사료",
+      "author": "Archives nationales / SHD Vincennes / 기업 아카이브",
+      "date": "1936~1949",
+      "url_or_id": "프랑스 국립 아카이브·국방사료원 소장 원사료 (P2-S1~S6 간접 인용)",
+      "locator": "1940~44년 국영 화약공사(Service des Poudres)·민간 조선소 5사 및 항공부품사 생산·납품 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/17X1S4j_A-u2F42PixfBXHPwTZCd1uq1mIY09RqWXizI/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Archives nationales (F 12 산업부·AJ 40 독일군정청·3 W 경제숙청), SHD Vincennes(Air/Marine), Archives SAFRAN·Airbus·Thales 소장 원사료",
+        "작성 주체": "Archives nationales / SHD Vincennes / 기업 아카이브",
+        "작성일": "1936~1949",
+        "URL 또는 식별자": "프랑스 국립 아카이브·국방사료원 소장 원사료 (P2-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "1940~44년 국영 화약공사(Service des Poudres)·민간 조선소 5사 및 항공부품사 생산·납품 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-231",
+      "doc_id": "FR_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1L5J7404UB6Dzlz5S-F_TtBPeA8xjkffyRD1JUfTTqqI/edit"
+      }
+    }
+  ]
+}

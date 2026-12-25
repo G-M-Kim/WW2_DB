@@ -1,0 +1,345 @@
+{
+  "doc_id": "DE_15-resources",
+  "seq": 15,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/15-resources.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "0adc9c6a7c09d1a4"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-120",
+      "doc_id": "DE_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S3",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-120] USSBS Report No. 3(S1) 부록 통계표 및 Wagenführ(S3)·Statistisches Handbuch(S2) 원문 직접 열람을 통한 1938~1945년 6대 자원(석유·강철·고무·알루미늄·크롬·텅스텐) 연도별 정확한 수치·단위(조광 vs 순금속) 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-121",
+      "doc_id": "DE_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S7",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-121] 1944년 5~12월 연합군 '석유 캠페인(Oil Campaign)' 기간 중 월별 합성석유(특히 B4/C3 항공유) 생산 추이 및 슈페어 석유 위기 각서(1944-06-30, 1944-08-30) 원문 수치 대조(S1·S7·S9) 필요."
+    },
+    {
+      "issue_id": "ISSUE-122",
+      "doc_id": "DE_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "linked_sources": [
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-122] 1943-11-12 슈페어 크롬 위기 각서(S9) 원문 및 터키 클로디우스 협정·이베리아 텅스텐 선매전쟁(S10) 연도별 공식 수출량·밀수 추산치의 1차 외교·무역 통계 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-123",
+      "doc_id": "DE_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-123] 스웨덴 철광석(나르비크·룰레오 항구별 월간 선적량) 및 프랑스 로렌·헝가리 보크사이트·소련 니코폴 망간·핀란드 페차모 니켈의 점령지/동맹국별 대독 반출량 1차 통계(S4·S5·S8) 원문 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Effects of Strategic Bombing on the German War Economy",
+      "author": "United States Strategic Bombing Survey (USSBS), Overall Economic Effects Division",
+      "date": "1945-10-31",
+      "url_or_id": "USSBS Report No. 3 (석유·강철·고무·알루미늄·합금철·석탄 부록표 포함)",
+      "locator": "원문 세부 부록 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on the German War Economy",
+        "작성 주체": "United States Strategic Bombing Survey (USSBS), Overall Economic Effects Division",
+        "작성일": "1945-10-31",
+        "URL 또는 식별자": "USSBS Report No. 3 (석유·강철·고무·알루미늄·합금철·석탄 부록표 포함)",
+        "페이지·표·문서번호": "원문 세부 부록 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Statistisches Handbuch von Deutschland 1928–1944",
+      "author": "Länderrat des Amerikanischen Besatzungsgebiets",
+      "date": "1949",
+      "url_or_id": "Franz Ehrenwirth Verlag (구 제국통계청 광업·무역 원자료 집성)",
+      "locator": "원문 세부 페이지·표 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Statistisches Handbuch von Deutschland 1928–1944",
+        "작성 주체": "Länderrat des Amerikanischen Besatzungsgebiets",
+        "작성일": "1949",
+        "URL 또는 식별자": "Franz Ehrenwirth Verlag (구 제국통계청 광업·무역 원자료 집성)",
+        "페이지·표·문서번호": "원문 세부 페이지·표 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Die deutsche Industrie im Kriege 1939–1945",
+      "author": "Rolf Wagenführ (Deutsches Institut für Wirtschaftsforschung, DIW)",
+      "date": "1954",
+      "url_or_id": "Duncker & Humblot (전시 군수부 기획국 통계 기반)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Die deutsche Industrie im Kriege 1939–1945",
+        "작성 주체": "Rolf Wagenführ (Deutsches Institut für Wirtschaftsforschung, DIW)",
+        "작성일": "1954",
+        "URL 또는 식별자": "Duncker & Humblot (전시 군수부 기획국 통계 기반)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/1 & 5/2: Organisation und Mobilisierung des deutschen Machtbereichs",
+      "author": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+      "date": "1988 / 1999",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06232-3 / 3-421-06499-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/1 & 5/2: Organisation und Mobilisierung des deutschen Machtbereichs",
+        "작성 주체": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+        "작성일": "1988 / 1999",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06232-3 / 3-421-06499-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+      "author": "Adam Tooze",
+      "date": "2006",
+      "url_or_id": "Allen Lane / Penguin Books, ISBN 978-0-7139-9566-4",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+        "작성 주체": "Adam Tooze",
+        "작성일": "2006",
+        "URL 또는 식별자": "Allen Lane / Penguin Books, ISBN 978-0-7139-9566-4",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "War and Economy in the Third Reich",
+      "author": "R. J. Overy",
+      "date": "1994",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820290-5",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "War and Economy in the Third Reich",
+        "작성 주체": "R. J. Overy",
+        "작성일": "1994",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820290-5",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Faktor Öl: Die Mineralölwirtschaft in Deutschland 1859–1974 (및 Dietrich Eichholtz, Geschichte der deutschen Kriegswirtschaft)",
+      "author": "Rainer Karlsch & Raymond G. Stokes",
+      "date": "2003",
+      "url_or_id": "C.H. Beck, ISBN 978-3-406-50276-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Faktor Öl: Die Mineralölwirtschaft in Deutschland 1859–1974 (및 Dietrich Eichholtz, Geschichte der deutschen Kriegswirtschaft)",
+        "작성 주체": "Rainer Karlsch & Raymond G. Stokes",
+        "작성일": "2003",
+        "URL 또는 식별자": "C.H. Beck, ISBN 978-3-406-50276-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "War, Economy and Society, 1939–1945 (및 The German Economy at War, 1965)",
+      "author": "Alan S. Milward",
+      "date": "1977",
+      "url_or_id": "University of California Press, ISBN 978-0-520-03942-1",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "War, Economy and Society, 1939–1945 (및 The German Economy at War, 1965)",
+        "작성 주체": "Alan S. Milward",
+        "작성일": "1977",
+        "URL 또는 식별자": "University of California Press, ISBN 978-0-520-03942-1",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Deutschlands Rüstung im Zweiten Weltkrieg: Hitlers Konferenzen mit Albert Speer 1942–1945 (슈페어 크롬·석유 위기 각서 수록)",
+      "author": "Willi A. Boelcke (ed.)",
+      "date": "1969",
+      "url_or_id": "Akademische Verlagsgesellschaft Athenaion (1943-11-12 크롬 각서, 1944-06-30·08-30 석유 각서)",
+      "locator": "원문 문서번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Deutschlands Rüstung im Zweiten Weltkrieg: Hitlers Konferenzen mit Albert Speer 1942–1945 (슈페어 크롬·석유 위기 각서 수록)",
+        "작성 주체": "Willi A. Boelcke (ed.)",
+        "작성일": "1969",
+        "URL 또는 식별자": "Akademische Verlagsgesellschaft Athenaion (1943-11-12 크롬 각서, 1944-06-30·08-30 석유 각서)",
+        "페이지·표·문서번호": "원문 문서번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Sympathy for the Devil: Neutral Europe and Nazi Germany in World War II (및 Economic Relations Between Nazi Germany and Franco's Spain, 1996)",
+      "author": "Christian Leitz",
+      "date": "2001",
+      "url_or_id": "New York University Press, ISBN 978-0-8147-5173-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1rgBpJv28sGjhG0lfJ8A0ClJK88fbs9KMKtagGFBQKj0/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Sympathy for the Devil: Neutral Europe and Nazi Germany in World War II (및 Economic Relations Between Nazi Germany and Franco's Spain, 1996)",
+        "작성 주체": "Christian Leitz",
+        "작성일": "2001",
+        "URL 또는 식별자": "New York University Press, ISBN 978-0-8147-5173-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

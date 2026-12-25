@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-853",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_22-air-doctrine",
+  "topic": "1940~41 벨기에 파견 이탈리아 항공군단(CAI) 파견 기수·출격 횟수·전투/사고 손실 영·이 대조",
+  "detail": "1940-10~1941-01 벨기에 파견 이탈리아 항공군단(CAI)의 정확한 파견 기수(BR.20M 75~80·CR.42 50·G.50 48 등 180~200기)·총 출격 횟수·전투 손실(13~20기) vs 사고 포함(~30기+) 및 11-11 하위치 공습 격추 대조",
+  "method": "USAM 공식 전사(S1)·영국 TNA AIR 20/24(S8) 1차 작전 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-853_verified.md"
+}

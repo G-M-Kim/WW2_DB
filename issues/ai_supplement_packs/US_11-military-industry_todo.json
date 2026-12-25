@@ -1,0 +1,434 @@
+{
+  "doc_id": "US_11-military-industry",
+  "seq": 77,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "ede088784b6fad54"
+    },
+    {
+      "title": "US_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "9598179a9c1315c9"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-521",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-521: Part 1 수록 항공기·항공엔진 주력사 8개 군의 정확한 기업별·공장별 전시 납품 대수(NAA 42,683기, Douglas 29,385기, Lockheed 19,278기, Convair B-24 18,482기, Boeing B-17/B-29, P&W R-1830 173,618기·R-2800 125,334기, Packard V-1650 55,523기)에 대한 1차 사료(USAAF Statistical Digest 1945, CPA WPB 공식사) 원문 표 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-522",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-522: Part 1 수록 자동차 빅 3·철도 전차 컨소시엄·중소 트럭·상륙차량 6개 군의 정확한 M4 셔먼 공장별 생산량(크라이슬러 17,927대 vs 전체 22,234/25,059대, GM 11,358대, Pressed Steel Car 8,648대), GMC 562,750대·윌리스/포드 지프 64만 대·히긴스 LCVP 20,094척·FMC LVT 18,620대 원표(CMH Green Book·Hunnicutt) 직접 열람 및 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-523",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-523: 1945년 미 상원 중소기업위 WPB 100대 군수계약 공식 원표(1940-06~1944-09 vs 1945-08 최종 정산) 및 방위공장공사(DPC) 2,300개 시설 투자 총액(70억~90억 달러 vs 연방 총 170억 달러) 1차 통계 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-524",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-524: Part 2 수록 대형 조선소·해군공창·카이저 6개 군의 정확한 건조 척수(베슬리헴 1,121~1,127척, 카이저 1,490척·리버티 747척·카사블랑카급 50척, 일렉트릭 보트 74척·포츠머스 79척·매니토웍 28척, 내륙 LST 670척+)에 대한 1차 사료(Lane Ships for Victory, Morison, USMC 공식 통계) 원문 표 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-525",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-525: Part 2 수록 철강·알루미늄·국영 조병창·소화기·광학 4개 군의 정확한 전시 통계(조강 8,964만 톤, 알루미늄 92만 톤, 스프링필드 M1 개런드 353만 정, 레밍턴 탄약 160억 발, M1 카빈 공장별 분담 611만 정, 노르덴 조준기 7.2만~9만 대) 1차 사료(CMH Green Book, WPB 공식사) 원문 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-526",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-526: Part 2 수록 전기·전자·화학·석유·맨해튼 복합체 4개 군의 정확한 생산·계약 수치(레이시온 마그네트론 80% 비중, 듀폰 핸포드 67센트 정산 및 화약 45억 파운드, 100옥탄 항공유 일일 51~58만 배럴, GR-S 82만 롱톤 vs 92만 쇼트톤) 1차 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-527",
+      "doc_id": "US_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-527: 1946년 미 상원 보고서(Doc. No. 206) WPB 100대 군수계약 상위 15대 기업 공식 금액 원표(1940-06~1944-09 vs 1945-08 종전 마감 보잉 27억→46억 달러 변동 포함) 직접 열람 및 정합 확인 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements and the Reconversion Outlook (WPB Final Report)",
+      "author": "Civilian Production Administration (CPA) / War Production Board",
+      "date": "1947 / 1945-10",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "1940~45년 항공기(295,959~303,713기)·전차·트럭·항공엔진(812,615기)·WPB 100대 계약액 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements and the Reconversion Outlook (WPB Final Report)",
+        "작성 주체": "Civilian Production Administration (CPA) / War Production Board",
+        "작성일": "1947 / 1945-10",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "1940~45년 항공기(295,959~303,713기)·전차·트럭·항공엔진(812,615기)·WPB 100대 계약액 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Freedom's Forge: How American Business Produced Victory in World War II & The Arsenal of Democracy",
+      "author": "Arthur Herman / A. J. Baime",
+      "date": "2012 / 2014",
+      "url_or_id": "Random House / Houghton Mifflin",
+      "locator": "크누드센·DPC(GOCO)·GM 138억 달러·포드 윌로우 런 B-24 8,685기·크라이슬러 디트로이트 전차공창·히긴스 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Freedom's Forge: How American Business Produced Victory in World War II & The Arsenal of Democracy",
+        "작성 주체": "Arthur Herman / A. J. Baime",
+        "작성일": "2012 / 2014",
+        "URL 또는 식별자": "Random House / Houghton Mifflin",
+        "페이지·표·문서번호": "크누드센·DPC(GOCO)·GM 138억 달러·포드 윌로우 런 B-24 8,685기·크라이슬러 디트로이트 전차공창·히긴스 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "How the War Was Won: Air-Sea Power and Allied Victory in World War II & The Economics of World War II",
+      "author": "Phillips Payson O'Brien / Mark Harrison (편집)",
+      "date": "2015 / 1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "미국 전시 GDP·군수 비중(약 40%+)·DPC 연방 설비투자(약 70~90억/총 170억 달러)·전구별 생산 비교 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "How the War Was Won: Air-Sea Power and Allied Victory in World War II & The Economics of World War II",
+        "작성 주체": "Phillips Payson O'Brien / Mark Harrison (편집)",
+        "작성일": "2015 / 1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "미국 전시 GDP·군수 비중(약 40%+)·DPC 연방 설비투자(약 70~90억/총 170억 달러)·전구별 생산 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "U.S. Army Air Forces Statistical Digest (World War II) & Boeing / Douglas / NAA / Convair / Lockheed 기업사",
+      "author": "Office of Statistical Control (USAAF) / Irving Brinton Holley Jr. (CMH)",
+      "date": "1945-12 / 1964",
+      "url_or_id": "USAAF / U.S. Army CMH (Buying Aircraft)",
+      "locator": "보잉 B-17/B-29·콘솔리데이티드 B-24(18,482기)·더글러스(29,385기)·NAA(42,683기)·록히드(19,278기)·그러먼·리퍼블릭 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "U.S. Army Air Forces Statistical Digest (World War II) & Boeing / Douglas / NAA / Convair / Lockheed 기업사",
+        "작성 주체": "Office of Statistical Control (USAAF) / Irving Brinton Holley Jr. (CMH)",
+        "작성일": "1945-12 / 1964",
+        "URL 또는 식별자": "USAAF / U.S. Army CMH (Buying Aircraft)",
+        "페이지·표·문서번호": "보잉 B-17/B-29·콘솔리데이티드 B-24(18,482기)·더글러스(29,385기)·NAA(42,683기)·록히드(19,278기)·그러먼·리퍼블릭 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Ordnance Department: Procurement and Supply (CMH Green Book) & Sherman: A History of the American Medium Tank & Detroit's Arsenal",
+      "author": "Harry C. Thomson & Lida Mayo (CMH) / R. P. Hunnicutt / Charles K. Hyde",
+      "date": "1960 / 1978 / 2013",
+      "url_or_id": "U.S. Army CMH / Presidio Press / Wayne State Univ. Press",
+      "locator": "크라이슬러·GM·Pressed Steel Car·ALCO 셔먼 49,234대 분담·패커드 멀린 55,523기·GMC/스튜드베이커/윌리스/FMC/캐터필러 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply (CMH Green Book) & Sherman: A History of the American Medium Tank & Detroit's Arsenal",
+        "작성 주체": "Harry C. Thomson & Lida Mayo (CMH) / R. P. Hunnicutt / Charles K. Hyde",
+        "작성일": "1960 / 1978 / 2013",
+        "URL 또는 식별자": "U.S. Army CMH / Presidio Press / Wayne State Univ. Press",
+        "페이지·표·문서번호": "크라이슬러·GM·Pressed Steel Car·ALCO 셔먼 49,234대 분담·패커드 멀린 55,523기·GMC/스튜드베이커/윌리스/FMC/캐터필러 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements (WPB Final Report)",
+      "author": "Civilian Production Administration (CPA) / War Production Board",
+      "date": "1947 / 1945-10",
+      "url_or_id": "U.S. Government Printing Office",
+      "locator": "베슬리헴·카이저·U.S. Steel·Alcoa·GE·Western Electric·DuPont·GR-S·100옥탄·WPB 100대 계약 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements (WPB Final Report)",
+        "작성 주체": "Civilian Production Administration (CPA) / War Production Board",
+        "작성일": "1947 / 1945-10",
+        "URL 또는 식별자": "U.S. Government Printing Office",
+        "페이지·표·문서번호": "베슬리헴·카이저·U.S. Steel·Alcoa·GE·Western Electric·DuPont·GR-S·100옥탄·WPB 100대 계약 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission in World War II & The Two-Ocean War",
+      "author": "Frederic C. Lane / Samuel Eliot Morison",
+      "date": "1951 / 1963",
+      "url_or_id": "Johns Hopkins Univ. Press / Little, Brown",
+      "locator": "리버티선 2,710척·상선 5,500여 척·베슬리헴 1,121척·뉴포트뉴스·배스·일렉트릭 보트·매니토웍·내륙 LST 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission in World War II & The Two-Ocean War",
+        "작성 주체": "Frederic C. Lane / Samuel Eliot Morison",
+        "작성일": "1951 / 1963",
+        "URL 또는 식별자": "Johns Hopkins Univ. Press / Little, Brown",
+        "페이지·표·문서번호": "리버티선 2,710척·상선 5,500여 척·베슬리헴 1,121척·뉴포트뉴스·배스·일렉트릭 보트·매니토웍·내륙 LST 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Henry J. Kaiser: Builder in the Modern American West & Freedom's Forge",
+      "author": "Mark S. Foster / Arthur Herman",
+      "date": "1989 / 2012",
+      "url_or_id": "Univ. of Texas Press / Random House",
+      "locator": "카이저 7개 조선소 1,490척·카사블랑카급 50척·SS Robert E. Peary 4일 15시간·카이저 퍼머넌트 및 진주만 요크타운 수리 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Henry J. Kaiser: Builder in the Modern American West & Freedom's Forge",
+        "작성 주체": "Mark S. Foster / Arthur Herman",
+        "작성일": "1989 / 2012",
+        "URL 또는 식별자": "Univ. of Texas Press / Random House",
+        "페이지·표·문서번호": "카이저 7개 조선소 1,490척·카사블랑카급 50척·SS Robert E. Peary 4일 15시간·카이저 퍼머넌트 및 진주만 요크타운 수리 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The Ordnance Department: Procurement and Supply (CMH Green Book) & Buying Aircraft / Strategic Materials",
+      "author": "Harry C. Thomson & Lida Mayo (CMH) / Alan S. Milward",
+      "date": "1960 / 1977",
+      "url_or_id": "U.S. Army CMH / Univ. of California Press",
+      "locator": "6대 국영 조병창·M1 개런드/카빈 611만 정(IBM·Rock-Ola·Underwood)·조강 8,964만 톤·알루미늄 92만 톤·노르덴/스페리 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply (CMH Green Book) & Buying Aircraft / Strategic Materials",
+        "작성 주체": "Harry C. Thomson & Lida Mayo (CMH) / Alan S. Milward",
+        "작성일": "1960 / 1977",
+        "URL 또는 식별자": "U.S. Army CMH / Univ. of California Press",
+        "페이지·표·문서번호": "6대 국영 조병창·M1 개런드/카빈 611만 정(IBM·Rock-Ola·Underwood)·조강 8,964만 톤·알루미늄 92만 톤·노르덴/스페리 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The New World, 1939–1946 (AEC Vol. I) & DuPont: From the Banks of the Brandywine & Scientists Against Time",
+      "author": "Richard G. Hewlett & Oscar E. Anderson / Adrian Kinnane / James P. Baxter",
+      "date": "1946~2002",
+      "url_or_id": "Penn State Univ. Press / Johns Hopkins / Little, Brown",
+      "locator": "듀폰 1달러 핸포드 계약·유니언 카바이드 K-25·테네시 이스트먼 Y-12·레이시온 마그네트론 80%·GR-S 51개 공장·100옥탄 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The New World, 1939–1946 (AEC Vol. I) & DuPont: From the Banks of the Brandywine & Scientists Against Time",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson / Adrian Kinnane / James P. Baxter",
+        "작성일": "1946~2002",
+        "URL 또는 식별자": "Penn State Univ. Press / Johns Hopkins / Little, Brown",
+        "페이지·표·문서번호": "듀폰 1달러 핸포드 계약·유니언 카바이드 K-25·테네시 이스트먼 Y-12·레이시온 마그네트론 80%·GR-S 51개 공장·100옥탄 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Economic Concentration and World War II (Report of the Smaller War Plants Corporation to the Special Committee to Study Problems of American Small Business, U.S. Senate)",
+      "author": "U.S. Senate Special Committee (79th Congress, Doc. No. 206)",
+      "date": "1946",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "WPB 상위 100대 기업 원청 계약액(1,750억 달러 중 67.2%)·상위 15대 기업 금액 및 순위 원표 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Economic Concentration and World War II (Report of the Smaller War Plants Corporation to the Special Committee to Study Problems of American Small Business, U.S. Senate)",
+        "작성 주체": "U.S. Senate Special Committee (79th Congress, Doc. No. 206)",
+        "작성일": "1946",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "WPB 상위 100대 기업 원청 계약액(1,750억 달러 중 67.2%)·상위 15대 기업 금액 및 순위 원표 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-520",
+      "doc_id": "US_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1Mr9q7WTZiMhydAEhhTvmXclGL83_Pb9laK3E_oe63Xk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-520",
+      "doc_id": "US_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/19ivnCiNkSMYg6zGoQ-hL9Gl1_rmRJPbotrD5ZuRzUKU/edit"
+      }
+    }
+  ]
+}

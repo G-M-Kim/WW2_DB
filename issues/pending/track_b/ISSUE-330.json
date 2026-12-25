@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-330",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part1",
+  "topic": "블레츨리 파크 정점 인원·봄브/콜로서스 제작 대수 및 로렌츠 해독 전문 수량 1차 대조",
+  "detail": "블레츨리 파크 1945-01 인원(본부·국내 Y-스테이션 9,000~10,000명 vs 해외 포함 12,000명+), 봄브(영국 본토 210~211대 vs 미국 NCR 121대 합산 ~332대), 콜로서스(종전 가동 10대 vs 미완성 11호기) 및 로렌츠 630만 자 해독 통계 편차 확인",
+  "method": "국내 본부/분산기지 대 해외 감청지부 및 미국 분업 생산 합산 범위 차이. TNA Kew HW 1~25·Hinsley(P1-S6)·Copeland(P1-S8) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-330_verified.md"
+}

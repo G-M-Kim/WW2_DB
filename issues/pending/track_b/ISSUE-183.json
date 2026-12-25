@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-183",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_04-aircraft_part3",
+  "topic": "프랑스 해군항공대(12개)·수송/연락/훈련기(7개) 세부 생산·인수·손실 대수 1차 대조",
+  "detail": "D.373/376(45대), Loire 210(20대)·130(126~150대), LN.401/411(60~68대), V-156F(40대), Latécoère 298(121~177대), Breguet 521(37대), FAFL Catalina·Sunderland·SBD-5·C-47 및 Caudron C.445(전체 1,700대 중 점령기 400~800+대)·NA-57/64(230~340대) 수치를 2차 인용·메타데이터 기준으로 수록",
+  "method": "ARDHAN(Morareau)·SHD Marine/Air 아카이브·William Green(Vol. 5~6)·NARA 원문 직접 열람으로 페이지·표번호 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/france/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-183_verified.md"
+}

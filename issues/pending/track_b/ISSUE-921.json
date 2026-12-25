@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-921",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part1",
+  "topic": "1942 마스 작전·제2차 하르코프·1945 젤로 고지 손실 및 우라누스 작전 입안 경위 사료 불일치",
+  "detail": "마스 작전 소련군 손실(Krivosheev 215,674명 vs Glantz 약 335,000명); 제2차 하르코프 공세 손실(소련 공식 277,190명/회복불능 170,958명 vs 독일군 주장 포로 약 240,000명); 베를린 젤로 고지 4월 16~19일 단일 구간 손실 분리 미확정; 우라누스 작전 최초 입안자(주코프·바실렙스키 vs 예료멘코·흐루쇼프) 및 1944 바르샤바 봉기 정지 요인 해석 분기",
+  "method": "TsAMO RF 제1벨라루스·칼리닌·서부·남서전선군 1차 작전일지 및 스타프카 회의록 원문 대조로 집계 범위·시기 차이 정밀 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-921_verified.md"
+}

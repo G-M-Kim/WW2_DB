@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-302",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_03-naval-vessels_part1",
+  "topic": "Queen Elizabeth급 대개장·King George V급 연도별 레이더·대공포 증설 및 Hood 침몰 조사보고서 원문 대조",
+  "detail": "QE급 3척 대개장(1934~41)·KGV급 5척의 Type 279/281/284/273 레이더 및 폼폼/40mm/20mm 연도별 증설 세부 수치와 1941-05-24 Hood 침몰 탄도·폭연 경로 분석을 2차 문헌(P1-S2·P1-S4) 기준으로 수록",
+  "method": "Raven & Roberts(P1-S4)·D. K. Brown(P1-S2)·해군성 조사위원회 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-302_verified.md"
+}

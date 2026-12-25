@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-258",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_17-industrial-centers-end",
+  "topic": "프랑스 피해배상자문위(CCDR, S1)·INSEE 공식 연감(S2) 1945-05 본토 18개 공업단지 물리적 파괴율·반출량·가동률 1차 대조",
+  "detail": "1945-05 파리(30~40%), 노르-파드칼레(45~55%), 로렌(15~25%), 알프스(45~55%) 등 18개 거점의 물리적 설비 잔존율 및 실질 가동률을 2차 학술 문헌 및 메타데이터 기준으로 수록; CCDR 포괄 배상 피해액과 전후 경제사 순수 자본파괴율(10~15%대, 해안·교통 70~95%) 간 범위 편차 확인",
+  "method": "CCDR 전 9권 원문 백서 및 INSEE 1945~1946 공식 통계연감 직접 열람으로 단지별 월별 가동률·기계 반출량 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/france/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-258_verified.md"
+}

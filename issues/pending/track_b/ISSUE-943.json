@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-943",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_10-speech-videos",
+  "topic": "SU_10-speech-videos 핵심 학술서·스탈린 전시 연설집(1946)·RGAKFD 복원 보고서 원문 대조",
+  "detail": "S1(Khlevniuk/Roberts), S2(Hicks/Kenez), S3(Lovell/Shcherbakova), S4(스탈린 1946 5판 연설집), S5(Braithwaite/Fomin), S6(Watson), S7(Leyda), S8(Reid/Anderson), S9(Dobbs/Plokhy), S10(Beevor/Zhukov), S11(RGAKFD 1945 열병식 복원), S16(Dobrenko) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브 및 인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-943_verified.md"
+}

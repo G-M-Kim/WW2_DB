@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-703",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_20-army-doctrine",
+  "topic": "일본 4단위/3단위 보병사단·전차사단 vs 미군 삼각형 사단 화력·차량 정원 원표 대조",
+  "detail": "미 육군부 교범 《Handbook on Japanese Military Forces (TM-E 30-480, 1944-09)》 및 《제국육군편성총람》 원표로 일본 사단 화포 문수(75mm 36문)·분당 투사 중량·차량 대수 및 1945-08 정규사단 수(169~173개 vs 190개 상당) 대조 필요",
+  "method": "TM-E 30-480 및 《제국육군편성총람》 원표 직접 열람 교차 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-703_verified.md"
+}

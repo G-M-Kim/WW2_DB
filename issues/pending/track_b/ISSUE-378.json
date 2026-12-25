@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-378",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_13-historical-place-names",
+  "topic": "1939~1945 영국 본토 전통 주 경계 및 1974 개편 전후 기지 소속 주 1차 지도 대조",
+  "detail": "미들섹스·요크셔 3라이딩·랭커셔·몬머스셔(잉글랜드/웨일스 경계 혼재) 등 1939~45년 본토 전통 주 경계 및 주요 군수·공군기지 소속 주 변동을 2차 인용 상태로 수록",
+  "method": "NLS Ordnance Survey 1939~45 군용 개정 지도(S1) 및 A Vision of Britain(S2) 원문 직접 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-378_verified.md"
+}

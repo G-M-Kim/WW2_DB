@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-534",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_13-historical-place-names",
+  "topic": "태평양 전구(POA/SWPA) 도서 14개 항목 일본 남양청·점령지 강제 개명 및 미 해군 해도 원표 대조",
+  "detail": "괌(오미야지마→Hagåtña)·웨이크(오토리시마)·애투(아쓰타지마)·키스카(나루카미지마), Truk→Chuuk·Eniwetok→Enewetak·Ponape→Pohnpei·Hollandia→Jayapura·Iwo Jima→Iō-tō(2007) 전환을 메타데이터 확인 상태로 수록",
+  "method": "U.S. Navy Hydrographic Office 1942~45년 해도·UN 신탁통치령(TTPI) 기록(S4) 및 일본 국토지리원 관보 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-states/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-534_verified.md"
+}

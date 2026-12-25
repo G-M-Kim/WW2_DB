@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-707",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_21-naval-doctrine",
+  "topic": "미드웨이 해전 일본 항모 피격 당시 '운명의 5분' 통설 vs 파셜·털리 실증 재검증 대조",
+  "detail": "후치다·오쿠미야(1951) 구 통설('5분만 늦었어도 공격대 발진 완료') vs 파셜·털리(2005 《Shattered Sword》) 1차 항모 전투상보 검증(당시 갑판은 CAP만 운용, 공격대 발진까지 최소 45분+ 소요) 및 손상통제 실패 경과 1차 대조 필요",
+  "method": "제1항공함대 전투상보(JACAR 원문) 및 《Shattered Sword》 원표 교차 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-707_verified.md"
+}

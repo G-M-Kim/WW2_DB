@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-415",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_22-air-doctrine",
+  "topic": "폭격기사령부 총 투하 폭탄량(95.5만~99.5만 롱톤)·승무원 전사자(55,573명 vs 훈련 포함 57,800+)·베를린/뉘른베르크 세부 수치 대조",
+  "detail": "폭격기사령부 총 투하량 955,000~995,000 롱톤(쇼트톤 107만~111만t), 승무원 전사 55,573명(사망률 44.4%) vs 훈련 순직 포함 57,800+ 편차; 베를린 항공전(1,047기 손실)·뉘른베르크(95기·11.9%) 및 드레스덴(약 2.27만~2.5만 명) 원문 통계 대조 필요",
+  "method": "Webster & Frankland(S6) 부록 및 BBSU 보고서(S9) 원문 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-415_verified.md"
+}

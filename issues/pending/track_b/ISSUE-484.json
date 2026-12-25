@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-484",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part3",
+  "topic": "Part 3 맨해튼 프로젝트 핵심 인프라·핵병기 4개군 1차 사료 원문 대조",
+  "detail": "Oak Ridge(Y-12/K-25/S-50), CP-1/X-10/Hanford(B·D·F 원자로·T/B-Plant), Little Boy, Trinity Gadget/Fat Man의 공식 비용·인력·농축량·위력·사망자 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "AEC 공식사 Hewlett & Anderson(P3-S2), Smyth Report·Groves(P3-S3), USSBS/RERF 공식 보고서(P3-S4) 원문 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-484_verified.md"
+}

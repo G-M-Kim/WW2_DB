@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-812",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_12-population",
+  "topic": "ISTAT 1936 제8회·1951 제9회 국세조사 및 1936~1946 연도별 출생·사망 원표 대조",
+  "detail": "ISTAT 1936-04-21 제8회 공식 국세조사(상주 42,993,602명 · 현재 42,444,588명 · 농업 48.2% · 20개 주별 인구 및 문맹률) 및 1951-11-04 제9회 국세조사(47,515,537명), 1936~1946년 연도별 출생·사망 공식 원표 대조",
+  "method": "ISTAT 공식 간행물(S1)·Mitchell(S10) 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/12-population.md",
+  "canonical_md_path": "content/track_b_countries/italy/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-812_verified.md"
+}

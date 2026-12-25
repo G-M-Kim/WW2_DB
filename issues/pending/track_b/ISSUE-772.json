@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-772",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part2",
+  "topic": "Alfa Romeo RA.1000·Fiat RA.1050 면허생산 수량 분리 및 페데스탈 A.R.P. 무인폭탄기 보고서 대조",
+  "detail": "Alfa Romeo RA.1000(약 1,500기 내외) 및 Fiat RA.1050(휴전 전 300~500기대 vs RSI·독일 통제 하 포함 1,000~1,300기+)의 독일 직수입·왕국 인도·RSI 생산분 정확한 분리 대장 및 1942-08-12 페데스탈 작전 A.R.P.(SM.79 무선조종 무인폭탄기) 추락 경위 세부 보고서 대조",
+  "method": "USAM 생산 원장, Alfa Romeo·Fiat 공장 인도 기록 및 구이도니아 실험센터(DSSE) 공식 작전 보고서 오프라인 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-772_verified.md"
+}

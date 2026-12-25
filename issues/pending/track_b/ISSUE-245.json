@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-245",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_13-historical-place-names",
+  "topic": "프랑스 본토 동부 유보구역(Zone réservée) 데파르트망별 분할선 및 대서양 요새 포켓(1944~45) 관할 지명·항복일자 1차 군사기록 대조",
+  "detail": "본토 5대 분할구역 및 대서양 포켓(됭케르크 05-09·로리앙 05-10·생나제르 05-11·라로셸·루아양) 핵심 거점을 정리했으나 동부 유보구역 세부 코뮌 경계 및 포켓별 항복 문서 원문 미대조",
+  "method": "SHD(뱅센) 군사기록 및 1940~1945 독일 군정청(MBF)·연합군 작전지도 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/france/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-245_verified.md"
+}

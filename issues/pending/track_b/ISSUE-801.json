@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-801",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_10-speech-videos",
+  "topic": "IT_10 수록 16개 연설·영상/음성 사료 공식 아카이브 카탈로그 ID·필름 릴·음반 번호 조회",
+  "detail": "IT_10-speech-videos 수록 16개 핵심 연설·영상/음성 사료(1935 에티오피아 동원·1936 제국선포·1937 마이펠트·1938 트리에스테·1940-06-10 선전포고·1940-11 그리스·1943-07-25 아리스타·1943-09-08 바돌리오 휴전·1943-09-18 무솔리니 뮌헨·산 로렌초 교황/라디오 론드라·1944 베로나 재판/리리코 극장·1945-04-25 페르티니·04-29 피아찰레 로레토·카세르타 항복·1946 데 가스페리 파리 연설)의 공식 필름 릴·음반 카탈로그 ID 미기입 상태",
+  "method": "Archivio Storico Istituto Luce·RAI Teche·Discoteca di Stato(ICBSA)·Filmoteca Vaticana·Bundesarchiv-Filmarchiv·DRA·BBC Sound Archive·NARA RG 111·IWM 원문 카탈로그 조회 및 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/italy/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-801_verified.md"
+}

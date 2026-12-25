@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-523",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_11-military-industry_part1",
+  "topic": "WPB 100대 군수계약 순위 기준일·포드 윌로우 런 완제품/키트·DPC/연방 설비투자 총액 편차",
+  "detail": "WPB 상위 계약 1940-06~1944-09(GM 138억·Curtiss-Wright 71억·Ford 52.7억 달러) vs 1945-08 최종 정산, 포드 윌로우 런 B-24 8,685기(완제품 6,792 + 키트 1,893기), DPC 단독 70억~90억 달러 vs 연방정부 전체 군수 설비투자 170억~175억 달러",
+  "method": "1945년 미 상원 중소기업위 WPB 100대 계약 원표(P1-S1), RFC/DPC 최종 보고서(P1-S2, S3) 및 USAAF Statistical Digest(P1-S4) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-states/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-523_verified.md"
+}

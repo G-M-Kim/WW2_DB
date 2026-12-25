@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-838",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_18-air-bases-start",
+  "topic": "판텔레리아 지하 격납고 1940-06 공정률 및 리비아·AOI 기지별 정확한 정비·수용 능력 대조",
+  "detail": "판텔레리아 섬 지하 암반 격납고의 1940년 6월 시점 공정률 및 정식 준공·초도 비행대대 배치 일자(S5·S7), 리비아 엘 아뎀·베니나·카스텔 베니토 및 동아프리카 아스마라/구라 Caproni 정비창의 1940-06 정확한 기체 수용·정비 능력(S8) 대조",
+  "method": "USAM·USMM·Shores/Cull/Malizia(S5·S7·S8) 원사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-838_verified.md"
+}

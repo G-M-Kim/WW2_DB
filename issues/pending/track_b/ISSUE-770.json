@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-770",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part1",
+  "topic": "육군 전차 무전기(RF 1/2 CA) 시기별 탑재율 및 독일 공여 레이더·Enigma 인도 수량 대조",
+  "detail": "1940-06 개전 시점 vs 1942-10 엘 알라메인 시점 이탈리아 전차·장갑차의 RF 1 CA/RF 2 CA 실제 탑재 비율, 및 독일 공여 FuMO 24/40G De.Te.·Freya·Würzburg·Enigma의 정확한 인도 수량 및 이탈리아 단독 vs 독일 합동 운용 구분 미확정",
+  "method": "AUSSME 기갑부대 편제·장비 현황표, USMM·독일 OKM/OKL 공여 원장 및 Cappellano/Battistelli·Ceva/Curami 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-770_verified.md"
+}

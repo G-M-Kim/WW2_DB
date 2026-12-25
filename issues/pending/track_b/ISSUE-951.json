@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-951",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_12-population",
+  "topic": "RGAE Fond 1562(1937·1939 인구조사·1941 공화국별 추계 원장) 및 GARF Fond R-7021(ЧГК)·R-9479 1차 통계표 대조",
+  "detail": "1937·1939 전연방 인구조사 미공개 원장, 1941-06-22 16개 공화국별·민족별 공식 추계표, 1945~1946 출생/사망 등록부 및 비상국가위원회(ЧГК) 점령지 민간인 피해 1차 집계표 실물 미열람 상태",
+  "method": "RGAE(러시아 국립경제아카이브)·GARF(러시아 연방국립문서보관소) 오프라인/직접 열람 후 1차 통계표 문서번호 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/12-population.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-951_verified.md"
+}

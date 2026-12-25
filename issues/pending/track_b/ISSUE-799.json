@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-799",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_09-scientific-personnel_part2",
+  "topic": "M.C.72 FAI 기록, Re.2005 출고 기수, 폰티노 습지 말라리아·DDT 통계 및 알프레도 스코티 몰년·ISBN 대조",
+  "detail": "1934-10-23 Macchi M.C.72 세계속도기록(709.209 km/h) FAI 원문, Re.2005 휴전 전 정확 출고 기수(37 vs 48기), 1944~46년 폰티노 습지 독일군 침수 관련 말라리아 발병·DDT 방제 공식 통계(ISS·Snowden 원표), 알프레도 스코티 정확한 몰년 및 P2-S1~S10 참고 문헌 미확인 ISBN 교차검증 필요",
+  "method": "FAI·USAM 생산 원장·ISS 보건 통계·Snowden 원표 및 도서 카탈로그 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-799_verified.md"
+}

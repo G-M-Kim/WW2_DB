@@ -1,0 +1,317 @@
+{
+  "doc_id": "GB_17-industrial-centers-end",
+  "seq": 61,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/17-industrial-centers-end.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_17-industrial-centers-end",
+      "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "6f005b3c8e296127"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-394",
+      "doc_id": "GB_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S6",
+        "S2",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "[ISSUE-394] CSO Statistical Digest(S1·S6)·Postan(S2)·Hornby(S3) 원문 통계표 직접 열람을 통한 1945년 5월(VE-Day) 및 1945년 8~9월(VJ-Day) 시점 영국 본토 19개 공업단지별 군수 직접 고용 인력, 월별 감축률 및 민수 전환 진척률 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-395",
+      "doc_id": "GB_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "[ISSUE-395] O'Brien Civil Defence(S8) 및 TNA Kew(HO 192 / AVIA 10 / SUPP 14) 원문 피해 보고서 대조를 통한 1940~41 블리츠(코번트리·런던 울위치/도크랜드·슈퍼마린 울스턴·클라이드뱅크·리버풀·벨파스트·플리머스·셰필드) 및 1944~45 V-1/V-2 공습의 공장별 정확한 생산 중단 일수·물리적 설비 손실률(%) 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-396",
+      "doc_id": "GB_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "linked_sources": [
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "[ISSUE-396] 1939-09 null에서 1945-08 5점으로 전환된 19번(독립 신설 내륙 ROF 스윈턴·리슬리·비숍턴·브리지워터·파자컬리·브로턴·코샴 지하공장군)의 1943년 정점 고용 대비 1945년 8월 잔존 인력 및 폐쇄/민수공단 전환 일정의 Hornby(S3) 부록표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-397",
+      "doc_id": "GB_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "[ISSUE-397] Court Coal(S5) 원문 표 대조를 통한 1939년 대비 1945년 권역별(요크셔·더럼/노섬벌랜드·사우스웨일스·스코틀랜드·이스트 미들랜즈) 심부탄·노천탄 채굴량 정밀 수치 및 영연방 자치령(20번 null 유지) 도시별 1945년 군수 고용 1차 사료 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Statistical Digest of the War (History of the Second World War, UK Civil Series)",
+      "author": "Central Statistical Office (CSO)",
+      "date": "1951",
+      "url_or_id": "HMSO (London), 원자료 통계집 (1939~1945 석탄·철강·조선·항공·군수 고용·지역 통계)",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Statistical Digest of the War (History of the Second World War, UK Civil Series)",
+        "작성 주체": "Central Statistical Office (CSO)",
+        "작성일": "1951",
+        "URL 또는 식별자": "HMSO (London), 원자료 통계집 (1939~1945 석탄·철강·조선·항공·군수 고용·지역 통계)",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "British War Production (History of the Second World War, UK Civil Series)",
+      "author": "M. M. Postan",
+      "date": "1952",
+      "url_or_id": "HMSO (London — 1943~44 정점 및 1944~45 VE-Day 감축·전환 정사)",
+      "locator": "원문 세부 페이지·장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series)",
+        "작성 주체": "M. M. Postan",
+        "작성일": "1952",
+        "URL 또는 식별자": "HMSO (London — 1943~44 정점 및 1944~45 VE-Day 감축·전환 정사)",
+        "페이지·표·문서번호": "원문 세부 페이지·장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Factories and Plant (History of the Second World War, UK Civil Series)",
+      "author": "William Hornby",
+      "date": "1958",
+      "url_or_id": "HMSO & Longmans, Green and Co. (London — 제2기 섀도 팩토리·40여 개 ROF·코샴 지하공장·블리츠 분산 정사)",
+      "locator": "원문 세부 부록표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Factories and Plant (History of the Second World War, UK Civil Series)",
+        "작성 주체": "William Hornby",
+        "작성일": "1958",
+        "URL 또는 식별자": "HMSO & Longmans, Green and Co. (London — 제2기 섀도 팩토리·40여 개 ROF·코샴 지하공장·블리츠 분산 정사)",
+        "페이지·표·문서번호": "원문 세부 부록표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "British War Economy (History of the Second World War, UK Civil Series)",
+      "author": "W. K. Hancock & M. M. Gowing",
+      "date": "1949",
+      "url_or_id": "HMSO (London — 종전 전환기·랜드리스 종료·인력 동원 해제 정사)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "British War Economy (History of the Second World War, UK Civil Series)",
+        "작성 주체": "W. K. Hancock & M. M. Gowing",
+        "작성일": "1949",
+        "URL 또는 식별자": "HMSO (London — 종전 전환기·랜드리스 종료·인력 동원 해제 정사)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Coal (History of the Second World War, UK Civil Series)",
+      "author": "W. H. B. Court",
+      "date": "1951",
+      "url_or_id": "HMSO (London — 1939~45 권역별 탄전 채굴 하락·사우스웨일스/요크셔/노팅엄 통계)",
+      "locator": "원문 세부 페이지·표 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Coal (History of the Second World War, UK Civil Series)",
+        "작성 주체": "W. H. B. Court",
+        "작성일": "1951",
+        "URL 또는 식별자": "HMSO (London — 1939~45 권역별 탄전 채굴 하락·사우스웨일스/요크셔/노팅엄 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지·표 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Fighting with Figures: A Statistical Digest of the Second World War",
+      "author": "Peter Howlett / Central Statistical Office (CSO)",
+      "date": "1995",
+      "url_or_id": "HMSO (London), ISBN 0-11-620704-3 (S1 개정 복각·해설)",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Fighting with Figures: A Statistical Digest of the Second World War",
+        "작성 주체": "Peter Howlett / Central Statistical Office (CSO)",
+        "작성일": "1995",
+        "URL 또는 식별자": "HMSO (London), ISBN 0-11-620704-3 (S1 개정 복각·해설)",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Britain's War Machine: Weapons, Resources and Experts in the Second World War",
+      "author": "David Edgerton",
+      "date": "2011",
+      "url_or_id": "Allen Lane / Penguin Books, ISBN 978-0-7139-9806-1",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Britain's War Machine: Weapons, Resources and Experts in the Second World War",
+        "작성 주체": "David Edgerton",
+        "작성일": "2011",
+        "URL 또는 식별자": "Allen Lane / Penguin Books, ISBN 978-0-7139-9806-1",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Civil Defence (History of the Second World War, UK Civil Series) & The Blitz: The British Under Attack (Juliet Gardiner, 2010)",
+      "author": "Terence H. O'Brien / Juliet Gardiner",
+      "date": "1955 / 2010",
+      "url_or_id": "HMSO (London — 블리츠 및 V-1/V-2 도시·공장·항만 피폭 피해 공식 전사)",
+      "locator": "원문 세부 피해표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Civil Defence (History of the Second World War, UK Civil Series) & The Blitz: The British Under Attack (Juliet Gardiner, 2010)",
+        "작성 주체": "Terence H. O'Brien / Juliet Gardiner",
+        "작성일": "1955 / 2010",
+        "URL 또는 식별자": "HMSO (London — 블리츠 및 V-1/V-2 도시·공장·항만 피폭 피해 공식 전사)",
+        "페이지·표·문서번호": "원문 세부 피해표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Industry and Air Power: The Expansion of British Aircraft Production, 1935–1941 & The Shadow Factories (TNA AVIA 10 자료군 연계)",
+      "author": "Sebastian Ritchie / Ministry of Aircraft Production",
+      "date": "1997 / 1940~45",
+      "url_or_id": "Frank Cass / Routledge, ISBN 978-0-7146-4724-1 (울스턴 피폭 분산·캐슬 브롬위치·힐링턴·크루 통계)",
+      "locator": "원문 세부 표·TNA 문서번호 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1gxGFucPFKhGhXyBo9OR3gEIeYqI8Pw3B3mH6ok-6W4k/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Industry and Air Power: The Expansion of British Aircraft Production, 1935–1941 & The Shadow Factories (TNA AVIA 10 자료군 연계)",
+        "작성 주체": "Sebastian Ritchie / Ministry of Aircraft Production",
+        "작성일": "1997 / 1940~45",
+        "URL 또는 식별자": "Frank Cass / Routledge, ISBN 978-0-7146-4724-1 (울스턴 피폭 분산·캐슬 브롬위치·힐링턴·크루 통계)",
+        "페이지·표·문서번호": "원문 세부 표·TNA 문서번호 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

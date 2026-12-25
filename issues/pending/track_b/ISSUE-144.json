@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-144",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_21-naval-doctrine",
+  "topic": "BA-MA RM 7(SKL 전투일지, S3)·되니츠 Die U-Bootswaffe(S1)·베게너 해양전략론(S3) 원문 조문·페이지 대조",
+  "detail": "베게너의 지정학적 위치론, 레더의 Z계획/수상 통상파괴, 되니츠의 이리떼 전술·톤수전 원형을 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "BA-MA RM 7, 되니츠(1939), 베게너(1929) 원문 직접 열람으로 문서번호·권·페이지 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-144_verified.md"
+}

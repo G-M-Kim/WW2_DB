@@ -1,0 +1,313 @@
+{
+  "doc_id": "DE_17-industrial-centers-end",
+  "seq": 17,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/17-industrial-centers-end.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_17-industrial-centers-end",
+      "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "54a16c268ee3038b"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-128",
+      "doc_id": "DE_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-128] USSBS Report No. 3 및 지역별 보고서(Area Studies / Oil / Transportation Division, S1) 원문 직접 열람을 통한 1945년 3~5월 주요 공업단지별 물리적 파괴율(%)·월간 석탄/철강/합성석유 출하량 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-129",
+      "doc_id": "DE_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-129] Wagenführ(S2) 부록 통계표 및 Abelshauser(S4) 원문 대조를 통한 1936·1939·1944·1945년 독일 공업 고정자본 스톡 지수 및 점령지대별(미·영·프·소) 설비 잔존율·해체율(Demontage) 정확한 수치 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-130",
+      "doc_id": "DE_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "linked_sources": [
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-130] 1945년 1월 소련군 진주 직후 통합 상실레지아(글라이비츠·카토비체·블레히하머·모노비츠) 및 푈리츠에서 소련 전리품 여단이 해체·반출한 설비 비중과 폴란드 인수 시점 실제 가동 설비 비율에 대한 1차 아카이브(MGFA S7 등) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-131",
+      "doc_id": "DE_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-131] 1945-05 시점 null 처리된 예거슈타프·가일렌베르크 지하·삼림 분산 거점군(REIMAHG 카흘라, 뮐도르프 Weingut I, 카우페링, 에벤제 등)의 개별 공정률·투입 강제노동자 수·실질 산출량에 대한 1차 아카이브(BA-MA / 미군 조사 보고서) 검증 후 점수 확정 또는 null 유지 판정 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Effects of Strategic Bombing on the German War Economy (및 Oil / Aircraft / Ball Bearings / Transportation / Area Studies Division Reports)",
+      "author": "United States Strategic Bombing Survey (USSBS)",
+      "date": "1945-10-31",
+      "url_or_id": "USSBS Report No. 3 및 분야별·도시별 최종 조사 보고서군",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on the German War Economy (및 Oil / Aircraft / Ball Bearings / Transportation / Area Studies Division Reports)",
+        "작성 주체": "United States Strategic Bombing Survey (USSBS)",
+        "작성일": "1945-10-31",
+        "URL 또는 식별자": "USSBS Report No. 3 및 분야별·도시별 최종 조사 보고서군",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Die deutsche Industrie im Kriege 1939–1945",
+      "author": "Rolf Wagenführ (Deutsches Institut für Wirtschaftsforschung, DIW)",
+      "date": "1954",
+      "url_or_id": "Duncker & Humblot (군수부 기획국 1944-07 정점~1945-03 군수생산지수 통계)",
+      "locator": "원문 세부 페이지·부록표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Die deutsche Industrie im Kriege 1939–1945",
+        "작성 주체": "Rolf Wagenführ (Deutsches Institut für Wirtschaftsforschung, DIW)",
+        "작성일": "1954",
+        "URL 또는 식별자": "Duncker & Humblot (군수부 기획국 1944-07 정점~1945-03 군수생산지수 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지·부록표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Statistisches Handbuch von Deutschland 1928–1944",
+      "author": "Länderrat des Amerikanischen Besatzungsgebiets",
+      "date": "1949",
+      "url_or_id": "Franz Ehrenwirth Verlag",
+      "locator": "원문 세부 페이지·표 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Statistisches Handbuch von Deutschland 1928–1944",
+        "작성 주체": "Länderrat des Amerikanischen Besatzungsgebiets",
+        "작성일": "1949",
+        "URL 또는 식별자": "Franz Ehrenwirth Verlag",
+        "페이지·표·문서번호": "원문 세부 페이지·표 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Wirtschaftsgeschichte der Bundesrepublik Deutschland 1945–1980 (및 Deutsche Wirtschaftsgeschichte seit 1945, 2004)",
+      "author": "Werner Abelshauser",
+      "date": "1983 / 2004",
+      "url_or_id": "Suhrkamp / C.H. Beck (1945년 독일 공업 고정자본 잔존율·설비 해체 분석)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Wirtschaftsgeschichte der Bundesrepublik Deutschland 1945–1980 (및 Deutsche Wirtschaftsgeschichte seit 1945, 2004)",
+        "작성 주체": "Werner Abelshauser",
+        "작성일": "1983 / 2004",
+        "URL 또는 식별자": "Suhrkamp / C.H. Beck (1945년 독일 공업 고정자본 잔존율·설비 해체 분석)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+      "author": "Adam Tooze",
+      "date": "2006",
+      "url_or_id": "Allen Lane / Penguin Books, ISBN 978-0-7139-9566-4",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+        "작성 주체": "Adam Tooze",
+        "작성일": "2006",
+        "URL 또는 식별자": "Allen Lane / Penguin Books, ISBN 978-0-7139-9566-4",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "War and Economy in the Third Reich (및 Why the Allies Won, 1995)",
+      "author": "R. J. Overy",
+      "date": "1994 / 1995",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820290-5",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "War and Economy in the Third Reich (및 Why the Allies Won, 1995)",
+        "작성 주체": "R. J. Overy",
+        "작성일": "1994 / 1995",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820290-5",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/2: Organisation und Mobilisierung des deutschen Machtbereichs 1942–1944/45",
+      "author": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+      "date": "1999",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06499-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/2: Organisation und Mobilisierung des deutschen Machtbereichs 1942–1944/45",
+        "작성 주체": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+        "작성일": "1999",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06499-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Faktor Öl: Die Mineralölwirtschaft in Deutschland 1859–1974 (및 Peter Hayes, Industry and Ideology, 1987)",
+      "author": "Rainer Karlsch & Raymond G. Stokes",
+      "date": "2003",
+      "url_or_id": "C.H. Beck, ISBN 978-3-406-50276-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Faktor Öl: Die Mineralölwirtschaft in Deutschland 1859–1974 (및 Peter Hayes, Industry and Ideology, 1987)",
+        "작성 주체": "Rainer Karlsch & Raymond G. Stokes",
+        "작성일": "2003",
+        "URL 또는 식별자": "C.H. Beck, ISBN 978-3-406-50276-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Produktion des Todes: Das KZ Mittelbau-Dora (및 Michael Neufeld, The Rocket and the Reich, 1995)",
+      "author": "Jens-Christian Wagner",
+      "date": "2001",
+      "url_or_id": "Wallstein Verlag, ISBN 978-3-89244-439-8",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1rVK1FwlahxD7jGkQe0BQqbxmatpt6DgNl0VMFWlGNEA/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Produktion des Todes: Das KZ Mittelbau-Dora (및 Michael Neufeld, The Rocket and the Reich, 1995)",
+        "작성 주체": "Jens-Christian Wagner",
+        "작성일": "2001",
+        "URL 또는 식별자": "Wallstein Verlag, ISBN 978-3-89244-439-8",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

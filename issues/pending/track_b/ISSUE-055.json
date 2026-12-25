@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-055",
+  "registered_date": "2026-12-16",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_05-infantry-equipment_part2",
+  "topic": "DE_05-infantry-equipment 검증 항목",
+  "detail": "- ISSUE-055: Part 2 기관총·박격포·보병포·무반동포·견인 PaK·Panzerfaust·Panzerschreck(MG 34/42, sGrW 34, 12cm GrW 42, PaK 36~43, Panzerfaust, RPzB 54 등) 세부 생산·차량탑재 분리 통계의 1차 사료(BA-MA RH 8 Wa Prüf 2/4 월별 인수 원장, Myrvang·Hogg·Fleischer 원문 표) 직접 열람·페이지 번호 확정 필요",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "germany/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/germany/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-055_verified.md"
+}

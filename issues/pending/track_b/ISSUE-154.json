@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-154",
+  "registered_date": "2026-12-17",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_01-tanks_part1",
+  "topic": "FR_01-tanks 검증 항목",
+  "detail": "- [ISSUE-154] 1940년 휴전 이후 독일군이 노획한 프랑스 전차(R35 약 800~843대, H35/39 약 550~600대, SOMUA S35 약 297대, FCM 36 37대)의 독일군 부대별 배치 및 자주포(Marder I 등) 개조 정확 수량에 대한 Spielberger(P1-S7)·BA-MA 원문 대조 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "france/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/france/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-154_verified.md"
+}

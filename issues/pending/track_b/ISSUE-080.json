@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-080",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_07-combat-personnel_part3",
+  "topic": "독일 전차·저격 에이스 전과 주장치 과대계상 및 야전원수·대제독 28명 전후 처우 통계 교차검증",
+  "detail": "크니스펠(168대)·카리우스(150+대)·비트만(138대; 08-08 영·캐나다 격파 주체 논쟁)·바르크만(코너 9대 주장 vs 미군 실손실)·헤체나워(345명)·알러베르거(257명) 전과 검증 한계; 독일 야전원수·대제독 28명 처우 원표 대조 미완료",
+  "method": "부대 공동 전과 1인 귀속, 임시 기동불능의 완파 오인, 1945년 기록 유실 및 전후 구술 의존 편차. 1차 부대 전투일지(KTB) 및 연합·소련군 손실 원표 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-080_verified.md"
+}

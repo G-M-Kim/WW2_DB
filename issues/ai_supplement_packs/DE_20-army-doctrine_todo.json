@@ -1,0 +1,317 @@
+{
+  "doc_id": "DE_20-army-doctrine",
+  "seq": 20,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "DE_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "209fe766ed29263b"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-140",
+      "doc_id": "DE_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-140] H.Dv. 300/1·2 Truppenführung(1933/34, S1) 및 H.Dv. 487 F.u.G.(1921/23, S2) 독일어 원문 또는 Condell & Zabecki 영역본 직접 열람을 통한 핵심 조항(임무형 지휘·주공 집중·탄력 방어·역습) 정확한 조항 번호 및 페이지 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-141",
+      "doc_id": "DE_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "linked_sources": [
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-141] 1939년 9월~1945년 3월 독일 기갑사단(Panzerdivision) 및 보병사단(1제대~44년형·국민척탄병사단) 공식 전시편제표(KStN) 변동(정원 병력·전차/돌격포·기관총·대전차화기 수) 1차 아카이브(BA-MA RH 2 / MGFA S3) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-142",
+      "doc_id": "DE_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-142] 1939년 10월~1940년 4월 폴란드 전역 직후 OKH가 취합한 사후 전훈 보고서(Erfahrungsberichte) 및 전군 재훈련 지침 원문(S4·S6) 페이지·문서번호 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-143",
+      "doc_id": "DE_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-143] 1941~45년 독일 육군 군법회의 사형 선고·집행 건수(약 15,000~20,000명 추산)와 임무형 지휘 붕괴·이념적 동원 간 상관관계에 대한 최신 1차 사료 연구(S3·S9) 수치 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Heeresdienstvorschrift (H.Dv.) 300/1 & 300/2: Truppenführung (영역판 On the German Art of War: Truppenführung, Bruce Condell & David T. Zabecki ed., 2001)",
+      "author": "독일 육군 총사령부 (Chef der Heeresleitung — Ludwig Beck 주도)",
+      "date": "1933-10 / 1934-10",
+      "url_or_id": "BA-MA RHD 4/300 / Lynne Rienner Publishers, ISBN 978-1-55587-996-9",
+      "locator": "원문 조항 번호·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Heeresdienstvorschrift (H.Dv.) 300/1 & 300/2: Truppenführung (영역판 On the German Art of War: Truppenführung, Bruce Condell & David T. Zabecki ed., 2001)",
+        "작성 주체": "독일 육군 총사령부 (Chef der Heeresleitung — Ludwig Beck 주도)",
+        "작성일": "1933-10 / 1934-10",
+        "URL 또는 식별자": "BA-MA RHD 4/300 / Lynne Rienner Publishers, ISBN 978-1-55587-996-9",
+        "페이지·표·문서번호": "원문 조항 번호·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Heeresdienstvorschrift (H.Dv.) 487: Führung und Gefecht der verbundenen Waffen (F.u.G.)",
+      "author": "바이마르 공화국 국방부 육군국 (Hans von Seeckt 주도)",
+      "date": "1921 / 1923",
+      "url_or_id": "BA-MA RHD 4/487",
+      "locator": "원문 세부 조항·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Heeresdienstvorschrift (H.Dv.) 487: Führung und Gefecht der verbundenen Waffen (F.u.G.)",
+        "작성 주체": "바이마르 공화국 국방부 육군국 (Hans von Seeckt 주도)",
+        "작성일": "1921 / 1923",
+        "URL 또는 식별자": "BA-MA RHD 4/487",
+        "페이지·표·문서번호": "원문 세부 조항·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 4, 6, 8 (독일 육군 작전·바르바로사·스탈린그라드·동부전선 붕괴)",
+      "author": "Militärgeschichtliches Forschungsamt (MGFA — Horst Boog, Jürgen Förster, Karl-Heinz Frieser 등)",
+      "date": "1979 ~ 2007",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-01935-5 / 3-421-06098-3 / 3-421-06235-8",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 4, 6, 8 (독일 육군 작전·바르바로사·스탈린그라드·동부전선 붕괴)",
+        "작성 주체": "Militärgeschichtliches Forschungsamt (MGFA — Horst Boog, Jürgen Förster, Karl-Heinz Frieser 등)",
+        "작성일": "1979 ~ 2007",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-01935-5 / 3-421-06098-3 / 3-421-06235-8",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+      "author": "Karl-Heinz Frieser (MGFA)",
+      "date": "1995 (영역 2005)",
+      "url_or_id": "Oldenbourg Verlag / Naval Institute Press, ISBN 978-1-59114-294-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+        "작성 주체": "Karl-Heinz Frieser (MGFA)",
+        "작성일": "1995 (영역 2005)",
+        "URL 또는 식별자": "Oldenbourg Verlag / Naval Institute Press, ISBN 978-1-59114-294-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The German Way of War: From the Thirty Years' War to the Third Reich (및 Death of the Wehrmacht, 2007; The Wehrmacht Retreats, 2012)",
+      "author": "Robert M. Citino",
+      "date": "2005 / 2007 / 2012",
+      "url_or_id": "University Press of Kansas, ISBN 978-0-7006-1410-3",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The German Way of War: From the Thirty Years' War to the Third Reich (및 Death of the Wehrmacht, 2007; The Wehrmacht Retreats, 2012)",
+        "작성 주체": "Robert M. Citino",
+        "작성일": "2005 / 2007 / 2012",
+        "URL 또는 식별자": "University Press of Kansas, ISBN 978-0-7006-1410-3",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The Roots of Blitzkrieg: Hans von Seeckt and German Military Reform (및 Williamson Murray & Allan R. Millett, Military Innovation in the Interwar Period, 1996)",
+      "author": "James S. Corum / Williamson Murray",
+      "date": "1992 / 1996",
+      "url_or_id": "University Press of Kansas / Cambridge University Press, ISBN 978-0-7006-0541-5",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The Roots of Blitzkrieg: Hans von Seeckt and German Military Reform (및 Williamson Murray & Allan R. Millett, Military Innovation in the Interwar Period, 1996)",
+        "작성 주체": "James S. Corum / Williamson Murray",
+        "작성일": "1992 / 1996",
+        "URL 또는 식별자": "University Press of Kansas / Cambridge University Press, ISBN 978-0-7006-0541-5",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Fighting Power: German and U.S. Army Performance, 1939–1945",
+      "author": "Martin van Creveld",
+      "date": "1982",
+      "url_or_id": "Greenwood Press, ISBN 978-0-313-23333-3",
+      "locator": "원문 세부 페이지·통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Fighting Power: German and U.S. Army Performance, 1939–1945",
+        "작성 주체": "Martin van Creveld",
+        "작성일": "1982",
+        "URL 또는 식별자": "Greenwood Press, ISBN 978-0-313-23333-3",
+        "페이지·표·문서번호": "원문 세부 페이지·통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Inside Hitler's High Command",
+      "author": "Geoffrey P. Megargee",
+      "date": "2000",
+      "url_or_id": "University Press of Kansas, ISBN 978-0-7006-1015-0",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Inside Hitler's High Command",
+        "작성 주체": "Geoffrey P. Megargee",
+        "작성일": "2000",
+        "URL 또는 식별자": "University Press of Kansas, ISBN 978-0-7006-1015-0",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Hitler's Army: Soldiers, Nazis, and War in the Third Reich (및 Christian Hartmann, Wehrmacht im Ostkrieg, 2009)",
+      "author": "Omer Bartov / Christian Hartmann",
+      "date": "1991 / 2009",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-507903-6",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1q_fzBqMtNrnSH1FXNoVQbnJF7lrw77ef02JTD6UUwV8/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Hitler's Army: Soldiers, Nazis, and War in the Third Reich (및 Christian Hartmann, Wehrmacht im Ostkrieg, 2009)",
+        "작성 주체": "Omer Bartov / Christian Hartmann",
+        "작성일": "1991 / 2009",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-507903-6",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

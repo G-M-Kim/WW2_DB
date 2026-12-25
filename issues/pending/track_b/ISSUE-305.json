@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-305",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_03-naval-vessels_part2",
+  "topic": "V/W급 구축함 WAIR/LRE 개조 척수 분포 및 미국 공여 Town급 50척 국별 최종 배정·손실 명세 1차 대조",
+  "detail": "구형 V/W급의 WAIR(방공개조) 대 LRE(장거리 대잠호위 개조) 세부 개조 척수 및 1940-09 구축함-기지 협정 Town급 50척(영국 43·캐나다 7, 후일 소련 9·노르웨이·폴란드 재대여) 최종 운용·손실 통계를 2차 문헌(P2-S5·P2-S7) 기준으로 수록",
+  "method": "TNA Kew ADM 186/234 및 Friedman/Lenton(P2-S5)·Macpherson(P2-S7) 원문 개조·배정표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-305_verified.md"
+}

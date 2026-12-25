@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-927",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part3",
+  "topic": "빌헬름 구스틀로프 희생자·K-21 대 티르피츠·콜로바노프 KV-1·레치칼로프/리트뱌크 격추 수·탈린 철수 손실 사료 불일치",
+  "detail": "빌헬름 구스틀로프 희생자(초기 명부 기준 ~5,348명 vs 하인츠 쇤 추정 ~9,343명); 1942-07-05 K-21(루닌) 대 티르피츠(소련 보고 어뢰 2발 명중 vs 독일 티르피츠 KTB 미명중·손상 0); 1941-08-20 보이스코비치 콜로바노프 KV-1(소련 보고 단일 22대/중대 43대 vs 독일 제8기갑사단 1차 영구 완파 소수·경전차/장갑차 혼재); 레치칼로프(56+5 vs 61+4)·리트뱌크(12+4 vs 아카이브 확인 5~11+3~4); 1941-08 탈린 철수 인명 손실(10,000~11,000명 vs 12,000~15,000명+)",
+  "method": "TsVMA(발트·북방함대 작전일지)·TsAMO RF(제16근위/제73근위연대 비행일지·제1전차사단 보고서) 및 BA-MA(티르피츠 KTB·제8기갑사단 손실 일보) 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-927_verified.md"
+}

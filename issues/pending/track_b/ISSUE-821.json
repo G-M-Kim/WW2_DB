@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-821",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_14-territory",
+  "topic": "1947 파리 평화조약·1954 런던 양해각서 원문 및 부속 지도 할양 면적 대조",
+  "detail": "1947-02-10 파리 대이탈리아 평화조약(UNTS Vol. 49, S2) 제2·3·11·14·21·23·24·27조 및 1954-10-05 런던 양해각서(UNTS Vol. 235) 원문과 부속 지도의 유고 할양(7,740 + TLT B지구 516 = 8,256 km²)·프랑스 할양(708 km²)·TLT A지구 반환(222 km²) 공식 측량 면적 대조",
+  "method": "UNTS Vol. 49·235 조약 원문 및 부속 지도(S2·S4) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/italy/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-821_verified.md"
+}

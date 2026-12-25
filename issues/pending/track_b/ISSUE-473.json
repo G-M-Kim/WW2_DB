@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-473",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part3",
+  "topic": "CMH 병참·병기·통신·화학전부대 공식전사(P3-S2/S3/S6/S7) 및 NARA RG 156/92/175 보병 폭발물·장구·무전기 생산량 원문 대조",
+  "detail": "Mk 2 수류탄(5,000만~5,500만 vs 전체 8,700만)·M1/M6 지뢰(1,600만+)·화염방사기(M1/M1A1 14,000 + M2-2 24,500)·M1 철모(2,236만 3,015개)·SCR-300(5만)/SCR-536(13만)·소화기 탄약 415억 발 조달 수치를 2차 인용·메타데이터 상태로 수록",
+  "method": "CMH 공식전사 및 NARA RG 156/92/175 최종 조달표 직접 열람으로 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-473_verified.md"
+}

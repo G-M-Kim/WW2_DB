@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-658",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_09-scientific-personnel_part2",
+  "topic": "Part 2 주요 수치·사료 논쟁(731부대 희생 규모·규슈제대 생체해부 요코하마 재판 감형/석방·헤키소 페니실린 생산량·네-20 가동시간) 교차검증",
+  "detail": "731부대 생체실험 3,000~10,000명+ 대 야전 세균전 수만~20만~40만+명, 규슈제대 유죄 23명(사형 5명 → 전원 감형·1958 석방) 원표, 헤키소 페니실린 1944~45 월별 생산 단위(미국의 1/10,000 미만), 네-20 시험 가동시간 원문 대조 필요",
+  "method": "시설 폭파·문서 소각에 따른 추산 편차 및 냉전 감형·전시 파일럿 생산 1차 기록(NARA RG 38/331·군의학교 사료) 직접 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-658_verified.md"
+}

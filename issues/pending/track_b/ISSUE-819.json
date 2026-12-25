@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-819",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_13-historical-place-names",
+  "topic": "1943~45 독일군 방어선 공식 개칭 일자·좌표, 1944 파르티잔 해방공화국 확정 목록 및 참고 문헌 ISBN 대조",
+  "detail": "1943~1945년 이탈리아 전구 독일군 방어선(볼투르노·바르바라·베른하르트·구스타프·히틀러/젱거·카이사르·트라시메노·아르노·고딕/그린 선)의 독일군 공식 개칭 일자 및 좌표(S9), 1944년 북부 파르티잔 해방공화국 전체 확정 목록(15~20개소 vs 20+개소, INSMLI 원표 S8) 및 S1~S10 참고 문헌 미확인 ISBN 확인",
+  "method": "US CMH·HMSO 공식전사·INSMLI 원표 및 출판 카탈로그 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/italy/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-819_verified.md"
+}

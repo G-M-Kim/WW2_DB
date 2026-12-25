@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-803",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_10-speech-videos",
+  "topic": "7·25 아리스타 성명·4·25 페르티니 방송 원반 진위 및 Giornale Luce 시리즈별 제작 편수 대조",
+  "detail": "1943-07-25(22:45) EIAR 조반니 바티스타 아리스타 해임 성명의 당일 실시간 원반 존부 대 전후 재녹음 여부, 1945-04-25 산드로 페르티니 '항복 아니면 죽음' 전후 재낭독 정확 녹음 연도(RAI Teche 원장), 그리고 Giornale Luce 시리즈별(A·B·C·RSI) 정확 제작 편수(3,000~3,500여 편 편차) 대조",
+  "method": "RAI Teche·Archivio Storico Istituto Luce 공식 목록 및 Monteleone·Laura 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/italy/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-803_verified.md"
+}

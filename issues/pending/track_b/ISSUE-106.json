@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-106",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_11-military-industry_part2",
+  "topic": "대형 조선소별 U-Boot 함형별 취역 대 진수 미취역 척수 정밀 교차 검증",
+  "detail": "블롬 운트 포스 약 224척(취역) vs 약 238척(진수·미취역 Type XXI 포함); Deschimag·게르마니아·DWK·호발츠베르케·브레머 불칸 함형별(Type II/VII/IX/XXI/XXIII) 정확한 취역·미취역 경계 대조 대기",
+  "method": "Rössler 및 BA-MA 해군 건조대장(Kriegsmarine Werftlisten) 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/germany/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-106_verified.md"
+}

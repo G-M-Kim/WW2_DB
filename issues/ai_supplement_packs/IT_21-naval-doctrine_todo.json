@@ -1,0 +1,328 @@
+{
+  "doc_id": "IT_21-naval-doctrine",
+  "seq": 131,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "71c90b881be52665"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-848",
+      "doc_id": "IT_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-848:** 이탈리아 해군 전사편찬국(USMM, S1) 원문에서 1940년 6월 6일 하달된 《작전 일반지령 제10호(Di.G.10)》 및 1936~1939년 대영·대불 전략 계획(P.R. 12)의 정확한 전문 조항, 그리고 로메오 베르노티 제독의 전간기 해군항공·항모 건의 문건(S3) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-849",
+      "doc_id": "IT_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S5",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-849:** 1940-06~1943-05 북아프리카(리비아 및 튀니지 분리 집계) 추축군 호송선단 총 발송/양륙 톤수·병력 및 상선/호위함 손실 원표(USMM Vol. I·S1·S5)와, 대서양 보르도 BETASOM 잠수함 32척의 확정 단독/합동 격침 톤수(109척 59.4만 GRT vs 96~101척 55~57만 GRT, S7) 정밀 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-850",
+      "doc_id": "IT_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "linked_sources": [
+        "S8",
+        "S5",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-850:** 영국 블레츨리 파크의 이탈리아 해군 하겔린 C-38m 암호 해독 최초 시점(1941년 3월 vs 6월, Hinsley S8·Santoni S5)과 마타판 곶·두이스부르크 선단 참사에서의 직접 기여도, 그리고 이탈리아 국산 EC-3 ter Gufo 레이더의 1942~1943년 실전 탑재 함정 정확 목록(S4) 원사료 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-851",
+      "doc_id": "IT_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-851:** Xª MAS의 1940~1943년 전 작전(수다 만·알렉산드리아·지브롤터·알제·몰타)별 공식 침몰·대파 연합군 군함·상선 톤수 합계 원표(S1·S6), 1943-09-09 전함 Roma 피격 전사자 정확 수치(1,393명 등), 그리고 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I–XXI: Dati statistici · La guerra nel Mediterraneo · I mezzi d'assalto · I sommergibili)",
+      "author": "Ufficio Storico della Marina Militare (USMM)",
+      "date": "1950~1978",
+      "url_or_id": "USMM (Roma) 공식 전사",
+      "locator": "1940-06-06 Di.G.10 원문, 리비아 호송 수송량(224만 MT·86% 양륙), BETASOM 전과·지중해 잠수함 손실·주요 해전 공식 기록 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I–XXI: Dati statistici · La guerra nel Mediterraneo · I mezzi d'assalto · I sommergibili)",
+        "작성 주체": "Ufficio Storico della Marina Militare (USMM)",
+        "작성일": "1950~1978",
+        "URL 또는 식별자": "USMM (Roma) 공식 전사",
+        "페이지·표·문서번호": "1940-06-06 Di.G.10 원문, 리비아 호송 수송량(224만 MT·86% 양륙), BETASOM 전과·지중해 잠수함 손실·주요 해전 공식 기록 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+      "author": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+      "date": "1957 / 1998 / 2009",
+      "url_or_id": "Naval Institute Press / Chatham",
+      "locator": "카바냐리 '현존함대' 교리, Supermarina 중앙통제, 해·공 단절(칼라브리아·마타판), 알렉산드리아 기습 및 1942 중유 고갈 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+        "작성 주체": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+        "작성일": "1957 / 1998 / 2009",
+        "URL 또는 식별자": "Naval Institute Press / Chatham",
+        "페이지·표·문서번호": "카바냐리 '현존함대' 교리, Supermarina 중앙통제, 해·공 단절(칼라브리아·마타판), 알렉산드리아 기습 및 1942 중유 고갈 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Italian Navy and Fascist Expansionism, 1935–1940 & Mussolini Unleashed / Hitler's Italian Allies",
+      "author": "Robert Mallett / MacGregor Knox",
+      "date": "1998 / 1982 / 2000",
+      "url_or_id": "Frank Cass / Cambridge Univ. Press",
+      "locator": "베르노티 해군항공론 좌절, 카바냐리 건함 노선, 1936~40 대영·대불 전략 계획(P.R. 12) 및 함대 교리·자원 한계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Italian Navy and Fascist Expansionism, 1935–1940 & Mussolini Unleashed / Hitler's Italian Allies",
+        "작성 주체": "Robert Mallett / MacGregor Knox",
+        "작성일": "1998 / 1982 / 2000",
+        "URL 또는 식별자": "Frank Cass / Cambridge Univ. Press",
+        "페이지·표·문서번호": "베르노티 해군항공론 좌절, 카바냐리 건함 노선, 1936~40 대영·대불 전략 계획(P.R. 12) 및 함대 교리·자원 한계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Littorio Class (1937–1948) & Italian Cruisers / Destroyers of World War II",
+      "author": "Erminio Bagnasco & Augusto de Toro / Maurizio Brescia / John Campbell",
+      "date": "1985~2012",
+      "url_or_id": "Seaforth / Naval Institute Press / Conway",
+      "locator": "고속·장거리 주간 포격 설계 철학, 이탈리아 함포 일제사격 산포도(Dispersion) 원인(포탄 공차·포신 간격), 푸글리에세 수중방어·Gufo 레이더 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Littorio Class (1937–1948) & Italian Cruisers / Destroyers of World War II",
+        "작성 주체": "Erminio Bagnasco & Augusto de Toro / Maurizio Brescia / John Campbell",
+        "작성일": "1985~2012",
+        "URL 또는 식별자": "Seaforth / Naval Institute Press / Conway",
+        "페이지·표·문서번호": "고속·장거리 주간 포격 설계 철학, 이탈리아 함포 일제사격 산포도(Dispersion) 원인(포탄 공차·포신 간격), 푸글리에세 수중방어·Gufo 레이더 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Naval War in the Mediterranean 1940–1943 & Beyond Ultra / Ultra in the Mediterranean (C-38m)",
+      "author": "Jack Greene & Alessandro Massignani / Alberto Santoni / Francesco Mattesini",
+      "date": "1981~2005",
+      "url_or_id": "Chatham / Mursia / USMM",
+      "locator": "타란토·마타판 곶·두이스부르크 선단·제2차 시르테·하푼/비거러스 해전 및 영국 블레츨리 파크 C-38m 암호 해독의 호송전 영향 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Naval War in the Mediterranean 1940–1943 & Beyond Ultra / Ultra in the Mediterranean (C-38m)",
+        "작성 주체": "Jack Greene & Alessandro Massignani / Alberto Santoni / Francesco Mattesini",
+        "작성일": "1981~2005",
+        "URL 또는 식별자": "Chatham / Mursia / USMM",
+        "페이지·표·문서번호": "타란토·마타판 곶·두이스부르크 선단·제2차 시르테·하푼/비거러스 해전 및 영국 블레츨리 파크 C-38m 암호 해독의 호송전 영향 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Sea Devils: Italian Navy Commandos in World War II & La Decima MAS (1940–1945)",
+      "author": "Junio Valerio Borghese / Erminio Bagnasco & Marco Spertini / Jack Greene & Alessandro Massignani",
+      "date": "1952 / 1991 / 2004",
+      "url_or_id": "Melrose / Albertelli / Da Capo",
+      "locator": "Xª MAS 창설·훈련(테세이·토스키·보르게세), 수다 만(York)·알렉산드리아(Queen Elizabeth/Valiant)·지브롤터(Olterra) 작전 및 1943-09 RSI 육상화 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Sea Devils: Italian Navy Commandos in World War II & La Decima MAS (1940–1945)",
+        "작성 주체": "Junio Valerio Borghese / Erminio Bagnasco & Marco Spertini / Jack Greene & Alessandro Massignani",
+        "작성일": "1952 / 1991 / 2004",
+        "URL 또는 식별자": "Melrose / Albertelli / Da Capo",
+        "페이지·표·문서번호": "Xª MAS 창설·훈련(테세이·토스키·보르게세), 수다 만(York)·알렉산드리아(Queen Elizabeth/Valiant)·지브롤터(Olterra) 작전 및 1943-09 RSI 육상화 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Uomini sul fondo: Storia del sommergibilismo italiano & I sommergibili italiani in Atlantico (BETASOM)",
+      "author": "Giorgio Giorgerini / Erminio Bagnasco",
+      "date": "1994~2005",
+      "url_or_id": "Mondadori / Mursia",
+      "locator": "1940-06 고정 매복 구역(Zone fisse) 교리 실패(20일간 10척 손실), 염화메틸 냉매 사고, BETASOM 32척 파견·100~109척(59만 GRT) 격침 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Uomini sul fondo: Storia del sommergibilismo italiano & I sommergibili italiani in Atlantico (BETASOM)",
+        "작성 주체": "Giorgio Giorgerini / Erminio Bagnasco",
+        "작성일": "1994~2005",
+        "URL 또는 식별자": "Mondadori / Mursia",
+        "페이지·표·문서번호": "1940-06 고정 매복 구역(Zone fisse) 교리 실패(20일간 10척 손실), 염화메틸 냉매 사고, BETASOM 32척 파견·100~109척(59만 GRT) 격침 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "British Intelligence in the Second World War (Vol. 1–2: Mediterranean & Italian C-38m)",
+      "author": "F. H. Hinsley 외",
+      "date": "1979~1981",
+      "url_or_id": "HMSO (London)",
+      "locator": "영국 해군 정보부(OIC) 및 블레츨리 파크의 이탈리아 해군 C-38m 암호 해독 개시 시점(1941 봄) 및 마타판·리비아 호송선단 타격 연계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "British Intelligence in the Second World War (Vol. 1–2: Mediterranean & Italian C-38m)",
+        "작성 주체": "F. H. Hinsley 외",
+        "작성일": "1979~1981",
+        "URL 또는 식별자": "HMSO (London)",
+        "페이지·표·문서번호": "영국 해군 정보부(OIC) 및 블레츨리 파크의 이탈리아 해군 C-38m 암호 해독 개시 시점(1941 봄) 및 마타판·리비아 호송선단 타격 연계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Navies in World War II & Comparative Naval Doctrine (1939–1945)",
+      "author": "Vincent P. O'Hara / Paul Kennedy / Geoffrey Till",
+      "date": "1976~2013",
+      "url_or_id": "Naval Institute Press / Routledge",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 해군 교리·항공모함·야간전·레이더·잠수함전·호송전 비교 기준 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Navies in World War II & Comparative Naval Doctrine (1939–1945)",
+        "작성 주체": "Vincent P. O'Hara / Paul Kennedy / Geoffrey Till",
+        "작성일": "1976~2013",
+        "URL 또는 식별자": "Naval Institute Press / Routledge",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 해군 교리·항공모함·야간전·레이더·잠수함전·호송전 비교 기준 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

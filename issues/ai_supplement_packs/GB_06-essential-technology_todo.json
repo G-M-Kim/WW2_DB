@@ -1,0 +1,817 @@
+{
+  "doc_id": "GB_06-essential-technology",
+  "seq": 50,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "4924ba7b358e57a7"
+    },
+    {
+      "title": "GB_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "e6a37132e023c6d0"
+    },
+    {
+      "title": "GB_06-essential-technology_part3",
+      "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "7e3bc11068de7f00"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-330",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "linked_sources": [
+        "P1-S8",
+        "P1-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-330] 영국 TNA Kew(HW 1~25 / AIR 20 / ADM 220, P1-S8)·Hinsley(P1-S6)·Copeland(P1-S8) 원문 대조를 통한 블레츨리 파크 1945-01 정확 근무 인원(본부 대 Y-스테이션 구분), 봄브 211대·콜로서스 10대 월별 가동 시점 및 로렌츠 해독 전문 정확 수량 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-331",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-331] Part 1 수록 13개 레이더·전자전·암호해독·컴퓨터 기술 체계의 Imperial War Museums(IWM)·Science Museum London·Bletchley Park Trust·TNMOC·RAF Museum 공식 사진·유물 카탈로그 ID 원문 조회 후 아카이브 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-332",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "linked_sources": [
+        "P1-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-332] 1940-05 프랑스 CSF M16 마그네트론 산화음극 기술의 영국 버밍엄대/GEC 캐비티 마그네트론 실용화 기여도(FR_06 Part 1 교차검증) 및 1944-07~08 영국 남부 V-1 방어선 VT 근접신관 도입 전후 격추율 변화(24% → 79%, P1-S3) 원문 포병 보고서 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-333",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "linked_sources": [
+        "P2-S8",
+        "P2-S3",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-333] 영국 TNA Kew(AVIA 15 / ADM 259 / WO 291, P2-S8)·Hooker(P2-S3)·Hackmann(P2-S5) 원문 대조를 통한 롤스로이스 멀린 순수 전시 생산량(149,000 vs 168,040대), 헤지호그(대서양 47척 vs 태평양 미 해군 합산)·스퀴드(17척/34%) 격침 판정 및 Grand Slam 정확 투하 발수(41 vs 42발) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-334",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-334] Part 2 수록 14개 항공추진·대잠전·특수탄약 기술 체계의 Imperial War Museums(IWM)·Science Museum London·RAF Museum·Rolls-Royce Heritage Trust·Royal Navy Museum 공식 사진·유물 카탈로그 ID 원문 조회 후 아카이브 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-335",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "linked_sources": [
+        "P2-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-335] 1941-10 휘틀 Power Jets W.2B 터보제트 엔진 미국 GE 전달 협정 원문(P2-S4), 1939-11-23 슈베리네스 독일 자기기뢰 해체 보고서(TNA Kew ADM 199), 및 1944년 영국 AORG(WO 291) 17파운더 APDS 장거리 분산 시험 보고서 원문 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-336",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "linked_sources": [
+        "P3-S8",
+        "P3-S4",
+        "P3-S2",
+        "P3-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-336] 영국 TNA Kew(CAB 126 Tube Alloys / WO 219 Mulberry / POWE 33 PLUTO·FIDO / WO 291 AORG, P3-S8)·Gowing(P3-S4)·Hartcup(P3-S2)·Searle(P3-S3) 원문 대조를 통한 Mulberry B 월별 양륙 톤수 대 오마하 해변 직접 양륙 실적, PLUTO Bambi/Dumbo 누적 갤런수(1억 7,200만 vs 1억 8,000만), FIDO 정확 착륙 기수(2,486 vs 2,500+) 및 영국 ABTS 민간 헌혈 정확 파인트수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-337",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-337] Part 3 수록 10개 실전·동맹 기술 체계 및 7개 시제품·중단 프로젝트(총 17개 항목)의 Imperial War Museums(IWM)·Science Museum London·RAF Museum·RE Museum·Wellcome Collection 공식 사진·설계도면 카탈로그 ID 원문 조회 후 아카이브 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-338",
+      "doc_id": "GB_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "linked_sources": [
+        "P3-S4",
+        "P3-S5",
+        "P3-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-338] 1943-08 퀘벡 협정(Quebec Agreement) 영국 로스앨러모스·오크리지 파견 과학자단 정확 명단·임무(P3-S4), 1941-06 플로리·히틀리 미국 피오리아 NRRL 기술 이전 협약(P3-S5), 및 1944-01 데번 웨스트워드 호 판잔드럼 시험·1945-02~04 디즈니 폭탄 158발 미 제8공군 실전 보고서(P3-S7) 원문 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Most Secret War: British Scientific Intelligence 1939–1945 (영국 과학정보·빔 전쟁·레이더·Window·V-1/V-2 1차 증언)",
+      "author": "R. V. Jones (공군성 과학정보국장)",
+      "date": "1978",
+      "url_or_id": "Hamish Hamilton / Penguin, ISBN 978-0-14-104282-4",
+      "locator": "원문 빔 전쟁·Window·오슬로 보고서·페네뮌데 판독 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Most Secret War: British Scientific Intelligence 1939–1945 (영국 과학정보·빔 전쟁·레이더·Window·V-1/V-2 1차 증언)",
+        "작성 주체": "R. V. Jones (공군성 과학정보국장)",
+        "작성일": "1978",
+        "URL 또는 식별자": "Hamish Hamilton / Penguin, ISBN 978-0-14-104282-4",
+        "페이지·표·문서번호": "원문 빔 전쟁·Window·오슬로 보고서·페네뮌데 판독 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Design and Development of Weapons & British War Production (영국 공식 전시 과학기술·티저드 사절단 정사)",
+      "author": "M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (History of the Second World War, UK Civil Series)",
+      "locator": "원문 레이더·마그네트론·VT 근접신관·티저드 사절단 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Design and Development of Weapons & British War Production (영국 공식 전시 과학기술·티저드 사절단 정사)",
+        "작성 주체": "M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (History of the Second World War, UK Civil Series)",
+        "페이지·표·문서번호": "원문 레이더·마그네트론·VT 근접신관·티저드 사절단 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Technical and Military Imperatives: A Radar History of World War II / The Invention That Changed the World (Chain Home · Cavity Magnetron · AI · ASV · H2S · VT Fuze)",
+      "author": "Louis Brown / Robert Buderi / David Zimmerman",
+      "date": "1996 ~ 2001",
+      "url_or_id": "Institute of Physics Publishing / Simon & Schuster",
+      "locator": "원문 1940-02 마그네트론·티저드 사절단·V-1 VT 근접신관 격추율 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Technical and Military Imperatives: A Radar History of World War II / The Invention That Changed the World (Chain Home · Cavity Magnetron · AI · ASV · H2S · VT Fuze)",
+        "작성 주체": "Louis Brown / Robert Buderi / David Zimmerman",
+        "작성일": "1996 ~ 2001",
+        "URL 또는 식별자": "Institute of Physics Publishing / Simon & Schuster",
+        "페이지·표·문서번호": "원문 1940-02 마그네트론·티저드 사절단·V-1 VT 근접신관 격추율 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Radar at Sea: The Royal Navy in World War 2 & HF/DF in the Battle of the Atlantic (Type 271/284 · ASV Mk III · Huff-Duff)",
+      "author": "Derek Howse / Kathleen Broome Williams / Alfred Price",
+      "date": "1993 ~ 2004",
+      "url_or_id": "Naval Institute Press / Macmillan",
+      "locator": "원문 Type 271 HMS Orchis·노스케이프 Type 284·HF/DF U-Boot 격침률 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Radar at Sea: The Royal Navy in World War 2 & HF/DF in the Battle of the Atlantic (Type 271/284 · ASV Mk III · Huff-Duff)",
+        "작성 주체": "Derek Howse / Kathleen Broome Williams / Alfred Price",
+        "작성일": "1993 ~ 2004",
+        "URL 또는 식별자": "Naval Institute Press / Macmillan",
+        "페이지·표·문서번호": "원문 Type 271 HMS Orchis·노스케이프 Type 284·HF/DF U-Boot 격침률 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Instruments of Darkness: The History of Electronic Warfare 1939–1945 / The Bomber War (Gee · Oboe · H2S · Window · No. 100 Group)",
+      "author": "Alfred Price / Martin Streetly",
+      "date": "1977 ~ 2005",
+      "url_or_id": "Greenhill Books / Macdonald & Jane's",
+      "locator": "원문 Oboe 오차·H2S 1943-01-30·Window 함부르크·제100군 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Instruments of Darkness: The History of Electronic Warfare 1939–1945 / The Bomber War (Gee · Oboe · H2S · Window · No. 100 Group)",
+        "작성 주체": "Alfred Price / Martin Streetly",
+        "작성일": "1977 ~ 2005",
+        "URL 또는 식별자": "Greenhill Books / Macdonald & Jane's",
+        "페이지·표·문서번호": "원문 Oboe 오차·H2S 1943-01-30·Window 함부르크·제100군 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "British Intelligence in the Second World War (Vols. I–V, 영국 공식 정보정사 — ULTRA · Bletchley Park · Double Cross · CIU)",
+      "author": "F. H. Hinsley et al.",
+      "date": "1979 ~ 1990",
+      "url_or_id": "HMSO (영국 공식 전시 정보 정사)",
+      "locator": "원문 ULTRA 해독량·1942 샤크 암흑기·D-Day 포티튜드 검증 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "British Intelligence in the Second World War (Vols. I–V, 영국 공식 정보정사 — ULTRA · Bletchley Park · Double Cross · CIU)",
+        "작성 주체": "F. H. Hinsley et al.",
+        "작성일": "1979 ~ 1990",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 정보 정사)",
+        "페이지·표·문서번호": "원문 ULTRA 해독량·1942 샤크 암흑기·D-Day 포티튜드 검증 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Codebreakers: The Inside Story of Bletchley Park / The Hut Six Story / Action This Day (튜링·웰치먼·봄브·Typex·SIGSALY)",
+      "author": "F. H. Hinsley & Alan Stripp (Eds.) / Gordon Welchman / Ralph Erskine & Michael Smith",
+      "date": "1982 ~ 2001",
+      "url_or_id": "Oxford University Press / Bantam",
+      "locator": "원문 블레츨리 인원(9,000~10,000명)·봄브 211대·Typex 12,000대 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Codebreakers: The Inside Story of Bletchley Park / The Hut Six Story / Action This Day (튜링·웰치먼·봄브·Typex·SIGSALY)",
+        "작성 주체": "F. H. Hinsley & Alan Stripp (Eds.) / Gordon Welchman / Ralph Erskine & Michael Smith",
+        "작성일": "1982 ~ 2001",
+        "URL 또는 식별자": "Oxford University Press / Bantam",
+        "페이지·표·문서번호": "원문 블레츨리 인원(9,000~10,000명)·봄브 211대·Typex 12,000대 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Colossus: The Secrets of Bletchley Park's Codebreaking Computers & The National Archives (TNA Kew HW 1~25 / AIR 20 / ADM 220)",
+      "author": "B. Jack Copeland (Ed.) / Tony Sale / TNA Kew",
+      "date": "2006 / 1939~1945",
+      "url_or_id": "Oxford University Press (ISBN 978-0-19-284055-4) · TNA Kew HW 시리즈",
+      "locator": "원문 Colossus Mk 1/2 진공관 수·10대 제작·1944-06-01 가동 기록 대조 필요",
+      "read_status": "2차 인용 / 메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Colossus: The Secrets of Bletchley Park's Codebreaking Computers & The National Archives (TNA Kew HW 1~25 / AIR 20 / ADM 220)",
+        "작성 주체": "B. Jack Copeland (Ed.) / Tony Sale / TNA Kew",
+        "작성일": "2006 / 1939~1945",
+        "URL 또는 식별자": "Oxford University Press (ISBN 978-0-19-284055-4) · TNA Kew HW 시리즈",
+        "페이지·표·문서번호": "원문 Colossus Mk 1/2 진공관 수·10대 제작·1944-06-01 가동 기록 대조 필요",
+        "열람 상태": "2차 인용 / 메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+      "author": "M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1964",
+      "url_or_id": "HMSO (History of the Second World War, UK Civil Series)",
+      "locator": "원문 항공엔진·제트·대잠무기·탄약·사격통제 개발사 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+        "작성 주체": "M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1964",
+        "URL 또는 식별자": "HMSO (History of the Second World War, UK Civil Series)",
+        "페이지·표·문서번호": "원문 항공엔진·제트·대잠무기·탄약·사격통제 개발사 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "British War Production (UK Civil Series) & Ministry of Aircraft Production / Admiralty Technical Reports",
+      "author": "M. M. Postan / MAP / Admiralty",
+      "date": "1952",
+      "url_or_id": "HMSO / TNA Kew AVIA · ADM",
+      "locator": "원문 멀린 16만 대·헤라클레스 5.7만 대·소자 4,000척 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & Ministry of Aircraft Production / Admiralty Technical Reports",
+        "작성 주체": "M. M. Postan / MAP / Admiralty",
+        "작성일": "1952",
+        "URL 또는 식별자": "HMSO / TNA Kew AVIA · ADM",
+        "페이지·표·문서번호": "원문 멀린 16만 대·헤라클레스 5.7만 대·소자 4,000척 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Not Much of an Engineer (스탠리 후커 자서전 — 멀린 2단 과급기·휘틀 제트) & The Merlin in Perspective / Allied Aircraft Piston Engines of WWII",
+      "author": "Stanley Hooker / Alec Harvey-Bailey / Graham White",
+      "date": "1984 ~ 1995",
+      "url_or_id": "Airlife / Rolls-Royce Heritage Trust / SAE",
+      "locator": "원문 멀린 160~168,000대(패커드 55,523대)·Hercules·Sabre·모스키토 복합재 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Not Much of an Engineer (스탠리 후커 자서전 — 멀린 2단 과급기·휘틀 제트) & The Merlin in Perspective / Allied Aircraft Piston Engines of WWII",
+        "작성 주체": "Stanley Hooker / Alec Harvey-Bailey / Graham White",
+        "작성일": "1984 ~ 1995",
+        "URL 또는 식별자": "Airlife / Rolls-Royce Heritage Trust / SAE",
+        "페이지·표·문서번호": "원문 멀린 160~168,000대(패커드 55,523대)·Hercules·Sabre·모스키토 복합재 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Jet: The Story of a Pioneer (프랭크 휘틀 자서전) / The Development of Jet and Turbine Aero Engines / Franks Flying Suit & GGS Mk II",
+      "author": "Frank Whittle / Bill Gunston / Edward Constant",
+      "date": "1953 ~ 2006",
+      "url_or_id": "Frederick Muller / Patrick Stephens / Johns Hopkins Univ. Press",
+      "locator": "원문 1937-04 시운전·1941-10 대미 전달·Welland/Derwent/Nene 추력·GGS Mk II 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Jet: The Story of a Pioneer (프랭크 휘틀 자서전) / The Development of Jet and Turbine Aero Engines / Franks Flying Suit & GGS Mk II",
+        "작성 주체": "Frank Whittle / Bill Gunston / Edward Constant",
+        "작성일": "1953 ~ 2006",
+        "URL 또는 식별자": "Frederick Muller / Patrick Stephens / Johns Hopkins Univ. Press",
+        "페이지·표·문서번호": "원문 1937-04 시운전·1941-10 대미 전달·Welland/Derwent/Nene 추력·GGS Mk II 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Seek and Strike: Sonar, Anti-Submarine Warfare and the Royal Navy 1914–54 / Naval Weapons of World War Two (ASDIC · Hedgehog · Squid · Leigh Light · Degaussing · AFCT)",
+      "author": "Willem Hackmann / John Campbell / John Brooks",
+      "date": "1984 ~ 2005",
+      "url_or_id": "HMSO / Naval Institute Press / Cambridge Univ. Press",
+      "locator": "원문 헤지호그 47척·스퀴드 17척(34%)·리 라이트·슈베리네스 1939-11-23 해체 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Seek and Strike: Sonar, Anti-Submarine Warfare and the Royal Navy 1914–54 / Naval Weapons of World War Two (ASDIC · Hedgehog · Squid · Leigh Light · Degaussing · AFCT)",
+        "작성 주체": "Willem Hackmann / John Campbell / John Brooks",
+        "작성일": "1984 ~ 2005",
+        "URL 또는 식별자": "HMSO / Naval Institute Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "원문 헤지호그 47척·스퀴드 17척(34%)·리 라이트·슈베리네스 1939-11-23 해체 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Barnes Wallis: A Biography / The Dam Busters / Tallboy & Grand Slam Earthquake Bombs",
+      "author": "J. E. Morpurgo / Paul Brickhill / Jonathan Falconer",
+      "date": "1951 ~ 2013",
+      "url_or_id": "Longman / Pan Books / Haynes / Osprey",
+      "locator": "원문 Upkeep 500rpm·18m 투하·Tallboy 854발·Grand Slam 41~42발·Tirpitz 격침 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Barnes Wallis: A Biography / The Dam Busters / Tallboy & Grand Slam Earthquake Bombs",
+        "작성 주체": "J. E. Morpurgo / Paul Brickhill / Jonathan Falconer",
+        "작성일": "1951 ~ 2013",
+        "URL 또는 식별자": "Longman / Pan Books / Haynes / Osprey",
+        "페이지·표·문서번호": "원문 Upkeep 500rpm·18m 투하·Tallboy 854발·Grand Slam 41~42발·Tirpitz 격침 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "British and American Artillery of World War Two / Secret Weapons of World War II / Explosives (APDS · Littlejohn · HEAT · HESH · Torpex · PE2)",
+      "author": "Ian V. Hogg / John Weeks / Robert Forczyk",
+      "date": "1978 ~ 2012",
+      "url_or_id": "Greenhill Books / Arms and Armour / Osprey",
+      "locator": "원문 17파운더 APDS 1,204m/s·관통력 190~208mm·장거리 분산·Torpex +50% 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "British and American Artillery of World War Two / Secret Weapons of World War II / Explosives (APDS · Littlejohn · HEAT · HESH · Torpex · PE2)",
+        "작성 주체": "Ian V. Hogg / John Weeks / Robert Forczyk",
+        "작성일": "1978 ~ 2012",
+        "URL 또는 식별자": "Greenhill Books / Arms and Armour / Osprey",
+        "페이지·표·문서번호": "원문 17파운더 APDS 1,204m/s·관통력 190~208mm·장거리 분산·Torpex +50% 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "The National Archives (TNA Kew AVIA 15 / ADM 199 / ADM 259 / WO 195 / WO 291 AORG) & Science Museum London / IWM Archives",
+      "author": "MAP / Admiralty / AORG / IWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew AVIA 15·ADM 259·WO 195 · Science Museum · IWM",
+      "locator": "아카이브 원문 기술보고서 및 개별 장비·엔진 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew AVIA 15 / ADM 199 / ADM 259 / WO 195 / WO 291 AORG) & Science Museum London / IWM Archives",
+        "작성 주체": "MAP / Admiralty / AORG / IWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew AVIA 15·ADM 259·WO 195 · Science Museum · IWM",
+        "페이지·표·문서번호": "아카이브 원문 기술보고서 및 개별 장비·엔진 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "The Design and Development of Weapons & British War Production (영국 공식 전시 과학기술·공병·생산 정사)",
+      "author": "M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (History of the Second World War, UK Civil Series)",
+      "locator": "원문 멀베리·베일리·PLUTO·FIDO·페니실린·OR·유도무기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "The Design and Development of Weapons & British War Production (영국 공식 전시 과학기술·공병·생산 정사)",
+        "작성 주체": "M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (History of the Second World War, UK Civil Series)",
+        "페이지·표·문서번호": "원문 멀베리·베일리·PLUTO·FIDO·페니실린·OR·유도무기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Code Name Mulberry: The Planning, Building and Operation of the Normandy Harbours & The Challenge of War",
+      "author": "Guy Hartcup",
+      "date": "1970 / 1977",
+      "url_or_id": "David & Charles / Hippocrene Books",
+      "locator": "원문 Mulberry A·B 케이슨 212기·6월 폭풍·400만 톤 양륙 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Code Name Mulberry: The Planning, Building and Operation of the Normandy Harbours & The Challenge of War",
+        "작성 주체": "Guy Hartcup",
+        "작성일": "1970 / 1977",
+        "URL 또는 식별자": "David & Charles / Hippocrene Books",
+        "페이지·표·문서번호": "원문 Mulberry A·B 케이슨 212기·6월 폭풍·400만 톤 양륙 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "PLUTO: Pipe-Line Under The Ocean / Flying Through Fire: FIDO / The Bailey Bridge",
+      "author": "Adrian Searle / Geoffrey Williams / MEXE (Gordon Bailey)",
+      "date": "1995 ~ 2004",
+      "url_or_id": "Shanklin Chine / Alan Sutton / RE Museum",
+      "locator": "원문 Bambi·Dumbo 1억 7,200만 갤런·FIDO 2,486~2,500기·베일리 49~70만 톤 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "PLUTO: Pipe-Line Under The Ocean / Flying Through Fire: FIDO / The Bailey Bridge",
+        "작성 주체": "Adrian Searle / Geoffrey Williams / MEXE (Gordon Bailey)",
+        "작성일": "1995 ~ 2004",
+        "URL 또는 식별자": "Shanklin Chine / Alan Sutton / RE Museum",
+        "페이지·표·문서번호": "원문 Bambi·Dumbo 1억 7,200만 갤런·FIDO 2,486~2,500기·베일리 49~70만 톤 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Britain and Atomic Energy, 1939–1945 (영국 원자력청 공식 정사) & The Making of the Atomic Bomb",
+      "author": "Margaret Gowing / Richard Rhodes",
+      "date": "1964 / 1986",
+      "url_or_id": "Macmillan / Simon & Schuster (ISBN 978-0-671-44133-3)",
+      "locator": "원문 1940-03 프리슈-파이얼스 각서·1941-07 MAUD 보고서·1943-08 퀘벡 협정 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Britain and Atomic Energy, 1939–1945 (영국 원자력청 공식 정사) & The Making of the Atomic Bomb",
+        "작성 주체": "Margaret Gowing / Richard Rhodes",
+        "작성일": "1964 / 1986",
+        "URL 또는 식별자": "Macmillan / Simon & Schuster (ISBN 978-0-671-44133-3)",
+        "페이지·표·문서번호": "원문 1940-03 프리슈-파이얼스 각서·1941-07 MAUD 보고서·1943-08 퀘벡 협정 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "The Mold in Dr. Florey's Coat / Howard Florey / The Army Medical Services (영국 공식 의학정사)",
+      "author": "Eric Lax / Gwyn Macfarlane / F. A. E. Crew",
+      "date": "1953 ~ 2004",
+      "url_or_id": "Henry Holt / Oxford Univ. Press / HMSO",
+      "locator": "원문 페니실린 1941-02 임상·1944~45 월간 단위·ABTS 170만 파인트·매킨도 649명 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "The Mold in Dr. Florey's Coat / Howard Florey / The Army Medical Services (영국 공식 의학정사)",
+        "작성 주체": "Eric Lax / Gwyn Macfarlane / F. A. E. Crew",
+        "작성일": "1953 ~ 2004",
+        "URL 또는 식별자": "Henry Holt / Oxford Univ. Press / HMSO",
+        "페이지·표·문서번호": "원문 페니실린 1941-02 임상·1944~45 월간 단위·ABTS 170만 파인트·매킨도 649명 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Operational Research in War and Peace: The British Experience from the 1930s to 1970 & O.R. in World War 2",
+      "author": "Maurice Kirby / C. H. Waddington",
+      "date": "1973 / 2003",
+      "url_or_id": "Imperial College Press / Elek Science",
+      "locator": "원문 블래킷 폭뢰 25ft 조정·대형 선단 손실률 50% 절감·Bomber Stream 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Operational Research in War and Peace: The British Experience from the 1930s to 1970 & O.R. in World War 2",
+        "작성 주체": "Maurice Kirby / C. H. Waddington",
+        "작성일": "1973 / 2003",
+        "URL 또는 식별자": "Imperial College Press / Elek Science",
+        "페이지·표·문서번호": "원문 블래킷 폭뢰 25ft 조정·대형 선단 손실률 50% 절감·Bomber Stream 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Top Secret Exchange: The Tizard Mission and the Scientific War / The Secret War 1939–45 / Miles M.52",
+      "author": "David Zimmerman / Gerald Pawle / Eric Brown",
+      "date": "1956 ~ 1996",
+      "url_or_id": "McGill-Queen's Univ. Press / Harrap / Air Enthusiast",
+      "locator": "원문 1940 티저드 사절단·Habakkuk·Panjandrum·Highball·Disney 158발·M.52 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Top Secret Exchange: The Tizard Mission and the Scientific War / The Secret War 1939–45 / Miles M.52",
+        "작성 주체": "David Zimmerman / Gerald Pawle / Eric Brown",
+        "작성일": "1956 ~ 1996",
+        "URL 또는 식별자": "McGill-Queen's Univ. Press / Harrap / Air Enthusiast",
+        "페이지·표·문서번호": "원문 1940 티저드 사절단·Habakkuk·Panjandrum·Highball·Disney 158발·M.52 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "The National Archives (TNA Kew CAB 126 Tube Alloys / WO 199·219 Mulberry / POWE 33 PLUTO·FIDO / WO 291 AORG / AVIA 15) & IWM Archives",
+      "author": "UK War Cabinet / War Office / PWD / MAP / IWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew CAB 126 · WO 219 · POWE 33 · WO 291 · IWM",
+      "locator": "원문 문서·보고서 및 개별 장비·시설 사진 카탈로그 ID 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew CAB 126 Tube Alloys / WO 199·219 Mulberry / POWE 33 PLUTO·FIDO / WO 291 AORG / AVIA 15) & IWM Archives",
+        "작성 주체": "UK War Cabinet / War Office / PWD / MAP / IWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew CAB 126 · WO 219 · POWE 33 · WO 291 · IWM",
+        "페이지·표·문서번호": "원문 문서·보고서 및 개별 장비·시설 사진 카탈로그 ID 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-329",
+      "doc_id": "GB_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1RhGb8INpmQxBl0ECUpPSCJPIQ1LHyXlOhqSv85V8fLY/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-329",
+      "doc_id": "GB_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1DvC-xiQvB0f-Ytc0naMMOP5cada9Lo1d92dAoOJXQCk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-329",
+      "doc_id": "GB_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/19aoMgoArXzXQ3_fJrV42WA4xae2UXCn57C8cRaUpOnw/edit"
+      }
+    }
+  ]
+}

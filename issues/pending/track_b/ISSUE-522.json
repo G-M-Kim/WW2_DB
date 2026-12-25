@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-522",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_11-military-industry_part1",
+  "topic": "Part 1 자동차 빅 3·철도 전차 컨소시엄·중소 트럭·상륙차량 6개 군 공장별 생산 원표 대조",
+  "detail": "크라이슬러 디트로이트 전차공창(M4 17,927대·합계 22,234 vs 25,059대), GM M4 11,358대·GMC 562,750대, Pressed Steel Car 8,648대, 윌리스/포드 지프 64만 대, 히긴스 LCVP 20,094척, FMC LVT 18,620대 수치를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Green Book The Ordnance Department(P1-S5) 및 Hunnicutt·Hyde 원표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-states/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-522_verified.md"
+}

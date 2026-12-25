@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-272",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_20-army-doctrine",
+  "topic": "1940년 5~6월 프랑스 육군 전사자 집계(약 5.8~6.5만 vs 9만 명) 및 안뉘·베이강 방어선 독일군 전차 손실 수치 대조",
+  "detail": "전통 전후 추산 전사 약 90,000~92,000명(S6·구 문헌) vs 최신 SHD 개인 신원 DB 재검증 약 58,000~65,000명대(S8); 안뉘 기갑전 독일 전차 손실 약 160대 내외(완파 vs 수리가능 손상 편차)",
+  "method": "직접 전사자 대 부상 사망·실종·처형 피해 합산 기준 및 완파/경손상 판정 기준 차이. SHD 원문 DB 및 Frieser(S5)·Doughty(S4) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-272_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-810",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_11-military-industry_part2",
+  "topic": "1940~45 조강·알루미늄·수력전력, ANIC/SAIGS 실생산, Whitehead 수출 어뢰 및 RSI 점령비 총액 통계 대조",
+  "detail": "1940~1945년 이탈리아 연도별 조강(226만→103만→39만 톤)·알루미늄(4.8만~4.9만 톤)·수력전력(208억 kWh)·ANIC 바리/리보르노 실제 항공유 산출량·SAIGS 페라라 합성고무 실생산량·Whitehead Fiume 독일 수출 어뢰 정확 발수(800~1,200발+) 및 1943~45년 RSI 점령비 총액(1,800억~2,000억 리라) 1차 통계 원표 대조",
+  "method": "Zamagni·Favagrossa·Klinkhammer·USMM·이탈리아은행 1차 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/italy/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-810_verified.md"
+}

@@ -1,0 +1,1371 @@
+{
+  "doc_id": "SU_04-aircraft",
+  "seq": 136,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "828f63175dcea936"
+    },
+    {
+      "title": "SU_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "1a77118cd73eb912"
+    },
+    {
+      "title": "SU_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "83561119d7f19f2e"
+    },
+    {
+      "title": "SU_04-aircraft_part4",
+      "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "747f1a215707a47f"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-887",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-887 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO, P1-S7), 항공산업인민위원회(NKAP) 공장별 출고 원장(Kotelnikov P1-S3·Gordon P1-S4/S5·Maslov P1-S8) 및 Shavrov 정본(P1-S2) 원문 대조 및 참고 문헌 P1-S1~P1-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-888",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-888 (수치불일치):** 1941-06-22 바르바로사 개전 첫날 소련 공군 손실(1,200 vs 1,489~1,811기), I-16(8,644 vs 10,292기), La-5 계열(9,920 vs 10,002기), La-7(5,753 vs 5,905기), Yak-9(14,579 vs 16,769기), Yak-3(4,111 vs 4,848기) 및 소련 전시 전체 출고량(12.5만 vs 15.7만 기) 공장별 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-889",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-889 (아카이브검증필요):** 본 Part 1 수록 전투기 13개 기종군(I-15, I-15bis, I-153, I-16, MiG-1, MiG-3, LaGG-3, La-5/5F/5FN, La-7, Yak-1/1b, Yak-7/7B, Yak-9 전 계열, Yak-3)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·모니노 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-890",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12",
+        "S5",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-890 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO)·NKAP 공장별 출고 원장(Kotelnikov P2-S3 · Rastrenin P2-S4/S5 · Gordon P2-S4/S7 · Maslov P2-S8 · Moore P2-S10) 원문 대조 및 참고 문헌 P2-S1~P2-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-891",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-891 (수치불일치):** Il-2 전시 전투/총손실(10,762 vs 23,600기) 및 쿠르스크 PTAB 독일 전차 격파 실전과 교차검증, Il-10(전시 1,197~1,526 vs 총 4,966기)·Tu-2(전시 750~800 vs 총 2,527기)·SB-2(6,656 vs 6,831기)·DB-3/Il-4(6,784 vs 6,890기)·Yer-2(362 vs 462기) 공장별 출고 원표 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-892",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-892 (아카이브검증필요):** 본 Part 2 수록 지상공격기 3개 기종군(Il-2/Il-2m3 · Il-10 · Su-2) 및 전술·중·장거리 폭격기 7개 기종군(SB-2 · Ar-2 · Pe-2/Pe-3 · Tu-2 · DB-3/Il-4 · Yer-2 · TB-3/Pe-8)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·모니노 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-893",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S2",
+        "P3-S3",
+        "P3-S4",
+        "P3-S5",
+        "P3-S6",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9",
+        "P3-S10",
+        "P3-S11",
+        "P3-S12",
+        "S6",
+        "S8",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-893 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO)·NKAP 공장별 지원기 출고 원장(Shavrov P3-S2 · Gordon P3-S3/S6/S8/S10 · Kotelnikov P3-S7 · Pennington P3-S4) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-894",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-894 (수치불일치):** U-2/Po-2 총생산 및 전시 생산량(33,000 vs 40,000기 / 전시 ~13,000기+), Li-2 전시 출고량(2,050~2,500 vs 총 4,937기), A-7/G-11/KC-20 글라이더 실제 납품량(776 vs 1,168기), MDR-6(Che-2) 정확 생산량(27 vs 32기) 공장별 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-895",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-895 (아카이브검증필요):** 본 Part 3 수록 11개 기종군(U-2/Po-2, R-5/R-Z, MBR-2, MDR-6/Che-2, KOR-1/Be-2·KOR-2/Be-4, GST, Li-2/PS-84, Shche-2, Yak-6, UT-1/UT-2, A-7/G-11/KC-20 글라이더)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·TsVMM·모니노 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-896",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "linked_sources": [
+        "P4-S1",
+        "P4-S2",
+        "P4-S3",
+        "P4-S4",
+        "P4-S5",
+        "P4-S6",
+        "P4-S7",
+        "P4-S8",
+        "P4-S9",
+        "P4-S10",
+        "P4-S11",
+        "P4-S12",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-896 (원문검증필요):** 미 전쟁부(US War Department) 및 영국 항공성(Air Ministry) 대소 랜드리스 항공기 선적·인도 공식 원장, 소련 TsAMO 인수 대장(Kotelnikov P4-S1 · Geust P4-S2 · Gordon P4-S8/S9) 원문 대조 및 참고 문헌 P4-S1~P4-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-897",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-897 (수치불일치):** 미·영 랜드리스 소련 최종 도착 수량(미국 14,126 + 영국 4,171 = 18,297 vs ~18,300기), 기종별(P-39 4,719 vs 4,773 · A-20 2,771 vs 2,908 · 허리케인 2,834 vs 2,952) 해상/페리 손실 공제 기준 및 BI-1 제작 수량(7 vs 9기) 1차 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-898",
+      "doc_id": "SU_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-898 (아카이브검증필요):** 본 Part 4 수록 미·영 랜드리스 소련군 도장 기체 11개 기종군(P-39, P-63, P-40, P-47, 허리케인, 스핏파이어 Vb/IX, A-20, B-25, C-47, PBN-1/PBY-6A, 햄든/B-29 억류기) 및 시제품 9개 기종군(BI-1, MiG-13, Su-5, Yak-3RD, I-185, I-225, Su-6/8, TIS, Il-6/Tu-4, A-40)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·NARA·IWM·모니노 박물관) 원문 카탈로그 조회 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Black Cross / Red Star: Air War Over the Eastern Front (Vol. 1~4) & Barbarossa: The Air Battle",
+      "author": "Christer Bergström & Andrey Mikhailov",
+      "date": "2000~2007",
+      "url_or_id": "Pacifica / Ian Allan",
+      "locator": "1941-06-22 바르바로사 개전 보유·첫날 손실(1,200~1,800기), 쿠반·쿠르스크 제공권 반전 및 소련-독일 교전 교차검증 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Black Cross / Red Star: Air War Over the Eastern Front (Vol. 1~4) & Barbarossa: The Air Battle",
+        "작성 주체": "Christer Bergström & Andrey Mikhailov",
+        "작성일": "2000~2007",
+        "URL 또는 식별자": "Pacifica / Ian Allan",
+        "페이지·표·문서번호": "1941-06-22 바르바로사 개전 보유·첫날 손실(1,200~1,800기), 쿠반·쿠르스크 제공권 반전 및 소련-독일 교전 교차검증 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 (소련 항공기 설계사 정본) & Soviet Air Power in WW2",
+      "author": "V. B. Shavrov / Yefim Gordon",
+      "date": "1978 / 2008",
+      "url_or_id": "Mashinostroenie / Midland",
+      "locator": "I-15/15bis/153/16, MiG-1/3, LaGG-3, La-5/7, Yak-1/7/9/3 제원·설계 변천·엔진·무장 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 (소련 항공기 설계사 정본) & Soviet Air Power in WW2",
+        "작성 주체": "V. B. Shavrov / Yefim Gordon",
+        "작성일": "1978 / 2008",
+        "URL 또는 식별자": "Mashinostroenie / Midland",
+        "페이지·표·문서번호": "I-15/15bis/153/16, MiG-1/3, LaGG-3, La-5/7, Yak-1/7/9/3 제원·설계 변천·엔진·무장 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Soviet Combat Aircraft Production 1941–1945 (NKAP 출고 원장 기반 통계) & Red Phoenix",
+      "author": "Von Hardesty / Vladimir Kotelnikov / TsAMO",
+      "date": "1982 / 2012",
+      "url_or_id": "Smithsonian / Eksmo",
+      "locator": "우랄 소개 전시 총생산(~157,261기 · 군용기 12.5만~13.6만 기) 및 공장별(제1·21·153·292공장) 출고 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Soviet Combat Aircraft Production 1941–1945 (NKAP 출고 원장 기반 통계) & Red Phoenix",
+        "작성 주체": "Von Hardesty / Vladimir Kotelnikov / TsAMO",
+        "작성일": "1982 / 2012",
+        "URL 또는 식별자": "Smithsonian / Eksmo",
+        "페이지·표·문서번호": "우랄 소개 전시 총생산(~157,261기 · 군용기 12.5만~13.6만 기) 및 공장별(제1·21·153·292공장) 출고 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Yakovlev's Piston-Engined Fighters (Yak-1/7/9/3) & Mikoyan's Piston-Engined Fighters (MiG-1/3)",
+      "author": "Yefim Gordon & Dmitriy Khazanov",
+      "date": "2002 / 2003",
+      "url_or_id": "Midland Publishing (Red Star Series)",
+      "locator": "Yak-1(8,720~8,734)·Yak-7(6,399)·Yak-9(전시 14,579/총 16,769)·Yak-3(전시 4,111/총 4,848)·MiG-1(100)·MiG-3(3,172) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Yakovlev's Piston-Engined Fighters (Yak-1/7/9/3) & Mikoyan's Piston-Engined Fighters (MiG-1/3)",
+        "작성 주체": "Yefim Gordon & Dmitriy Khazanov",
+        "작성일": "2002 / 2003",
+        "URL 또는 식별자": "Midland Publishing (Red Star Series)",
+        "페이지·표·문서번호": "Yak-1(8,720~8,734)·Yak-7(6,399)·Yak-9(전시 14,579/총 16,769)·Yak-3(전시 4,111/총 4,848)·MiG-1(100)·MiG-3(3,172) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Lavochkin's Piston-Engined Fighters (LaGG-3 · La-5 · La-5FN · La-7)",
+      "author": "Yefim Gordon / Miloš Veštšík",
+      "date": "2003 / 2005",
+      "url_or_id": "Midland Publishing / MBI",
+      "locator": "LaGG-3(6,528)·La-5/5F/5FN(9,920~10,002)·La-7(전시 5,753/총 5,905) 출고 원표 및 이반 코제두브 Me 262 격추 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Lavochkin's Piston-Engined Fighters (LaGG-3 · La-5 · La-5FN · La-7)",
+        "작성 주체": "Yefim Gordon / Miloš Veštšík",
+        "작성일": "2003 / 2005",
+        "URL 또는 식별자": "Midland Publishing / MBI",
+        "페이지·표·문서번호": "LaGG-3(6,528)·La-5/5F/5FN(9,920~10,002)·La-7(전시 5,753/총 5,905) 출고 원표 및 이반 코제두브 Me 262 격추 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Soviet Piston Aero Engines 1917–1950 & Wartime Wood-Composite Airframes (Delta-Drevesina)",
+      "author": "Vladimir Kotelnikov / Bill Gunston",
+      "date": "2005 / 1995",
+      "url_or_id": "Crowood Press / Osprey",
+      "locator": "델타 목재(수지 압축 자작나무 합판) 공정, 미국 랜드리스 알루미늄(30만t+) 기여 및 M-105(12.9만 기+)·VK-107A·ASh-82FN 출력·수명 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Soviet Piston Aero Engines 1917–1950 & Wartime Wood-Composite Airframes (Delta-Drevesina)",
+        "작성 주체": "Vladimir Kotelnikov / Bill Gunston",
+        "작성일": "2005 / 1995",
+        "URL 또는 식별자": "Crowood Press / Osprey",
+        "페이지·표·문서번호": "델타 목재(수지 압축 자작나무 합판) 공정, 미국 랜드리스 알루미늄(30만t+) 기여 및 M-105(12.9만 기+)·VK-107A·ASh-82FN 출력·수명 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century (VVS 항공기 보유·손실 원표)",
+      "author": "G. F. Krivosheev (편집) / TsAMO",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill Books / Olma-Press",
+      "locator": "1941-06-22 서부 군구 배치 기수, 개전 첫주 손실 및 1941~45 소련 공군 총손실 통계 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century (VVS 항공기 보유·손실 원표)",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill Books / Olma-Press",
+        "페이지·표·문서번호": "1941-06-22 서부 군구 배치 기수, 개전 첫주 손실 및 1941~45 소련 공군 총손실 통계 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Polikarpov I-15, I-153 and I-16 Fighters in Action & I-185 / BI-1 Prototypes",
+      "author": "Mikhail Maslov / Yefim Gordon",
+      "date": "2005~2012",
+      "url_or_id": "Osprey / Midland / Yauza",
+      "locator": "I-15(384~674)·I-15bis(2,408)·I-153(3,437)·I-16(전투 8,644 / UTI-4 포함 10,292) 출고 원표 및 BI-1·I-185 시제 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Polikarpov I-15, I-153 and I-16 Fighters in Action & I-185 / BI-1 Prototypes",
+        "작성 주체": "Mikhail Maslov / Yefim Gordon",
+        "작성일": "2005~2012",
+        "URL 또는 식별자": "Osprey / Midland / Yauza",
+        "페이지·표·문서번호": "I-15(384~674)·I-15bis(2,408)·I-153(3,437)·I-16(전투 8,644 / UTI-4 포함 10,292) 출고 원표 및 BI-1·I-185 시제 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Air War in Spain 1936–1939 & Nomonhan 1939 Air Battles (I-15 · I-16 · RS-82)",
+      "author": "Alvin D. Coox / Patrick Laureau / Carl-Fredrik Geust",
+      "date": "1985 / 2003",
+      "url_or_id": "Stanford Univ. Press / Osprey",
+      "locator": "스페인 내전 I-15/I-16 파견·면허 조립 및 1939 할힌골 I-16 세계 최초 공대공 RS-82 로켓 격추 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Air War in Spain 1936–1939 & Nomonhan 1939 Air Battles (I-15 · I-16 · RS-82)",
+        "작성 주체": "Alvin D. Coox / Patrick Laureau / Carl-Fredrik Geust",
+        "작성일": "1985 / 2003",
+        "URL 또는 식별자": "Stanford Univ. Press / Osprey",
+        "페이지·표·문서번호": "스페인 내전 I-15/I-16 파견·면허 조립 및 1939 할힌골 I-16 세계 최초 공대공 RS-82 로켓 격추 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Soviet Fighter Aces of WW2 (Pokryshkin · Kozhedub) & VVS Tactical Evolution 1941–1945",
+      "author": "George Mellinger / Tomasz Polak / Dmitriy Khazanov",
+      "date": "2003~2006",
+      "url_or_id": "Osprey / Grub Street",
+      "locator": "포크리시킨 MiG-3/P-39 전술 혁신('고도-속도-기동-화력' · 2기 Para 편제) 및 IA-PVO 모스크바 방공 MiG-3 작전 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Soviet Fighter Aces of WW2 (Pokryshkin · Kozhedub) & VVS Tactical Evolution 1941–1945",
+        "작성 주체": "George Mellinger / Tomasz Polak / Dmitriy Khazanov",
+        "작성일": "2003~2006",
+        "URL 또는 식별자": "Osprey / Grub Street",
+        "페이지·표·문서번호": "포크리시킨 MiG-3/P-39 전술 혁신('고도-속도-기동-화력' · 2기 Para 편제) 및 IA-PVO 모스크바 방공 MiG-3 작전 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "Normandie-Niémen: Free French Fighter Squadron on the Eastern Front (Yak-1 · Yak-9 · Yak-3)",
+      "author": "Yves Courrière / John D. Clarke",
+      "date": "1979 / 2008",
+      "url_or_id": "Plon / Pen & Sword",
+      "locator": "자유 프랑스 노르망디-니에멘 비행대의 Yak-1/9/3 운용 전과 및 독일 루프트바페의 5,000m 이하 Yak-3 교전 회피 훈령 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "Normandie-Niémen: Free French Fighter Squadron on the Eastern Front (Yak-1 · Yak-9 · Yak-3)",
+        "작성 주체": "Yves Courrière / John D. Clarke",
+        "작성일": "1979 / 2008",
+        "URL 또는 식별자": "Plon / Pen & Sword",
+        "페이지·표·문서번호": "자유 프랑스 노르망디-니에멘 비행대의 Yak-1/9/3 운용 전과 및 독일 루프트바페의 5,000m 이하 Yak-3 교전 회피 훈령 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Black Cross / Red Star (Vol. 1~4) & Red Phoenix: The Rise of Soviet Air Power 1941–1945",
+      "author": "Christer Bergström / Von Hardesty",
+      "date": "2000~2007 / 1982",
+      "url_or_id": "Pacifica / Smithsonian",
+      "locator": "Il-2 스탈린 1941-12 전보('공기와 빵'), SB-2 개전 대손실, 쿠르스크 PTAB 투입 및 전술공군 집중 전략 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Black Cross / Red Star (Vol. 1~4) & Red Phoenix: The Rise of Soviet Air Power 1941–1945",
+        "작성 주체": "Christer Bergström / Von Hardesty",
+        "작성일": "2000~2007 / 1982",
+        "URL 또는 식별자": "Pacifica / Smithsonian",
+        "페이지·표·문서번호": "Il-2 스탈린 1941-12 전보('공기와 빵'), SB-2 개전 대손실, 쿠르스크 PTAB 투입 및 전술공군 집중 전략 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 & Soviet Air Power in WW2",
+      "author": "V. B. Shavrov / Yefim Gordon",
+      "date": "1978 / 2008",
+      "url_or_id": "Mashinostroenie / Midland",
+      "locator": "Il-2·Il-10·Su-2·SB-2·Ar-2·Pe-2/3·Tu-2·DB-3/Il-4·Yer-2·TB-3/Pe-8 표준 제원·무장·엔진 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 & Soviet Air Power in WW2",
+        "작성 주체": "V. B. Shavrov / Yefim Gordon",
+        "작성일": "1978 / 2008",
+        "URL 또는 식별자": "Mashinostroenie / Midland",
+        "페이지·표·문서번호": "Il-2·Il-10·Su-2·SB-2·Ar-2·Pe-2/3·Tu-2·DB-3/Il-4·Yer-2·TB-3/Pe-8 표준 제원·무장·엔진 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Soviet Combat Aircraft Production 1941–1945 (NKAP 출고 원장 기반 통계)",
+      "author": "Vladimir Kotelnikov / TsAMO",
+      "date": "2012",
+      "url_or_id": "Eksmo / Yauza",
+      "locator": "Il-2(36,163~36,183)·Il-10(전시 1,197~1,526 / 총 4,966)·Pe-2/3(11,427)·Tu-2(전시 750~800 / 총 2,527)·Il-4(5,256)·Pe-8(93) 공장별 출고 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Soviet Combat Aircraft Production 1941–1945 (NKAP 출고 원장 기반 통계)",
+        "작성 주체": "Vladimir Kotelnikov / TsAMO",
+        "작성일": "2012",
+        "URL 또는 식별자": "Eksmo / Yauza",
+        "페이지·표·문서번호": "Il-2(36,163~36,183)·Il-10(전시 1,197~1,526 / 총 4,966)·Pe-2/3(11,427)·Tu-2(전시 750~800 / 총 2,527)·Il-4(5,256)·Pe-8(93) 공장별 출고 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Ilyushin Il-2 and Il-10 Shturmovik (Red Star / Crowood Aviation Series)",
+      "author": "Yefim Gordon & Sergey Komissarov / Oleg Rastrenin",
+      "date": "2005~2010",
+      "url_or_id": "Midland / Crowood / Osprey",
+      "locator": "Il-2 단좌(~6,800~7,500) vs 복좌(~29,000), 화살익 Il-2m3, 후방사수 전사율(조종사 대비 약 7배), 전투 손실(10,762기) 및 Il-10 전금속·AM-42 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Ilyushin Il-2 and Il-10 Shturmovik (Red Star / Crowood Aviation Series)",
+        "작성 주체": "Yefim Gordon & Sergey Komissarov / Oleg Rastrenin",
+        "작성일": "2005~2010",
+        "URL 또는 식별자": "Midland / Crowood / Osprey",
+        "페이지·표·문서번호": "Il-2 단좌(~6,800~7,500) vs 복좌(~29,000), 화살익 Il-2m3, 후방사수 전사율(조종사 대비 약 7배), 전투 손실(10,762기) 및 Il-10 전금속·AM-42 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Kursk 1943: The Air Battle & PTAB Anti-Tank Bomblets (Il-2 대전차 전과 교차검증)",
+      "author": "Christer Bergström / Oleg Rastrenin",
+      "date": "2007 / 2008",
+      "url_or_id": "Classic / Osprey",
+      "locator": "1943-07 쿠르스크 전투 PTAB-2.5-1.5 성형작약 자탄(192~280발 탑재·60~70mm 관통) 실전 투입 및 Il-2 대전차 격파 과장 보고 대 독일 손실 원장 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Kursk 1943: The Air Battle & PTAB Anti-Tank Bomblets (Il-2 대전차 전과 교차검증)",
+        "작성 주체": "Christer Bergström / Oleg Rastrenin",
+        "작성일": "2007 / 2008",
+        "URL 또는 식별자": "Classic / Osprey",
+        "페이지·표·문서번호": "1943-07 쿠르스크 전투 PTAB-2.5-1.5 성형작약 자탄(192~280발 탑재·60~70mm 관통) 실전 투입 및 Il-2 대전차 격파 과장 보고 대 독일 손실 원장 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Sukhoi Su-2 (BB-1) Light Bomber & Ivanov Competition 1937–1942",
+      "author": "Dmitriy Khazanov & Nikolay Gordyukov",
+      "date": "2000",
+      "url_or_id": "Eksprint / Osprey",
+      "locator": "Su-2(877~910기) 제135공장 출고, 1941 바르바로사 초기 운용 및 Il-2 집중을 위한 1942-03 단종 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Sukhoi Su-2 (BB-1) Light Bomber & Ivanov Competition 1937–1942",
+        "작성 주체": "Dmitriy Khazanov & Nikolay Gordyukov",
+        "작성일": "2000",
+        "URL 또는 식별자": "Eksprint / Osprey",
+        "페이지·표·문서번호": "Su-2(877~910기) 제135공장 출고, 1941 바르바로사 초기 운용 및 Il-2 집중을 위한 1942-03 단종 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Soviet Medium & Heavy Bombers of WW2 (SB-2 · Pe-2 · Tu-2 · Il-4 · Yer-2 · Pe-8)",
+      "author": "Yefim Gordon & Dmitriy Khazanov / Vladimir Kotelnikov",
+      "date": "1999~2014",
+      "url_or_id": "Midland / Osprey / Crowood",
+      "locator": "SB-2(6,656~6,831)·Ar-2(190~200)·Pe-2/3(11,427)·Tu-2·DB-3/Il-4(6,784~6,890)·Yer-2(362~462)·TB-3(818)·Pe-8(93) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Soviet Medium & Heavy Bombers of WW2 (SB-2 · Pe-2 · Tu-2 · Il-4 · Yer-2 · Pe-8)",
+        "작성 주체": "Yefim Gordon & Dmitriy Khazanov / Vladimir Kotelnikov",
+        "작성일": "1999~2014",
+        "URL 또는 식별자": "Midland / Osprey / Crowood",
+        "페이지·표·문서번호": "SB-2(6,656~6,831)·Ar-2(190~200)·Pe-2/3(11,427)·Tu-2·DB-3/Il-4(6,784~6,890)·Yer-2(362~462)·TB-3(818)·Pe-8(93) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Tupolev SB: Soviet High Speed Bomber (스페인 · 중국 · 겨울전쟁 · 1941)",
+      "author": "Mikhail Maslov / Carl-Fredrik Geust",
+      "date": "2004 / 2007",
+      "url_or_id": "Osprey / Ian Allan",
+      "locator": "SB-2 스페인 내전('카츄샤')·중일전쟁 292기 지원·1941-06 개전 대손실 및 체코 면허 Avia B-71 생산분 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Tupolev SB: Soviet High Speed Bomber (스페인 · 중국 · 겨울전쟁 · 1941)",
+        "작성 주체": "Mikhail Maslov / Carl-Fredrik Geust",
+        "작성일": "2004 / 2007",
+        "URL 또는 식별자": "Osprey / Ian Allan",
+        "페이지·표·문서번호": "SB-2 스페인 내전('카츄샤')·중일전쟁 292기 지원·1941-06 개전 대손실 및 체코 면허 Avia B-71 생산분 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Petlyakov Pe-2 & Pe-3 Units of World War 2 & 125th Guards Bomber Regiment (Marina Raskova)",
+      "author": "Dmitriy Khazanov & Aleksandr Medved / Reina Pennington",
+      "date": "2001 / 2013",
+      "url_or_id": "Osprey / Univ. Press of Kansas",
+      "locator": "Pe-2 11,067기·Pe-3 360기(계 11,427기), 제22공장 카잔 소개, 제125근위여성폭격연대 작전 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Petlyakov Pe-2 & Pe-3 Units of World War 2 & 125th Guards Bomber Regiment (Marina Raskova)",
+        "작성 주체": "Dmitriy Khazanov & Aleksandr Medved / Reina Pennington",
+        "작성일": "2001 / 2013",
+        "URL 또는 식별자": "Osprey / Univ. Press of Kansas",
+        "페이지·표·문서번호": "Pe-2 11,067기·Pe-3 360기(계 11,427기), 제22공장 카잔 소개, 제125근위여성폭격연대 작전 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Tupolev Tu-2: The Forgotten Medium Bomber",
+      "author": "Jason Nicholas Moore / Yefim Gordon",
+      "date": "2018 / 2008",
+      "url_or_id": "Fonthill / Midland",
+      "locator": "TsKB-29 수감자 설계국 개발, 옴스크 공장 Yak-9 전환으로 인한 양산 지연, 전시 750~800기(대일전 포함 ~1,111기)·총 2,527기 출고 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Tupolev Tu-2: The Forgotten Medium Bomber",
+        "작성 주체": "Jason Nicholas Moore / Yefim Gordon",
+        "작성일": "2018 / 2008",
+        "URL 또는 식별자": "Fonthill / Midland",
+        "페이지·표·문서번호": "TsKB-29 수감자 설계국 개발, 옴스크 공장 Yak-9 전환으로 인한 양산 지연, 전시 750~800기(대일전 포함 ~1,111기)·총 2,527기 출고 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "Soviet Long-Range Aviation (ADD) 1941–1945 (DB-3/Il-4 · Yer-2 · Pe-8 · Zveno)",
+      "author": "Viktor Kulikov / Mikhail Maslov / A. Medved",
+      "date": "2005~2014",
+      "url_or_id": "Osprey / Eksmo / Yauza",
+      "locator": "1941-08-07~08 발트함대 DB-3T/Il-4 베를린 최초 공습, TB-3 즈베노(Zveno) 흑해 체르나보다 교량 폭격, Pe-8 몰로토프 1942-05 런던·워싱턴 비행 및 FAB-5000 투하 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1EM3CUzKPRQg5uUcl0QgeiajregaDNZLmk5nyJKIeX8E/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "Soviet Long-Range Aviation (ADD) 1941–1945 (DB-3/Il-4 · Yer-2 · Pe-8 · Zveno)",
+        "작성 주체": "Viktor Kulikov / Mikhail Maslov / A. Medved",
+        "작성일": "2005~2014",
+        "URL 또는 식별자": "Osprey / Eksmo / Yauza",
+        "페이지·표·문서번호": "1941-08-07~08 발트함대 DB-3T/Il-4 베를린 최초 공습, TB-3 즈베노(Zveno) 흑해 체르나보다 교량 폭격, Pe-8 몰로토프 1942-05 런던·워싱턴 비행 및 FAB-5000 투하 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Soviet Air Power in World War 2 & Red Phoenix: The Rise of Soviet Air Power 1941–1945",
+      "author": "Yefim Gordon / Von Hardesty",
+      "date": "2008 / 1982",
+      "url_or_id": "Midland / Smithsonian",
+      "locator": "Po-2 야간경폭격 전환, Li-2(PS-84) 레닌그라드 공수·야간폭격 운용 및 M-11 엔진 기반 저비용 지원기 체계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Soviet Air Power in World War 2 & Red Phoenix: The Rise of Soviet Air Power 1941–1945",
+        "작성 주체": "Yefim Gordon / Von Hardesty",
+        "작성일": "2008 / 1982",
+        "URL 또는 식별자": "Midland / Smithsonian",
+        "페이지·표·문서번호": "Po-2 야간경폭격 전환, Li-2(PS-84) 레닌그라드 공수·야간폭격 운용 및 M-11 엔진 기반 저비용 지원기 체계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 (소련 항공기 설계사 정본)",
+      "author": "V. B. Shavrov",
+      "date": "1978",
+      "url_or_id": "Mashinostroenie (Moskva)",
+      "locator": "U-2/Po-2·R-5/R-Z·MBR-2·MDR-6·KOR-1/2·GST·Li-2·Shche-2·Yak-6·UT-1/UT-2·A-7/G-11/KC-20 표준 제원·설계 변천 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Istoriya Konstruktsiy Samoletov v SSSR 1938–1950 (소련 항공기 설계사 정본)",
+        "작성 주체": "V. B. Shavrov",
+        "작성일": "1978",
+        "URL 또는 식별자": "Mashinostroenie (Moskva)",
+        "페이지·표·문서번호": "U-2/Po-2·R-5/R-Z·MBR-2·MDR-6·KOR-1/2·GST·Li-2·Shche-2·Yak-6·UT-1/UT-2·A-7/G-11/KC-20 표준 제원·설계 변천 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Polikarpov Po-2 (U-2) & Soviet Night Bomber Units 1941–1945",
+      "author": "Yefim Gordon & Dmitriy Khazanov / Mikhail Maslov",
+      "date": "2004~2011",
+      "url_or_id": "Midland / Osprey / Yauza",
+      "locator": "U-2/Po-2 총생산(33,000~40,000기 · 전시 ~13,000기+), 이륙 70~100m, 시속 150km 저속 생존성 및 R-5 야간폭격 운용 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Polikarpov Po-2 (U-2) & Soviet Night Bomber Units 1941–1945",
+        "작성 주체": "Yefim Gordon & Dmitriy Khazanov / Mikhail Maslov",
+        "작성일": "2004~2011",
+        "URL 또는 식별자": "Midland / Osprey / Yauza",
+        "페이지·표·문서번호": "U-2/Po-2 총생산(33,000~40,000기 · 전시 ~13,000기+), 이륙 70~100m, 시속 150km 저속 생존성 및 R-5 야간폭격 운용 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Wings, Women, and War: Soviet Airwomen in World War II Combat (제46근위야간폭격연대 '밤의 마녀들')",
+      "author": "Reina Pennington / Lyuba Vinogradova",
+      "date": "2001 / 2015",
+      "url_or_id": "Univ. Press of Kansas / MacLehose",
+      "locator": "제588/제46근위야간폭격연대 Po-2 총 23,672회 출격·약 3,000톤 폭탄 투하·소련 영웅 23명 배출 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Wings, Women, and War: Soviet Airwomen in World War II Combat (제46근위야간폭격연대 '밤의 마녀들')",
+        "작성 주체": "Reina Pennington / Lyuba Vinogradova",
+        "작성일": "2001 / 2015",
+        "URL 또는 식별자": "Univ. Press of Kansas / MacLehose",
+        "페이지·표·문서번호": "제588/제46근위야간폭격연대 Po-2 총 23,672회 출격·약 3,000톤 폭탄 투하·소련 영웅 23명 배출 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Polikarpov R-5 and R-Z (정찰 · 경폭격 · 스페인 '나타샤')",
+      "author": "Mikhail Maslov / Vladimir Kotelnikov",
+      "date": "2005~2010",
+      "url_or_id": "Eksmo / Yauza / Osprey",
+      "locator": "R-5(6,774기)·R-Z(1,031기, 합계 7,805기) 출고 원표, 스페인 93기 파견 및 1941~44 야간폭격·파르티잔 지원 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Polikarpov R-5 and R-Z (정찰 · 경폭격 · 스페인 '나타샤')",
+        "작성 주체": "Mikhail Maslov / Vladimir Kotelnikov",
+        "작성일": "2005~2010",
+        "URL 또는 식별자": "Eksmo / Yauza / Osprey",
+        "페이지·표·문서번호": "R-5(6,774기)·R-Z(1,031기, 합계 7,805기) 출고 원표, 스페인 93기 파견 및 1941~44 야간폭격·파르티잔 지원 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Beriev's Piston-Engined Flying Boats (MBR-2 · KOR-1/Be-2 · KOR-2/Be-4) & Chetverikov MDR-6",
+      "author": "Yefim Gordon / Andrei Salnikov / Mikhail Maslov",
+      "date": "2006~2012",
+      "url_or_id": "Midland / Red Star / Poligon",
+      "locator": "MBR-2(1,365기)·MDR-6/Che-2(27~32기)·KOR-1(12기)·KOR-2/Be-4(47기) 출고 원표 및 1941-10 타간로크 제31공장 상실 영향 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Beriev's Piston-Engined Flying Boats (MBR-2 · KOR-1/Be-2 · KOR-2/Be-4) & Chetverikov MDR-6",
+        "작성 주체": "Yefim Gordon / Andrei Salnikov / Mikhail Maslov",
+        "작성일": "2006~2012",
+        "URL 또는 식별자": "Midland / Red Star / Poligon",
+        "페이지·표·문서번호": "MBR-2(1,365기)·MDR-6/Che-2(27~32기)·KOR-1(12기)·KOR-2/Be-4(47기) 출고 원표 및 1941-10 타간로크 제31공장 상실 영향 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Soviet Naval Aviation (VVS-VMF) 1941–1945 & License-Built GST (PBY-1 Catalina)",
+      "author": "Miroslav Morozov / Vladimir Kotelnikov",
+      "date": "2004~2014",
+      "url_or_id": "Eksmo / Seaforth",
+      "locator": "제31공장 GST 면허생산 27기(M-62IR 환장), 1941 개전 MBR-2 700기+ 보유 및 1944~45 랜드리스 PBY/PBN 185기와의 경계 분리 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Soviet Naval Aviation (VVS-VMF) 1941–1945 & License-Built GST (PBY-1 Catalina)",
+        "작성 주체": "Miroslav Morozov / Vladimir Kotelnikov",
+        "작성일": "2004~2014",
+        "URL 또는 식별자": "Eksmo / Seaforth",
+        "페이지·표·문서번호": "제31공장 GST 면허생산 27기(M-62IR 환장), 1941 개전 MBR-2 700기+ 보유 및 1944~45 랜드리스 PBY/PBN 185기와의 경계 분리 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Soviet Transport Aircraft since 1945 & Wartime VVS/GVF Transports (Li-2 · Shche-2 · Yak-6)",
+      "author": "Yefim Gordon & Sergey Komissarov / Vladimir Kotelnikov",
+      "date": "2006~2013",
+      "url_or_id": "Midland / Eksmo",
+      "locator": "Li-2(총 4,937기 · 전시 2,050~2,500기+)·Shche-2(550~567기)·Yak-6(381기) 타슈켄트·치칼로프 공장 출고 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Soviet Transport Aircraft since 1945 & Wartime VVS/GVF Transports (Li-2 · Shche-2 · Yak-6)",
+        "작성 주체": "Yefim Gordon & Sergey Komissarov / Vladimir Kotelnikov",
+        "작성일": "2006~2013",
+        "URL 또는 식별자": "Midland / Eksmo",
+        "페이지·표·문서번호": "Li-2(총 4,937기 · 전시 2,050~2,500기+)·Shche-2(550~567기)·Yak-6(381기) 타슈켄트·치칼로프 공장 출고 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Lisunov Li-2: The Soviet DC-3 (PS-84 · Li-2VP)",
+      "author": "Yefim Gordon & Sergey Komissarov / J. Gradidge",
+      "date": "2006 / 2006",
+      "url_or_id": "Midland / Air-Britain",
+      "locator": "1936 DC-3 면허 도입, 미터법 환산·우현 화물문·12.7mm UBT 배면 포탑, 레닌그라드 봉쇄 공수 및 ADD 야간폭격 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Lisunov Li-2: The Soviet DC-3 (PS-84 · Li-2VP)",
+        "작성 주체": "Yefim Gordon & Sergey Komissarov / J. Gradidge",
+        "작성일": "2006 / 2006",
+        "URL 또는 식별자": "Midland / Air-Britain",
+        "페이지·표·문서번호": "1936 DC-3 면허 도입, 미터법 환산·우현 화물문·12.7mm UBT 배면 포탑, 레닌그라드 봉쇄 공수 및 ADD 야간폭격 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "Yakovlev's Piston-Engined Trainers (UT-1 · UT-2 · UT-2M) & Black Sea UT-1b Ground-Attack Conversions",
+      "author": "Yefim Gordon & Dmitriy Khazanov",
+      "date": "2005",
+      "url_or_id": "Midland Publishing",
+      "locator": "UT-1(1,241기)·UT-2/2M(7,243기, 계 8,484기) 출고 원표 및 1942년 흑해 함대 UT-1b 50여 기 근접공격 개조 실전 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "Yakovlev's Piston-Engined Trainers (UT-1 · UT-2 · UT-2M) & Black Sea UT-1b Ground-Attack Conversions",
+        "작성 주체": "Yefim Gordon & Dmitriy Khazanov",
+        "작성일": "2005",
+        "URL 또는 식별자": "Midland Publishing",
+        "페이지·표·문서번호": "UT-1(1,241기)·UT-2/2M(7,243기, 계 8,484기) 출고 원표 및 1942년 흑해 함대 UT-1b 50여 기 근접공격 개조 실전 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "Soviet Assault Gliders of World War II (A-7 · G-11 · KC-20) & Partisan Airlift Operations 1942–1944",
+      "author": "James E. Mrazek / Vladimir Kazakov / A. Krasilshchikov",
+      "date": "1977 / 2004",
+      "url_or_id": "Jane's / Eksmo",
+      "locator": "A-7(400~600기)·G-11(308~500기)·KC-20(68기) 생산량, 1942-11 스탈린그라드 부동액 공수 및 1943 벨라루스 파르티잔 보급 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1bsZXW_fqHFg9EWSmtwGECsHqkYMh32w6POW_7rejWig/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "Soviet Assault Gliders of World War II (A-7 · G-11 · KC-20) & Partisan Airlift Operations 1942–1944",
+        "작성 주체": "James E. Mrazek / Vladimir Kazakov / A. Krasilshchikov",
+        "작성일": "1977 / 2004",
+        "URL 또는 식별자": "Jane's / Eksmo",
+        "페이지·표·문서번호": "A-7(400~600기)·G-11(308~500기)·KC-20(68기) 생산량, 1942-11 스탈린그라드 부동액 공수 및 1943 벨라루스 파르티잔 보급 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "Lend-Lease Aircraft in World War II (소련 공여 18,300기 전체 통계 및 기종별 원표)",
+      "author": "Vladimir Kotelnikov / George Mellinger",
+      "date": "2010 / 2015",
+      "url_or_id": "Eksmo / Helion / Osprey",
+      "locator": "미국 14,126기·영국 4,171기(총 ~18,297~18,300기 도착 / ~18,700~19,000기 선적) 및 P-39(4,719)·P-63(2,397)·A-20(2,908)·허리케인(2,952)·스핏파이어(1,331) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "Lend-Lease Aircraft in World War II (소련 공여 18,300기 전체 통계 및 기종별 원표)",
+        "작성 주체": "Vladimir Kotelnikov / George Mellinger",
+        "작성일": "2010 / 2015",
+        "URL 또는 식별자": "Eksmo / Helion / Osprey",
+        "페이지·표·문서번호": "미국 14,126기·영국 4,171기(총 ~18,297~18,300기 도착 / ~18,700~19,000기 선적) 및 P-39(4,719)·P-63(2,397)·A-20(2,908)·허리케인(2,952)·스핏파이어(1,331) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "Red Stars 4: Lend-Lease Aircraft in Russia & Soviet Lend-Lease Fighter Aces",
+      "author": "Carl-Fredrik Geust & Gennadiy Petrov / George Mellinger",
+      "date": "2002 / 2006",
+      "url_or_id": "Apali / Osprey",
+      "locator": "ALSIB·페르시아·북극선단 수송로별 인도 대수, 소련 현지 허리케인 20mm ShVAK 개조 및 P-39/P-40/스핏파이어 부대 배치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "Red Stars 4: Lend-Lease Aircraft in Russia & Soviet Lend-Lease Fighter Aces",
+        "작성 주체": "Carl-Fredrik Geust & Gennadiy Petrov / George Mellinger",
+        "작성일": "2002 / 2006",
+        "URL 또는 식별자": "Apali / Osprey",
+        "페이지·표·문서번호": "ALSIB·페르시아·북극선단 수송로별 인도 대수, 소련 현지 허리케인 20mm ShVAK 개조 및 P-39/P-40/스핏파이어 부대 배치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "Soviet Combat Aircraft Production 1941–1945 & The Economics of World War II",
+      "author": "Vladimir Kotelnikov / Mark Harrison (편집)",
+      "date": "2012 / 1998",
+      "url_or_id": "Eksmo / Cambridge Univ. Press",
+      "locator": "전시 소련 자체 생산 157,261기 대 랜드리스 18,300기 비중(전체 10.4% · 전투기/폭격기 12.7~14%) 및 7대국 전시 항공기 총생산 비교 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "Soviet Combat Aircraft Production 1941–1945 & The Economics of World War II",
+        "작성 주체": "Vladimir Kotelnikov / Mark Harrison (편집)",
+        "작성일": "2012 / 1998",
+        "URL 또는 식별자": "Eksmo / Cambridge Univ. Press",
+        "페이지·표·문서번호": "전시 소련 자체 생산 157,261기 대 랜드리스 18,300기 비중(전체 10.4% · 전투기/폭격기 12.7~14%) 및 7대국 전시 항공기 총생산 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "Alaska-Siberia (ALSIB) Air Route 1942–1945 (제1공수사단 페리 비행 기록)",
+      "author": "Alexander Dolitsky / Blake Smith",
+      "date": "2002 / 2007",
+      "url_or_id": "Alaska-Siberia Research Center / History Press",
+      "locator": "ALSIB 루트 총 약 7,925~7,983기 공수, 사고 손실 ~133기(1% 미만) 및 P-39·P-63·C-47·A-20 릴레이 인도 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "Alaska-Siberia (ALSIB) Air Route 1942–1945 (제1공수사단 페리 비행 기록)",
+        "작성 주체": "Alexander Dolitsky / Blake Smith",
+        "작성일": "2002 / 2007",
+        "URL 또는 식별자": "Alaska-Siberia Research Center / History Press",
+        "페이지·표·문서번호": "ALSIB 루트 총 약 7,925~7,983기 공수, 사고 손실 ~133기(1% 미만) 및 P-39·P-63·C-47·A-20 릴레이 인도 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "RAF No. 151 Wing in Russia (1941 무르만스크 허리케인 전개) & Arctic Convoys Aircraft Deliveries",
+      "author": "Eric Carter & Antony Loveless / Richard Woodman",
+      "date": "2014 / 2004",
+      "url_or_id": "Pen & Sword / John Murray",
+      "locator": "1941-09 영국 제151비행단 무르만스크 허리케인 인계, 북극선단 PQ-17 등 해상 손실 및 스핏파이어 Mk Vb(143)·Mk IX(1,188) 인도 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "RAF No. 151 Wing in Russia (1941 무르만스크 허리케인 전개) & Arctic Convoys Aircraft Deliveries",
+        "작성 주체": "Eric Carter & Antony Loveless / Richard Woodman",
+        "작성일": "2014 / 2004",
+        "URL 또는 식별자": "Pen & Sword / John Murray",
+        "페이지·표·문서번호": "1941-09 영국 제151비행단 무르만스크 허리케인 인계, 북극선단 PQ-17 등 해상 손실 및 스핏파이어 Mk Vb(143)·Mk IX(1,188) 인도 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "Bell P-39 Airacobra Aces of World War 2 & Pokryshkin's Combat Records",
+      "author": "George Mellinger / Dmitriy Loza",
+      "date": "2001 / 2002",
+      "url_or_id": "Osprey / Univ. Press of Kansas",
+      "locator": "알렉산드르 포크리시킨 P-39 48기 격추(총 59기), 레치칼로프·굴라예프 등 제9근위전투사단 1943 쿠반 공중전 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "Bell P-39 Airacobra Aces of World War 2 & Pokryshkin's Combat Records",
+        "작성 주체": "George Mellinger / Dmitriy Loza",
+        "작성일": "2001 / 2002",
+        "URL 또는 식별자": "Osprey / Univ. Press of Kansas",
+        "페이지·표·문서번호": "알렉산드르 포크리시킨 P-39 48기 격추(총 59기), 레치칼로프·굴라예프 등 제9근위전투사단 1943 쿠반 공중전 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "Douglas A-20 Boston, North American B-25 Mitchell & Consolidated Catalina in Soviet Service",
+      "author": "Vladimir Kotelnikov / Miroslav Morozov",
+      "date": "2008~2014",
+      "url_or_id": "Eksmo / Midland",
+      "locator": "A-20(2,771~2,908기) 해군 VVS-VMF 2발 어뢰 탑재 대함 뇌격, B-25(862기) ADD 야간폭격, PBN-1(137)·PBY-6A(48) ASV 대잠레이더 운용 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "Douglas A-20 Boston, North American B-25 Mitchell & Consolidated Catalina in Soviet Service",
+        "작성 주체": "Vladimir Kotelnikov / Miroslav Morozov",
+        "작성일": "2008~2014",
+        "URL 또는 식별자": "Eksmo / Midland",
+        "페이지·표·문서번호": "A-20(2,771~2,908기) 해군 VVS-VMF 2발 어뢰 탑재 대함 뇌격, B-25(862기) ADD 야간폭격, PBN-1(137)·PBY-6A(48) ASV 대잠레이더 운용 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S8",
+      "title": "Soviet X-Planes & Early Soviet Jet Fighters (BI-1 · MiG-13 · Su-5 · I-185 · Su-6 · Tu-4 · A-40)",
+      "author": "Yefim Gordon & Bill Gunston",
+      "date": "2000 / 2002",
+      "url_or_id": "Midland Publishing",
+      "locator": "BI-1(7~9기 · 1942-05-15 초도비행 · 1943-03-27 바흐치반지 순직), MiG-13(I-250 825km/h), Su-5, Yak-3RD, I-225(726km/h), A-40 비행전차 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S8",
+        "문서명 / 저작물": "Soviet X-Planes & Early Soviet Jet Fighters (BI-1 · MiG-13 · Su-5 · I-185 · Su-6 · Tu-4 · A-40)",
+        "작성 주체": "Yefim Gordon & Bill Gunston",
+        "작성일": "2000 / 2002",
+        "URL 또는 식별자": "Midland Publishing",
+        "페이지·표·문서번호": "BI-1(7~9기 · 1942-05-15 초도비행 · 1943-03-27 바흐치반지 순직), MiG-13(I-250 825km/h), Su-5, Yak-3RD, I-225(726km/h), A-40 비행전차 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S9",
+      "title": "Tupolev Tu-4: The First Soviet Strategic Bomber (억류 미 B-29 4기 역설계) & Early Soviet Jet Development",
+      "author": "Yefim Gordon & Vladimir Rigmant",
+      "date": "2002 / 2005",
+      "url_or_id": "Midland Publishing",
+      "locator": "1944 연해주 불시착 미 B-29 4기 억류, 1945-06 스탈린 Tu-4 역설계 명령(1947-05 초도비행·847기 양산) 및 노획 독일 Jumo 004/BMW 003 제트엔진 전환 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S9",
+        "문서명 / 저작물": "Tupolev Tu-4: The First Soviet Strategic Bomber (억류 미 B-29 4기 역설계) & Early Soviet Jet Development",
+        "작성 주체": "Yefim Gordon & Vladimir Rigmant",
+        "작성일": "2002 / 2005",
+        "URL 또는 식별자": "Midland Publishing",
+        "페이지·표·문서번호": "1944 연해주 불시착 미 B-29 4기 억류, 1945-06 스탈린 Tu-4 역설계 명령(1947-05 초도비행·847기 양산) 및 노획 독일 Jumo 004/BMW 003 제트엔진 전환 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S10",
+      "title": "Polikarpov I-185 & Sukhoi Su-6 / Su-8 Prototypes (전선시험 및 미채택 경위)",
+      "author": "Mikhail Maslov / Yefim Gordon",
+      "date": "2004 / 2005",
+      "url_or_id": "Eksprint / Midland",
+      "locator": "I-185(시제 4~5기 · 1942-11~1943-01 칼리닌 전선 시험 · M-71 엔진 결함) 및 Su-6(시제 3기)·Su-8(시제 2기)·TIS(2기) 미채택 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S10",
+        "문서명 / 저작물": "Polikarpov I-185 & Sukhoi Su-6 / Su-8 Prototypes (전선시험 및 미채택 경위)",
+        "작성 주체": "Mikhail Maslov / Yefim Gordon",
+        "작성일": "2004 / 2005",
+        "URL 또는 식별자": "Eksprint / Midland",
+        "페이지·표·문서번호": "I-185(시제 4~5기 · 1942-11~1943-01 칼리닌 전선 시험 · M-71 엔진 결함) 및 Su-6(시제 3기)·Su-8(시제 2기)·TIS(2기) 미채택 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S11",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century (VVS 총생산·공여·손실 총결산)",
+      "author": "G. F. Krivosheev (편집) / TsAMO",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill Books / Olma-Press",
+      "locator": "전시 소련 항공기 총공급(국내 157,261 + 랜드리스 ~18,300 = ~175,561기) 및 1941~45 VVS 전투·비전투 손실 총계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1NYiQyiVZFH05OLI66Rj8ojLPTKpG73me1eXsiFJLNNY/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S11",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century (VVS 총생산·공여·손실 총결산)",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill Books / Olma-Press",
+        "페이지·표·문서번호": "전시 소련 항공기 총공급(국내 157,261 + 랜드리스 ~18,300 = ~175,561기) 및 1941~45 VVS 전투·비전투 손실 총계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-886",
+      "doc_id": "SU_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1kJ0DnD5uTgVvFX4TWvy4jn2Es8rW_99nCIMgMW1XSL8/edit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-441",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part1",
+  "topic": "BuShips 전시 피해복구 보고서(NARA RG 19) 기준 South Dakota 과달카날 피탄 수·기리시마 명중탄 및 항모 손실 세부 검증",
+  "detail": "제2차 과달카날 해전 South Dakota 당대 보고 42발 피탄 vs BuShips 실측 26~27발, Washington 16인치 기리시마 명중 9~20발 편차, 및 Lexington·Yorktown·Princeton·Franklin·Bunker Hill 손상 통제·전사자 세부 수치 대조 필요",
+  "method": "NARA RG 19 BuShips War Damage Reports 원문 및 공식 전사 부록 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-441_verified.md"
+}

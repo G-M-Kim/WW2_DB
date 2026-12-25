@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-837",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_18-air-bases-start",
+  "topic": "구이도니아 DSSE 초음속 풍동·수조 제원 및 피에르 루이지 네르비 설계 콘크리트 격납고 전체 완공 목록 대조",
+  "detail": "1940년 6월 10일 개전 시점 구이도니아 DSSE의 마하 2.7 초음속 풍동·수상기 수조 제원 및 오르베텔로·오르비에토·토레 델 라고 등 피에르 루이지 네르비(Pier Luigi Nervi) 설계 콘크리트 격납고 전체 완공 연도·제원 목록 대조",
+  "method": "Alegi·Ferrari·USAM 기술사료(S3·S7) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-837_verified.md"
+}

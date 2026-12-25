@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-224",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_09-scientific-personnel_part2",
+  "topic": "Part 2 항공·화포·기갑·대체에너지 공학자(9개 항목 11명) 및 생물학·의학·인문사회·비시 대조(8개 항목 10명) 1차 기록·저작 페이지 대조",
+  "detail": "비르키그트·브랑트·르뒤크·클레르제·블로슈/다소·드우아틴·브레게·포테즈·나에데르·케그레스·임베르 및 라몽·트레푸엘·보베·창크·모노·로베르 드브레·레비스트로스·빌드·레비츠키·카렐을 메타데이터 확인·2차 인용 상태로 수록(장 나에데르 생몰년 미확인 포함)",
+  "method": "Archives nationales·SHD Vincennes·Archives de l'Institut Pasteur·Nobel Prize Archive 및 Lage·Lacroze·Carlier·Morange·Drouard·Loyer·Abzac-Epezy 원문 페이지 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-224_verified.md"
+}

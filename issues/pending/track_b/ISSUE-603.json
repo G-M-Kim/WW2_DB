@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-603",
+  "registered_date": "2026-12-21",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_04-aircraft_part1",
+  "topic": "육군 전투기 9개 및 해군 전투기 8개 기종군(총 17개 항목) 아카이브 사진 식별자 미확인",
+  "detail": "Part 1 수록 육군 9개(Ki-10~Ki-102/109)·해군 8개(A5M~P1Y2-S/D4Y2-S) 전투기 기종군의 NARA(RG 342/18/80)·NHHC·IWM·JACAR 공식 사진 카탈로그 ID 미기재",
+  "method": "열람 상태 날조 금지 원칙 준수로 임의 기재 배제; NARA·NHHC·IWM·JACAR 디지털 아카이브 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/japan/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-603_verified.md"
+}

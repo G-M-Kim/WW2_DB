@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-072",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_07-combat-personnel_part1",
+  "topic": "Part 1 OKW·육군 지휘관 보직 일자, 하사금(Dotationen) 및 IMT/NMT·함부르크 재판 판결문 원문 대조",
+  "detail": "Part 1 수록 21개 항목(24명)의 정확한 보직 취임·해임 일자, 하사금 수령 내역 및 IMT(카이텔·요들)·NMT Case 7/12(레프·퀴흘러·호트·바이흐스)·영국 함부르크 재판(만슈타인) 원판결문 직접 열람 미완료",
+  "method": "BA-MA 인사기록, IMT/NMT 공식 기록집 및 Barnett·Wette·Melvin·Ueberschär 원문 페이지 직접 열람 교차 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-072_verified.md"
+}

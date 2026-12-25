@@ -1,0 +1,4 @@
+# media/timeline_photos.yaml — Track A 타임라인 스텝 사진 매니페스트 (2단계 대비)
+# ABSOLUTE RULE: Entries with status: "verified" are locked and NEVER overwritten or deleted.
+
+{}

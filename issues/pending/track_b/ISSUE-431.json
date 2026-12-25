@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-431",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_02-other-armored-vehicles_part1",
+  "topic": "소련·영연방 반궤도차 랜드리스(M5/M9·M14·M17·T48/SU-57) 미국 선적 대수 vs 수령국 실도착·개조 대수 검증",
+  "detail": "미국 선적 기준 T48/SU-57 650대·M17 1,000대·M2 342대·M5/M9 약 800+대 및 영국 M14 1,605대 중 약 1,400+대 M5 APC 전환 수량과 소련 GAU 실도착 통계 간 2~5% 수송 손실·집계 편차 존재",
+  "method": "NARA RG 156 랜드리스 선적 원장, 영국 IWM/War Office 개조 기록 및 소련 GAU 인수 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-states/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-431_verified.md"
+}

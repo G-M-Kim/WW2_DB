@@ -1,0 +1,1342 @@
+{
+  "doc_id": "SU_01-tanks",
+  "seq": 133,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "SU_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "00ba7615f0db6a9b"
+    },
+    {
+      "title": "SU_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "baabe5162896775a"
+    },
+    {
+      "title": "SU_01-tanks_part3",
+      "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "6325f17b254743a8"
+    },
+    {
+      "title": "SU_01-tanks_part4",
+      "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "ca1c931901fdc20c"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-857",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-857 (원문검증필요):** 러시아 국방부 중앙문서보관소(TsAMO, P1-S1) 및 인민전차공업위원회·GABTU 1차 공장 출고 원표(Svirin P1-S5·Kolomiets P1-S4/S7) 원문 대조 및 참고 문헌 P1-S1~P1-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-858",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-858 (수치불일치):** 1941-06-22 바르바로사 개전 당일 소련 전차 총보유(22,600 vs 23,106 vs 25,000+대) 세부 차종별 가동률, T-26(11,218 vs 12,000대)·BT-7 계열(5,328 vs 5,753대)·T-60(5,720 vs 6,292대)·T-50(65 vs 75대) 공장별 최종 생산 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-859",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-859 (아카이브검증필요):** 본 Part 1 수록 13개 전간기·탱켓·수륙양용·경전차·BT 쾌속전차 기종군(T-18, T-27, T-37A, T-38, T-40/40S, T-26 전 변형, T-50, T-60, T-70/70M, T-80, BT-2, BT-5, BT-7/7M/7A)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·핀란드 SA-kuva·Bundesarchiv) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-860",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-860 (원문검증필요):** 러시아 국방부 중앙문서보관소(TsAMO, P2-S1), 인민전차공업위원회(NKTPT) 공장별 출고 원장(Svirin P2-S5·Kolomiets P2-S6), 및 미 육군 애버딘 시험장(APG) 1942~43년 T-34 분해 평가 보고서(NARA RG 156, P2-S9) 원문 대조 및 참고 문헌 P2-S1~P2-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-861",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-861 (수치불일치):** T-34/76(35,120 vs 35,467대) 및 T-34-85 전시 생산량(1945-05/06 22,200~23,200 vs 1945-12 25,899대)의 6개 공장별(제183·STZ·제112·ChKZ·UZTM·제174) 연도별 정확 출고 원표, T-34-85 D-5T 초기형 정확 수량(255 vs 305대), T-44 종전 시점 완성 수량(190 vs 200대) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-862",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-862 (아카이브검증필요):** 본 Part 2 수록 8개 중형전차 기종군(T-28, T-28E, T-34/76 1940/41/42/43년형, T-34-57, OT-34/OT-34-85, T-34-85 D-5T, T-34-85 ZiS-S-53, T-44)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·핀란드 SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-863",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S2",
+        "P3-S3",
+        "P3-S4",
+        "P3-S5",
+        "P3-S6",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9",
+        "P3-S10",
+        "P3-S11",
+        "P3-S12",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-863 (원문검증필요):** 러시아 국방부 중앙문서보관소(TsAMO, P3-S1), LKZ(레닌그라드)·ChKZ(첼랴빈스크) 공장 출고 원장(Svirin P3-S4/S5·Kolomiets P3-S6), NIIBT 쿠빈카 122mm 실사격 시험 보고서(P3-S12) 및 미 애버딘 시험장 KV-1 보고서(NARA RG 156, P3-S9) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-864",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-864 (수치불일치):** KV-1/1E(3,115 vs 3,200대)·KV-2(204 vs 334대)·KV-1S(1,083 vs 1,232 vs 1,370대)·IS-1(107 vs 130대)·IS-2(전시 3,385 vs 1945 말 3,483대)·IS-3(1945-05 25~29대 및 1945-08 만주 실전 미투입 최종 검증) 공장별 월간 출고 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-865",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-865 (아카이브검증필요):** 본 Part 3 수록 9개 중전차 기종군(T-35, KV-1 1939~42/KV-1E, KV-2, KV-8/8S, KV-1S, KV-85, IS-1, IS-2 1943/1944, IS-3)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-866",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "linked_sources": [
+        "P4-S1",
+        "P4-S2",
+        "P4-S3",
+        "P4-S4",
+        "P4-S5",
+        "P4-S6",
+        "P4-S7",
+        "P4-S8",
+        "P4-S9",
+        "P4-S10",
+        "P4-S11",
+        "P4-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-866 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO, P4-S1), 인민전차공업위원회(NKTPT) SAU 출고 원장(Svirin P4-S4·Kolomiets P4-S3), 및 미 육군성·영국 전쟁성 랜드리스 공식 선적 원장(NARA / UK TNA WO 193, P4-S7) 원문 대조 및 참고 문헌 P4-S1~P4-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-867",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-867 (수치불일치):** 소련 전시 총생산량(102,000 vs 105,800 vs 119,000대), SAU 총생산(전시 21,000~22,500 vs 연말 누적 24,500~26,300대: SU-76M·SU-100·ISU-152 마감 기준 통일), 랜드리스 전차 선적 대 도착(12,460~12,700 vs 10,450~11,900대) 세부 선단별 격침 내역 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-868",
+      "doc_id": "SU_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "● **ISSUE-868 (아카이브검증필요):** 본 Part 4 수록 SAU 10개 기종군(ZiS-30, SU-76/76M, SU-76i, SU-122, SU-85/85M, SU-100, ZSU-37, SU-152, ISU-152, ISU-122/122S), 랜드리스 7개 기종군(Valentine, Matilda II, Churchill, Tetrarch/Cromwell, M3A1 Stuart, M3 Lee, M4A2 Sherman/M10), 및 시제품 11개 기종군(T-24/46, A-20/32, T-34M, T-43, SMK/T-100/SU-100Y, KV-3/4/5, KV-13, Object 701, KV-7/ISU-152-2/Object 704, A-40, T-54 시제)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카·IWM·NARA·BArch) 원문 카탈로그 조회 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century & Red Army Tank Inventory 1941–1945 (TsAMO 공식 통계)",
+      "author": "G. F. Krivosheev (편집) / M. Meltyukhov / TsAMO (중앙국방문서보관소)",
+      "date": "1997 / 2000~2008",
+      "url_or_id": "Greenhill Books / Eksmo",
+      "locator": "1941-06-22 소련 전차 총보유(22,600~23,106대, T-26 10,268·BT ~7,500·T-34/KV 1,861) 및 1941 하반기 ~20,500대 손실 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century & Red Army Tank Inventory 1941–1945 (TsAMO 공식 통계)",
+        "작성 주체": "G. F. Krivosheev (편집) / M. Meltyukhov / TsAMO (중앙국방문서보관소)",
+        "작성일": "1997 / 2000~2008",
+        "URL 또는 식별자": "Greenhill Books / Eksmo",
+        "페이지·표·문서번호": "1941-06-22 소련 전차 총보유(22,600~23,106대, T-26 10,268·BT ~7,500·T-34/KV 1,861) 및 1941 하반기 ~20,500대 손실 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Soviet Tanks and Combat Vehicles of World War Two & Armored Champion / T-26 · BT · T-60/70 Monographs",
+      "author": "Steven J. Zaloga & James Grandsen / Steven J. Zaloga",
+      "date": "1984 / 2015~2019",
+      "url_or_id": "Arms and Armour Press / Osprey Publishing",
+      "locator": "T-18·T-27·T-37/38/40·T-26·BT-2/5/7/7M·T-50·T-60·T-70·T-80 전 기종 제원·무장·장갑·생산량 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Soviet Tanks and Combat Vehicles of World War Two & Armored Champion / T-26 · BT · T-60/70 Monographs",
+        "작성 주체": "Steven J. Zaloga & James Grandsen / Steven J. Zaloga",
+        "작성일": "1984 / 2015~2019",
+        "URL 또는 식별자": "Arms and Armour Press / Osprey Publishing",
+        "페이지·표·문서번호": "T-18·T-27·T-37/38/40·T-26·BT-2/5/7/7M·T-50·T-60·T-70·T-80 전 기종 제원·무장·장갑·생산량 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Soviet Economy and the Red Army, 1930–1945 & Stalin's Tanks (Production & Industrial Mobilization)",
+      "author": "Walter S. Dunn / Mark Harrison / Mikhail Svirin",
+      "date": "1995~2008",
+      "url_or_id": "Praeger / Cambridge Univ. Press / Yauza",
+      "locator": "제1·2차 5개년 계획, 1941 우랄 대이전, 전시 총 전차·자주포 생산량(10.2만~10.6만 대) 및 GAZ 경전차 양산 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Soviet Economy and the Red Army, 1930–1945 & Stalin's Tanks (Production & Industrial Mobilization)",
+        "작성 주체": "Walter S. Dunn / Mark Harrison / Mikhail Svirin",
+        "작성일": "1995~2008",
+        "URL 또는 식별자": "Praeger / Cambridge Univ. Press / Yauza",
+        "페이지·표·문서번호": "제1·2차 5개년 계획, 1941 우랄 대이전, 전시 총 전차·자주포 생산량(10.2만~10.6만 대) 및 GAZ 경전차 양산 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "BT Fast Tank: The Red Army's Cavalry Tank 1931–45 & T-34 Design Origins (KhPZ Plant 183)",
+      "author": "Maxim Kolomiets / Steven J. Zaloga / Peter Samsonov",
+      "date": "2007~2016",
+      "url_or_id": "Frontovaya Illyustratsiya / Osprey",
+      "locator": "크리스티 M1931 도입, BT-2(620)·BT-5(1,884)·BT-7/7M/7A(5,328~5,753) 생산·할힌골·만주 작전 및 V-2 디젤 엔진 시험 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "BT Fast Tank: The Red Army's Cavalry Tank 1931–45 & T-34 Design Origins (KhPZ Plant 183)",
+        "작성 주체": "Maxim Kolomiets / Steven J. Zaloga / Peter Samsonov",
+        "작성일": "2007~2016",
+        "URL 또는 식별자": "Frontovaya Illyustratsiya / Osprey",
+        "페이지·표·문서번호": "크리스티 M1931 도입, BT-2(620)·BT-5(1,884)·BT-7/7M/7A(5,328~5,753) 생산·할힌골·만주 작전 및 V-2 디젤 엔진 시험 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Bronya Krepka: Istoriya Sovetskogo Tanka 1919–1937 & Bronevoy Shchit Stalina 1937–1943 (소련 전차사 정본)",
+      "author": "Mikhail Svirin",
+      "date": "2005 / 2006",
+      "url_or_id": "Yauza / Eksmo (Moskva)",
+      "locator": "GABTU·인민전차공업위원회 1차 공장 출고 원장 기반 T-18·T-26(11,218~12,000대)·T-50(65~75대)·T-40/60/70/80 정확 생산량 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Bronya Krepka: Istoriya Sovetskogo Tanka 1919–1937 & Bronevoy Shchit Stalina 1937–1943 (소련 전차사 정본)",
+        "작성 주체": "Mikhail Svirin",
+        "작성일": "2005 / 2006",
+        "URL 또는 식별자": "Yauza / Eksmo (Moskva)",
+        "페이지·표·문서번호": "GABTU·인민전차공업위원회 1차 공장 출고 원장 기반 T-18·T-26(11,218~12,000대)·T-50(65~75대)·T-40/60/70/80 정확 생산량 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Stumbling Colossus: The Red Army on the Eve of World War & Barbarossa Armored Battles 1941",
+      "author": "David M. Glantz / Alexei Isaev",
+      "date": "1998 / 2004~2010",
+      "url_or_id": "Univ. Press of Kansas / Yauza",
+      "locator": "1941-06-22 29개 기계화군단 노후율·부품/트럭/무전기 결여 및 비전투 기계고장 손실 비중 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Stumbling Colossus: The Red Army on the Eve of World War & Barbarossa Armored Battles 1941",
+        "작성 주체": "David M. Glantz / Alexei Isaev",
+        "작성일": "1998 / 2004~2010",
+        "URL 또는 식별자": "Univ. Press of Kansas / Yauza",
+        "페이지·표·문서번호": "1941-06-22 29개 기계화군단 노후율·부품/트럭/무전기 결여 및 비전투 기계고장 손실 비중 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Legkie Tanki Velikoy Otechestvennoy (T-40 · T-50 · T-60 · T-70 · T-80) & T-26 Light Tank",
+      "author": "Maxim Kolomiets / Mikhail Baryatinsky",
+      "date": "2003~2012",
+      "url_or_id": "Strategiya KM / Eksmo / Modelist-Konstruktor",
+      "locator": "아스트로프 설계 T-40/60/70/80 세부 변형·생산 편차(T-60 5,720 vs 6,292대, T-70 8,226~8,231대) 및 핀란드 노획(T-26·BT-42) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Legkie Tanki Velikoy Otechestvennoy (T-40 · T-50 · T-60 · T-70 · T-80) & T-26 Light Tank",
+        "작성 주체": "Maxim Kolomiets / Mikhail Baryatinsky",
+        "작성일": "2003~2012",
+        "URL 또는 식별자": "Strategiya KM / Eksmo / Modelist-Konstruktor",
+        "페이지·표·문서번호": "아스트로프 설계 T-40/60/70/80 세부 변형·생산 편차(T-60 5,720 vs 6,292대, T-70 8,226~8,231대) 및 핀란드 노획(T-26·BT-42) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Operation Barbarossa and Germany's Defeat in the East & Battle of Dubno–Brody (1941-06)",
+      "author": "David Stahel / Christer Bergström",
+      "date": "2009 / 2016",
+      "url_or_id": "Cambridge Univ. Press / Vaktel",
+      "locator": "1941년 6월 서부 5개 군관구 보유 전차(12,800~14,200대) 및 브로디-두브노 대격전 경·쾌속전차 손실 실태 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Operation Barbarossa and Germany's Defeat in the East & Battle of Dubno–Brody (1941-06)",
+        "작성 주체": "David Stahel / Christer Bergström",
+        "작성일": "2009 / 2016",
+        "URL 또는 식별자": "Cambridge Univ. Press / Vaktel",
+        "페이지·표·문서번호": "1941년 6월 서부 5개 군관구 보유 전차(12,800~14,200대) 및 브로디-두브노 대격전 경·쾌속전차 손실 실태 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Soviet Tank Units 1939–45 & Red Army Handbook 1939–1945",
+      "author": "Steven J. Zaloga & Leland S. Ness",
+      "date": "1998 / 2003",
+      "url_or_id": "Sutton Publishing / Osprey",
+      "locator": "소련 전차 제식 명명법(T/BT/KV/IS/SU/OT/Object) 및 1941~1945 기갑군단·전차여단 경전차 편제 변화 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Soviet Tank Units 1939–45 & Red Army Handbook 1939–1945",
+        "작성 주체": "Steven J. Zaloga & Leland S. Ness",
+        "작성일": "1998 / 2003",
+        "URL 또는 식별자": "Sutton Publishing / Osprey",
+        "페이지·표·문서번호": "소련 전차 제식 명명법(T/BT/KV/IS/SU/OT/Object) 및 1941~1945 기갑군단·전차여단 경전차 편제 변화 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "Spanish Civil War Armor & Nomonhan 1939 (T-26 & BT-5/7 실전 검증)",
+      "author": "Alvin D. Coox / Steven J. Zaloga / Antonio J. Candil",
+      "date": "1985 / 2010",
+      "url_or_id": "Stanford Univ. Press / Osprey",
+      "locator": "스페인 내전 공여 T-26(281대)·BT-5(50대) 및 1939 할힌골 전투 BT-5/7 화염병 피해·45mm 포 실전 전훈 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "Spanish Civil War Armor & Nomonhan 1939 (T-26 & BT-5/7 실전 검증)",
+        "작성 주체": "Alvin D. Coox / Steven J. Zaloga / Antonio J. Candil",
+        "작성일": "1985 / 2010",
+        "URL 또는 식별자": "Stanford Univ. Press / Osprey",
+        "페이지·표·문서번호": "스페인 내전 공여 T-26(281대)·BT-5(50대) 및 1939 할힌골 전투 BT-5/7 화염병 피해·45mm 포 실전 전훈 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "Armored Fighting Vehicles of World War II (7개국 전차 비교 표준 편람)",
+      "author": "Peter Chamberlain & Chris Ellis / Leland S. Ness",
+      "date": "1975 / 2002",
+      "url_or_id": "Jane's / Cassell",
+      "locator": "소련 Part 1 경·쾌속전차군(42,000~44,000대 합산)과 타 6개국(DE·FR·GB·US·JP·IT) 경전차 체급·무장·생산량 비교 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "Armored Fighting Vehicles of World War II (7개국 전차 비교 표준 편람)",
+        "작성 주체": "Peter Chamberlain & Chris Ellis / Leland S. Ness",
+        "작성일": "1975 / 2002",
+        "URL 또는 식별자": "Jane's / Cassell",
+        "페이지·표·문서번호": "소련 Part 1 경·쾌속전차군(42,000~44,000대 합산)과 타 6개국(DE·FR·GB·US·JP·IT) 경전차 체급·무장·생산량 비교 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Tank Production/Loss Ledgers",
+      "author": "G. F. Krivosheev (편집) / TsAMO (러시아 중앙국방문서보관소)",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill Books / Olma-Press",
+      "locator": "T-34 계열 전시 총생산(~57,300~58,700대) 및 회복 불능 총손실(~44,900대), 1941-06-22 T-28·T-34 배치 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Tank Production/Loss Ledgers",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO (러시아 중앙국방문서보관소)",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill Books / Olma-Press",
+        "페이지·표·문서번호": "T-34 계열 전시 총생산(~57,300~58,700대) 및 회복 불능 총손실(~44,900대), 1941-06-22 T-28·T-34 배치 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "T-34/76 Medium Tank 1941–45 · T-34-85 Medium Tank 1944–94 · Soviet Tanks and Combat Vehicles of World War Two",
+      "author": "Steven J. Zaloga & Peter Sarson / Steven J. Zaloga & James Grandsen",
+      "date": "1984 / 1994~1996",
+      "url_or_id": "Osprey Publishing / Arms and Armour Press",
+      "locator": "T-28/28E·T-34/76(1940~43)·T-34-57·OT-34·T-34-85(D-5T/ZiS-S-53)·T-44 제원·주포 관통력 및 생산 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "T-34/76 Medium Tank 1941–45 · T-34-85 Medium Tank 1944–94 · Soviet Tanks and Combat Vehicles of World War Two",
+        "작성 주체": "Steven J. Zaloga & Peter Sarson / Steven J. Zaloga & James Grandsen",
+        "작성일": "1984 / 1994~1996",
+        "URL 또는 식별자": "Osprey Publishing / Arms and Armour Press",
+        "페이지·표·문서번호": "T-28/28E·T-34/76(1940~43)·T-34-57·OT-34·T-34-85(D-5T/ZiS-S-53)·T-44 제원·주포 관통력 및 생산 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Soviet Economy and the Red Army, 1930–1945 & Accounting for War (우랄 대이전·T-34 단가/공수 통계)",
+      "author": "Walter S. Dunn / Mark Harrison",
+      "date": "1995 / 1996",
+      "url_or_id": "Praeger / Cambridge Univ. Press",
+      "locator": "1941 우랄바곤자보드 이전, 파톤 자동용접 도입 후 제작 공수(8,000→3,700인시) 및 단가(269,500→135,000루블) 감소 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Soviet Economy and the Red Army, 1930–1945 & Accounting for War (우랄 대이전·T-34 단가/공수 통계)",
+        "작성 주체": "Walter S. Dunn / Mark Harrison",
+        "작성일": "1995 / 1996",
+        "URL 또는 식별자": "Praeger / Cambridge Univ. Press",
+        "페이지·표·문서번호": "1941 우랄바곤자보드 이전, 파톤 자동용접 도입 후 제작 공수(8,000→3,700인시) 및 단가(269,500→135,000루블) 감소 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "T-34 Mythical Weapon & T-34 in Action / Tankograd (공장별 T-34 변형 및 실전 결함 검증)",
+      "author": "Robert Michulec & Miroslaw Zientarzewski / Peter Samsonov",
+      "date": "2006 / 2015~2020",
+      "url_or_id": "Airconnection / Tank Archives",
+      "locator": "A-20/A-32 개발 경위, 6개 공장별 T-34 세부 변형, 고경도 장갑 취성·파편 비산 및 애버딘 시험장 평가 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "T-34 Mythical Weapon & T-34 in Action / Tankograd (공장별 T-34 변형 및 실전 결함 검증)",
+        "작성 주체": "Robert Michulec & Miroslaw Zientarzewski / Peter Samsonov",
+        "작성일": "2006 / 2015~2020",
+        "URL 또는 식별자": "Airconnection / Tank Archives",
+        "페이지·표·문서번호": "A-20/A-32 개발 경위, 6개 공장별 T-34 세부 변형, 고경도 장갑 취성·파편 비산 및 애버딘 시험장 평가 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Bronevoy Shchit Stalina (1937–1943) & Stalnoi Kulak Stalina (1943–1955) (소련 전차사 정본)",
+      "author": "Mikhail Svirin",
+      "date": "2006 / 2007",
+      "url_or_id": "Yauza / Eksmo (Moskva)",
+      "locator": "GABTU·인민전차공업위원회 1차 출고 원장 기반 T-28(503대)·T-28E·T-34/76(35,120~35,467대)·T-34-57·T-44(1945-05 ~190대/총 1,823대) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Bronevoy Shchit Stalina (1937–1943) & Stalnoi Kulak Stalina (1943–1955) (소련 전차사 정본)",
+        "작성 주체": "Mikhail Svirin",
+        "작성일": "2006 / 2007",
+        "URL 또는 식별자": "Yauza / Eksmo (Moskva)",
+        "페이지·표·문서번호": "GABTU·인민전차공업위원회 1차 출고 원장 기반 T-28(503대)·T-28E·T-34/76(35,120~35,467대)·T-34-57·T-44(1945-05 ~190대/총 1,823대) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "T-34-85 (Frontovaya Illyustratsiya) & Sredniy Tank T-28 / T-34",
+      "author": "Maxim Kolomiets / Mikhail Baryatinsky",
+      "date": "2000~2012",
+      "url_or_id": "Strategiya KM / Eksmo / Yauza",
+      "locator": "제112공장 D-5T 선행형(255~305대), ZiS-S-53 양산형(1944~45), OT-34/OT-34-85(1,501대) 공장별 세부 출고표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "T-34-85 (Frontovaya Illyustratsiya) & Sredniy Tank T-28 / T-34",
+        "작성 주체": "Maxim Kolomiets / Mikhail Baryatinsky",
+        "작성일": "2000~2012",
+        "URL 또는 식별자": "Strategiya KM / Eksmo / Yauza",
+        "페이지·표·문서번호": "제112공장 D-5T 선행형(255~305대), ZiS-S-53 양산형(1944~45), OT-34/OT-34-85(1,501대) 공장별 세부 출고표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "T-34-85 vs Tiger I / Panther: Eastern Front 1944–45 & Armored Champion",
+      "author": "Steven J. Zaloga",
+      "date": "2010 / 2015",
+      "url_or_id": "Osprey Publishing / Stackpole Books",
+      "locator": "85mm ZiS-S-53(BR-365A/P) 대 티거 I·판터 실전 교전 관통력, 바그라티온·베를린·만주 T-34-85 운용 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "T-34-85 vs Tiger I / Panther: Eastern Front 1944–45 & Armored Champion",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2010 / 2015",
+        "URL 또는 식별자": "Osprey Publishing / Stackpole Books",
+        "페이지·표·문서번호": "85mm ZiS-S-53(BR-365A/P) 대 티거 I·판터 실전 교전 관통력, 바그라티온·베를린·만주 T-34-85 운용 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Sredniy Tank T-44 (T-44 중형전차 설계 및 전시 말기 배치 연구)",
+      "author": "Mikhail Baryatinsky / Maxim Kolomiets",
+      "date": "2005~2014",
+      "url_or_id": "Eksmo / Yauza",
+      "locator": "제75공장 하르키우 재건·V-44 횡치 디젤·토션바·전면 90mm 60°(유효 180mm) 장갑 및 1945년 근위전차여단 배치 실태 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Sredniy Tank T-44 (T-44 중형전차 설계 및 전시 말기 배치 연구)",
+        "작성 주체": "Mikhail Baryatinsky / Maxim Kolomiets",
+        "작성일": "2005~2014",
+        "URL 또는 식별자": "Eksmo / Yauza",
+        "페이지·표·문서번호": "제75공장 하르키우 재건·V-44 횡치 디젤·토션바·전면 90mm 60°(유효 180mm) 장갑 및 1945년 근위전차여단 배치 실태 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Aberdeen Proving Ground Report on Soviet T-34 Medium Tank & KV-1 Heavy Tank (1942–1943)",
+      "author": "미 육군 병기국 애버딘 시험장 (U.S. Army Ordnance, APG)",
+      "date": "1942-11 ~ 1943",
+      "url_or_id": "NARA RG 156 (APG Technical Intelligence Report)",
+      "locator": "소련 공여 T-34 1941년형 정밀 분해 시험 결과(포몬 에어필터 마모·4단 변속기·장갑 고경도 취성·용접 결함 vs 경사장갑·V-2 디젤·광폭 궤도 호평) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Aberdeen Proving Ground Report on Soviet T-34 Medium Tank & KV-1 Heavy Tank (1942–1943)",
+        "작성 주체": "미 육군 병기국 애버딘 시험장 (U.S. Army Ordnance, APG)",
+        "작성일": "1942-11 ~ 1943",
+        "URL 또는 식별자": "NARA RG 156 (APG Technical Intelligence Report)",
+        "페이지·표·문서번호": "소련 공여 T-34 1941년형 정밀 분해 시험 결과(포몬 에어필터 마모·4단 변속기·장갑 고경도 취성·용접 결함 vs 경사장갑·V-2 디젤·광폭 궤도 호평) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "Panzertruppen & German Intelligence Reports on T-34 (1941–1944)",
+      "author": "Thomas L. Jentz / Bundesarchiv-Militärarchiv (RH 10)",
+      "date": "1996",
+      "url_or_id": "Schiffer Publishing / BArch",
+      "locator": "1941년 'T-34 쇼크' 독일 기갑군 1차 보고서, 노획 T-34 747(r) 운용 및 1943 쿠르스크 판터·4호 전차 교전 평가 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "Panzertruppen & German Intelligence Reports on T-34 (1941–1944)",
+        "작성 주체": "Thomas L. Jentz / Bundesarchiv-Militärarchiv (RH 10)",
+        "작성일": "1996",
+        "URL 또는 식별자": "Schiffer Publishing / BArch",
+        "페이지·표·문서번호": "1941년 'T-34 쇼크' 독일 기갑군 1차 보고서, 노획 T-34 747(r) 운용 및 1943 쿠르스크 판터·4호 전차 교전 평가 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "World War II Tank Comparison Data (T-34-85 · Pz.IV · Panther · M4 Sherman)",
+      "author": "Steven J. Zaloga / Hilary Doyle & Thomas Jentz / R. P. Hunnicutt",
+      "date": "1978~2015",
+      "url_or_id": "Presidio / Osprey / Schiffer",
+      "locator": "4절 4대 주력 중형전차 제원·관통력·유효장갑·전시 생산량 교차 비교 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1qFZOZDDO3CCz3d4GNXfD77eFW8N3nYy8mQgNR6hDUdc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "World War II Tank Comparison Data (T-34-85 · Pz.IV · Panther · M4 Sherman)",
+        "작성 주체": "Steven J. Zaloga / Hilary Doyle & Thomas Jentz / R. P. Hunnicutt",
+        "작성일": "1978~2015",
+        "URL 또는 식별자": "Presidio / Osprey / Schiffer",
+        "페이지·표·문서번호": "4절 4대 주력 중형전차 제원·관통력·유효장갑·전시 생산량 교차 비교 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Heavy Tank Production/Loss Ledgers",
+      "author": "G. F. Krivosheev (편집) / TsAMO (중앙국방문서보관소)",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill Books / Olma-Press",
+      "locator": "1941-06-22 T-35(48대 투입)·KV-1/2(636대 인도·508대 서부 배치) 및 KV·IS 전시 총생산/손실 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Heavy Tank Production/Loss Ledgers",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO (중앙국방문서보관소)",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill Books / Olma-Press",
+        "페이지·표·문서번호": "1941-06-22 T-35(48대 투입)·KV-1/2(636대 인도·508대 서부 배치) 및 KV·IS 전시 총생산/손실 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "KV-1 & 2 Heavy Tanks 1939–45 · IS-2 Heavy Tank 1944–73 · Soviet Heavy Tanks",
+      "author": "Steven J. Zaloga & Jim Kinnear / Peter Sarson",
+      "date": "1994~1995",
+      "url_or_id": "Osprey Publishing (New Vanguard)",
+      "locator": "T-35·KV-1/1E·KV-2·KV-8·KV-1S·KV-85·IS-1·IS-2(1943/44)·IS-3 제원·122mm D-25T 관통력·근위중전차연대 편제 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "KV-1 & 2 Heavy Tanks 1939–45 · IS-2 Heavy Tank 1944–73 · Soviet Heavy Tanks",
+        "작성 주체": "Steven J. Zaloga & Jim Kinnear / Peter Sarson",
+        "작성일": "1994~1995",
+        "URL 또는 식별자": "Osprey Publishing (New Vanguard)",
+        "페이지·표·문서번호": "T-35·KV-1/1E·KV-2·KV-8·KV-1S·KV-85·IS-1·IS-2(1943/44)·IS-3 제원·122mm D-25T 관통력·근위중전차연대 편제 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The Soviet Economy and the Red Army, 1930–1945 & Tankograd (ChKZ Chelyabinsk Production)",
+      "author": "Walter S. Dunn / Mark Harrison / Maxim Kolomiets",
+      "date": "1995~2010",
+      "url_or_id": "Praeger / Yauza",
+      "locator": "첼랴빈스크 키로프 공장(ChKZ '탄코그라드')의 KV·IS 중전차 대량생산 통계(독일 티거 I+II 대비 4.5배) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The Soviet Economy and the Red Army, 1930–1945 & Tankograd (ChKZ Chelyabinsk Production)",
+        "작성 주체": "Walter S. Dunn / Mark Harrison / Maxim Kolomiets",
+        "작성일": "1995~2010",
+        "URL 또는 식별자": "Praeger / Yauza",
+        "페이지·표·문서번호": "첼랴빈스크 키로프 공장(ChKZ '탄코그라드')의 KV·IS 중전차 대량생산 통계(독일 티거 I+II 대비 4.5배) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Bronya Krepka (1919–1937) & Bronevoy Shchit Stalina (1937–1943)",
+      "author": "Mikhail Svirin",
+      "date": "2005 / 2006",
+      "url_or_id": "Yauza / Eksmo (Moskva)",
+      "locator": "T-35(61대+시제 2), 겨울전쟁 SMK·T-100 대 KV-1 시험, LKZ 1차 원장 기반 KV-2 정확 생산량(204대)·KV-1/1E/8 생산 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Bronya Krepka (1919–1937) & Bronevoy Shchit Stalina (1937–1943)",
+        "작성 주체": "Mikhail Svirin",
+        "작성일": "2005 / 2006",
+        "URL 또는 식별자": "Yauza / Eksmo (Moskva)",
+        "페이지·표·문서번호": "T-35(61대+시제 2), 겨울전쟁 SMK·T-100 대 KV-1 시험, LKZ 1차 원장 기반 KV-2 정확 생산량(204대)·KV-1/1E/8 생산 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Stalnoi Kulak Stalina (1943–1955) & Istoriya Sovetskogo Tyazhelogo Tanka (IS-1 · IS-2 · IS-3)",
+      "author": "Mikhail Svirin / Mikhail Baryatinsky",
+      "date": "2007~2012",
+      "url_or_id": "Yauza / Eksmo",
+      "locator": "KV-85(148대)·IS-1(107대)·IS-2(1943/44 전시 3,385~3,395대/1945 말 3,475~3,483대)·IS-3(1945-05 25~29대/총 2,311대) 출고 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Stalnoi Kulak Stalina (1943–1955) & Istoriya Sovetskogo Tyazhelogo Tanka (IS-1 · IS-2 · IS-3)",
+        "작성 주체": "Mikhail Svirin / Mikhail Baryatinsky",
+        "작성일": "2007~2012",
+        "URL 또는 식별자": "Yauza / Eksmo",
+        "페이지·표·문서번호": "KV-85(148대)·IS-1(107대)·IS-2(1943/44 전시 3,385~3,395대/1945 말 3,475~3,483대)·IS-3(1945-05 25~29대/총 2,311대) 출고 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "KV: Klim Voroshilov (Frontovaya Illyustratsiya) & Istoriya Tanka KV",
+      "author": "Maxim Kolomiets",
+      "date": "2001~2012",
+      "url_or_id": "Strategiya KM / Eksmo",
+      "locator": "1941-06 라세이냐이 전투(제6기갑사단 대 단일 KV 전차 — KV-1 vs KV-2 고증), 1941-08 콜로바노프 전투, KV-1S 경량화 및 KV-8/8S 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "KV: Klim Voroshilov (Frontovaya Illyustratsiya) & Istoriya Tanka KV",
+        "작성 주체": "Maxim Kolomiets",
+        "작성일": "2001~2012",
+        "URL 또는 식별자": "Strategiya KM / Eksmo",
+        "페이지·표·문서번호": "1941-06 라세이냐이 전투(제6기갑사단 대 단일 KV 전차 — KV-1 vs KV-2 고증), 1941-08 콜로바노프 전투, KV-1S 경량화 및 KV-8/8S 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "IS-2 vs Tiger II: Eastern Front 1944–45 & Heavy Tank IS-2 (Sandomierz & Berlin)",
+      "author": "Steven J. Zaloga / Maxim Kolomiets",
+      "date": "2008~2016",
+      "url_or_id": "Osprey Publishing / Yauza",
+      "locator": "122mm D-25T(BR-471/471B·OF-471) 선정 경위, 1944-08 산도미에시 교두보 IS-2 대 티거 II 첫 교전 및 1945 베를린 시가전 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "IS-2 vs Tiger II: Eastern Front 1944–45 & Heavy Tank IS-2 (Sandomierz & Berlin)",
+        "작성 주체": "Steven J. Zaloga / Maxim Kolomiets",
+        "작성일": "2008~2016",
+        "URL 또는 식별자": "Osprey Publishing / Yauza",
+        "페이지·표·문서번호": "122mm D-25T(BR-471/471B·OF-471) 선정 경위, 1944-08 산도미에시 교두보 IS-2 대 티거 II 첫 교전 및 1945 베를린 시가전 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Tyazhelyy Tank IS-3 (Object 703) & Cold War Heavy Tank Shock (1945 Berlin Victory Parade)",
+      "author": "Mikhail Baryatinsky / Maxim Kolomiets",
+      "date": "2000~2014",
+      "url_or_id": "Modelist-Konstruktor / Yauza",
+      "locator": "IS-3 쐐기형 장갑('슈치 노스' 110mm 복합경사)·반구형 포탑 제원, 1945-09-07 베를린 열병식 52대 공개 및 초기 용접 결함(IS-3M 개수) 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Tyazhelyy Tank IS-3 (Object 703) & Cold War Heavy Tank Shock (1945 Berlin Victory Parade)",
+        "작성 주체": "Mikhail Baryatinsky / Maxim Kolomiets",
+        "작성일": "2000~2014",
+        "URL 또는 식별자": "Modelist-Konstruktor / Yauza",
+        "페이지·표·문서번호": "IS-3 쐐기형 장갑('슈치 노스' 110mm 복합경사)·반구형 포탑 제원, 1945-09-07 베를린 열병식 52대 공개 및 초기 용접 결함(IS-3M 개수) 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Aberdeen Proving Ground Report on Soviet KV-1 Heavy Tank (1942–1943)",
+      "author": "미 육군 병기국 애버딘 시험장 (U.S. Army Ordnance, APG)",
+      "date": "1942-11 ~ 1943",
+      "url_or_id": "NARA RG 156 (APG Technical Report)",
+      "locator": "소련 공여 KV-1 정밀 분해 시험 결과(구동계·변속기 과부하 및 장갑 품질 평가) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Aberdeen Proving Ground Report on Soviet KV-1 Heavy Tank (1942–1943)",
+        "작성 주체": "미 육군 병기국 애버딘 시험장 (U.S. Army Ordnance, APG)",
+        "작성일": "1942-11 ~ 1943",
+        "URL 또는 식별자": "NARA RG 156 (APG Technical Report)",
+        "페이지·표·문서번호": "소련 공여 KV-1 정밀 분해 시험 결과(구동계·변속기 과부하 및 장갑 품질 평가) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "Panzertruppen & Schwere Panzer-Abteilung 501/502/503 Combat Reports (1941–1945)",
+      "author": "Thomas L. Jentz / Wolfgang Schneider",
+      "date": "1996 / 2000",
+      "url_or_id": "Schiffer Publishing / Stackpole",
+      "locator": "1941년 독일 제6기갑사단 라세이냐이 전투 일지 및 1944-08 산도미에시 제501중전차대대 티거 II 대 IS-2 교전 독일 측 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "Panzertruppen & Schwere Panzer-Abteilung 501/502/503 Combat Reports (1941–1945)",
+        "작성 주체": "Thomas L. Jentz / Wolfgang Schneider",
+        "작성일": "1996 / 2000",
+        "URL 또는 식별자": "Schiffer Publishing / Stackpole",
+        "페이지·표·문서번호": "1941년 독일 제6기갑사단 라세이냐이 전투 일지 및 1944-08 산도미에시 제501중전차대대 티거 II 대 IS-2 교전 독일 측 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S12",
+      "title": "Comparative Heavy Tank Trials & Kubinka Proving Ground Reports (1943–1945)",
+      "author": "Peter Samsonov (Tank Archives) / NIIBT Kubinka",
+      "date": "1943~1945 / 2015~2020",
+      "url_or_id": "NIIBT 쿠빈카 시험 보고서 (2차 번역·정리)",
+      "locator": "122mm D-25T의 노획 판터·티거 I·티거 II 실사격 관통·장갑 파열(용접부 붕괴) 시험 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1S-ucAG6IoXtCEx3PFMec9X93M2zVmpfk8hokTOogYfU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S12",
+        "문서명 / 저작물": "Comparative Heavy Tank Trials & Kubinka Proving Ground Reports (1943–1945)",
+        "작성 주체": "Peter Samsonov (Tank Archives) / NIIBT Kubinka",
+        "작성일": "1943~1945 / 2015~2020",
+        "URL 또는 식별자": "NIIBT 쿠빈카 시험 보고서 (2차 번역·정리)",
+        "페이지·표·문서번호": "122mm D-25T의 노획 판터·티거 I·티거 II 실사격 관통·장갑 파열(용접부 붕괴) 시험 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Armored Production/Loss Statistics",
+      "author": "G. F. Krivosheev (편집) / TsAMO (중앙국방문서보관소)",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill Books / Olma-Press",
+      "locator": "소련 전시 총생산(102,000~106,000대), 총손실(96,500대: 경 35,800·중형 44,900·중 5,200+·SAU 10,600+) 및 랜드리스 수령 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century & TsAMO Armored Production/Loss Statistics",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO (중앙국방문서보관소)",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill Books / Olma-Press",
+        "페이지·표·문서번호": "소련 전시 총생산(102,000~106,000대), 총손실(96,500대: 경 35,800·중형 44,900·중 5,200+·SAU 10,600+) 및 랜드리스 수령 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "Soviet Tanks and Combat Vehicles of World War Two & Red Army Self-Propelled Guns 1941–45",
+      "author": "Steven J. Zaloga & James Grandsen / Steven J. Zaloga",
+      "date": "1984 / 2014~2019",
+      "url_or_id": "Arms and Armour Press / Osprey Publishing",
+      "locator": "ZiS-30·SU-76/76M·SU-76i·SU-122·SU-85/85M·SU-100·ZSU-37·SU-152·ISU-152·ISU-122/122S 및 11개 시제품 제원·생산량 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "Soviet Tanks and Combat Vehicles of World War Two & Red Army Self-Propelled Guns 1941–45",
+        "작성 주체": "Steven J. Zaloga & James Grandsen / Steven J. Zaloga",
+        "작성일": "1984 / 2014~2019",
+        "URL 또는 식별자": "Arms and Armour Press / Osprey Publishing",
+        "페이지·표·문서번호": "ZiS-30·SU-76/76M·SU-76i·SU-122·SU-85/85M·SU-100·ZSU-37·SU-152·ISU-152·ISU-122/122S 및 11개 시제품 제원·생산량 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "Samokhodki Velikoy Otechestvennoy (SU-76 · SU-85 · SU-100 · SU-122 · SU-152 · ISU-152/122)",
+      "author": "Maxim Kolomiets / Mikhail Baryatinsky",
+      "date": "2002~2013",
+      "url_or_id": "Strategiya KM / Yauza / Eksmo",
+      "locator": "GAZ SU-76M(12,671~14,292대), UZTM SU-122(636~638)·SU-85(2,337~2,652)·SU-100(1,675~2,495), ChKZ SU-152(670)·ISU-152/122 출고 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "Samokhodki Velikoy Otechestvennoy (SU-76 · SU-85 · SU-100 · SU-122 · SU-152 · ISU-152/122)",
+        "작성 주체": "Maxim Kolomiets / Mikhail Baryatinsky",
+        "작성일": "2002~2013",
+        "URL 또는 식별자": "Strategiya KM / Yauza / Eksmo",
+        "페이지·표·문서번호": "GAZ SU-76M(12,671~14,292대), UZTM SU-122(636~638)·SU-85(2,337~2,652)·SU-100(1,675~2,495), ChKZ SU-152(670)·ISU-152/122 출고 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "Samokhodki Stalina: Istoriya Sovetskoy SAU 1919–1945 & Stalnoi Kulak Stalina",
+      "author": "Mikhail Svirin",
+      "date": "2007 / 2008",
+      "url_or_id": "Yauza / Eksmo (Moskva)",
+      "locator": "인민전차공업위원회(NKTPT) 1차 공장 출고 원장 기반 SAU 전 기종 및 시제품(A-20/32·T-34M·T-43·KV-3/4/5/13·Object 701/704·T-54) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "Samokhodki Stalina: Istoriya Sovetskoy SAU 1919–1945 & Stalnoi Kulak Stalina",
+        "작성 주체": "Mikhail Svirin",
+        "작성일": "2007 / 2008",
+        "URL 또는 식별자": "Yauza / Eksmo (Moskva)",
+        "페이지·표·문서번호": "인민전차공업위원회(NKTPT) 1차 공장 출고 원장 기반 SAU 전 기종 및 시제품(A-20/32·T-34M·T-43·KV-3/4/5/13·Object 701/704·T-54) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "Captured German Armor in Red Army Service (SU-76i · T-III · T-IV · T-V) & Experimental Soviet Tanks",
+      "author": "Maxim Kolomiets / Yuri Pasholok",
+      "date": "2006~2018",
+      "url_or_id": "Frontovaya Illyustratsiya / Tactical Press",
+      "locator": "제37공장 SU-76i 201대 개조 원장, 노획 판터 운용 부대 일지, SMK·T-100·SU-100Y·A-40 활공전차 시험 보고서 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "Captured German Armor in Red Army Service (SU-76i · T-III · T-IV · T-V) & Experimental Soviet Tanks",
+        "작성 주체": "Maxim Kolomiets / Yuri Pasholok",
+        "작성일": "2006~2018",
+        "URL 또는 식별자": "Frontovaya Illyustratsiya / Tactical Press",
+        "페이지·표·문서번호": "제37공장 SU-76i 201대 개조 원장, 노획 판터 운용 부대 일지, SMK·T-100·SU-100Y·A-40 활공전차 시험 보고서 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "Red Army Lend-Lease Tanks & Commanding the Red Army's Sherman Tanks (Emcha)",
+      "author": "Alexander Hill / Dmitriy Loza (편역 James Gebhardt) / Mikhail Baryatinsky",
+      "date": "1996 / 2007~2010",
+      "url_or_id": "Univ. of Nebraska Press / Journal of Slavic Military Studies / Yauza",
+      "locator": "미·영·캐나다 랜드리스 선적(12,460~12,700대) 대 도착(10,450~11,900대), 1941~42 비중(30~40%) 및 M4A2(76)W 근위기계화군단 실전 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "Red Army Lend-Lease Tanks & Commanding the Red Army's Sherman Tanks (Emcha)",
+        "작성 주체": "Alexander Hill / Dmitriy Loza (편역 James Gebhardt) / Mikhail Baryatinsky",
+        "작성일": "1996 / 2007~2010",
+        "URL 또는 식별자": "Univ. of Nebraska Press / Journal of Slavic Military Studies / Yauza",
+        "페이지·표·문서번호": "미·영·캐나다 랜드리스 선적(12,460~12,700대) 대 도착(10,450~11,900대), 1941~42 비중(30~40%) 및 M4A2(76)W 근위기계화군단 실전 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "Lend-Lease Shipments, World War II (Section III-A: Ordnance — General Supply to USSR)",
+      "author": "미 육군성 (U.S. War Department) / 영국 전쟁성 (UK War Office)",
+      "date": "1946",
+      "url_or_id": "NARA / UK TNA (WO 193)",
+      "locator": "미국 M4A2(4,102)·M3A1(1,676)·M3 Lee(1,386)·M10(52) 및 영국·캐나다 Valentine(3,782)·Matilda(1,084)·Churchill(301~344) 공식 선적/격침 원장 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "Lend-Lease Shipments, World War II (Section III-A: Ordnance — General Supply to USSR)",
+        "작성 주체": "미 육군성 (U.S. War Department) / 영국 전쟁성 (UK War Office)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA / UK TNA (WO 193)",
+        "페이지·표·문서번호": "미국 M4A2(4,102)·M3A1(1,676)·M3 Lee(1,386)·M10(52) 및 영국·캐나다 Valentine(3,782)·Matilda(1,084)·Churchill(301~344) 공식 선적/격침 원장 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S8",
+      "title": "The Economics of World War II & Accounting for War (7대 참전국 전시 생산 총괄 비교)",
+      "author": "Mark Harrison (편집) / Richard Overy",
+      "date": "1998 / 1995",
+      "url_or_id": "Cambridge Univ. Press / Pimlico",
+      "locator": "4.2절 7대 참전국(SU·US·DE·GB·FR·JP·IT) 전시 전차·자주포 총생산량 및 산업 효율 비교 표준 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S8",
+        "문서명 / 저작물": "The Economics of World War II & Accounting for War (7대 참전국 전시 생산 총괄 비교)",
+        "작성 주체": "Mark Harrison (편집) / Richard Overy",
+        "작성일": "1998 / 1995",
+        "URL 또는 식별자": "Cambridge Univ. Press / Pimlico",
+        "페이지·표·문서번호": "4.2절 7대 참전국(SU·US·DE·GB·FR·JP·IT) 전시 전차·자주포 총생산량 및 산업 효율 비교 표준 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S11",
+      "title": "Kursk 1943 & Operation Spring Awakening 1945 (SU-152 · SU-100 · ISU-152 실전 전훈)",
+      "author": "David M. Glantz & Jonathan M. House / Steven J. Zaloga",
+      "date": "1999 / 2015",
+      "url_or_id": "Univ. Press of Kansas / Osprey",
+      "locator": "1943-07 쿠르스크 SU-152 '즈베로보이' 전과 및 1945-03 헝가리 발라톤 호수 SU-100 독일 기갑 반격 저지 실전 검증 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S11",
+        "문서명 / 저작물": "Kursk 1943 & Operation Spring Awakening 1945 (SU-152 · SU-100 · ISU-152 실전 전훈)",
+        "작성 주체": "David M. Glantz & Jonathan M. House / Steven J. Zaloga",
+        "작성일": "1999 / 2015",
+        "URL 또는 식별자": "Univ. Press of Kansas / Osprey",
+        "페이지·표·문서번호": "1943-07 쿠르스크 SU-152 '즈베로보이' 전과 및 1945-03 헝가리 발라톤 호수 SU-100 독일 기갑 반격 저지 실전 검증 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S12",
+      "title": "Armored Champion: The Top Tanks of World War II (7대국 전차 종합 평가)",
+      "author": "Steven J. Zaloga",
+      "date": "2015",
+      "url_or_id": "Stackpole Books",
+      "locator": "소련 전차·자주포 총생산, 7대국 기갑전력 종합 비교 및 T-34/IS-2/M4/Panther 역사적 평가 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_01-tanks_part4",
+        "drive_url": "https://docs.google.com/document/d/1QcUtBeD_SeysqktpVQdPfzVYpz44cuPocQcwWlVyiXI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S12",
+        "문서명 / 저작물": "Armored Champion: The Top Tanks of World War II (7대국 전차 종합 평가)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2015",
+        "URL 또는 식별자": "Stackpole Books",
+        "페이지·표·문서번호": "소련 전차·자주포 총생산, 7대국 기갑전력 종합 비교 및 T-34/IS-2/M4/Panther 역사적 평가 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-856",
+      "doc_id": "SU_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1vTwO1Q9sEzK4iXQGPhU9TIAt7VBdmxVWC00kWQ3wem0/edit"
+      }
+    }
+  ]
+}

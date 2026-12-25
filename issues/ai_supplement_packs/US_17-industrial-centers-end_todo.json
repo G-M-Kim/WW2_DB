@@ -1,0 +1,243 @@
+{
+  "doc_id": "US_17-industrial-centers-end",
+  "seq": 83,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/17-industrial-centers-end.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_17-industrial-centers-end",
+      "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "f5ecee75f7b12848"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-548",
+      "doc_id": "US_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-548: WPB 최종 보고서(Krug, 1945-10, S1) 및 1947년 미국 제조업 센서스(S2) 원문 표 직접 열람으로 21개 가동 본토 공업단지(01~18 및 19-A/B/C)의 1941 대비 1945 물리적 설비 확장률(%)과 1945-08/09 실질 가동률(%) 및 고용 변동 원표 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-549",
+      "doc_id": "US_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "linked_sources": [
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-549: 방위공장공사(DPC) 최종 보고서 및 전쟁자산청(WAA) 처분 원표(S2) 직접 대조로 시카고 닷지-시카고, 포드 윌로우 런(1945-06-28 종료), 유타 제네바 제철소, 남부 캘리포니아 폰타나 제철소, 걸프 연안 GR-S 공장군의 투자액·생산량·전후 매각 내역 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-550",
+      "doc_id": "US_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-550: 신설 3대 권역(19-A 텍사스-오클라호마 폭격기 벨트 15만+명, 19-B 맨해튼 프로젝트 오크리지·핸포드·로스앨러모스 12.5만~13만 명, 19-C 내륙 LST·보크사이트·탄약 공창 8만~12만 명)의 1945-08 시점 정확한 고용·가동률 1차 원문(S4, S5, S6) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-551",
+      "doc_id": "US_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-551: 1945-08/09 시점 미국의 전 세계 제조업 점유율(45~50% 추산), VE-Day/VJ-Day 군수 계약 취소 총액(200억~350억 달러) 및 20번 항목(필리핀 마닐라/카비테 파괴율 80%+ vs 하와이 진주만 수리공창 200%+ 확장) 1차 사료 원문 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Wartime Production Achievements and the Reconversion Outlook (WPB Final Report) & Industrial Mobilization for War (Vol. I)",
+      "author": "War Production Board (J. A. Krug) / Civilian Production Administration",
+      "date": "1945-10 / 1947",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "1941~45 물리적 설비 순확장(250억$), 1945-08 계약 취소(200~350억$), 지역별 생산·가동률 및 민수 재전환 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Wartime Production Achievements and the Reconversion Outlook (WPB Final Report) & Industrial Mobilization for War (Vol. I)",
+        "작성 주체": "War Production Board (J. A. Krug) / Civilian Production Administration",
+        "작성일": "1945-10 / 1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "1941~45 물리적 설비 순확장(250억$), 1945-08 계약 취소(200~350억$), 지역별 생산·가동률 및 민수 재전환 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Census of Manufactures: 1947 (Vol. I–III, 1939 vs 1947 Comparison) & Defense Plant Corporation Final Reports (RFC)",
+      "author": "U.S. Bureau of the Census / Reconstruction Finance Corp.",
+      "date": "1949~1950 / 1946",
+      "url_or_id": "U.S. Government Printing Office",
+      "locator": "1939→1947 주별·공업지역별 제조업 고용/부가가치 변동, 2,300여 개 DPC 공장(제네바 제철·닷지-시카고·포트워스·GR-S) 매각/폐쇄 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Census of Manufactures: 1947 (Vol. I–III, 1939 vs 1947 Comparison) & Defense Plant Corporation Final Reports (RFC)",
+        "작성 주체": "U.S. Bureau of the Census / Reconstruction Finance Corp.",
+        "작성일": "1949~1950 / 1946",
+        "URL 또는 식별자": "U.S. Government Printing Office",
+        "페이지·표·문서번호": "1939→1947 주별·공업지역별 제조업 고용/부가가치 변동, 2,300여 개 DPC 공장(제네바 제철·닷지-시카고·포트워스·GR-S) 매각/폐쇄 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The American West Transformed: The Impact of the Second World War & World War II and the American Sunbelt",
+      "author": "Gerald D. Nash / Roger W. Lotchin (편집)",
+      "date": "1985 / 1992",
+      "url_or_id": "Indiana Univ. Press / Univ. of Illinois Press",
+      "locator": "남부 캘리포니아(폰타나 제철·항공 40만+), 베이 에어리어(30만+), 태평양 북서부, 걸프 연안 석유화학·마그네슘, 산악 서부 확장 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The American West Transformed: The Impact of the Second World War & World War II and the American Sunbelt",
+        "작성 주체": "Gerald D. Nash / Roger W. Lotchin (편집)",
+        "작성일": "1985 / 1992",
+        "URL 또는 식별자": "Indiana Univ. Press / Univ. of Illinois Press",
+        "페이지·표·문서번호": "남부 캘리포니아(폰타나 제철·항공 40만+), 베이 에어리어(30만+), 태평양 북서부, 걸프 연안 석유화학·마그네슘, 산악 서부 확장 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Buying Aircraft (CMH) & The Ordnance Department (CMH) & Detroit's Arsenal",
+      "author": "Irving Brinton Holley Jr. / Thomson & Mayo / Charles K. Hyde",
+      "date": "1960~2013",
+      "url_or_id": "U.S. Army CMH / Wayne State Univ. Press",
+      "locator": "윌로우 런 1945-06-28 종료, 닷지-시카고 18,413기, 위치토 1,644기, 오마하 536기, 마리에타 668기, 포트워스 3,034기 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Buying Aircraft (CMH) & The Ordnance Department (CMH) & Detroit's Arsenal",
+        "작성 주체": "Irving Brinton Holley Jr. / Thomson & Mayo / Charles K. Hyde",
+        "작성일": "1960~2013",
+        "URL 또는 식별자": "U.S. Army CMH / Wayne State Univ. Press",
+        "페이지·표·문서번호": "윌로우 런 1945-06-28 종료, 닷지-시카고 18,413기, 위치토 1,644기, 오마하 536기, 마리에타 668기, 포트워스 3,034기 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission & U.S. Navy Yards Wartime Reports",
+      "author": "Frederic C. Lane / U.S. Navy BuShips",
+      "date": "1951 / 1946",
+      "url_or_id": "Johns Hopkins Univ. Press / U.S. GPO",
+      "locator": "카이저 리치먼드(747척)·밴쿠버(CVE 50척)·베슬리헴 페어필드(384척)·배스(82척)·포츠머스(79척)·내륙 LST·마닐라/카비테 파괴 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission & U.S. Navy Yards Wartime Reports",
+        "작성 주체": "Frederic C. Lane / U.S. Navy BuShips",
+        "작성일": "1951 / 1946",
+        "URL 또는 식별자": "Johns Hopkins Univ. Press / U.S. GPO",
+        "페이지·표·문서번호": "카이저 리치먼드(747척)·밴쿠버(CVE 50척)·베슬리헴 페어필드(384척)·배스(82척)·포츠머스(79척)·내륙 LST·마닐라/카비테 파괴 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The New World, 1939–1946 (History of the U.S. Atomic Energy Commission, Vol. I)",
+      "author": "Richard G. Hewlett & Oscar E. Anderson",
+      "date": "1962",
+      "url_or_id": "Pennsylvania State Univ. Press",
+      "locator": "맨해튼 프로젝트 총투자(20~22억$), 오크리지(7.5만)·핸포드(5.1만)·로스앨러모스(6천) 고용 정점 및 1945-08 100% 연속 가동 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/11FZf5AMSRbV3ojeXgdDXF5gasch8V55DApdJrCsLhFQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The New World, 1939–1946 (History of the U.S. Atomic Energy Commission, Vol. I)",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson",
+        "작성일": "1962",
+        "URL 또는 식별자": "Pennsylvania State Univ. Press",
+        "페이지·표·문서번호": "맨해튼 프로젝트 총투자(20~22억$), 오크리지(7.5만)·핸포드(5.1만)·로스앨러모스(6천) 고용 정점 및 1945-08 100% 연속 가동 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

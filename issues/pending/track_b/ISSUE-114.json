@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-114",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_13-historical-place-names",
+  "topic": "1946~50년 폴란드 지명위원회(KUNM) 관보 및 1946-07-04 소련 칼리닌그라드 개명 포고령 원문 대조",
+  "detail": "오데르-나이세선 동쪽 구제국 주요 도시(Wrocław·Szczecin·Kaliningrad·Baltiysk·Kętrzyn 등) 현대 지명 확정 일자 및 포츠담·슈베린 협정 슈테틴 경계 원문 미열람",
+  "method": "Monitor Polski(KUNM 고시) 및 1946-07-04 소련 최고회의 포고령 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/germany/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-114_verified.md"
+}

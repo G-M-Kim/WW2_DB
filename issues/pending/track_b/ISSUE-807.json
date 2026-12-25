@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-807",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_11-military-industry_part1",
+  "topic": "1940~43 항공기·전차 총생산량, DB 601/605 월별 출고량 및 1943·1944 북부 파업 공식 집계 대조",
+  "detail": "1940~1943-08 이탈리아 전시 항공기 연도별 생산량(11,508기 원표 대조 및 RSI 독일 통제분 1,500~2,000기 분리), Fiat-Ansaldo 전차·자주포 기종별 최종 납품 대수(L3 전전분·독일 직납분 구분), Alfa Romeo RA.1000(DB 601) 및 Fiat RA.1050(DB 605) 월별 출고량, 1943-03(10만+)·1944-03(30만+) 북부 파업 참가 규모 공식 집계 대조",
+  "method": "Favagrossa·Zamagni·USSME·USAM·Massola·De Ianni 1차 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/italy/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-807_verified.md"
+}

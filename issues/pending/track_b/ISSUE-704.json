@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-704",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_20-army-doctrine",
+  "topic": "1944-08-19 《도서 수비 요령》·1945 《결호작전 요강》 원문 및 오키나와 교리 충돌 대조",
+  "detail": "1944-08-19 대본영 하달 《도서 수비 요령》의 해안 수제선 격멸 폐기·종심 지하 요새화 원문, 1945년 《결호작전 요강》의 수제선 재전환 경위 및 오키나와 제32군(야하라 대 조) 1945-05-04 반격 기록 1차 대조 필요",
+  "method": "방위연구소 《전사총서》(오키나와 방면 육군작전·본토결전준비) 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-704_verified.md"
+}

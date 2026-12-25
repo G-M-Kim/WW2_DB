@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-371",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_11-military-industry_part2",
+  "topic": "본토 전차·베드퍼드 트럭·국영 ROF 42~44개소·전시 조강 생산 1차 원문 대조",
+  "detail": "본토 전차 총생산(24,803 vs 27,896대), 복스홀 베드퍼드 트럭(~25만 대), 국영 ROF 42~44개소 명단 및 여성 고용 비율(60~70%), 전시 조강 생산 연도별 실적(1,210만~1,320만 톤)을 2차 인용 상태로 수록",
+  "method": "CSO 공식 통계 요약(P2-S1)·Hornby(P2-S2)·TNA Kew(SUPP 14) 원문 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-371_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-332",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part1",
+  "topic": "프랑스 CSF M16 마그네트론 기술 기여 교차검증 및 1944년 V-1 방어선 VT 근접신관 격추율 원문 대조",
+  "detail": "1940-05 프랑스 CSF(모리스 퐁트) M16 산화음극의 영국 캐비티 마그네트론 실용화 기여도(FR_06 Part 1 연계) 및 1944-07~08 영국 남부 V-1 방어 대공포 격추율 상승(24% → 79%) 통계를 2차 문헌(P1-S2·P1-S3) 기준으로 수록",
+  "method": "TNA Kew AIR 20/AVIA·영국 대공포사령부(AA Command) 1944년 여름 V-1 교전보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-332_verified.md"
+}

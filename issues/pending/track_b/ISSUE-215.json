@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-215",
+  "registered_date": "2026-12-18",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_08-political-personnel_part1",
+  "topic": "Part 1 프랑스 정치 인물 20개 항목(25명) 공식 아카이브 사진 식별자 미확인",
+  "detail": "Part 1 수록 20개 항목(25명)의 공식 아카이브 초상화·사진 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD·Archives nationales·BnF·Assemblée nationale·Mémorial de la Shoah·Bundesarchiv 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-215_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-564",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_21-naval-doctrine",
+  "topic": "War Plan Orange(1938)·Rainbow 5 및 FTP 143/FTP 167 원문 조항·발행일 대조",
+  "detail": "War Plan Orange(1938 최종안 돌파파 vs 신중파), Rainbow 5, FTP 143(1934/1940 개정), FTP 167(1938 상륙작전 교리 6대 요소)의 조항별 공식 명칭·발행일·원문 문구를 메타데이터 확인 상태로 수록",
+  "method": "Miller(S1) 및 U.S. Navy/USMC 교범 원문(S6) 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-states/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-564_verified.md"
+}

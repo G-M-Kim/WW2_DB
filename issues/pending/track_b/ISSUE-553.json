@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-553",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_18-air-bases-start",
+  "topic": "미 해군 NHHC·BuDocks 원표(NAS San Diego·Norfolk·Pensacola·Alameda·Corpus Christi·Jacksonville·Pearl Harbor) 대조",
+  "detail": "1941-12 기준 USN/USMC 항공기 4,500~5,200기, 주요 NAS별 A&R 종합정비창 고용·항모 접안 능력·활주로 제원 및 취역 일자(Alameda 1940-11, Jacksonville 1940-10, Corpus Christi 1941-03)를 메타데이터 확인 상태로 수록",
+  "method": "NHHC 공식 연표·BuDocks Building the Navy's Bases in WWII(1947, S3) 및 NARA RG 72 BuAer 원표(S5) 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-553_verified.md"
+}

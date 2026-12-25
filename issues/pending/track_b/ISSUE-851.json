@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-851",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_21-naval-doctrine",
+  "topic": "Xª MAS 전 작전 공식 격침·대파 톤수 원표, 전함 Roma 전사자 수 및 참고 문헌 ISBN 확인",
+  "detail": "Xª MAS의 1940~1943년 전 작전(수다 만·알렉산드리아·지브롤터·알제·몰타)별 공식 침몰·대파 연합군 군함·상선 톤수 합계 원표(S1·S6), 1943-09-09 전함 Roma 피격 전사자 정확 수치(1,393명 등), 참고 문헌 S1~S10 미확인 ISBN 확인",
+  "method": "USMM(S1)·Bagnasco & Spertini(S6) 원표 및 출판 카탈로그 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-851_verified.md"
+}

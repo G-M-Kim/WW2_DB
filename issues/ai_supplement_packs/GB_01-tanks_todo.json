@@ -1,0 +1,809 @@
+{
+  "doc_id": "GB_01-tanks",
+  "seq": 45,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "003237fdd467391d"
+    },
+    {
+      "title": "GB_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "f97ddc03cdb4fc41"
+    },
+    {
+      "title": "GB_01-tanks_part3",
+      "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "86e3e5d44099fbd8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-283",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "linked_sources": [
+        "P1-S7",
+        "P1-S3",
+        "P1-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-283] 영국 국립문서보관소(TNA Kew WO 194 / SUPP 14, P1-S7) 및 Postan(P1-S3)·Coombs(P1-S4) 원문 생산 대장 직접 열람을 통한 Light Tank Mk VI(1,300 vs 1,682대), A13 Mk III/IV(665 vs 730대), Cromwell/Centaur(3,066/950 vs 4,016대), Comet 1945-05 이전 정확 인도 대수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-284",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "linked_sources": [
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-284] Part 1 수록 14개 경전차·순항전차 기종군의 Imperial War Museums(IWM, P1-S8) 및 The Tank Museum Bovington 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-285",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "linked_sources": [
+        "P1-S5",
+        "P1-S6",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-285] 1941~1942년 북아프리카 전역에서 Crusader·A13·A9/A10 순항전차의 전투 손실 대 기계적 고장·유기 손실 정확한 비율, 그리고 1944~1945년 서부전선 Cromwell·Challenger·Comet의 부대별(제7·11·근위기갑사단·폴란드·체코) 배치·손실 1차 통계(P1-S5·P1-S6·P1-S7) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-286",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "linked_sources": [
+        "P2-S3",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-286] 영국 TNA Kew(WO 194 / SUPP 14)·소련 랜드리스 수령 대장(P2-S3·P2-S5) 원문 대조를 통한 Matilda II(1,084 vs 918대)·Valentine(3,782 vs 3,332대)·Churchill(301~344 vs 253대) 소련 선적/도착 정확 수량 및 Bishop(100 vs 149대)·Achilles(1,000 vs 1,100대) 최종 생산·개조 수치 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-287",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-287] Part 2 수록 13개 보병전차·구축전차/자주포·영연방 전차 기종군의 Imperial War Museums(IWM), Library and Archives Canada(LAC), Australian War Memorial(AWM) 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-288",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "linked_sources": [
+        "P2-S7",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-288] 캐나다 MLW 원문 대장(P2-S7) 및 호주 AWM 자료(P2-S8) 대조를 통한 Ram Kangaroo·Badger·Sexton I/II 세부 인도 일정 및 호주 Sentinel AC I(65대)·AC III/IV 시제기 정확한 시험 제원 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-289",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "linked_sources": [
+        "P3-S3",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-289] 미국 전쟁부 랜드리스 최종 보고서(1946, P3-S3) 및 TNA Kew(WO 194 / SUPP 14, P3-S8)·Postan(P3-S3) 원문 대조를 통한 영국 본토 순수 전차 생산량(25,116 vs 27,896대), 미국 유상구매분 대 랜드리스 수령량(Sherman 17,181~17,184대·Stuart·Grant/Lee), 및 Sherman Firefly 최종 개조 대수(2,139 vs 2,300대) 1차 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-290",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-290] Part 3 수록 미국 공여 전차·Firefly·호바트의 장난감(DD·Crab·CDL) 및 시제품(Centurion Mk I·TOG II*·Black Prince·Tortoise 등) 16개 항목의 Imperial War Museums(IWM)·NARA·The Tank Museum Bovington 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-291",
+      "doc_id": "GB_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "linked_sources": [
+        "P3-S6",
+        "P3-S7",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-291] 1945년 5월 A41 Centurion Mk I 선행 6대의 독일 시험 배치(Operation Sentry) 1차 보고서 및 1944년 6월 6일 D-Day 영국·캐나다·미국 해변별 Sherman DD 발진·침몰·상륙 성공 정확 통계 원문(P3-S6·P3-S7·P3-S8) 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+      "locator": "원문 경전차·순항전차 제원표·생산량 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 경전차·순항전차 제원표·생산량 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Great Tank Scandal: British Armour in the Second World War, Part 1 & The Universal Tank: Part 2",
+      "author": "David Fletcher (The Tank Museum, Bovington)",
+      "date": "1989 / 1993",
+      "url_or_id": "HMSO (Her Majesty's Stationery Office), ISBN 0-11-290460-2 / 0-11-290534-X",
+      "locator": "원문 세부 장·생산·신뢰성 분석 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Great Tank Scandal: British Armour in the Second World War, Part 1 & The Universal Tank: Part 2",
+        "작성 주체": "David Fletcher (The Tank Museum, Bovington)",
+        "작성일": "1989 / 1993",
+        "URL 또는 식별자": "HMSO (Her Majesty's Stationery Office), ISBN 0-11-290460-2 / 0-11-290534-X",
+        "페이지·표·문서번호": "원문 세부 장·생산·신뢰성 분석 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "British War Production (History of the Second World War, UK Civil Series) & Design and Development of Weapons",
+      "author": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (영국 공식 전시경제·병기개발 정사)",
+      "locator": "원문 전차 생산 통계표·개발사 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series) & Design and Development of Weapons",
+        "작성 주체": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·병기개발 정사)",
+        "페이지·표·문서번호": "원문 전차 생산 통계표·개발사 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "British Armoured Divisions and Their Commanders / Desert Rats / Tank Warfare in North Africa 1940–1943 (북아프리카 순항전차·2파운더 실전 검증)",
+      "author": "David Fletcher / Ken Ford / Benjamin Coombs (British Tank Production and the War Economy 1934–1945)",
+      "date": "1995 ~ 2013",
+      "url_or_id": "Bloomsbury Academic (ISBN 978-1-4411-8485-6) / Osprey",
+      "locator": "원문 세부 페이지·손실/생산 대조표 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "British Armoured Divisions and Their Commanders / Desert Rats / Tank Warfare in North Africa 1940–1943 (북아프리카 순항전차·2파운더 실전 검증)",
+        "작성 주체": "David Fletcher / Ken Ford / Benjamin Coombs (British Tank Production and the War Economy 1934–1945)",
+        "작성일": "1995 ~ 2013",
+        "URL 또는 식별자": "Bloomsbury Academic (ISBN 978-1-4411-8485-6) / Osprey",
+        "페이지·표·문서번호": "원문 세부 페이지·손실/생산 대조표 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Crusader and Covenanter Cruiser Tanks 1939–45 / Cromwell Cruiser Tank 1942–50 / Comet Tank (Osprey New Vanguard 시리즈)",
+      "author": "David Fletcher & Richard C. Harley",
+      "date": "1995 ~ 2018",
+      "url_or_id": "Osprey Publishing (NVG 14, 104, 121 등)",
+      "locator": "원문 기종별 변형·생산·전투 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Crusader and Covenanter Cruiser Tanks 1939–45 / Cromwell Cruiser Tank 1942–50 / Comet Tank (Osprey New Vanguard 시리즈)",
+        "작성 주체": "David Fletcher & Richard C. Harley",
+        "작성일": "1995 ~ 2018",
+        "URL 또는 식별자": "Osprey Publishing (NVG 14, 104, 121 등)",
+        "페이지·표·문서번호": "원문 기종별 변형·생산·전투 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "British Tanks of World War II (1): France and Belgium 1944 / Cromwell & Comet in Action (서부전선·노르망디·라인강 실전 기록)",
+      "author": "David Fletcher / Steve Zaloga / George Forty",
+      "date": "1995 ~ 2015",
+      "url_or_id": "Osprey / Ian Allan / Pen & Sword",
+      "locator": "원문 세부 페이지·부대 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "British Tanks of World War II (1): France and Belgium 1944 / Cromwell & Comet in Action (서부전선·노르망디·라인강 실전 기록)",
+        "작성 주체": "David Fletcher / Steve Zaloga / George Forty",
+        "작성일": "1995 ~ 2015",
+        "URL 또는 식별자": "Osprey / Ian Allan / Pen & Sword",
+        "페이지·표·문서번호": "원문 세부 페이지·부대 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "War Office Tank Tables & Ministry of Supply Tank Production Returns (1939–1945) 자료군",
+      "author": "War Office / Ministry of Supply (The National Archives Kew, WO 194 · AVIA 22 소장)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew (WO 194 / SUPP 14) 및 The Tank Museum Bovington 아카이브",
+      "locator": "아카이브 상자·문서번호 원문 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "War Office Tank Tables & Ministry of Supply Tank Production Returns (1939–1945) 자료군",
+        "작성 주체": "War Office / Ministry of Supply (The National Archives Kew, WO 194 · AVIA 22 소장)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew (WO 194 / SUPP 14) 및 The Tank Museum Bovington 아카이브",
+        "페이지·표·문서번호": "아카이브 상자·문서번호 원문 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Imperial War Museums (IWM) Photographic Archive — British Light & Cruiser Tanks Collection",
+      "author": "Imperial War Museums (IWM, London)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "IWM Collections (E / H / B / BU 시리즈 공식 사진 카탈로그)",
+      "locator": "개별 기종 IWM 카탈로그 ID 원문 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Imperial War Museums (IWM) Photographic Archive — British Light & Cruiser Tanks Collection",
+        "작성 주체": "Imperial War Museums (IWM, London)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "IWM Collections (E / H / B / BU 시리즈 공식 사진 카탈로그)",
+        "페이지·표·문서번호": "개별 기종 IWM 카탈로그 ID 원문 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+      "locator": "원문 보병전차·자주포·영연방 전차 제원표 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 보병전차·자주포·영연방 전차 제원표 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Mr Churchill's Tank: The British Infantry Tank Mark IV",
+      "author": "David Fletcher (The Tank Museum, Bovington)",
+      "date": "1989 / 1993 / 1999",
+      "url_or_id": "HMSO / Sutton Publishing (ISBN 0-7509-1975-2)",
+      "locator": "원문 보병전차 개발·생산·결함 개선 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Mr Churchill's Tank: The British Infantry Tank Mark IV",
+        "작성 주체": "David Fletcher (The Tank Museum, Bovington)",
+        "작성일": "1989 / 1993 / 1999",
+        "URL 또는 식별자": "HMSO / Sutton Publishing (ISBN 0-7509-1975-2)",
+        "페이지·표·문서번호": "원문 보병전차 개발·생산·결함 개선 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "British War Production (History of the Second World War, UK Civil Series) & British Tank Production and the War Economy 1934–1945",
+      "author": "M. M. Postan / Benjamin Coombs",
+      "date": "1952 / 2013",
+      "url_or_id": "HMSO / Bloomsbury Academic (ISBN 978-1-4411-8485-6)",
+      "locator": "원문 보병전차·랜드리스 소련 공여 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series) & British Tank Production and the War Economy 1934–1945",
+        "작성 주체": "M. M. Postan / Benjamin Coombs",
+        "작성일": "1952 / 2013",
+        "URL 또는 식별자": "HMSO / Bloomsbury Academic (ISBN 978-1-4411-8485-6)",
+        "페이지·표·문서번호": "원문 보병전차·랜드리스 소련 공여 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Matilda Infantry Tank 1938–45 / Churchill Infantry Tank 1941–51 / Valentine Infantry Tank 1938–45 (Osprey New Vanguard 시리즈)",
+      "author": "David Fletcher / Bruce Newsome",
+      "date": "1994 ~ 2016",
+      "url_or_id": "Osprey Publishing (NVG 8, 172, 233 등)",
+      "locator": "원문 기종별 변형·생산·전투 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Matilda Infantry Tank 1938–45 / Churchill Infantry Tank 1941–51 / Valentine Infantry Tank 1938–45 (Osprey New Vanguard 시리즈)",
+        "작성 주체": "David Fletcher / Bruce Newsome",
+        "작성일": "1994 ~ 2016",
+        "URL 또는 식별자": "Osprey Publishing (NVG 8, 172, 233 등)",
+        "페이지·표·문서번호": "원문 기종별 변형·생산·전투 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Churchill Crocodile Flamethrower / British Lend-Lease Tanks in the Red Army (소련 공여 Matilda·Valentine·Churchill 실전 검증)",
+      "author": "David Fletcher / Alexander Hill / Mikhail Baryatinsky",
+      "date": "2007 ~ 2017",
+      "url_or_id": "Osprey / Journal of Slavic Military Studies",
+      "locator": "원문 소련 선적·도착·전투 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Churchill Crocodile Flamethrower / British Lend-Lease Tanks in the Red Army (소련 공여 Matilda·Valentine·Churchill 실전 검증)",
+        "작성 주체": "David Fletcher / Alexander Hill / Mikhail Baryatinsky",
+        "작성일": "2007 ~ 2017",
+        "URL 또는 식별자": "Osprey / Journal of Slavic Military Studies",
+        "페이지·표·문서번호": "원문 소련 선적·도착·전투 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "British Self-Propelled Guns & Tank Destroyers (Archer, Achilles, Bishop, Sexton, Priest) / 79th Armoured Division (AVRE · Kangaroo)",
+      "author": "David Fletcher / Steve Zaloga / Ken Tout",
+      "date": "1995 ~ 2016",
+      "url_or_id": "Osprey / Pen & Sword / Ian Allan",
+      "locator": "원문 구축전차·자주포·제79기갑사단 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "British Self-Propelled Guns & Tank Destroyers (Archer, Achilles, Bishop, Sexton, Priest) / 79th Armoured Division (AVRE · Kangaroo)",
+        "작성 주체": "David Fletcher / Steve Zaloga / Ken Tout",
+        "작성일": "1995 ~ 2016",
+        "URL 또는 식별자": "Osprey / Pen & Sword / Ian Allan",
+        "페이지·표·문서번호": "원문 구축전차·자주포·제79기갑사단 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Canadian Armour in World War II (Ram, Grizzly, Sexton, Kangaroo) / Official History of the Canadian Army in the Second World War",
+      "author": "Roger V. Lucy / C. P. Stacey / Library and Archives Canada (LAC)",
+      "date": "1955 ~ 2005",
+      "url_or_id": "Service Publications / Queen's Printer Ottawa",
+      "locator": "원문 캐나다 MLW 생산 대장·Kangaroo 개조 수량 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Canadian Armour in World War II (Ram, Grizzly, Sexton, Kangaroo) / Official History of the Canadian Army in the Second World War",
+        "작성 주체": "Roger V. Lucy / C. P. Stacey / Library and Archives Canada (LAC)",
+        "작성일": "1955 ~ 2005",
+        "URL 또는 식별자": "Service Publications / Queen's Printer Ottawa",
+        "페이지·표·문서번호": "원문 캐나다 MLW 생산 대장·Kangaroo 개조 수량 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Australian Armour: A History of the Royal Australian Armoured Corps 1927–1972 (AC I~IV Sentinel · Matilda 정글전) & TNA/IWM/AWM 아카이브",
+      "author": "R. N. L. Hopkins / Michael Cecil (Australian War Memorial) / TNA Kew WO 194",
+      "date": "1978 ~ 2012",
+      "url_or_id": "Australian War Memorial (AWM) / TNA Kew / IWM",
+      "locator": "원문 호주 센티넬·마틸다 통계 및 사진 ID 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Australian Armour: A History of the Royal Australian Armoured Corps 1927–1972 (AC I~IV Sentinel · Matilda 정글전) & TNA/IWM/AWM 아카이브",
+        "작성 주체": "R. N. L. Hopkins / Michael Cecil (Australian War Memorial) / TNA Kew WO 194",
+        "작성일": "1978 ~ 2012",
+        "URL 또는 식별자": "Australian War Memorial (AWM) / TNA Kew / IWM",
+        "페이지·표·문서번호": "원문 호주 센티넬·마틸다 통계 및 사진 ID 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+      "locator": "원문 미국 공여전차·Firefly·특수전차·시제품 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 미국 공여전차·Firefly·특수전차·시제품 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Swimming Shermans / Sherman Firefly",
+      "author": "David Fletcher (The Tank Museum, Bovington)",
+      "date": "1989 ~ 2008",
+      "url_or_id": "HMSO / Osprey Publishing (NVG 123, 141 등)",
+      "locator": "원문 Firefly 개조·DD·시제품·Centurion 분석 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Swimming Shermans / Sherman Firefly",
+        "작성 주체": "David Fletcher (The Tank Museum, Bovington)",
+        "작성일": "1989 ~ 2008",
+        "URL 또는 식별자": "HMSO / Osprey Publishing (NVG 123, 141 등)",
+        "페이지·표·문서번호": "원문 Firefly 개조·DD·시제품·Centurion 분석 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "British War Production (UK Civil Series) & Lend-Lease Shipments: World War II (Section III-A: Ordnance — General Supply)",
+      "author": "M. M. Postan / U.S. War Department",
+      "date": "1946 / 1952",
+      "url_or_id": "HMSO / U.S. War Department Statistical Report (1946-12-31)",
+      "locator": "원문 영국 본토 생산 및 미국 랜드리스 기종별 인도 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & Lend-Lease Shipments: World War II (Section III-A: Ordnance — General Supply)",
+        "작성 주체": "M. M. Postan / U.S. War Department",
+        "작성일": "1946 / 1952",
+        "URL 또는 식별자": "HMSO / U.S. War Department Statistical Report (1946-12-31)",
+        "페이지·표·문서번호": "원문 영국 본토 생산 및 미국 랜드리스 기종별 인도 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "British Tank Production and the War Economy, 1934–1945 (및 Armoured Fighting Vehicles of the World)",
+      "author": "Benjamin Coombs / Christopher F. Foss",
+      "date": "2013",
+      "url_or_id": "Bloomsbury Academic, ISBN 978-1-4411-8485-6",
+      "locator": "원문 영국 본토 생산 총량·랜드리스 비율 분석 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "British Tank Production and the War Economy, 1934–1945 (및 Armoured Fighting Vehicles of the World)",
+        "작성 주체": "Benjamin Coombs / Christopher F. Foss",
+        "작성일": "2013",
+        "URL 또는 식별자": "Bloomsbury Academic, ISBN 978-1-4411-8485-6",
+        "페이지·표·문서번호": "원문 영국 본토 생산 총량·랜드리스 비율 분석 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Sherman: A History of the American Medium Tank (및 Sherman Firefly vs Tiger: Normandy 1944)",
+      "author": "R. P. Hunnicutt / Stephen Hart",
+      "date": "1978 / 2007",
+      "url_or_id": "Presidio Press / Osprey Publishing",
+      "locator": "원문 영국 수령 M4 세부 변형별 수량·Firefly 전투 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Sherman: A History of the American Medium Tank (및 Sherman Firefly vs Tiger: Normandy 1944)",
+        "작성 주체": "R. P. Hunnicutt / Stephen Hart",
+        "작성일": "1978 / 2007",
+        "URL 또는 식별자": "Presidio Press / Osprey Publishing",
+        "페이지·표·문서번호": "원문 영국 수령 M4 세부 변형별 수량·Firefly 전투 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Funnies: The 79th Armoured Division and Its Specialised Equipment / Vanguard of Victory",
+      "author": "Geoffrey W. Futter / David Fletcher / Patrick Delaforce",
+      "date": "1974 ~ 2008",
+      "url_or_id": "Model & Allied Publications / Osprey / Pen & Sword",
+      "locator": "원문 DD·Crab·CDL 개조 수량 및 D-Day 투입표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Funnies: The 79th Armoured Division and Its Specialised Equipment / Vanguard of Victory",
+        "작성 주체": "Geoffrey W. Futter / David Fletcher / Patrick Delaforce",
+        "작성일": "1974 ~ 2008",
+        "URL 또는 식별자": "Model & Allied Publications / Osprey / Pen & Sword",
+        "페이지·표·문서번호": "원문 DD·Crab·CDL 개조 수량 및 D-Day 투입표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Centurion Universal Tank 1943–2003 / British Heavy & Super-Heavy Tank Prototypes (TOG · Black Prince · Tortoise · Valiant)",
+      "author": "Simon Dunstan / Bill Munro / David Fletcher",
+      "date": "1995 ~ 2012",
+      "url_or_id": "Osprey Publishing / The Tank Museum Bovington Archives",
+      "locator": "원문 시제품 완성 대수·시험 보고서 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Centurion Universal Tank 1943–2003 / British Heavy & Super-Heavy Tank Prototypes (TOG · Black Prince · Tortoise · Valiant)",
+        "작성 주체": "Simon Dunstan / Bill Munro / David Fletcher",
+        "작성일": "1995 ~ 2012",
+        "URL 또는 식별자": "Osprey Publishing / The Tank Museum Bovington Archives",
+        "페이지·표·문서번호": "원문 시제품 완성 대수·시험 보고서 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "War Office Tank Tables (TNA Kew WO 194 / SUPP 14) & Imperial War Museums (IWM) / NARA Photographic Archives",
+      "author": "War Office / IWM / NARA",
+      "date": "1941 ~ 1945",
+      "url_or_id": "TNA Kew WO 194 · IWM Collections · NARA RG 111",
+      "locator": "아카이브 원문 대장 및 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1M93G_EiFMevAz09MdBfTUTCBPYCN6xwInCnnRuzovWU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "War Office Tank Tables (TNA Kew WO 194 / SUPP 14) & Imperial War Museums (IWM) / NARA Photographic Archives",
+        "작성 주체": "War Office / IWM / NARA",
+        "작성일": "1941 ~ 1945",
+        "URL 또는 식별자": "TNA Kew WO 194 · IWM Collections · NARA RG 111",
+        "페이지·표·문서번호": "아카이브 원문 대장 및 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-282",
+      "doc_id": "GB_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1v3ETuul0TFnc3Gbw5R6TDNJ-FGYJ6dKQpHbtho59jTM/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-282",
+      "doc_id": "GB_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1jwu73BME9Wcm44dZ19iyD2USKb6UKai-2S4QOf339No/edit"
+      }
+    }
+  ]
+}

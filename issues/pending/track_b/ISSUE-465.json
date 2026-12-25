@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-465",
+  "registered_date": "2026-12-20",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part4",
+  "topic": "US_04-aircraft 검증 항목",
+  "detail": "- [ISSUE-465] Part 4 수록 10개 시제품·실험기·설계 기획안 기종군(XB-19·XB-35/YB-49·XB-36·XP-54/55/56·XP-67·XP-72·P-75·P-82·XFD-1/XF2R·BTD/XTB2D/XBT2D)의 NARA RG 72 / RG 342·USAF Museum·NHHC·NASM 공식 아카이브 사진 식별자 조회·보완 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-465_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-201",
+  "registered_date": "2026-12-18",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_06-essential-technology_part2",
+  "topic": "Part 2 핵심 과학기술·중수 작전·대체에너지·시제품 13개 항목 공식 아카이브 식별자 미확인",
+  "detail": "Part 2 수록 핵물리·중수·화생방·Gazogène·의학·시제품 13개 항목의 공식 아카이브 사진·설계도 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD·SHD·CNRS·Institut Pasteur·Musée de l'Air·UK TNA·AECL 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/france/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-201_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-398",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_18-air-bases-start",
+  "topic": "TNA Kew(AIR 2/27/28)·1939-09 Air Force List 원문 대조를 통한 20개 기지 주둔 비행대대·가동 기체 수·유류/폭탄 저장량 검증",
+  "detail": "1939-09-03 영국 본토 일선 작전기 약 1,660~1,911기 vs 예비·훈련·해외·FAA 포함 3,500~4,000기+ 편차; 개별 기지별 I.E./I.R. 정원 및 지하 저장 용량을 2차 인용 상태로 수록",
+  "method": "TNA Kew AIR 2 / AIR 27 / AIR 28 및 1939년 9월 Air Force List 원문 직접 열람 후 열람 상태 및 정밀 수치 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-398_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-416",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_22-air-doctrine",
+  "topic": "영연방 항공훈련계획(BCATP) 국가별 배출 승무원 수 및 1941~42년 서커스/로데오 공세 영·독 실손실 교환비 대조",
+  "detail": "BCATP 캐나다 단독 131,553명·제국 전체 30만+명 세부 국가별(호주·뉴질랜드·남아공·로디지아) 내역 및 1941-06~12 서커스/로데오 기간 영·독 전투기 실손실(영국 ~400~500+ vs 독일 ~100~150) 원문 대조 미완료",
+  "method": "Denis Richards(S1)·Basil Collier(S2)·Stephen Bungay(S5) 및 영연방 공식전사 원문 표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-416_verified.md"
+}

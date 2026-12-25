@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-230",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_10-speech-videos",
+  "topic": "1944-08-25 파리 시청 연설 및 1945-07-23 페탱 법정 진술 필름 내 동시녹음(원음) 대 라디오 음원 합성 구간 경계 확인",
+  "detail": "1944-08-25 파리 시청 드 골 연설과 1945-07-23 페탱 법정 개시 진술 유통본에서 현장 동시녹음 필름 구간과 라디오 음원 사후 동기화 구간이 혼재",
+  "method": "INA·ECPAD·Les Actualités Françaises 원본 릴 메타데이터 직접 대조로 동시녹음·후시 합성 경계 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/france/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-230_verified.md"
+}

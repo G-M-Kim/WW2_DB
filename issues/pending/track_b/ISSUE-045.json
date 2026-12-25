@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-045",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part3",
+  "topic": "Part 3 정찰·해상·수송·글라이더·훈련기군 생산·개조량 및 공수 손실 통계 차이",
+  "detail": "Ju 52/3m 약 4,835~4,845대(스탈린그라드 총손실 488~495대 중 Ju 52 약 266대), Me 321(200)+Me 323(198~213) 및 Go 242(1,528)/Go 244(개조 133+신조 41) 개조 중복, Go 145 약 1,182대(구문헌 9,900대 오류), Ju 88/188 정찰형 분리 집계 차이",
+  "method": "전전 민간형·점령지 생산 합산, 글라이더→동력기 개조(Umbau)·환원 중복, 스탈린그라드 불시착 폐기·유기기 포함 기준 차이. BA-MA RL 3 RLM 인수 원장, Green·Nowarra·Hayward 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-045_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-705",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_20-army-doctrine",
+  "topic": "태평양전쟁 일본군 전몰자 중 아사·병사 비중(60% vs 40~50%대) 및 전역별 사상 통계 대조",
+  "detail": "후지하라 아키라(2001) 추산 아사·병사 약 60%(약 140만/230만) vs 후생성 원호국 원표(수송선 수장자 30만+ 분류 기준에 따른 40~50%대), 및 노몬한(1.7~1.8만 vs 2~2.1만)·오키나와 미군 사상(4.9만 vs 6.5~7.5만) 편차 대조 필요",
+  "method": "후지하라(2001)·후생성 원호국 공식 통계(1956~64) 및 USMC 공식전사 원표 교차 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-705_verified.md"
+}

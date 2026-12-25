@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-809",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_11-military-industry_part2",
+  "topic": "이탈리아 조선·철강·화학·전자 11개 기업군 연도별 실적, 독일 RuK '보호공장' 명단 및 설비·금괴 반출 원표 대조",
+  "detail": "Part 2 수록 11개 기업군(CRDA 조선·Tirreno/CNR/Tosi/Baglietto/CABI·왕립해군 5대 공창·Whitehead/Silurificio Italiano/Pignone·ILVA/Finsider/Dalmine/SIAC·Falck/Cogne·Montecatini/SAVA/INA/ACNA·AGIP/ANIC·Pirelli/SAIGS·SNIA Viscosa/Edison/SADE/SIP·Officine Galileo/San Giorgio/Magneti Marelli/SAFAR/Allocchio Bacchini/Ducati)의 연도별 공장 생산량·고용 인원·독일 RuK '보호공장' 지정 명단 및 1943~45년 코르닐리아노 일관제철소 설비 반출·이탈리아은행 금괴 119톤 반출 원표 대조",
+  "method": "Castronovo·Zamagni·Klinkhammer·USMM 및 P2-S1~S10 참고 문헌 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/italy/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-809_verified.md"
+}

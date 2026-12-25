@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-741",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part4",
+  "topic": "IT_03-naval-vessels_part4 핵심 1차·공식 전사(USMM)·독일 UIT 대장 원문 세부 페이지·ISBN 대조",
+  "detail": "P4-S1(Conway's 1922–1946 Italy), P4-S3(Bagnasco/Pollina 잠수함 전사), P4-S6(USMM Vol. X 동아프리카·Vol. XII 대서양 잠수함전), P4-S7(USMM MAS/Decima MAS 공식 연구), P4-S8(Gröner 독일 UIT/TA 접수 대장), P4-S10(USMM Vol. XXI 공식 통계) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USMM 공식 전사 및 잠수함·특수전 전문서 원문 직접 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-741_verified.md"
+}

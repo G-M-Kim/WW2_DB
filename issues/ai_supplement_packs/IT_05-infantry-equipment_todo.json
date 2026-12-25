@@ -1,0 +1,1106 @@
+{
+  "doc_id": "IT_05-infantry-equipment",
+  "seq": 115,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "IT_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "6f0a6eaabc71fc4c"
+    },
+    {
+      "title": "IT_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "fc46d0f439d4fc79"
+    },
+    {
+      "title": "IT_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "2fc44bf784e39207"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-758",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "linked_sources": [
+        "P1-S3",
+        "P1-S4",
+        "P1-S7",
+        "P1-S8",
+        "P1-S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-758] 원문검증필요: P1-S3(Riccio Italian Small Arms), P1-S4(Chegia/Simonelli/Riccio Carcano), P1-S7(Pignato/Cappellano MAB 38·FNAB-43·TZ-45), P1-S8(USSME 조병창별 출고 대장), P1-S10(Ceva & Curami 군수생산 통계) 등 핵심 1차·전문서 원문 직접 열람을 통한 세부 페이지·시리얼 범위·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-759",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-759] 수치 불일치: Carcano 모델별(M1891·M91/24·M38 7.35mm·M91/38·M91/41) 신규 제조 vs 개조 분리 대수, Beretta MAB 38/38A/38-42/38-44 휴전 전후 정확 생산량(10~15만 vs 20~30만+), Beretta M1934/M1935 전시 단독 출고량, 일본 수출 Type I Carcano(6만 vs 12만 정) 및 Armaguerra Mod. 39(100~200 vs 500정)의 USSME·베레타 공장 아카이브 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-760",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-760] 검증 대기 (아카이브 사진 식별자): 본 문서 수록 전 개인소화기(Bodeo M1889, Glisenti M1910, Beretta M1915/M1934/M1935, Carcano M1891/M91 TS/M91-24/M38/M91-38/M91-41, Type I, Armaguerra Mod. 39, Scotti Mod. X, Beretta M1918, MAB 38/38A/38-42/38-44, FNAB-43, TZ-45)의 USSME · Istituto Luce · Bundesarchiv · IWM 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    },
+    {
+      "issue_id": "ISSUE-761",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "linked_sources": [
+        "P2-S3",
+        "P2-S5",
+        "P2-S7",
+        "P2-S8",
+        "P2-S10",
+        "P2-S11"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-761] 원문검증필요: P2-S3(Riccio Italian Small Arms), P2-S5(Pignato & Cappellano 기관총), P2-S7(Cappellano & Pignato 박격포), P2-S8(Cappellano Le artiglierie del Regio Esercito), P2-S10(Ceva & Curami 군수생산 통계), P2-S11(미 육군성 TM-E 30-420 1943년판) 원문 직접 열람을 통한 세부 페이지·표 번호·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-762",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-762] 수치 불일치: Breda Mod. 30(3만 vs 4.5만 정+)·Breda Mod. 37·Fiat-Revelli Mod. 1914/35 정확한 전시 생산/개조 대수, Brixia 45mm 및 81mm Mod. 35 총 생산 문수, Cannone da 47/32 Mod. 35의 총 생산량 및 EP(55~70 mm) vs EPS(90~115 mm) 성형작약탄 공식 시험 관통력 사표, Solothurn S-18/1000 실제 이탈리아 수령 대수(300~500 vs 1,000정+)의 USSME 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-763",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-763] 검증 대기 (아카이브 사진 식별자): 본 문서 수록 전 보병 지원화기(Breda Mod. 30, Fiat-Revelli Mod. 1914, Fiat-Revelli Mod. 1914/35, Breda Mod. 37, Breda Mod. 38, Schwarzlose Mod. 07/12, Brixia Mod. 35 45mm, Mortaio da 81 Mod. 35, Cannone da 47/32 Mod. 35/39, Solothurn S-18/1000, Cannone da 65/17 Mod. 13, Breda 20/65 Mod. 35)의 USSME · Istituto Luce · Bundesarchiv · IWM 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    },
+    {
+      "issue_id": "ISSUE-764",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "linked_sources": [
+        "P3-S2",
+        "P3-S3",
+        "P3-S5",
+        "P3-S6",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-764] 원문검증필요: P3-S2(미 육군성 TM-E 30-420 1943년판), P3-S3(Riccio/Pignato), P3-S5(Cappellano & Pignato 화염방사기), P3-S6(Marzetti M33 철모·M29 위장천), P3-S7(USSME 동부전선 ARMIR 공식 전사), P3-S8(USSME 보병 통신 RF 1/2/3), P3-S9(USSME CIL·6개 전투단 전사) 원문 직접 열람을 통한 세부 페이지·표 번호·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-765",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-765] 수치 불일치: 3대 수류탄(SRCM·OTO·Breda Mod. 35) 모델별 정확한 전시 생산 수량, 엘 알라메인 추축군 지뢰(44~50만 발) 중 이탈리아제(B-2·B-4·V-3·Pignone) 단독 비중, Lanciafiamme Mod. 35/40/41/41 d'assalto 모델별 생산 대수, M33 철모 1934~1945년 단독 생산량 및 휴전 후 남부 전투단(CIL)·북부 RSI(ENR) 정확한 병력·외산 화기 공여 대수의 USSME·UK TNA·Bundesarchiv 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-766",
+      "doc_id": "IT_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-766] 검증 대기 (아카이브 사진 식별자): 본 문서 수록 전 보병 장비·화기(SRCM Mod. 35, OTO Mod. 35, Breda Mod. 35, Breda Mod. 42, Tipo L, B-4/V-3/Pignone P-2 지뢰, Lanciafiamme Mod. 35/40/41/41 d'assalto, Elmetto M33·Mod. 42 공수철모, Mod. 40 군복·Sahariana·Telo Mimetico Mod. 29, T.35/P.C.38 방독면, RF 1/2/3 무전기, CIL 영국 장비 착용 병사, RSI ENR 병사, OG-43/44 시제기)의 USSME · Istituto Luce · Bundesarchiv · IWM 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy) / Regio Esercito 보병 편제 연구",
+      "author": "Philip Jowett, Stephen Andrew",
+      "date": "2000~2001",
+      "url_or_id": "Osprey Men-at-Arms (No. 340, 349, 353)",
+      "locator": "이원 사단(Divisione Binaria) 편제, 보병 분대 소화기 배분, Carcano·Beretta M1934·MAB 38 실전 보급 현황 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy) / Regio Esercito 보병 편제 연구",
+        "작성 주체": "Philip Jowett, Stephen Andrew",
+        "작성일": "2000~2001",
+        "URL 또는 식별자": "Osprey Men-at-Arms (No. 340, 349, 353)",
+        "페이지·표·문서번호": "이원 사단(Divisione Binaria) 편제, 보병 분대 소화기 배분, Carcano·Beretta M1934·MAB 38 실전 보급 현황 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Iron Hulls, Iron Hearts / L'Esercito Italiano nella Seconda Guerra Mondiale",
+      "author": "Ian W. Walker / Ufficio Storico Stato Maggiore Esercito (USSME)",
+      "date": "2003 / 1950s~1980s",
+      "url_or_id": "Crowood Press / USSME",
+      "locator": "파리아니 이원 사단 개편의 구조적 결함, 보병 화력 밀도 비교 및 북아프리카·동부전선 보병전 평가 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts / L'Esercito Italiano nella Seconda Guerra Mondiale",
+        "작성 주체": "Ian W. Walker / Ufficio Storico Stato Maggiore Esercito (USSME)",
+        "작성일": "2003 / 1950s~1980s",
+        "URL 또는 식별자": "Crowood Press / USSME",
+        "페이지·표·문서번호": "파리아니 이원 사단 개편의 구조적 결함, 보병 화력 밀도 비교 및 북아프리카·동부전선 보병전 평가 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Italian Small Arms of the First and Second World Wars",
+      "author": "Ralph Riccio",
+      "date": "2013",
+      "url_or_id": "Schiffer Military History (ISBN 978-0-7643-4583-8)",
+      "locator": "이탈리아 제식 권총·Carcano 소총·반자동 시제품·기관단총(MAB 38/42/44·FNAB-43·TZ-45) 전 기종 제원 및 생산표 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Italian Small Arms of the First and Second World Wars",
+        "작성 주체": "Ralph Riccio",
+        "작성일": "2013",
+        "URL 또는 식별자": "Schiffer Military History (ISBN 978-0-7643-4583-8)",
+        "페이지·표·문서번호": "이탈리아 제식 권총·Carcano 소총·반자동 시제품·기관단총(MAB 38/42/44·FNAB-43·TZ-45) 전 기종 제원 및 생산표 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Military Rifles of Italy 1861–1945 / The Model 1891 Carcano Rifle: A Detailed Developmental and Production History",
+      "author": "Giovanni Chegia, Alberto Simonelli, Ralph Riccio",
+      "date": "2016",
+      "url_or_id": "Schiffer Military History (ISBN 978-0-7643-5081-8)",
+      "locator": "Carcano M1891·M91 TS·M91/24·M38(7.35mm)·M91/38·M91/41 개발사, 가변 강선, 핀란드 94,500정 공여 및 일본 Type I 납품 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Military Rifles of Italy 1861–1945 / The Model 1891 Carcano Rifle: A Detailed Developmental and Production History",
+        "작성 주체": "Giovanni Chegia, Alberto Simonelli, Ralph Riccio",
+        "작성일": "2016",
+        "URL 또는 식별자": "Schiffer Military History (ISBN 978-0-7643-5081-8)",
+        "페이지·표·문서번호": "Carcano M1891·M91 TS·M91/24·M38(7.35mm)·M91/38·M91/41 개발사, 가변 강선, 핀란드 94,500정 공여 및 일본 Type I 납품 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Small Arms of the World (12th ed.) / Jane's Infantry Weapons (Historical)",
+      "author": "Edward C. Ezell / Ian V. Hogg",
+      "date": "1983 / 1970s~1990s",
+      "url_or_id": "Stackpole Books / Jane's",
+      "locator": "6.5×52mm vs 7.35×51mm vs 8×59mm 탄약 이원화 병목, Carcano 탄도 제원 및 5대 육군 소화기 비교 기준",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Small Arms of the World (12th ed.) / Jane's Infantry Weapons (Historical)",
+        "작성 주체": "Edward C. Ezell / Ian V. Hogg",
+        "작성일": "1983 / 1970s~1990s",
+        "URL 또는 식별자": "Stackpole Books / Jane's",
+        "페이지·표·문서번호": "6.5×52mm vs 7.35×51mm vs 8×59mm 탄약 이원화 병목, Carcano 탄도 제원 및 5대 육군 소화기 비교 기준",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Pistols of the World / Le pistole italiane nella Seconda Guerra Mondiale",
+      "author": "Ian V. Hogg, John Walter / Nicola Pignato",
+      "date": "2004 / 1990s",
+      "url_or_id": "Krause Publications / Albertelli",
+      "locator": "Bodeo M1889·Glisenti M1910·Brixia M1913·Beretta M1915/1934/1935 제원, 9mm Glisenti 저압탄 문제 및 생산 통계 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Pistols of the World / Le pistole italiane nella Seconda Guerra Mondiale",
+        "작성 주체": "Ian V. Hogg, John Walter / Nicola Pignato",
+        "작성일": "2004 / 1990s",
+        "URL 또는 식별자": "Krause Publications / Albertelli",
+        "페이지·표·문서번호": "Bodeo M1889·Glisenti M1910·Brixia M1913·Beretta M1915/1934/1935 제원, 9mm Glisenti 저압탄 문제 및 생산 통계 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Beretta Model 38 Submachine Gun / Armi automatiche portatili italiane",
+      "author": "Leroy Thompson / Nicola Pignato, Filippo Cappellano",
+      "date": "2014 / 2000s",
+      "url_or_id": "Osprey Weapon Series / USSME",
+      "locator": "MAB 38·38A·38/42·38/44 이중 방아쇠·9mm M38 고압탄·독일 MP 738/739(i) 운용 및 FNAB-43·TZ-45 RSI 생산 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Beretta Model 38 Submachine Gun / Armi automatiche portatili italiane",
+        "작성 주체": "Leroy Thompson / Nicola Pignato, Filippo Cappellano",
+        "작성일": "2014 / 2000s",
+        "URL 또는 식별자": "Osprey Weapon Series / USSME",
+        "페이지·표·문서번호": "MAB 38·38A·38/42·38/44 이중 방아쇠·9mm M38 고압탄·독일 MP 738/739(i) 운용 및 FNAB-43·TZ-45 RSI 생산 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Armi da fuoco portatili del Regio Esercito (USSME 공식 기술 교범 및 조병창 대장)",
+      "author": "Ufficio Storico Stato Maggiore Esercito (USSME)",
+      "date": "1938~1943 / 1980s",
+      "url_or_id": "USSME 공식 간행물",
+      "locator": "테르니(Terni)·베레타·가르도네 발 트롬피아·아르마구에라 조병창별 Carcano·Armaguerra Mod. 39·MAB 38 출고 통계 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Armi da fuoco portatili del Regio Esercito (USSME 공식 기술 교범 및 조병창 대장)",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (USSME)",
+        "작성일": "1938~1943 / 1980s",
+        "URL 또는 식별자": "USSME 공식 간행물",
+        "페이지·표·문서번호": "테르니(Terni)·베레타·가르도네 발 트롬피아·아르마구에라 조병창별 Carcano·Armaguerra Mod. 39·MAB 38 출고 통계 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Submachine Guns of World War II / World War II Infantry Weaponry",
+      "author": "Chris McNab / Gordon Rottman",
+      "date": "2000s~2010s",
+      "url_or_id": "Osprey Publishing",
+      "locator": "MAB 38A vs MP 40 vs PPSh-41 vs Sten 비교 평가 및 북아프리카(폴고레)·동부전선·이탈리아 본토 실전 교전 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Submachine Guns of World War II / World War II Infantry Weaponry",
+        "작성 주체": "Chris McNab / Gordon Rottman",
+        "작성일": "2000s~2010s",
+        "URL 또는 식별자": "Osprey Publishing",
+        "페이지·표·문서번호": "MAB 38A vs MP 40 vs PPSh-41 vs Sten 비교 평가 및 북아프리카(폴고레)·동부전선·이탈리아 본토 실전 교전 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+      "author": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+      "date": "1998 / 1989",
+      "url_or_id": "Cambridge University Press / FrancoAngeli",
+      "locator": "1940~1943년 이탈리아 소총·기관단총·탄약 연간 생산량 및 강철·황동 원료 병목 통계 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+        "작성 주체": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+        "작성일": "1998 / 1989",
+        "URL 또는 식별자": "Cambridge University Press / FrancoAngeli",
+        "페이지·표·문서번호": "1940~1943년 이탈리아 소총·기관단총·탄약 연간 생산량 및 강철·황동 원료 병목 통계 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "The Semi-Automatic Rifles of Italy: Armaguerra Mod. 39, Scotti Mod. X, Breda PG",
+      "author": "Ian McCollum / Simone Giannasi",
+      "date": "2010s",
+      "url_or_id": "전문 총기 사료 연구 / Storia Militare",
+      "locator": "Armaguerra Mod. 39 7.35→6.5mm 설계 변경 중단 경위, Scotti Mod. X 시제 및 Breda PG 코스타리카 400정 수출 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "The Semi-Automatic Rifles of Italy: Armaguerra Mod. 39, Scotti Mod. X, Breda PG",
+        "작성 주체": "Ian McCollum / Simone Giannasi",
+        "작성일": "2010s",
+        "URL 또는 식별자": "전문 총기 사료 연구 / Storia Militare",
+        "페이지·표·문서번호": "Armaguerra Mod. 39 7.35→6.5mm 설계 변경 중단 경위, Scotti Mod. X 시제 및 Breda PG 코스타리카 400정 수출 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "Rifles of the World (3rd ed.)",
+      "author": "John Walter",
+      "date": "2006",
+      "url_or_id": "Krause Publications (ISBN 0-89689-241-7)",
+      "locator": "동시대 Kar 98k · Lee-Enfield No.4 · M1 Garand · Mosin-Nagant M91/30 비교 기준 제원",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "Rifles of the World (3rd ed.)",
+        "작성 주체": "John Walter",
+        "작성일": "2006",
+        "URL 또는 식별자": "Krause Publications (ISBN 0-89689-241-7)",
+        "페이지·표·문서번호": "동시대 Kar 98k · Lee-Enfield No.4 · M1 Garand · Mosin-Nagant M91/30 비교 기준 제원",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy)",
+      "author": "Philip Jowett, Stephen Andrew",
+      "date": "2000~2001",
+      "url_or_id": "Osprey Men-at-Arms (No. 340, 349, 353)",
+      "locator": "이원 사단 보병 분대·중대·대대·연대별 지원화기 편제(Breda 30·Brixia·Breda 37·81mm·47/32·65/17) (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy)",
+        "작성 주체": "Philip Jowett, Stephen Andrew",
+        "작성일": "2000~2001",
+        "URL 또는 식별자": "Osprey Men-at-Arms (No. 340, 349, 353)",
+        "페이지·표·문서번호": "이원 사단 보병 분대·중대·대대·연대별 지원화기 편제(Breda 30·Brixia·Breda 37·81mm·47/32·65/17) (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Iron Hulls, Iron Hearts / L'Esercito Italiano nella Seconda Guerra Mondiale",
+      "author": "Ian W. Walker / Ufficio Storico Stato Maggiore Esercito (USSME)",
+      "date": "2003 / 1950s~1980s",
+      "url_or_id": "Crowood Press / USSME",
+      "locator": "북아프리카 엘 알라메인 폴고레 사단 47/32 대전차 방어전, 그리스 산악전 및 ARMIR 돈 강 대전차 화력 열세 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts / L'Esercito Italiano nella Seconda Guerra Mondiale",
+        "작성 주체": "Ian W. Walker / Ufficio Storico Stato Maggiore Esercito (USSME)",
+        "작성일": "2003 / 1950s~1980s",
+        "URL 또는 식별자": "Crowood Press / USSME",
+        "페이지·표·문서번호": "북아프리카 엘 알라메인 폴고레 사단 47/32 대전차 방어전, 그리스 산악전 및 ARMIR 돈 강 대전차 화력 열세 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Italian Small Arms of the First and Second World Wars",
+      "author": "Ralph Riccio",
+      "date": "2013",
+      "url_or_id": "Schiffer Military History (ISBN 978-0-7643-4583-8)",
+      "locator": "Breda Mod. 30·Fiat-Revelli 1914/35·Breda Mod. 37/38·Schwarzlose·Brixia 45mm·81mm Mod. 35·Solothurn S-18/1000 상세 제원 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Italian Small Arms of the First and Second World Wars",
+        "작성 주체": "Ralph Riccio",
+        "작성일": "2013",
+        "URL 또는 식별자": "Schiffer Military History (ISBN 978-0-7643-4583-8)",
+        "페이지·표·문서번호": "Breda Mod. 30·Fiat-Revelli 1914/35·Breda Mod. 37/38·Schwarzlose·Brixia 45mm·81mm Mod. 35·Solothurn S-18/1000 상세 제원 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Machine Guns: An Illustrated History of Their Impact / Small Arms of the World (12th ed.)",
+      "author": "James H. Willbanks / Edward C. Ezell",
+      "date": "2004 / 1983",
+      "url_or_id": "ABC-CLIO / Stackpole Books",
+      "locator": "Breda Mod. 30 윤활유 펌프·고정 탄창 결함 공학 분석 및 Breda Mod. 37 20발 보탄판·빈 탄피 재삽입 기구 평가",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Machine Guns: An Illustrated History of Their Impact / Small Arms of the World (12th ed.)",
+        "작성 주체": "James H. Willbanks / Edward C. Ezell",
+        "작성일": "2004 / 1983",
+        "URL 또는 식별자": "ABC-CLIO / Stackpole Books",
+        "페이지·표·문서번호": "Breda Mod. 30 윤활유 펌프·고정 탄창 결함 공학 분석 및 Breda Mod. 37 20발 보탄판·빈 탄피 재삽입 기구 평가",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Le mitragliatrici italiane 1915–1945 (Breda 30 · Fiat-Revelli 14/35 · SIA · Schwarzlose)",
+      "author": "Nicola Pignato, Filippo Cappellano",
+      "date": "2000s",
+      "url_or_id": "Storia Militare / USSME 관련 연구",
+      "locator": "Breda Mod. 30 약 3만 정+ 생산, Fiat-Revelli 1914/35 8mm 개조 이력 및 사막·동부전선 작동 불량 보고서 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Le mitragliatrici italiane 1915–1945 (Breda 30 · Fiat-Revelli 14/35 · SIA · Schwarzlose)",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano",
+        "작성일": "2000s",
+        "URL 또는 식별자": "Storia Militare / USSME 관련 연구",
+        "페이지·표·문서번호": "Breda Mod. 30 약 3만 정+ 생산, Fiat-Revelli 1914/35 8mm 개조 이력 및 사막·동부전선 작동 불량 보고서 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Breda Mod. 37 & Mod. 38 Machine Guns (전문 총기 모노그래프 및 기술 교범)",
+      "author": "Ufficio Storico Stato Maggiore Esercito (USSME) / Ian V. Hogg",
+      "date": "1938~1942 / 1970s~2000s",
+      "url_or_id": "USSME 기술 교범 / Jane's",
+      "locator": "Breda Mod. 37 8×59mm RB Breda 탄도·삼각대 중량·영연방군 노획 운용 및 Mod. 38 전차 탑재 24발 탄창 제원 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Breda Mod. 37 & Mod. 38 Machine Guns (전문 총기 모노그래프 및 기술 교범)",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (USSME) / Ian V. Hogg",
+        "작성일": "1938~1942 / 1970s~2000s",
+        "URL 또는 식별자": "USSME 기술 교범 / Jane's",
+        "페이지·표·문서번호": "Breda Mod. 37 8×59mm RB Breda 탄도·삼각대 중량·영연방군 노획 운용 및 Mod. 38 전차 탑재 24발 탄창 제원 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Mortars of World War II / I mortai italiani nella Seconda Guerra Mondiale (Brixia 45mm · 81mm Mod. 35)",
+      "author": "Ian V. Hogg / Filippo Cappellano, Nicola Pignato",
+      "date": "1970s~2000s",
+      "url_or_id": "Greenhill / Albertelli Edizioni",
+      "locator": "Brixia Mod. 35 10발 공포 탄창·가스 배출 사거리 조절·465 g 포탄 제원 및 81mm Mod. 35 경탄(4,050~4,200 m)·중탄(6.8 kg) 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Mortars of World War II / I mortai italiani nella Seconda Guerra Mondiale (Brixia 45mm · 81mm Mod. 35)",
+        "작성 주체": "Ian V. Hogg / Filippo Cappellano, Nicola Pignato",
+        "작성일": "1970s~2000s",
+        "URL 또는 식별자": "Greenhill / Albertelli Edizioni",
+        "페이지·표·문서번호": "Brixia Mod. 35 10발 공포 탄창·가스 배출 사거리 조절·465 g 포탄 제원 및 81mm Mod. 35 경탄(4,050~4,200 m)·중탄(6.8 kg) 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale (47/32 · 65/17 · 20/65 · Solothurn)",
+      "author": "Filippo Cappellano",
+      "date": "1998",
+      "url_or_id": "Albertelli Edizioni (Parma)",
+      "locator": "Cannone da 47/32 Mod. 35/39(뵐러 면허), EP/EPS 성형작약탄, 65/17 Mod. 13, Breda 20/65 Mod. 35 및 Solothurn S-18/1000 공식 제원·생산량 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale (47/32 · 65/17 · 20/65 · Solothurn)",
+        "작성 주체": "Filippo Cappellano",
+        "작성일": "1998",
+        "URL 또는 식별자": "Albertelli Edizioni (Parma)",
+        "페이지·표·문서번호": "Cannone da 47/32 Mod. 35/39(뵐러 면허), EP/EPS 성형작약탄, 65/17 Mod. 13, Breda 20/65 Mod. 35 및 Solothurn S-18/1000 공식 제원·생산량 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Artillery of World War II / German & Axis Anti-Tank Weapons 1939–1945",
+      "author": "Chris Bishop / Terry Gander, Peter Chamberlain",
+      "date": "1998 / 1970s~2000s",
+      "url_or_id": "Barnes & Noble / Arco",
+      "locator": "47/32 Mod. 35 철갑탄·성형작약탄 관통력 비교, 65/17 EP탄, 47/40 장포신 개량 및 독일 Pak 40·Pak 97/38 공여 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Artillery of World War II / German & Axis Anti-Tank Weapons 1939–1945",
+        "작성 주체": "Chris Bishop / Terry Gander, Peter Chamberlain",
+        "작성일": "1998 / 1970s~2000s",
+        "URL 또는 식별자": "Barnes & Noble / Arco",
+        "페이지·표·문서번호": "47/32 Mod. 35 철갑탄·성형작약탄 관통력 비교, 65/17 EP탄, 47/40 장포신 개량 및 독일 Pak 40·Pak 97/38 공여 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+      "author": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+      "date": "1998 / 1989",
+      "url_or_id": "Cambridge University Press / FrancoAngeli",
+      "locator": "1940~1943년 이탈리아 기관총·박격포·대전차포 연간 생산 대수 및 탄약 공급 병목 통계 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+        "작성 주체": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+        "작성일": "1998 / 1989",
+        "URL 또는 식별자": "Cambridge University Press / FrancoAngeli",
+        "페이지·표·문서번호": "1940~1943년 이탈리아 기관총·박격포·대전차포 연간 생산 대수 및 탄약 공급 병목 통계 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "Handbook on Italian Military Forces (TM-E 30-420)",
+      "author": "U.S. War Department (Military Intelligence Service)",
+      "date": "1943-08-03",
+      "url_or_id": "U.S. War Department Technical Manual TM-E 30-420",
+      "locator": "미 육군 정보부가 집계한 이탈리아 보병 지원화기(Breda 30/37, Fiat 14/35, Brixia 45mm, 81mm, 47/32, 65/17, Solothurn) 제원·편제표 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "Handbook on Italian Military Forces (TM-E 30-420)",
+        "작성 주체": "U.S. War Department (Military Intelligence Service)",
+        "작성일": "1943-08-03",
+        "URL 또는 식별자": "U.S. War Department Technical Manual TM-E 30-420",
+        "페이지·표·문서번호": "미 육군 정보부가 집계한 이탈리아 보병 지원화기(Breda 30/37, Fiat 14/35, Brixia 45mm, 81mm, 47/32, 65/17, Solothurn) 제원·편제표 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "Infantry Weapons of World War II: Comparative Technical Reference",
+      "author": "Ian V. Hogg, John Weeks",
+      "date": "1977~2000",
+      "url_or_id": "Arms and Armour Press / Krause",
+      "locator": "동시대 Bren · MG 34/42 · 8 cm GrW 34 · 영국 6파운더 · 독일 Pak 38 비교 기준 제원",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "Infantry Weapons of World War II: Comparative Technical Reference",
+        "작성 주체": "Ian V. Hogg, John Weeks",
+        "작성일": "1977~2000",
+        "URL 또는 식별자": "Arms and Armour Press / Krause",
+        "페이지·표·문서번호": "동시대 Bren · MG 34/42 · 8 cm GrW 34 · 영국 6파운더 · 독일 Pak 38 비교 기준 제원",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy)",
+      "author": "Philip Jowett, Stephen Andrew",
+      "date": "2000~2001",
+      "url_or_id": "Osprey Men-at-Arms (No. 340, 349, 353)",
+      "locator": "3대 수류탄('Red Devils'), M33 철모, M40 군복·사하리아나·M29 위장천, 동부전선 방한장구 부족, 휴전 후 CIL/RSI 편제 및 장비 전환 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "The Italian Army 1940–45 (Vol. 1–3: Europe, Africa, Italy)",
+        "작성 주체": "Philip Jowett, Stephen Andrew",
+        "작성일": "2000~2001",
+        "URL 또는 식별자": "Osprey Men-at-Arms (No. 340, 349, 353)",
+        "페이지·표·문서번호": "3대 수류탄('Red Devils'), M33 철모, M40 군복·사하리아나·M29 위장천, 동부전선 방한장구 부족, 휴전 후 CIL/RSI 편제 및 장비 전환 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Handbook on Italian Military Forces (TM-E 30-420)",
+      "author": "U.S. War Department (Military Intelligence Service)",
+      "date": "1943-08-03",
+      "url_or_id": "U.S. War Department Technical Manual TM-E 30-420",
+      "locator": "SRCM·OTO·Breda Mod. 35·Tipo L·Mod. 42 수류탄, B-2/B-4/V-3 지뢰, Mod. 35/40/41 화염방사기, T.35 방독면, RF 1/2/3 무전기 제원 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Handbook on Italian Military Forces (TM-E 30-420)",
+        "작성 주체": "U.S. War Department (Military Intelligence Service)",
+        "작성일": "1943-08-03",
+        "URL 또는 식별자": "U.S. War Department Technical Manual TM-E 30-420",
+        "페이지·표·문서번호": "SRCM·OTO·Breda Mod. 35·Tipo L·Mod. 42 수류탄, B-2/B-4/V-3 지뢰, Mod. 35/40/41 화염방사기, T.35 방독면, RF 1/2/3 무전기 제원 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Italian Small Arms of the First and Second World Wars / Italian Ordnance 연구",
+      "author": "Ralph Riccio / Nicola Pignato",
+      "date": "2013 / 1990s~2000s",
+      "url_or_id": "Schiffer Military History (ISBN 978-0-7643-4583-8) / Albertelli",
+      "locator": "수류탄·대전차수류탄·지뢰·화염방사기(Mod. 41 d'assalto)·OG-43/44 시제 기관단총 상세 제원 및 생산 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Italian Small Arms of the First and Second World Wars / Italian Ordnance 연구",
+        "작성 주체": "Ralph Riccio / Nicola Pignato",
+        "작성일": "2013 / 1990s~2000s",
+        "URL 또는 식별자": "Schiffer Military History (ISBN 978-0-7643-4583-8) / Albertelli",
+        "페이지·표·문서번호": "수류탄·대전차수류탄·지뢰·화염방사기(Mod. 41 d'assalto)·OG-43/44 시제 기관단총 상세 제원 및 생산 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Iron Hulls, Iron Hearts / Folgore! The Parachute Division at El Alamein",
+      "author": "Ian W. Walker / Paolo Caccia Dominioni",
+      "date": "2003 / 1962",
+      "url_or_id": "Crowood Press / Longanesi",
+      "locator": "1942년 엘 알라메인 폴고레 공수사단의 Tipo L·Passaglia 폭약·화염병·B-4/V-3 지뢰('악마의 정원') 근접 대전차전 실전 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts / Folgore! The Parachute Division at El Alamein",
+        "작성 주체": "Ian W. Walker / Paolo Caccia Dominioni",
+        "작성일": "2003 / 1962",
+        "URL 또는 식별자": "Crowood Press / Longanesi",
+        "페이지·표·문서번호": "1942년 엘 알라메인 폴고레 공수사단의 Tipo L·Passaglia 폭약·화염병·B-4/V-3 지뢰('악마의 정원') 근접 대전차전 실전 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "I lanciafiamme italiani nella Seconda Guerra Mondiale (Mod. 35 · 40 · 41 · 41 d'assalto)",
+      "author": "Filippo Cappellano / Nicola Pignato",
+      "date": "2000s",
+      "url_or_id": "Storia Militare / USSME 관련 연구",
+      "locator": "Mod. 35 화약 점화통 vs Mod. 40/41 전기 스파크 전환, Mod. 41 d'assalto 8.5 kg 경량 돌격형 제원 및 공병 돌격대(Guastatori) 운용 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "I lanciafiamme italiani nella Seconda Guerra Mondiale (Mod. 35 · 40 · 41 · 41 d'assalto)",
+        "작성 주체": "Filippo Cappellano / Nicola Pignato",
+        "작성일": "2000s",
+        "URL 또는 식별자": "Storia Militare / USSME 관련 연구",
+        "페이지·표·문서번호": "Mod. 35 화약 점화통 vs Mod. 40/41 전기 스파크 전환, Mod. 41 d'assalto 8.5 kg 경량 돌격형 제원 및 공병 돌격대(Guastatori) 운용 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Gli elmetti italiani 1915–1945 (M33 · Mod. 42) & Le uniformi del Regio Esercito (M29 위장천)",
+      "author": "Paolo Marzetti / Elio e Vittorio Del Giudice",
+      "date": "1980s~2000s",
+      "url_or_id": "Albertelli Edizioni / Bramante",
+      "locator": "M33 니켈합금강 철모 방호 규격, Mod. 42 공수철모, Telo Mimetico Mod. 29 위장천 양산사 및 독일 SS 노획 운용 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Gli elmetti italiani 1915–1945 (M33 · Mod. 42) & Le uniformi del Regio Esercito (M29 위장천)",
+        "작성 주체": "Paolo Marzetti / Elio e Vittorio Del Giudice",
+        "작성일": "1980s~2000s",
+        "URL 또는 식별자": "Albertelli Edizioni / Bramante",
+        "페이지·표·문서번호": "M33 니켈합금강 철모 방호 규격, Mod. 42 공수철모, Telo Mimetico Mod. 29 위장천 양산사 및 독일 SS 노획 운용 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Italian Army on the Eastern Front (CSIR / ARMIR 1941–1943) / Le operazioni delle unità italiane al fronte russo",
+      "author": "Thomas Schlemmer / Ufficio Storico Stato Maggiore Esercito (USSME)",
+      "date": "2005 / 1977",
+      "url_or_id": "Oldenbourg / USSME",
+      "locator": "1942~43년 동부전선 ARMIR 22.9만 명의 동계 방한 피복·군화 결핍, 동상 손실 및 전투식량·보급 붕괴 공식 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Italian Army on the Eastern Front (CSIR / ARMIR 1941–1943) / Le operazioni delle unità italiane al fronte russo",
+        "작성 주체": "Thomas Schlemmer / Ufficio Storico Stato Maggiore Esercito (USSME)",
+        "작성일": "2005 / 1977",
+        "URL 또는 식별자": "Oldenbourg / USSME",
+        "페이지·표·문서번호": "1942~43년 동부전선 ARMIR 22.9만 명의 동계 방한 피복·군화 결핍, 동상 손실 및 전투식량·보급 붕괴 공식 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Le trasmissioni del Regio Esercito 1935–1945 (RF 1 CA · RF 2 CA · RF 3 M)",
+      "author": "Ufficio Storico Stato Maggiore Esercito (USSME) / 전문 연구",
+      "date": "1980s~2000s",
+      "url_or_id": "USSME / Storia Militare",
+      "locator": "이탈리아 보병 야전 무전기 RF 1/2/3 통달 거리·전지 수명·수량 부족 및 유선전화(Mod. 33) 의존 구조 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Le trasmissioni del Regio Esercito 1935–1945 (RF 1 CA · RF 2 CA · RF 3 M)",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (USSME) / 전문 연구",
+        "작성일": "1980s~2000s",
+        "URL 또는 식별자": "USSME / Storia Militare",
+        "페이지·표·문서번호": "이탈리아 보병 야전 무전기 RF 1/2/3 통달 거리·전지 수명·수량 부족 및 유선전화(Mod. 33) 의존 구조 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Il Corpo Italiano di Liberazione (CIL) e i Gruppi di Combattimento 1943–1945",
+      "author": "Ufficio Storico Stato Maggiore Esercito (USSME) / Richard Doherty",
+      "date": "1970s~2000s",
+      "url_or_id": "USSME / Osprey",
+      "locator": "1943.12 몬테 룬고 전투, CIL 및 6개 전투단(Cremona·Friuli·Folgore·Legnano·Mantova·Piceno)의 영국군 장비 전면 재무장 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Il Corpo Italiano di Liberazione (CIL) e i Gruppi di Combattimento 1943–1945",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (USSME) / Richard Doherty",
+        "작성일": "1970s~2000s",
+        "URL 또는 식별자": "USSME / Osprey",
+        "페이지·표·문서번호": "1943.12 몬테 룬고 전투, CIL 및 6개 전투단(Cremona·Friuli·Folgore·Legnano·Mantova·Piceno)의 영국군 장비 전면 재무장 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "L'Esercito della Repubblica Sociale Italiana (RSI · ENR 1943–1945)",
+      "author": "Piero Crociani, Pier Paolo Battistelli / Giorgio Pisanò",
+      "date": "2000s~2012",
+      "url_or_id": "Osprey Men-at-Arms (No. 482) / Albertelli",
+      "locator": "RSI 4개 사단(Italia·San Marco·Monterosa·Littorio)·Decima MAS·GNR의 독일·국산 혼용 보병 무장 및 OG-43/44 시제품 기록 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "L'Esercito della Repubblica Sociale Italiana (RSI · ENR 1943–1945)",
+        "작성 주체": "Piero Crociani, Pier Paolo Battistelli / Giorgio Pisanò",
+        "작성일": "2000s~2012",
+        "URL 또는 식별자": "Osprey Men-at-Arms (No. 482) / Albertelli",
+        "페이지·표·문서번호": "RSI 4개 사단(Italia·San Marco·Monterosa·Littorio)·Decima MAS·GNR의 독일·국산 혼용 보병 무장 및 OG-43/44 시제품 기록 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+      "author": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+      "date": "1998 / 1989",
+      "url_or_id": "Cambridge University Press / FrancoAngeli",
+      "locator": "1940~1943년 이탈리아 보병 탄약·수류탄·지뢰·피복·원료(강철·황동·고무·양모) 공급 제약 종합 통계 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "The Economics of World War II (Ch. 5: Italy) / Ceva & Curami 군수생산 통계",
+        "작성 주체": "Vera Zamagni / Lucio Ceva, Andrea Curami",
+        "작성일": "1998 / 1989",
+        "URL 또는 식별자": "Cambridge University Press / FrancoAngeli",
+        "페이지·표·문서번호": "1940~1943년 이탈리아 보병 탄약·수류탄·지뢰·피복·원료(강철·황동·고무·양모) 공급 제약 종합 통계 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S12",
+      "title": "Grenades and Mortars / Mines and Booby Traps of World War II",
+      "author": "Ian V. Hogg / Gordon Rottman",
+      "date": "1970s~2015",
+      "url_or_id": "Ballantine / Osprey Publishing",
+      "locator": "SRCM·OTO·Breda 'Red Devils' 수류탄 충격신관 구조, 엘 알라메인 추축군 지뢰 매설량 및 동시대 연합·추축국 수류탄·지뢰 비교",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S12",
+        "문서명 / 저작물": "Grenades and Mortars / Mines and Booby Traps of World War II",
+        "작성 주체": "Ian V. Hogg / Gordon Rottman",
+        "작성일": "1970s~2015",
+        "URL 또는 식별자": "Ballantine / Osprey Publishing",
+        "페이지·표·문서번호": "SRCM·OTO·Breda 'Red Devils' 수류탄 충격신관 구조, 엘 알라메인 추축군 지뢰 매설량 및 동시대 연합·추축국 수류탄·지뢰 비교",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-757",
+      "doc_id": "IT_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1VcrigM_htTa8LmDVqtEzfpaoxxq9_AlfnG8_0z2hPJk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-757",
+      "doc_id": "IT_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1hBqu327u_XzrarpUbFgDK4yq7Px66wovTPRtTYP80K0/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-757",
+      "doc_id": "IT_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1l5chHcKBizUCGmP0Pjpb-_D7Ou7SkBpZY_igY87Eho0/edit"
+      }
+    }
+  ]
+}

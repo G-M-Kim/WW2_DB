@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-005",
+  "registered_date": "2026-12-15",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "중형전차군(Pz.Kpfw. III/IV/V Panther) 세부 형별 생산량 및 쿠르스크 가동률 차이",
+  "detail": "Pz.Kpfw. III 총합 약 5,774대(Ausf. H 286~308대, N 663~700대); Pz.Kpfw. IV 총합 약 8,519~8,553대(F2/G 경계 및 J 말기 1,758~1,900대); Panther 총합 약 5,976~6,000대(D 842~850, A 2,000~2,200, G 2,950~3,126대); 쿠르스크 초기 Panther 가동률 일자별 10~40대 편차",
+  "method": "개장·지휘·구난 파생형 포함 여부, 형별 혼류 생산 전환기 경계, 1945년 말기 기록 유실, 단기 야전수리 vs 완파 집계 기준 차이. BA-MA Wa Prüf 6 월별 인수표 및 Panzer Tracts No. 3~5·Jentz 원문 대조 필요 | [2026-12-21 1차 보완조사] 표 5.1~5.3 형별 산술 합산 구조(Pz.III 신규 5,674~5,696·N개장 37·지휘차 포함 약 5,774 / Pz.IV 8,519~8,553·말기 추정 8,695 / Panther 범위 합산 5,792~6,176·중간 5,995) 및 쿠르스크 제51·52전차대대 일일 보고(완파 vs 단기 야전정비) 기준 차이 정본 보강 완료. BA-MA Wa Prüf 6 월별 인수 원표 및 Panzer Tracts No. 3~5·S8 인쇄 원문 직접 대조는 오프라인 검토 필요",
+  "raw_status": "보류(사람/오프라인 검토 필요)",
+  "status": "hold",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-005_verified.md"
+}

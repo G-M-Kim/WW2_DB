@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-140",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_20-army-doctrine",
+  "topic": "H.Dv. 300/1·2 Truppenführung(1933/34, S1) 및 H.Dv. 487 F.u.G.(1921/23, S2) 핵심 조항 번호·원문 대조",
+  "detail": "임무형 지휘(Auftragstaktik)·선두지휘·주공집중(Schwerpunkt)·탄력방어·즉각반격(Gegenstoß) 원칙을 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "BA-MA RHD 4/300·4/487 및 Condell & Zabecki 영역본 원문 직접 열람으로 조항 번호·페이지 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-140_verified.md"
+}

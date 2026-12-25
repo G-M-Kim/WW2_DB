@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-466",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part1",
+  "topic": "NARA RG 156·CMH 공식전사(P1-S3)·Canfield/Ruth(P1-S1/S2) 미국 개인 소화기 제조사별 생산량 원문 대조",
+  "detail": "M1 카빈(611만 vs 622만 정)·M1 개런드(404만 정)·M1911A1(188만 vs 192만 정)·톰슨(138.7만 vs 150만 정)·M3/M3A1(62.2만 정)·M1941 Johnson(21,988 vs 30,000정)·전투산탄총(~20만+정) 제조사별 인수 수치를 2차 인용·메타데이터 상태로 수록",
+  "method": "NARA RG 156 병기국 소화기 조달 원장 및 CMH·Canfield/Ruth 원문 생산표 직접 열람으로 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-466_verified.md"
+}

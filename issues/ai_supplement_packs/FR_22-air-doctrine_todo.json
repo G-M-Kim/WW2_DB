@@ -1,0 +1,293 @@
+{
+  "doc_id": "FR_22-air-doctrine",
+  "seq": 44,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/22-air-doctrine.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_22-air-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "29e9532a081d9ffd"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-278",
+      "doc_id": "FR_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-278] SHD Vincennes 공군 문서군(Série B/2B, S1) 원문 열람을 통한 1936~1937년 《Instruction provisoire sur l'emploi tactique des grandes unités aériennes》의 핵심 조항·페이지 및 1939~1940년 뷜맹(GQG Air)-조르주-테튀(육군협동항공군) 간 실제 지휘권 분담 훈령 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-279",
+      "doc_id": "FR_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S3",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-279] 1940년 5월 10일 개전 당일 및 6월 25일 휴전 시점 프랑스 공군의 기종별 일선 가용기 대 EAA 보급창 미완성 체류기 정확한 수량, 그리고 6주 전역 간 프랑스 공군 정확한 출격(소티)·손실·인명 피해 통계에 대한 Facon(S2)·Chadeau(S3)·Cornwell(S7) 원문 표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-280",
+      "doc_id": "FR_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-280] 1940년 5~6월 프랑스 공군 전투기·대공포의 독일 루프트바페 실제 격추 기여도(프랑스 공인 주장 약 680~730기 vs 독일 루프트바페 일자별 원문 손실 장부 대조, S6·S7) 정밀 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-281",
+      "doc_id": "FR_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-281] 1942~1945년 자유프랑스 공군(FAFL), 동부전선 노르망디-니멘 연대(소련 공인 273기 대 독일 기록 대조), 및 1944~1945년 제1전술항공군(1er CATAC)의 미·영 전술항공 교리 도입 문서 원문 대조 필요(S8)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Instruction provisoire sur l'emploi tactique des grandes unités aériennes (1936–1937) 및 1939–1940 공군총사령부(GQG Air) 작전지침 자료군",
+      "author": "Ministère de l'Air / État-Major de l'Armée de l'Air (SHD Vincennes 소장)",
+      "date": "1934 ~ 1940",
+      "url_or_id": "SHD Vincennes Série B / 2B (Armée de l'Air 교범·작전 문서군)",
+      "locator": "원문 조항·문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Instruction provisoire sur l'emploi tactique des grandes unités aériennes (1936–1937) 및 1939–1940 공군총사령부(GQG Air) 작전지침 자료군",
+        "작성 주체": "Ministère de l'Air / État-Major de l'Armée de l'Air (SHD Vincennes 소장)",
+        "작성일": "1934 ~ 1940",
+        "URL 또는 식별자": "SHD Vincennes Série B / 2B (Armée de l'Air 교범·작전 문서군)",
+        "페이지·표·문서번호": "원문 조항·문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "L'Armée de l'Air dans la tourmente: La bataille de France 1939–1940 (및 Histoire de l'Armée de l'Air)",
+      "author": "Patrick Facon",
+      "date": "1997 / 2009",
+      "url_or_id": "Economica / La Documentation française, ISBN 2-7178-3319-6",
+      "locator": "원문 세부 장·페이지·손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "L'Armée de l'Air dans la tourmente: La bataille de France 1939–1940 (및 Histoire de l'Armée de l'Air)",
+        "작성 주체": "Patrick Facon",
+        "작성일": "1997 / 2009",
+        "URL 또는 식별자": "Economica / La Documentation française, ISBN 2-7178-3319-6",
+        "페이지·표·문서번호": "원문 세부 장·페이지·손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "L'Industrie aéronautique en France 1900–1950 (및 Le Prix du réarmement français — Plan I~V·BCR·EAA 병목 분석)",
+      "author": "Emmanuel Chadeau / Robert Frank",
+      "date": "1982 / 1987",
+      "url_or_id": "Fayard (ISBN 2-213-02001-9) / Publications de la Sorbonne",
+      "locator": "원문 생산·납품·EAA 체류 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "L'Industrie aéronautique en France 1900–1950 (및 Le Prix du réarmement français — Plan I~V·BCR·EAA 병목 분석)",
+        "작성 주체": "Emmanuel Chadeau / Robert Frank",
+        "작성일": "1982 / 1987",
+        "URL 또는 식별자": "Fayard (ISBN 2-213-02001-9) / Publications de la Sorbonne",
+        "페이지·표·문서번호": "원문 생산·납품·EAA 체류 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "L'Armée de l'Air de la victoire à la défaite (1938–1940) / La Politique aéronautique militaire de la France 1933–1939",
+      "author": "Thierry Vivier / Philippe Garraud / Claude d'Abzac-Epezy",
+      "date": "1997 ~ 2012",
+      "url_or_id": "L'Harmattan / CNRS Éditions / Revue historique des armées",
+      "locator": "원문 세부 페이지·ZOA/테튀 지휘표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "L'Armée de l'Air de la victoire à la défaite (1938–1940) / La Politique aéronautique militaire de la France 1933–1939",
+        "작성 주체": "Thierry Vivier / Philippe Garraud / Claude d'Abzac-Epezy",
+        "작성일": "1997 ~ 2012",
+        "URL 또는 식별자": "L'Harmattan / CNRS Éditions / Revue historique des armées",
+        "페이지·표·문서번호": "원문 세부 페이지·ZOA/테튀 지휘표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Collapse of the French Air Force 1940 / Air War for France 1939–1940",
+      "author": "Robert Jackson / E. R. Hooton (Luftwaffe at War: Blitzkrieg in the West)",
+      "date": "1985 ~ 2007",
+      "url_or_id": "Airlife / Classic Publications / Chevron",
+      "locator": "원문 세부 페이지·스당 폭격 손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Collapse of the French Air Force 1940 / Air War for France 1939–1940",
+        "작성 주체": "Robert Jackson / E. R. Hooton (Luftwaffe at War: Blitzkrieg in the West)",
+        "작성일": "1985 ~ 2007",
+        "URL 또는 식별자": "Airlife / Classic Publications / Chevron",
+        "페이지·표·문서번호": "원문 세부 페이지·스당 폭격 손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "La Chasse française en 1939–1940 (및 French Fighters of WWII — 3기 편대·무전기·격추 통계 재검증 연구군)",
+      "author": "Christian-Jacques Ehrengardt / Arnaud Prudhomme / Michel Cristesco",
+      "date": "1995 ~ 2015",
+      "url_or_id": "Aéro-Éditions / Histoire & Collections",
+      "locator": "원문 전투대대별 격추·손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "La Chasse française en 1939–1940 (및 French Fighters of WWII — 3기 편대·무전기·격추 통계 재검증 연구군)",
+        "작성 주체": "Christian-Jacques Ehrengardt / Arnaud Prudhomme / Michel Cristesco",
+        "작성일": "1995 ~ 2015",
+        "URL 또는 식별자": "Aéro-Éditions / Histoire & Collections",
+        "페이지·표·문서번호": "원문 전투대대별 격추·손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The Battle of France, Then and Now / The Blitzkrieg Legend (독일 루프트바페 서부전역 실측 손실 및 영-불 AASF 협동 대조)",
+      "author": "Peter D. Cornwell / Karl-Heinz Frieser",
+      "date": "2005 / 2007",
+      "url_or_id": "After the Battle (ISBN 978-1-870067-65-2) / Naval Institute Press",
+      "locator": "원문 일자별 양군 항공손실 대조표 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The Battle of France, Then and Now / The Blitzkrieg Legend (독일 루프트바페 서부전역 실측 손실 및 영-불 AASF 협동 대조)",
+        "작성 주체": "Peter D. Cornwell / Karl-Heinz Frieser",
+        "작성일": "2005 / 2007",
+        "URL 또는 식별자": "After the Battle (ISBN 978-1-870067-65-2) / Naval Institute Press",
+        "페이지·표·문서번호": "원문 일자별 양군 항공손실 대조표 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Les Forces aériennes françaises libres (FAFL) / Normandie-Niémen / L'Armée de l'Air 1943–1945 (1er CATAC 재건 교리 연구군)",
+      "author": "Henry Lafont / Yves Courrière / Vital Ferry / SHD Air",
+      "date": "1979 ~ 2010",
+      "url_or_id": "Lavauzelle / Perrin / SHD Vincennes",
+      "locator": "원문 노르망디-니멘·1er CATAC 작전 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QL1VP486QZTJtPvc2UZX6XlfrIoFrACKWjTntZSyzzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Les Forces aériennes françaises libres (FAFL) / Normandie-Niémen / L'Armée de l'Air 1943–1945 (1er CATAC 재건 교리 연구군)",
+        "작성 주체": "Henry Lafont / Yves Courrière / Vital Ferry / SHD Air",
+        "작성일": "1979 ~ 2010",
+        "URL 또는 식별자": "Lavauzelle / Perrin / SHD Vincennes",
+        "페이지·표·문서번호": "원문 노르망디-니멘·1er CATAC 작전 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

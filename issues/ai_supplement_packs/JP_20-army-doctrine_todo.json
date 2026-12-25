@@ -1,0 +1,282 @@
+{
+  "doc_id": "JP_20-army-doctrine",
+  "seq": 108,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "088e059fd3dd3de5"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-702",
+      "doc_id": "JP_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-702: 1909/1928/1940 《보병조전》, 1928 《통수강령》(극비본), 1938 《작전요무령》 및 1941-01-08 《전진훈》 일본어 원문(JACAR·방위연구소 사료실)을 직접 열람하여 정신력·병참·독단전행·포로 금지 조항의 정확한 원문 호수 및 개정 차분 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-703",
+      "doc_id": "JP_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-703: 미 육군부 교범 《Handbook on Japanese Military Forces (TM-E 30-480, 1944-09)》 및 《제국육군편성총람》 원표를 직접 대조하여 일본 4단위/3단위 보병사단·전차사단과 미군 삼각형 보병사단 간 정확한 화포 문수·분당 투사 중량·차량 대수 비교표 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-704",
+      "doc_id": "JP_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-704: 1944년 8월 19일 대본영 하달 《도서 수비 요령(島嶼守備要領)》 및 1945년 《결호작전 요강》 원문과 오키나와 제32군 작전 기록(《전사총서》)을 대조하여 해안 수제선 격멸 폐기 시점과 본토결전 재전환 경위 1차 사료 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-705",
+      "doc_id": "JP_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-705: 후지하라 아키라(2001)의 일본군 아사·병사 약 60%(140만 명) 추산 원표와 후생성 원호국 공식 전몰자 통계(1956~1964) 간 전역별(과달카날·뉴기니·임팔·필리핀·중국) 전사 대 병사·아사 분류 기준 정밀 교차 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "戦史叢書 (전사총서) — 陸軍軍戦備·馬来進攻作戦·インパール作戦·沖縄方面陸軍作戦·本土決戦準備",
+      "author": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+      "date": "1966~1979",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+      "locator": "《작전요무령》(1938)·《통수강령》(1928)·1944-08 《도서 수비 요령》 원문 조항 및 말레이·임팔·오키나와 작전 기록 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "戦史叢書 (전사총서) — 陸軍軍戦備·馬来進攻作戦·インパール作戦·沖縄方面陸軍作戦·本土決戦準備",
+        "작성 주체": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+        "작성일": "1966~1979",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "《작전요무령》(1938)·《통수강령》(1928)·1944-08 《도서 수비 요령》 원문 조항 및 말레이·임팔·오키나와 작전 기록 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Japan's Imperial Army: Its Rise and Fall, 1853–1945 & In the Service of the Emperor",
+      "author": "Edward J. Drea",
+      "date": "2009 / 1998",
+      "url_or_id": "University Press of Kansas / Univ. of Nebraska Press",
+      "locator": "1909 《보병조전》 일본화, 《통수강령》 병참 삭제, 1937~45 사단 팽창(24→51→169+사단) 및 노몬한 전훈 왜곡 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Japan's Imperial Army: Its Rise and Fall, 1853–1945 & In the Service of the Emperor",
+        "작성 주체": "Edward J. Drea",
+        "작성일": "2009 / 1998",
+        "URL 또는 식별자": "University Press of Kansas / Univ. of Nebraska Press",
+        "페이지·표·문서번호": "1909 《보병조전》 일본화, 《통수강령》 병참 삭제, 1937~45 사단 팽창(24→51→169+사단) 및 노몬한 전훈 왜곡 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Nomonhan: Japan Against Russia, 1939 & Japan at War: An Oral History / Defeat into Victory",
+      "author": "Alvin D. Coox / William Slim",
+      "date": "1985 / 1956",
+      "url_or_id": "Stanford University Press / Cassell",
+      "locator": "노몬한 제23사단 손실·기갑/포병 격차, 말레이 우회 기동, 임팔 작전 병참 파탄 및 슬림 제14군 방어상자 전술 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Nomonhan: Japan Against Russia, 1939 & Japan at War: An Oral History / Defeat into Victory",
+        "작성 주체": "Alvin D. Coox / William Slim",
+        "작성일": "1985 / 1956",
+        "URL 또는 식별자": "Stanford University Press / Cassell",
+        "페이지·표·문서번호": "노몬한 제23사단 손실·기갑/포병 격차, 말레이 우회 기동, 임팔 작전 병참 파탄 및 슬림 제14군 방어상자 전술 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "統帥権独立·陸軍大学校·戦陣訓 연구 및 昭和陸軍の興亡",
+      "author": "호사카 마사야스 / 하타 이쿠히코 / 야마다 아키라",
+      "date": "1980~2000년대",
+      "url_or_id": "筑摩書房 / 岩波書店",
+      "locator": "1941-01-08 《전진훈》 원문 조항, 하극상·참모('천보전') 지배 구조 및 대본영 육·해군 이원화 분석 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "統帥権独立·陸軍大学校·戦陣訓 연구 및 昭和陸軍の興亡",
+        "작성 주체": "호사카 마사야스 / 하타 이쿠히코 / 야마다 아키라",
+        "작성일": "1980~2000년대",
+        "URL 또는 식별자": "筑摩書房 / 岩波書店",
+        "페이지·표·문서번호": "1941-01-08 《전진훈》 원문 조항, 하극상·참모('천보전') 지배 구조 및 대본영 육·해군 이원화 분석 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480) & Japanese Army in World War II",
+      "author": "U.S. War Department / Gordon L. Rottman",
+      "date": "1944-09 / 2005",
+      "url_or_id": "U.S. GPO / Osprey Publishing",
+      "locator": "1944년 미군 정보부가 분석한 일본 육군 3단위/4단위 사단 화력·편제, 야습·우회·역사면 방어 전술 및 무장 표준 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480) & Japanese Army in World War II",
+        "작성 주체": "U.S. War Department / Gordon L. Rottman",
+        "작성일": "1944-09 / 2005",
+        "URL 또는 식별자": "U.S. GPO / Osprey Publishing",
+        "페이지·표·문서번호": "1944년 미군 정보부가 분석한 일본 육군 3단위/4단위 사단 화력·편제, 야습·우회·역사면 방어 전술 및 무장 표준 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The Battle for Okinawa (야하라 히로미치 회고록 영역본) & Peleliu / Iwo Jima 공식전사 (USMC)",
+      "author": "Hiromichi Yahara / USMC Historical Division",
+      "date": "1995 / 1950~1954",
+      "url_or_id": "Wiley / U.S. GPO",
+      "locator": "1944-08 도서 수비 교리 전환, 펠렐리우·이오지마·오키나와 지하 요새 방어 및 1945-05-04 슈리 반격 교리 충돌 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The Battle for Okinawa (야하라 히로미치 회고록 영역본) & Peleliu / Iwo Jima 공식전사 (USMC)",
+        "작성 주체": "Hiromichi Yahara / USMC Historical Division",
+        "작성일": "1995 / 1950~1954",
+        "URL 또는 식별자": "Wiley / U.S. GPO",
+        "페이지·표·문서번호": "1944-08 도서 수비 교리 전환, 펠렐리우·이오지마·오키나와 지하 요새 방어 및 1945-05-04 슈리 반격 교리 충돌 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "帝国陸軍編成総覧 & 日本陸軍の兵站・編成 통계",
+      "author": "우에마쓰·이자와·하타 / 방위연구소",
+      "date": "1987 / 1970년대",
+      "url_or_id": "芙蓉書房 / 朝雲新聞社",
+      "locator": "1937·1941·1945 시점 정규사단 수(24→51→169~173개), 4개 전차사단 및 독립혼성여단 편제·화포 정원 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "帝国陸軍編成総覧 & 日本陸軍の兵站・編成 통계",
+        "작성 주체": "우에마쓰·이자와·하타 / 방위연구소",
+        "작성일": "1987 / 1970년대",
+        "URL 또는 식별자": "芙蓉書房 / 朝雲新聞社",
+        "페이지·표·문서번호": "1937·1941·1945 시점 정규사단 수(24→51→169~173개), 4개 전차사단 및 독립혼성여단 편제·화포 정원 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "餓死した英霊たち (아사한 영령들) & 太平洋戦争の日本軍戦没者 통계",
+      "author": "후지하라 아키라 (藤原彰) / 후생성 원호국",
+      "date": "2001 / 1956~1964",
+      "url_or_id": "青木書店 / 厚生省",
+      "locator": "태평양전쟁 일본군 전몰자 약 230만 명 중 아사·병사 약 60%(약 140만 명) 추산 근거 및 전역별(과달카날·뉴기니·임팔·필리핀) 비율 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1EqPuQn6Gi-WLUB2vafWRTNkgwGPKTM8fIqSv7k9Jyd0/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "餓死した英霊たち (아사한 영령들) & 太平洋戦争の日本軍戦没者 통계",
+        "작성 주체": "후지하라 아키라 (藤原彰) / 후생성 원호국",
+        "작성일": "2001 / 1956~1964",
+        "URL 또는 식별자": "青木書店 / 厚生省",
+        "페이지·표·문서번호": "태평양전쟁 일본군 전몰자 약 230만 명 중 아사·병사 약 60%(약 140만 명) 추산 근거 및 전역별(과달카날·뉴기니·임팔·필리핀) 비율 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

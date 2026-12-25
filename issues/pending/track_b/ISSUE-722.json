@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-722",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_01-tanks_part3",
+  "topic": "Semovente 75/18·75/34·75/46·105/25 휴전 전후 생산 대수·시칠리아 90/53 및 R35 손실·이탈리아 전시 총생산량 집계 편차",
+  "detail": "Semovente 75/18 M42 190대 vs 245대(독일 통제 후기 조립 합산 여부); 75/34(141대)·105/25(121대) 휴전 전후 경계 및 75/46 11대 vs 15대 편차; 프랑스 공여 R35(110~130대)·S35(32~36대) 인도량; 시칠리아 제10자주포단(90/53 24대) 및 제131전차연대(R35) 상세 손실·전과; RSI Leonessa 기갑단 실보유 편제 및 1939~45년 총생산량(3,144~3,381대 vs 2,473~3,800대+) 집계 범위 대조",
+  "method": "USSME 공식 전사, 안살도 출고 대장, 독일 병기국(WaA) 1943~45년 인수표 및 시칠리아/RSI 전투상보 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/italy/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-722_verified.md"
+}

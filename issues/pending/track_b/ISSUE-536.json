@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-536",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_14-territory",
+  "topic": "1940년 미 인구조사국 공식 면적 원표(본토 48주·준주·해외령·파나마 운하지대) 대조",
+  "detail": "본토 48주+D.C. 7,827,989 km²(육지 7,708,900 km²), 알래스카 1,518,775 km², 하와이 16,635 km², 필리핀 299,681 km², 푸에르토리코 8,897 km², 괌 549 km², 버진아일랜드 344 km², 사모아 199 km², 파나마 운하지대 1,432 km² 수치를 메타데이터 확인 상태로 수록",
+  "method": "16th Census Areas of the United States 1940 및 Statistical Abstract(S1) 원문 표 직접 열람으로 내수면·영해 포함 기준(vs 현대 USGS 983만 km²) 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-states/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-536_verified.md"
+}

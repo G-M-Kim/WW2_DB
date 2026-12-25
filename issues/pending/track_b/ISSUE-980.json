@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-980",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_22-air-doctrine",
+  "topic": "소련 공군 총손실 106,400기 내 전투/비전투 재분류·독일 에이스 격추 과장 비율·쿠르스크 Il-2 전차 격파·랜드리스 기여도 대조",
+  "detail": "소련 공군 총손실 106,400기 분류(크리보셰예프 전투 46,100 vs 비전투 60,300기 vs 서방 전투 기인 55,000~65,000기 재분류); 독일 에이스 초고득점 격추 주장(7~8만 기) vs 소련 원장 대조(1.5~2배 중복 확인); 1943 쿠르스크 Il-2 PTAB 단독 독일 전차 격파(구소련 수백 대 주장 vs 현대 독일 원장 전체 손실의 5~10% 미만); 1943 쿠반 공중전 양측 최종 손실 및 베를린/만주 항공군별 출격 소티 수 교차검증",
+  "method": "TsAMO RF(Fond 35 일일 손실·출격 대장) 및 독일 BA-MA 루프트바페 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-980_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-813",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_12-population",
+  "topic": "ISTAT 1957 공식 전쟁 인명 손실 보고서(444,523명) 군종별·전역별·도시별 공습 사망 원표 대조",
+  "detail": "ISTAT 1957년 공식 보고서(Morti e dispersi per cause belliche negli anni 1940–45)의 군종별·전역별·연도별 전사/실종 291,376명 및 민간인 사망 153,147명 세부 원표(공습 도시별 사망자·1943~45년 내전 및 독일군/RSI 보복 학살 포함) 원문 대조",
+  "method": "ISTAT 1957 원문(S2) 및 INSMLI–ANPI 학살 아틀라스(S5) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/12-population.md",
+  "canonical_md_path": "content/track_b_countries/italy/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-813_verified.md"
+}

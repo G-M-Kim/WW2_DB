@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-963",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_16-industrial-centers-start",
+  "topic": "RGAE Fond 4372(고스플란)·Fond 1562(ЦСУ 1940~41 지역별 공업 센서스) 및 각 군수인민위 1941-06 공장 배치 보고서 대조",
+  "detail": "RGAE Fond 4372·1562 소장 1941년 6월 1일 기준 주(Область)·도시별 공업 고용·생산액 1차 원장, 신규 병합지 및 NKVD 직할지 산업 통계 실물 미열람 상태",
+  "method": "RGAE 오프라인/직접 열람 후 1차 원장 문서번호 및 세부 도시별 고용·생산능력 수치 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-963_verified.md"
+}

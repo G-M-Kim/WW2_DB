@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-021",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_02-other-armored-vehicles",
+  "topic": "반궤도 장갑병력수송차군(Sd.Kfz. 250~253, 251) 총생산량 및 세부 파생형 생산·개조 수량 차이",
+  "detail": "Sd.Kfz. 250 단독 6,628대 vs 252(413)·253(285) 합산 7,326대; Sd.Kfz. 251 총합 15,252대(Ausf. D 10,602대) vs 15,500~16,000+대 추정; 250/9 약 785대, 251/9 약 1,150대, 251/16 약 347대, 251/17 약 211~215대, 251/21 약 387대, 251/22 약 268대, 251/20 약 60대, 251/23 미확정",
+  "method": "252/253 합산 기준, 1945년 말기 기록 유실, 기본형·파생형 통합 인수 기재 및 야전 키트(Rüstsatz) 개조 중복 계상 차이. BA-MA Wa Prüf 6 월별 인수표 및 Panzer Tracts No. 15-1~15-3 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/germany/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-021_verified.md"
+}

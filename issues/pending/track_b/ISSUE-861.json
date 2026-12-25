@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-861",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part2",
+  "topic": "T-34/76(35,120 vs 35,467)·T-34-85 전시 생산(22,200~23,200 vs 25,899)·D-5T(255 vs 305)·T-44(190 vs 200) 대조",
+  "detail": "T-34/76(35,120 vs 35,467대) 및 T-34-85 전시 생산량(1945-05/06 22,200~23,200 vs 1945-12 25,899대)의 6개 공장별(제183·STZ·제112·ChKZ·UZTM·제174) 연도별 정확 출고 원표, T-34-85 D-5T 초기형 정확 수량(255 vs 305대), T-44 종전 시점 완성 수량(190 vs 200대) 대조",
+  "method": "TsAMO·NKTPT 공장별 월간 출고 원장(Svirin·Kolomiets·Zaloga) 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-861_verified.md"
+}

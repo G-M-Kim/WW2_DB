@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-423",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part2",
+  "topic": "구축전차사령부 ETO 최종 격파-손실 교환비 및 1945-04-21 T26E4-1 슈퍼 퍼싱 데사우 교전 독일 전차 정체 검증",
+  "detail": "M18 헬캣 ETO 격파-손실 교환비 약 2.3~2.4:1 실측 근거 대조 필요; T26E4-1 데사우 교전 상대에 대해 쿠퍼 회고록(티거 II 주장) vs 잘로가·독일군 배치 기록(4호 전차/야크트판터 추정) 불일치",
+  "method": "Christopher R. Gabel(P2-S2)·NARA RG 407 구축전차 전후 평가 보고서 및 제3기갑사단/독일 방어부대 작전일지(P2-S6) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-423_verified.md"
+}

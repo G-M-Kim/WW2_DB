@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-254",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_16-industrial-centers-start",
+  "topic": "1936-03-08 프랑스 국세조사(S1)·CSDN 산업동원계획(S9) 본토 18개 공업단지 직접 고용 인력 1차 대조",
+  "detail": "파리 수도권(50~65만), 노르-파드칼레(25~30만), 로렌(12~16만), 리옹-생테티엔(12~15만) 등 18개 공업단지 직접 고용 인력을 2차 학술 문헌 및 메타데이터 기준으로 수록; 전체 제조·수공업 대비 군수·중공업 직접 노동자 간 25~40% 편차 확인",
+  "method": "SGF 1936 국세조사 산업별·주별 원문 통계표 및 SHD Vincennes CSDN 산업동원 문서군 직접 열람으로 단지별 직접 고용 인력 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/france/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-254_verified.md"
+}

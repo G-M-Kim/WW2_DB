@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-334",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part2",
+  "topic": "항공추진·대잠전·사격통제·특수탄약 14개 기술 체계 IWM·Science Museum·RAF/RN Museum 아카이브 식별자 미확인",
+  "detail": "Part 2 수록 14개 핵심 기술군(멀린/그리폰·Hercules/Sabre·휘틀 터보제트·모스키토 복합재/측지선·GGS Mk II/프랭크스 G-슈트·ASDIC·헤지호그/스퀴드·리 라이트·자기기뢰 소자/LL 소해구·AFCT/케리슨 예측기·도약폭탄 Upkeep·Tallboy/Grand Slam·APDS/리틀존·HEAT/HESH/Torpex)의 공식 사진·유물 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. IWM·Science Museum London·RAF/RN Museum·Rolls-Royce Heritage Trust 디지털 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-334_verified.md"
+}

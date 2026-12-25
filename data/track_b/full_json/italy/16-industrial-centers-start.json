@@ -1,0 +1,1152 @@
+{
+  "meta": {
+    "doc_id": "IT_16-industrial-centers-start",
+    "seq": 126,
+    "track": "B",
+    "country_code": "IT",
+    "country_slug": "italy",
+    "category_no": "16",
+    "category_name": "개전 시점 주요 공업단지와 규모(1~10)",
+    "github_path": "italy/16-industrial-centers-start.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-25",
+    "sha256": "b9c48aebbd23b682",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 10,
+    "unverified_source_count": 9,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-828",
+      "ISSUE-829",
+      "ISSUE-830",
+      "ISSUE-831"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit",
+        "doc_last_modified": "2026-12-25",
+        "sha256": "b9c48aebbd23b682"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:49Z"
+  },
+  "title": "IT_16-industrial-centers-start: 이탈리아 개전 시점(1940-06) 주요 공업단지와 규모(1~10)",
+  "anchors": [
+    {
+      "anchor_id": "tb-it-16-1-기준-시점-1940-06-정의-및-rubric-정량-평가-적용-원칙",
+      "level": "2",
+      "heading": "1. 기준 시점(1940-06) 정의 및 RUBRIC 정량 평가 적용 원칙"
+    },
+    {
+      "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+      "level": "2",
+      "heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)"
+    },
+    {
+      "anchor_id": "tb-it-16-3-4대-권역별-개전-시점-1940-06-공업-구조-및-전략적-취약성-심층-분석",
+      "level": "2",
+      "heading": "3. 4대 권역별 개전 시점(1940-06) 공업 구조 및 전략적 취약성 심층 분석"
+    },
+    {
+      "anchor_id": "tb-it-16-3-1-북서부-산업삼각지대-triangolo-industriale-밀라노-ab482e",
+      "level": "3",
+      "heading": "3.1 북서부 '산업삼각지대(Triangolo Industriale)': 밀라노(7) · 토리노(6) · 제노바(6)"
+    },
+    {
+      "anchor_id": "tb-it-16-3-2-북동부-알프스-아드리아-공업벨트-트리에스테-5-베네치아-5-브레시아-8aa2e5",
+      "level": "3",
+      "heading": "3.2 북동부·알프스·아드리아 공업벨트: 트리에스테(5) · 베네치아(5) · 브레시아(5) · 볼차노/아오스타(4)"
+    },
+    {
+      "anchor_id": "tb-it-16-3-3-중부-남부-및-도서-거점의-구조적-취약성-나폴리-5-테르니-5-토스-01120c",
+      "level": "3",
+      "heading": "3.3 중부·남부 및 도서 거점의 구조적 취약성: 나폴리(5) · 테르니(5) · 토스카나(4) · 풀리아(4) · 라치오(4) · 사르데냐/시칠리아(3)"
+    },
+    {
+      "anchor_id": "tb-it-16-4-종합-평가-및-주요-6대-교전국-개전-시점-공업단지-구조-비교",
+      "level": "2",
+      "heading": "4. 종합 평가 및 주요 6대 교전국 개전 시점 공업단지 구조 비교"
+    },
+    {
+      "anchor_id": "tb-it-16-4-1-삼각지대-60-과밀-8점-이상-초거대-중추-부재-공습-석탄-차단-노-3f3656",
+      "level": "3",
+      "heading": "4.1 '삼각지대 60% 과밀 + 8점 이상 초거대 중추 부재 + 공습·석탄 차단 노출'의 3중 한계"
+    },
+    {
+      "anchor_id": "tb-it-16-4-2-주요-6대-교전국-개전-시점-공업단지-규모-점수-분포-및-구조-비교-87962e",
+      "level": "3",
+      "heading": "4.2 주요 6대 교전국 개전 시점 공업단지 규모 점수 분포 및 구조 비교표 (IT_16 완결)"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-it-16-1-기준-시점-1940-06-정의-및-rubric-정량-평가-적용-원칙\"></a>\n## 1. 기준 시점(1940-06) 정의 및 RUBRIC 정량 평가 적용 원칙\n\n본 정본은 WW2_Archive_RUBRIC_FACILITIES(1·2절)에 따라 **1940년 6월 10일** 이탈리아 왕국의 제2차 세계대전 공식 참전 시점에 유럽 본토에서 실제 가동 중이던 주요 공업단지의 물리적 위치(위경도 좌표·당시 행정구역 및 현대 지명), 핵심 기능과 대표 기업, 규모·생산 능력, 운영 시기, 절대 전략 규모 점수(1~10 정수 또는 null), 그리고 산정 근거와 출처를 정량 기록한다 (출처: S1, S2, S3).\n\n- **1940-06 기준선과 극단적 북서부 편중('산업삼각지대' 구조):** 1937~1939년 ISTAT 공업 국세조사(Censimento industriale e commerciale) 기준 이탈리아 전체 공업·수공업 고용 약 437만 명 가운데 근대 공장제 중화학·금속·기계·조선·항공·전기·화학 공업은 피에몬테·롬바르디아·리구리아 3개 주를 잇는 **북서부 '산업삼각지대(Triangolo Industriale: 밀라노–토리노–제노바)'**에 전체 중공업·군수 생산력의 약 55~65% 이상이 극단적으로 편중되어 있었다 (출처: S1, S2, S3). 반면 남부(Mezzogiorno)는 나폴리–바뇰리–카스텔람마레와 타란토–바리 연안 거점을 제외하면 현대 중공업 기반이 극히 빈약한 이중 구조를 보였다.\n\n- **미완공 자급자족(Autarchia) 신설 거점 및 해외 식민지 분리 (null 원칙):** 1940년 6월 당시 착공·건설 중이어서 실질 양산에 도달하지 못한 **SAIGS 페라라·테르니 합성고무 공장**(1942년 봄 초도 가동), **알파 로메오 포밀리아노 다르코 항공엔진 신공장**(나폴리 동북부, 1940년 하반기 이후 단계 가동), **일바(Ilva) 제노바 코르닐리아노 '오스카 시니갈리아' 신규 일관제철소**(1942년 완공 직전 독일 반출) 등은 후기 성과를 소급 적용하지 않고 RUBRIC 1.2절에 따라 16번(null) 항목으로 분리한다. 또한 리비아·동아프리카 AOI·알바니아의 1차 광업 및 소규모 정비창도 본토 중공업과 구분해 17번(null)에 분리 통제한다 (출처: S2, S4, S7).\n\n- **절대 전략 규모(Absolute Strategic Scale) 7개국 단일 잣대 교정:** 모든 점수는 ① 국가 전체 전략 품목 생산 비중(지표 A), ② 공업지대 직접 고용 인력 규모(지표 B), ③ 전략적 대체 불가능성(지표 C)을 결합하되, 7개국 단일 척도(미국 피츠버그·디트로이트 및 독일 루르 = 10점, 미국 뉴욕-필라델피아·시카고-게리 = 9점, 독일 대베를린·영국 미들랜드·프랑스 파리·일본 게이힌/한신 = 8점, 독일 작센/보헤미아·영국 북동부/클라이드·프랑스 노르/로렌·일본 주쿄/기타큐슈 = 7점, 독일 함부르크/자르·프랑스 리옹-생테티엔 = 6점)와 엄격히 교정한다 (출처: S1, S3, S10). 1940년 이탈리아 본토 전체 조강(226만 MT)이 일본 본토(1941년 684만 MT)의 1/3, 영국(1,320만 톤)의 1/6, 독일권(3,000만+ 톤)의 1/13에 불과한 절대 공업력 격차를 반영해, **이탈리아 내 8~10점 해당 초거대 단지는 존재하지 않으며**, 최대 공업 심장부인 **밀라노–세스토 산 조반니–바레세(롬바르디아 핵심)**를 최고위 **7점**으로, **토리노–피에몬테(FIAT 중핵)**와 **제노바–사보나–라스페치아(리구리아 조선·화포·제철 벨트)**를 **6점**으로 산정한다.\n\n<a id=\"tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337\"></a>\n## 2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)\n\n| 순번 | 공업단지명 (권역 구분) | 지리 좌표 · 당시/현대 지명 | 핵심 기능 및 대표 기업·공창 | 1940-06 규모 · 생산 능력 요약 | 운영 시기 | 규모 점수 | RUBRIC 산정 근거 요약 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 01 | 밀라노–세스토 산 조반니–바레세 롬바르디아 핵심 공업지대 (북서부) | 45.5°N, 9.2°E / Milano·Sesto San Giovanni·Legnano·Varese·Sesto Calende (롬바르디아, 이탈리아) | 이탈리아 최대 종합 군수·항공기/엔진·특수강·전기·고무 중추 (Breda, Alfa Romeo Portello, Caproni Taliedo, Isotta Fraschini, Macchi, SIAI-Marchetti, Falck, Pirelli Bicocca, Marelli, Borletti) | 전국 항공기·엔진 약 45~50%, 전기·통신·고무 60%+, 민간 최대 제강(Falck)·화포/기관총(Breda), 롬바르디아 핵심 금속·기계·항공·화학 직접 고용 약 22만~28만 명(전체 제조 40만+) (출처: S1, S2, S3) | 1880년대 ~ 1945-04 | 7 | 국내 최대 군수·항공·전기·고무 심장부(지표 A 25%+, B 22만+); 절대 철강·완성품 산출량의 대베를린·파리(8) 대비 격차 반영 → 일본 주쿄 동급 7점 (출처: S1, S3) |\n| 02 | 토리노–피에몬테 차량·기갑·항공·베어링 공업지대 (북서부) | 45.1°N, 7.7°E / Torino·Villar Perosa·Savigliano·Ivrea (피에몬테, 이탈리아) | 이탈리아 자동차·트럭·기갑차량·항공엔진·볼베어링·조병 중추 (FIAT Mirafiori/Lingotto/SPA/Aviazione/Ferriere, Lancia, RIV Villar Perosa, SNIA, Regio Arsenale di Torino) | 전국 군용트럭·기갑차량 약 75~85%, 볼베어링(RIV) 약 70%+, 항공기·엔진 약 30~35%, FIAT 그룹 토리노 고용 ~5.5만 포함 직접 군수·중공업 고용 약 14만~18만 명 (출처: S1, S2, S4) | 1899(FIAT) ~ 1945-04 | 6 | 기갑·트럭·베어링 대체 불가(지표 C) 및 국내 비중 압도이나, 1940년 연 조강·전차(수백 대)·트럭(3만~4만 대) 절대 규모상 프랑스 리옹-생테티엔(6) 동급 6점 (출처: S2, S4) |\n| 03 | 제노바–사보나–라스페치아 리구리아 조선·화포·제철 벨트 (북서부) | 44.4°N, 8.9°E / Genova(Sestri Ponente·Cornigliano·Sampierdarena)·Savona·Finale Ligure·La Spezia (리구리아, 이탈리아) | 전함/순양함 대형조선·중포/전차·제철·항공·광학·해군공창 (Ansaldo, Ilva Cornigliano/Savona, OTO La Spezia/Melara, Piaggio Finale Ligure, San Giorgio, Arsenale di La Spezia) | 전국 대형군함·함포·전차(Ansaldo-FIAT 컨소시엄) 약 45~50%, 선철·조강 핵심, 리구리아 중공업·조선·공창 직접 고용 약 12만~15만 명 (출처: S1, S2, S5) | 1853(Ansaldo) ~ 1945-04 | 6 | 주력함(Littorio)·중포·전차 차체 핵심(지표 A·C 충족), 고용 12만~15만 명; 절대 조강·조선 톤수 기준 독일 함부르크(6) 동급 6점 (출처: S2, S5) |\n| 04 | 트리에스테–몬팔코네–피우메 북아드리아 조선·항공·어뢰 벨트 (북동부) | 45.6°N, 13.8°E / Trieste·Monfalcone·Fiume[현 크로아티아 Rijeka]·Pola[현 Pula] (베네치아 줄리아) | 전함·잠수함·항공기(CANT)·어뢰·일관제철 복합권 (CRDA 산 마르코/몬팔코네, CANT 항공, Whitehead Fiume 어뢰, Ilva Servola 고로, Quarnaro 조선, 폴라 공창) | 전함 Vittorio Veneto·Roma 및 잠수함 과반 건조, 450mm 항공어뢰 본산(Whitehead), CANT Z.506/Z.1007 양산, 직접 고용 약 5.5만~7.5만 명 (출처: S1, S5, S6) | 19세기 후반 ~ 1945-04 (1943-09 OZAK) | 5 | 대형군함·잠수함·항공어뢰 대체 불가 거점(지표 A 조선/어뢰 25%+, B 6만 내외) → 중대형 전략 거점 5점 (출처: S5, S6) |\n| 05 | 베네치아–포르토 마르게라 알루미늄·화학·조선 단지 (북동부) | 45.5°N, 12.2°E / Venezia·Porto Marghera·Mestre (베네토, 이탈리아) | 이탈리아 최대 알루미나·1차 알루미늄 제련·석유정제·화학·조선 (Montecatini INA, SAVA, Breda 조선, Vetrocoke, AGIP 정유, Arsenale di Venezia) | 전국 알루미나·알루미늄 제련 약 45~55%(연 ~2만 MT+), 코크스·비료·정유·구축함 건조, 직접 공업 고용 약 4.5만~6만 명 (출처: S1, S3, S6) | 1917(개발) / 1920년대 ~ 1945-04 | 5 | 알루미늄(이탈리아 유일 자급 자원) 핵심 정련·제련 중추 및 아드리아 화학·조선 거점(지표 B 5만 내외) → 5점 (출처: S3, S6) |\n| 06 | 나폴리–바뇰리–카스텔람마레 남부 최대 제철·조선·항공 벨트 (남부) | 40.8°N, 14.2°E / Napoli·Bagnoli·Pozzuoli·Baia·Castellammare di Stabia (캄파니아, 이탈리아) | 남부 유일 일관제철·해군조선·화포·어뢰·항공기 복합권 (Ilva Bagnoli, Navalmeccanica, Ansaldo Pozzuoli, Silurificio Italiano Baia, IMAM Ro.37/43, 정유) | 남부 유일 대형 고로 일관제철소(Ilva Bagnoli, 전국 선철 ~25~30%), 바이어 어뢰 공장, 해상정찰기 IMAM, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S5) | 19세기 후반 ~ 1943-09 (연합군 점령 후 수리 전환) | 5 | 남부 유일 일관제철·어뢰·조선 복합 중추(지표 B 5만~6.5만 명·남부 중공업 과반) → 5점 (출처: S2, S5) |\n| 07 | 테르니–움브리아 특수장갑강·화포·수력·화학 단지 (중부 내륙) | 42.6°N, 12.6°E / Terni·Narni·Papigno (움브리아, 이탈리아) | 해군 중장갑판·대구경 함포·소화기·수력전력·질소화약 (Società Terni, Fabbrica d'Armi di Terni, 카바이드/암모니아 화학) | 이탈리아 전함용 시멘트 장갑판·381mm 함포 주조 독점급 비중, 마르모레 수력전력 직결, 소총(카르카노) 조병창, 직접 고용 약 3만~4.5만 명 (출처: S1, S2, S6) | 1884(Terni) ~ 1944-06 | 5 | 고용은 4만 안팎이나 전함 장갑판·대구경 포신·폭약 질소의 전략적 대체 불가능성(지표 C)이 압도적 → 5점 (출처: S2, S6) |\n| 08 | 브레시아–베르가모 소화기·트럭·강관 공업벨트 (북서부 동측) | 45.5°N, 10.2°E / Brescia·Gardone Val Trompia·Bergamo·Dalmine (롬바르디아 동부, 이탈리아) | 소화기·기관총·중트럭·무계목 강관·포탄 (Beretta, Breda Brescia, OM Brescia, Dalmine, Caproni Bergamasca) | 이탈리아 소총·권총·기관단총(MAB 38)·기관총(Breda 30/37) 약 70~80%+, Dalmine 무계목 강관 독점, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S4) | 16세기(베레타) / 1900년대 ~ 1945-04 | 5 | 소화기·기관총·강관의 압도적 점유율(지표 A)과 고용(5만~6.5만 명) 충족 → 5점 (출처: S2, S4) |\n| 09 | 피옴비노–엘바–리보르노–피사 토스카나 제철·조선·정유·항공 벨트 (중부 연안) | 43.5°N, 10.3°E / Piombino·Isola d'Elba·Livorno·Pontedera·Pisa (토스카나, 이탈리아) | 철광석 채굴·고로 일관제철·구축함 조선·ANIC 수소화 정유·항공기 (Ilva Piombino/Elba, OTO Livorno, ANIC Livorno, Piaggio Pontedera, CMASA) | 본토 철광석 ~60%(엘바), Ilva 피옴비노 일관제철, ANIC 리보르노 수소화 정유(알바니아 원유), 피아조 폰테데라 항공엔진, 직접 고용 약 3.5만~4.5만 명 (출처: S1, S3, S6) | 19세기 말 ~ 1944-07 | 4 | 다핵 연안 거점군; 철광석·고로·수소화 정유·항공엔진 핵심 기능이나 단일 집적도 분산 반영 → 4점 (출처: S3, S6) |\n| 10 | 볼로냐–모데나–레조 에밀리아 항공·전자·기계 벨트 (북중부) | 44.5°N, 11.3°E / Bologna·Modena·Reggio Emilia (에밀리아-로마냐, 이탈리아) | 전투기(Re.2000~2005)·정밀무선·탄약·철도·엔진 (Officine Reggiane, Ducati, SASIB, Weber, 볼로냐 포병창) | Reggiane 주력 단좌 전투기 양산(1940-06 Re.2000 개시), Ducati 무선통신·축전기·광학, 직접 군수·기계 고용 약 3만~4만 명 (출처: S1, S2, S4) | 1901(Reggiane) ~ 1945-04 | 4 | 지역 핵심 항공·정밀전자·기계 거점(지표 B 3만~4만 명, 1940-06 시점 Reggiane 확장 초기) → 4점 (출처: S2, S4) |\n| 11 | 타란토–바리–브린디시 풀리아 해군공창·정유·보크사이트 권역 (남동부) | 40.5°N, 17.2°E / Taranto·Bari·Brindisi·San Giovanni Rotondo (풀리아, 이탈리아) | 최대 해군공창(수리·건조)·잠수함 조선·ANIC 수소화 정유·보크사이트 (Arsenale di Taranto, Cantieri Navali Franco Tosi, ANIC Bari, SACA) | 주력함대 모항 수리창, 토시 잠수함 조선, ANIC 바리 알바니아 원유 정제, 가르가노 보크사이트, 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5, S6) | 1889(타란토 공창) ~ 1945-05 | 4 | 동지중해 해군 수리·잠수함·알바니아 원유 정제의 필수 거점이나 중공업 규모 제한적 → 4점 (출처: S5, S6) |\n| 12 | 로마–구이도니아–콜레페로 화약·항공시험·전자 권역 (중부) | 41.9°N, 12.5°E / Roma·Guidonia·Colleferro·Tivoli (라치오, 이탈리아) | 군용 화약·폭약·탄약·항공시험센터·통신전자 (BPD Bombrini Parodi Delfino Colleferro, DSSE Guidonia, FATME, SAFAR 일부, 로마 정밀창) | BPD 콜레페로 이탈리아 최대 민영 군용화약·폭약 공장(1938 대폭발 후 복구 증설), DSSE 초음속 풍동 항공연구, 직접 군수 고용 약 2만~3만 명 (출처: S1, S2, S4) | 1912(BPD) ~ 1944-06 | 4 | 수도 행정 기능 제외 시 순수 군수 규모는 3~4점대이나, BPD 화약·DSSE 항공시험의 대체 불가성 반영 → 4점 (출처: S2, S4) |\n| 13 | 볼차노–모리–아오스타/코녜 알프스 특수강·알루미늄·트럭 벨트 (북부 알프스) | 46.5°N, 11.3°E / Bolzano·Mori(트렌티노-알토 아디제) & Aosta·Cogne(피에몬테 아오스타) | 알프스 수력 직결 특수강·1차 알루미늄·마그네슘·군용트럭 (Nazionale Cogne, Montecatini INA Bolzano/Mori, Lancia Bolzano, Magnesio Bolzano) | Cogne 고급 특수강·자철광, INA 볼차노/모리 전국 1차 알루미늄 ~45~50%, 란치아 볼차노 트럭, 마그네슘 독점, 분산 고용 합계 약 2만~3만 명 (출처: S1, S3, S6) | 1920년대 ~ 1945-04 (1943-09 볼차노 OZAV) | 4 | 알프스 수력·알루미늄·특수강·마그네슘 핵심 소재 거점군(지표 B 2만~3만 명) → 4점 (출처: S3, S6) |\n| 14 | 사르데냐 남서부 술치스 탄전·아연·납 광업 단지 (도서) | 39.2°N, 8.5°E / Carbonia(Sulcis)·Iglesias·Montevecchio (사르데냐, 이탈리아) | 본토 유일급 역청/아역청탄 채굴 및 아연·납 제련 (ACAI Carbonia, Monteponi, Montevecchio) | 본토 석탄 자급 중심(1940년 술치스 연 ~130만 MT → 1942 정점 증산), 전국 아연·납 광석 ~70%+, 광업 직접 고용 약 2만~2.5만 명 (출처: S1, S3, S6) | 19세기 중반 / 1938(카르보니아) ~ 1943-09 | 3 | 1차 광업 특화(석탄 품질 저하·기계 가공 전무), 광부 고용 2만+명 기준 지역 핵심 광업 단지 → 3점 (출처: S3, S6) |\n| 15 | 시칠리아 팔레르모 조선·칼타니세타 유황 공업권 (도서) | 38.1°N, 13.4°E / Palermo·Caltanissetta·Agrigento·Messina (시칠리아, 이탈리아) | 상선/경함 조선·수리 및 유럽 최대급 유황 채굴·정련 (Cantieri Navali Riuniti Palermo, 시칠리아 유황 광산군) | 유럽 최대 유황 산지(연 30만~38만 MT — 황산·화약 원료), 팔레르모 조선소 및 메시나 수리창, 직접 고용 약 1.5만~2.5만 명 (출처: S1, S3, S5) | 19세기 중반 ~ 1943-07 | 3 | 유황 전략물자 및 남부 항만 수리 기능 수행, 중공업 완성품 역량 미미 → 3점 (출처: S3, S5) |\n| 16 | 1940-06 미완공 · 전시 착공 신설 거점군 (SAIGS · 포밀리아노 · 코르닐리아노) | Ferrara(에밀리아)·Terni(움브리아) SAIGS / Pomigliano d'Arco(나폴리) / Genova Cornigliano | 합성고무(SAIGS Buna)·대형 항공엔진(Alfa Romeo Pomigliano)·신규 일관제철(Ilva Cornigliano '시니갈리아') | 1940년 6월 개전 시점 모두 건설·설비 반입 단계로 완제품 실질 양산 0 (포밀리아노 1940 말~41 가동, SAIGS 페라라 1942 봄 가동, 코르닐리아노 1943 미완 반출) (출처: S2, S4, S7) | 1938~1940 착공 (1940-06 미가동) | null | RUBRIC 1.2절 null 원칙 엄격 적용 — 1940-06 시점 실질 산출 0이므로 후기 성과를 소급 배정하지 않고 IT_17과 분리 (출처: S2, S7) |\n| 17 | 해외 식민지 · 알바니아 1차 자원·경정비 거점군 (본토 외 분리) | Libia(Tripoli)·AOI(Addis Abeba/Asmara/Massaua)·Dodecaneso(Rodi/Lero)·Albania(Devoli/Bulqizë) | 원유/크롬 1차 채굴(알바니아), 현지 차량·함정 경수리 및 도로/건설 (AIPA, AMMI, 마사와/레로스 해군공창) | 알바니아 데볼리 원유(연 12만~16만 MT)·불키저 크롬(연 2만~4만 MT) 외 현대 군수 제조 능력 사실상 0; 1941~43 전량 상실 (출처: S3, S6, S7) | 1936 ~ 1941/1943 | null | 본토 공업단지 기준선 외부의 1차 채굴·경정비 거점으로, 일관된 제조업 고용·생산량 통계 부재에 따라 null 분리 통제 (출처: S3, S7) |\n\n<a id=\"tb-it-16-3-4대-권역별-개전-시점-1940-06-공업-구조-및-전략적-취약성-심층-분석\"></a>\n## 3. 4대 권역별 개전 시점(1940-06) 공업 구조 및 전략적 취약성 심층 분석\n\n<a id=\"tb-it-16-3-1-북서부-산업삼각지대-triangolo-industriale-밀라노-ab482e\"></a>\n### 3.1 북서부 '산업삼각지대(Triangolo Industriale)': 밀라노(7) · 토리노(6) · 제노바(6)\n\n1940년 6월 이탈리아 전쟁경제의 실질적 심장은 알프스 남록과 티레니아해 북단을 잇는 반경 150km 이내의 밀라노–토리노–제노바 산업삼각지대였다 (출처: S1, S2, S3).\n\n- **밀라노–세스토 산 조반니–바레세 축 (7점):** '이탈리아의 스탈린그라드'라 불릴 만큼 중공업 노동자가 밀집한 세스토 산 조반니(Breda·Falck·Marelli)와 밀라노 시내·외곽(Alfa Romeo Portello·Caproni Taliedo·Isotta Fraschini·Pirelli Bicocca), 그리고 북서부 바레세 항공 회랑(Macchi·SIAI-Marchetti)이 결합된 이탈리아 최대 복합 공업지대였다. 1940년 6월 기준 이탈리아 군용기 기체·엔진의 거의 절반, 고무 타이어·전선·전기장비의 60% 이상, 민간 최대 전기로 제강(Falck)을 책임졌다 (출처: S1, S2, S4).\n\n- **토리노–피에몬테 축 (6점):** 이탈리아 유일의 근대적 자동차 대량생산 체계인 **FIAT**의 본거지였다. 1939년 5월 준공된 **FIAT 미라피오리(Mirafiori)** 공장은 유럽 최신예 단일 조립공장이었으나, 1940년 6월 당시에도 국내 시장 협소와 강철 부족 탓에 미국 디트로이트나 독일 오펠·VW 같은 초고속 대량 양산에 도달하지 못했다. 그럼에도 FIAT(차량·항공·전차 최종 조립), Lancia, 그리고 이탈리아 전체 볼베어링의 70% 이상을 독점 생산한 **RIV(빌라르 페로사·토리노)**가 집중되어 전략적 대체 불가능성이 극도로 높았다 (출처: S2, S4).\n\n- **제노바–사보나–라스페치아 리구리아 축 (6점):** 제노바 서부 **안살도(Ansaldo — 포시/세스트리 포넨테/삼피에르다레나)** 조선·화포·전차 복합체, 일바(Ilva) 코르닐리아노·사보나 제철소, 라스페치아의 **OTO(오데로-테르니-오를란도)** 화포·조선소 및 왕립해군 제1공창, 피날레 리구레의 피아조(Piaggio) 항공기 공장이 좁은 리구리아 해안선에 일렬로 늘어선 해양 중공업 벨트였다. 해안 밀집 배치 덕분에 석탄·철광석 해상 하역에는 유리했으나, 영국 해군 함포 사격(1941-02 제노바 포격)과 알프스 너머 영국 RAF 폭격기(1940-06-11 개전 익일 토리노·제노바 최초 폭격)에 극도로 취약했다 (출처: S2, S5, S8).\n\n<a id=\"tb-it-16-3-2-북동부-알프스-아드리아-공업벨트-트리에스테-5-베네치아-5-브레시아-8aa2e5\"></a>\n### 3.2 북동부·알프스·아드리아 공업벨트: 트리에스테(5) · 베네치아(5) · 브레시아(5) · 볼차노/아오스타(4)\n\n- **해상·소재 특화 벨트:** 트리에스테–몬팔코네(CRDA 전함/잠수함·CANT 항공기·Ilva Servola 고로)와 피우메(Whitehead 어뢰)는 아드리아해 최강 군수·조선축이었고, 베네치아 포르토 마르게라(INA·SAVA 알루미늄·화학·Breda 조선)와 볼차노–모리–아오스타/코녜(알프스 수력 직결 알루미늄·특수강·마그네슘)는 석탄 없는 이탈리아가 알프스 수력과 국내 보크사이트로 구축한 자급자족 소재 벨트였다 (출처: S1, S3, S6).\n\n- **브레시아–베르가모(5점) & 에밀리아(4점):** 가르도네 발 트롬피아(베레타)·브레시아(브레다·OM)·달미네(무계목 강관)는 이탈리아 소화기·기관총·중트럭의 절대 중추였고, 레조 에밀리아(Reggiane 전투기)·볼로냐(Ducati 무선전자)는 1940년 이후 급성장한 신흥 정밀·항공 거점이었다 (출처: S2, S4).\n\n<a id=\"tb-it-16-3-3-중부-남부-및-도서-거점의-구조적-취약성-나폴리-5-테르니-5-토스-01120c\"></a>\n### 3.3 중부·남부 및 도서 거점의 구조적 취약성: 나폴리(5) · 테르니(5) · 토스카나(4) · 풀리아(4) · 라치오(4) · 사르데냐/시칠리아(3)\n\n- **중부 내륙 핵심(테르니 5점 · 로마/콜레페로 4점 · 토스카나 4점):** 아펜니노 산맥 내륙의 **테르니(Terni)**는 영국 해군의 함포 사격이 닿지 않는 유일한 대형 해군 장갑판·대구경 함포·질소화약 중추였고, 콜레페로(BPD 화약)와 토스카나 연안(엘바 철광석·피옴비노 고로·리보르노 OTO/ANIC·폰테데라 피아조)이 중부 군수축을 보완했다 (출처: S1, S2, S6).\n\n- **남부·도서 공업의 고립성(나폴리 5점 · 타란토/바리 4점 · 사르데냐/시칠리아 3점):** 이탈리아 전체 인구의 약 37%가 거주하던 남부·도서 지역에서 5점급 중공업 단지는 **나폴리–바뇰리–카스텔람마레**(Ilva Bagnoli 일관제철·Navalmeccanica·바이어 어뢰·IMAM) 단 1곳뿐이었다. 타란토(해군공창·토시 잠수함)·바리(ANIC 알바니아 원유 정유)·사르데냐(카르보니아 석탄·이글레시아스 아연/납)·시칠리아(팔레르모 조선·칼타니세타 유황)는 모두 해상 수송에 의존해 지중해 제해권 상실 시 본토 북부 공업과 즉시 단절되는 구조적 치명타를 안고 있었다 (출처: S2, S3, S5).\n\n<a id=\"tb-it-16-4-종합-평가-및-주요-6대-교전국-개전-시점-공업단지-구조-비교\"></a>\n## 4. 종합 평가 및 주요 6대 교전국 개전 시점 공업단지 구조 비교\n\n<a id=\"tb-it-16-4-1-삼각지대-60-과밀-8점-이상-초거대-중추-부재-공습-석탄-차단-노-3f3656\"></a>\n### 4.1 '삼각지대 60% 과밀 + 8점 이상 초거대 중추 부재 + 공습·석탄 차단 노출'의 3중 한계\n\n개전 시점(1940-06) 이탈리아 공업 배치는 ① 절대 규모 천장(최고위 7점 1개·6점 2개, 8~10점 전무), ② 북서부 산업삼각지대 극단적 편중(밀라노·토리노·제노바 3개 거점이 전체 중공업·군수 생산의 55~65%+ 집중, 남부·내륙 분산 실패), **③ 연안 노출 및 알프스 석탄 의존**(제노바·나폴리·트리에스테·피옴비노·베네치아 등 핵심 제철·조선·정유 거점이 모두 해안에 위치해 연합군 해상·항공 타격에 직면)이라는 3중 구조적 취약성을 안고 있었다 (출처: S2, S3, S8). 바로 이 개전 시점의 공업 지리 구조 때문에, 1942년 가을~1943년 8월 연합군 전략폭격이 산업삼각지대와 나폴리를 강타하고 1943년 9월 반도가 남북으로 두 동강 나자 이탈리아 전시경제는 회복 불가능한 마비에 빠지게 된다(상세 종전 비교는 [참조: IT_17-industrial-centers-end]).\n\n<a id=\"tb-it-16-4-2-주요-6대-교전국-개전-시점-공업단지-규모-점수-분포-및-구조-비교-87962e\"></a>\n### 4.2 주요 6대 교전국 개전 시점 공업단지 규모 점수 분포 및 구조 비교표 (IT_16 완결)\n\n| 비교 항목 | 독일 (DE, 1939-09) | 프랑스 (FR, 1939-09) | 영국 (GB, 1939-09) | 미국 (US, 1941-12) | 일본 (JP, 1941-12) | 이탈리아 (IT, 1940-06) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 개전 시점 전국 조강 생산 (연간) | 약 2,560만 MT (대독일+보호령) | 약 795만 MT (본토 90주) | 약 1,322만 롱톤 (본토) | 8,284만 쇼트톤 (약 7,515만 MT) | 약 684만 MT (본토; 엔 블록 ~800만+) | 약 226만 MT (1938 정점 232만 MT — 6대국 최하위) |\n| 9~10점 초거대 공업 중추 | 1개 (루르 10) | 없음 (0개) | 없음 (0개) | 4개 (디트로이트 10·피츠버그 10·뉴욕-필라델피아 9·시카고-게리 9) | 없음 (0개) | 없음 (0개) |\n| 7~8점 대형 전략 공업단지 | 5개 (대베를린 8·중부독일 8·작센 7·라인-마인 7·보헤미아 7) | 3개 (파리 8·노르 7·로렌 7) | 6개 (미들랜드 8·런던 8·북동부 7·클라이드 7·랭커셔 7·셰필드 7) | 8개 (남부 캘리포니아 8·클리블랜드 8·뉴잉글랜드 8 등) | 6개 (게이힌 8·한신 8·주쿄 7·기타큐슈 7·히로시마-구레 7·남만주 7) | 1개 (밀라노–세스토 산 조반니–바레세 7점 단독 최고위; 8점 없음) |\n| 5~6점 중대형 전략 거점 | 6개 (함부르크 6·자르 6 등) | 5개 (리옹-생테티엔 6·센하류 6 등) | 6개 (사우스웨일스 6·브리스톨 6 등) | 6개 (시애틀 6·걸프만 6 등) | 8개 (나가사키-사세보 6·흥남 6 등) | 7개 (토리노 6 · 제노바-라스페치아 6 · 트리에스테 5 · 베네치아 5 · 나폴리 5 · 테르니 5 · 브레시아 5) |\n| 개전 시점 공간 배치 핵심 특징 | 서부(루르) 석탄·제철 중심 + 중부/체코 내륙 분산 선행 | 파리 과밀 + 북동 국경(노르·로렌) 치명적 노출 | 6대 대형 권역 다핵 분산 + 1936 섀도 팩토리 가동 | 북동-중서부 대륙 성역 압도 + 서해안 항공 급팽창 | 태평양 연안 4대 벨트 밀집 + 조선·만주 대륙 보완 | 북서부 산업삼각지대(밀라노·토리노·제노바) 55~65%+ 극단 편중 · 남부 빈곤 · 연안 공습 취약 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Censimento industriale e commerciale 1937–1939 & Annuario Statistico Italiano (1938~1941)",
+        "author": "ISTAT (Istituto Centrale di Statistica)",
+        "date": "1938~1942",
+        "url_or_id": "ISTAT (Roma) 공식 간행물",
+        "locator": "1937~39 주별·업종별 공업 고용(총 437만 명, 롬바르디아·피에몬테·리구리아 비중), 제철·알루미늄·광업 지역별 원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Censimento industriale e commerciale 1937–1939 & Annuario Statistico Italiano (1938~1941)",
+          "작성 주체": "ISTAT (Istituto Centrale di Statistica)",
+          "작성일": "1938~1942",
+          "URL 또는 식별자": "ISTAT (Roma) 공식 간행물",
+          "페이지·표·문서번호": "1937~39 주별·업종별 공업 고용(총 437만 명, 롬바르디아·피에몬테·리구리아 비중), 제철·알루미늄·광업 지역별 원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "L'industria italiana nella Seconda guerra mondiale & La preparazione economica dell'Italia",
+        "author": "Valerio Castronovo / Fortunato Minniti / Carlo Favagrossa",
+        "date": "1946 / 1978~2000",
+        "url_or_id": "Rizzoli / FrancoAngeli / Einaudi",
+        "locator": "Fabbriguerra 동원 대상 보조공장(Stabilimenti ausiliari) 지역 분포, FIAT·Ansaldo·Breda·Terni·BPD 고용 및 생산능력 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "L'industria italiana nella Seconda guerra mondiale & La preparazione economica dell'Italia",
+          "작성 주체": "Valerio Castronovo / Fortunato Minniti / Carlo Favagrossa",
+          "작성일": "1946 / 1978~2000",
+          "URL 또는 식별자": "Rizzoli / FrancoAngeli / Einaudi",
+          "페이지·표·문서번호": "Fabbriguerra 동원 대상 보조공장(Stabilimenti ausiliari) 지역 분포, FIAT·Ansaldo·Breda·Terni·BPD 고용 및 생산능력 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "The Economic History of Italy 1860–1990 & The Economics of World War II: Italy",
+        "author": "Vera Zamagni / Gianni Toniolo",
+        "date": "1993 / 1998",
+        "url_or_id": "Oxford Univ. Press / Cambridge Univ. Press",
+        "locator": "북서부 산업삼각지대(밀라노·토리노·제노바) 55~65% 비중, 남북 공업 이중구조, IRI 산하 기업 및 자급자족(Autarchia) 설비 통계 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "The Economic History of Italy 1860–1990 & The Economics of World War II: Italy",
+          "작성 주체": "Vera Zamagni / Gianni Toniolo",
+          "작성일": "1993 / 1998",
+          "URL 또는 식별자": "Oxford Univ. Press / Cambridge Univ. Press",
+          "페이지·표·문서번호": "북서부 산업삼각지대(밀라노·토리노·제노바) 55~65% 비중, 남북 공업 이중구조, IRI 산하 기업 및 자급자족(Autarchia) 설비 통계 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Storia della FIAT · Storia dell'Ansaldo · La Breda · L'industria aeronautica italiana (1935–1945)",
+        "author": "Valerio Castronovo / Giorgio Mori / Curami & Rastelli",
+        "date": "1977~2005",
+        "url_or_id": "Rizzoli / Laterza / Einaudi",
+        "locator": "FIAT Mirafiori(1939-05 준공)·RIV 볼베어링(70%+)·Breda 세스토/브레시아·Alfa Romeo Portello/Pomigliano·Reggiane·Beretta·BPD 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Storia della FIAT · Storia dell'Ansaldo · La Breda · L'industria aeronautica italiana (1935–1945)",
+          "작성 주체": "Valerio Castronovo / Giorgio Mori / Curami & Rastelli",
+          "작성일": "1977~2005",
+          "URL 또는 식별자": "Rizzoli / Laterza / Einaudi",
+          "페이지·표·문서번호": "FIAT Mirafiori(1939-05 준공)·RIV 볼베어링(70%+)·Breda 세스토/브레시아·Alfa Romeo Portello/Pomigliano·Reggiane·Beretta·BPD 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "La Marina Italiana nella Seconda Guerra Mondiale (조선소·공창편) & I cantieri navali italiani",
+        "author": "Ufficio Storico Marina Militare (USMM) / Erminio Bagnasco / Giorgio Giorgerini",
+        "date": "1960s~2000s",
+        "url_or_id": "USMM / Albertelli / Mursia",
+        "locator": "제노바 Ansaldo·라스페치아 OTO/공창·트리에스테/몬팔코네 CRDA·피우메 Whitehead·나폴리 Navalmeccanica·타란토 공창/토시·팔레르모 조선소 제원 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (조선소·공창편) & I cantieri navali italiani",
+          "작성 주체": "Ufficio Storico Marina Militare (USMM) / Erminio Bagnasco / Giorgio Giorgerini",
+          "작성일": "1960s~2000s",
+          "URL 또는 식별자": "USMM / Albertelli / Mursia",
+          "페이지·표·문서번호": "제노바 Ansaldo·라스페치아 OTO/공창·트리에스테/몬팔코네 CRDA·피우메 Whitehead·나폴리 Navalmeccanica·타란토 공창/토시·팔레르모 조선소 제원 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Il sistema siderurgico italiano (Finsider · Ilva · Terni · Falck · Cogne) & L'industria dell'alluminio",
+        "author": "Franco Bonelli / Gian Lupo Osti / Rolf Petri / Marco Bertilorenzi",
+        "date": "1975~2015",
+        "url_or_id": "Einaudi / Il Mulino / Routledge",
+        "locator": "Ilva 바뇰리·피옴비노·세르볼라·코르닐리아노(시니갈리아 미완), Terni 장갑판/화포, Falck, Cogne, INA/SAVA 포르토 마르게라·볼차노·모리 원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Il sistema siderurgico italiano (Finsider · Ilva · Terni · Falck · Cogne) & L'industria dell'alluminio",
+          "작성 주체": "Franco Bonelli / Gian Lupo Osti / Rolf Petri / Marco Bertilorenzi",
+          "작성일": "1975~2015",
+          "URL 또는 식별자": "Einaudi / Il Mulino / Routledge",
+          "페이지·표·문서번호": "Ilva 바뇰리·피옴비노·세르볼라·코르닐리아노(시니갈리아 미완), Terni 장갑판/화포, Falck, Cogne, INA/SAVA 포르토 마르게라·볼차노·모리 원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "L'industria chimica e della gomma sintetica (Montecatini · Pirelli · SAIGS · ANIC) & L'Italia coloniale",
+        "author": "Franco Amatori / Bruno Bezza / Nicola Labanca",
+        "date": "1990~2002",
+        "url_or_id": "Laterza / Il Mulino",
+        "locator": "SAIGS 페라라(1942 가동)·테르니 착공 시점, ANIC 바리·리보르노 정유, 알바니아 데볼리·불키저 및 식민지 경정비 설비 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "L'industria chimica e della gomma sintetica (Montecatini · Pirelli · SAIGS · ANIC) & L'Italia coloniale",
+          "작성 주체": "Franco Amatori / Bruno Bezza / Nicola Labanca",
+          "작성일": "1990~2002",
+          "URL 또는 식별자": "Laterza / Il Mulino",
+          "페이지·표·문서번호": "SAIGS 페라라(1942 가동)·테르니 착공 시점, ANIC 바리·리보르노 정유, 알바니아 데볼리·불키저 및 식민지 경정비 설비 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "The Strategic Air Offensive Against Germany & Italy (1940–1945) & RAF Bomber Command War Diaries",
+        "author": "Charles Webster & Noble Frankland / Martin Middlebrook / Marco Gioannini & Giulio Massobrio",
+        "date": "1961 / 2007",
+        "url_or_id": "HMSO / Rizzoli",
+        "locator": "1940-06-11 토리노·제노바 최초 폭격, 1941-02 제노바 함포 포격 및 영국 경제전부(MEW) 이탈리아 표적 공업단지 평가 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "The Strategic Air Offensive Against Germany & Italy (1940–1945) & RAF Bomber Command War Diaries",
+          "작성 주체": "Charles Webster & Noble Frankland / Martin Middlebrook / Marco Gioannini & Giulio Massobrio",
+          "작성일": "1961 / 2007",
+          "URL 또는 식별자": "HMSO / Rizzoli",
+          "페이지·표·문서번호": "1940-06-11 토리노·제노바 최초 폭격, 1941-02 제노바 함포 포격 및 영국 경제전부(MEW) 이탈리아 표적 공업단지 평가 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S9",
+        "title": "WW2_Archive 시설 규모(1~10) 정량 평가 기준표 (WW2_Archive_RUBRIC_FACILITIES)",
+        "author": "WW2_Archive 프로젝트",
+        "date": "2026-12-15",
+        "url_or_id": "Google Drive 00_docs/WW2_Archive_RUBRIC_FACILITIES",
+        "locator": "1.1절 이탈리아 기준시점(1940-06), 1.2절 7대 요소 및 null 원칙, 2.1~2.2절 1~10점 정량 루브릭 및 7개국 절대 척도 교정 기준",
+        "read_status": "원문 열람",
+        "needs_review": false,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S9",
+          "문서명 / 저작물": "WW2_Archive 시설 규모(1~10) 정량 평가 기준표 (WW2_Archive_RUBRIC_FACILITIES)",
+          "작성 주체": "WW2_Archive 프로젝트",
+          "작성일": "2026-12-15",
+          "URL 또는 식별자": "Google Drive 00_docs/WW2_Archive_RUBRIC_FACILITIES",
+          "페이지·표·문서번호": "1.1절 이탈리아 기준시점(1940-06), 1.2절 7대 요소 및 null 원칙, 2.1~2.2절 1~10점 정량 루브릭 및 7개국 절대 척도 교정 기준",
+          "열람 상태": "원문 열람"
+        }
+      },
+      {
+        "source_id": "S10",
+        "title": "International Historical Statistics: Europe 1750–2005 & Comparative Industrial Mobilization in WWII",
+        "author": "B. R. Mitchell / Mark Harrison (편집)",
+        "date": "1998 / 2007",
+        "url_or_id": "Palgrave Macmillan / Cambridge Univ. Press",
+        "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 조강·항공기·중공업 고용 절대 규모 비교 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "raw_columns": {
+          "ID": "S10",
+          "문서명 / 저작물": "International Historical Statistics: Europe 1750–2005 & Comparative Industrial Mobilization in WWII",
+          "작성 주체": "B. R. Mitchell / Mark Harrison (편집)",
+          "작성일": "1998 / 2007",
+          "URL 또는 식별자": "Palgrave Macmillan / Cambridge Univ. Press",
+          "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 조강·항공기·중공업 고용 절대 규모 비교 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "북서부 '산업삼각지대(피에몬테·롬바르디아·리구리아)'의 전국 공업 비중 (50% vs 65%+)",
+        "출처별 수치 / 해석": "ISTAT 1937~39 전체 공업·수공업 고용(S1): 3개 주 비중 약 48~52% vs 근대 공장제 중화학·금속·기계·항공·조선·전시 군수 발주 비중(Zamagni·Minniti, S2·S3): 약 60~70%(항공기·전차·차량은 80%+)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "영세 가내 수공업·식품·건설업까지 모두 포함한 전체 제조 고용 기준과, 현대 총력전 핵심 중공업·군수 생산능력 기준의 차이"
+      },
+      {
+        "항목": "밀라노·토리노·제노바의 글로벌 절대 규모 점수 교정 (8점 부여 vs 7점/6점 상한)",
+        "출처별 수치 / 해석": "이탈리아 국내 비중(지표 A)만 단독 적용 시 밀라노·토리노는 각각 단일 거점 20%+로 8~9점대 해당 vs RUBRIC 1.2절 7개국 단일 절대 전략 규모 기준(S9·S10): 1940년 이탈리아 전국 조강(226만 MT)이 독일 루르 단독(1,500만 MT)의 1/7, 영국·일본 본토의 1/3~1/6 수준이므로 밀라노 7점 · 토리노 6점 · 제노바 6점으로 하향 교정",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "국내 상대 비중(Relative Share)과 7개국 단일 잣대 절대 전략 규모(Absolute Strategic Scale) 간의 교정 원칙 적용 결과"
+      },
+      {
+        "항목": "브레시아–베르가모 및 바레세 항공 회랑의 권역 분할 방식",
+        "출처별 수치 / 해석": "일부 경제사 문헌: 롬바르디아 주 전체를 단일 '대밀라노 공업권'으로 통합 집계(고용 40만~50만+명) vs 군사·표적 지리(S2·S8): 밀라노–세스토 산 조반니–바레세(종합·항공·고무·전기, 7점)와 동부 브레시아–베르가모(소화기·기관총·강관·중트럭, 5점)를 독립 권역으로 분리",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "행정구역(롬바르디아 주 전체) 단위 합산과, 군사 표적·생산 품목군별 독립 공업권 구분의 차이"
+      },
+      {
+        "항목": "알파 로메오 포밀리아노 다르코(나폴리) 및 일바 코르닐리아노(제노바)의 1940-06 가동 여부",
+        "출처별 수치 / 해석": "일부 항공·철강사 연표: 착공 연도(1938~39)를 기준으로 개전 시점 주요 공장에 포함 vs 기업사·IRI 기록(S4·S6·S7): 1940년 6월 당시 포밀리아노는 시험 가동 전 단계(1940 말~1941 본격 가동), 일바 코르닐리아노 신규 일관제철소는 1942년 완공 직전 미가동 상태",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "공장 착공·건물 준공 시점과 실제 완제품(엔진·조강) 출하 개시 시점의 차이 → 본 문서는 RUBRIC null 원칙에 따라 16번 항목에 분리"
+      },
+      {
+        "항목": "테르니(Terni) 및 나폴리(Bagnoli) 공업단지의 직접 군수 고용 인력 추계",
+        "출처별 수치 / 해석": "시(Comune) 단일 공장 고용 기준(S4·S6): 테르니 제철·화약·조병창 약 2만~2.5만 명, 바뇰리·나폴리 핵심 5대 공장 약 3만~4만 명 vs 광역 주변 하청·수력·화학·항만 포함 권역 고용(S1·S2): 테르니–나르니 3만~4.5만 명, 나폴리–포추올리–카스텔람마레 5만~6.5만 명",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "단일 기간기업(Terni, Ilva) 직고용 인원과 인접 군수·수력·화학·하청 산업벨트 광역 고용 인원의 경계 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-828",
+        "doc_id": "IT_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "linked_sources": [
+          "S1"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-828:** ISTAT 《Censimento industriale e commerciale 1937–1939》(S1)의 주별·현별(밀라노·토리노·제노바·라스페치아·브레시아·트리에스테·베네치아·나폴리·테르니·볼로냐·피옴비노·타란토·볼차노) 금속·기계·조선·화학·항공 부문 정확한 직접 고용 인원 및 마력(HP) 원표 직접 열람·대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-829",
+        "doc_id": "IT_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "linked_sources": [
+          "S2",
+          "S4",
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-829:** 전시생산차관부(Fabbriguerra) 지정 '군수 보조공장(Stabilimenti ausiliari)' 전체 목록 및 1940년 6월 개전 시점 기준 FIAT 미라피오리·RIV 빌라르 페로사·Ansaldo·Breda·OTO·CRDA·Terni·BPD 콜레페로의 공장별 상시 고용·월간 생산능력 원표(S2·S4·S5) 직접 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-830",
+        "doc_id": "IT_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "linked_sources": [
+          "S4",
+          "S6",
+          "S7"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-830:** 1940년 6월 개전 시점 기준 미완공·가동 전 거점군(SAIGS 페라라·테르니 합성고무 공장, Alfa Romeo 포밀리아노 다르코 신공장, Ilva 제노바 코르닐리아노 '오스카 시니갈리아' 일관제철소, S4·S6·S7)의 정확한 착공일·초도 출하일·설비 투자액 원문 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-831",
+        "doc_id": "IT_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-831:** 영국 경제전부(MEW) 및 연합군 정보당국의 1940년 이탈리아 주요 공업 표적 우선순위 평가 문건(S8), 15개 본토 공업단지별 1940-06 기준 정량 수치와 1945-04 종전 시점(IT_17) 비교 연계 정합성 및 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "facilities_rubric",
+    "items": [
+      {
+        "entity_id": "ent-it-16-001-밀라노-세스토-산-조반니-바레세-롬바르-36139d",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "밀라노–세스토 산 조반니–바레세 롬바르디아 핵심 공업지대 (북서부)",
+        "display_name": "밀라노–세스토 산 조반니–바레세 롬바르디아 핵심 공업지대",
+        "native_name": "북서부",
+        "location": "45.5°N, 9.2°E / Milano·Sesto San Giovanni·Legnano·Varese·Sesto Calende (롬바르디아, 이탈리아)",
+        "function": "이탈리아 최대 종합 군수·항공기/엔진·특수강·전기·고무 중추 (Breda, Alfa Romeo Portello, Caproni Taliedo, Isotta Fraschini, Macchi, SIAI-Marchetti, Falck, Pirelli Bicocca, Marelli, Borletti)",
+        "capacity": "전국 항공기·엔진 약 45~50%, 전기·통신·고무 60%+, 민간 최대 제강(Falck)·화포/기관총(Breda), 롬바르디아 핵심 금속·기계·항공·화학 직접 고용 약 22만~28만 명(전체 제조 40만+) (출처: S1, S2, S3)",
+        "operating_period": "1880년대 ~ 1945-04",
+        "scale_score": 7,
+        "scale_score_raw": "7",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "국내 최대 군수·항공·전기·고무 심장부(지표 A 25%+, B 22만+); 절대 철강·완성품 산출량의 대베를린·파리(8) 대비 격차 반영 → 일본 주쿄 동급 7점 (출처: S1, S3)",
+        "raw_columns": {
+          "순번": "01",
+          "공업단지명 (권역 구분)": "밀라노–세스토 산 조반니–바레세 롬바르디아 핵심 공업지대 (북서부)",
+          "지리 좌표 · 당시/현대 지명": "45.5°N, 9.2°E / Milano·Sesto San Giovanni·Legnano·Varese·Sesto Calende (롬바르디아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "이탈리아 최대 종합 군수·항공기/엔진·특수강·전기·고무 중추 (Breda, Alfa Romeo Portello, Caproni Taliedo, Isotta Fraschini, Macchi, SIAI-Marchetti, Falck, Pirelli Bicocca, Marelli, Borletti)",
+          "1940-06 규모 · 생산 능력 요약": "전국 항공기·엔진 약 45~50%, 전기·통신·고무 60%+, 민간 최대 제강(Falck)·화포/기관총(Breda), 롬바르디아 핵심 금속·기계·항공·화학 직접 고용 약 22만~28만 명(전체 제조 40만+) (출처: S1, S2, S3)",
+          "운영 시기": "1880년대 ~ 1945-04",
+          "규모 점수": "7",
+          "RUBRIC 산정 근거 요약": "국내 최대 군수·항공·전기·고무 심장부(지표 A 25%+, B 22만+); 절대 철강·완성품 산출량의 대베를린·파리(8) 대비 격차 반영 → 일본 주쿄 동급 7점 (출처: S1, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-002-토리노-피에몬테-차량-기갑-항공-베어링-공업지대",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "토리노–피에몬테 차량·기갑·항공·베어링 공업지대 (북서부)",
+        "display_name": "토리노–피에몬테 차량·기갑·항공·베어링 공업지대",
+        "native_name": "북서부",
+        "location": "45.1°N, 7.7°E / Torino·Villar Perosa·Savigliano·Ivrea (피에몬테, 이탈리아)",
+        "function": "이탈리아 자동차·트럭·기갑차량·항공엔진·볼베어링·조병 중추 (FIAT Mirafiori/Lingotto/SPA/Aviazione/Ferriere, Lancia, RIV Villar Perosa, SNIA, Regio Arsenale di Torino)",
+        "capacity": "전국 군용트럭·기갑차량 약 75~85%, 볼베어링(RIV) 약 70%+, 항공기·엔진 약 30~35%, FIAT 그룹 토리노 고용 ~5.5만 포함 직접 군수·중공업 고용 약 14만~18만 명 (출처: S1, S2, S4)",
+        "operating_period": "1899(FIAT) ~ 1945-04",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "기갑·트럭·베어링 대체 불가(지표 C) 및 국내 비중 압도이나, 1940년 연 조강·전차(수백 대)·트럭(3만~4만 대) 절대 규모상 프랑스 리옹-생테티엔(6) 동급 6점 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "02",
+          "공업단지명 (권역 구분)": "토리노–피에몬테 차량·기갑·항공·베어링 공업지대 (북서부)",
+          "지리 좌표 · 당시/현대 지명": "45.1°N, 7.7°E / Torino·Villar Perosa·Savigliano·Ivrea (피에몬테, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "이탈리아 자동차·트럭·기갑차량·항공엔진·볼베어링·조병 중추 (FIAT Mirafiori/Lingotto/SPA/Aviazione/Ferriere, Lancia, RIV Villar Perosa, SNIA, Regio Arsenale di Torino)",
+          "1940-06 규모 · 생산 능력 요약": "전국 군용트럭·기갑차량 약 75~85%, 볼베어링(RIV) 약 70%+, 항공기·엔진 약 30~35%, FIAT 그룹 토리노 고용 ~5.5만 포함 직접 군수·중공업 고용 약 14만~18만 명 (출처: S1, S2, S4)",
+          "운영 시기": "1899(FIAT) ~ 1945-04",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "기갑·트럭·베어링 대체 불가(지표 C) 및 국내 비중 압도이나, 1940년 연 조강·전차(수백 대)·트럭(3만~4만 대) 절대 규모상 프랑스 리옹-생테티엔(6) 동급 6점 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-003-제노바-사보나-라스페치아-리구리아-조선-cf469e",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "제노바–사보나–라스페치아 리구리아 조선·화포·제철 벨트 (북서부)",
+        "display_name": "제노바–사보나–라스페치아 리구리아 조선·화포·제철 벨트",
+        "native_name": "북서부",
+        "location": "44.4°N, 8.9°E / Genova(Sestri Ponente·Cornigliano·Sampierdarena)·Savona·Finale Ligure·La Spezia (리구리아, 이탈리아)",
+        "function": "전함/순양함 대형조선·중포/전차·제철·항공·광학·해군공창 (Ansaldo, Ilva Cornigliano/Savona, OTO La Spezia/Melara, Piaggio Finale Ligure, San Giorgio, Arsenale di La Spezia)",
+        "capacity": "전국 대형군함·함포·전차(Ansaldo-FIAT 컨소시엄) 약 45~50%, 선철·조강 핵심, 리구리아 중공업·조선·공창 직접 고용 약 12만~15만 명 (출처: S1, S2, S5)",
+        "operating_period": "1853(Ansaldo) ~ 1945-04",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "주력함(Littorio)·중포·전차 차체 핵심(지표 A·C 충족), 고용 12만~15만 명; 절대 조강·조선 톤수 기준 독일 함부르크(6) 동급 6점 (출처: S2, S5)",
+        "raw_columns": {
+          "순번": "03",
+          "공업단지명 (권역 구분)": "제노바–사보나–라스페치아 리구리아 조선·화포·제철 벨트 (북서부)",
+          "지리 좌표 · 당시/현대 지명": "44.4°N, 8.9°E / Genova(Sestri Ponente·Cornigliano·Sampierdarena)·Savona·Finale Ligure·La Spezia (리구리아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "전함/순양함 대형조선·중포/전차·제철·항공·광학·해군공창 (Ansaldo, Ilva Cornigliano/Savona, OTO La Spezia/Melara, Piaggio Finale Ligure, San Giorgio, Arsenale di La Spezia)",
+          "1940-06 규모 · 생산 능력 요약": "전국 대형군함·함포·전차(Ansaldo-FIAT 컨소시엄) 약 45~50%, 선철·조강 핵심, 리구리아 중공업·조선·공창 직접 고용 약 12만~15만 명 (출처: S1, S2, S5)",
+          "운영 시기": "1853(Ansaldo) ~ 1945-04",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "주력함(Littorio)·중포·전차 차체 핵심(지표 A·C 충족), 고용 12만~15만 명; 절대 조강·조선 톤수 기준 독일 함부르크(6) 동급 6점 (출처: S2, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-004-트리에스테-몬팔코네-피우메-북아드리아-f65d3c",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "트리에스테–몬팔코네–피우메 북아드리아 조선·항공·어뢰 벨트 (북동부)",
+        "display_name": "트리에스테–몬팔코네–피우메 북아드리아 조선·항공·어뢰 벨트",
+        "native_name": "북동부",
+        "location": "45.6°N, 13.8°E / Trieste·Monfalcone·Fiume[현 크로아티아 Rijeka]·Pola[현 Pula] (베네치아 줄리아)",
+        "function": "전함·잠수함·항공기(CANT)·어뢰·일관제철 복합권 (CRDA 산 마르코/몬팔코네, CANT 항공, Whitehead Fiume 어뢰, Ilva Servola 고로, Quarnaro 조선, 폴라 공창)",
+        "capacity": "전함 Vittorio Veneto·Roma 및 잠수함 과반 건조, 450mm 항공어뢰 본산(Whitehead), CANT Z.506/Z.1007 양산, 직접 고용 약 5.5만~7.5만 명 (출처: S1, S5, S6)",
+        "operating_period": "19세기 후반 ~ 1945-04 (1943-09 OZAK)",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "대형군함·잠수함·항공어뢰 대체 불가 거점(지표 A 조선/어뢰 25%+, B 6만 내외) → 중대형 전략 거점 5점 (출처: S5, S6)",
+        "raw_columns": {
+          "순번": "04",
+          "공업단지명 (권역 구분)": "트리에스테–몬팔코네–피우메 북아드리아 조선·항공·어뢰 벨트 (북동부)",
+          "지리 좌표 · 당시/현대 지명": "45.6°N, 13.8°E / Trieste·Monfalcone·Fiume[현 크로아티아 Rijeka]·Pola[현 Pula] (베네치아 줄리아)",
+          "핵심 기능 및 대표 기업·공창": "전함·잠수함·항공기(CANT)·어뢰·일관제철 복합권 (CRDA 산 마르코/몬팔코네, CANT 항공, Whitehead Fiume 어뢰, Ilva Servola 고로, Quarnaro 조선, 폴라 공창)",
+          "1940-06 규모 · 생산 능력 요약": "전함 Vittorio Veneto·Roma 및 잠수함 과반 건조, 450mm 항공어뢰 본산(Whitehead), CANT Z.506/Z.1007 양산, 직접 고용 약 5.5만~7.5만 명 (출처: S1, S5, S6)",
+          "운영 시기": "19세기 후반 ~ 1945-04 (1943-09 OZAK)",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "대형군함·잠수함·항공어뢰 대체 불가 거점(지표 A 조선/어뢰 25%+, B 6만 내외) → 중대형 전략 거점 5점 (출처: S5, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-005-베네치아-포르토-마르게라-알루미늄-화학-조선-단지",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "베네치아–포르토 마르게라 알루미늄·화학·조선 단지 (북동부)",
+        "display_name": "베네치아–포르토 마르게라 알루미늄·화학·조선 단지",
+        "native_name": "북동부",
+        "location": "45.5°N, 12.2°E / Venezia·Porto Marghera·Mestre (베네토, 이탈리아)",
+        "function": "이탈리아 최대 알루미나·1차 알루미늄 제련·석유정제·화학·조선 (Montecatini INA, SAVA, Breda 조선, Vetrocoke, AGIP 정유, Arsenale di Venezia)",
+        "capacity": "전국 알루미나·알루미늄 제련 약 45~55%(연 ~2만 MT+), 코크스·비료·정유·구축함 건조, 직접 공업 고용 약 4.5만~6만 명 (출처: S1, S3, S6)",
+        "operating_period": "1917(개발) / 1920년대 ~ 1945-04",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "알루미늄(이탈리아 유일 자급 자원) 핵심 정련·제련 중추 및 아드리아 화학·조선 거점(지표 B 5만 내외) → 5점 (출처: S3, S6)",
+        "raw_columns": {
+          "순번": "05",
+          "공업단지명 (권역 구분)": "베네치아–포르토 마르게라 알루미늄·화학·조선 단지 (북동부)",
+          "지리 좌표 · 당시/현대 지명": "45.5°N, 12.2°E / Venezia·Porto Marghera·Mestre (베네토, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "이탈리아 최대 알루미나·1차 알루미늄 제련·석유정제·화학·조선 (Montecatini INA, SAVA, Breda 조선, Vetrocoke, AGIP 정유, Arsenale di Venezia)",
+          "1940-06 규모 · 생산 능력 요약": "전국 알루미나·알루미늄 제련 약 45~55%(연 ~2만 MT+), 코크스·비료·정유·구축함 건조, 직접 공업 고용 약 4.5만~6만 명 (출처: S1, S3, S6)",
+          "운영 시기": "1917(개발) / 1920년대 ~ 1945-04",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "알루미늄(이탈리아 유일 자급 자원) 핵심 정련·제련 중추 및 아드리아 화학·조선 거점(지표 B 5만 내외) → 5점 (출처: S3, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-006-나폴리-바뇰리-카스텔람마레-남부-최대-2d1d48",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "나폴리–바뇰리–카스텔람마레 남부 최대 제철·조선·항공 벨트 (남부)",
+        "display_name": "나폴리–바뇰리–카스텔람마레 남부 최대 제철·조선·항공 벨트",
+        "native_name": "남부",
+        "location": "40.8°N, 14.2°E / Napoli·Bagnoli·Pozzuoli·Baia·Castellammare di Stabia (캄파니아, 이탈리아)",
+        "function": "남부 유일 일관제철·해군조선·화포·어뢰·항공기 복합권 (Ilva Bagnoli, Navalmeccanica, Ansaldo Pozzuoli, Silurificio Italiano Baia, IMAM Ro.37/43, 정유)",
+        "capacity": "남부 유일 대형 고로 일관제철소(Ilva Bagnoli, 전국 선철 ~25~30%), 바이어 어뢰 공장, 해상정찰기 IMAM, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S5)",
+        "operating_period": "19세기 후반 ~ 1943-09 (연합군 점령 후 수리 전환)",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "남부 유일 일관제철·어뢰·조선 복합 중추(지표 B 5만~6.5만 명·남부 중공업 과반) → 5점 (출처: S2, S5)",
+        "raw_columns": {
+          "순번": "06",
+          "공업단지명 (권역 구분)": "나폴리–바뇰리–카스텔람마레 남부 최대 제철·조선·항공 벨트 (남부)",
+          "지리 좌표 · 당시/현대 지명": "40.8°N, 14.2°E / Napoli·Bagnoli·Pozzuoli·Baia·Castellammare di Stabia (캄파니아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "남부 유일 일관제철·해군조선·화포·어뢰·항공기 복합권 (Ilva Bagnoli, Navalmeccanica, Ansaldo Pozzuoli, Silurificio Italiano Baia, IMAM Ro.37/43, 정유)",
+          "1940-06 규모 · 생산 능력 요약": "남부 유일 대형 고로 일관제철소(Ilva Bagnoli, 전국 선철 ~25~30%), 바이어 어뢰 공장, 해상정찰기 IMAM, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S5)",
+          "운영 시기": "19세기 후반 ~ 1943-09 (연합군 점령 후 수리 전환)",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "남부 유일 일관제철·어뢰·조선 복합 중추(지표 B 5만~6.5만 명·남부 중공업 과반) → 5점 (출처: S2, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-007-테르니-움브리아-특수장갑강-화포-수력-화학-단지",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "테르니–움브리아 특수장갑강·화포·수력·화학 단지 (중부 내륙)",
+        "display_name": "테르니–움브리아 특수장갑강·화포·수력·화학 단지",
+        "native_name": "중부 내륙",
+        "location": "42.6°N, 12.6°E / Terni·Narni·Papigno (움브리아, 이탈리아)",
+        "function": "해군 중장갑판·대구경 함포·소화기·수력전력·질소화약 (Società Terni, Fabbrica d'Armi di Terni, 카바이드/암모니아 화학)",
+        "capacity": "이탈리아 전함용 시멘트 장갑판·381mm 함포 주조 독점급 비중, 마르모레 수력전력 직결, 소총(카르카노) 조병창, 직접 고용 약 3만~4.5만 명 (출처: S1, S2, S6)",
+        "operating_period": "1884(Terni) ~ 1944-06",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "고용은 4만 안팎이나 전함 장갑판·대구경 포신·폭약 질소의 전략적 대체 불가능성(지표 C)이 압도적 → 5점 (출처: S2, S6)",
+        "raw_columns": {
+          "순번": "07",
+          "공업단지명 (권역 구분)": "테르니–움브리아 특수장갑강·화포·수력·화학 단지 (중부 내륙)",
+          "지리 좌표 · 당시/현대 지명": "42.6°N, 12.6°E / Terni·Narni·Papigno (움브리아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "해군 중장갑판·대구경 함포·소화기·수력전력·질소화약 (Società Terni, Fabbrica d'Armi di Terni, 카바이드/암모니아 화학)",
+          "1940-06 규모 · 생산 능력 요약": "이탈리아 전함용 시멘트 장갑판·381mm 함포 주조 독점급 비중, 마르모레 수력전력 직결, 소총(카르카노) 조병창, 직접 고용 약 3만~4.5만 명 (출처: S1, S2, S6)",
+          "운영 시기": "1884(Terni) ~ 1944-06",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "고용은 4만 안팎이나 전함 장갑판·대구경 포신·폭약 질소의 전략적 대체 불가능성(지표 C)이 압도적 → 5점 (출처: S2, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-008-브레시아-베르가모-소화기-트럭-강관-공업벨트",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "브레시아–베르가모 소화기·트럭·강관 공업벨트 (북서부 동측)",
+        "display_name": "브레시아–베르가모 소화기·트럭·강관 공업벨트",
+        "native_name": "북서부 동측",
+        "location": "45.5°N, 10.2°E / Brescia·Gardone Val Trompia·Bergamo·Dalmine (롬바르디아 동부, 이탈리아)",
+        "function": "소화기·기관총·중트럭·무계목 강관·포탄 (Beretta, Breda Brescia, OM Brescia, Dalmine, Caproni Bergamasca)",
+        "capacity": "이탈리아 소총·권총·기관단총(MAB 38)·기관총(Breda 30/37) 약 70~80%+, Dalmine 무계목 강관 독점, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S4)",
+        "operating_period": "16세기(베레타) / 1900년대 ~ 1945-04",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "소화기·기관총·강관의 압도적 점유율(지표 A)과 고용(5만~6.5만 명) 충족 → 5점 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "08",
+          "공업단지명 (권역 구분)": "브레시아–베르가모 소화기·트럭·강관 공업벨트 (북서부 동측)",
+          "지리 좌표 · 당시/현대 지명": "45.5°N, 10.2°E / Brescia·Gardone Val Trompia·Bergamo·Dalmine (롬바르디아 동부, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "소화기·기관총·중트럭·무계목 강관·포탄 (Beretta, Breda Brescia, OM Brescia, Dalmine, Caproni Bergamasca)",
+          "1940-06 규모 · 생산 능력 요약": "이탈리아 소총·권총·기관단총(MAB 38)·기관총(Breda 30/37) 약 70~80%+, Dalmine 무계목 강관 독점, 직접 중공업 고용 약 5만~6.5만 명 (출처: S1, S2, S4)",
+          "운영 시기": "16세기(베레타) / 1900년대 ~ 1945-04",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "소화기·기관총·강관의 압도적 점유율(지표 A)과 고용(5만~6.5만 명) 충족 → 5점 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-009-피옴비노-엘바-리보르노-피사-토스카나-6d7199",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "피옴비노–엘바–리보르노–피사 토스카나 제철·조선·정유·항공 벨트 (중부 연안)",
+        "display_name": "피옴비노–엘바–리보르노–피사 토스카나 제철·조선·정유·항공 벨트",
+        "native_name": "중부 연안",
+        "location": "43.5°N, 10.3°E / Piombino·Isola d'Elba·Livorno·Pontedera·Pisa (토스카나, 이탈리아)",
+        "function": "철광석 채굴·고로 일관제철·구축함 조선·ANIC 수소화 정유·항공기 (Ilva Piombino/Elba, OTO Livorno, ANIC Livorno, Piaggio Pontedera, CMASA)",
+        "capacity": "본토 철광석 ~60%(엘바), Ilva 피옴비노 일관제철, ANIC 리보르노 수소화 정유(알바니아 원유), 피아조 폰테데라 항공엔진, 직접 고용 약 3.5만~4.5만 명 (출처: S1, S3, S6)",
+        "operating_period": "19세기 말 ~ 1944-07",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "다핵 연안 거점군; 철광석·고로·수소화 정유·항공엔진 핵심 기능이나 단일 집적도 분산 반영 → 4점 (출처: S3, S6)",
+        "raw_columns": {
+          "순번": "09",
+          "공업단지명 (권역 구분)": "피옴비노–엘바–리보르노–피사 토스카나 제철·조선·정유·항공 벨트 (중부 연안)",
+          "지리 좌표 · 당시/현대 지명": "43.5°N, 10.3°E / Piombino·Isola d'Elba·Livorno·Pontedera·Pisa (토스카나, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "철광석 채굴·고로 일관제철·구축함 조선·ANIC 수소화 정유·항공기 (Ilva Piombino/Elba, OTO Livorno, ANIC Livorno, Piaggio Pontedera, CMASA)",
+          "1940-06 규모 · 생산 능력 요약": "본토 철광석 ~60%(엘바), Ilva 피옴비노 일관제철, ANIC 리보르노 수소화 정유(알바니아 원유), 피아조 폰테데라 항공엔진, 직접 고용 약 3.5만~4.5만 명 (출처: S1, S3, S6)",
+          "운영 시기": "19세기 말 ~ 1944-07",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "다핵 연안 거점군; 철광석·고로·수소화 정유·항공엔진 핵심 기능이나 단일 집적도 분산 반영 → 4점 (출처: S3, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-010-볼로냐-모데나-레조-에밀리아-항공-전자-기계-벨트",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "볼로냐–모데나–레조 에밀리아 항공·전자·기계 벨트 (북중부)",
+        "display_name": "볼로냐–모데나–레조 에밀리아 항공·전자·기계 벨트",
+        "native_name": "북중부",
+        "location": "44.5°N, 11.3°E / Bologna·Modena·Reggio Emilia (에밀리아-로마냐, 이탈리아)",
+        "function": "전투기(Re.2000~2005)·정밀무선·탄약·철도·엔진 (Officine Reggiane, Ducati, SASIB, Weber, 볼로냐 포병창)",
+        "capacity": "Reggiane 주력 단좌 전투기 양산(1940-06 Re.2000 개시), Ducati 무선통신·축전기·광학, 직접 군수·기계 고용 약 3만~4만 명 (출처: S1, S2, S4)",
+        "operating_period": "1901(Reggiane) ~ 1945-04",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지역 핵심 항공·정밀전자·기계 거점(지표 B 3만~4만 명, 1940-06 시점 Reggiane 확장 초기) → 4점 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "10",
+          "공업단지명 (권역 구분)": "볼로냐–모데나–레조 에밀리아 항공·전자·기계 벨트 (북중부)",
+          "지리 좌표 · 당시/현대 지명": "44.5°N, 11.3°E / Bologna·Modena·Reggio Emilia (에밀리아-로마냐, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "전투기(Re.2000~2005)·정밀무선·탄약·철도·엔진 (Officine Reggiane, Ducati, SASIB, Weber, 볼로냐 포병창)",
+          "1940-06 규모 · 생산 능력 요약": "Reggiane 주력 단좌 전투기 양산(1940-06 Re.2000 개시), Ducati 무선통신·축전기·광학, 직접 군수·기계 고용 약 3만~4만 명 (출처: S1, S2, S4)",
+          "운영 시기": "1901(Reggiane) ~ 1945-04",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지역 핵심 항공·정밀전자·기계 거점(지표 B 3만~4만 명, 1940-06 시점 Reggiane 확장 초기) → 4점 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-011-타란토-바리-브린디시-풀리아-해군공창-5e471a",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "타란토–바리–브린디시 풀리아 해군공창·정유·보크사이트 권역 (남동부)",
+        "display_name": "타란토–바리–브린디시 풀리아 해군공창·정유·보크사이트 권역",
+        "native_name": "남동부",
+        "location": "40.5°N, 17.2°E / Taranto·Bari·Brindisi·San Giovanni Rotondo (풀리아, 이탈리아)",
+        "function": "최대 해군공창(수리·건조)·잠수함 조선·ANIC 수소화 정유·보크사이트 (Arsenale di Taranto, Cantieri Navali Franco Tosi, ANIC Bari, SACA)",
+        "capacity": "주력함대 모항 수리창, 토시 잠수함 조선, ANIC 바리 알바니아 원유 정제, 가르가노 보크사이트, 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5, S6)",
+        "operating_period": "1889(타란토 공창) ~ 1945-05",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "동지중해 해군 수리·잠수함·알바니아 원유 정제의 필수 거점이나 중공업 규모 제한적 → 4점 (출처: S5, S6)",
+        "raw_columns": {
+          "순번": "11",
+          "공업단지명 (권역 구분)": "타란토–바리–브린디시 풀리아 해군공창·정유·보크사이트 권역 (남동부)",
+          "지리 좌표 · 당시/현대 지명": "40.5°N, 17.2°E / Taranto·Bari·Brindisi·San Giovanni Rotondo (풀리아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "최대 해군공창(수리·건조)·잠수함 조선·ANIC 수소화 정유·보크사이트 (Arsenale di Taranto, Cantieri Navali Franco Tosi, ANIC Bari, SACA)",
+          "1940-06 규모 · 생산 능력 요약": "주력함대 모항 수리창, 토시 잠수함 조선, ANIC 바리 알바니아 원유 정제, 가르가노 보크사이트, 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5, S6)",
+          "운영 시기": "1889(타란토 공창) ~ 1945-05",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "동지중해 해군 수리·잠수함·알바니아 원유 정제의 필수 거점이나 중공업 규모 제한적 → 4점 (출처: S5, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-012-로마-구이도니아-콜레페로-화약-항공시험-전자-권역",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "로마–구이도니아–콜레페로 화약·항공시험·전자 권역 (중부)",
+        "display_name": "로마–구이도니아–콜레페로 화약·항공시험·전자 권역",
+        "native_name": "중부",
+        "location": "41.9°N, 12.5°E / Roma·Guidonia·Colleferro·Tivoli (라치오, 이탈리아)",
+        "function": "군용 화약·폭약·탄약·항공시험센터·통신전자 (BPD Bombrini Parodi Delfino Colleferro, DSSE Guidonia, FATME, SAFAR 일부, 로마 정밀창)",
+        "capacity": "BPD 콜레페로 이탈리아 최대 민영 군용화약·폭약 공장(1938 대폭발 후 복구 증설), DSSE 초음속 풍동 항공연구, 직접 군수 고용 약 2만~3만 명 (출처: S1, S2, S4)",
+        "operating_period": "1912(BPD) ~ 1944-06",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "수도 행정 기능 제외 시 순수 군수 규모는 3~4점대이나, BPD 화약·DSSE 항공시험의 대체 불가성 반영 → 4점 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "12",
+          "공업단지명 (권역 구분)": "로마–구이도니아–콜레페로 화약·항공시험·전자 권역 (중부)",
+          "지리 좌표 · 당시/현대 지명": "41.9°N, 12.5°E / Roma·Guidonia·Colleferro·Tivoli (라치오, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "군용 화약·폭약·탄약·항공시험센터·통신전자 (BPD Bombrini Parodi Delfino Colleferro, DSSE Guidonia, FATME, SAFAR 일부, 로마 정밀창)",
+          "1940-06 규모 · 생산 능력 요약": "BPD 콜레페로 이탈리아 최대 민영 군용화약·폭약 공장(1938 대폭발 후 복구 증설), DSSE 초음속 풍동 항공연구, 직접 군수 고용 약 2만~3만 명 (출처: S1, S2, S4)",
+          "운영 시기": "1912(BPD) ~ 1944-06",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "수도 행정 기능 제외 시 순수 군수 규모는 3~4점대이나, BPD 화약·DSSE 항공시험의 대체 불가성 반영 → 4점 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-013-볼차노-모리-아오스타-코녜-알프스-특수-4b3ff7",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "볼차노–모리–아오스타/코녜 알프스 특수강·알루미늄·트럭 벨트 (북부 알프스)",
+        "display_name": "볼차노–모리–아오스타/코녜 알프스 특수강·알루미늄·트럭 벨트",
+        "native_name": "북부 알프스",
+        "location": "46.5°N, 11.3°E / Bolzano·Mori(트렌티노-알토 아디제) & Aosta·Cogne(피에몬테 아오스타)",
+        "function": "알프스 수력 직결 특수강·1차 알루미늄·마그네슘·군용트럭 (Nazionale Cogne, Montecatini INA Bolzano/Mori, Lancia Bolzano, Magnesio Bolzano)",
+        "capacity": "Cogne 고급 특수강·자철광, INA 볼차노/모리 전국 1차 알루미늄 ~45~50%, 란치아 볼차노 트럭, 마그네슘 독점, 분산 고용 합계 약 2만~3만 명 (출처: S1, S3, S6)",
+        "operating_period": "1920년대 ~ 1945-04 (1943-09 볼차노 OZAV)",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "알프스 수력·알루미늄·특수강·마그네슘 핵심 소재 거점군(지표 B 2만~3만 명) → 4점 (출처: S3, S6)",
+        "raw_columns": {
+          "순번": "13",
+          "공업단지명 (권역 구분)": "볼차노–모리–아오스타/코녜 알프스 특수강·알루미늄·트럭 벨트 (북부 알프스)",
+          "지리 좌표 · 당시/현대 지명": "46.5°N, 11.3°E / Bolzano·Mori(트렌티노-알토 아디제) & Aosta·Cogne(피에몬테 아오스타)",
+          "핵심 기능 및 대표 기업·공창": "알프스 수력 직결 특수강·1차 알루미늄·마그네슘·군용트럭 (Nazionale Cogne, Montecatini INA Bolzano/Mori, Lancia Bolzano, Magnesio Bolzano)",
+          "1940-06 규모 · 생산 능력 요약": "Cogne 고급 특수강·자철광, INA 볼차노/모리 전국 1차 알루미늄 ~45~50%, 란치아 볼차노 트럭, 마그네슘 독점, 분산 고용 합계 약 2만~3만 명 (출처: S1, S3, S6)",
+          "운영 시기": "1920년대 ~ 1945-04 (1943-09 볼차노 OZAV)",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "알프스 수력·알루미늄·특수강·마그네슘 핵심 소재 거점군(지표 B 2만~3만 명) → 4점 (출처: S3, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-014-사르데냐-남서부-술치스-탄전-아연-납-광업-단지",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "사르데냐 남서부 술치스 탄전·아연·납 광업 단지 (도서)",
+        "display_name": "사르데냐 남서부 술치스 탄전·아연·납 광업 단지",
+        "native_name": "도서",
+        "location": "39.2°N, 8.5°E / Carbonia(Sulcis)·Iglesias·Montevecchio (사르데냐, 이탈리아)",
+        "function": "본토 유일급 역청/아역청탄 채굴 및 아연·납 제련 (ACAI Carbonia, Monteponi, Montevecchio)",
+        "capacity": "본토 석탄 자급 중심(1940년 술치스 연 ~130만 MT → 1942 정점 증산), 전국 아연·납 광석 ~70%+, 광업 직접 고용 약 2만~2.5만 명 (출처: S1, S3, S6)",
+        "operating_period": "19세기 중반 / 1938(카르보니아) ~ 1943-09",
+        "scale_score": 3,
+        "scale_score_raw": "3",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "1차 광업 특화(석탄 품질 저하·기계 가공 전무), 광부 고용 2만+명 기준 지역 핵심 광업 단지 → 3점 (출처: S3, S6)",
+        "raw_columns": {
+          "순번": "14",
+          "공업단지명 (권역 구분)": "사르데냐 남서부 술치스 탄전·아연·납 광업 단지 (도서)",
+          "지리 좌표 · 당시/현대 지명": "39.2°N, 8.5°E / Carbonia(Sulcis)·Iglesias·Montevecchio (사르데냐, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "본토 유일급 역청/아역청탄 채굴 및 아연·납 제련 (ACAI Carbonia, Monteponi, Montevecchio)",
+          "1940-06 규모 · 생산 능력 요약": "본토 석탄 자급 중심(1940년 술치스 연 ~130만 MT → 1942 정점 증산), 전국 아연·납 광석 ~70%+, 광업 직접 고용 약 2만~2.5만 명 (출처: S1, S3, S6)",
+          "운영 시기": "19세기 중반 / 1938(카르보니아) ~ 1943-09",
+          "규모 점수": "3",
+          "RUBRIC 산정 근거 요약": "1차 광업 특화(석탄 품질 저하·기계 가공 전무), 광부 고용 2만+명 기준 지역 핵심 광업 단지 → 3점 (출처: S3, S6)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-015-시칠리아-팔레르모-조선-칼타니세타-유황-공업권",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "시칠리아 팔레르모 조선·칼타니세타 유황 공업권 (도서)",
+        "display_name": "시칠리아 팔레르모 조선·칼타니세타 유황 공업권",
+        "native_name": "도서",
+        "location": "38.1°N, 13.4°E / Palermo·Caltanissetta·Agrigento·Messina (시칠리아, 이탈리아)",
+        "function": "상선/경함 조선·수리 및 유럽 최대급 유황 채굴·정련 (Cantieri Navali Riuniti Palermo, 시칠리아 유황 광산군)",
+        "capacity": "유럽 최대 유황 산지(연 30만~38만 MT — 황산·화약 원료), 팔레르모 조선소 및 메시나 수리창, 직접 고용 약 1.5만~2.5만 명 (출처: S1, S3, S5)",
+        "operating_period": "19세기 중반 ~ 1943-07",
+        "scale_score": 3,
+        "scale_score_raw": "3",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "유황 전략물자 및 남부 항만 수리 기능 수행, 중공업 완성품 역량 미미 → 3점 (출처: S3, S5)",
+        "raw_columns": {
+          "순번": "15",
+          "공업단지명 (권역 구분)": "시칠리아 팔레르모 조선·칼타니세타 유황 공업권 (도서)",
+          "지리 좌표 · 당시/현대 지명": "38.1°N, 13.4°E / Palermo·Caltanissetta·Agrigento·Messina (시칠리아, 이탈리아)",
+          "핵심 기능 및 대표 기업·공창": "상선/경함 조선·수리 및 유럽 최대급 유황 채굴·정련 (Cantieri Navali Riuniti Palermo, 시칠리아 유황 광산군)",
+          "1940-06 규모 · 생산 능력 요약": "유럽 최대 유황 산지(연 30만~38만 MT — 황산·화약 원료), 팔레르모 조선소 및 메시나 수리창, 직접 고용 약 1.5만~2.5만 명 (출처: S1, S3, S5)",
+          "운영 시기": "19세기 중반 ~ 1943-07",
+          "규모 점수": "3",
+          "RUBRIC 산정 근거 요약": "유황 전략물자 및 남부 항만 수리 기능 수행, 중공업 완성품 역량 미미 → 3점 (출처: S3, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-016-1940-06-미완공-전시-착공-신설-거점군",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "1940-06 미완공 · 전시 착공 신설 거점군 (SAIGS · 포밀리아노 · 코르닐리아노)",
+        "display_name": "1940-06 미완공 · 전시 착공 신설 거점군",
+        "native_name": "SAIGS · 포밀리아노 · 코르닐리아노",
+        "location": "Ferrara(에밀리아)·Terni(움브리아) SAIGS / Pomigliano d'Arco(나폴리) / Genova Cornigliano",
+        "function": "합성고무(SAIGS Buna)·대형 항공엔진(Alfa Romeo Pomigliano)·신규 일관제철(Ilva Cornigliano '시니갈리아')",
+        "capacity": "1940년 6월 개전 시점 모두 건설·설비 반입 단계로 완제품 실질 양산 0 (포밀리아노 1940 말~41 가동, SAIGS 페라라 1942 봄 가동, 코르닐리아노 1943 미완 반출) (출처: S2, S4, S7)",
+        "operating_period": "1938~1940 착공 (1940-06 미가동)",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "RUBRIC 1.2절 null 원칙 엄격 적용 — 1940-06 시점 실질 산출 0이므로 후기 성과를 소급 배정하지 않고 IT_17과 분리 (출처: S2, S7)",
+        "raw_columns": {
+          "순번": "16",
+          "공업단지명 (권역 구분)": "1940-06 미완공 · 전시 착공 신설 거점군 (SAIGS · 포밀리아노 · 코르닐리아노)",
+          "지리 좌표 · 당시/현대 지명": "Ferrara(에밀리아)·Terni(움브리아) SAIGS / Pomigliano d'Arco(나폴리) / Genova Cornigliano",
+          "핵심 기능 및 대표 기업·공창": "합성고무(SAIGS Buna)·대형 항공엔진(Alfa Romeo Pomigliano)·신규 일관제철(Ilva Cornigliano '시니갈리아')",
+          "1940-06 규모 · 생산 능력 요약": "1940년 6월 개전 시점 모두 건설·설비 반입 단계로 완제품 실질 양산 0 (포밀리아노 1940 말~41 가동, SAIGS 페라라 1942 봄 가동, 코르닐리아노 1943 미완 반출) (출처: S2, S4, S7)",
+          "운영 시기": "1938~1940 착공 (1940-06 미가동)",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "RUBRIC 1.2절 null 원칙 엄격 적용 — 1940-06 시점 실질 산출 0이므로 후기 성과를 소급 배정하지 않고 IT_17과 분리 (출처: S2, S7)"
+        }
+      },
+      {
+        "entity_id": "ent-it-16-017-해외-식민지-알바니아-1차-자원-경정비-거점군",
+        "entity_type": "facility",
+        "doc_id": "IT_16-industrial-centers-start",
+        "country_slug": "italy",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1940-06) 이탈리아 주요 공업단지 규모(1~10 / null) 총괄표 (총 17개 항목)",
+        "anchor_id": "tb-it-16-2-개전-시점-1940-06-이탈리아-주요-공업단지-규모-1-10-null-013337",
+        "name": "해외 식민지 · 알바니아 1차 자원·경정비 거점군 (본토 외 분리)",
+        "display_name": "해외 식민지 · 알바니아 1차 자원·경정비 거점군",
+        "native_name": "본토 외 분리",
+        "location": "Libia(Tripoli)·AOI(Addis Abeba/Asmara/Massaua)·Dodecaneso(Rodi/Lero)·Albania(Devoli/Bulqizë)",
+        "function": "원유/크롬 1차 채굴(알바니아), 현지 차량·함정 경수리 및 도로/건설 (AIPA, AMMI, 마사와/레로스 해군공창)",
+        "capacity": "알바니아 데볼리 원유(연 12만~16만 MT)·불키저 크롬(연 2만~4만 MT) 외 현대 군수 제조 능력 사실상 0; 1941~43 전량 상실 (출처: S3, S6, S7)",
+        "operating_period": "1936 ~ 1941/1943",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "본토 공업단지 기준선 외부의 1차 채굴·경정비 거점으로, 일관된 제조업 고용·생산량 통계 부재에 따라 null 분리 통제 (출처: S3, S7)",
+        "raw_columns": {
+          "순번": "17",
+          "공업단지명 (권역 구분)": "해외 식민지 · 알바니아 1차 자원·경정비 거점군 (본토 외 분리)",
+          "지리 좌표 · 당시/현대 지명": "Libia(Tripoli)·AOI(Addis Abeba/Asmara/Massaua)·Dodecaneso(Rodi/Lero)·Albania(Devoli/Bulqizë)",
+          "핵심 기능 및 대표 기업·공창": "원유/크롬 1차 채굴(알바니아), 현지 차량·함정 경수리 및 도로/건설 (AIPA, AMMI, 마사와/레로스 해군공창)",
+          "1940-06 규모 · 생산 능력 요약": "알바니아 데볼리 원유(연 12만~16만 MT)·불키저 크롬(연 2만~4만 MT) 외 현대 군수 제조 능력 사실상 0; 1941~43 전량 상실 (출처: S3, S6, S7)",
+          "운영 시기": "1936 ~ 1941/1943",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "본토 공업단지 기준선 외부의 1차 채굴·경정비 거점으로, 일관된 제조업 고용·생산량 통계 부재에 따라 null 분리 통제 (출처: S3, S7)"
+        }
+      }
+    ],
+    "summary": {
+      "total_facilities": 17,
+      "scored_count": 15,
+      "null_score_count": 2,
+      "min_score": 3,
+      "max_score": 7,
+      "scale_score_errors": 0
+    },
+    "industrial_start_vs_end_comparison": {
+      "country_slug": "italy",
+      "cat16_count": 17,
+      "cat17_count": 17,
+      "matched_pairs_count": 16,
+      "facilities": [
+        {
+          "facility_name": "밀라노–세스토 산 조반니–바레세 롬바르디아 핵심 공업지대",
+          "start_entity_id": "ent-it-16-001-밀라노-세스토-산-조반니-바레세-롬바르-36139d",
+          "end_entity_id": "ent-it-17-001-밀라노-세스토-산-조반니-바레세-롬바르-36139d",
+          "start_score": 7,
+          "end_score": 4,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "토리노–피에몬테 차량·기갑·항공·베어링 공업지대",
+          "start_entity_id": "ent-it-16-002-토리노-피에몬테-차량-기갑-항공-베어링-공업지대",
+          "end_entity_id": "ent-it-17-002-토리노-피에몬테-차량-기갑-항공-베어링-공업지대",
+          "start_score": 6,
+          "end_score": 3,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "제노바–사보나–라스페치아 리구리아 조선·화포·제철 벨트",
+          "start_entity_id": "ent-it-16-003-제노바-사보나-라스페치아-리구리아-조선-cf469e",
+          "end_entity_id": "ent-it-17-003-제노바-사보나-라스페치아-리구리아-조선-cf469e",
+          "start_score": 6,
+          "end_score": 2,
+          "delta": -4,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "트리에스테–몬팔코네–피우메 북아드리아 조선·항공·어뢰 벨트",
+          "start_entity_id": "ent-it-16-004-트리에스테-몬팔코네-피우메-북아드리아-f65d3c",
+          "end_entity_id": "ent-it-17-004-트리에스테-몬팔코네-피우메-북아드리아-f65d3c",
+          "start_score": 5,
+          "end_score": 2,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "베네치아–포르토 마르게라 알루미늄·화학·조선 단지",
+          "start_entity_id": "ent-it-16-005-베네치아-포르토-마르게라-알루미늄-화학-조선-단지",
+          "end_entity_id": "ent-it-17-005-베네치아-포르토-마르게라-알루미늄-화학-조선-단지",
+          "start_score": 5,
+          "end_score": 2,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "나폴리–바뇰리–카스텔람마레 남부 최대 제철·조선·항공 벨트",
+          "start_entity_id": "ent-it-16-006-나폴리-바뇰리-카스텔람마레-남부-최대-2d1d48",
+          "end_entity_id": "ent-it-17-006-나폴리-바뇰리-카스텔람마레-남부-최대-2d1d48",
+          "start_score": 5,
+          "end_score": 1,
+          "delta": -4,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "테르니–움브리아 특수장갑강·화포·수력·화학 단지",
+          "start_entity_id": "ent-it-16-007-테르니-움브리아-특수장갑강-화포-수력-화학-단지",
+          "end_entity_id": "ent-it-17-007-테르니-움브리아-특수장갑강-화포-수력-화학-단지",
+          "start_score": 5,
+          "end_score": 2,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "브레시아–베르가모 소화기·트럭·강관 공업벨트",
+          "start_entity_id": "ent-it-16-008-브레시아-베르가모-소화기-트럭-강관-공업벨트",
+          "end_entity_id": "ent-it-17-008-브레시아-베르가모-소화기-트럭-강관-공업벨트",
+          "start_score": 5,
+          "end_score": 3,
+          "delta": -2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "피옴비노–엘바–리보르노–피사 토스카나 제철·조선·정유·항공 벨트",
+          "start_entity_id": "ent-it-16-009-피옴비노-엘바-리보르노-피사-토스카나-6d7199",
+          "end_entity_id": "ent-it-17-009-피옴비노-엘바-리보르노-피사-토스카나-6d7199",
+          "start_score": 4,
+          "end_score": 1,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "볼로냐–모데나–레조 에밀리아 항공·전자·기계 벨트",
+          "start_entity_id": "ent-it-16-010-볼로냐-모데나-레조-에밀리아-항공-전자-기계-벨트",
+          "end_entity_id": "ent-it-17-010-볼로냐-모데나-레조-에밀리아-항공-전자-기계-벨트",
+          "start_score": 4,
+          "end_score": 2,
+          "delta": -2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "타란토–바리–브린디시 풀리아 해군공창·정유·보크사이트 권역",
+          "start_entity_id": "ent-it-16-011-타란토-바리-브린디시-풀리아-해군공창-5e471a",
+          "end_entity_id": "ent-it-17-011-타란토-바리-브린디시-풀리아-해군공창-5e471a",
+          "start_score": 4,
+          "end_score": 2,
+          "delta": -2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "로마–구이도니아–콜레페로 화약·항공시험·전자 권역",
+          "start_entity_id": "ent-it-16-012-로마-구이도니아-콜레페로-화약-항공시험-전자-권역",
+          "end_entity_id": "ent-it-17-012-로마-구이도니아-콜레페로-화약-항공시험-전자-권역",
+          "start_score": 4,
+          "end_score": 1,
+          "delta": -3,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "볼차노–모리–아오스타/코녜 알프스 특수강·알루미늄·트럭 벨트",
+          "start_entity_id": "ent-it-16-013-볼차노-모리-아오스타-코녜-알프스-특수-4b3ff7",
+          "end_entity_id": "ent-it-17-013-볼차노-모리-아오스타-코녜-알프스-특수-4b3ff7",
+          "start_score": 4,
+          "end_score": 3,
+          "delta": -1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "사르데냐 남서부 술치스 탄전·아연·납 광업 단지",
+          "start_entity_id": "ent-it-16-014-사르데냐-남서부-술치스-탄전-아연-납-광업-단지",
+          "end_entity_id": "ent-it-17-014-사르데냐-남서부-술치스-탄전-아연-납-광업-단지",
+          "start_score": 3,
+          "end_score": 2,
+          "delta": -1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "시칠리아 팔레르모 조선·칼타니세타 유황 공업권",
+          "start_entity_id": "ent-it-16-015-시칠리아-팔레르모-조선-칼타니세타-유황-공업권",
+          "end_entity_id": "ent-it-17-015-시칠리아-팔레르모-조선-칼타니세타-유황-공업권",
+          "start_score": 3,
+          "end_score": 2,
+          "delta": -1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "전시 신설 거점군",
+          "start_entity_id": null,
+          "end_entity_id": "ent-it-17-016-전시-신설-거점군",
+          "start_score": null,
+          "end_score": 1,
+          "delta": null,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "해외 식민지 · 알바니아 1차 자원·경정비 거점군",
+          "start_entity_id": "ent-it-16-017-해외-식민지-알바니아-1차-자원-경정비-거점군",
+          "end_entity_id": "ent-it-17-017-해외-식민지-알바니아-1차-자원-경정비-거점군",
+          "start_score": null,
+          "end_score": null,
+          "delta": null,
+          "matched_in_cat16": true
+        }
+      ]
+    }
+  }
+}

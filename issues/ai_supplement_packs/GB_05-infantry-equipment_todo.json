@@ -1,0 +1,804 @@
+{
+  "doc_id": "GB_05-infantry-equipment",
+  "seq": 49,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "e7d318b8c36e2bb6"
+    },
+    {
+      "title": "GB_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "6a0b12e0ffb0cf2b"
+    },
+    {
+      "title": "GB_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "06ebf9076cf46a40"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-320",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "linked_sources": [
+        "P1-S8",
+        "P1-S2",
+        "P1-S4",
+        "P1-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-320] 영국 TNA Kew(SUPP 4 / WO 185, P1-S8)·Postan(P1-S2)·Skennerton(P1-S4)·Laidler(P1-S5) 원문 대조를 통한 Sten 정확 총생산(375 vs 450만 정), No. 4/No. 5 1945-08 이전 정확 완성량, 및 Welrod 전시 생산량(2,800 vs 14,000정) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-321",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-321] Part 1 수록 16개 개인 소화기·근접무기 기종군의 Imperial War Museums(IWM)·Royal Armouries(Leeds)·AWM(호주 Owen/Austen)·Canadian War Museum·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-322",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "linked_sources": [
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-322] 미국 랜드리스 보고서(1946, P1-S7) 및 SOE 보급 대장 원문 대조를 통한 영국 수령 S&W Victory(57만 정+)·M1917(70~80만 정+)·Thompson(50~65만 정+)·M1 Carbine(20만 정) 중 영국 정규군·홈가드·유럽 저항군 재공여(Re-transfer) 정확한 배분 내역 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-323",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "linked_sources": [
+        "P2-S8",
+        "P2-S2",
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-323] 영국 TNA Kew(SUPP 4 / WO 185 / WO 291, P2-S8)·Postan(P2-S2)·Hogg(P2-S6) 원문 대조를 통한 2·6·17파운더의 순수 견인 대전차포 대 전차 탑재 포신 정확 분리 수량, Vickers .303 전시 신조량(1차 대전 재고 구분), 및 Bren 캐나다 Inglis 중국용 7.92mm 분리 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-324",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-324] Part 2 수록 15개 지원화기·박격포·대전차화기 기종군의 Imperial War Museums(IWM)·Royal Armouries(Leeds)·Tank Museum(Besa)·LAC·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-325",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-325] 영국 육군 작전연구단(AORG, TNA Kew WO 291) 노르망디~독일 전선 대전차 교전 보고서 원문 대조를 통한 PIAT·6파운더(APDS)·17파운더(APDS)별 실제 독일 전차 격파 점유율 및 17파운더 APDS 초기 장거리 분산(Accuracy) 시험 기록 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-326",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "linked_sources": [
+        "P3-S8",
+        "P3-S2",
+        "P3-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-326] 영국 TNA Kew(SUPP 4 / WO 185 / HS 7, P3-S8)·Postan(P3-S2)·Meulstee(P3-S6) 원문 대조를 통한 No. 36M Mills·No. 74 Sticky(200 vs 250만 발)·No. 76 SIP(500 vs 600만 병)·Lifebuoy(7,000기+)·Polish Mine Detector(10만 기+) 및 보병 무전기(WS No. 38/18/22/48/68) 최종 생산 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-327",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-327] Part 3 수록 수류탄·지뢰·화염방사기·장구류/무전기·홈가드 비상화기/시제품 22개 항목의 Imperial War Museums(IWM)·Royal Armouries(Leeds)·Royal Engineers Museum·Royal Signals Museum 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-328",
+      "doc_id": "GB_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "linked_sources": [
+        "P3-S6",
+        "P3-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-328] 1944-09 아른험 마켓가든 공수전 보병 무전기(WS No. 22/68) 통신 마비 사후조사 보고서(P3-S6·TNA Kew WO 171), 버니(Burney) 무반동포 및 HESH 탄두 초기 개발 파일(P3-S7), 그리고 SOE Station IX(HS 7) 특수 폭파물(Limpet·Clam·Time Pencil) 보급 대장 원문 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "British and Commonwealth Military Firearms / Small Arms of the World / The British Soldier's Firearm",
+      "author": "Ian V. Hogg & John Weeks / Edward Ezell / C. H. Roads",
+      "date": "1973 ~ 2000",
+      "url_or_id": "Arms and Armour Press / Stackpole Books",
+      "locator": "원문 영국·영연방 권총·소총·기관단총 제원·생산량 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "British and Commonwealth Military Firearms / Small Arms of the World / The British Soldier's Firearm",
+        "작성 주체": "Ian V. Hogg & John Weeks / Edward Ezell / C. H. Roads",
+        "작성일": "1973 ~ 2000",
+        "URL 또는 식별자": "Arms and Armour Press / Stackpole Books",
+        "페이지·표·문서번호": "원문 영국·영연방 권총·소총·기관단총 제원·생산량 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "British War Production (UK Civil Series) & The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+      "author": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (영국 공식 전시경제·병기개발 정사)",
+      "locator": "원문 ROF·민간공장 소화기 연도별 생산·덩케르크 손실 보충표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+        "작성 주체": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·병기개발 정사)",
+        "페이지·표·문서번호": "원문 ROF·민간공장 소화기 연도별 생산·덩케르크 손실 보충표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "British Military Pistols and Revolvers / The Browning High Power Automatic Pistol (Enfield No. 2 · Webley · Inglis Hi-Power · Welrod)",
+      "author": "Ian Skennerton / R. Blake Stevens",
+      "date": "1984 ~ 1996",
+      "url_or_id": "Collector Grade Publications / Arms & Militaria Press",
+      "locator": "원문 Enfield No. 2·Webley Mk IV·Inglis 151,816정·Welrod 생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "British Military Pistols and Revolvers / The Browning High Power Automatic Pistol (Enfield No. 2 · Webley · Inglis Hi-Power · Welrod)",
+        "작성 주체": "Ian Skennerton / R. Blake Stevens",
+        "작성일": "1984 ~ 1996",
+        "URL 또는 식별자": "Collector Grade Publications / Arms & Militaria Press",
+        "페이지·표·문서번호": "원문 Enfield No. 2·Webley Mk IV·Inglis 151,816정·Welrod 생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Lee-Enfield: A Century of Lee-Metford & Lee-Enfield Rifles & Carbines (SMLE · No. 4 · No. 4(T) · No. 5 · P14 · De Lisle)",
+      "author": "Ian Skennerton",
+      "date": "2007 (개정)",
+      "url_or_id": "Arms & Militaria Press, ISBN 978-0-949749-82-6",
+      "locator": "원문 공장별(Enfield·BSA·Maltby·Fazakerley·Long Branch·Savage·Lithgow·Ishapore) 생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Lee-Enfield: A Century of Lee-Metford & Lee-Enfield Rifles & Carbines (SMLE · No. 4 · No. 4(T) · No. 5 · P14 · De Lisle)",
+        "작성 주체": "Ian Skennerton",
+        "작성일": "2007 (개정)",
+        "URL 또는 식별자": "Arms & Militaria Press, ISBN 978-0-949749-82-6",
+        "페이지·표·문서번호": "원문 공장별(Enfield·BSA·Maltby·Fazakerley·Long Branch·Savage·Lithgow·Ishapore) 생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Sten Machine Carbine / The Submachine Gun / The Owen Gun & Austen",
+      "author": "Peter Laidler / Ian V. Hogg / Wayne Wardman",
+      "date": "1991 ~ 2000",
+      "url_or_id": "Collector Grade Publications (ISBN 0-88935-259-3) / Osprey",
+      "locator": "원문 Sten Mk I~V(375~450만 정)·Lanchester·Owen 45,477정·Austen 19,914정 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Sten Machine Carbine / The Submachine Gun / The Owen Gun & Austen",
+        "작성 주체": "Peter Laidler / Ian V. Hogg / Wayne Wardman",
+        "작성일": "1991 ~ 2000",
+        "URL 또는 식별자": "Collector Grade Publications (ISBN 0-88935-259-3) / Osprey",
+        "페이지·표·문서번호": "원문 Sten Mk I~V(375~450만 정)·Lanchester·Owen 45,477정·Austen 19,914정 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "War Industry of Canada (Long Branch · Inglis) & Australian Munitions 1939–1945 (Lithgow · Lysaght Owen · Austen)",
+      "author": "J. de N. Kennedy / D. P. Mellor",
+      "date": "1950 / 1958",
+      "url_or_id": "Canadian Dept. of Munitions / Australian War Memorial Official History",
+      "locator": "원문 캐나다·호주 자치령 소화기 전시 생산 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "War Industry of Canada (Long Branch · Inglis) & Australian Munitions 1939–1945 (Lithgow · Lysaght Owen · Austen)",
+        "작성 주체": "J. de N. Kennedy / D. P. Mellor",
+        "작성일": "1950 / 1958",
+        "URL 또는 식별자": "Canadian Dept. of Munitions / Australian War Memorial Official History",
+        "페이지·표·문서번호": "원문 캐나다·호주 자치령 소화기 전시 생산 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "U.S. Lend-Lease Small Arms Deliveries to the British Empire (S&W Victory 57만+ · M1917 70만+ · Thompson 50만+ · M1 Carbine · M1911A1)",
+      "author": "U.S. War Department / Bruce N. Canfield / Leroy Thompson",
+      "date": "1946 ~ 2012",
+      "url_or_id": "U.S. War Dept / Mowbray Publishing / Osprey",
+      "locator": "원문 미국 현금구매 대 랜드리스 영국 인도 소화기 수량표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "U.S. Lend-Lease Small Arms Deliveries to the British Empire (S&W Victory 57만+ · M1917 70만+ · Thompson 50만+ · M1 Carbine · M1911A1)",
+        "작성 주체": "U.S. War Department / Bruce N. Canfield / Leroy Thompson",
+        "작성일": "1946 ~ 2012",
+        "URL 또는 식별자": "U.S. War Dept / Mowbray Publishing / Osprey",
+        "페이지·표·문서번호": "원문 미국 현금구매 대 랜드리스 영국 인도 소화기 수량표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Ministry of Supply Small Arms Production Returns (TNA Kew SUPP 4 / WO 185) & IWM / Royal Armouries / AWM Photographic Archives",
+      "author": "Ministry of Supply / IWM / Royal Armouries",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew SUPP 4·WO 185 · IWM Collections · Royal Armouries (Leeds)",
+      "locator": "아카이브 원문 대장 및 개별 화기 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Ministry of Supply Small Arms Production Returns (TNA Kew SUPP 4 / WO 185) & IWM / Royal Armouries / AWM Photographic Archives",
+        "작성 주체": "Ministry of Supply / IWM / Royal Armouries",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew SUPP 4·WO 185 · IWM Collections · Royal Armouries (Leeds)",
+        "페이지·표·문서번호": "아카이브 원문 대장 및 개별 화기 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "British and Commonwealth Military Firearms / The Encyclopedia of Infantry Weapons of World War II",
+      "author": "Ian V. Hogg & John Weeks",
+      "date": "1973 ~ 1987",
+      "url_or_id": "Arms and Armour Press / Bison Books",
+      "locator": "원문 Bren·Vickers·Lewis·2/3/4.2인치 박격포·Boys·PIAT 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "British and Commonwealth Military Firearms / The Encyclopedia of Infantry Weapons of World War II",
+        "작성 주체": "Ian V. Hogg & John Weeks",
+        "작성일": "1973 ~ 1987",
+        "URL 또는 식별자": "Arms and Armour Press / Bison Books",
+        "페이지·표·문서번호": "원문 Bren·Vickers·Lewis·2/3/4.2인치 박격포·Boys·PIAT 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "British War Production (UK Civil Series) & The Design and Development of Weapons",
+      "author": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (영국 공식 전시경제·병기개발 정사)",
+      "locator": "원문 기관총·박격포·2/6/17파운더 연도별 생산 및 보급표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & The Design and Development of Weapons",
+        "작성 주체": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·병기개발 정사)",
+        "페이지·표·문서번호": "원문 기관총·박격포·2/6/17파운더 연도별 생산 및 보급표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Bren Gun Saga / The Vickers Machine Gun / The Lewis Gun / Besa Machine Gun",
+      "author": "Thomas B. Dugelby / Dolf L. Goldsmith / J. David Truby",
+      "date": "1986 ~ 2002",
+      "url_or_id": "Collector Grade Publications / Osprey",
+      "locator": "원문 Enfield·Inglis·Lithgow Bren 생산량, Vickers·Besa·Vickers K 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Bren Gun Saga / The Vickers Machine Gun / The Lewis Gun / Besa Machine Gun",
+        "작성 주체": "Thomas B. Dugelby / Dolf L. Goldsmith / J. David Truby",
+        "작성일": "1986 ~ 2002",
+        "URL 또는 식별자": "Collector Grade Publications / Osprey",
+        "페이지·표·문서번호": "원문 Enfield·Inglis·Lithgow Bren 생산량, Vickers·Besa·Vickers K 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "British Infantry Weapons of World War II / British Mortars 1914–1945 (2-inch · 3-inch · 4.2-inch ML)",
+      "author": "Peter Chamberlain & Terry Gander / Ian V. Hogg",
+      "date": "1974 ~ 2001",
+      "url_or_id": "Macdonald & Jane's / Crowood / Osprey",
+      "locator": "원문 3인치 사거리 개량(1,600 → 2,800yd)·4.2인치 활강 구조·생산량 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "British Infantry Weapons of World War II / British Mortars 1914–1945 (2-inch · 3-inch · 4.2-inch ML)",
+        "작성 주체": "Peter Chamberlain & Terry Gander / Ian V. Hogg",
+        "작성일": "1974 ~ 2001",
+        "URL 또는 식별자": "Macdonald & Jane's / Crowood / Osprey",
+        "페이지·표·문서번호": "원문 3인치 사거리 개량(1,600 → 2,800yd)·4.2인치 활강 구조·생산량 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Anti-Tank Weapons / The PIAT / Boys Anti-Tank Rifle / British Anti-Tank Artillery 1939–45",
+      "author": "Peter Chamberlain & Terry Gander / Matthew Moss / Chris Henry",
+      "date": "1974 ~ 2018",
+      "url_or_id": "Osprey Publishing (New Vanguard / Weapon 시리즈)",
+      "locator": "원문 Boys 62~69,000정·PIAT 115,000정·2/6/17파운더 관통표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Anti-Tank Weapons / The PIAT / Boys Anti-Tank Rifle / British Anti-Tank Artillery 1939–45",
+        "작성 주체": "Peter Chamberlain & Terry Gander / Matthew Moss / Chris Henry",
+        "작성일": "1974 ~ 2018",
+        "URL 또는 식별자": "Osprey Publishing (New Vanguard / Weapon 시리즈)",
+        "페이지·표·문서번호": "원문 Boys 62~69,000정·PIAT 115,000정·2/6/17파운더 관통표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "British and American Artillery of World War Two (QF 2-pdr · 6-pdr · 17-pdr · 25-pdr · 75mm M1A1)",
+      "author": "Ian V. Hogg",
+      "date": "1978 (개정 2002)",
+      "url_or_id": "Greenhill Books, ISBN 1-85367-478-8",
+      "locator": "원문 6파운더/17파운더 APDS 탄도·관통력 및 견인 대전차포 생산 비율 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "British and American Artillery of World War Two (QF 2-pdr · 6-pdr · 17-pdr · 25-pdr · 75mm M1A1)",
+        "작성 주체": "Ian V. Hogg",
+        "작성일": "1978 (개정 2002)",
+        "URL 또는 식별자": "Greenhill Books, ISBN 1-85367-478-8",
+        "페이지·표·문서번호": "원문 6파운더/17파운더 APDS 탄도·관통력 및 견인 대전차포 생산 비율 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "U.S. Lend-Lease Ordnance Deliveries to the British Empire & War Industry of Canada (Browning M1919/M2 · BAR · Bazooka · 75mm M1A1 · Inglis)",
+      "author": "U.S. War Department / J. de N. Kennedy",
+      "date": "1946 / 1950",
+      "url_or_id": "U.S. War Dept / Canadian Dept. of Munitions",
+      "locator": "원문 미국 공여 기관총·공수곡사포·바주카 및 캐나다 Inglis 생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "U.S. Lend-Lease Ordnance Deliveries to the British Empire & War Industry of Canada (Browning M1919/M2 · BAR · Bazooka · 75mm M1A1 · Inglis)",
+        "작성 주체": "U.S. War Department / J. de N. Kennedy",
+        "작성일": "1946 / 1950",
+        "URL 또는 식별자": "U.S. War Dept / Canadian Dept. of Munitions",
+        "페이지·표·문서번호": "원문 미국 공여 기관총·공수곡사포·바주카 및 캐나다 Inglis 생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Ministry of Supply Production Returns (TNA Kew SUPP 4 / WO 185 / WO 291 AORG 대전차 교전보고서) & IWM / Royal Armouries Archives",
+      "author": "Ministry of Supply / AORG / IWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew SUPP 4·WO 291 · IWM Collections · Royal Armouries (Leeds)",
+      "locator": "아카이브 원문 통계 및 개별 화기 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Ministry of Supply Production Returns (TNA Kew SUPP 4 / WO 185 / WO 291 AORG 대전차 교전보고서) & IWM / Royal Armouries Archives",
+        "작성 주체": "Ministry of Supply / AORG / IWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew SUPP 4·WO 291 · IWM Collections · Royal Armouries (Leeds)",
+        "페이지·표·문서번호": "아카이브 원문 통계 및 개별 화기 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "British and Commonwealth Military Firearms / The Encyclopedia of Infantry Weapons of World War II / British Infantry Weapons of World War II",
+      "author": "Ian V. Hogg & John Weeks / Peter Chamberlain & Terry Gander",
+      "date": "1973 ~ 2000",
+      "url_or_id": "Arms and Armour Press / Macdonald & Jane's",
+      "locator": "원문 수류탄·지뢰·화염방사기·홈가드 비상화기·시제품 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "British and Commonwealth Military Firearms / The Encyclopedia of Infantry Weapons of World War II / British Infantry Weapons of World War II",
+        "작성 주체": "Ian V. Hogg & John Weeks / Peter Chamberlain & Terry Gander",
+        "작성일": "1973 ~ 2000",
+        "URL 또는 식별자": "Arms and Armour Press / Macdonald & Jane's",
+        "페이지·표·문서번호": "원문 수류탄·지뢰·화염방사기·홈가드 비상화기·시제품 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "British War Production (UK Civil Series) & The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+      "author": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+      "date": "1952 / 1964",
+      "url_or_id": "HMSO (영국 공식 전시경제·병기개발 정사)",
+      "locator": "원문 수류탄·지뢰·무전기·보병장비 전시 총생산 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & The Design and Development of Weapons: Studies in Government and Industrial Organisation",
+        "작성 주체": "M. M. Postan / M. M. Postan, D. Hay & J. D. Scott",
+        "작성일": "1952 / 1964",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·병기개발 정사)",
+        "페이지·표·문서번호": "원문 수류탄·지뢰·무전기·보병장비 전시 총생산 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Grenades and Mortars / British Hand Grenades 1914–1945 / Churchill's Toyshop (MD1 — No. 68 · 69 · 73 · 74 Sticky · 75 Hawkins · 82 Gammon · SOE Time Pencil)",
+      "author": "Ian V. Hogg / Gordon L. Rottman / Stuart Macrae",
+      "date": "1971 ~ 2015",
+      "url_or_id": "Ballantine / Osprey / Roundwood Press",
+      "locator": "원문 No. 74 Sticky(250만 발)·No. 68 관통력·Time Pencil(1,200만 개) 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Grenades and Mortars / British Hand Grenades 1914–1945 / Churchill's Toyshop (MD1 — No. 68 · 69 · 73 · 74 Sticky · 75 Hawkins · 82 Gammon · SOE Time Pencil)",
+        "작성 주체": "Ian V. Hogg / Gordon L. Rottman / Stuart Macrae",
+        "작성일": "1971 ~ 2015",
+        "URL 또는 식별자": "Ballantine / Osprey / Roundwood Press",
+        "페이지·표·문서번호": "원문 No. 74 Sticky(250만 발)·No. 68 관통력·Time Pencil(1,200만 개) 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "British Flamethrowers of World War II ('Lifebuoy' No. 2) / Land Mines & Polish Mine Detector / Military Engineering (Royal Engineers Official History)",
+      "author": "Gordon L. Rottman / Chris McNab / R. P. Pakenham-Walsh",
+      "date": "1958 ~ 2015",
+      "url_or_id": "Osprey / Institution of Royal Engineers",
+      "locator": "원문 Lifebuoy 7,000기+·Mk V 지뢰·Polish Mine Detector 10만 기+ 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "British Flamethrowers of World War II ('Lifebuoy' No. 2) / Land Mines & Polish Mine Detector / Military Engineering (Royal Engineers Official History)",
+        "작성 주체": "Gordon L. Rottman / Chris McNab / R. P. Pakenham-Walsh",
+        "작성일": "1958 ~ 2015",
+        "URL 또는 식별자": "Osprey / Institution of Royal Engineers",
+        "페이지·표·문서번호": "원문 Lifebuoy 7,000기+·Mk V 지뢰·Polish Mine Detector 10만 기+ 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "The British Army 1939–45 (Vols. 1–3) / British Combat Uniforms & Equipment (Brodie Mk II/III · Battledress · P37 Webbing · Denison · Compo Ration)",
+      "author": "Martin Brayley & Mike Chappell / Mike Chappell",
+      "date": "1995 ~ 2002",
+      "url_or_id": "Osprey Publishing (Men-at-Arms 시리즈)",
+      "locator": "원문 Mk III Turtle 철모(100만 개+)·P37·P44·Compo 전투식량 규격 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "The British Army 1939–45 (Vols. 1–3) / British Combat Uniforms & Equipment (Brodie Mk II/III · Battledress · P37 Webbing · Denison · Compo Ration)",
+        "작성 주체": "Martin Brayley & Mike Chappell / Mike Chappell",
+        "작성일": "1995 ~ 2002",
+        "URL 또는 식별자": "Osprey Publishing (Men-at-Arms 시리즈)",
+        "페이지·표·문서번호": "원문 Mk III Turtle 철모(100만 개+)·P37·P44·Compo 전투식량 규격 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Wireless for the Warrior (Vols. 1–4 — Wireless Set No. 18 · 19 · 22 · 38 · 48 · 68 & SOE B2/Paraset 기술·생산 대장)",
+      "author": "Louis Meulstee",
+      "date": "1995 ~ 2004",
+      "url_or_id": "Wimborne Publishing, ISBN 0-9520633-2-8",
+      "locator": "원문 보병 무전기 생산량(No. 38 ~19.2만·No. 18 ~8.5만)·주파수·통화거리 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Wireless for the Warrior (Vols. 1–4 — Wireless Set No. 18 · 19 · 22 · 38 · 48 · 68 & SOE B2/Paraset 기술·생산 대장)",
+        "작성 주체": "Louis Meulstee",
+        "작성일": "1995 ~ 2004",
+        "URL 또는 식별자": "Wimborne Publishing, ISBN 0-9520633-2-8",
+        "페이지·표·문서번호": "원문 보병 무전기 생산량(No. 38 ~19.2만·No. 18 ~8.5만)·주파수·통화거리 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Home Guard 1940–44 (Blacker Bombard · Northover · Smith Gun · Pike) & The Guns of Dagenham / Secret Weapons (Patchett · Burney · SLEM-1 · Charlton)",
+      "author": "D. M. Clarke / Peter Laidler & James Edmiston / Ian V. Hogg",
+      "date": "1995 ~ 2010",
+      "url_or_id": "Collector Grade Publications / Osprey / Pen & Sword",
+      "locator": "원문 Blacker Bombard 22,000문·Northover 18,900문·Patchett·Burney·Charlton 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Home Guard 1940–44 (Blacker Bombard · Northover · Smith Gun · Pike) & The Guns of Dagenham / Secret Weapons (Patchett · Burney · SLEM-1 · Charlton)",
+        "작성 주체": "D. M. Clarke / Peter Laidler & James Edmiston / Ian V. Hogg",
+        "작성일": "1995 ~ 2010",
+        "URL 또는 식별자": "Collector Grade Publications / Osprey / Pen & Sword",
+        "페이지·표·문서번호": "원문 Blacker Bombard 22,000문·Northover 18,900문·Patchett·Burney·Charlton 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Ministry of Supply Production Digests (TNA Kew SUPP 4 / WO 185 / HS 7 SOE 기술파일) & IWM / Royal Armouries / Royal Signals Museum Archives",
+      "author": "Ministry of Supply / SOE / IWM / Royal Signals Museum",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew SUPP 4·WO 185·HS 7 · IWM Collections",
+      "locator": "아카이브 원문 대장 및 개별 장비·무전기 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1hIzMG4mlRh0b862VdkXOfiA29r47wOQ45npY3lcVCK4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Ministry of Supply Production Digests (TNA Kew SUPP 4 / WO 185 / HS 7 SOE 기술파일) & IWM / Royal Armouries / Royal Signals Museum Archives",
+        "작성 주체": "Ministry of Supply / SOE / IWM / Royal Signals Museum",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew SUPP 4·WO 185·HS 7 · IWM Collections",
+        "페이지·표·문서번호": "아카이브 원문 대장 및 개별 장비·무전기 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-319",
+      "doc_id": "GB_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1Jj0VJ7hXhr7Cd8IupDht4W3UFANoRcgqqhWT-zPrk-g/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-319",
+      "doc_id": "GB_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/11v8t_EwnHXQTEYKduTH8tJICy3cwVdTVs3SgF7LHzSc/edit"
+      }
+    }
+  ]
+}

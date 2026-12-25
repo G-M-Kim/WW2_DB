@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-675",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_13-historical-place-names",
+  "topic": "1941~1943년 일본 점령지 강제 개명(쇼난토·오미야지마·오토리시마·아쓰타·나루카미지마) 공식 고시 일자 원문 확인",
+  "detail": "싱가포르 '쇼난토'(1942-02-17), 괌 '오미야지마', 웨이크 '오토리시마', 애투·키스카 '아쓰타·나루카미지마' 대본영·관보 원문 직접 미열람",
+  "method": "JACAR 아시아역사자료센터 관보·대본영 발표 원문 직접 조회·일자 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/japan/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-675_verified.md"
+}

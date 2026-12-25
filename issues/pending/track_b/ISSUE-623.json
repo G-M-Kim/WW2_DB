@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-623",
+  "registered_date": "2026-12-21",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part3",
+  "topic": "수류탄·지뢰·화염방사기·도검·피복/장구류·노획화기 17개 항목군 아카이브 사진 식별자 미확인",
+  "detail": "Part 3 수록 수류탄·지뢰·화염방사기·방독면 7, 도검·철모·피복·장구류·식량·통신 7, 노획화기 3개 군(총 17개 항목)의 NARA(RG 111/127)·IWM·JACAR 공식 사진 카탈로그 ID 미기재",
+  "method": "열람 상태 날조 금지 원칙 준수로 임의 기재 배제; NARA·IWM·JACAR 디지털 아카이브 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-623_verified.md"
+}

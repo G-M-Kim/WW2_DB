@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-354",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_08-political-personnel_part2",
+  "topic": "Part 2 수록 16인(경제·복지·식량·정보·식민지·극우·영연방 총리·인도 지도자) 공식 초상화 아카이브 식별자 미확인",
+  "detail": "케인스·베버리지·돌턴·브래큰·울턴·아메리·싱클레어·모즐리·매켄지 킹·커틴·멘지스·스뮈츠·프레이저·간디·네루·진나 16인의 IWM·NPG·LAC·AWM·Archives NZ·National Archives of India 공식 초상화 사진 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. 각 기관 디지털 카탈로그 직접 조회 후 초상화 아카이브 식별자 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-354_verified.md"
+}

@@ -1,0 +1,1030 @@
+{
+  "doc_id": "SU_05-infantry-equipment",
+  "seq": 137,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "15403eb4c1e53494"
+    },
+    {
+      "title": "SU_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "28be6d3df80cc590"
+    },
+    {
+      "title": "SU_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "9790cf4184a52614"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-900",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-900 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO)·병기인민위원회(NKV) 조병창 출고 원장(Bolotin P1-S1 · Monetchikov P1-S2 · Krivosheev P1-S3) 원문 대조 및 참고 문헌 P1-S1~P1-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-901",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-901 (수치불일치):** 모신나강 전시(1,080~1,180만) vs 누적(1,740만+), AVS-36(34,000 vs 65,800정), SVT-38/40(160만 vs 175만 정), PPSh-41(전시 500~540만 vs 총 600만 정), PPS-42/43(전시 ~100만 vs 총 ~200만 정), 저격소총(33만 vs 42.8만 정) 조병창별 연도 출고 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-902",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-902 (아카이브검증필요):** 본 Part 1 수록 개인소화기 11개 기종군(Nagant M1895 및 브라미트 소음형, TT-30/33, Korovin TK/SPSh-44, Mosin-Nagant M1891/30, M1938/M1944 카빈, 저격형 PE/PEM/PU, AVS-36, SVT-38/40/AVT-40, PPD-34/38/40, PPSh-41, PPS-42/43)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·툴라 무기박물관·이젭스크 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-903",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-903 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO)·NKV/NKMV 지원화기 출고 원장(Bolotin P2-S1 · Shirokorad P2-S2 · Krivosheev P2-S3) 원문 대조 및 참고 문헌 P2-S1~P2-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-904",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-904 (수치불일치):** PTRD-41(28.1만 vs 37.7만)·PTRS-41(6.3만 vs 19만) 개별 출고 대 NKV 총계(471,500정) 정합, DP/DPM 보병형 단독 생산량(52만 vs 60만), 맥심 M1910 전시 생산량(18만 vs 25만), 박격포 구경별(50·82·120mm) 정확 전시 출고 대 NKMV 총계(351,800문) 및 ZiS-3 견인형(48,016문) 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-905",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-905 (아카이브검증필요):** 본 Part 2 수록 보병 지원화기 14개 기종군(DP-27/DPM, PM M1910/30 맥심, DS-39, SG-43 고류노프, DShK 1938, 50mm RM-38/40/41, 82mm BM-37/41/43, 120mm PM-38/43, 160mm MT-13, PTRD-41, PTRS-41, 45mm 53-K/M-42, 76mm M1927/OB-25, 57mm ZiS-2/76mm ZiS-3)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·상트페테르부르크 포병박물관·툴라/코브로프 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회 필요."
+    },
+    {
+      "issue_id": "ISSUE-906",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S2",
+        "P3-S3",
+        "P3-S4",
+        "P3-S5",
+        "P3-S6",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9",
+        "P3-S10",
+        "P3-S11",
+        "P3-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "• **ISSUE-906 (원문검증필요):** 러시아 중앙국방문서보관소(TsAMO)·탄약인민위원회(NKBP)·미국 전쟁부 랜드리스 보병 보급 원장(Bolotin P3-S1 · Krivosheev P3-S3 · Weeks P3-S10 · Monetchikov P3-S11) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-907",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "• **ISSUE-907 (수치불일치):** 전시 수류탄(2억 vs 2.3억 발)·지뢰(6,700만 vs 7,000만+ 발)·화염방사기(ROKS 3만~4.5만 / FOG 15만 기+) 중앙 공창 출고 대 현지 제작분 분리, 랜드리스 바주카(3,000문)·톰슨(137,729정) 소련 최종 인수량 및 AS-44·SKS-45 전선시험 정확 제작 수량 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-908",
+      "doc_id": "SU_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "• **ISSUE-908 (아카이브검증필요):** 본 Part 3 수록 폭발물·화염병기(F-1, RGD-33, RG-42, RPG-40/43/6, KS 화염병/암풀로메트, TM-41/TMD-B/PMD-6/POMZ-2, ROKS-2/3, FOG-1/2), 피복·장구·통신(SSh-40, SN-42 흉갑, 김나스툐르카/텔로그레이카/발렌키, RBM/A-7), 노획 판처파우스트 운용 및 7.62×39mm 시제품(AS-44, SKS-45, RPD-44, 보예보딘, LAD, RPG-1)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·상트페테르부르크 포병·공병박물관·중앙군사박물관·NARA·IWM) 원문 카탈로그 조회 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+      "author": "D. N. Bolotin (드미트리 볼로틴)",
+      "date": "1995",
+      "url_or_id": "Poligon (Sankt-Peterburg)",
+      "locator": "NKV 1차 출고 원장 기반 Nagant·TT-33·모신나강·AVS-36·SVT-40·PPD·PPSh-41(공수 7.3h)·PPS-43(공수 2.7h) 개발·생산 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+        "작성 주체": "D. N. Bolotin (드미트리 볼로틴)",
+        "작성일": "1995",
+        "URL 또는 식별자": "Poligon (Sankt-Peterburg)",
+        "페이지·표·문서번호": "NKV 1차 출고 원장 기반 Nagant·TT-33·모신나강·AVS-36·SVT-40·PPD·PPSh-41(공수 7.3h)·PPS-43(공수 2.7h) 개발·생산 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Istoriya Russkogo Avtomata & Pekhotnoye Oruzhiye Tretyego Reykha / RKKA (소련 자동화기·보병화기 정본)",
+      "author": "Sergey Monetchikov (세르게이 모네치코프)",
+      "date": "2005 / 2007",
+      "url_or_id": "Atlant / Eksmo",
+      "locator": "7.62×54mmR/7.62×25mm 탄약 통일, SVT-40 1941~42 축소 경위, PPSh-41/PPS-43 생산량 및 AS-44·SKS-45·RPD-44 7.62×39mm 시제 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Istoriya Russkogo Avtomata & Pekhotnoye Oruzhiye Tretyego Reykha / RKKA (소련 자동화기·보병화기 정본)",
+        "작성 주체": "Sergey Monetchikov (세르게이 모네치코프)",
+        "작성일": "2005 / 2007",
+        "URL 또는 식별자": "Atlant / Eksmo",
+        "페이지·표·문서번호": "7.62×54mmR/7.62×25mm 탄약 통일, SVT-40 1941~42 축소 경위, PPSh-41/PPS-43 생산량 및 AS-44·SKS-45·RPD-44 7.62×39mm 시제 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Soviet Casualties and Combat Losses & Red Army Handbook 1939–1945 (NKV 전시 병기 생산 원표)",
+      "author": "G. F. Krivosheev (편집) / Steven J. Zaloga & Leland S. Ness",
+      "date": "1997 / 1998",
+      "url_or_id": "Greenhill / Sutton Publishing",
+      "locator": "1941-06~1945-05 전시 NKV 공식 출고량(소총/카빈 1,213.9만·기관단총 617.4만·기관총 151.6만·박격포 35.18만·대전차소총 47.15만) 및 사단 편제 변천 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses & Red Army Handbook 1939–1945 (NKV 전시 병기 생산 원표)",
+        "작성 주체": "G. F. Krivosheev (편집) / Steven J. Zaloga & Leland S. Ness",
+        "작성일": "1997 / 1998",
+        "URL 또는 식별자": "Greenhill / Sutton Publishing",
+        "페이지·표·문서번호": "1941-06~1945-05 전시 NKV 공식 출고량(소총/카빈 1,213.9만·기관단총 617.4만·기관총 151.6만·박격포 35.18만·대전차소총 47.15만) 및 사단 편제 변천 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Mosin-Nagant Rifle (Osprey Weapon 45) & Soviet Rifles 1891–1945",
+      "author": "Bill Harriman / Terence W. Lapin",
+      "date": "2016 / 2003",
+      "url_or_id": "Osprey / North Cape",
+      "locator": "M1891/30·M1938·M1944(접이식 총검)·PE/PEM/PU 저격형(33만~42.8만 정) 제원 및 이젭스크·툴라 공장 출고 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Mosin-Nagant Rifle (Osprey Weapon 45) & Soviet Rifles 1891–1945",
+        "작성 주체": "Bill Harriman / Terence W. Lapin",
+        "작성일": "2016 / 2003",
+        "URL 또는 식별자": "Osprey / North Cape",
+        "페이지·표·문서번호": "M1891/30·M1938·M1944(접이식 총검)·PE/PEM/PU 저격형(33만~42.8만 정) 제원 및 이젭스크·툴라 공장 출고 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Soviet Semi-Automatic Rifles: AVS-36, SVT-38, SVT-40 and AVT-40",
+      "author": "Steve Kehaya & Joe Poyer / Vic Thomas",
+      "date": "2000~2014",
+      "url_or_id": "North Cape / Collector Grade",
+      "locator": "AVS-36(34,000~65,800정)·SVT-38(15만)·SVT-40/AVT-40(145~160만; 1941년 103만 정 집중 출고) 제원 및 독일 노획 G43 영향 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Soviet Semi-Automatic Rifles: AVS-36, SVT-38, SVT-40 and AVT-40",
+        "작성 주체": "Steve Kehaya & Joe Poyer / Vic Thomas",
+        "작성일": "2000~2014",
+        "URL 또는 식별자": "North Cape / Collector Grade",
+        "페이지·표·문서번호": "AVS-36(34,000~65,800정)·SVT-38(15만)·SVT-40/AVT-40(145~160만; 1941년 103만 정 집중 출고) 제원 및 독일 노획 G43 영향 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The PPSh-41 Submachine Gun (Osprey Weapon 36) & Soviet Submachine Guns of World War II",
+      "author": "Chris McNab / Gordon L. Rottman",
+      "date": "2014 / 2011",
+      "url_or_id": "Osprey Publishing",
+      "locator": "PPD-34/38/40(9만~9.5만)·PPSh-41(전시 500만~540만 / 총 600만)·PPS-42/43(100만~200만) 제원, 71발 드럼 vs 35발 탄창 및 독일 MP 717(r) 노획 운용 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The PPSh-41 Submachine Gun (Osprey Weapon 36) & Soviet Submachine Guns of World War II",
+        "작성 주체": "Chris McNab / Gordon L. Rottman",
+        "작성일": "2014 / 2011",
+        "URL 또는 식별자": "Osprey Publishing",
+        "페이지·표·문서번호": "PPD-34/38/40(9만~9.5만)·PPSh-41(전시 500만~540만 / 총 600만)·PPS-42/43(100만~200만) 제원, 71발 드럼 vs 35발 탄창 및 독일 MP 717(r) 노획 운용 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Red Army in World War II: Rifle Division Organization 1941–1945 & Tankodesantniki",
+      "author": "David M. Glantz / Gordon L. Rottman",
+      "date": "1998 / 2007",
+      "url_or_id": "Univ. Press of Kansas / Osprey",
+      "locator": "1941-04(14,483명)→1941-07(10,859명)→1942-12(9,435명) 소총사단 편제 축소 및 연대 예하 기관단총 중대·전차탑승보병 화력 집중 교리 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Red Army in World War II: Rifle Division Organization 1941–1945 & Tankodesantniki",
+        "작성 주체": "David M. Glantz / Gordon L. Rottman",
+        "작성일": "1998 / 2007",
+        "URL 또는 식별자": "Univ. Press of Kansas / Osprey",
+        "페이지·표·문서번호": "1941-04(14,483명)→1941-07(10,859명)→1942-12(9,435명) 소총사단 편제 축소 및 연대 예하 기관단총 중대·전차탑승보병 화력 집중 교리 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Kalashnikov: The Arms and the Man & Early 7.62×39mm Soviet Prototypes (AS-44 · SKS-45 · RPD-44)",
+      "author": "Edward Clinton Ezell / Maxim Popenker",
+      "date": "2001 / 2010",
+      "url_or_id": "Collector Grade / Crowood",
+      "locator": "1943년 7.62×39mm M43 중간탄 채택, 수다예프 AS-44·시모노프 SKS-45·덱탸료프 RPD-44 1944~45년 소수 전선시험 및 제식 양산군과의 경계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Kalashnikov: The Arms and the Man & Early 7.62×39mm Soviet Prototypes (AS-44 · SKS-45 · RPD-44)",
+        "작성 주체": "Edward Clinton Ezell / Maxim Popenker",
+        "작성일": "2001 / 2010",
+        "URL 또는 식별자": "Collector Grade / Crowood",
+        "페이지·표·문서번호": "1943년 7.62×39mm M43 중간탄 채택, 수다예프 AS-44·시모노프 SKS-45·덱탸료프 RPD-44 1944~45년 소수 전선시험 및 제식 양산군과의 경계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Soviet Pistols and Revolvers: Nagant M1895, Tokarev TT-30/33 & Korovin TK",
+      "author": "Ian V. Hogg & John Weeks / Alexander Zhuk",
+      "date": "2000 / 1992",
+      "url_or_id": "Krause / Voenizdat",
+      "locator": "나강 M1895(가스밀폐·브라미트 소음기·총 200만/전시 37~45만)·TT-33(7.62×25mm 420~450m/s·총 174만/전시 93~100만)·코로빈 TK·SPSh-44 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Soviet Pistols and Revolvers: Nagant M1895, Tokarev TT-30/33 & Korovin TK",
+        "작성 주체": "Ian V. Hogg & John Weeks / Alexander Zhuk",
+        "작성일": "2000 / 1992",
+        "URL 또는 식별자": "Krause / Voenizdat",
+        "페이지·표·문서번호": "나강 M1895(가스밀폐·브라미트 소음기·총 200만/전시 37~45만)·TT-33(7.62×25mm 420~450m/s·총 174만/전시 93~100만)·코로빈 TK·SPSh-44 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Soviet Snipers of World War II (Zaitsev · Pavlichenko · Sidorenko · PU Scope System)",
+      "author": "Martin Pegler / Walter J. Boyne",
+      "date": "2004 / 2010",
+      "url_or_id": "Osprey Publishing",
+      "locator": "중앙여성저격수학교, 스탈린그라드·세바스토폴 저격전, PU 3.5배율 조준경 표준화 및 저격수 전과 집계 기준 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Soviet Snipers of World War II (Zaitsev · Pavlichenko · Sidorenko · PU Scope System)",
+        "작성 주체": "Martin Pegler / Walter J. Boyne",
+        "작성일": "2004 / 2010",
+        "URL 또는 식별자": "Osprey Publishing",
+        "페이지·표·문서번호": "중앙여성저격수학교, 스탈린그라드·세바스토폴 저격전, PU 3.5배율 조준경 표준화 및 저격수 전과 집계 기준 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "The Encyclopedia of Weapons of World War II (6대 육군 개인소화기 비교 편람)",
+      "author": "Chris Bishop (편집)",
+      "date": "1998",
+      "url_or_id": "Barnes & Noble / Amber",
+      "locator": "6.1절 6대 참전국(SU·DE·US·GB·JP·IT) 제식 소총·기관단총·권총 생산량 및 탄약 체계 비교 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "The Encyclopedia of Weapons of World War II (6대 육군 개인소화기 비교 편람)",
+        "작성 주체": "Chris Bishop (편집)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Barnes & Noble / Amber",
+        "페이지·표·문서번호": "6.1절 6대 참전국(SU·DE·US·GB·JP·IT) 제식 소총·기관단총·권총 생산량 및 탄약 체계 비교 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+      "author": "D. N. Bolotin (드미트리 볼로틴)",
+      "date": "1995",
+      "url_or_id": "Poligon (Sankt-Peterburg)",
+      "locator": "NKV 원장 기반 DP-27/DPM·맥심 M1910·DS-39(10,345정)·SG-43·DShK·PTRD-41(22일 설계)·PTRS-41 개발·출고 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+        "작성 주체": "D. N. Bolotin (드미트리 볼로틴)",
+        "작성일": "1995",
+        "URL 또는 식별자": "Poligon (Sankt-Peterburg)",
+        "페이지·표·문서번호": "NKV 원장 기반 DP-27/DPM·맥심 M1910·DS-39(10,345정)·SG-43·DShK·PTRD-41(22일 설계)·PTRS-41 개발·출고 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Encyclopedia of Domestic Artillery (Entsiklopediya Otechestvennoy Artillerii) & Soviet Infantry Weapons",
+      "author": "A. B. Shirokorad / Sergey Monetchikov",
+      "date": "2000 / 2007",
+      "url_or_id": "Harvest / Eksmo",
+      "locator": "50/82/120/160mm 박격포(35.18만 문)·45mm 53-K/M-42(48,197문)·76mm M1927/OB-25(23,238문)·57mm ZiS-2(9,645문)·76mm ZiS-3(견인 48,016문/총 10.3만 문) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Encyclopedia of Domestic Artillery (Entsiklopediya Otechestvennoy Artillerii) & Soviet Infantry Weapons",
+        "작성 주체": "A. B. Shirokorad / Sergey Monetchikov",
+        "작성일": "2000 / 2007",
+        "URL 또는 식별자": "Harvest / Eksmo",
+        "페이지·표·문서번호": "50/82/120/160mm 박격포(35.18만 문)·45mm 53-K/M-42(48,197문)·76mm M1927/OB-25(23,238문)·57mm ZiS-2(9,645문)·76mm ZiS-3(견인 48,016문/총 10.3만 문) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Soviet Casualties and Combat Losses & Red Army Handbook 1939–1945 (NKV·NKMV 전시 총생산 원표)",
+      "author": "G. F. Krivosheev (편집) / Steven J. Zaloga & Leland S. Ness",
+      "date": "1997 / 1998",
+      "url_or_id": "Greenhill / Sutton",
+      "locator": "1941-06~1945-05 전시 NKV/NKMV 공식 총출고량(기관총 1,515,900정·박격포 351,800문·대전차소총 471,500정) 및 사단 화력 편제 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses & Red Army Handbook 1939–1945 (NKV·NKMV 전시 총생산 원표)",
+        "작성 주체": "G. F. Krivosheev (편집) / Steven J. Zaloga & Leland S. Ness",
+        "작성일": "1997 / 1998",
+        "URL 또는 식별자": "Greenhill / Sutton",
+        "페이지·표·문서번호": "1941-06~1945-05 전시 NKV/NKMV 공식 총출고량(기관총 1,515,900정·박격포 351,800문·대전차소총 471,500정) 및 사단 화력 편제 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Soviet Machine Guns of World War II (DP-27 · DPM · Maxim M1910 · DS-39 · SG-43 · DShK)",
+      "author": "Gordon L. Rottman / Chris McNab / Maxim Popenker",
+      "date": "2012~2015",
+      "url_or_id": "Osprey / Crowood",
+      "locator": "DP/DPM(총 79.5만·보병 52~60만)·맥심 M1910(전시 18~25만)·DS-39 실패·SG-43(전시 8~8.8만)·DShK(전시 8,400~9,000) 제원·실전 평가 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Soviet Machine Guns of World War II (DP-27 · DPM · Maxim M1910 · DS-39 · SG-43 · DShK)",
+        "작성 주체": "Gordon L. Rottman / Chris McNab / Maxim Popenker",
+        "작성일": "2012~2015",
+        "URL 또는 식별자": "Osprey / Crowood",
+        "페이지·표·문서번호": "DP/DPM(총 79.5만·보병 52~60만)·맥심 M1910(전시 18~25만)·DS-39 실패·SG-43(전시 8~8.8만)·DShK(전시 8,400~9,000) 제원·실전 평가 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Soviet Mortars of World War II (50mm · 82mm · 120mm PM-38/43 · 160mm MT-13) & German 12cm GrW 42",
+      "author": "Gordon L. Rottman / Ian V. Hogg",
+      "date": "2001 / 2013",
+      "url_or_id": "Osprey / Greenhill",
+      "locator": "82mm의 1mm 구경 우위(독일 81mm 탄약 호환), 120mm PM-38/43(독일 12cm GrW 42 직복제) 및 160mm MT-13 후장식(1,557~1,560문) 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Soviet Mortars of World War II (50mm · 82mm · 120mm PM-38/43 · 160mm MT-13) & German 12cm GrW 42",
+        "작성 주체": "Gordon L. Rottman / Ian V. Hogg",
+        "작성일": "2001 / 2013",
+        "URL 또는 식별자": "Osprey / Greenhill",
+        "페이지·표·문서번호": "82mm의 1mm 구경 우위(독일 81mm 탄약 호환), 120mm PM-38/43(독일 12cm GrW 42 직복제) 및 160mm MT-13 후장식(1,557~1,560문) 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Soviet Anti-Tank Rifles 1941–1945 (PTRD-41 & PTRS-41) & German Schürzen Response",
+      "author": "Steven J. Zaloga / Gordon L. Rottman",
+      "date": "2018 / 2005",
+      "url_or_id": "Osprey Publishing (Weapon Series)",
+      "locator": "14.5×114mm BS-41 관통력(100m 40mm), PTRD(28.1만~37.7만)·PTRS(6.3만~19만) 공장별 편차 및 독일 전차 쉬르첸(Schürzen) 도입 원인 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Soviet Anti-Tank Rifles 1941–1945 (PTRD-41 & PTRS-41) & German Schürzen Response",
+        "작성 주체": "Steven J. Zaloga / Gordon L. Rottman",
+        "작성일": "2018 / 2005",
+        "URL 또는 식별자": "Osprey Publishing (Weapon Series)",
+        "페이지·표·문서번호": "14.5×114mm BS-41 관통력(100m 40mm), PTRD(28.1만~37.7만)·PTRS(6.3만~19만) 공장별 편차 및 독일 전차 쉬르첸(Schürzen) 도입 원인 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Soviet Anti-Tank Artillery 1941–1945 (45mm 53-K/M-42 · 57mm ZiS-2 · 76mm ZiS-3 · PTO Doctrine)",
+      "author": "Steven J. Zaloga / Mikhail Svirin",
+      "date": "2008 / 2012",
+      "url_or_id": "Osprey / Yauza",
+      "locator": "45mm '안녕 조국이여' 별칭, 76mm OB-25 BP-350M 성형작약탄, 57mm ZiS-2 1943 재생산, 76mm ZiS-3 '라치-붐' 및 쿠르스크 PTOP 대전차 거점 교리 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Soviet Anti-Tank Artillery 1941–1945 (45mm 53-K/M-42 · 57mm ZiS-2 · 76mm ZiS-3 · PTO Doctrine)",
+        "작성 주체": "Steven J. Zaloga / Mikhail Svirin",
+        "작성일": "2008 / 2012",
+        "URL 또는 식별자": "Osprey / Yauza",
+        "페이지·표·문서번호": "45mm '안녕 조국이여' 별칭, 76mm OB-25 BP-350M 성형작약탄, 57mm ZiS-2 1943 재생산, 76mm ZiS-3 '라치-붐' 및 쿠르스크 PTOP 대전차 거점 교리 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "The Maxim Machine Gun (Osprey Weapon 25) & Sokolov Mount / Snow-Cap Modification 1941",
+      "author": "Martin Pegler",
+      "date": "2013",
+      "url_or_id": "Osprey Publishing",
+      "locator": "소콜로프 2륜 바퀴포가·방탄판 총중량(64.3~68kg) 및 1941년 말 핀란드 노획품 착안 냉각수 통 상단 눈(Snow) 투입구 개량 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "The Maxim Machine Gun (Osprey Weapon 25) & Sokolov Mount / Snow-Cap Modification 1941",
+        "작성 주체": "Martin Pegler",
+        "작성일": "2013",
+        "URL 또는 식별자": "Osprey Publishing",
+        "페이지·표·문서번호": "소콜로프 2륜 바퀴포가·방탄판 총중량(64.3~68kg) 및 1941년 말 핀란드 노획품 착안 냉각수 통 상단 눈(Snow) 투입구 개량 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Heavy Machine Guns of World War II (DShK 1938 · M2 .50 BMG 비교)",
+      "author": "Anthony G. Williams / Chris Bishop",
+      "date": "1998 / 2004",
+      "url_or_id": "Amber / Crowood",
+      "locator": "DShK 12.7×108mm 탄약 에너지·철갑관통력(500m 15~20mm)·콜레스니코프 2륜 대공겸용 포가(157kg) 및 M2 .50 BMG 대비 특성 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Heavy Machine Guns of World War II (DShK 1938 · M2 .50 BMG 비교)",
+        "작성 주체": "Anthony G. Williams / Chris Bishop",
+        "작성일": "1998 / 2004",
+        "URL 또는 식별자": "Amber / Crowood",
+        "페이지·표·문서번호": "DShK 12.7×108mm 탄약 에너지·철갑관통력(500m 15~20mm)·콜레스니코프 2륜 대공겸용 포가(157kg) 및 M2 .50 BMG 대비 특성 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "German Captured Soviet Infantry Support Weapons (8.2cm GrW 274(r) · 12cm GrW 42 · FK 288(r) · PzB 783/784(r))",
+      "author": "Terry Gander & Peter Chamberlain / Werner Haupt",
+      "date": "1979 / 2001",
+      "url_or_id": "Jane's / Schiffer",
+      "locator": "독일군의 소련제 82mm·120mm 박격포·76mm ZiS-3·PTRD/PTRS 대량 노획 제식화 및 12cm GrW 42 복제 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "German Captured Soviet Infantry Support Weapons (8.2cm GrW 274(r) · 12cm GrW 42 · FK 288(r) · PzB 783/784(r))",
+        "작성 주체": "Terry Gander & Peter Chamberlain / Werner Haupt",
+        "작성일": "1979 / 2001",
+        "URL 또는 식별자": "Jane's / Schiffer",
+        "페이지·표·문서번호": "독일군의 소련제 82mm·120mm 박격포·76mm ZiS-3·PTRD/PTRS 대량 노획 제식화 및 12cm GrW 42 복제 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "The Encyclopedia of Weapons of World War II (6대 육군 보병 지원화기 비교 편람)",
+      "author": "Chris Bishop (편집)",
+      "date": "1998",
+      "url_or_id": "Barnes & Noble / Amber",
+      "locator": "5.1절 6대 참전국(SU·DE·US·GB·JP·IT) 기관총·박격포·대전차화기 체계 및 총생산 규모 비교 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1_qfKembswNkyvWD2iUvsk9z9wctBatWCNYvwHhlhVdQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "The Encyclopedia of Weapons of World War II (6대 육군 보병 지원화기 비교 편람)",
+        "작성 주체": "Chris Bishop (편집)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Barnes & Noble / Amber",
+        "페이지·표·문서번호": "5.1절 6대 참전국(SU·DE·US·GB·JP·IT) 기관총·박격포·대전차화기 체계 및 총생산 규모 비교 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+      "author": "D. N. Bolotin (드미트리 볼로틴)",
+      "date": "1995",
+      "url_or_id": "Poligon (Sankt-Peterburg)",
+      "locator": "F-1·RGD-33·RG-42·RPG-40/43/6·ROKS-2/3·FOG-1/2·랜드리스 보병화기 및 AS-44·SKS-45·RPD-44·보예보딘·LAD·RPG-1 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Soviet Military Small Arms (Istoriya Sovetskogo Strelkovogo Oruzhiya i Patronov)",
+        "작성 주체": "D. N. Bolotin (드미트리 볼로틴)",
+        "작성일": "1995",
+        "URL 또는 식별자": "Poligon (Sankt-Peterburg)",
+        "페이지·표·문서번호": "F-1·RGD-33·RG-42·RPG-40/43/6·ROKS-2/3·FOG-1/2·랜드리스 보병화기 및 AS-44·SKS-45·RPD-44·보예보딘·LAD·RPG-1 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Red Army Handbook 1939–1945 & World War II Soviet Armed Forces (Vol. 1~3)",
+      "author": "Steven J. Zaloga & Leland S. Ness / Nigel Thomas",
+      "date": "1998 / 2010~2012",
+      "url_or_id": "Sutton / Osprey",
+      "locator": "수류탄 2억 발+·지뢰 6,700만 발+·SSh-40 철모·SN-42 흉갑·텔로그레이카/발렌키/우샨카·베시메쇼크·RB/RBM/A-7 통신장비 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Red Army Handbook 1939–1945 & World War II Soviet Armed Forces (Vol. 1~3)",
+        "작성 주체": "Steven J. Zaloga & Leland S. Ness / Nigel Thomas",
+        "작성일": "1998 / 2010~2012",
+        "URL 또는 식별자": "Sutton / Osprey",
+        "페이지·표·문서번호": "수류탄 2억 발+·지뢰 6,700만 발+·SSh-40 철모·SN-42 흉갑·텔로그레이카/발렌키/우샨카·베시메쇼크·RB/RBM/A-7 통신장비 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century (NKV/NKBP 보병탄약·폭발물 총생산)",
+      "author": "G. F. Krivosheev (편집) / TsAMO",
+      "date": "1997 / 2001",
+      "url_or_id": "Greenhill / Olma-Press",
+      "locator": "전시 보병 휴대·지원화기 총생산 2,218만 정/문+, 수류탄·지뢰 총공급 및 3,400만 동원 병력 피복 보급 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century (NKV/NKBP 보병탄약·폭발물 총생산)",
+        "작성 주체": "G. F. Krivosheev (편집) / TsAMO",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Greenhill / Olma-Press",
+        "페이지·표·문서번호": "전시 보병 휴대·지원화기 총생산 2,218만 정/문+, 수류탄·지뢰 총공급 및 3,400만 동원 병력 피복 보급 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "World War II Infantry Anti-Tank Tactics & Hand Grenades (F-1 · RGD-33 · RG-42 · RPG-40/43/6)",
+      "author": "Gordon L. Rottman",
+      "date": "2005 / 2015",
+      "url_or_id": "Osprey Publishing",
+      "locator": "F-1(30m)·RGD-33·RG-42(통조림 공장 단순화)·RPG-43(75mm)·RPG-6(100~120mm 관통·안정리본) 제원 및 실전 평가 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "World War II Infantry Anti-Tank Tactics & Hand Grenades (F-1 · RGD-33 · RG-42 · RPG-40/43/6)",
+        "작성 주체": "Gordon L. Rottman",
+        "작성일": "2005 / 2015",
+        "URL 또는 식별자": "Osprey Publishing",
+        "페이지·표·문서번호": "F-1(30m)·RGD-33·RG-42(통조림 공장 단순화)·RPG-43(75mm)·RPG-6(100~120mm 관통·안정리본) 제원 및 실전 평가 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Soviet Combat Engineers & Assault Engineer-Sapper Brigades (ShISBr) 1941–1945",
+      "author": "Gordon L. Rottman / Andrey Ulanov",
+      "date": "2010 / 2014",
+      "url_or_id": "Osprey / Yauza",
+      "locator": "KS 화염병 1억 병+·125mm 암풀로메트·ROKS-2/3·FOG-1/2·SN-42 강철 흉갑 돌격공병여단 운용 및 대전차견 실전 한계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Soviet Combat Engineers & Assault Engineer-Sapper Brigades (ShISBr) 1941–1945",
+        "작성 주체": "Gordon L. Rottman / Andrey Ulanov",
+        "작성일": "2010 / 2014",
+        "URL 또는 식별자": "Osprey / Yauza",
+        "페이지·표·문서번호": "KS 화염병 1억 병+·125mm 암풀로메트·ROKS-2/3·FOG-1/2·SN-42 강철 흉갑 돌격공병여단 운용 및 대전차견 실전 한계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Kursk 1943: Soviet Mine Warfare & Engineering Defenses (TM-41 · TMD-B · PMD-6 · POMZ-2)",
+      "author": "David M. Glantz & Jonathan M. House / B. V. Varenyshev",
+      "date": "1999 / 1988",
+      "url_or_id": "Univ. Press of Kansas / Voenizdat",
+      "locator": "1943-07 쿠르스크 정면 1km당 평균 대전차 지뢰 1,500발 + 대인 지뢰 1,700발 매설 밀도 및 비금속 목재 지뢰 TMD-B·PMD-6 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Kursk 1943: Soviet Mine Warfare & Engineering Defenses (TM-41 · TMD-B · PMD-6 · POMZ-2)",
+        "작성 주체": "David M. Glantz & Jonathan M. House / B. V. Varenyshev",
+        "작성일": "1999 / 1988",
+        "URL 또는 식별자": "Univ. Press of Kansas / Voenizdat",
+        "페이지·표·문서번호": "1943-07 쿠르스크 정면 1km당 평균 대전차 지뢰 1,500발 + 대인 지뢰 1,700발 매설 밀도 및 비금속 목재 지뢰 TMD-B·PMD-6 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "World War II Flamethrowers (ROKS-2 · ROKS-3 · FOG-1 · FOG-2)",
+      "author": "Chris McNab / A. N. Ardashev",
+      "date": "2015 / 2009",
+      "url_or_id": "Osprey / Eksmo",
+      "locator": "ROKS-2 모신나강 위장형·ROKS-3(전시 3만~4.5만 기+) 및 매설형 푸가스 화염방사기 FOG-1/2(전시 15만 기+·사거리 100~140m) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "World War II Flamethrowers (ROKS-2 · ROKS-3 · FOG-1 · FOG-2)",
+        "작성 주체": "Chris McNab / A. N. Ardashev",
+        "작성일": "2015 / 2009",
+        "URL 또는 식별자": "Osprey / Eksmo",
+        "페이지·표·문서번호": "ROKS-2 모신나강 위장형·ROKS-3(전시 3만~4.5만 기+) 및 매설형 푸가스 화염방사기 FOG-1/2(전시 15만 기+·사거리 100~140m) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Uniforms & Equipment of the Red Army 1941–1945 (SSh-36/39/40 · Gymnasterka · Telogreika · Valenki)",
+      "author": "Philippe Rio / Mikhail Khrenov / Laszlo Bekesi",
+      "date": "2000~2012",
+      "url_or_id": "Histoire & Collections / Crowood",
+      "locator": "1943-01 어깨견장(포고니) 부활, SSh-40(1.25kg·우샨카 겸용), 텔로그레이카·발렌키·MPL-50 야전삽 및 동계전 생존성 비교 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Uniforms & Equipment of the Red Army 1941–1945 (SSh-36/39/40 · Gymnasterka · Telogreika · Valenki)",
+        "작성 주체": "Philippe Rio / Mikhail Khrenov / Laszlo Bekesi",
+        "작성일": "2000~2012",
+        "URL 또는 식별자": "Histoire & Collections / Crowood",
+        "페이지·표·문서번호": "1943-01 어깨견장(포고니) 부활, SSh-40(1.25kg·우샨카 겸용), 텔로그레이카·발렌키·MPL-50 야전삽 및 동계전 생존성 비교 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Soviet Steel Helmets 1916–1945 & Body Armor (SN-42)",
+      "author": "Karsten Richter / Dmitriy Klochkov",
+      "date": "2010 / 2015",
+      "url_or_id": "Schiffer / Russkiye Vityazi",
+      "locator": "SSh-36/39/40 36SGA 합금강 규격(1.9mm) 및 SN-42 2mm 강철 흉갑(3.5kg·100m 9mm 방호) 실전 배치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Soviet Steel Helmets 1916–1945 & Body Armor (SN-42)",
+        "작성 주체": "Karsten Richter / Dmitriy Klochkov",
+        "작성일": "2010 / 2015",
+        "URL 또는 식별자": "Schiffer / Russkiye Vityazi",
+        "페이지·표·문서번호": "SSh-36/39/40 36SGA 합금강 규격(1.9mm) 및 SN-42 2mm 강철 흉갑(3.5kg·100m 9mm 방호) 실전 배치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II (보병화기·군화·통신선 통계)",
+      "author": "Albert L. Weeks / Hubert P. van Tuyll / US War Dept",
+      "date": "2004 / 1989",
+      "url_or_id": "Lexington / Greenwood",
+      "locator": "랜드리스 톰슨 137,729정·M1911A1 12,997정·바주카 3,000·PIAT 1,000·보이스 3,200·브렌 2,487·군화 1,541만 켤레·야전전화선 100만 마일+ 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II (보병화기·군화·통신선 통계)",
+        "작성 주체": "Albert L. Weeks / Hubert P. van Tuyll / US War Dept",
+        "작성일": "2004 / 1989",
+        "URL 또는 식별자": "Lexington / Greenwood",
+        "페이지·표·문서번호": "랜드리스 톰슨 137,729정·M1911A1 12,997정·바주카 3,000·PIAT 1,000·보이스 3,200·브렌 2,487·군화 1,541만 켤레·야전전화선 100만 마일+ 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "Istoriya Russkogo Avtomata (7.62×39mm M43 · AS-44 · SKS-45 · RPD-44) & Captured Panzerfausts in Berlin 1945",
+      "author": "Sergey Monetchikov / Antony Beevor",
+      "date": "2005 / 2002",
+      "url_or_id": "Atlant / Viking",
+      "locator": "1945년 베를린 시가전 주코프 노획 판처파우스트 조직 운용 지시 및 AS-44·SKS-45(제1벨라루스 전선 시험)·RPD-44·RPG-1 개발 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1VSOGB_oW3Qkvpld-LdaXtsfLcjddy-ho-Hrv9suBSAI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "Istoriya Russkogo Avtomata (7.62×39mm M43 · AS-44 · SKS-45 · RPD-44) & Captured Panzerfausts in Berlin 1945",
+        "작성 주체": "Sergey Monetchikov / Antony Beevor",
+        "작성일": "2005 / 2002",
+        "URL 또는 식별자": "Atlant / Viking",
+        "페이지·표·문서번호": "1945년 베를린 시가전 주코프 노획 판처파우스트 조직 운용 지시 및 AS-44·SKS-45(제1벨라루스 전선 시험)·RPD-44·RPG-1 개발 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-899",
+      "doc_id": "SU_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1KEmYzyDIA2aZ-wxfI8wO2jKnJODRhB9P5fpdcLG_0to/edit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-467",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part1",
+  "topic": "War Dept. 교범(TM)·NARA RG 156/RG 226 기준 대영·대소 소화기 랜드리스 및 OSS FP-45/HDM 보급량 대조",
+  "detail": "대영(톰슨 50만+·S&W 빅토리 35만+·M1 카빈 20만)·대소(톰슨 137,729정·M1911A1 12,997정) 랜드리스 실수령 수치 및 FP-45 리버레이터(100만 정 중 실제 공중투하량)·HDM(2,600정)·UD M42(15,000정) OSS 보급 세부 대조 필요",
+  "method": "War Department TM 교범 및 NARA RG 156·RG 226 OSS 원장 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-467_verified.md"
+}

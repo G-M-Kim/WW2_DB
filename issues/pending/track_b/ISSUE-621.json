@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-621",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part2",
+  "topic": "92식·96/99식·1식 기관총, 89식 중척탄통, 92식 보병포, 97식 81mm, 1식 47mm 속사포 및 시제 4식 70mm 분진포 생산량·관통력 대조",
+  "detail": "92식(4.0~4.5만)·96/99식(4.1만/5.3만)·1식 중기관총(3,200~3,500정), 89식 중척탄통(10~12만+ 문), 92식 보병포(2,800~3,000+ 문)·97식 81mm(3,500~4,500+ 문), 1식 47mm(2,300문·500m 관통력 55~75mm) 및 시제 4식 70mm 분진포(약 3,500문·4.7만 발) 편차",
+  "method": "민간 위탁공장 말기 원장 소실, 해군 복제·파생형 및 전차포 분리 집계 기준, 표적 강판 규격 차이 및 본토 비축분 후대 복원 통계 1차 조병창 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-621_verified.md"
+}

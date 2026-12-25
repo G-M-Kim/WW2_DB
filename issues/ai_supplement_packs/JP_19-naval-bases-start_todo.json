@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_19-naval-bases-start",
+  "seq": 107,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/19-naval-bases-start.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_19-naval-bases-start",
+      "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "11f2ab39afa0a508"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-698",
+      "doc_id": "JP_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-698: 일본 해군 공창 사료(《구레·요코스카·사세보·마이즈루 해군공창사》) 및 USNTMJ 건선거 보고서(NARA/NHHC) 원문을 직접 열람하여 4대 진수부와 민간 대형 조선소(나가사키·고베·요코하마·우라가)의 1941년 12월 기준 모든 건선거(Dry Dock) 정밀 유효 치수(길이·폭·수심·최대 입거 배수량) 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-699",
+      "doc_id": "JP_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-699: 도쿠야마 제3해군연료창과 4대 진수부(구레·요코스카·사세보·마이즈루)의 1941년 12월 시점 지상 대 지하 중유 저장 탱크 용량(kl) 및 해안요새(도쿄만·게이요·사세보·유라·쓰시마·쓰가루) 실배치 구경·문수 1차 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-700",
+      "doc_id": "JP_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-700: 5대 경비부(오미나토·오사카·진해·마코·뤼순) 및 중국 점령지(상하이·칭다오)의 1941년 12월 시점 건선거·부유독 규격과 1941-11-20 승격 당시 정확한 관할 병력·정박 수용력 1차 사료(JACAR·《전사총서》) 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-701",
+      "doc_id": "JP_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-701: 전진 기지군(트루크·팔라우·콰잘레인·잘루이트·하이난 사마항·남부 불인 캄란만/사이공·쿠릴 단관만/파라무시르)의 1941년 12월 개전 당일 유류 비축량·부두/방어 시설 완공도 및 출격 함대 정박 내역 1차 원표 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "戦史叢書 (전사총서) — 大本営海軍部・聯合艦隊(1)(2)·海軍軍戦備(1)·ハワイ作戦·比島/馬来方面海軍進攻作戦",
+      "author": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+      "date": "1969~1975",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+      "locator": "1941-12 개전 시점 연합함대 전투서열, 1941-11-20 5대 경비부 승격 및 출격 기지(단관만·마코·사마항·캄란만·트루크) 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "戦史叢書 (전사총서) — 大本営海軍部・聯合艦隊(1)(2)·海軍軍戦備(1)·ハワイ作戦·比島/馬来方面海軍進攻作戦",
+        "작성 주체": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+        "작성일": "1969~1975",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "1941-12 개전 시점 연합함대 전투서열, 1941-11-20 5대 경비부 승격 및 출격 기지(단관만·마코·사마항·캄란만·트루크) 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "呉海軍工廠造船部沿革誌 · 横須賀海軍船廠史 · 佐世保/舞鶴海軍工廠史 · 日本海軍燃料史",
+      "author": "일본 해군 공창 사료편찬회 / 연료간화회",
+      "date": "1950~1980년대",
+      "url_or_id": "朝雲新聞社 / 原書房",
+      "locator": "구레 제4호 독·요코스카 제6호 독·사세보 제7호 독·마이즈루 제3호 독 정밀 치수(길이·폭·수심) 및 도쿠야마 연료창 저장 용량 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "呉海軍工廠造船部沿革誌 · 横須賀海軍船廠史 · 佐世保/舞鶴海軍工廠史 · 日本海軍燃料史",
+        "작성 주체": "일본 해군 공창 사료편찬회 / 연료간화회",
+        "작성일": "1950~1980년대",
+        "URL 또는 식별자": "朝雲新聞社 / 原書房",
+        "페이지·표·문서번호": "구레 제4호 독·요코스카 제6호 독·사세보 제7호 독·마이즈루 제3호 독 정밀 치수(길이·폭·수심) 및 도쿠야마 연료창 저장 용량 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Warships of the Imperial Japanese Navy, 1869–1945",
+      "author": "David C. Evans & Mark R. Peattie / Hansgeorg Jentschura 외",
+      "date": "1997 / 1977",
+      "url_or_id": "Naval Institute Press",
+      "locator": "1941-12 개전 시점 IJN 함정 총척수(전함 10·항모 10·중순 18 등), 공작함 아카시 단독 운용 및 전진 수리 인프라 한계 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Warships of the Imperial Japanese Navy, 1869–1945",
+        "작성 주체": "David C. Evans & Mark R. Peattie / Hansgeorg Jentschura 외",
+        "작성일": "1997 / 1977",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "1941-12 개전 시점 IJN 함정 총척수(전함 10·항모 10·중순 18 등), 공작함 아카시 단독 운용 및 전진 수리 인프라 한계 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "昭和造船史 (제1권) · 帝国海軍鎮守府・警備府沿革 및 육군 요새 사료",
+      "author": "일본조선학회 / 浄法寺朝美",
+      "date": "1977 / 1971",
+      "url_or_id": "原書房",
+      "locator": "본토 4대 진수부·5대 경비부 관할 구역, 민간 조선소(나가사키·고베·요코하마·우라가) 건선거 치수 및 도쿄만·게이요·사세보·유라·쓰시마 요새 포대 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "昭和造船史 (제1권) · 帝国海軍鎮守府・警備府沿革 및 육군 요새 사료",
+        "작성 주체": "일본조선학회 / 浄法寺朝美",
+        "작성일": "1977 / 1971",
+        "URL 또는 식별자": "原書房",
+        "페이지·표·문서번호": "본토 4대 진수부·5대 경비부 관할 구역, 민간 조선소(나가사키·고베·요코하마·우라가) 건선거 치수 및 도쿄만·게이요·사세보·유라·쓰시마 요새 포대 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Nan'yo: The Rise and Fall of the Japanese in Micronesia, 1885–1945 & History of United States Naval Operations in World War II (Vol. III)",
+      "author": "Mark R. Peattie / Samuel Eliot Morison",
+      "date": "1988 / 1948",
+      "url_or_id": "University of Hawaii Press / Little, Brown",
+      "locator": "1941-12 시점 트루크·팔라우·마셜 제도(콰잘레인·잘루이트) 기지 완공도 및 1942~43년 대확장 시점 구분 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Nan'yo: The Rise and Fall of the Japanese in Micronesia, 1885–1945 & History of United States Naval Operations in World War II (Vol. III)",
+        "작성 주체": "Mark R. Peattie / Samuel Eliot Morison",
+        "작성일": "1988 / 1948",
+        "URL 또는 식별자": "University of Hawaii Press / Little, Brown",
+        "페이지·표·문서번호": "1941-12 시점 트루크·팔라우·마셜 제도(콰잘레인·잘루이트) 기지 완공도 및 1942~43년 대확장 시점 구분 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Dockyards, Dry Docks, Fuel Storage & Naval Repair Facilities",
+      "author": "미 해군 대일 기술사절단 (USNTMJ)",
+      "date": "1945~1946",
+      "url_or_id": "NARA / Operational Archives (NHHC)",
+      "locator": "일본 본토 국영 공창·민간 조선소 건선거 치수, 도쿠야마·구레·요코스카 중유 비축 용량 및 대잠·수리 설비 실측 보고서 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Dockyards, Dry Docks, Fuel Storage & Naval Repair Facilities",
+        "작성 주체": "미 해군 대일 기술사절단 (USNTMJ)",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "NARA / Operational Archives (NHHC)",
+        "페이지·표·문서번호": "일본 본토 국영 공창·민간 조선소 건선거 치수, 도쿠야마·구레·요코스카 중유 비축 용량 및 대잠·수리 설비 실측 보고서 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "鎮海要港部·警備府 사료 · 旅順警備府 및 朝鮮総督府/満鉄 항만 통계",
+      "author": "일본 해군성 / 한국 해군사학계",
+      "date": "1941 / 1990~2010년대",
+      "url_or_id": "JACAR / 해군사관학교 박물관",
+      "locator": "진해 경비부·뤼순 경비부·나진·원산의 1941-12 시점 건선거 규격·주둔 전력·요새 포대 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/17Z_8qzMPcHN9pLZ2BN_mHDPZfnDHdT5Mqv5KhSwVat8/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "鎮海要港部·警備府 사료 · 旅順警備府 및 朝鮮総督府/満鉄 항만 통계",
+        "작성 주체": "일본 해군성 / 한국 해군사학계",
+        "작성일": "1941 / 1990~2010년대",
+        "URL 또는 식별자": "JACAR / 해군사관학교 박물관",
+        "페이지·표·문서번호": "진해 경비부·뤼순 경비부·나진·원산의 1941-12 시점 건선거 규격·주둔 전력·요새 포대 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

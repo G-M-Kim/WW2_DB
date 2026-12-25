@@ -1,0 +1,1294 @@
+{
+  "meta": {
+    "doc_id": "US_10-speech-videos",
+    "seq": 76,
+    "track": "B",
+    "country_code": "US",
+    "country_slug": "united-states",
+    "category_no": "10",
+    "category_name": "유명 연설의 영상자료",
+    "github_path": "united-states/10-speech-videos.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-20",
+    "sha256": "6cd5175e6b279e3e",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 6,
+    "unverified_source_count": 6,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-516",
+      "ISSUE-517",
+      "ISSUE-518",
+      "ISSUE-519"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit",
+        "doc_last_modified": "2026-12-20",
+        "sha256": "6cd5175e6b279e3e"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:46Z"
+  },
+  "title": "US_10-speech-videos: 미국 유명 연설의 영상자료 (1937~1945 전시 연설 · 뉴스릴 · 라디오 육성 사료 진위 검증)",
+  "anchors": [
+    {
+      "anchor_id": "tb-us-10-1-조사-범위-경계-및-4대-진위-매체-분류-기준",
+      "level": "2",
+      "heading": "1. 조사 범위 경계 및 4대 진위·매체 분류 기준"
+    },
+    {
+      "anchor_id": "tb-us-10-1-1-카테고리-경계-기준-us-10-vs-us-07-us-08-조사-a-연표",
+      "level": "3",
+      "heading": "1.1 카테고리 경계 기준 (US_10 vs US_07 / US_08 / 조사 A 연표)"
+    },
+    {
+      "anchor_id": "tb-us-10-1-2-미국-전시-연설-사료의-핵심-특수성과-4대-진위-매체-분류-기준",
+      "level": "3",
+      "heading": "1.2 미국 전시 연설 사료의 핵심 특수성과 4대 진위·매체 분류 기준"
+    },
+    {
+      "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+      "level": "2",
+      "heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)"
+    },
+    {
+      "anchor_id": "tb-us-10-3-상세-사료-검증표-16개-핵심-미국-전시-연설-영상-음성-사료",
+      "level": "2",
+      "heading": "3. 상세 사료 검증표 — 16개 핵심 미국 전시 연설 · 영상/음성 사료"
+    },
+    {
+      "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+      "level": "3",
+      "heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)"
+    },
+    {
+      "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+      "level": "3",
+      "heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)"
+    },
+    {
+      "anchor_id": "tb-us-10-4-현대-유통-6대-오인-왜곡-검열-사례-매트릭스",
+      "level": "2",
+      "heading": "4. 현대 유통 6대 오인 · 왜곡 · 검열 사례 매트릭스"
+    },
+    {
+      "anchor_id": "tb-us-10-5-미국-전시-방송-뉴스릴-owi-할리우드-선전-체계-분석-및-4대국-비교",
+      "level": "2",
+      "heading": "5. 미국 전시 방송 · 뉴스릴 · OWI · 할리우드 선전 체계 분석 및 4대국 비교"
+    },
+    {
+      "anchor_id": "tb-us-10-5-1-상업-미디어-자율-협력과-owi-진실의-전략-할리우드-거장들의-기록영화",
+      "level": "3",
+      "heading": "5.1 상업 미디어 자율 협력과 OWI '진실의 전략' · 할리우드 거장들의 기록영화"
+    },
+    {
+      "anchor_id": "tb-us-10-5-2-제2차-세계대전-4대국-전시-연설-영상-방송-사료-체계-비교-미-독-영-프",
+      "level": "3",
+      "heading": "5.2 제2차 세계대전 4대국 전시 연설 영상 · 방송 사료 체계 비교 (미 · 독 · 영 · 프)"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-us-10-1-조사-범위-경계-및-4대-진위-매체-분류-기준\"></a>\n## 1. 조사 범위 경계 및 4대 진위·매체 분류 기준\n\n<a id=\"tb-us-10-1-1-카테고리-경계-기준-us-10-vs-us-07-us-08-조사-a-연표\"></a>\n### 1.1 카테고리 경계 기준 (US_10 vs US_07 / US_08 / 조사 A 연표)\n\n- 본 문서(US_10-speech-videos) 수록 범위: 제2차 세계대전 개전 전야 고립주의 논쟁(1937-10 시카고 '격리 연설')부터 1941-12 진주만 피습과 대일 선전포고, 태평양·유럽 전선 주요 지휘관 성명(맥아더·아이젠하워·패튼), 1945-05 유럽 전승(VE-Day), 1945-08 히로시마 원폭 발표와 대일 승전(VJ-Day), 그리고 1945-09-02 도쿄만 전함 미주리호 일본 항복문서 조인식에 이르는 미국 핵심 연설·영상·음성 사료 16건을 사료 비판 원칙에 따라 정밀 검증한다 (출처: S1, S2).\n\n- 타 카테고리 분리 범위: 연설자 개인의 정치적 생애·내각·의회 갈등은 [참조: US_08-political-personnel_part1]~Part 2에, 야전 군사 지휘 이력은 [참조: US_07-combat-personnel_part1]에, 독일·프랑스·영국의 전시 영상 사료는 [참조: DE_10-speech-videos], [참조: FR_10-speech-videos], [참조: GB_10-speech-videos]에 각각 분리한다.\n\n<a id=\"tb-us-10-1-2-미국-전시-연설-사료의-핵심-특수성과-4대-진위-매체-분류-기준\"></a>\n### 1.2 미국 전시 연설 사료의 핵심 특수성과 4대 진위·매체 분류 기준\n\n영국 하원(본회의장 촬영·녹음 전면 금지)이나 나치 독일(선전부 RMVP 단일 국영 검열·연출)과 달리, 미국은 3대 민간 라디오 네트워크(NBC·CBS·MBS)와 5대 상업 뉴스릴사(Fox Movietone, Paramount, Pathé, Universal, Hearst Metrotone/News of the Day)가 백악관·연방의회·전선에 광범위하게 접근해 당대 동시녹음 유성 영상과 생방송 라디오 육성이 압도적으로 풍부하게 보존되어 있다 (출처: S1, S3).\n\n그러나 미국 시청각 사료 역시 다음과 같은 치명적 사료 함정을 내포한다. ① 프랭클린 루스벨트 대통령의 소아마비 하반신 마비를 언론·비밀경호국이 암묵적 신사협정('화려한 기만, Splendid Deception')으로 철저히 가렸기 때문에 전신 보행·휠체어 영상이 극도로 희소하다. ② 노변정담(Fireside Chats) 등 주요 라디오 연설은 생방송에 35mm 뉴스릴 카메라 소음이 방해되어 방송 직전·직후 뉴스릴용 핵심 발췌분을 별도 재촬영(Staged Retake)하는 사례가 잦아, 라디오 원본 음성과 뉴스릴 영상의 말투·문구가 미세하게 다르다. ③ 트루먼 대통령의 히로시마 원폭 발표(1945-08-06)는 귀항 중 순양함에서 서면으로 발표되었으나, 귀국 직후인 8월 9일 촬영된 뉴스릴 영상이 '8월 6일 당일 발표'로 광범위하게 오인된다. ④ 조지 패튼 장군의 제3군 연설(1944-06)은 당대 녹음·영상이 전무함에도 1970년 영화 《패튼》의 조지 C. 스콧 연기가 실제 역사 기록으로 혼동된다 (출처: S2, S4, S5).\n\n| 분류 코드 | 자료 분류 명칭 | 정의 및 판별 기준 | 대표 미국 사례 |\n| --- | --- | --- | --- |\n| 유형 A | 당대 실제 유성 영상 (Official Contemporary Sound Footage) | 연설 현장 또는 공식 회견장에서 당대 상업 뉴스릴(Movietone·Pathé·Paramount·Universal)이나 미 육군 통신대·해군 촬영반이 영상과 동시 녹음을 직접 보존한 1차 시청각 사료 | 시카고 격리 연설(1937), 4대 자유 교서(1941-01), 진주만 '치욕의 날' 의회 연설(1941-12-08), 카사블랑카 회견(1943-01), 얄타 귀국 착석 연설(1945-03-01), 미주리호 항복 조인식(1945-09-02) |\n| 유형 B | 당대 라디오 육성 녹음 + 별도 뉴스릴 재촬영/편집 합성 (Contemporary Radio Audio / Staged Newsreel Retake or Compilation) | NBC·CBS·MBS 생방송 녹음 원반(아세테이트 디스크)은 완본으로 현존하나, 동시 촬영 영상이 없거나 방송 직전·직후 뉴스릴 카메라 앞에서 핵심 문단만 별도 재낭독·촬영한 자료 | 루스벨트 '민주주의의 병기창'(1940-12-29), 린드버그 디모인 연설(1941-09-11), 진주만 직후 노변정담(1941-12-09), D-Day 기도(1944-06-06), 트루먼 히로시마 발표 뉴스릴(08-06 발표 → 08-09 촬영) |\n| 유형 C | 당대 현장 영상·음성 + 촬영 연출·복수 테이크 논쟁 자료 (Contemporary Footage with Field Staging Debate) | 전선·야전에서 당대 군 촬영반과 이동식 송신기가 실제로 기록했으나, 현장 재방문·반복 촬영 또는 사전 녹음 시점 때문에 연출 여부 논쟁이 뒤따르는 자료 | 아이젠하워 D-Day 성명(06-05 사전 녹음·촬영 → 06-06 송출), 맥아더 레이테 해변 상륙 및 \"나는 돌아왔다\" 연설(1944-10-20) |\n| 유형 D | 원본 영상·음성 전무 / 영화 극화 오인 · 후대 합성 (No Original Recording / Hollywood Dramatization / Misattributed) | 연설 당시 촬영·녹음 자체가 전혀 이루어지지 않아 속기·참석자 메모만 남았거나, 할리우드 극영화 재연·타 일자 영상 합성이 실제 아카이브로 오인 유통되는 자료 | 패튼 제3군 출정 연설(1944-05~06, 원음·영상 전무 → 1970년 영화 《패튼》 오인), 맥아더 호주 테로위역 최초 \"I Shall Return\" 발언(1942-03-20, 현장 기록 전무) |\n\n- 검증 상태 표기 원칙: 외부 아카이브 필름·음원의 직접 재생 및 개별 카탈로그 번호 열람이 제한되는 편찬 원칙(열람 상태 날조 금지)에 따라 모든 항목의 검증 상태를 [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]로 투명하게 명시하고 미확인 릴 번호·URL은 임의 기재하지 않는다.\n\n<a id=\"tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목\"></a>\n## 2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)\n\n| 번호 | 일자 | 연설자 | 연설명 (원어 통칭) | 장소 | 자료 분류 | 당대 영상 존부 | 당대 육성 존부 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 01 | 1937-10-05 | 프랭클린 D. 루스벨트 | 시카고 '격리 연설' (Quarantine Speech) | 일리노이주 시카고 | 유형 A | 현존 (유성 뉴스릴) | 현존 (동시 라디오·뉴스릴) |\n| 02 | 1940-12-29 | 프랭클린 D. 루스벨트 | 노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy) | 백악관 외교접견실 | 유형 B | 부분 (뉴스릴 별도 재촬영본) | 현존 (라디오 완본) |\n| 03 | 1941-01-06 | 프랭클린 D. 루스벨트 | '4대 자유' 연두교서 (Four Freedoms Speech) | 워싱턴 연방의회 하원 | 유형 A | 현존 (완본 유성 뉴스릴) | 현존 (동시 라디오·뉴스릴) |\n| 04 | 1941-09-11 | 찰스 A. 린드버그 | 아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech) | 아이오와주 디모인 | 유형 B | 부분 (뉴스릴 단편) | 현존 (당대 라디오 녹음) |\n| 05 | 1941-12-08 (12:30 EST) | 프랭클린 D. 루스벨트 | 진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy) | 워싱턴 연방의회 합동회의 | 유형 A | 현존 (완본 유성 뉴스릴) | 현존 (동시 라디오·뉴스릴) |\n| 06 | 1941-12-09 | 프랭클린 D. 루스벨트 | 진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan) | 백악관 | 유형 B | 부재 (사진·외경 합성) | 현존 (라디오 완본) |\n| 07 | 1942-03-20 | 더글러스 맥아더 | 호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return) | 남호주 테로위역 / 애들레이드 | 유형 D (직후 유형 B/A 재발표) | 테로위 현장 부재 | 테로위 현장 부재 (직후 애들레이드 재낭독) |\n| 08 | 1943-01-24 | 프랭클린 D. 루스벨트 (& 처칠) | 카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender) | 모로코 카사블랑카 안파 호텔 | 유형 A | 현존 (당대 유성 뉴스릴) | 현존 (동시 녹음) |\n| 09 | 1944-05-31 ~ 06-05 | 조지 S. 패튼 주니어 | 제3군 출정 훈시 연설 (Speech to the Third Army) | 영국 남부 각 사단 주둔지 | 유형 D | 전무 (1970 영화 극화 오인) | 전무 (참석자 필기·메모만 현존) |\n| 10 | 1944-06-06 | 드와이트 D. 아이젠하워 & 루스벨트 | D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트) | 런던 SHAEF / 백악관 | 유형 C(아이젠하워) / B(루스벨트) | 현존 (아이젠하워 사전 촬영본) | 현존 (06-05 사전 녹음 / 06-06 생방송) |\n| 11 | 1944-10-20 | 더글러스 맥아더 | 레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned) | 필리핀 레이테 팔로 해변 | 유형 A / C | 현존 (육군 통신대 필름) | 현존 (이동 송신기 녹음) |\n| 12 | 1945-03-01 | 프랭클린 D. 루스벨트 | 얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설) | 워싱턴 연방의회 합동회의 | 유형 A | 현존 (완본 유성 뉴스릴) | 현존 (동시 라디오·뉴스릴) |\n| 13 | 1945-05-08 | 해리 S. 트루먼 | 유럽 전승(VE-Day) 선포 연설 | 백악관 집무실 | 유형 A | 현존 (당대 유성 뉴스릴) | 현존 (동시 라디오·뉴스릴) |\n| 14 | 1945-08-06 & 08-09 | 해리 S. 트루먼 | 히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09) | 대서양 USS Augusta / 백악관 | 유형 B / A (시점 오인 주의) | 08-06 부재 → 08-09 귀국 후 뉴스릴 촬영 | 08-06 대독 / 08-09 본인 육성·영상 |\n| 15 | 1945-08-14 (19:00 EWT) | 해리 S. 트루먼 | 일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견) | 백악관 집무실 | 유형 A / B | 현존 (회견·타임스스퀘어 뉴스릴) | 현존 (기자회견·라디오 속보) |\n| 16 | 1945-09-02 | 더글러스 맥아더 (& 니미츠) | 도쿄만 전함 미주리호 일본 항복 조인식 및 종전 연설 (\"오늘 총성은 멎었다\") | 도쿄만 USS Missouri (BB-63) | 유형 A | 현존 (흑백·컬러 유성 완본) | 현존 (전 세계 라디오 생중계) |\n\n<a id=\"tb-us-10-3-상세-사료-검증표-16개-핵심-미국-전시-연설-영상-음성-사료\"></a>\n## 3. 상세 사료 검증표 — 16개 핵심 미국 전시 연설 · 영상/음성 사료\n\n<a id=\"tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건\"></a>\n### 3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)\n\n| 연설명 / 영상명 | 일자 및 장소 | 연설자 | 자료 분류 및 매체 특성 | 아카이브 소장 기관 및 카탈로그 ID | 검증 상태 | 역사적 맥락 및 사료 비판 주의점 |\n| --- | --- | --- | --- | --- | --- | --- |\n| 01. 시카고 '격리 연설' (Quarantine Speech) | 1937-10-05 / 일리노이주 시카고 아우터 드라이브 브리지 | 프랭클린 D. 루스벨트 | 유형 A (당대 유성 뉴스릴 + 라디오 녹음 완본) | NARA Motion Picture / FDR Presidential Library — 개별 카탈로그 ID 미확인 (원문 아카이브 조회 필요) | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 중일전쟁 전면화와 에티오피아·스페인 위기 속에서 침략국(일·독·이)을 \"전염병처럼 국제사회가 격리(Quarantine)해야 한다\"고 선언하며 미국 고립주의에 첫 공개 도전장을 던진 연설. 그러나 국내 반전 여론의 거센 역풍을 맞아 루스벨트는 직후 한 발 물러섰으며, 야외 단상 연설이라 당대 뉴스릴 유성 영상이 비교적 선명하게 현존 (출처: S1, S2) |\n| 02. 노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy) | 1940-12-29 / 백악관 외교접견실 | 프랭클린 D. 루스벨트 | 유형 B (당대 3대 네트워크 라디오 완본 + 뉴스릴용 핵심 구절 별도 촬영본) | FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 영국이 나치에 홀로 맞서고 외환이 고갈된 위기에서 \"우리는 민주주의의 위대한 병기창이 되어야 한다\"며 랜드리스(무기대여법) 추진의 명분을 세운 연설. 생방송 마이크 앞에는 뉴스릴 카메라 반입이 제한되어, 뉴스릴에 등장하는 \"We must be the great arsenal of democracy\" 영상은 방송 전후 뉴스릴 카메라를 위해 별도 낭독·촬영한 테이크이므로 라디오 원본 음성과 억양·문맥을 구분해야 함 (출처: S1, S2, S3) |\n| 03. '4대 자유' 연두교서 (Four Freedoms Speech) | 1941-01-06 / 워싱턴 연방의회 하원 본회의장 | 프랭클린 D. 루스벨트 | 유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송) | NARA / Library of Congress / FDR Library — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 언론·표현의 자유, 신앙의 자유, 결핍으로부터의 자유, 공포로부터의 자유라는 4대 인류 보편 가치를 제시하며 미국의 반파시즘 참전·전후 유엔 인권선언의 이념적 기둥을 세운 연두교서. 의회 본회의장 연단 정면 카메라로 촬영된 당대 동시녹음 영상이 온전히 보존(훗날 노먼 록웰의 4부작 전시채권 포스터로 대중화) (출처: S1, S2) |\n| 04. 아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech) | 1941-09-11 / 아이오와주 디모인 콜리세움 | 찰스 A. 린드버그 | 유형 B (당대 라디오 방송 녹음 완본 + 뉴스릴 단편) | NARA / Library of Congress / Minnesota Historical Society — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 80만 회원 아메리카 퍼스트 위원회(AFC) 간판 연사 린드버그가 미국을 전쟁으로 몰아넣는 3대 세력으로 \"영국, 유대인, 루스벨트 행정부\"를 공개 지목해 전국적 반유대주의 파문을 일으키며 미국 고립주의 운동의 도덕적 파산을 자초한 결정적 연설. 라디오 육성 녹음이 현존하며, 온라인 유포본 중 일부는 연설 전문이 아닌 핵심 3대 세력 지목 대목만 발췌 편집됨 (출처: S2, S3) |\n| 05. 진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy Speech) | 1941-12-08 (12:30~12:37 EST) / 워싱턴 연방의회 합동회의 | 프랭클린 D. 루스벨트 | 유형 A (미국 현대사 최다 시청 유성 뉴스릴 완본 + 4대 네트워크 동시 라디오) | NARA RG 111 / FDR Presidential Library / Universal·Movietone News — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 진주만 기습 익일 정오, 루스벨트가 장남 제임스(해병 대위)의 팔을 붙잡고 쇠보조기에 의지해 연단에 올라 단 6분 30초 만에 대일 선전포고를 요청(\"1941년 12월 7일 — 치욕으로 기억될 날\")한 20세기 최고 명연설 중 하나. 미 전체 라디오 보유 가구의 약 79~81%(약 6,000만~6,200만 명)가 청취한 역사상 최고 라디오 청취율 기록. 루스벨트가 초고의 'world history'를 직접 연필로 지우고 'infamy'로 고친 원고와 완본 유성 영상이 모두 현존 (출처: S1, S2, S3) |\n| 06. 진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan) | 1941-12-09 (22:00 EST) / 백악관 외교접견실 | 프랭클린 D. 루스벨트 | 유형 B (당대 라디오 녹음 완본; 동시 영상 부재) | FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 대일 선전포고 익일 밤 26분간 진행된 전시 최초의 노변정담. 진주만 피해를 솔직히 시인하는 한편 \"독일·이탈리아도 일본과 동일한 침략 음모의 공범\"이라 못 박아, 이틀 뒤 독일의 대미 선전포고 이전부터 미국 국민에게 '유럽·태평양 양면 장기 총력전'을 각인시킴. 음성 전용 사료이며 유튜브 등 영상 클립은 진주만 폭격 뉴스릴을 후대 합성한 것 (출처: S1, S2) |\n| 07. 호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return) | 1942-03-20 / 남호주 테로위(Terowie) 기차역 (재발표: 애들레이드·멜버른) | 더글러스 맥아더 | 유형 D (최초 발언 현장 영상·음성 부재) / 직후 유형 B·A (애들레이드·멜버른 재발표 녹음·뉴스릴) | MacArthur Memorial Archives / National Film and Sound Archive of Australia — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 루스벨트 명령으로 필리핀 코레히도르를 탈출해 호주에 도착한 맥아더가 궤간이 달라 기차를 갈아타던 사막 간이역 테로위에서 기자들에게 \"나는 바탄을 빠져나왔고, 반드시 돌아갈 것이다(I came through and I shall return)\"라고 한 최초 발언은 현장 영상·음성이 전혀 없음. 대중에 알려진 육성·뉴스릴은 직후 애들레이드 기자회견과 멜버른 도착 시 다시 낭독·녹음한 것이며, OWI가 \"I\"를 \"We\"로 고치려 하자 맥아더가 필리핀 민중과의 개인적 약속이라며 끝까지 거부한 일화가 유명 (출처: S1, S5) |\n| 08. 카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender) | 1943-01-24 / 모로코 카사블랑카 안파 호텔 정원 | 프랭클린 D. 루스벨트 (윈스턴 처칠 배석) | 유형 A (당대 미·영 합동 유성 뉴스릴 + 라디오 녹음) | NARA RG 111 / FDR Library / IWM — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 북아프리카 카사블랑카 연합국 정상회담 폐막 야외 기자회견에서 루스벨트가 남북전쟁 그랜트 장군을 인용하며 추축국(독·이·일)에 대한 '무조건항복(Unconditional Surrender)' 원칙을 전격 선언한 당대 유성 영상. 배석한 처칠이 사전에 최종 합의되지 않았던 이 선언을 듣고 놀라면서도 즉각 고개를 끄덕이며 동조하는 표정이 당대 필름에 그대로 포착됨 (출처: S1, S2) |\n\n<a id=\"tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건\"></a>\n### 3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)\n\n| 연설명 / 영상명 | 일자 및 장소 | 연설자 | 자료 분류 및 매체 특성 | 아카이브 소장 기관 및 카탈로그 ID | 검증 상태 | 역사적 맥락 및 사료 비판 주의점 |\n| --- | --- | --- | --- | --- | --- | --- |\n| 09. 미 제3군 출정 훈시 연설 (Patton's Speech to the Third Army) | 1944-05-31 ~ 06-05 (복수 회차) / 영국 남부 제3군 각 사단 주둔지 | 조지 S. 패튼 주니어 | 유형 D (당대 영상·음성 녹음 전무 — 1970년 영화 《패튼》 극화 오인 대표 사례) | Patton Papers (Library of Congress) / 참석 장병 필기·회고록 — 영상·음성 원판 부존재 | [문헌·아카이브 메타데이터 기반 - 원문 기록 부존재 확인 / 인적 검토 대기] | 노르망디 상륙 직전 패튼이 영국 주둔 제3군 예하 사단들을 순회하며 쏟아낸 거친 비속어 섞인 즉흥 훈시(\"조국을 위해 죽는 바보는 전쟁에서 못 이긴다. 저 불쌍한 적군 놈이 제 조국을 위해 죽게 만들어라\"). 보안상 기자·카메라·녹음기가 전면 배제되어 당대 영상과 육성은 단 1초도 존재하지 않음. 현대에 널리 퍼진 대형 성조기 앞 영상은 1970년 영화 《패튼》 오프닝(배우 조지 C. 스콧 연기, 비속어 대폭 순화)이며, 원문 역시 참석자들 기억에 따라 복수 판본이 존재 (출처: S5) |\n| 10. D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트) | 1944-06-06 (아이젠하워 사전 녹음 06-05 / 루스벨트 06-06 22:00 EWT) / 런던 SHAEF · 백악관 | 드와이트 D. 아이젠하워 & 프랭클린 D. 루스벨트 | 유형 C (아이젠하워: 06-05 사전 녹음 라디오 + 별도 뉴스릴 유성 촬영) / 유형 B (루스벨트: 라디오 생방송 완본) | NARA RG 111 / Eisenhower Library / FDR Library — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 아이젠하워의 \"위대한 십자군에 나서려 한다... 오직 완전한 승리뿐(Full victory — nothing else)\" 라디오 방송은 실제 상륙 전날 밤(6월 5일) 사전 녹음해 6월 6일 오전 송출했고, 별도의 뉴스릴 유성 카메라 앞에서 다시 낭독한 영상도 현존(장병에게 배포된 인쇄 포고문과 방송 대본은 동일). 같은 날 밤 루스벨트는 전쟁 보고 대신 6분간의 '국민 합동 기도문'을 라디오 생방송으로 낭독해 미국 전역의 숙연한 단결을 이끌어냄 (출처: S1, S2, S5) |\n| 11. 필리핀 레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned) | 1944-10-20 / 필리핀 레이테섬 팔로(Palo) 레드비치 | 더글러스 맥아더 | 유형 A / C (미 육군 통신대 35mm·16mm 당대 필름 + 해변 이동식 트럭 송신기 육성 녹음) | NARA RG 111 / MacArthur Memorial Archives — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 1942년 약속 후 2년 7개월 만에 필리핀에 귀환한 맥아더가 무릎까지 바닷물에 잠긴 채 상륙해 폭우 속 마이크를 잡고 \"필리핀 국민 여러분, 내가 돌아왔습니다(People of the Philippines: I have returned)\"라고 낭독한 세기의 홍보 영상·육성 사료. 상륙정(LCPR)이 모래톱에 걸려 실제 걸어 나온 장면은 당일 사실이나, 이후 다른 상륙 해변(타클로반 등)을 순회하며 유사 장면이 반복 촬영되면서 '재촬영 연출' 논쟁이 이어짐 (출처: S1, S5) |\n| 12. 얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설) | 1945-03-01 / 워싱턴 연방의회 합동회의 | 프랭클린 D. 루스벨트 | 유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송 — 루스벨트 최후 의회 영상) | NARA / FDR Presidential Library / Movietone·Universal News — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 1945-02 얄타 회담을 마치고 극도로 쇠약해진 루스벨트가 서거 42일 전 의회에 복귀해 보고한 최후의 대연설. 12년 재임 중 단 한 번도 언급하지 않았던 자신의 장애를 깨고, 연단 아래 탁자에 앉은 채 \"다리에 10파운드(4.5kg) 쇠붙이를 차고 서서 말하지 못해 양해를 구한다\"고 공개 시인하며 즉흥 애드리브를 섞어 55분간 연설. 화면 속 핼쑥해진 안색과 떨리는 손이 대통령의 임박한 죽음을 생생히 증언 (출처: S1, S2, S4) |\n| 13. 유럽 전승(VE-Day) 선포 연설 | 1945-05-08 (09:00 EWT) / 백악관 집무실(Oval Office) | 해리 S. 트루먼 | 유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송) | NARA / Truman Presidential Library — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 취임 26일 만에 독일 무조건항복을 맞은 트루먼 대통령(마침 본인의 61세 생일)이 집무실 책상에서 \"자유의 깃발이 유럽 전역에 휘날린다\"면서도 \"태평양 전쟁이 끝날 때까지 승리는 절반뿐\"이라며 긴장 유지를 호소한 당대 유성 뉴스릴. 루스벨트의 웅장한 귀족적 발성과 대비되는 트루먼 특유의 단정하고 투박한 미주리 억양이 뚜렷이 기록됨 (출처: S1, S2) |\n| 14. 히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09) | 1945-08-06 (대서양 USS Augusta 발신) / 1945-08-09 (백악관 귀국 직후) | 해리 S. 트루먼 | 유형 B / A (08-06 당일은 백악관 서면 대독; 유명 육성 영상은 08-09 귀국 직후 뉴스릴 별도 촬영본!) | NARA / Truman Presidential Library / Paramount·Movietone News — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 가장 빈번히 시점이 혼동되는 핵심 사료. 1945-08-06 히로시마 투하 직후 트루먼은 포츠담 회담에서 귀항하던 순양함 오거스타호 선상에 있었으므로, 당일 오전 백악관 공보비서 에벤 에이어스가 사전 준비된 대통령 서면 성명을 기자들에게 낭독·배포함. 오늘날 다큐와 온라인에 \"8월 6일 트루먼 발표\"로 널리 도는 \"Sixteen hours ago an American airplane dropped one bomb on Hiroshima...\" 유성 뉴스릴은 귀국 직후인 8월 9일 백악관에서 뉴스릴 카메라를 위해 트루먼이 8월 6일 성명문을 사후 낭독·촬영한 것이며, 같은 날 밤 10시(나가사키 투하 당일) 라디오로 포츠담·원폭 대국민 보고 연설을 별도 생방송함 (출처: S1, S2, S4) |\n| 15. 일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견) | 1945-08-14 (19:00 EWT) / 백악관 집무실 | 해리 S. 트루먼 | 유형 A / B (집무실 발표 뉴스릴·기자회견 음성 + 타임스스퀘어 환호 군중 당대 영상) | NARA / Truman Presidential Library / Universal Newsreel — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 스위스 중재를 통해 일본의 포츠담 선언 수락 전문을 접수한 트루먼이 백악관에 운집한 기자단 앞에서 공식 항복 수락과 맥아더의 연합국 최고사령관(SCAP) 임명을 선언한 순간. 직후 뉴욕 타임스스퀘어 등 미 전역으로 쏟아져 나온 수백만 군중의 환호 뉴스릴(앨프리드 아이젠슈타트의 키스 사진과 동일 시점)이 결합되어 제2차 세계대전 종전의 상징 영상으로 보존 (출처: S1, S2) |\n| 16. 도쿄만 전함 미주리호 일본 항복문서 조인식 및 종전 연설 (\"오늘 총성은 멎었다\") | 1945-09-02 (09:00~09:25 JST) / 도쿄만 미 전함 미주리(USS Missouri, BB-63) 갑판 | 더글러스 맥아더 (배석: 니미츠·시게미쓰 마모루·우메즈 요시지로 등) | 유형 A (미 육·해군 촬영반 흑백·컬러 당대 유성 영상 완본 + 전 세계 라디오 생중계) | NARA RG 111 / RG 80 / MacArthur Memorial — 개별 카탈로그 ID 미확인 | [문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기] | 인류 최대 전쟁의 공식 종막을 기록한 최고 밀도의 당대 유성 시청각 사료. 맥아더의 2분 30초 개회사(\"과거의 유혈과 학살에서 더 나은 세계가 탄생하길 기원한다\")와 시게미쓰·우메즈·맥아더(웨인라이트·퍼시벌 배석)·니미츠·연합국 대표단 서명 장면, 직후 미주리호 상공을 뒤덮은 B-29·함재기 대규모 편대 비행, 그리고 서명 직후 선상 라디오 대국민 연설(\"오늘 총성은 멎었다 — Today the guns are silent\")까지 흑백·컬러 당대 필름으로 완본 보존 (출처: S1, S2, S5) |\n\n<a id=\"tb-us-10-4-현대-유통-6대-오인-왜곡-검열-사례-매트릭스\"></a>\n## 4. 현대 유통 6대 오인 · 왜곡 · 검열 사례 매트릭스\n\n| 오인 · 왜곡 · 검열 유형 | 대표 사례 | 대중적 오인 또는 조작 내용 | 사료 비판적 사실 확인 (진실) |\n| --- | --- | --- | --- |\n| 1. 할리우드 영화 극화의 아카이브 오인 | 조지 S. 패튼 제3군 출정 연설 (1944-06) | 초대형 성조기 앞에서 권총을 차고 연설하는 패튼의 영상·음성이 1944년 실제 기록으로 온라인 유통 | 당대 영상·음성은 단 1초도 존재하지 않음. 해당 장면은 1970년 영화 《패튼》 오프닝에서 배우 조지 C. 스콧이 비속어를 정화한 각본으로 연기한 극화 장면 (출처: S5) |\n| 2. 사후 뉴스릴 재촬영 시점 혼동 | 트루먼 히로시마 원폭 투하 발표 영상 (1945-08-06 vs 08-09) | \"16시간 전 미군기가 히로시마에 폭탄 1발을 투하했다\"고 말하는 트루먼 유성 영상이 8월 6일 당일 생방송으로 오인 | 8월 6일 당시 트루먼은 대서양 순양함 오거스타호 선상에 있었으므로 백악관 공보비서가 서면 대독. 유명 유성 뉴스릴은 트루먼 귀국 직후인 8월 9일 백악관에서 뉴스릴 카메라용으로 사후 낭독·촬영한 영상 (출처: S2, S4) |\n| 3. 대통령 장애 시각 검열 ('화려한 기만') | 루스벨트 전시 뉴스릴 전반 vs 1945-03-01 얄타 보고 연설 | 루스벨트가 전시 중 건강한 다리로 서서 연설한 것처럼 대중이 인식(실제 휠체어 이동 영상 극소수) | 백악관 비밀경호국과 언론의 암묵적 신사협정으로 12년간 루스벨트의 휠체어·보조기 촬영을 철저히 배제(위반 사진사 필름 압수 사례 포함). 1945-03-01 의회 착석 연설이 유일한 공식 육성 시인 (출처: S2, S4) |\n| 4. 라디오 생방송 vs 뉴스릴 별도 테이크 혼선 | 루스벨트 '민주주의의 병기창'(1940-12-29) 등 노변정담 | 뉴스릴에 나오는 루스벨트 백악관 착석 영상이 실제 라디오 생방송 당시 동시 촬영된 것으로 오인 | 백악관 외교접견실 라디오 생방송에는 소음이 큰 35mm 영화 카메라 반입이 제한되어, 뉴스릴용 핵심 발췌분은 방송 직전·직후 별도 조명 하에 재낭독·촬영한 테이크가 다수 존재 (출처: S1, S3) |\n| 5. 전선 홍보 촬영의 '재촬영 연출' 논쟁 | 맥아더 레이테섬 상륙 영상 (1944-10-20) | 맥아더가 홍보 사진을 위해 상륙 장면을 여러 차례 일부러 다시 찍었다는 단정적 비판 vs 완전 우연설 | 1944-10-20 팔로 레드비치 최초 상륙 시 LCPR이 모래톱에 걸려 실제 걸어 나온 장면은 사실이나, 같은 날 오후 타클로반 등 다른 해변 상륙 지점을 연달아 방문하며 육군 통신대가 유사 장면을 반복 촬영해 논란 촉발 (출처: S5) |\n| 6. 사전 녹음 시점 및 '실패 대비 메모' 혼동 | 아이젠하워 D-Day 성명 (1944-06-06) | D-Day 아침 현장에서 실시간 중계한 영상이거나, 유명한 상륙 실패 사임 메모도 육성 녹음이 있다고 오인 | D-Day 라디오 성명과 뉴스릴은 상륙 전날 밤(6월 5일) 런던에서 사전 녹음·촬영해 6월 6일 송출. \"상륙이 실패했다면 전적으로 내 책임\" 메모는 주머니에 넣었던 자필 종이 메모(날짜도 'July 5'로 오기)로 육성·영상 부재 (출처: S5) |\n\n<a id=\"tb-us-10-5-미국-전시-방송-뉴스릴-owi-할리우드-선전-체계-분석-및-4대국-비교\"></a>\n## 5. 미국 전시 방송 · 뉴스릴 · OWI · 할리우드 선전 체계 분석 및 4대국 비교\n\n<a id=\"tb-us-10-5-1-상업-미디어-자율-협력과-owi-진실의-전략-할리우드-거장들의-기록영화\"></a>\n### 5.1 상업 미디어 자율 협력과 OWI '진실의 전략' · 할리우드 거장들의 기록영화\n\n나치 독일의 선전성(RMVP)이 언론·라디오·영화 전체를 국가 독점 통제한 것과 달리, 미국은 전시에도 3대 상업 라디오 네트워크(NBC·CBS·MBS)와 5대 상업 뉴스릴(매주 미 전역 1만 6,000여 극장에서 약 8,000만~9,000만 명 관람)의 민간 소유 구조를 유지한 채, 전시정보국(OWI, 엘머 데이비스)과 검열국(바이런 프라이스)의 자발적 검열 강령을 통해 총력전 홍보 체제를 구축했다 (출처: S3, S6).\n\n특히 미 육·해군은 할리우드 일급 영화감독들을 대거 군 장교로 임관시켜 현대 전쟁 다큐멘터리의 문법을 완성했다. 프랭크 카프라(Frank Capra) 육군 대령은 신병 교육용 7부작 시리즈 《우리가 싸우는 이유(Why We Fight, 1942~1945)》에서 나치 선전영화 《의지의 승리》 등 적국 뉴스릴을 역편집해 반파시즘 명분을 극대화했고, 존 포드(미드웨이 해전 직접 피격 부상 속 컬러 촬영 《The Battle of Midway》), 윌리엄 와일러(B-17 실전 동승 촬영 《The Memphis Belle》), 존 휴스턴(이탈리아 전선 《The Battle of San Pietro》 및 참전용사 PTSD 다큐 《Let There Be Light》 — 군부에 의해 1980년까지 공개 보류)이 전선의 현실과 전쟁의 상흔을 필름에 남겼다 (출처: S6).\n\n<a id=\"tb-us-10-5-2-제2차-세계대전-4대국-전시-연설-영상-방송-사료-체계-비교-미-독-영-프\"></a>\n### 5.2 제2차 세계대전 4대국 전시 연설 영상 · 방송 사료 체계 비교 (미 · 독 · 영 · 프)\n\n| 비교 평가 축 | 미국 (US) | 독일 (DE) | 영국 (GB) | 프랑스 (FR) |\n| --- | --- | --- | --- | --- |\n| 방송 · 뉴스릴 운영 주체 | 민간 3대 라디오(NBC·CBS·MBS) + 5대 상업 뉴스릴 + OWI·군 촬영반의 자발적 민관 협력 | 제국국민계몽선전부(RMVP, 괴벨스) 단일 국영 독점 (UFA·독일 주간뉴스·선전중대 PK) | 공영 BBC 단일 라디오 + 상업 뉴스릴(British Pathé·Movietone) + 정보부(MOI)·왕립영화부 | 1940~44년 3분할 전파전 (비시 국영방송 vs 파리 독일 점령 Radio-Paris vs 런던 BBC 자유프랑스) |\n| 당대 유성 영상 보존 밀도 | 최상 (백악관·연방의회·전선·미주리호까지 당대 동시녹음 유성 영상·컬러 필름 최다 보존) | 상 (1934~43년 제국의회·스포츠궁전 풍부; 1944~45년 말기에는 음성 전용·무성 필름으로 급감) | 중·하 (하원 본회의장 촬영·녹음 전면 금지로 1940년 처칠 3대 하원 명연설 당대 영상·육성 전무) | 하·중 (6·18 드 골 호소 원본 전무, 1940~42년 라디오 음성 위주 → 1944-08 파리 해방 영상 풍부) |\n| 대표적 사료 왜곡 · 검열 함정 | 루스벨트 장애 시각 은폐('화려한 기만'), 08-06 vs 08-09 트루먼 시점 오인, 패튼 1970 영화 극화 오인 | 《의지의 승리》 스튜디오 재촬영·스포츠궁전 동원 청중 연출, 1945-03-20 최후 영상 날짜 오표기 | 처칠 1949년 Decca 사후 재녹음과 1942년 노먼 셸리 대역 음반의 당대 방송 오인 | 드 골 6·18 호소 원본 부재(6·22 방송·포스터 대체), 콩피에뉴 '히틀러 춤' 연합군 역선전 루프 조작 |\n| 사료 접근성 및 아카이브 | NARA(RG 111/208/80)·대통령도서관(FDR·Truman)·LOC — 공공 영역(Public Domain) 개방도 최고 | Bundesarchiv-Filmarchiv · DRA — 전범·선전물 맥락 주석 병행 관리 | IWM · BBC Archives · British Pathé — 체계적 디지털화 및 권리 관리 | INA · ECPAD · Cinémathèque — 비시·레지스탕스·자유프랑스 교차 보존 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "National Archives and Records Administration (NARA) — Motion Picture, Sound, and Video Holdings (RG 111 Signal Corps, RG 80 Navy, RG 208 OWI) & Presidential Libraries (FDR / Truman / Eisenhower)",
+        "author": "U.S. National Archives (NARA)",
+        "date": "1937~1945 (상시 갱신)",
+        "url_or_id": "NARA Online Catalog / FDR·Truman Presidential Library 공식 아카이브",
+        "locator": "16개 연설별 공식 필름 릴·음반 카탈로그 ID 및 재생 시간 원문 직접 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "National Archives and Records Administration (NARA) — Motion Picture, Sound, and Video Holdings (RG 111 Signal Corps, RG 80 Navy, RG 208 OWI) & Presidential Libraries (FDR / Truman / Eisenhower)",
+          "작성 주체": "U.S. National Archives (NARA)",
+          "작성일": "1937~1945 (상시 갱신)",
+          "URL 또는 식별자": "NARA Online Catalog / FDR·Truman Presidential Library 공식 아카이브",
+          "페이지·표·문서번호": "16개 연설별 공식 필름 릴·음반 카탈로그 ID 및 재생 시간 원문 직접 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "The American Presidency Project (UCSB) & Freedom from Fear: The American People in Depression and War, 1929–1945",
+        "author": "John Woolley & Gerhard Peters / David M. Kennedy",
+        "date": "1999~현재",
+        "url_or_id": "UC Santa Barbara / Oxford Univ. Press",
+        "locator": "루스벨트·트루먼 공식 연설문 원문, 1941-12-08 초고 수정('infamy'), 1945-03-01 얄타 연설·08-06/08-09 원폭 성명 원문 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "The American Presidency Project (UCSB) & Freedom from Fear: The American People in Depression and War, 1929–1945",
+          "작성 주체": "John Woolley & Gerhard Peters / David M. Kennedy",
+          "작성일": "1999~현재",
+          "URL 또는 식별자": "UC Santa Barbara / Oxford Univ. Press",
+          "페이지·표·문서번호": "루스벨트·트루먼 공식 연설문 원문, 1941-12-08 초고 수정('infamy'), 1945-03-01 얄타 연설·08-06/08-09 원폭 성명 원문 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "The Golden Web: A History of Broadcasting in the United States, 1933–1953 & The American Newsreel: A Complete History, 1911–1967",
+        "author": "Erik Barnouw / Raymond Fielding",
+        "date": "1968 / 1972 (2006 개정)",
+        "url_or_id": "Oxford Univ. Press / McFarland",
+        "locator": "NBC·CBS·MBS 청취율(진주만 79~81%)·5대 뉴스릴 관람객·노변정담 뉴스릴 별도 재촬영 관행 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "The Golden Web: A History of Broadcasting in the United States, 1933–1953 & The American Newsreel: A Complete History, 1911–1967",
+          "작성 주체": "Erik Barnouw / Raymond Fielding",
+          "작성일": "1968 / 1972 (2006 개정)",
+          "URL 또는 식별자": "Oxford Univ. Press / McFarland",
+          "페이지·표·문서번호": "NBC·CBS·MBS 청취율(진주만 79~81%)·5대 뉴스릴 관람객·노변정담 뉴스릴 별도 재촬영 관행 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "FDR's Splendid Deception & Truman & Prompt and Utter Destruction",
+        "author": "Hugh Gregory Gallagher / David McCullough / J. Samuel Walker",
+        "date": "1985 / 1992 / 1997",
+        "url_or_id": "Vandamere Press / Simon & Schuster / UNC Press",
+        "locator": "루스벨트 장애 시각 은폐 협정·1945-03-01 10파운드 쇠붙이 발언·1945-08-06 오거스타호 vs 08-09 뉴스릴 촬영 경위 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "FDR's Splendid Deception & Truman & Prompt and Utter Destruction",
+          "작성 주체": "Hugh Gregory Gallagher / David McCullough / J. Samuel Walker",
+          "작성일": "1985 / 1992 / 1997",
+          "URL 또는 식별자": "Vandamere Press / Simon & Schuster / UNC Press",
+          "페이지·표·문서번호": "루스벨트 장애 시각 은폐 협정·1945-03-01 10파운드 쇠붙이 발언·1945-08-06 오거스타호 vs 08-09 뉴스릴 촬영 경위 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "American Caesar (MacArthur) · Patton: A Genius for War · Crusade in Europe (Eisenhower)",
+        "author": "William Manchester / Carlo D'Este / Dwight D. Eisenhower",
+        "date": "1948~1995",
+        "url_or_id": "Little, Brown / HarperCollins / Doubleday",
+        "locator": "맥아더 테로위역 및 레이테 팔로 해변 촬영 경위·패튼 제3군 연설 복수 판본·아이젠하워 D-Day 사전 녹음 및 July 5 사임 메모 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "American Caesar (MacArthur) · Patton: A Genius for War · Crusade in Europe (Eisenhower)",
+          "작성 주체": "William Manchester / Carlo D'Este / Dwight D. Eisenhower",
+          "작성일": "1948~1995",
+          "URL 또는 식별자": "Little, Brown / HarperCollins / Doubleday",
+          "페이지·표·문서번호": "맥아더 테로위역 및 레이테 팔로 해변 촬영 경위·패튼 제3군 연설 복수 판본·아이젠하워 D-Day 사전 녹음 및 July 5 사임 메모 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Five Came Back: A Story of Hollywood and the Second World War & Hollywood Goes to War",
+        "author": "Mark Harris / Clayton R. Koppes & Gregory D. Black",
+        "date": "2014 / 1987",
+        "url_or_id": "Penguin Press / Free Press",
+        "locator": "OWI·카프라 Why We Fight·존 포드 미드웨이·와일러 멤피스 벨·존 휴스턴 산 피에트로 및 Let There Be Light 군부 보류 기록 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Five Came Back: A Story of Hollywood and the Second World War & Hollywood Goes to War",
+          "작성 주체": "Mark Harris / Clayton R. Koppes & Gregory D. Black",
+          "작성일": "2014 / 1987",
+          "URL 또는 식별자": "Penguin Press / Free Press",
+          "페이지·표·문서번호": "OWI·카프라 Why We Fight·존 포드 미드웨이·와일러 멤피스 벨·존 휴스턴 산 피에트로 및 Let There Be Light 군부 보류 기록 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "1941-12-08 루스벨트 '치욕의 날' 연설 미국 라디오 청취율 및 청취자 수",
+        "출처별 수치 / 해석": "당대 후퍼(Hooper) 라디오 시청률 조사(S3): 미 라디오 보유 가구의 약 79~81% 청취(약 6,000만~6,200만 명) vs 일부 현대 추정: 직장·학교·공공장소 단체 청취까지 합산 시 8,000만 명 이상(전체 미국 인구 1.33억 명의 60% 이상)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "전화 표본 가구 조사(Hooper Rating 79~81%) 기준과 정오 시간대 학교·공장·상점·군부대 확성기 집단 청취 인원 포함 여부 차이"
+      },
+      {
+        "항목": "1945-08-06 vs 08-09 트루먼 히로시마 원폭 발표 뉴스릴 영상의 실제 촬영 시점",
+        "출처별 수치 / 해석": "다수 대중 영상·온라인 아카이브: \"1945-08-06 트루먼 대통령 히로시마 발표\"로 표기 vs 트루먼 대통령도서관·1차 일정 기록(S1, S4): 8월 6일 오전 트루먼은 대서양 순양함 오거스타호 선상에 있어 백악관 서면 대독만 이루어졌고, 현존 트루먼 육성 뉴스릴(\"Sixteen hours ago...\")은 귀국 직후인 1945-08-09 백악관 잔디/집무실 촬영본",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "8월 6일 발표된 공식 성명문 텍스트를 트루먼이 3일 뒤 귀국해 뉴스릴 카메라 앞에서 원문 그대로 재낭독했기 때문에, 연설문 날짜(08-06)와 실제 촬영 날짜(08-09)가 후대 편집에서 혼동됨"
+      },
+      {
+        "항목": "1944-10-20 맥아더 필리핀 레이테섬 상륙 영상의 '재촬영 연출' 논란",
+        "출처별 수치 / 해석": "비판적 종군기자·역사가(S5 일부): 맥아더가 홍보 효과를 극대화하기 위해 물속을 걸어 나오는 장면을 여러 차례 일부러 다시 찍었다고 비판 vs 칼 마이던스·게이타노 파일라 등 현장 촬영자 및 현대 검증: 최초 팔로 레드비치 상륙 시 해군 상륙정(LCPR)이 모래톱에 걸려 실제 걸어 나온 장면이 맞으며, 당일 오후 다른 해변 상륙 지점을 순회할 때 동일 장면이 반복 촬영되면서 '재촬영설'로 확산",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "단일 해변에서의 '반복 연기'와 당일 여러 해변 상륙 시찰 과정의 '복수 촬영'이 전후 반맥아더 언론 비평 속에서 혼재됨"
+      },
+      {
+        "항목": "프랭클린 D. 루스벨트 '노변정담(Fireside Chats)' 공식 총 회차",
+        "출처별 수치 / 해석": "FDR 대통령도서관·주류 공식 집계(S1, S2): 총 30회(1933-03-12 ~ 1944-06-12; 이 중 1939-09 이후 전시 관련 17회) vs 일부 연구자 집계: 1944-06-06 D-Day 기도문을 별도 포함할지 여부에 따라 30회 또는 31회(1945-01-06 연두교서 요약 방송 포함 시 31회)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "백악관이 공식 'Fireside Chat' 번호를 부여한 방송과 일반 라디오 대국민 연설/기도문의 분류 경계 차이"
+      },
+      {
+        "항목": "1944년 5~6월 조지 패튼 제3군 출정 연설의 회차 및 공식 원문",
+        "출처별 수치 / 해석": "참석 장병·참모 필기(S5): 패튼은 1944년 5월 말~6월 초 영국에서 제3군 예하 사단별로 최소 4~6회 이상 즉흥 연설을 수행했고, 원문은 고도의 성적·군대 비속어가 가득한 구두 연설이었음 vs 1970년 영화 《패튼》 각본: 여러 회차의 핵심 문장을 통합하고 방송·상영 심의에 맞춰 비속어를 대폭 순화한 문학적 재구성본",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "당대 속기록이나 녹음 원반이 전혀 없어 참석자 사후 메모(예: 찰스 코드먼·존 킨 등)와 프랜시스 포드 코폴라 영화 각본 간 문구 편차가 필연적으로 발생"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-516",
+        "doc_id": "US_10-speech-videos",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-516: 본 문서 수록 미국 전시 핵심 연설 16건의 실제 당대 유성 필름 및 라디오 육성 원반에 대한 직접 시청·청취 대조(외부 스트리밍 제한 세션으로 [원문 영상/음성 미열람 / 인적 검토 대기] 상태) 필요"
+      },
+      {
+        "issue_id": "ISSUE-517",
+        "doc_id": "US_10-speech-videos",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-517: 16개 항목별 NARA(RG 111 Signal Corps, RG 80 Navy, RG 208 OWI), FDR/Truman/Eisenhower Presidential Libraries, MacArthur Memorial 및 Library of Congress의 정확한 공식 카탈로그 ID·필름 릴 번호·재생 길이(분:초) 원문 조회 및 기입 필요"
+      },
+      {
+        "issue_id": "ISSUE-518",
+        "doc_id": "US_10-speech-videos",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-518: 1945-08-09 트루먼 원폭 뉴스릴 사후 촬영 원판(촬영 장소 집무실 vs 백악관 잔디 세부 확인), 1944-10-20 맥아더 레이테 상륙 필름 릴(팔로 레드비치 vs 타클로반 순회 컷 구분) 및 루스벨트 노변정담 공식 회차(30회 vs 31회) 1차 아카이브 원문 교차검증 필요"
+      },
+      {
+        "issue_id": "ISSUE-519",
+        "doc_id": "US_10-speech-videos",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_10-speech-videos",
+          "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-519: 1941-12-08 진주만 연설 후퍼(Hooper) 청취율(79~81%) 원표, 1940-12-29 '민주주의의 병기창' 라디오 완본 vs 뉴스릴 별도 촬영본 문구 차이, 및 존 휴스턴 《Let There Be Light》 군부 공개 보류 공식 문건(1946~1980) 1차 사료 대조 필요"
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "speech_videos",
+    "items": [
+      {
+        "entity_id": "ent-us-10-001-시카고-격리-연설-quarantine-speech",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "시카고 '격리 연설' (Quarantine Speech)",
+        "date_place": "1937-10-05",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "01",
+          "일자": "1937-10-05",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "시카고 '격리 연설' (Quarantine Speech)",
+          "장소": "일리노이주 시카고",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 라디오·뉴스릴)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-002-노변정담-제16회-민주주의의-병기창-a-9cd1ab",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy)",
+        "date_place": "1940-12-29",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "02",
+          "일자": "1940-12-29",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy)",
+          "장소": "백악관 외교접견실",
+          "자료 분류": "유형 B",
+          "당대 영상 존부": "부분 (뉴스릴 별도 재촬영본)",
+          "당대 육성 존부": "현존 (라디오 완본)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-003-4대-자유-연두교서-four-freed-e12e3b",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "'4대 자유' 연두교서 (Four Freedoms Speech)",
+        "date_place": "1941-01-06",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "03",
+          "일자": "1941-01-06",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "'4대 자유' 연두교서 (Four Freedoms Speech)",
+          "장소": "워싱턴 연방의회 하원",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (완본 유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 라디오·뉴스릴)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-004-아메리카-퍼스트-디모인-반전-연설-de-0555e2",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech)",
+        "date_place": "1941-09-11",
+        "speaker": "찰스 A. 린드버그",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "04",
+          "일자": "1941-09-11",
+          "연설자": "찰스 A. 린드버그",
+          "연설명 (원어 통칭)": "아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech)",
+          "장소": "아이오와주 디모인",
+          "자료 분류": "유형 B",
+          "당대 영상 존부": "부분 (뉴스릴 단편)",
+          "당대 육성 존부": "현존 (당대 라디오 녹음)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-005-진주만-피습-치욕의-날-대일-선전포고-f872b2",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy)",
+        "date_place": "1941-12-08 (12:30 EST)",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "05",
+          "일자": "1941-12-08 (12:30 EST)",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy)",
+          "장소": "워싱턴 연방의회 합동회의",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (완본 유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 라디오·뉴스릴)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-006-진주만-직후-노변정담-제19회-일본과의-9c8f1c",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan)",
+        "date_place": "1941-12-09",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "06",
+          "일자": "1941-12-09",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan)",
+          "장소": "백악관",
+          "자료 분류": "유형 B",
+          "당대 영상 존부": "부재 (사진·외경 합성)",
+          "당대 육성 존부": "현존 (라디오 완본)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-007-호주-테로위역-나는-돌아오겠다-성명-i-7e1f33",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return)",
+        "date_place": "1942-03-20",
+        "speaker": "더글러스 맥아더",
+        "classification": "출처 불명",
+        "classification_raw": "유형 D (직후 유형 B/A 재발표)",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "07",
+          "일자": "1942-03-20",
+          "연설자": "더글러스 맥아더",
+          "연설명 (원어 통칭)": "호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return)",
+          "장소": "남호주 테로위역 / 애들레이드",
+          "자료 분류": "유형 D (직후 유형 B/A 재발표)",
+          "당대 영상 존부": "테로위 현장 부재",
+          "당대 육성 존부": "테로위 현장 부재 (직후 애들레이드 재낭독)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-008-카사블랑카-회담-무조건항복-합동-기자회-a362b3",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender)",
+        "date_place": "1943-01-24",
+        "speaker": "프랭클린 D. 루스벨트 (& 처칠)",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "08",
+          "일자": "1943-01-24",
+          "연설자": "프랭클린 D. 루스벨트 (& 처칠)",
+          "연설명 (원어 통칭)": "카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender)",
+          "장소": "모로코 카사블랑카 안파 호텔",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (당대 유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 녹음)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-009-제3군-출정-훈시-연설-speech-t-46c0c2",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "제3군 출정 훈시 연설 (Speech to the Third Army)",
+        "date_place": "1944-05-31 ~ 06-05",
+        "speaker": "조지 S. 패튼 주니어",
+        "classification": "재연",
+        "classification_raw": "유형 D",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "09",
+          "일자": "1944-05-31 ~ 06-05",
+          "연설자": "조지 S. 패튼 주니어",
+          "연설명 (원어 통칭)": "제3군 출정 훈시 연설 (Speech to the Third Army)",
+          "장소": "영국 남부 각 사단 주둔지",
+          "자료 분류": "유형 D",
+          "당대 영상 존부": "전무 (1970 영화 극화 오인)",
+          "당대 육성 존부": "전무 (참석자 필기·메모만 현존)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-010-d-day-위대한-십자군-명령-아이젠하-dc593d",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트)",
+        "date_place": "1944-06-06",
+        "speaker": "드와이트 D. 아이젠하워 & 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 C(아이젠하워) / B(루스벨트)",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "10",
+          "일자": "1944-06-06",
+          "연설자": "드와이트 D. 아이젠하워 & 루스벨트",
+          "연설명 (원어 통칭)": "D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트)",
+          "장소": "런던 SHAEF / 백악관",
+          "자료 분류": "유형 C(아이젠하워) / B(루스벨트)",
+          "당대 영상 존부": "현존 (아이젠하워 사전 촬영본)",
+          "당대 육성 존부": "현존 (06-05 사전 녹음 / 06-06 생방송)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-011-레이테섬-상륙-및-나는-돌아왔다-해변-5609ef",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned)",
+        "date_place": "1944-10-20",
+        "speaker": "더글러스 맥아더",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A / C",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "11",
+          "일자": "1944-10-20",
+          "연설자": "더글러스 맥아더",
+          "연설명 (원어 통칭)": "레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned)",
+          "장소": "필리핀 레이테 팔로 해변",
+          "자료 분류": "유형 A / C",
+          "당대 영상 존부": "현존 (육군 통신대 필름)",
+          "당대 육성 존부": "현존 (이동 송신기 녹음)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-012-얄타-회담-귀국-의회-보고-연설-생애-983c91",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설)",
+        "date_place": "1945-03-01",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "12",
+          "일자": "1945-03-01",
+          "연설자": "프랭클린 D. 루스벨트",
+          "연설명 (원어 통칭)": "얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설)",
+          "장소": "워싱턴 연방의회 합동회의",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (완본 유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 라디오·뉴스릴)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-013-유럽-전승-ve-day-선포-연설",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "유럽 전승(VE-Day) 선포 연설",
+        "date_place": "1945-05-08",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "13",
+          "일자": "1945-05-08",
+          "연설자": "해리 S. 트루먼",
+          "연설명 (원어 통칭)": "유럽 전승(VE-Day) 선포 연설",
+          "장소": "백악관 집무실",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (당대 유성 뉴스릴)",
+          "당대 육성 존부": "현존 (동시 라디오·뉴스릴)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-014-히로시마-원폭-투하-발표-08-06-포-c96c04",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09)",
+        "date_place": "1945-08-06 & 08-09",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B / A (시점 오인 주의)",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "14",
+          "일자": "1945-08-06 & 08-09",
+          "연설자": "해리 S. 트루먼",
+          "연설명 (원어 통칭)": "히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09)",
+          "장소": "대서양 USS Augusta / 백악관",
+          "자료 분류": "유형 B / A (시점 오인 주의)",
+          "당대 영상 존부": "08-06 부재 → 08-09 귀국 후 뉴스릴 촬영",
+          "당대 육성 존부": "08-06 대독 / 08-09 본인 육성·영상"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-015-일본-무조건항복-수락-발표-vj-day-dd3d6b",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견)",
+        "date_place": "1945-08-14 (19:00 EWT)",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A / B",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "15",
+          "일자": "1945-08-14 (19:00 EWT)",
+          "연설자": "해리 S. 트루먼",
+          "연설명 (원어 통칭)": "일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견)",
+          "장소": "백악관 집무실",
+          "자료 분류": "유형 A / B",
+          "당대 영상 존부": "현존 (회견·타임스스퀘어 뉴스릴)",
+          "당대 육성 존부": "현존 (기자회견·라디오 속보)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-016-도쿄만-전함-미주리호-일본-항복-조인식-dc541c",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "2. 미국 주요 전시 연설 · 영상/음성 사료 총괄 목록표 (16개 항목)",
+        "anchor_id": "tb-us-10-2-미국-주요-전시-연설-영상-음성-사료-총괄-목록표-16개-항목",
+        "title": "도쿄만 전함 미주리호 일본 항복 조인식 및 종전 연설 (\"오늘 총성은 멎었다\")",
+        "date_place": "1945-09-02",
+        "speaker": "더글러스 맥아더 (& 니미츠)",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A",
+        "archive_id_raw": "",
+        "archive_ids": [],
+        "verification_status": "메타데이터 기반(사람 검토 필요)",
+        "needs_human_review": true,
+        "context": "",
+        "raw_columns": {
+          "번호": "16",
+          "일자": "1945-09-02",
+          "연설자": "더글러스 맥아더 (& 니미츠)",
+          "연설명 (원어 통칭)": "도쿄만 전함 미주리호 일본 항복 조인식 및 종전 연설 (\"오늘 총성은 멎었다\")",
+          "장소": "도쿄만 USS Missouri (BB-63)",
+          "자료 분류": "유형 A",
+          "당대 영상 존부": "현존 (흑백·컬러 유성 완본)",
+          "당대 육성 존부": "현존 (전 세계 라디오 생중계)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-017-01-시카고-격리-연설-quaranti-67001d",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "01. 시카고 '격리 연설' (Quarantine Speech)",
+        "date_place": "1937-10-05 / 일리노이주 시카고 아우터 드라이브 브리지",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (당대 유성 뉴스릴 + 라디오 녹음 완본)",
+        "archive_id_raw": "NARA Motion Picture / FDR Presidential Library — 개별 카탈로그 ID 미확인 (원문 아카이브 조회 필요)",
+        "archive_ids": [
+          "NARA Motion"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "중일전쟁 전면화와 에티오피아·스페인 위기 속에서 침략국(일·독·이)을 \"전염병처럼 국제사회가 격리(Quarantine)해야 한다\"고 선언하며 미국 고립주의에 첫 공개 도전장을 던진 연설. 그러나 국내 반전 여론의 거센 역풍을 맞아 루스벨트는 직후 한 발 물러섰으며, 야외 단상 연설이라 당대 뉴스릴 유성 영상이 비교적 선명하게 현존 (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "01. 시카고 '격리 연설' (Quarantine Speech)",
+          "일자 및 장소": "1937-10-05 / 일리노이주 시카고 아우터 드라이브 브리지",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 A (당대 유성 뉴스릴 + 라디오 녹음 완본)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA Motion Picture / FDR Presidential Library — 개별 카탈로그 ID 미확인 (원문 아카이브 조회 필요)",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "중일전쟁 전면화와 에티오피아·스페인 위기 속에서 침략국(일·독·이)을 \"전염병처럼 국제사회가 격리(Quarantine)해야 한다\"고 선언하며 미국 고립주의에 첫 공개 도전장을 던진 연설. 그러나 국내 반전 여론의 거센 역풍을 맞아 루스벨트는 직후 한 발 물러섰으며, 야외 단상 연설이라 당대 뉴스릴 유성 영상이 비교적 선명하게 현존 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-018-02-노변정담-제16회-민주주의의-병기-b6affb",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "02. 노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy)",
+        "date_place": "1940-12-29 / 백악관 외교접견실",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B (당대 3대 네트워크 라디오 완본 + 뉴스릴용 핵심 구절 별도 촬영본)",
+        "archive_id_raw": "FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인",
+        "archive_ids": [],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "영국이 나치에 홀로 맞서고 외환이 고갈된 위기에서 \"우리는 민주주의의 위대한 병기창이 되어야 한다\"며 랜드리스(무기대여법) 추진의 명분을 세운 연설. 생방송 마이크 앞에는 뉴스릴 카메라 반입이 제한되어, 뉴스릴에 등장하는 \"We must be the great arsenal of democracy\" 영상은 방송 전후 뉴스릴 카메라를 위해 별도 낭독·촬영한 테이크이므로 라디오 원본 음성과 억양·문맥을 구분해야 함 (출처: S1, S2, S3)",
+        "raw_columns": {
+          "연설명 / 영상명": "02. 노변정담 제16회 '민주주의의 병기창' (Arsenal of Democracy)",
+          "일자 및 장소": "1940-12-29 / 백악관 외교접견실",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 B (당대 3대 네트워크 라디오 완본 + 뉴스릴용 핵심 구절 별도 촬영본)",
+          "아카이브 소장 기관 및 카탈로그 ID": "FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "영국이 나치에 홀로 맞서고 외환이 고갈된 위기에서 \"우리는 민주주의의 위대한 병기창이 되어야 한다\"며 랜드리스(무기대여법) 추진의 명분을 세운 연설. 생방송 마이크 앞에는 뉴스릴 카메라 반입이 제한되어, 뉴스릴에 등장하는 \"We must be the great arsenal of democracy\" 영상은 방송 전후 뉴스릴 카메라를 위해 별도 낭독·촬영한 테이크이므로 라디오 원본 음성과 억양·문맥을 구분해야 함 (출처: S1, S2, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-019-03-4대-자유-연두교서-four-fr-22bf7f",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "03. '4대 자유' 연두교서 (Four Freedoms Speech)",
+        "date_place": "1941-01-06 / 워싱턴 연방의회 하원 본회의장",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송)",
+        "archive_id_raw": "NARA / Library of Congress / FDR Library — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "언론·표현의 자유, 신앙의 자유, 결핍으로부터의 자유, 공포로부터의 자유라는 4대 인류 보편 가치를 제시하며 미국의 반파시즘 참전·전후 유엔 인권선언의 이념적 기둥을 세운 연두교서. 의회 본회의장 연단 정면 카메라로 촬영된 당대 동시녹음 영상이 온전히 보존(훗날 노먼 록웰의 4부작 전시채권 포스터로 대중화) (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "03. '4대 자유' 연두교서 (Four Freedoms Speech)",
+          "일자 및 장소": "1941-01-06 / 워싱턴 연방의회 하원 본회의장",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / Library of Congress / FDR Library — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "언론·표현의 자유, 신앙의 자유, 결핍으로부터의 자유, 공포로부터의 자유라는 4대 인류 보편 가치를 제시하며 미국의 반파시즘 참전·전후 유엔 인권선언의 이념적 기둥을 세운 연두교서. 의회 본회의장 연단 정면 카메라로 촬영된 당대 동시녹음 영상이 온전히 보존(훗날 노먼 록웰의 4부작 전시채권 포스터로 대중화) (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-020-04-아메리카-퍼스트-디모인-반전-연설-351e33",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "04. 아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech)",
+        "date_place": "1941-09-11 / 아이오와주 디모인 콜리세움",
+        "speaker": "찰스 A. 린드버그",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B (당대 라디오 방송 녹음 완본 + 뉴스릴 단편)",
+        "archive_id_raw": "NARA / Library of Congress / Minnesota Historical Society — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "80만 회원 아메리카 퍼스트 위원회(AFC) 간판 연사 린드버그가 미국을 전쟁으로 몰아넣는 3대 세력으로 \"영국, 유대인, 루스벨트 행정부\"를 공개 지목해 전국적 반유대주의 파문을 일으키며 미국 고립주의 운동의 도덕적 파산을 자초한 결정적 연설. 라디오 육성 녹음이 현존하며, 온라인 유포본 중 일부는 연설 전문이 아닌 핵심 3대 세력 지목 대목만 발췌 편집됨 (출처: S2, S3)",
+        "raw_columns": {
+          "연설명 / 영상명": "04. 아메리카 퍼스트 디모인 반전 연설 (Des Moines Speech)",
+          "일자 및 장소": "1941-09-11 / 아이오와주 디모인 콜리세움",
+          "연설자": "찰스 A. 린드버그",
+          "자료 분류 및 매체 특성": "유형 B (당대 라디오 방송 녹음 완본 + 뉴스릴 단편)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / Library of Congress / Minnesota Historical Society — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "80만 회원 아메리카 퍼스트 위원회(AFC) 간판 연사 린드버그가 미국을 전쟁으로 몰아넣는 3대 세력으로 \"영국, 유대인, 루스벨트 행정부\"를 공개 지목해 전국적 반유대주의 파문을 일으키며 미국 고립주의 운동의 도덕적 파산을 자초한 결정적 연설. 라디오 육성 녹음이 현존하며, 온라인 유포본 중 일부는 연설 전문이 아닌 핵심 3대 세력 지목 대목만 발췌 편집됨 (출처: S2, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-021-05-진주만-피습-치욕의-날-대일-선전-5c9a9a",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "05. 진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy Speech)",
+        "date_place": "1941-12-08 (12:30~12:37 EST) / 워싱턴 연방의회 합동회의",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (미국 현대사 최다 시청 유성 뉴스릴 완본 + 4대 네트워크 동시 라디오)",
+        "archive_id_raw": "NARA RG 111 / FDR Presidential Library / Universal·Movietone News — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA RG"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "진주만 기습 익일 정오, 루스벨트가 장남 제임스(해병 대위)의 팔을 붙잡고 쇠보조기에 의지해 연단에 올라 단 6분 30초 만에 대일 선전포고를 요청(\"1941년 12월 7일 — 치욕으로 기억될 날\")한 20세기 최고 명연설 중 하나. 미 전체 라디오 보유 가구의 약 79~81%(약 6,000만~6,200만 명)가 청취한 역사상 최고 라디오 청취율 기록. 루스벨트가 초고의 'world history'를 직접 연필로 지우고 'infamy'로 고친 원고와 완본 유성 영상이 모두 현존 (출처: S1, S2, S3)",
+        "raw_columns": {
+          "연설명 / 영상명": "05. 진주만 피습 '치욕의 날' 대일 선전포고 요청 연설 (Day of Infamy Speech)",
+          "일자 및 장소": "1941-12-08 (12:30~12:37 EST) / 워싱턴 연방의회 합동회의",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 A (미국 현대사 최다 시청 유성 뉴스릴 완본 + 4대 네트워크 동시 라디오)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA RG 111 / FDR Presidential Library / Universal·Movietone News — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "진주만 기습 익일 정오, 루스벨트가 장남 제임스(해병 대위)의 팔을 붙잡고 쇠보조기에 의지해 연단에 올라 단 6분 30초 만에 대일 선전포고를 요청(\"1941년 12월 7일 — 치욕으로 기억될 날\")한 20세기 최고 명연설 중 하나. 미 전체 라디오 보유 가구의 약 79~81%(약 6,000만~6,200만 명)가 청취한 역사상 최고 라디오 청취율 기록. 루스벨트가 초고의 'world history'를 직접 연필로 지우고 'infamy'로 고친 원고와 완본 유성 영상이 모두 현존 (출처: S1, S2, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-022-06-진주만-직후-노변정담-제19회-일-3959d6",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "06. 진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan)",
+        "date_place": "1941-12-09 (22:00 EST) / 백악관 외교접견실",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B (당대 라디오 녹음 완본; 동시 영상 부재)",
+        "archive_id_raw": "FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인",
+        "archive_ids": [],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "대일 선전포고 익일 밤 26분간 진행된 전시 최초의 노변정담. 진주만 피해를 솔직히 시인하는 한편 \"독일·이탈리아도 일본과 동일한 침략 음모의 공범\"이라 못 박아, 이틀 뒤 독일의 대미 선전포고 이전부터 미국 국민에게 '유럽·태평양 양면 장기 총력전'을 각인시킴. 음성 전용 사료이며 유튜브 등 영상 클립은 진주만 폭격 뉴스릴을 후대 합성한 것 (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "06. 진주만 직후 노변정담 제19회 '일본과의 전쟁' (On the War with Japan)",
+          "일자 및 장소": "1941-12-09 (22:00 EST) / 백악관 외교접견실",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 B (당대 라디오 녹음 완본; 동시 영상 부재)",
+          "아카이브 소장 기관 및 카탈로그 ID": "FDR Presidential Library / NARA — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "대일 선전포고 익일 밤 26분간 진행된 전시 최초의 노변정담. 진주만 피해를 솔직히 시인하는 한편 \"독일·이탈리아도 일본과 동일한 침략 음모의 공범\"이라 못 박아, 이틀 뒤 독일의 대미 선전포고 이전부터 미국 국민에게 '유럽·태평양 양면 장기 총력전'을 각인시킴. 음성 전용 사료이며 유튜브 등 영상 클립은 진주만 폭격 뉴스릴을 후대 합성한 것 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-023-07-호주-테로위역-나는-돌아오겠다-성-1de69f",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "07. 호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return)",
+        "date_place": "1942-03-20 / 남호주 테로위(Terowie) 기차역 (재발표: 애들레이드·멜버른)",
+        "speaker": "더글러스 맥아더",
+        "classification": "출처 불명",
+        "classification_raw": "유형 D (최초 발언 현장 영상·음성 부재) / 직후 유형 B·A (애들레이드·멜버른 재발표 녹음·뉴스릴)",
+        "archive_id_raw": "MacArthur Memorial Archives / National Film and Sound Archive of Australia — 개별 카탈로그 ID 미확인",
+        "archive_ids": [],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "루스벨트 명령으로 필리핀 코레히도르를 탈출해 호주에 도착한 맥아더가 궤간이 달라 기차를 갈아타던 사막 간이역 테로위에서 기자들에게 \"나는 바탄을 빠져나왔고, 반드시 돌아갈 것이다(I came through and I shall return)\"라고 한 최초 발언은 현장 영상·음성이 전혀 없음. 대중에 알려진 육성·뉴스릴은 직후 애들레이드 기자회견과 멜버른 도착 시 다시 낭독·녹음한 것이며, OWI가 \"I\"를 \"We\"로 고치려 하자 맥아더가 필리핀 민중과의 개인적 약속이라며 끝까지 거부한 일화가 유명 (출처: S1, S5)",
+        "raw_columns": {
+          "연설명 / 영상명": "07. 호주 테로위역 \"나는 돌아오겠다\" 성명 (I Shall Return)",
+          "일자 및 장소": "1942-03-20 / 남호주 테로위(Terowie) 기차역 (재발표: 애들레이드·멜버른)",
+          "연설자": "더글러스 맥아더",
+          "자료 분류 및 매체 특성": "유형 D (최초 발언 현장 영상·음성 부재) / 직후 유형 B·A (애들레이드·멜버른 재발표 녹음·뉴스릴)",
+          "아카이브 소장 기관 및 카탈로그 ID": "MacArthur Memorial Archives / National Film and Sound Archive of Australia — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "루스벨트 명령으로 필리핀 코레히도르를 탈출해 호주에 도착한 맥아더가 궤간이 달라 기차를 갈아타던 사막 간이역 테로위에서 기자들에게 \"나는 바탄을 빠져나왔고, 반드시 돌아갈 것이다(I came through and I shall return)\"라고 한 최초 발언은 현장 영상·음성이 전혀 없음. 대중에 알려진 육성·뉴스릴은 직후 애들레이드 기자회견과 멜버른 도착 시 다시 낭독·녹음한 것이며, OWI가 \"I\"를 \"We\"로 고치려 하자 맥아더가 필리핀 민중과의 개인적 약속이라며 끝까지 거부한 일화가 유명 (출처: S1, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-024-08-카사블랑카-회담-무조건항복-합동-2e1ca9",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.1 제1기: 고립주의 돌파 · 진주만 참전 · 대전략 확립기 (1937~1943, 8건)",
+        "anchor_id": "tb-us-10-3-1-제1기-고립주의-돌파-진주만-참전-대전략-확립기-1937-1943-8건",
+        "title": "08. 카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender)",
+        "date_place": "1943-01-24 / 모로코 카사블랑카 안파 호텔 정원",
+        "speaker": "프랭클린 D. 루스벨트 (윈스턴 처칠 배석)",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (당대 미·영 합동 유성 뉴스릴 + 라디오 녹음)",
+        "archive_id_raw": "NARA RG 111 / FDR Library / IWM — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA RG"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "북아프리카 카사블랑카 연합국 정상회담 폐막 야외 기자회견에서 루스벨트가 남북전쟁 그랜트 장군을 인용하며 추축국(독·이·일)에 대한 '무조건항복(Unconditional Surrender)' 원칙을 전격 선언한 당대 유성 영상. 배석한 처칠이 사전에 최종 합의되지 않았던 이 선언을 듣고 놀라면서도 즉각 고개를 끄덕이며 동조하는 표정이 당대 필름에 그대로 포착됨 (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "08. 카사블랑카 회담 '무조건항복' 합동 기자회견 (Unconditional Surrender)",
+          "일자 및 장소": "1943-01-24 / 모로코 카사블랑카 안파 호텔 정원",
+          "연설자": "프랭클린 D. 루스벨트 (윈스턴 처칠 배석)",
+          "자료 분류 및 매체 특성": "유형 A (당대 미·영 합동 유성 뉴스릴 + 라디오 녹음)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA RG 111 / FDR Library / IWM — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "북아프리카 카사블랑카 연합국 정상회담 폐막 야외 기자회견에서 루스벨트가 남북전쟁 그랜트 장군을 인용하며 추축국(독·이·일)에 대한 '무조건항복(Unconditional Surrender)' 원칙을 전격 선언한 당대 유성 영상. 배석한 처칠이 사전에 최종 합의되지 않았던 이 선언을 듣고 놀라면서도 즉각 고개를 끄덕이며 동조하는 표정이 당대 필름에 그대로 포착됨 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-025-09-미-제3군-출정-훈시-연설-pat-6a9541",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "09. 미 제3군 출정 훈시 연설 (Patton's Speech to the Third Army)",
+        "date_place": "1944-05-31 ~ 06-05 (복수 회차) / 영국 남부 제3군 각 사단 주둔지",
+        "speaker": "조지 S. 패튼 주니어",
+        "classification": "재연",
+        "classification_raw": "유형 D (당대 영상·음성 녹음 전무 — 1970년 영화 《패튼》 극화 오인 대표 사례)",
+        "archive_id_raw": "Patton Papers (Library of Congress) / 참석 장병 필기·회고록 — 영상·음성 원판 부존재",
+        "archive_ids": [],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 기록 부존재 확인 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "노르망디 상륙 직전 패튼이 영국 주둔 제3군 예하 사단들을 순회하며 쏟아낸 거친 비속어 섞인 즉흥 훈시(\"조국을 위해 죽는 바보는 전쟁에서 못 이긴다. 저 불쌍한 적군 놈이 제 조국을 위해 죽게 만들어라\"). 보안상 기자·카메라·녹음기가 전면 배제되어 당대 영상과 육성은 단 1초도 존재하지 않음. 현대에 널리 퍼진 대형 성조기 앞 영상은 1970년 영화 《패튼》 오프닝(배우 조지 C. 스콧 연기, 비속어 대폭 순화)이며, 원문 역시 참석자들 기억에 따라 복수 판본이 존재 (출처: S5)",
+        "raw_columns": {
+          "연설명 / 영상명": "09. 미 제3군 출정 훈시 연설 (Patton's Speech to the Third Army)",
+          "일자 및 장소": "1944-05-31 ~ 06-05 (복수 회차) / 영국 남부 제3군 각 사단 주둔지",
+          "연설자": "조지 S. 패튼 주니어",
+          "자료 분류 및 매체 특성": "유형 D (당대 영상·음성 녹음 전무 — 1970년 영화 《패튼》 극화 오인 대표 사례)",
+          "아카이브 소장 기관 및 카탈로그 ID": "Patton Papers (Library of Congress) / 참석 장병 필기·회고록 — 영상·음성 원판 부존재",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 기록 부존재 확인 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "노르망디 상륙 직전 패튼이 영국 주둔 제3군 예하 사단들을 순회하며 쏟아낸 거친 비속어 섞인 즉흥 훈시(\"조국을 위해 죽는 바보는 전쟁에서 못 이긴다. 저 불쌍한 적군 놈이 제 조국을 위해 죽게 만들어라\"). 보안상 기자·카메라·녹음기가 전면 배제되어 당대 영상과 육성은 단 1초도 존재하지 않음. 현대에 널리 퍼진 대형 성조기 앞 영상은 1970년 영화 《패튼》 오프닝(배우 조지 C. 스콧 연기, 비속어 대폭 순화)이며, 원문 역시 참석자들 기억에 따라 복수 판본이 존재 (출처: S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-026-10-d-day-위대한-십자군-명령-아-c981e0",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "10. D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트)",
+        "date_place": "1944-06-06 (아이젠하워 사전 녹음 06-05 / 루스벨트 06-06 22:00 EWT) / 런던 SHAEF · 백악관",
+        "speaker": "드와이트 D. 아이젠하워 & 프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 C (아이젠하워: 06-05 사전 녹음 라디오 + 별도 뉴스릴 유성 촬영) / 유형 B (루스벨트: 라디오 생방송 완본)",
+        "archive_id_raw": "NARA RG 111 / Eisenhower Library / FDR Library — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA RG"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "아이젠하워의 \"위대한 십자군에 나서려 한다... 오직 완전한 승리뿐(Full victory — nothing else)\" 라디오 방송은 실제 상륙 전날 밤(6월 5일) 사전 녹음해 6월 6일 오전 송출했고, 별도의 뉴스릴 유성 카메라 앞에서 다시 낭독한 영상도 현존(장병에게 배포된 인쇄 포고문과 방송 대본은 동일). 같은 날 밤 루스벨트는 전쟁 보고 대신 6분간의 '국민 합동 기도문'을 라디오 생방송으로 낭독해 미국 전역의 숙연한 단결을 이끌어냄 (출처: S1, S2, S5)",
+        "raw_columns": {
+          "연설명 / 영상명": "10. D-Day '위대한 십자군' 명령(아이젠하워) & D-Day 기도(루스벨트)",
+          "일자 및 장소": "1944-06-06 (아이젠하워 사전 녹음 06-05 / 루스벨트 06-06 22:00 EWT) / 런던 SHAEF · 백악관",
+          "연설자": "드와이트 D. 아이젠하워 & 프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 C (아이젠하워: 06-05 사전 녹음 라디오 + 별도 뉴스릴 유성 촬영) / 유형 B (루스벨트: 라디오 생방송 완본)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA RG 111 / Eisenhower Library / FDR Library — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "아이젠하워의 \"위대한 십자군에 나서려 한다... 오직 완전한 승리뿐(Full victory — nothing else)\" 라디오 방송은 실제 상륙 전날 밤(6월 5일) 사전 녹음해 6월 6일 오전 송출했고, 별도의 뉴스릴 유성 카메라 앞에서 다시 낭독한 영상도 현존(장병에게 배포된 인쇄 포고문과 방송 대본은 동일). 같은 날 밤 루스벨트는 전쟁 보고 대신 6분간의 '국민 합동 기도문'을 라디오 생방송으로 낭독해 미국 전역의 숙연한 단결을 이끌어냄 (출처: S1, S2, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-027-11-필리핀-레이테섬-상륙-및-나는-돌-1683da",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "11. 필리핀 레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned)",
+        "date_place": "1944-10-20 / 필리핀 레이테섬 팔로(Palo) 레드비치",
+        "speaker": "더글러스 맥아더",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A / C (미 육군 통신대 35mm·16mm 당대 필름 + 해변 이동식 트럭 송신기 육성 녹음)",
+        "archive_id_raw": "NARA RG 111 / MacArthur Memorial Archives — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA RG"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "1942년 약속 후 2년 7개월 만에 필리핀에 귀환한 맥아더가 무릎까지 바닷물에 잠긴 채 상륙해 폭우 속 마이크를 잡고 \"필리핀 국민 여러분, 내가 돌아왔습니다(People of the Philippines: I have returned)\"라고 낭독한 세기의 홍보 영상·육성 사료. 상륙정(LCPR)이 모래톱에 걸려 실제 걸어 나온 장면은 당일 사실이나, 이후 다른 상륙 해변(타클로반 등)을 순회하며 유사 장면이 반복 촬영되면서 '재촬영 연출' 논쟁이 이어짐 (출처: S1, S5)",
+        "raw_columns": {
+          "연설명 / 영상명": "11. 필리핀 레이테섬 상륙 및 \"나는 돌아왔다\" 해변 연설 (I Have Returned)",
+          "일자 및 장소": "1944-10-20 / 필리핀 레이테섬 팔로(Palo) 레드비치",
+          "연설자": "더글러스 맥아더",
+          "자료 분류 및 매체 특성": "유형 A / C (미 육군 통신대 35mm·16mm 당대 필름 + 해변 이동식 트럭 송신기 육성 녹음)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA RG 111 / MacArthur Memorial Archives — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "1942년 약속 후 2년 7개월 만에 필리핀에 귀환한 맥아더가 무릎까지 바닷물에 잠긴 채 상륙해 폭우 속 마이크를 잡고 \"필리핀 국민 여러분, 내가 돌아왔습니다(People of the Philippines: I have returned)\"라고 낭독한 세기의 홍보 영상·육성 사료. 상륙정(LCPR)이 모래톱에 걸려 실제 걸어 나온 장면은 당일 사실이나, 이후 다른 상륙 해변(타클로반 등)을 순회하며 유사 장면이 반복 촬영되면서 '재촬영 연출' 논쟁이 이어짐 (출처: S1, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-028-12-얄타-회담-귀국-의회-보고-연설-c30907",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "12. 얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설)",
+        "date_place": "1945-03-01 / 워싱턴 연방의회 합동회의",
+        "speaker": "프랭클린 D. 루스벨트",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송 — 루스벨트 최후 의회 영상)",
+        "archive_id_raw": "NARA / FDR Presidential Library / Movietone·Universal News — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "1945-02 얄타 회담을 마치고 극도로 쇠약해진 루스벨트가 서거 42일 전 의회에 복귀해 보고한 최후의 대연설. 12년 재임 중 단 한 번도 언급하지 않았던 자신의 장애를 깨고, 연단 아래 탁자에 앉은 채 \"다리에 10파운드(4.5kg) 쇠붙이를 차고 서서 말하지 못해 양해를 구한다\"고 공개 시인하며 즉흥 애드리브를 섞어 55분간 연설. 화면 속 핼쑥해진 안색과 떨리는 손이 대통령의 임박한 죽음을 생생히 증언 (출처: S1, S2, S4)",
+        "raw_columns": {
+          "연설명 / 영상명": "12. 얄타 회담 귀국 의회 보고 연설 (생애 최초 '착석' 의회 연설)",
+          "일자 및 장소": "1945-03-01 / 워싱턴 연방의회 합동회의",
+          "연설자": "프랭클린 D. 루스벨트",
+          "자료 분류 및 매체 특성": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송 — 루스벨트 최후 의회 영상)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / FDR Presidential Library / Movietone·Universal News — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "1945-02 얄타 회담을 마치고 극도로 쇠약해진 루스벨트가 서거 42일 전 의회에 복귀해 보고한 최후의 대연설. 12년 재임 중 단 한 번도 언급하지 않았던 자신의 장애를 깨고, 연단 아래 탁자에 앉은 채 \"다리에 10파운드(4.5kg) 쇠붙이를 차고 서서 말하지 못해 양해를 구한다\"고 공개 시인하며 즉흥 애드리브를 섞어 55분간 연설. 화면 속 핼쑥해진 안색과 떨리는 손이 대통령의 임박한 죽음을 생생히 증언 (출처: S1, S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-029-13-유럽-전승-ve-day-선포-연설",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "13. 유럽 전승(VE-Day) 선포 연설",
+        "date_place": "1945-05-08 (09:00 EWT) / 백악관 집무실(Oval Office)",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송)",
+        "archive_id_raw": "NARA / Truman Presidential Library — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "취임 26일 만에 독일 무조건항복을 맞은 트루먼 대통령(마침 본인의 61세 생일)이 집무실 책상에서 \"자유의 깃발이 유럽 전역에 휘날린다\"면서도 \"태평양 전쟁이 끝날 때까지 승리는 절반뿐\"이라며 긴장 유지를 호소한 당대 유성 뉴스릴. 루스벨트의 웅장한 귀족적 발성과 대비되는 트루먼 특유의 단정하고 투박한 미주리 억양이 뚜렷이 기록됨 (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "13. 유럽 전승(VE-Day) 선포 연설",
+          "일자 및 장소": "1945-05-08 (09:00 EWT) / 백악관 집무실(Oval Office)",
+          "연설자": "해리 S. 트루먼",
+          "자료 분류 및 매체 특성": "유형 A (당대 유성 뉴스릴 완본 + 라디오 생방송)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / Truman Presidential Library — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "취임 26일 만에 독일 무조건항복을 맞은 트루먼 대통령(마침 본인의 61세 생일)이 집무실 책상에서 \"자유의 깃발이 유럽 전역에 휘날린다\"면서도 \"태평양 전쟁이 끝날 때까지 승리는 절반뿐\"이라며 긴장 유지를 호소한 당대 유성 뉴스릴. 루스벨트의 웅장한 귀족적 발성과 대비되는 트루먼 특유의 단정하고 투박한 미주리 억양이 뚜렷이 기록됨 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-030-14-히로시마-원폭-투하-발표-08-0-016279",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "14. 히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09)",
+        "date_place": "1945-08-06 (대서양 USS Augusta 발신) / 1945-08-09 (백악관 귀국 직후)",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 B / A (08-06 당일은 백악관 서면 대독; 유명 육성 영상은 08-09 귀국 직후 뉴스릴 별도 촬영본!)",
+        "archive_id_raw": "NARA / Truman Presidential Library / Paramount·Movietone News — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "가장 빈번히 시점이 혼동되는 핵심 사료. 1945-08-06 히로시마 투하 직후 트루먼은 포츠담 회담에서 귀항하던 순양함 오거스타호 선상에 있었으므로, 당일 오전 백악관 공보비서 에벤 에이어스가 사전 준비된 대통령 서면 성명을 기자들에게 낭독·배포함. 오늘날 다큐와 온라인에 \"8월 6일 트루먼 발표\"로 널리 도는 \"Sixteen hours ago an American airplane dropped one bomb on Hiroshima...\" 유성 뉴스릴은 귀국 직후인 8월 9일 백악관에서 뉴스릴 카메라를 위해 트루먼이 8월 6일 성명문을 사후 낭독·촬영한 것이며, 같은 날 밤 10시(나가사키 투하 당일) 라디오로 포츠담·원폭 대국민 보고 연설을 별도 생방송함 (출처: S1, S2, S4)",
+        "raw_columns": {
+          "연설명 / 영상명": "14. 히로시마 원폭 투하 발표(08-06) & 포츠담·원폭 대국민 보고(08-09)",
+          "일자 및 장소": "1945-08-06 (대서양 USS Augusta 발신) / 1945-08-09 (백악관 귀국 직후)",
+          "연설자": "해리 S. 트루먼",
+          "자료 분류 및 매체 특성": "유형 B / A (08-06 당일은 백악관 서면 대독; 유명 육성 영상은 08-09 귀국 직후 뉴스릴 별도 촬영본!)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / Truman Presidential Library / Paramount·Movietone News — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "가장 빈번히 시점이 혼동되는 핵심 사료. 1945-08-06 히로시마 투하 직후 트루먼은 포츠담 회담에서 귀항하던 순양함 오거스타호 선상에 있었으므로, 당일 오전 백악관 공보비서 에벤 에이어스가 사전 준비된 대통령 서면 성명을 기자들에게 낭독·배포함. 오늘날 다큐와 온라인에 \"8월 6일 트루먼 발표\"로 널리 도는 \"Sixteen hours ago an American airplane dropped one bomb on Hiroshima...\" 유성 뉴스릴은 귀국 직후인 8월 9일 백악관에서 뉴스릴 카메라를 위해 트루먼이 8월 6일 성명문을 사후 낭독·촬영한 것이며, 같은 날 밤 10시(나가사키 투하 당일) 라디오로 포츠담·원폭 대국민 보고 연설을 별도 생방송함 (출처: S1, S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-031-15-일본-무조건항복-수락-발표-vj-aa0ab2",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "15. 일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견)",
+        "date_place": "1945-08-14 (19:00 EWT) / 백악관 집무실",
+        "speaker": "해리 S. 트루먼",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A / B (집무실 발표 뉴스릴·기자회견 음성 + 타임스스퀘어 환호 군중 당대 영상)",
+        "archive_id_raw": "NARA / Truman Presidential Library / Universal Newsreel — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA /"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "스위스 중재를 통해 일본의 포츠담 선언 수락 전문을 접수한 트루먼이 백악관에 운집한 기자단 앞에서 공식 항복 수락과 맥아더의 연합국 최고사령관(SCAP) 임명을 선언한 순간. 직후 뉴욕 타임스스퀘어 등 미 전역으로 쏟아져 나온 수백만 군중의 환호 뉴스릴(앨프리드 아이젠슈타트의 키스 사진과 동일 시점)이 결합되어 제2차 세계대전 종전의 상징 영상으로 보존 (출처: S1, S2)",
+        "raw_columns": {
+          "연설명 / 영상명": "15. 일본 무조건항복 수락 발표 (VJ-Day 발표 기자회견)",
+          "일자 및 장소": "1945-08-14 (19:00 EWT) / 백악관 집무실",
+          "연설자": "해리 S. 트루먼",
+          "자료 분류 및 매체 특성": "유형 A / B (집무실 발표 뉴스릴·기자회견 음성 + 타임스스퀘어 환호 군중 당대 영상)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA / Truman Presidential Library / Universal Newsreel — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "스위스 중재를 통해 일본의 포츠담 선언 수락 전문을 접수한 트루먼이 백악관에 운집한 기자단 앞에서 공식 항복 수락과 맥아더의 연합국 최고사령관(SCAP) 임명을 선언한 순간. 직후 뉴욕 타임스스퀘어 등 미 전역으로 쏟아져 나온 수백만 군중의 환호 뉴스릴(앨프리드 아이젠슈타트의 키스 사진과 동일 시점)이 결합되어 제2차 세계대전 종전의 상징 영상으로 보존 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-10-032-16-도쿄만-전함-미주리호-일본-항복문-b5fbdb",
+        "entity_type": "speech_video",
+        "doc_id": "US_10-speech-videos",
+        "country_slug": "united-states",
+        "category_no": "10",
+        "section_heading": "3.2 제2기: 유럽 반격 · 필리핀 탈환 · 원폭과 최종 승리 (1944~1945, 8건)",
+        "anchor_id": "tb-us-10-3-2-제2기-유럽-반격-필리핀-탈환-원폭과-최종-승리-1944-1945-8건",
+        "title": "16. 도쿄만 전함 미주리호 일본 항복문서 조인식 및 종전 연설 (\"오늘 총성은 멎었다\")",
+        "date_place": "1945-09-02 (09:00~09:25 JST) / 도쿄만 미 전함 미주리(USS Missouri, BB-63) 갑판",
+        "speaker": "더글러스 맥아더 (배석: 니미츠·시게미쓰 마모루·우메즈 요시지로 등)",
+        "classification": "출처 불명",
+        "classification_raw": "유형 A (미 육·해군 촬영반 흑백·컬러 당대 유성 영상 완본 + 전 세계 라디오 생중계)",
+        "archive_id_raw": "NARA RG 111 / RG 80 / MacArthur Memorial — 개별 카탈로그 ID 미확인",
+        "archive_ids": [
+          "NARA RG",
+          "RG 80"
+        ],
+        "verification_status": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+        "needs_human_review": true,
+        "context": "인류 최대 전쟁의 공식 종막을 기록한 최고 밀도의 당대 유성 시청각 사료. 맥아더의 2분 30초 개회사(\"과거의 유혈과 학살에서 더 나은 세계가 탄생하길 기원한다\")와 시게미쓰·우메즈·맥아더(웨인라이트·퍼시벌 배석)·니미츠·연합국 대표단 서명 장면, 직후 미주리호 상공을 뒤덮은 B-29·함재기 대규모 편대 비행, 그리고 서명 직후 선상 라디오 대국민 연설(\"오늘 총성은 멎었다 — Today the guns are silent\")까지 흑백·컬러 당대 필름으로 완본 보존 (출처: S1, S2, S5)",
+        "raw_columns": {
+          "연설명 / 영상명": "16. 도쿄만 전함 미주리호 일본 항복문서 조인식 및 종전 연설 (\"오늘 총성은 멎었다\")",
+          "일자 및 장소": "1945-09-02 (09:00~09:25 JST) / 도쿄만 미 전함 미주리(USS Missouri, BB-63) 갑판",
+          "연설자": "더글러스 맥아더 (배석: 니미츠·시게미쓰 마모루·우메즈 요시지로 등)",
+          "자료 분류 및 매체 특성": "유형 A (미 육·해군 촬영반 흑백·컬러 당대 유성 영상 완본 + 전 세계 라디오 생중계)",
+          "아카이브 소장 기관 및 카탈로그 ID": "NARA RG 111 / RG 80 / MacArthur Memorial — 개별 카탈로그 ID 미확인",
+          "검증 상태": "[문헌·아카이브 메타데이터 기반 - 원문 영상/음성 미열람 / 인적 검토 대기]",
+          "역사적 맥락 및 사료 비판 주의점": "인류 최대 전쟁의 공식 종막을 기록한 최고 밀도의 당대 유성 시청각 사료. 맥아더의 2분 30초 개회사(\"과거의 유혈과 학살에서 더 나은 세계가 탄생하길 기원한다\")와 시게미쓰·우메즈·맥아더(웨인라이트·퍼시벌 배석)·니미츠·연합국 대표단 서명 장면, 직후 미주리호 상공을 뒤덮은 B-29·함재기 대규모 편대 비행, 그리고 서명 직후 선상 라디오 대국민 연설(\"오늘 총성은 멎었다 — Today the guns are silent\")까지 흑백·컬러 당대 필름으로 완본 보존 (출처: S1, S2, S5)"
+        }
+      }
+    ],
+    "summary": {
+      "total_items": 32,
+      "by_classification": {
+        "출처 불명": 30,
+        "재연": 2
+      },
+      "needs_human_review_count": 32
+    }
+  }
+}

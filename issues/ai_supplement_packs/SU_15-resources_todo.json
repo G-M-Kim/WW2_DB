@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_15-resources",
+  "seq": 147,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/15-resources.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "45689286229392b8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-958",
+      "doc_id": "SU_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-958] (원문검증필요) S1~S16 수록 2차 인용 학술서(Barber/Harrison·Kravchenko·Overy·Weeks·Yergin·Ericson·Kotkin·Mukhin·Milward·Gregory·Motter·Woodman) 및 1990 기밀해제 소련 전시경제 통계집(S1)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-959",
+      "doc_id": "SU_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-959] (수치불일치) 1941~1945년 합성고무(야로슬라블 폭격 전후)·크롬(켐피르사이 연도별)·텅스텐(지다/티르니우즈/콜리마 정광 vs 금속 환산) 연도별 국내 생산 정밀 수치, 1941.6.22 국가비축국(Госрезерв) 품목별 실물 잔고, 랜드리스 알루미늄·항공유·철강 미터톤 통일 정산 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-960",
+      "doc_id": "SU_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-960] (아카이브검증필요) RGAE Fond 4372(고스플란 자원 수지 원장)·국가비축국·대외무역인민위원회(НКВТ) 랜드리스 인수 원장 및 NARA RG 169(미국 FEA 대소 랜드리스 최종 보고서) 1차 통계표 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Soviet Home Front, 1941–1945 / Народное хозяйство СССР в Великой Отечественной войне 1941–1945 гг.",
+      "author": "John Barber, Mark Harrison / Госкомстат СССР",
+      "date": "1991 / 1990",
+      "url_or_id": "Longman / Moskva (1990 기밀해제 통계집)",
+      "locator": "1940~1945 원유·조강·선철·석탄·알루미늄·합성고무·크롬·비축고 연도별 공식 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Народное хозяйство СССР в Великой Отечественной войне 1941–1945 гг.",
+        "작성 주체": "John Barber, Mark Harrison / Госкомстат СССР",
+        "작성일": "1991 / 1990",
+        "URL 또는 식별자": "Longman / Moskva (1990 기밀해제 통계집)",
+        "페이지·표·문서번호": "1940~1945 원유·조강·선철·석탄·알루미늄·합성고무·크롬·비축고 연도별 공식 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+      "author": "Mark Harrison",
+      "date": "1996",
+      "url_or_id": "Cambridge University Press",
+      "locator": "소련 전시 자원 붕괴(1942 최저점), 민간 압축 배분율, 랜드리스 병목 자원 기여도 계량 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+        "작성 주체": "Mark Harrison",
+        "작성일": "1996",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "소련 전시 자원 붕괴(1942 최저점), 민간 압축 배분율, 랜드리스 병목 자원 기여도 계량 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 7: USSR)",
+      "author": "Mark Harrison (ed.)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "7대 참전국 석유·강철·알루미늄·석탄 전시 생산력 국제 비교 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 7: USSR)",
+        "작성 주체": "Mark Harrison (ed.)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "7대 참전국 석유·강철·알루미늄·석탄 전시 생산력 국제 비교 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Экономика СССР в годы Великой Отечественной войны / Военная экономика СССР",
+      "author": "N. A. Voznesenskii / G. S. Kravchenko",
+      "date": "1947 / 1970",
+      "url_or_id": "Gospolitizdat / Voenizdat",
+      "locator": "1940~1945 강철·선철·석탄·철도·우랄 야금 전환 공식 수치 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Экономика СССР в годы Великой Отечественной войны / Военная экономика СССР",
+        "작성 주체": "N. A. Voznesenskii / G. S. Kravchenko",
+        "작성일": "1947 / 1970",
+        "URL 또는 식별자": "Gospolitizdat / Voenizdat",
+        "페이지·표·문서번호": "1940~1945 강철·선철·석탄·철도·우랄 야금 전환 공식 수치 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Why the Allies Won / Wages of Destruction",
+      "author": "Richard Overy / Adam Tooze",
+      "date": "1995 / 2006",
+      "url_or_id": "Jonathan Cape / Allen Lane",
+      "locator": "소련(강철 810만 톤) vs 독일(3,000만 톤+)의 자원 효율성 및 군수 집중도 비교 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Why the Allies Won / Wages of Destruction",
+        "작성 주체": "Richard Overy / Adam Tooze",
+        "작성일": "1995 / 2006",
+        "URL 또는 식별자": "Jonathan Cape / Allen Lane",
+        "페이지·표·문서번호": "소련(강철 810만 톤) vs 독일(3,000만 톤+)의 자원 효율성 및 군수 집중도 비교 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II",
+      "author": "Albert L. Weeks",
+      "date": "2004",
+      "url_or_id": "Lexington Books",
+      "locator": "랜드리스 1,750만 숏톤, 알루미늄(~32.8만 톤)·항공유(~267만 톤)·철강(~280만 톤)·구리(~38~40만 톤)·타이어(~378만 본)·역랜드리스 크롬 30만 톤 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II",
+        "작성 주체": "Albert L. Weeks",
+        "작성일": "2004",
+        "URL 또는 식별자": "Lexington Books",
+        "페이지·표·문서번호": "랜드리스 1,750만 숏톤, 알루미늄(~32.8만 톤)·항공유(~267만 톤)·철강(~280만 톤)·구리(~38~40만 톤)·타이어(~378만 본)·역랜드리스 크롬 30만 톤 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The Lend-Lease Program to the USSR: Official Statistical Summary (War Dept. / FEA Report)",
+      "author": "US War Department / Foreign Economic Administration",
+      "date": "1946",
+      "url_or_id": "NARA RG 169 (2차 인용)",
+      "locator": "1941-06~1945-09 랜드리스 품목별·루트별(태평양 47.1%·페르시아 23.8%·북극해 22.6%) 선적·도착 공식 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The Lend-Lease Program to the USSR: Official Statistical Summary (War Dept. / FEA Report)",
+        "작성 주체": "US War Department / Foreign Economic Administration",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 169 (2차 인용)",
+        "페이지·표·문서번호": "1941-06~1945-09 랜드리스 품목별·루트별(태평양 47.1%·페르시아 23.8%·북극해 22.6%) 선적·도착 공식 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Prize: The Epic Quest for Oil, Money & Power / Oil and War",
+      "author": "Daniel Yergin / Robert Goralski, Russell W. Freeburg",
+      "date": "1991 / 1987",
+      "url_or_id": "Simon & Schuster / Morrow",
+      "locator": "바쿠(71%+)·마이코프·그로즈니·제2바쿠 원유 생산 추이, 1942 카스피해 우회 수송 및 고옥탄 항공유 병목 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Prize: The Epic Quest for Oil, Money & Power / Oil and War",
+        "작성 주체": "Daniel Yergin / Robert Goralski, Russell W. Freeburg",
+        "작성일": "1991 / 1987",
+        "URL 또는 식별자": "Simon & Schuster / Morrow",
+        "페이지·표·문서번호": "바쿠(71%+)·마이코프·그로즈니·제2바쿠 원유 생산 추이, 1942 카스피해 우회 수송 및 고옥탄 항공유 병목 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Feeding the German Eagle: Soviet Economic Aid to Nazi Germany, 1933–1941",
+      "author": "Edward E. Ericson III",
+      "date": "1999",
+      "url_or_id": "Praeger",
+      "locator": "1939~1941 독소 경제협정에 따른 소련의 대독 석유(90만 톤)·곡물(160만 톤)·망간(14만 톤)·크롬(2.3만 톤)·고무 중계 인도 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Feeding the German Eagle: Soviet Economic Aid to Nazi Germany, 1933–1941",
+        "작성 주체": "Edward E. Ericson III",
+        "작성일": "1999",
+        "URL 또는 식별자": "Praeger",
+        "페이지·표·문서번호": "1939~1941 독소 경제협정에 따른 소련의 대독 석유(90만 톤)·곡물(160만 톤)·망간(14만 톤)·크롬(2.3만 톤)·고무 중계 인도 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Magnetic Mountain / ММК в годы войны",
+      "author": "Stephen Kotkin / V. N. Eliseeva",
+      "date": "1995 / 2005",
+      "url_or_id": "Univ. of California Press / Magnitogorsk",
+      "locator": "마그니토고르스크 철광석·평로 장갑강(8S 크롬-망간강)·치아투라 망간 공급 체계 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Magnetic Mountain / ММК в годы войны",
+        "작성 주체": "Stephen Kotkin / V. N. Eliseeva",
+        "작성일": "1995 / 2005",
+        "URL 또는 식별자": "Univ. of California Press / Magnitogorsk",
+        "페이지·표·문서번호": "마그니토고르스크 철광석·평로 장갑강(8S 크롬-망간강)·치아투라 망간 공급 체계 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Synthetic Rubber in the Soviet Union / История промышленности синтетического каучука СССР",
+      "author": "V. M. Sobolev / G. S. Whitby (ed.)",
+      "date": "1954 / 1982",
+      "url_or_id": "Khimiya / Wiley",
+      "locator": "레베데프 SK-B 합성고무(1940 ~8.5~9만 톤)·보로네시/야로슬라블 피해·콕사기즈 민들레 고무·실론 천연고무 10.3만 톤 도입 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Synthetic Rubber in the Soviet Union / История промышленности синтетического каучука СССР",
+        "작성 주체": "V. M. Sobolev / G. S. Whitby (ed.)",
+        "작성일": "1954 / 1982",
+        "URL 또는 식별자": "Khimiya / Wiley",
+        "페이지·표·문서번호": "레베데프 SK-B 합성고무(1940 ~8.5~9만 톤)·보로네시/야로슬라블 피해·콕사기즈 민들레 고무·실론 천연고무 10.3만 톤 도입 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Советская алюминиевая промышленность в годы Великой Отечественной войны",
+      "author": "RGAE / M. Yu. Mukhin",
+      "date": "2006",
+      "url_or_id": "ROSSPEN (Москва)",
+      "locator": "자포로지예·볼호프 상실, 우랄 UAZ·NKAZ·BAZ 증설(1940~45 연도별 5.99만→5.17만→8.63만 톤) 및 랜드리스 52~55% 의존 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Советская алюминиевая промышленность в годы Великой Отечественной войны",
+        "작성 주체": "RGAE / M. Yu. Mukhin",
+        "작성일": "2006",
+        "URL 또는 식별자": "ROSSPEN (Москва)",
+        "페이지·표·문서번호": "자포로지예·볼호프 상실, 우랄 UAZ·NKAZ·BAZ 증설(1940~45 연도별 5.99만→5.17만→8.63만 톤) 및 랜드리스 52~55% 의존 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Strategic Minerals in World War II / Минерально-сырьевая база СССР в годы ВОВ",
+      "author": "Alan S. Milward / A. E. Fersman (소련 과학아카데미 우랄위원회)",
+      "date": "1977 / 1945 / 2005",
+      "url_or_id": "Univ. of California Press / Nauka",
+      "locator": "켐피르사이 크롬광산(100% 자급·대미 30만 톤 수출), 지다·티르니우즈 텅스텐·몰리브덴 및 중국 신장 텅스텐 바터 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Strategic Minerals in World War II / Минерально-сырьевая база СССР в годы ВОВ",
+        "작성 주체": "Alan S. Milward / A. E. Fersman (소련 과학아카데미 우랄위원회)",
+        "작성일": "1977 / 1945 / 2005",
+        "URL 또는 식별자": "Univ. of California Press / Nauka",
+        "페이지·표·문서번호": "켐피르사이 크롬광산(100% 자급·대미 30만 톤 수출), 지다·티르니우즈 텅스텐·몰리브덴 및 중국 신장 텅스텐 바터 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "The Economics of Forced Labor: The Soviet Gulag (Dalstroi & Vorkuta)",
+      "author": "Paul R. Gregory, Valery Lazarev (eds.)",
+      "date": "2003",
+      "url_or_id": "Hoover Institution Press",
+      "locator": "보르쿠타(페초라) 탄전·노릴스크 니켈·콜리마(달스트로이) 텅스텐/주석/금 광산의 굴라그 강제노동 자원 채굴 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "The Economics of Forced Labor: The Soviet Gulag (Dalstroi & Vorkuta)",
+        "작성 주체": "Paul R. Gregory, Valery Lazarev (eds.)",
+        "작성일": "2003",
+        "URL 또는 식별자": "Hoover Institution Press",
+        "페이지·표·문서번호": "보르쿠타(페초라) 탄전·노릴스크 니켈·콜리마(달스트로이) 텅스텐/주석/금 광산의 굴라그 강제노동 자원 채굴 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "The Persian Corridor and Aid to Russia (U.S. Army in WWII) / Arctic Convoys",
+      "author": "T. H. Vail Motter / Richard Woodman",
+      "date": "1952 / 1994",
+      "url_or_id": "CMH / John Murray",
+      "locator": "페르시아 회랑(416만 숏톤)·북극해 호송선단(396만 숏톤·PQ-17 손실)·태평양 루트(824만 숏톤)·ALSIB 공로 수송 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "The Persian Corridor and Aid to Russia (U.S. Army in WWII) / Arctic Convoys",
+        "작성 주체": "T. H. Vail Motter / Richard Woodman",
+        "작성일": "1952 / 1994",
+        "URL 또는 식별자": "CMH / John Murray",
+        "페이지·표·문서번호": "페르시아 회랑(416만 숏톤)·북극해 호송선단(396만 숏톤·PQ-17 손실)·태평양 루트(824만 숏톤)·ALSIB 공로 수송 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국립경제아카이브 (РГАЭ / RGAE — 고스플란 Fond 4372 · 국가비축국 · 석유/철강/비철인민위 원장)",
+      "author": "RGAE (Москва)",
+      "date": "1940~1945",
+      "url_or_id": "RGAE Fond 4372 등 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "6대 전략자원 연도별 국내 생산·국가비축(Госрезерв) 잔고 및 대외무역인민위(НКВТ) 랜드리스 인수 1차 원장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1f5Ibwjz0VurEDOjt2VBIY11QTTDqBDbgh6hI7C0STOo/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국립경제아카이브 (РГАЭ / RGAE — 고스플란 Fond 4372 · 국가비축국 · 석유/철강/비철인민위 원장)",
+        "작성 주체": "RGAE (Москва)",
+        "작성일": "1940~1945",
+        "URL 또는 식별자": "RGAE Fond 4372 등 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "6대 전략자원 연도별 국내 생산·국가비축(Госрезерв) 잔고 및 대외무역인민위(НКВТ) 랜드리스 인수 1차 원장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

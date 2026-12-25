@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-181",
+  "registered_date": "2026-12-18",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_04-aircraft_part2",
+  "topic": "FR_04-aircraft_part2 수록 폭격·공격·정찰기 19개 기종군 공식 아카이브 사진 식별자 미확인",
+  "detail": "자국산/구매 폭격기 7항목, FAFL 공여 폭격기 4항목, 지상공격기 2항목, 정찰/육군협동기 6항목의 공식 아카이브 사진 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD, SHD, IWM, NARA 공식 디지털 아카이브 카탈로그 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/france/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-181_verified.md"
+}

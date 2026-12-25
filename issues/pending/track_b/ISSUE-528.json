@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-528",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_12-population",
+  "topic": "1940년 제16차 인구조사 및 1939~1946년 연도별 인구·출생률·주별 순이동 원표 대조",
+  "detail": "본토 48주 131,669,275명, 알래스카 72,524·하와이 423,330·필리핀 1,635.6만·푸에르토리코 186.9만, 1939~46년 총인구(+905만 순증)·상주인구 괴리(745만)·출생률(18.8→22.7→24.1‰) 및 캘리포니아 순이동(691만→934만)을 메타데이터 확인 상태로 수록",
+  "method": "16th Census of the United States: 1940(Vol. I–IV) 및 Historical Statistics of the United States(S1) 원문 표 직접 열람으로 페이지·표 번호 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-states/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-528_verified.md"
+}

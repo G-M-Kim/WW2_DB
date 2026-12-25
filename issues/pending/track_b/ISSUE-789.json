@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-789",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_08-political-personnel_part1",
+  "topic": "1938 인종법·1943~45 유대인 추방, OVRA/TSDS 정치 탄압 통계 및 7·25 대평의회 표결 세부 대조",
+  "detail": "1938 인종법 대상자(약 4만~5만 명) 및 1943-11-30 부파리니 귀디 경찰명령 제5호 연계 추방 유대인(약 7,000~8,500명) 세부 수치, OVRA·TSDS 공식 통계(회부 15,000+·유죄 4,596·사형 집행 31·행정 유배 12,000~15,000명), 및 1943-07-25 대평의회 표결 표기(19:7:1:1 vs 19:8:1) 1차 원표 대조",
+  "method": "ACS·CDEC 아카이브 및 Sarfatti·Franzinelli·Grandi/De Felice 1차 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-789_verified.md"
+}

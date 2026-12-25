@@ -1,0 +1,560 @@
+{
+  "doc_id": "JP_02-other-armored-vehicles",
+  "seq": 90,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/02-other-armored-vehicles.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_02-other-armored-vehicles_part1",
+      "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "9092e8fc38666ced"
+    },
+    {
+      "title": "JP_02-other-armored-vehicles_part2",
+      "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "addb87bf96e582c8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-582",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S1",
+        "P1-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-582 (원문검증필요):** 방위연구소 전사총서 『陸軍軍戦備』(P1-S4), 아시아역사자료센터(JACAR) 육군병기행정본부·해군함정본부 장갑자동차 편제표, 미 육군 TM-E 30-480(P1-S1), 하라 토미오 『日本の戦車』(P1-S5) 원문 직접 대조를 통해 장륜·궤륙 장갑차의 연도별·기관별 도입량 및 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-583",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-583 (검증 대기):** Part 1 수록 장륜 장갑차 6개 기종군 및 궤륙 겸용 장갑차 2개 기종군(총 8개 기종군)의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-584",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-584 (수치 불일치):** 91식 광궤견인차 소모(수백 vs 1,000대)·치요다 장갑차(소수 vs 200대)·해군 93식 장갑자동차(5~10 vs 수십 대)·95식 소키(121 vs 135대)·오스틴/울즐리/비커스-크로슬리 M25 수입량 편차 및 '93식 장갑자동차' 육·해군 명칭 대조의 1차 사료 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-586",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S7",
+        "P2-S1",
+        "P2-S5",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-586 (원문검증필요):** 방위연구소 전사총서 『陸軍軍戦備』(P2-S4), 미국 전략폭격조사단 보고서 No. 53(P2-S7, NARA RG 243), TM-E 30-480(P2-S1), 하라 토미오 『日本の戦車』(P2-S5), JACAR 육군병기행정본부·철도연대 원문 편제표(P2-S8) 직접 대조를 통해 APC·공병차·장갑열차 제원 및 생산 통계의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-587",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-587 (검증 대기):** Part 2 수록 APC·탄약/관측/견인차 6개 기종군, 공병·구난·가교·대공 제식 4·시제 4개 기종군, 장갑열차 2개 편제군(총 16개 항목) 및 노획 비전차 기갑차량군의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-588",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-588 (수치 불일치):** 1식 호키(~200대)·1식 호하(100~300대)·98식 소다·100식 테레(100~150대)·95식 리키·벌목기 Ho-K 생산량, 94식 및 임시 장갑열차 편성 수, 일본 비전차 기갑장비 전체 누적 생산량(협의 1,500~2,500 vs 광의 3,000대+)의 궤도견인차·방탄트럭 산입 기준 1차 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미국 육군성 (US War Department)",
+      "date": "1944-09-15 (1945 개정)",
+      "url_or_id": "NARA / US Army TM-E 30-480",
+      "locator": "Ch. IX (Armored Cars & Railroad Armored Vehicles)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미국 육군성 (US War Department)",
+        "작성일": "1944-09-15 (1945 개정)",
+        "URL 또는 식별자": "NARA / US Army TM-E 30-480",
+        "페이지·표·문서번호": "Ch. IX (Armored Cars & Railroad Armored Vehicles)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Japanese Tanks 1939–45 (New Vanguard 137)",
+      "author": "Steven J. Zaloga (Osprey Publishing)",
+      "date": "2007",
+      "url_or_id": "ISBN 978-1-84603-091-8",
+      "locator": "장륜·궤륙 장갑차 개발사 및 육·해군 운용 개요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 (New Vanguard 137)",
+        "작성 주체": "Steven J. Zaloga (Osprey Publishing)",
+        "작성일": "2007",
+        "URL 또는 식별자": "ISBN 978-1-84603-091-8",
+        "페이지·표·문서번호": "장륜·궤륙 장갑차 개발사 및 육·해군 운용 개요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Japanese Armor Vol. 1 & Vol. 5",
+      "author": "Andrzej Tomczyk (AJ Press)",
+      "date": "2002 / 2007",
+      "url_or_id": "ISBN 83-7237-097-4 / 978-83-7237-179-9",
+      "locator": "비커스-크로슬리·치요다·해군 93식·91식 소모·95식 소키 제원",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Japanese Armor Vol. 1 & Vol. 5",
+        "작성 주체": "Andrzej Tomczyk (AJ Press)",
+        "작성일": "2002 / 2007",
+        "URL 또는 식별자": "ISBN 83-7237-097-4 / 978-83-7237-179-9",
+        "페이지·표·문서번호": "비커스-크로슬리·치요다·해군 93식·91식 소모·95식 소키 제원",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1979",
+      "url_or_id": "아사구모 신문사 전사총서 제99권",
+      "locator": "육군 자동차·기갑차량 생산력 및 강재·공업 병목 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제99권",
+        "페이지·표·문서번호": "육군 자동차·기갑차량 생산력 및 강재·공업 병목 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "日本の戦車 (일본의 전차)",
+      "author": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+      "date": "1961 (1978 개정)",
+      "url_or_id": "出版協同社 (출판협동사)",
+      "locator": "초기 수입 장갑차·치요다·스미다 91식·95식 소키·해군 93식 개발 경위",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "日本の戦車 (일본의 전차)",
+        "작성 주체": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+        "작성일": "1961 (1978 개정)",
+        "URL 또는 식별자": "出版協同社 (출판협동사)",
+        "페이지·표·문서번호": "초기 수입 장갑차·치요다·스미다 91식·95식 소키·해군 93식 개발 경위",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+      "author": "Leland Ness (HarperCollins)",
+      "date": "2002",
+      "url_or_id": "ISBN 0-00-711228-9",
+      "locator": "Japan Section (Armored Cars & Rail Vehicles 집계표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+        "작성 주체": "Leland Ness (HarperCollins)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 0-00-711228-9",
+        "페이지·표·문서번호": "Japan Section (Armored Cars & Rail Vehicles 집계표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946-12",
+      "url_or_id": "NARA RG 243 / USSBS Pacific War Report 53",
+      "locator": "일본 전시 자동차·트럭·기갑차량 공업 생산 기반 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946-12",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Pacific War Report 53",
+        "페이지·표·문서번호": "일본 전시 자동차·트럭·기갑차량 공업 생산 기반 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "일본 육군병기행정본부·해군함정본부 장갑차 관련 공문서군 및 미·영 노획 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+      "date": "1918~1945",
+      "url_or_id": "JACAR / NARA RG 111·127 / IWM Catalog",
+      "locator": "장륜·궤륙 장갑차 생산표 및 기종별 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "일본 육군병기행정본부·해군함정본부 장갑차 관련 공문서군 및 미·영 노획 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+        "작성일": "1918~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 111·127 / IWM Catalog",
+        "페이지·표·문서번호": "장륜·궤륙 장갑차 생산표 및 기종별 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미국 육군성 (US War Department)",
+      "date": "1944-09-15 (1945 개정)",
+      "url_or_id": "NARA / US Army TM-E 30-480",
+      "locator": "Ch. IX (Armored Personnel Carriers, Prime Movers, Engineer Vehicles & Armored Trains)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미국 육군성 (US War Department)",
+        "작성일": "1944-09-15 (1945 개정)",
+        "URL 또는 식별자": "NARA / US Army TM-E 30-480",
+        "페이지·표·문서번호": "Ch. IX (Armored Personnel Carriers, Prime Movers, Engineer Vehicles & Armored Trains)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Japanese Tanks 1939–45 (New Vanguard 137)",
+      "author": "Steven J. Zaloga (Osprey Publishing)",
+      "date": "2007",
+      "url_or_id": "ISBN 978-1-84603-091-8",
+      "locator": "호키·호하·소다·테레·SS기·대공전차·장갑열차 및 총평",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 (New Vanguard 137)",
+        "작성 주체": "Steven J. Zaloga (Osprey Publishing)",
+        "작성일": "2007",
+        "URL 또는 식별자": "ISBN 978-1-84603-091-8",
+        "페이지·표·문서번호": "호키·호하·소다·테레·SS기·대공전차·장갑열차 및 총평",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Japanese Armor Vol. 4 & Vol. 5",
+      "author": "Andrzej Tomczyk (AJ Press)",
+      "date": "2005 / 2007",
+      "url_or_id": "ISBN 83-7237-167-9 / 978-83-7237-179-9",
+      "locator": "Vol. 4~5 (APC 호키/호하·소다·테레·SS기·리키·세리·타세/소키·노획차량)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Japanese Armor Vol. 4 & Vol. 5",
+        "작성 주체": "Andrzej Tomczyk (AJ Press)",
+        "작성일": "2005 / 2007",
+        "URL 또는 식별자": "ISBN 83-7237-167-9 / 978-83-7237-179-9",
+        "페이지·표·문서번호": "Vol. 4~5 (APC 호키/호하·소다·테레·SS기·리키·세리·타세/소키·노획차량)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1979",
+      "url_or_id": "아사구모 신문사 전사총서 제99권",
+      "locator": "전차사단 편제·기갑지원차량 생산 계획 및 1942~45 강재 배당 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제99권",
+        "페이지·표·문서번호": "전차사단 편제·기갑지원차량 생산 계획 및 1942~45 강재 배당 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "日本の戦車 (일본의 전차)",
+      "author": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+      "date": "1961 (1978 개정)",
+      "url_or_id": "出版協同社 (출판협동사)",
+      "locator": "호키/호하·SS기·리키·세리·타세/소키·94식 장갑열차·원격조종차 개발사",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "日本の戦車 (일본의 전차)",
+        "작성 주체": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+        "작성일": "1961 (1978 개정)",
+        "URL 또는 식별자": "出版協同社 (출판협동사)",
+        "페이지·표·문서번호": "호키/호하·SS기·리키·세리·타세/소키·94식 장갑열차·원격조종차 개발사",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+      "author": "Leland Ness (HarperCollins)",
+      "date": "2002",
+      "url_or_id": "ISBN 0-00-711228-9",
+      "locator": "Japan Section (Half-tracks, APCs, Recovery & Engineer Vehicles, 5대국 비교)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+        "작성 주체": "Leland Ness (HarperCollins)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 0-00-711228-9",
+        "페이지·표·문서번호": "Japan Section (Half-tracks, APCs, Recovery & Engineer Vehicles, 5대국 비교)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946-12",
+      "url_or_id": "NARA RG 243 / USSBS Pacific War Report 53",
+      "locator": "일본 전시 자동차·트럭·기갑지원차량 산업 생산 병목 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946-12",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Pacific War Report 53",
+        "페이지·표·문서번호": "일본 전시 자동차·트럭·기갑지원차량 산업 생산 병목 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "일본 육군병기행정본부·철도연대 장갑차량 공문서군 및 미·영 노획 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+      "date": "1931~1945",
+      "url_or_id": "JACAR / NARA RG 111·127 / IWM Catalog",
+      "locator": "호키/호하·SS기·94식 장갑열차 편제·생산표 및 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "일본 육군병기행정본부·철도연대 장갑차량 공문서군 및 미·영 노획 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+        "작성일": "1931~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 111·127 / IWM Catalog",
+        "페이지·표·문서번호": "호키/호하·SS기·94식 장갑열차 편제·생산표 및 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Triumph in the Philippines (US Army in WWII)",
+      "author": "Robert Ross Smith (US Army CMH)",
+      "date": "1963",
+      "url_or_id": "US Army CMH Pub 5-10-1",
+      "locator": "루손 제2전차사단 기동보병·SS기·노획 M3 하프트랙 운용 및 손실 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1NRMU7-FE_aTt_x_A-nSAXJfQ5K_R8wOy2nc6Qdqtrvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Triumph in the Philippines (US Army in WWII)",
+        "작성 주체": "Robert Ross Smith (US Army CMH)",
+        "작성일": "1963",
+        "URL 또는 식별자": "US Army CMH Pub 5-10-1",
+        "페이지·표·문서번호": "루손 제2전차사단 기동보병·SS기·노획 M3 하프트랙 운용 및 손실 기록",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-585",
+      "doc_id": "JP_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1TTDrAlR3t9ttyuPji9cb8t97_UartaF6s1FStOfYG5c/edit"
+      }
+    }
+  ]
+}

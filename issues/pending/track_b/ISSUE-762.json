@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-762",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part2",
+  "topic": "Breda 30/37·Fiat 14/35·박격포·47/32 EP/EPS 관통력 및 Solothurn S-18/1000 수령 대수 편차 대조",
+  "detail": "Breda Mod. 30(3만 vs 4.5만 정+)·Breda Mod. 37(1~2만 정대)·Fiat-Revelli Mod. 1914/35 정확한 전시 생산/개조 대수; Brixia 45mm·81mm Mod. 35 총 생산 문수 및 81mm 경탄 사거리(4,050 vs 4,200 m); Cannone da 47/32 Mod. 35 총 생산량 및 EP(55~70 mm) vs EPS(90~115 mm) 성형작약탄 공식 시험 관통력 사표; Solothurn S-18/1000 실제 이탈리아 수령 대수(300~500 vs 1,000~1,200정+) 대조",
+  "method": "USSME 1차 생산 대장·공식 사표(Tavole di tiro)·조병창 출고 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-762_verified.md"
+}

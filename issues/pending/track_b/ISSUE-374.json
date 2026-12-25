@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-374",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_12-population",
+  "topic": "1939~1946 본토 총인구(해외파병군 포함 vs 민간인) 및 1939 국가등록 1차 원문 대조",
+  "detail": "1939-06 본토 총인구(4,776.2만)→1945-06(4,918.2만, +142만 순증) 시계열과 1939-09-29 국가등록(민간인 ~4,650만+) 수치를 2차 인용 상태로 수록",
+  "method": "CSO Statistical Digest(S1)·GRO 연보(S2) 및 TNA Kew RG 101(1939 Register, S8) 원문 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-374_verified.md"
+}

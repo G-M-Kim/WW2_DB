@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-118",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_14-territory",
+  "topic": "1943-09 이탈리아 휴전 이후 북이탈리아 OZAK 및 그리스 구 이탈리아 구역 인수 면적 검증",
+  "detail": "OZAK 약 23,000~25,000 km²(류블랴나 주 포함), 그리스 독일군 직접 관할 약 20,000~22,000 -> 115,000+ km² 추산치의 세부 행정구역별 합산 미완료",
+  "method": "남동부 사령부(OB Südost) 및 아드리아 연안 작전구역(OZAK) 행정관구 1차 통계·MGFA 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/germany/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-118_verified.md"
+}

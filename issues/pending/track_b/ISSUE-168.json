@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-168",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part2",
+  "topic": "Jordan & Moulin(P2-S1)·SHD Marine(P2-S6) 프랑스 구축함·어뢰정·슬루프 세부 제원 및 1943 미국 개장 원문 대조",
+  "detail": "Contre-torpilleurs 32척·Bourrasque/L'Adroit/Le Hardi급(1940-06 5척+휴전 후 등 7~8척 완공 편차, 개명 이력) 함명별 취역·손실 일자 및 Le Fantasque급 4척 1943년 미국 개장 대공/레이더 명세를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "Jordan & Moulin(ISBN 978-1-84832-198-4)·SHD Marine(TT 시리즈)·NARA RG 19 원문 직접 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-168_verified.md"
+}

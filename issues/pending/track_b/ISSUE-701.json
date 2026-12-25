@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-701",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_19-naval-bases-start",
+  "topic": "1941-12 남양군도·하이난·남부 불인·쿠릴 전진 해군기지 유류·방어 완공도 1차 원표 대조",
+  "detail": "트루크(1941-12 실측 6점 vs 1942~43 정점 8점 시점 구분)·팔라우·콰잘레인·잘루이트·하이난 사마항·남부 불인 캄란만/사이공·쿠릴 단관만/파라무시르의 개전 당일 유류 비축량·부두/포대 완공도 및 출격 함대 정박 내역 1차 원표 대조 필요",
+  "method": "《전사총서》(하와이/비도/말래/중부태평양 해군작전) 및 USNTMJ 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-701_verified.md"
+}

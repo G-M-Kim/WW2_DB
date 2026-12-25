@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-242",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_13-historical-place-names",
+  "topic": "SGF 1936 행정구획표(S1)·1940 휴전협정(S2)·프랑스 관보(S3)·INSEE COG(S4) 및 학술서(S5~S8) 원문·페이지 대조",
+  "detail": "1936~1945 본토 구 데파르트망·전시 분할구역·알자스-모젤 독일어 개명·식민지 제국 지명 대조표를 메타데이터 확인·2차 인용 상태로 수록; 법령 번호·관보 날짜·인용 페이지 원문 미대조",
+  "method": "SGF 1936 공식 보고서, 콩피에뉴 휴전협정문, Légifrance/Journal officiel 관보 및 INSEE COG·학술서(S5~S8) 원문 직접 열람으로 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/france/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-242_verified.md"
+}

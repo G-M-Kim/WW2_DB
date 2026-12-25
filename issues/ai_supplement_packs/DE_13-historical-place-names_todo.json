@@ -1,0 +1,234 @@
+{
+  "doc_id": "DE_13-historical-place-names",
+  "seq": 13,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/13-historical-place-names.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_13-historical-place-names",
+      "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "21d3f379e2d31a74"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-112",
+      "doc_id": "DE_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-112: 독일 제국통계청 1939년 공식 지명사전(Statistik des Deutschen Reichs Bd. 550, Amtliches Gemeindeverzeichnis) 원문 직접 열람을 통한 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 철자·경계 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-113",
+      "doc_id": "DE_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-113: 제국법률관보(RGBl. 1938~1942) 및 1938-07-16 동프로이센 지명 개명 관보 원문 대조를 통한 Litzmannstadt(1940-04-11)·Gotenhafen(1939-09-19)·Alpen- und Donau-Reichsgaue(1942-01)·Watenstedt-Salzgitter(1942-04-01) 정확한 발효 일자 및 법령 번호 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-114",
+      "doc_id": "DE_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-114: 1946~1950년 폴란드 지명결정위원회(KUNM, Monitor Polski) 관보 및 1946-07-04 소련 최고회의 칼리닌그라드주 지명 개명 포고령 원문 대조를 통한 동부 상실지 주요 도시별 정확한 현대 지명 확정 일자 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-115",
+      "doc_id": "DE_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-115: 동부전선 점령지(오스트란트·우크라이나 제국판무관부 및 폴란드 총독부) 내 단명 독일화 지명(예: Lemberg↔Lviv, Reval↔Tallinn, Dorpat↔Tartu, Hegewald 등)의 보완 수록 범위를 DE_14-territory 및 SU_13-historical-place-names와 연계해 교차 정비 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Amtliches Gemeindeverzeichnis für das Deutsche Reich auf Grund der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 550)",
+      "author": "독일 제국통계청 (Statistisches Reichsamt)",
+      "date": "1940 (제2판 1941)",
+      "url_or_id": "Statistik des Deutschen Reichs Bd. 550",
+      "locator": "1939-05-17 기준 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 목록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Amtliches Gemeindeverzeichnis für das Deutsche Reich auf Grund der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 550)",
+        "작성 주체": "독일 제국통계청 (Statistisches Reichsamt)",
+        "작성일": "1940 (제2판 1941)",
+        "URL 또는 식별자": "Statistik des Deutschen Reichs Bd. 550",
+        "페이지·표·문서번호": "1939-05-17 기준 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 목록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Reichsgesetzblatt (RGBl. — 제국법률관보) 1938~1942 및 Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874–1945",
+      "author": "제국 내무부 / Rolf Jehke (편)",
+      "date": "1938~1945 / 상시 갱신",
+      "url_or_id": "RGBl. 1938 I, 1939 I, 1940 I (Ostmark법·편입령·Wartheland·CdZ 규정)",
+      "locator": "1938 Ostmark→1942 알프스-도나우 개칭, 1940-04-11 Litzmannstadt, 1939-09-19 Gotenhafen 관보 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Reichsgesetzblatt (RGBl. — 제국법률관보) 1938~1942 및 Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874–1945",
+        "작성 주체": "제국 내무부 / Rolf Jehke (편)",
+        "작성일": "1938~1945 / 상시 갱신",
+        "URL 또는 식별자": "RGBl. 1938 I, 1939 I, 1940 I (Ostmark법·편입령·Wartheland·CdZ 규정)",
+        "페이지·표·문서번호": "1938 Ostmark→1942 알프스-도나우 개칭, 1940-04-11 Litzmannstadt, 1939-09-19 Gotenhafen 관보 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Słownik nazw geograficznych Polski zachodniej i północnej & 1946~1950년 폴란드 지명결정위원회(KUNM) 관보 / 소련 최고회의 칼리닌그라드 개명 포고령(1946-07-04)",
+      "author": "Stanisław Rospond / 폴란드 지명위원회(KUNM) / 소련 최고회의",
+      "date": "1951 / 1946~1950",
+      "url_or_id": "Polskie Towarzystwo Geograficzne / Monitor Polski",
+      "locator": "오데르-나이세선 동쪽 구제국 지명의 폴란드어·러시아어 공식 개명 일자·원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Słownik nazw geograficznych Polski zachodniej i północnej & 1946~1950년 폴란드 지명결정위원회(KUNM) 관보 / 소련 최고회의 칼리닌그라드 개명 포고령(1946-07-04)",
+        "작성 주체": "Stanisław Rospond / 폴란드 지명위원회(KUNM) / 소련 최고회의",
+        "작성일": "1951 / 1946~1950",
+        "URL 또는 식별자": "Polskie Towarzystwo Geograficzne / Monitor Polski",
+        "페이지·표·문서번호": "오데르-나이세선 동쪽 구제국 지명의 폴란드어·러시아어 공식 개명 일자·원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Ortsnamenwechsel im östlichen Deutschland 1933–1945 (1936~1938 동프로이센·슐레지엔 강제 독일화 연구) & Oder-Neisse Line 지명사",
+      "author": "Andreas Kossert / R.M. Douglas",
+      "date": "2005 / 2012",
+      "url_or_id": "Siedler Verlag / Yale Univ. Press",
+      "locator": "1938-07-16 동프로이센 약 1,500+개소 슬라브·발트 어원 지명 일괄 개명(Ebenrode·Schloßberg 등) 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Ortsnamenwechsel im östlichen Deutschland 1933–1945 (1936~1938 동프로이센·슐레지엔 강제 독일화 연구) & Oder-Neisse Line 지명사",
+        "작성 주체": "Andreas Kossert / R.M. Douglas",
+        "작성일": "2005 / 2012",
+        "URL 또는 식별자": "Siedler Verlag / Yale Univ. Press",
+        "페이지·표·문서번호": "1938-07-16 동프로이센 약 1,500+개소 슬라브·발트 어원 지명 일괄 개명(Ebenrode·Schloßberg 등) 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사, 전 10권)",
+      "author": "MGFA (Militärgeschichtliches Forschungsamt)",
+      "date": "1979~2008",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA)",
+      "locator": "서부방벽(Westwall)·동부요새(Fester Platz)·알자스-로렌·바르테란트·총독부 작전 지명 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사, 전 10권)",
+        "작성 주체": "MGFA (Militärgeschichtliches Forschungsamt)",
+        "작성일": "1979~2008",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA)",
+        "페이지·표·문서번호": "서부방벽(Westwall)·동부요새(Fester Platz)·알자스-로렌·바르테란트·총독부 작전 지명 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The End: Hitler's Germany 1944–45 & Fortress Breslau / 1945년 동부·서부 본토 작전사",
+      "author": "Ian Kershaw / Richard Hargreaves",
+      "date": "2011 / 2014",
+      "url_or_id": "Allen Lane / Stackpole Books",
+      "locator": "쾨니히스베르크·브레슬라우·콜베르크·퀴스트린·포젠 요새전, 레마겐 교량, 플렌스부르크 정부 지리 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The End: Hitler's Germany 1944–45 & Fortress Breslau / 1945년 동부·서부 본토 작전사",
+        "작성 주체": "Ian Kershaw / Richard Hargreaves",
+        "작성일": "2011 / 2014",
+        "URL 또는 식별자": "Allen Lane / Stackpole Books",
+        "페이지·표·문서번호": "쾨니히스베르크·브레슬라우·콜베르크·퀴스트린·포젠 요새전, 레마겐 교량, 플렌스부르크 정부 지리 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

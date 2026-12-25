@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-733",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part1",
+  "topic": "Roma 침몰 전사자 수, Littorio급 배수량·레이더 장착일 및 Aquila/Sparviero 공정·탑재량 편차",
+  "detail": "1943-09-09 Roma 침몰 전사자 1,352 vs 1,393명(탑승 2,015·생존 622명); Littorio급 3척별 세부 배수량·최종 20mm 대공포 증설 수량 및 EC-3/ter Gufo 레이더 함별 정확한 장착 일자; Cavour/Doria 대개장 기준 배수량(26,140 vs 26,500t / 25,924 vs 26,434t); Aquila 탑재기 51 vs 66기·1943.9 공정률 80 vs 90% 및 Sparviero 계획 배수량(23,000 vs 30,000t) 대조",
+  "method": "USMM 공식 전사상보, 조선소 건함 기록 및 전후 인원 명부 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-733_verified.md"
+}

@@ -1,0 +1,343 @@
+{
+  "doc_id": "IT_12-population",
+  "seq": 122,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/12-population.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_12-population",
+      "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "c2ffac428dd63c7f"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-812",
+      "doc_id": "IT_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-812:** ISTAT 1936-04-21 제8회 공식 국세조사(상주 42,993,602명 · 현재 42,444,588명 · 농업 48.2% · 20개 주별 인구 및 문맹률) 및 1951-11-04 제9회 국세조사(47,515,537명), 1936~1946년 연도별 출생·사망 공식 원표(S1·S10 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-813",
+      "doc_id": "IT_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-813:** ISTAT 1957년 공식 보고서(《Morti e dispersi per cause belliche negli anni 1940–45》)의 군종별·전역별·연도별 전사/실종 291,376명 및 민간인 사망 153,147명 세부 원표(공습 도시별 사망자·1943~45년 내전/보복 학살 포함, S2·S5) 원문 직접 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-814",
+      "doc_id": "IT_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-814:** 1940~1945년 이탈리아군 누적 동원 인원(400만~450만), 연합군 포로(60만~65만)·소련 ARMIR 포로(6만~7만 중 생환 ~1만)·독일 IMI 군사억류자(60만~65만 중 사망 4만~5만) 및 대독 계약/강제노동자(30만~50만 + 10만~15만) 원표(USSME·Schreiber·Hammermann, S3·S6) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-815",
+      "doc_id": "IT_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "linked_sources": [
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-815:** 1938-08-22 유대인 특별 인구조사(Demorazza) 및 CDEC Il libro della memoria 2002년 개정판의 이탈리아 본토·로도스/코스 홀로코스트 확정 명부(S7), 그리고 1945~1956년 이스트리아–달마티아 엑소더스(25만~35만)·포이베 사망자(3,000~5,000명+) 및 리비아·AOI 식민지 귀환민 공식 통계(S8·S9) 원문 및 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "VIII Censimento generale della popolazione (21 aprile 1936) · IX Censimento (4 novembre 1951) & Sommario di statistiche storiche dell'Italia",
+      "author": "ISTAT (Istituto Centrale di Statistica)",
+      "date": "1937 / 1955 / 1958",
+      "url_or_id": "ISTAT (Roma) 공식 간행물",
+      "locator": "1936 상주 42,993,602명·현재 42,444,588명, 1940 추계 44,467천 명, 농업 48.2%, 연도별 출생·사망 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "VIII Censimento generale della popolazione (21 aprile 1936) · IX Censimento (4 novembre 1951) & Sommario di statistiche storiche dell'Italia",
+        "작성 주체": "ISTAT (Istituto Centrale di Statistica)",
+        "작성일": "1937 / 1955 / 1958",
+        "URL 또는 식별자": "ISTAT (Roma) 공식 간행물",
+        "페이지·표·문서번호": "1936 상주 42,993,602명·현재 42,444,588명, 1940 추계 44,467천 명, 농업 48.2%, 연도별 출생·사망 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Morti e dispersi per cause belliche negli anni 1940–45 (이탈리아 제2차 세계대전 인명 손실 국가 공식 결산서)",
+      "author": "ISTAT (Istituto Centrale di Statistica)",
+      "date": "1957",
+      "url_or_id": "Istituto Poligrafico dello Stato (Roma)",
+      "locator": "1940-06~1945-12 총 444,523명(군 291,376 + 민간 153,147), 공습 ~6만~6.4만, 전역·연도별 사망 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Morti e dispersi per cause belliche negli anni 1940–45 (이탈리아 제2차 세계대전 인명 손실 국가 공식 결산서)",
+        "작성 주체": "ISTAT (Istituto Centrale di Statistica)",
+        "작성일": "1957",
+        "URL 또는 식별자": "Istituto Poligrafico dello Stato (Roma)",
+        "페이지·표·문서번호": "1940-06~1945-12 총 444,523명(군 291,376 + 민간 153,147), 공습 ~6만~6.4만, 전역·연도별 사망 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Le operazioni dell'Esercito Italiano (1940–1945) & I prigionieri italiani nella Seconda Guerra Mondiale",
+      "author": "Ufficio Storico Stato Maggiore Esercito (USSME) / Flavio Giovanni Conti / Maria Teresa Giusti",
+      "date": "1986~2003",
+      "url_or_id": "USSME / Il Mulino (ISBN 원문 대조 필요)",
+      "locator": "왕국군 총동원 400만~450만, 연합군 포로 ~60만~65만, 소련 ARMIR 포로 ~6만~7만(생환 ~1만) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Le operazioni dell'Esercito Italiano (1940–1945) & I prigionieri italiani nella Seconda Guerra Mondiale",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (USSME) / Flavio Giovanni Conti / Maria Teresa Giusti",
+        "작성일": "1986~2003",
+        "URL 또는 식별자": "USSME / Il Mulino (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "왕국군 총동원 400만~450만, 연합군 포로 ~60만~65만, 소련 ARMIR 포로 ~6만~7만(생환 ~1만) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Storia della popolazione italiana / La battaglia demografica del fascismo & The Economic History of Italy",
+      "author": "Massimo Livi Bacci / Carl Ipsen (Dictating Demography) / Vera Zamagni",
+      "date": "1993~2000s",
+      "url_or_id": "Cambridge Univ. Press / Oxford Univ. Press / Laterza",
+      "locator": "1927 승천절 연설 '인구전', 독신세, 여성 10% 상한령, 대독 계약노동자 30만~50만, 남북 문맹률·농업 비중 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Storia della popolazione italiana / La battaglia demografica del fascismo & The Economic History of Italy",
+        "작성 주체": "Massimo Livi Bacci / Carl Ipsen (Dictating Demography) / Vera Zamagni",
+        "작성일": "1993~2000s",
+        "URL 또는 식별자": "Cambridge Univ. Press / Oxford Univ. Press / Laterza",
+        "페이지·표·문서번호": "1927 승천절 연설 '인구전', 독신세, 여성 10% 상한령, 대독 계약노동자 30만~50만, 남북 문맹률·농업 비중 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Una guerra civile (1943–1945) & Atlante delle stragi naziste e fasciste in Italia (1943–1945)",
+      "author": "Claudio Pavone / INSMLI–ANPI (Paolo Pezzino 외)",
+      "date": "1991 / 2016",
+      "url_or_id": "Bollati Boringhieri / straginazifasciste.it",
+      "locator": "1943~45 RSI(50만~60만)·CIL(30만~40만)·CVL 파르티잔(20만~25만) 규모, 독일군·RSI 민간인 보복 학살(1만~1.5만+) 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Una guerra civile (1943–1945) & Atlante delle stragi naziste e fasciste in Italia (1943–1945)",
+        "작성 주체": "Claudio Pavone / INSMLI–ANPI (Paolo Pezzino 외)",
+        "작성일": "1991 / 2016",
+        "URL 또는 식별자": "Bollati Boringhieri / straginazifasciste.it",
+        "페이지·표·문서번호": "1943~45 RSI(50만~60만)·CIL(30만~40만)·CVL 파르티잔(20만~25만) 규모, 독일군·RSI 민간인 보복 학살(1만~1.5만+) 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Gli internati militari italiani (IMI 1943–1945) & Il lavoro coatto italiano in Germania",
+      "author": "Gerhard Schreiber (I militari italiani internati nei campi di concentramento del Terzo Reich) / Gabriele Hammermann / Nicola Labanca",
+      "date": "1992 / 2004",
+      "url_or_id": "USSME / Il Mulino / Laterza",
+      "locator": "1943-09 IMI 독일 이송 60만~65만 명, 수용소 사망 4만~5만 명, 1944-08 민간 전환 및 독일 점령기 민간 강제징용 10만~15만 명 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Gli internati militari italiani (IMI 1943–1945) & Il lavoro coatto italiano in Germania",
+        "작성 주체": "Gerhard Schreiber (I militari italiani internati nei campi di concentramento del Terzo Reich) / Gabriele Hammermann / Nicola Labanca",
+        "작성일": "1992 / 2004",
+        "URL 또는 식별자": "USSME / Il Mulino / Laterza",
+        "페이지·표·문서번호": "1943-09 IMI 독일 이송 60만~65만 명, 수용소 사망 4만~5만 명, 1944-08 민간 전환 및 독일 점령기 민간 강제징용 10만~15만 명 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Il libro della memoria: Gli ebrei deportati dall'Italia (1943–1945) & Gli ebrei nell'Italia fascista",
+      "author": "Liliana Picciotto (CDEC) / Michele Sarfatti",
+      "date": "1991·2002 / 2000",
+      "url_or_id": "Mursia / Einaudi",
+      "locator": "1938-08-22 유대인 인구조사(4.7만~5.8만 명), 1943~45 추방 8,500~9,000명 및 아우슈비츠 등 희생 7,500~7,800명(로도스·코스 포함 ~8,500~9,000명) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Il libro della memoria: Gli ebrei deportati dall'Italia (1943–1945) & Gli ebrei nell'Italia fascista",
+        "작성 주체": "Liliana Picciotto (CDEC) / Michele Sarfatti",
+        "작성일": "1991·2002 / 2000",
+        "URL 또는 식별자": "Mursia / Einaudi",
+        "페이지·표·문서번호": "1938-08-22 유대인 인구조사(4.7만~5.8만 명), 1943~45 추방 8,500~9,000명 및 아우슈비츠 등 희생 7,500~7,800명(로도스·코스 포함 ~8,500~9,000명) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Le foibe & Il lungo esodo: Istria — le persecuzioni, le foibe, l'esilio",
+      "author": "Raoul Pupo / Roberto Spazzali / Guido Crainz",
+      "date": "2003~2005",
+      "url_or_id": "Bruno Mondadori / Rizzoli / Donzelli",
+      "locator": "1943·1945년 베네치아 줄리아 포이베 학살·유고 수용소 사망자(약 3,000~5,000명+) 및 1945~56 이스트리아–달마티아 이탈리안 엑소더스(25만~35만 명) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Le foibe & Il lungo esodo: Istria — le persecuzioni, le foibe, l'esilio",
+        "작성 주체": "Raoul Pupo / Roberto Spazzali / Guido Crainz",
+        "작성일": "2003~2005",
+        "URL 또는 식별자": "Bruno Mondadori / Rizzoli / Donzelli",
+        "페이지·표·문서번호": "1943·1945년 베네치아 줄리아 포이베 학살·유고 수용소 사망자(약 3,000~5,000명+) 및 1945~56 이스트리아–달마티아 이탈리안 엑소더스(25만~35만 명) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "L'Italia coloniale (Libia · AOI · Dodecaneso) & Storia dell'emigrazione italiana",
+      "author": "Nicola Labanca / Angelo Del Boca / Piero Bevilacqua 외",
+      "date": "2001~2002",
+      "url_or_id": "Il Mulino / Laterza / Donzelli",
+      "locator": "1939~40 리비아(89만~90만, 정착민 11만~12만)·AOI(1,000만~1,210만, 정착민 16만~20만)·도데카니사(14만) 인구 및 전후 식민지 귀환(25만~35만)·해외 이민 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "L'Italia coloniale (Libia · AOI · Dodecaneso) & Storia dell'emigrazione italiana",
+        "작성 주체": "Nicola Labanca / Angelo Del Boca / Piero Bevilacqua 외",
+        "작성일": "2001~2002",
+        "URL 또는 식별자": "Il Mulino / Laterza / Donzelli",
+        "페이지·표·문서번호": "1939~40 리비아(89만~90만, 정착민 11만~12만)·AOI(1,000만~1,210만, 정착민 16만~20만)·도데카니사(14만) 인구 및 전후 식민지 귀환(25만~35만)·해외 이민 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "International Historical Statistics: Europe 1750–2005 & The Economics of World War II",
+      "author": "B. R. Mitchell / Mark Harrison (편집)",
+      "date": "1998 / 2007",
+      "url_or_id": "Palgrave Macmillan / Cambridge Univ. Press",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 총인구·농업 비중·동원율·전사/민간인 사망 비교 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_12-population",
+        "drive_url": "https://docs.google.com/document/d/1LRRVSsCSIFhmvEirAAUUK8tO2ZbHx-s0mjtJKjgf9PE/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "International Historical Statistics: Europe 1750–2005 & The Economics of World War II",
+        "작성 주체": "B. R. Mitchell / Mark Harrison (편집)",
+        "작성일": "1998 / 2007",
+        "URL 또는 식별자": "Palgrave Macmillan / Cambridge Univ. Press",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 총인구·농업 비중·동원율·전사/민간인 사망 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

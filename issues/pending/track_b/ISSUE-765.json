@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-765",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part3",
+  "topic": "3대 수류탄·엘 알라메인 이탈리아 지뢰 비중·화염방사기·M33 철모 생산량 및 휴전 후 CIL/RSI 병력·공여 화기 대조",
+  "detail": "3대 수류탄(SRCM·OTO·Breda Mod. 35) 모델별 정확한 전시 생산 수량 및 불발률; 엘 알라메인 추축군 지뢰(44~50만 발) 중 이탈리아제(B-2·B-4·V-3·Pignone) 단독 비중; Lanciafiamme Mod. 35/40/41/41 d'assalto 모델별 생산 대수; M33 철모 1934~1945년 단독 생산량 및 휴전 후 남부 전투단(CIL)·북부 RSI(ENR) 정확한 병력·외산 화기 공여 대수 대조",
+  "method": "USSME·UK TNA·Bundesarchiv 1차 사료 및 탄약창·보급 대장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-765_verified.md"
+}

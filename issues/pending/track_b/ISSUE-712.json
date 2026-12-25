@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-712",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_22-air-doctrine",
+  "topic": "일본 육·해군 자살특공대(가미카제) 출격기수·전몰자 수·미 함정 격침 실적 편차 대조",
+  "detail": "미 공식전사·Richard Frank(1999)·USSBS 출격 약 2,500~3,300기+·미 함정 격침 34~47척(정규항모 0척)·손상 288~368척·명중률 14~19% vs 일본 후생성·위령 집계 특공 전몰자 3,848~4,000명+(다인승 승무원·귀환/추락 포함) 편차 및 제343항공대 1945-03-19 마쓰야마 전과(주장 52~58기 vs 미 실손실 14~20기급) 대조 필요",
+  "method": "《전사총서》(오키나와 항공작전)·미 해군 공식전사·Richard Frank(1999) 원표 교차 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-712_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-120",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_15-resources",
+  "topic": "USSBS(S1)·Statistisches Handbuch(S2)·Wagenführ(S3) 6대 전략자원 연도별 통계 원문 대조",
+  "detail": "1938~1944년 석유·조강·합성/천연고무·알루미늄·크롬·텅스텐 수급 수치를 2차 인용·메타데이터 확인 상태로 수록; 조광(Ore)·정광(Concentrate)·순금속(Metal) 및 1차/2차 재생 알루미늄 집계 기준 차이 확인",
+  "method": "USSBS Report No. 3 부록표 및 독일 제국통계·DIW 원문 직접 열람으로 페이지·표번호·단위 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/germany/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-120_verified.md"
+}

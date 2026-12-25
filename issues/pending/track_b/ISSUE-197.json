@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-197",
+  "registered_date": "2026-12-18",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_06-essential-technology_part1",
+  "topic": "FR_06-essential-technology_part1 수록 핵심 기술·장비 16개 항목 아카이브 사진·도면 식별자 미확인",
+  "detail": "암호·통신 4항목, 레이더·전자탐지 4항목, 요새공학·화포탄도·추진·수중/광학 8항목의 공식 아카이브 사진·설계도 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD, SHD, IWM, Musée des Blindés, CNAM, Thales 아카이브 카탈로그 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/france/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-197_verified.md"
+}

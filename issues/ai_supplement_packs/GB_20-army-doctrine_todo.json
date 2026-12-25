@@ -1,0 +1,316 @@
+{
+  "doc_id": "GB_20-army-doctrine",
+  "seq": 64,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "c84239aabfecb9a2"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-406",
+      "doc_id": "GB_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "linked_sources": [
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-406] 영국 국립문서보관소(TNA Kew: WO 106 / WO 165 / WO 232 / WO 277 — S4) 및 1935년 《Field Service Regulations》 Vol. II·III 원문 직접 열람을 통한 개전 전후 공식 교범 조항·전시 훈련회보(ATM)·해외전훈보고(Current Reports from Overseas) 목록 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-407",
+      "doc_id": "GB_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "linked_sources": [
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-407] Shelford Bidwell & Dominick Graham(S2) 및 TNA WO 277 왕립포병 전사 원문 대조를 통한 1942~1945년 AGRA(왕립포병군) 편제, Mike/Uncle/Victor 목표 집중 탄막 소요 시간(분) 및 주요 전투별(엘 알라메인·굿우드·베리터블) 포탄 소모량 정밀 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-408",
+      "doc_id": "GB_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-408] Timothy Harrison Place(S6)·Jonathan Fennell(S7) 원문 통계표 대조를 통한 1940~1944년 배틀 스쿨(Battle Schools) 수료 인원, WOSB 장교 선발 합격률, 1942년 북아프리카 vs 1944년 노르망디 우편 검열 사기 지수 및 보병 보충 인력 고갈 추이 1차 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-409",
+      "doc_id": "GB_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "linked_sources": [
+        "S8",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-409] John Buckley(S8) 및 William Slim(S9) 원문·TNA WO 203(SEAC) 대조를 통한 노르망디 굿우드·블루코트 작전 전차 완전 전손(Write-off) vs 수리 복귀 세부 통계 및 버마 임팔·메이크틸라 공중보급 일일 수송 톤수(C-47 소티 수) 1차 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Raising Churchill's Army: The British Army and the War against Germany 1919–1945",
+      "author": "David French",
+      "date": "2000",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820641-5",
+      "locator": "원문 세부 장·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Raising Churchill's Army: The British Army and the War against Germany 1919–1945",
+        "작성 주체": "David French",
+        "작성일": "2000",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820641-5",
+        "페이지·표·문서번호": "원문 세부 장·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Fire-Power: The British Army Weapons & Theories of War 1904–1945",
+      "author": "Shelford Bidwell & Dominick Graham",
+      "date": "1982 (개정 2004)",
+      "url_or_id": "George Allen & Unwin / Pen & Sword, ISBN 978-1-84415-216-2",
+      "locator": "원문 세부 페이지·표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Fire-Power: The British Army Weapons & Theories of War 1904–1945",
+        "작성 주체": "Shelford Bidwell & Dominick Graham",
+        "작성일": "1982 (개정 2004)",
+        "URL 또는 식별자": "George Allen & Unwin / Pen & Sword, ISBN 978-1-84415-216-2",
+        "페이지·표·문서번호": "원문 세부 페이지·표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Tanks (Vol. II: 1939–1945) & Death by Design: British Tank Development in the Second World War (Peter Beale, 1998)",
+      "author": "B. H. Liddell Hart / Peter Beale",
+      "date": "1959 / 1998",
+      "url_or_id": "Cassell / Sutton Publishing (기갑 이원화 교리·북아프리카 기갑전)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Tanks (Vol. II: 1939–1945) & Death by Design: British Tank Development in the Second World War (Peter Beale, 1998)",
+        "작성 주체": "B. H. Liddell Hart / Peter Beale",
+        "작성일": "1959 / 1998",
+        "URL 또는 식별자": "Cassell / Sutton Publishing (기갑 이원화 교리·북아프리카 기갑전)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Field Service Regulations (Vol. II & Vol. III, 1935) & British Military Doctrine / War Office Training Manuals (ATM · MTP · Current Reports from Overseas)",
+      "author": "War Office / Imperial General Staff (TNA Kew)",
+      "date": "1935 ~ 1945",
+      "url_or_id": "HMSO / TNA Kew WO 106 / WO 165 / WO 232 / WO 277 문서군",
+      "locator": "원문 교범 조항·아카이브 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Field Service Regulations (Vol. II & Vol. III, 1935) & British Military Doctrine / War Office Training Manuals (ATM · MTP · Current Reports from Overseas)",
+        "작성 주체": "War Office / Imperial General Staff (TNA Kew)",
+        "작성일": "1935 ~ 1945",
+        "URL 또는 식별자": "HMSO / TNA Kew WO 106 / WO 165 / WO 232 / WO 277 문서군",
+        "페이지·표·문서번호": "원문 교범 조항·아카이브 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Montgomery and 'Colossal Cracks': The 21st Army Group in Northwest Europe, 1944–45",
+      "author": "Stephen Ashley Hart",
+      "date": "2000",
+      "url_or_id": "Praeger / Stackpole Books, ISBN 978-0-275-96722-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Montgomery and 'Colossal Cracks': The 21st Army Group in Northwest Europe, 1944–45",
+        "작성 주체": "Stephen Ashley Hart",
+        "작성일": "2000",
+        "URL 또는 식별자": "Praeger / Stackpole Books, ISBN 978-0-275-96722-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Military Training in the British Army 1940–1944: From Dunkirk to D-Day",
+      "author": "Timothy Harrison Place",
+      "date": "2000",
+      "url_or_id": "Frank Cass / Routledge, ISBN 978-0-7146-5037-1",
+      "locator": "원문 세부 페이지·훈련 교범 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Military Training in the British Army 1940–1944: From Dunkirk to D-Day",
+        "작성 주체": "Timothy Harrison Place",
+        "작성일": "2000",
+        "URL 또는 식별자": "Frank Cass / Routledge, ISBN 978-0-7146-5037-1",
+        "페이지·표·문서번호": "원문 세부 페이지·훈련 교범 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Fighting the People's War: The British and Commonwealth Armies and the Second World War",
+      "author": "Jonathan Fennell",
+      "date": "2019",
+      "url_or_id": "Cambridge University Press, ISBN 978-1-107-03095-4 (사기·시민군·인력 제약·전구 비교)",
+      "locator": "원문 세부 통계표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Fighting the People's War: The British and Commonwealth Armies and the Second World War",
+        "작성 주체": "Jonathan Fennell",
+        "작성일": "2019",
+        "URL 또는 식별자": "Cambridge University Press, ISBN 978-1-107-03095-4 (사기·시민군·인력 제약·전구 비교)",
+        "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Monty's Men: The British Army and the Liberation of Europe (및 British Armour in the Normandy Campaign 1944, 2004)",
+      "author": "John Buckley",
+      "date": "2013 / 2004",
+      "url_or_id": "Yale University Press, ISBN 978-0-300-13449-0 / Frank Cass",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Monty's Men: The British Army and the Liberation of Europe (및 British Armour in the Normandy Campaign 1944, 2004)",
+        "작성 주체": "John Buckley",
+        "작성일": "2013 / 2004",
+        "URL 또는 식별자": "Yale University Press, ISBN 978-0-300-13449-0 / Frank Cass",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Defeat into Victory & Slim, Master of War (Robert Lyman, 2004) / War Office MTP No. 9 (Jungle Warfare)",
+      "author": "Field Marshal Viscount William Slim / Robert Lyman",
+      "date": "1956 / 2004",
+      "url_or_id": "Cassell / Constable (버마 제14군 정글-공수보급 기동전 교리·임팔/메이크틸라)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1PN18EzjNHYGhPY42ZX8ttfBrGiAxb0uT3oJ_vVS3JBs/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Defeat into Victory & Slim, Master of War (Robert Lyman, 2004) / War Office MTP No. 9 (Jungle Warfare)",
+        "작성 주체": "Field Marshal Viscount William Slim / Robert Lyman",
+        "작성일": "1956 / 2004",
+        "URL 또는 식별자": "Cassell / Constable (버마 제14군 정글-공수보급 기동전 교리·임팔/메이크틸라)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

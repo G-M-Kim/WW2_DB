@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_10-speech-videos",
+  "seq": 98,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/10-speech-videos.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_10-speech-videos",
+      "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "29bb65e70114ccb9"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-659",
+      "doc_id": "JP_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-659: JP_10-speech-videos 수록 16개 연설·영상/음성 사료의 실제 아카이브 원문 필름·음원 직접 재생 확인 및 인적 검토 필요 (현재 전 항목 [문헌·아카이브 메타데이터 기반 - 원문 미열람 / 인적 검토 대기] 상태)"
+    },
+    {
+      "issue_id": "ISSUE-660",
+      "doc_id": "JP_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-660: 수록 16개 항목의 공식 아카이브 카탈로그 ID(NHK 아카이브스 프로그램·『일본뉴스』 호별 관리번호, 국립영화아카이브 NFAJ, 궁내청 옥음 원반 5장 세부 제원, 미국 NARA RG 111/242/331 릴 번호) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-661",
+      "doc_id": "JP_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-661: 1941-12-08 오전 7시 개전 임시뉴스(다테노 모리오) 및 도조 히데키 개전 방송의 생방송 원본 대 사후 재녹음 SP 음반 판별 1차 방송사 사료(NHK 방송문화연구소 원문) 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-662",
+      "doc_id": "JP_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-662: 1945-08-15 옥음방송 2015년 궁내청 디지털 복원본(5장 원반 구성·정확한 재생 길이·1차/2차 녹음 차이) 및 1947-12-31 도쿄재판 도조 히데키 천황 발언 영상(NARA RG 111) 원문 타임코드 확인 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "NHK 戦争証言アーカイブス / 日本ニュース(전 257호) 및 放送史年表",
+      "author": "일본방송협회(NHK) / 일본영화사(니치에이)",
+      "date": "1940~1945 (아카이브 공개)",
+      "url_or_id": "NHK Archives (nhk.or.jp/archives) / 국립영화아카이브(NFAJ)",
+      "locator": "『일본뉴스』 제19·90·177·179·232·256호 및 1941-12-08 임시뉴스 방송사 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "NHK 戦争証言アーカイブス / 日本ニュース(전 257호) 및 放送史年表",
+        "작성 주체": "일본방송협회(NHK) / 일본영화사(니치에이)",
+        "작성일": "1940~1945 (아카이브 공개)",
+        "URL 또는 식별자": "NHK Archives (nhk.or.jp/archives) / 국립영화아카이브(NFAJ)",
+        "페이지·표·문서번호": "『일본뉴스』 제19·90·177·179·232·256호 및 1941-12-08 임시뉴스 방송사 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "玉音放送原盤 (옥음방송 원반 5장 디지털 복원 공개 발표문 및 해설)",
+      "author": "일본 궁내청 (宮内庁)",
+      "date": "1945-08-14 녹음 (2015-08-01 원본 음원 공개)",
+      "url_or_id": "궁내청 공식 발표 (kunaicho.go.jp)",
+      "locator": "1945-08-14 23:25~23:50 녹음 경위, 1·2차 녹음 차이, 기존 NHK 복사본 속도·음질 비교 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "玉音放送原盤 (옥음방송 원반 5장 디지털 복원 공개 발표문 및 해설)",
+        "작성 주체": "일본 궁내청 (宮内庁)",
+        "작성일": "1945-08-14 녹음 (2015-08-01 원본 음원 공개)",
+        "URL 또는 식별자": "궁내청 공식 발표 (kunaicho.go.jp)",
+        "페이지·표·문서번호": "1945-08-14 23:25~23:50 녹음 경위, 1·2차 녹음 차이, 기존 NHK 복사본 속도·음질 비교 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "玉音放送を作った男たち / 日本放送史 (일본방송사)",
+      "author": "다케야마 아키코 (竹山昭子) / NHK 편",
+      "date": "1965 / 1989~2005",
+      "url_or_id": "日本放送出版協会 / 創隆社 등",
+      "locator": "1941-12-08 다테노 모리오·와다 노부카타 방송 녹음 경위 및 1945-08-14 궁내성 녹음·규조 사건 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "玉音放送を作った男たち / 日本放送史 (일본방송사)",
+        "작성 주체": "다케야마 아키코 (竹山昭子) / NHK 편",
+        "작성일": "1965 / 1989~2005",
+        "URL 또는 식별자": "日本放送出版協会 / 創隆社 등",
+        "페이지·표·문서번호": "1941-12-08 다테노 모리오·와다 노부카타 방송 녹음 경위 및 1945-08-14 궁내성 녹음·규조 사건 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Embracing Defeat / Downfall: The End of the Imperial Japanese Empire",
+      "author": "John W. Dower / Richard B. Frank",
+      "date": "1999 / 1999",
+      "url_or_id": "W. W. Norton / Random House",
+      "locator": "옥음방송 번역·수용, 스즈키 '묵살' 회견, 히가시쿠니노미야 '일억 총참회', 도쿄재판 도조 1947-12-31 발언 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Embracing Defeat / Downfall: The End of the Imperial Japanese Empire",
+        "작성 주체": "John W. Dower / Richard B. Frank",
+        "작성일": "1999 / 1999",
+        "URL 또는 식별자": "W. W. Norton / Random House",
+        "페이지·표·문서번호": "옥음방송 번역·수용, 스즈키 '묵살' 회견, 히가시쿠니노미야 '일억 총참회', 도쿄재판 도조 1947-12-31 발언 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Imperial Screen: Japanese Film Culture in the Fifteen Years' War, 1931–1945 & Film Propaganda in Imperial Japan",
+      "author": "Peter B. High / Barak Kushner (The Thought War)",
+      "date": "2003 / 2006",
+      "url_or_id": "Univ. of Wisconsin Press / Univ. of Hawaii Press",
+      "locator": "1939 영화법, 일본영화사 통합, 『일본뉴스』 학도출진·대동아회의·싱가포르·특공대 선전 연출 및 NARA 압수 필름 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Imperial Screen: Japanese Film Culture in the Fifteen Years' War, 1931–1945 & Film Propaganda in Imperial Japan",
+        "작성 주체": "Peter B. High / Barak Kushner (The Thought War)",
+        "작성일": "2003 / 2006",
+        "URL 또는 식별자": "Univ. of Wisconsin Press / Univ. of Hawaii Press",
+        "페이지·표·문서번호": "1939 영화법, 일본영화사 통합, 『일본뉴스』 학도출진·대동아회의·싱가포르·특공대 선전 연출 및 NARA 압수 필름 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "帝国議会衆議院議事速記録 (제75회 의회 1940-02-02 사이토 다카오 반군 연설)",
+      "author": "대일본제국 의회 중의원 사무국",
+      "date": "1940-02-02",
+      "url_or_id": "국립국회도서관(NDL) 제국의회 회의록",
+      "locator": "속기록 2/3 삭제 경위 및 복원 전문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "帝国議会衆議院議事速記録 (제75회 의회 1940-02-02 사이토 다카오 반군 연설)",
+        "작성 주체": "대일본제국 의회 중의원 사무국",
+        "작성일": "1940-02-02",
+        "URL 또는 식별자": "국립국회도서관(NDL) 제국의회 회의록",
+        "페이지·표·문서번호": "속기록 2/3 삭제 경위 및 복원 전문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "U.S. Army Signal Corps Motion Picture Records — Tokyo War Crimes Trial (IMTFE) & Surrender Ceremony aboard USS Missouri",
+      "author": "미 육군 통신대 (U.S. Army Signal Corps)",
+      "date": "1945-09-02 / 1946~1948",
+      "url_or_id": "NARA RG 111 / RG 331 (2차 문헌 경유)",
+      "locator": "미주리호 항복 조인식 릴 번호 및 1947-12~1948-01 도조 히데키 심문 필름 카탈로그 ID 직접 조회 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/168oRtUAQbbpKtp5hit_wCC_-mV2mWDch_LSZ3X5L-Os/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "U.S. Army Signal Corps Motion Picture Records — Tokyo War Crimes Trial (IMTFE) & Surrender Ceremony aboard USS Missouri",
+        "작성 주체": "미 육군 통신대 (U.S. Army Signal Corps)",
+        "작성일": "1945-09-02 / 1946~1948",
+        "URL 또는 식별자": "NARA RG 111 / RG 331 (2차 문헌 경유)",
+        "페이지·표·문서번호": "미주리호 항복 조인식 릴 번호 및 1947-12~1948-01 도조 히데키 심문 필름 카탈로그 ID 직접 조회 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-275",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_21-naval-doctrine",
+  "topic": "1939-09 대공포·ASDIC 장착률(%) 및 1941~42 비시 해군 함정 국산 DEM 레이더 실측 성능 대조",
+  "detail": "개전 시점 구식 37mm 대공포(분당 15~20발)·ASDIC 미보급률 및 1941~42 Strasbourg·Algérie·Richelieu에 시험 탑재된 국산 DEM 레이더 성능을 2차 해군사 문헌(S3·S5·S7) 기준으로 수록",
+  "method": "Jordan/Dumas(S3)·Le Masson/Huan(S5)·SHD 기술보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-275_verified.md"
+}

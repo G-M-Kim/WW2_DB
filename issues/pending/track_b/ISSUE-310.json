@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-310",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part1",
+  "topic": "Spitfire 전시 완성량·Mosquito 변형별 전시 생산량 및 미국 공여 P-40/P-51 현금구매·랜드리스 구분 1차 대조",
+  "detail": "Spitfire 육상형 20,351대(Seafire 합산 ~22,900대) 중 1945-08 이전 완성량, Mosquito 총 7,781대 중 전시 6,710대 변형별 분포, 영연방 수령 P-40(3,100~3,500대+)·Mustang(2,100~2,600대, 현금구매 대 랜드리스·재공여분 구분) 편차 확인",
+  "method": "1945-08 종전 이후 평시 계약분·Cash-and-Carry 분리 및 영연방 직접 수령 합산 범위 차이. TNA Kew AVIA 10·Postan(P1-S2)·Morgan & Shacklady(P1-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-310_verified.md"
+}

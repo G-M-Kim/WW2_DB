@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-328",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part3",
+  "topic": "1944-09 아른험 공수전 무전기(WS No. 22/68) 통신 마비 조사보고서·Burney 무반동포/HESH 및 SOE Station IX 원문 대조",
+  "detail": "아른험 공수전 통신 두절 복합 원인(지형 감쇠·배터리·전리층 간섭·주파수 혼선 vs 수정 진동자 통설), 버니 무반동포 및 HESH 탄두 초기 개발 경위, SOE Time Pencil(1,200만 개)·Limpet/Clam 보급 대장을 2차 문헌(P3-S3·P3-S6·P3-S7) 기준으로 수록",
+  "method": "TNA Kew WO 171(아른험 사후보고서)·HS 7(SOE Station IX) 및 Meulstee(P3-S6) 원문 사료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-328_verified.md"
+}

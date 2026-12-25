@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-387",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_15-resources",
+  "topic": "1939~1945년 영국 본토 석유 수입 공급지별 비중·100옥탄 항공유 및 1941~43년 유조선 위기 최저 비축량 대조",
+  "detail": "본토 석유 순수입 1942년 1,040만~1,080만t, 1944년 2,010만~2,050만t 편차(원유·정제유 환산, 미 제8공군·오버로드 연합군 소비 및 아바단 중동/인도양 직공급 포함 여부); 1941~43년 월별 최저 비축량 세부 수치 미대조",
+  "method": "Payton-Smith(S4) 원문 통계표 및 TNA POWE/CAB 석유위원회 1차 사료 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-387_verified.md"
+}

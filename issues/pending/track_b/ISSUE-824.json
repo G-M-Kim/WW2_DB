@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-824",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_15-resources",
+  "topic": "ISTAT 1938~1945 광업·철강·석탄·보크사이트·알루미늄·수력전력·수은 공식 연도별 원표 대조",
+  "detail": "ISTAT Annuario Statistico Italiano(1938~1943) 및 전후 Sommario di statistiche storiche(S1·S10)의 1938~1945년 조강(2,323→395천 MT)·선철·철광석·술치스/아르사 석탄·갈탄·보크사이트(571천 MT)·1차 알루미늄(48.2천 MT)·수력전력(207억 kWh)·수은·유황 연도별 공식 원표 대조",
+  "method": "ISTAT 공식 통계연감(S1)·Mitchell(S10) 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/italy/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-824_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-209",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part2",
+  "topic": "클로스테르망 33기 vs RAF 대조, 프랑스 공동격추 규정, 메르스엘케비르 전문, 툴롱 자침 척수 및 노르망디-니에멘 273기 검증",
+  "detail": "클로스테르망 공식 33기 vs RAF Combat Reports 재검증 18~23기 편차, 프랑스 공군 공동격추 1기 인정 규정(알베르 23·드 라 푸아프 16·마랭 라 메슬레 16), 1940-07-03 장술 제독 4안 누락 전문 논쟁, 툴롱 자침 73~90여 척(22.5~23.5만 톤) 집계 범위, 노르망디-니에멘 273기 대 독일 루프트바페 손실 기록 대조 필요",
+  "method": "UK TNA AIR Combat Reports, SHD Marine 메르스엘케비르 전문·툴롱 자침 목록 및 BA-MA 루프트바페 손실 기록 1차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-209_verified.md"
+}

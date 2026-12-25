@@ -1,0 +1,293 @@
+{
+  "doc_id": "FR_13-historical-place-names",
+  "seq": 35,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/13-historical-place-names.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_13-historical-place-names",
+      "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "f221b2755442a753"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-242",
+      "doc_id": "FR_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-242] (원문검증필요) SGF 1936년 행정구획표(S1), 1940-06-22 휴전협정 원문(S2), 프랑스 관보(Journal officiel, S3), INSEE 역사행정코드(COG, S4) 및 핵심 학술서(S5~S8)의 원문 직접 열람을 통해 정확한 법령 번호·관보 날짜·인용 페이지 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-243",
+      "doc_id": "FR_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-243] (검증 대기) 1940~1944년 알자스(CdZ-Gebiet Elsass) 및 로트링겐(CdZ-Gebiet Lothringen) 독일 민정청 관보(Verordnungsblatt) 원문 대조를 통해 강제 독일어 개명 대상 도시·마을 전체 목록 및 개명 시행일자(1940-08~1941) 정밀 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-244",
+      "doc_id": "FR_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "linked_sources": [
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-244] (검증 대기) 프랑스 식민지 제국(AOF·AEF·북아프리카·인도차이나·레반트·태평양) 당대 공식 지도 및 식민지부 연감(S4)·ANOM 아카이브 원문 대조를 통해 1941년 태국 할양 구역 세부 지명, 오트볼타 1932~1947 분할 경계 및 아프리카 소도시 개명 시점 정밀 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-245",
+      "doc_id": "FR_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-245] (검증 대기) 프랑스 본토 5대 분할 구역(특히 동부 유보구역 Zone réservée의 정확한 데파르트망별 분할선)과 1944~1945년 대서양 요새 포켓(됭케르크·로리앙·생나제르·라로셸·루아양)별 최종 항복일자 및 관할 지명 경계의 1차 군사기록(SHD) 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Résultats statistiques du recensement général de la population effectué le 8 mars 1936 (본토 90개 주 행정구획 총괄)",
+      "author": "프랑스 일반통계국 (SGF)",
+      "date": "1938~1944",
+      "url_or_id": "Imprimerie nationale (Paris), SGF 공식 간행물",
+      "locator": "1936년 본토 90개 데파르트망 공식 명칭·주부·면적 목록 (세부 페이지 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Résultats statistiques du recensement général de la population effectué le 8 mars 1936 (본토 90개 주 행정구획 총괄)",
+        "작성 주체": "프랑스 일반통계국 (SGF)",
+        "작성일": "1938~1944",
+        "URL 또는 식별자": "Imprimerie nationale (Paris), SGF 공식 간행물",
+        "페이지·표·문서번호": "1936년 본토 90개 데파르트망 공식 명칭·주부·면적 목록 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Convention d'armistice franco-allemande du 22 juin 1940 (콩피에뉴 대독 휴전협정)",
+      "author": "프랑스·독일 휴전대표단",
+      "date": "1940-06-22",
+      "url_or_id": "Journal officiel / Archives nationales (Rethondes 협정문)",
+      "locator": "제2조 휴전 분할선(Ligne de démarcation) 및 점령지 경계 조항 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Convention d'armistice franco-allemande du 22 juin 1940 (콩피에뉴 대독 휴전협정)",
+        "작성 주체": "프랑스·독일 휴전대표단",
+        "작성일": "1940-06-22",
+        "URL 또는 식별자": "Journal officiel / Archives nationales (Rethondes 협정문)",
+        "페이지·표·문서번호": "제2조 휴전 분할선(Ligne de démarcation) 및 점령지 경계 조항 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Loi du 4 septembre 1941 (Charente-Maritime 개명) 및 전후 데파르트망 개편 법령(1955·1957·1964·1969·1970·1975·1990)",
+      "author": "프랑스 정부 (Journal officiel de l'État français / de la République française)",
+      "date": "1941~1990",
+      "url_or_id": "Légifrance / Journal officiel (Paris)",
+      "locator": "1941-09-04 법령(JO 1941-09-06) 및 1964-07-10 파리권 개편법(1968 시행) 등 (관보 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Loi du 4 septembre 1941 (Charente-Maritime 개명) 및 전후 데파르트망 개편 법령(1955·1957·1964·1969·1970·1975·1990)",
+        "작성 주체": "프랑스 정부 (Journal officiel de l'État français / de la République française)",
+        "작성일": "1941~1990",
+        "URL 또는 식별자": "Légifrance / Journal officiel (Paris)",
+        "페이지·표·문서번호": "1941-09-04 법령(JO 1941-09-06) 및 1964-07-10 파리권 개편법(1968 시행) 등 (관보 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Code officiel géographique (COG) historique 및 Annuaire statistique des colonies françaises",
+      "author": "프랑스 국립통계경제연구소 (INSEE) / 식민지부",
+      "date": "1930s~2020s",
+      "url_or_id": "INSEE 공식 행정코드 이력 / 식민지부 연감",
+      "locator": "구 데파르트망·식민지 행정구역 개명 및 폐지(오트볼타 1932~47 등) 이력 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Code officiel géographique (COG) historique 및 Annuaire statistique des colonies françaises",
+        "작성 주체": "프랑스 국립통계경제연구소 (INSEE) / 식민지부",
+        "작성일": "1930s~2020s",
+        "URL 또는 식별자": "INSEE 공식 행정코드 이력 / 식민지부 연감",
+        "페이지·표·문서번호": "구 데파르트망·식민지 행정구역 개명 및 폐지(오트볼타 1932~47 등) 이력 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944",
+      "author": "Robert O. Paxton",
+      "date": "1972 (개정 2001)",
+      "url_or_id": "Columbia University Press, ISBN 978-0-231-12469-0",
+      "locator": "비시 수도·분할 관할(점령지/자유지대/북부금지구역/알자스-모젤)·지크마링겐 분석 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944",
+        "작성 주체": "Robert O. Paxton",
+        "작성일": "1972 (개정 2001)",
+        "URL 또는 식별자": "Columbia University Press, ISBN 978-0-231-12469-0",
+        "페이지·표·문서번호": "비시 수도·분할 관할(점령지/자유지대/북부금지구역/알자스-모젤)·지크마링겐 분석 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "France: The Dark Years, 1940–1944",
+      "author": "Julian Jackson",
+      "date": "2001",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820706-1",
+      "locator": "본토 5대 분할구역·알자스-모젤 독일화·마키(베르코르/글리에르)·오라두르·드랑시·코르시카·해방 전역 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "France: The Dark Years, 1940–1944",
+        "작성 주체": "Julian Jackson",
+        "작성일": "2001",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820706-1",
+        "페이지·표·문서번호": "본토 5대 분할구역·알자스-모젤 독일화·마키(베르코르/글리에르)·오라두르·드랑시·코르시카·해방 전역 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "France, Soldiers and Africa 및 북아프리카·레반트·마다가스카르 전역사",
+      "author": "Anthony Clayton / SHD Vincennes",
+      "date": "1988 / 2000s",
+      "url_or_id": "Brassey's / SHD Vincennes",
+      "locator": "알제리·모로코·튀니지·AOF·AEF·소말릴란드·마다가스카르·레반트 당시 지명 및 군사 작전 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "France, Soldiers and Africa 및 북아프리카·레반트·마다가스카르 전역사",
+        "작성 주체": "Anthony Clayton / SHD Vincennes",
+        "작성일": "1988 / 2000s",
+        "URL 또는 식별자": "Brassey's / SHD Vincennes",
+        "페이지·표·문서번호": "알제리·모로코·튀니지·AOF·AEF·소말릴란드·마다가스카르·레반트 당시 지명 및 군사 작전 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Free French Africa in World War II 및 Vichy in the Tropics",
+      "author": "Eric T. Jennings",
+      "date": "2001 / 2015",
+      "url_or_id": "Stanford University Press / Cambridge University Press",
+      "locator": "AEF(브라자빌·포르-라미)·마다가스카르·인도차이나(통킹·안남·코친차이나·광저우완)·태평양·과들루프/마르티니크 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1DCMq-yBsFnWVIGqAyCeRX0K-MehYN2ocSjuSsGFJxIo/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Free French Africa in World War II 및 Vichy in the Tropics",
+        "작성 주체": "Eric T. Jennings",
+        "작성일": "2001 / 2015",
+        "URL 또는 식별자": "Stanford University Press / Cambridge University Press",
+        "페이지·표·문서번호": "AEF(브라자빌·포르-라미)·마다가스카르·인도차이나(통킹·안남·코친차이나·광저우완)·태평양·과들루프/마르티니크 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

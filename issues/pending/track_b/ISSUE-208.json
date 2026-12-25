@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-208",
+  "registered_date": "2026-12-18",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part2",
+  "topic": "Part 2 프랑스 해군·공군 지휘관 및 에이스 21개 항목(25명) 공식 아카이브 사진 식별자 미확인",
+  "detail": "Part 2 수록 해군·공군 지휘관·에이스 21개 항목(25명)의 공식 아카이브 사진 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD·SHD Marine/Air·Musée de l'Ordre de la Libération·IWM·NARA·Musée Normandie-Niémen 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-208_verified.md"
+}

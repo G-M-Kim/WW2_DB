@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-083",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_08-political-personnel_part1",
+  "topic": "Part 1 독일 주요 정치 인물 18명 아카이브 초상화 사진 식별자 미확인",
+  "detail": "Part 1 수록 나치 최고 핵심 권력층 및 외교·경제·군수·내각 관료 18명의 Bundesarchiv(BArch Bild) 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. Bundesarchiv 디지털 아카이브 원문 카탈로그 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-083_verified.md"
+}

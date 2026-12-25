@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-474",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part3",
+  "topic": "War Dept. 교범(FM)·CMH 공식전사 기준 M9A1 관통력·1944~45 유럽 참호족 통계·시제품 수량·전체 소화기/기관총 총괄 대조",
+  "detail": "M9A1 총류탄 관통력(50~100mm), 1944~45년 겨울 유럽전선 참호족·동상 환자(45,000~56,000명), T20/T24/T44/M2 Hyde/3.5인치 바주카 시제 수량, 및 전체 기관총 268만 정(지상 86~90만)·소화기 1,550~1,736만 정 집계 범위 차이 존재",
+  "method": "War Department FM 23-30/5-31/TM 3-376A 및 CMH 병참대·병기국 공식전사 원문 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-474_verified.md"
+}

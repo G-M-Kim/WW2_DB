@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-828",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_16-industrial-centers-start",
+  "topic": "ISTAT 1937~1939 공업 국세조사 주별·현별 직접 고용 인원 및 동력(HP) 원표 대조",
+  "detail": "ISTAT Censimento industriale e commerciale 1937–1939(S1)의 주별·현별(밀라노·토리노·제노바·라스페치아·브레시아·트리에스테·베네치아·나폴리·테르니·볼로냐·피옴비노·타란토·볼차노) 금속·기계·조선·화학·항공 부문 정확한 직접 고용 인원 및 마력(HP) 원표 대조",
+  "method": "ISTAT 1937~39 공업 국세조사 공식 간행물(S1) 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-828_verified.md"
+}

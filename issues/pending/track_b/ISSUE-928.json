@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-928",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part3",
+  "topic": "SU_07-combat-personnel_part3 수록 해·공군 지휘관 10명 및 일선 전투 영웅 15개 항목(16명) 공식 초상화 아카이브 사진 식별자 조회",
+  "detail": "N.G. 쿠즈네초프, 골롭코, 트리부츠, 옥탸브르스키, 유마셰프, 노비코프, 골로바노프, 루덴코, 크라솝스키, 베르시닌, 코제둡, 포크리시킨, 레치칼로프, 라브리넨코, 콜로바노프, 자이체프, 파블리첸코, 노모코노프, 마리네스코, 루닌, 리트뱌크, 라스코바, 마트로소프, 파블로프 하사, 예고로프·칸타리야 등 25개 항목(26명) 전원의 공식 초상화 아카이브 사진 식별자 미확인 상태",
+  "method": "RGAKFD·TsAMO RF·TsVMA(중앙해군아카이브)·TASS·NARA(쿠즈네초프 포츠담·파블리첸코 1942 방미 기록) 공식 카탈로그 직접 조회 후 정확한 식별자 및 촬영일 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-928_verified.md"
+}

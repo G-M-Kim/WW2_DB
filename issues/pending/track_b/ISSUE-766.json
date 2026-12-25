@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-766",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part3",
+  "topic": "IT_05-infantry-equipment_part3 수록 전 보병 장비·화기 공식 아카이브 사진 식별자 조회",
+  "detail": "SRCM Mod. 35, OTO Mod. 35, Breda Mod. 35, Breda Mod. 42, Tipo L, B-4/V-3/Pignone P-2 지뢰, Lanciafiamme Mod. 35/40/41/41 d'assalto, Elmetto M33·Mod. 42 공수철모, Mod. 40 군복·Sahariana·Telo Mimetico Mod. 29, T.35/P.C.38 방독면, RF 1/2/3 무전기, CIL 영국 장비 착용 병사, RSI ENR 병사, OG-43/44 시제기 등의 USSME·Istituto Luce·Bundesarchiv·IWM 사진 식별자 미확인 상태",
+  "method": "공식 아카이브 카탈로그(USSME, Istituto Luce, Bundesarchiv, IWM) 원문 조회를 통한 정확한 사진 식별자 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-766_verified.md"
+}

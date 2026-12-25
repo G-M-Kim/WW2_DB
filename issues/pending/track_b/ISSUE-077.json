@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-077",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_07-combat-personnel_part2",
+  "topic": "한스-울리히 루델 전차 519대 격파 주장 및 1945년 발트해 한니발 작전 철수 인원 원사료 검증",
+  "detail": "루델의 소련 전차 519대 격파 주장 vs 소련군 기갑 손실 원표상 항공 피격 완파 비중(약 2~5% 수준) 간 극심한 괴리; 되니츠 지휘 1945년 한니발 작전 철수 인원(약 200만 명 추정) 원사료 교차검증 미완료",
+  "method": "공중 피격 연기·기동불능의 완파 오인 및 1945년 발트해 피난민·병력 중복 승선 기록 편차. 소련군 기갑 손실 원표 및 독일 해군 발트해 수송 일지 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-077_verified.md"
+}

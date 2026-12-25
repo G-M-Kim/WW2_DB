@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-881",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part2",
+  "topic": "Pr.7 완공/손실(28 vs 29)·구축함 총손실(34 vs 36)·G-5(280 vs 300~321)·Pr.1124/1125(250 vs 276+)·랜드리스 PT(202 vs 190+) 대조",
+  "detail": "Pr.7 그네브니급 완공·손실(28 vs 29척 / 10~14척), 향도구축함·구축함 전시 총손실(34 vs 36척), G-5 어뢰정 총건조량(280 vs 300~321척), Pr.1124/1125 하천장갑정 전시 마감 건조량(250 vs 276척+), 랜드리스 어뢰정 선적 대 취역(202 vs 190척+) 교차검증",
+  "method": "RGAVMF·Berezhnoy·Platonov 조선소 출고 원장 및 미 해군 선적 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-881_verified.md"
+}

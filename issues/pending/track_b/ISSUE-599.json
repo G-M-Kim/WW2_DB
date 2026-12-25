@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-599",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part4",
+  "topic": "방위연구소 전사총서 『海軍軍戦備』·『海上護衛戦』·『陸軍船舶戦史』·JANAC·USSBS No.53/54·ONI 41-42 원문 대조",
+  "detail": "보조함·수송함 7, 육군 선박부대 독자 함정 5, 노획·양도·접수 함정 3개 운용군 제원 및 함정/상선대 총손실 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 제31·46·88권(P4-S5)·육군선박전사(P4-S6)·JANAC 공식 보고서(P4-S8)·USSBS 보고서 No.53/54(P4-S7)·ONI 41-42(P4-S4) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-599_verified.md"
+}

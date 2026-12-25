@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-871",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_02-other-armored-vehicles_part1",
+  "topic": "BA-10(3,311 vs 3,413)·BA-64(8,174~9,063 vs 9,110)·BA-20(2,013 vs 2,114)·KhTZ-16(50~60 vs 142)·NKL-26 출고 원표 대조",
+  "detail": "BA-10 계열(3,311 vs 3,413대), BA-64/64B(종전 기준 8,174~9,063 vs 최종 9,110대), BA-20 계열(2,013 vs 2,114대), KhTZ-16 급조 장갑트랙터(50~60 vs 142대), NKL-26 장갑 설상차(1,967대) 공장별 월간 출고 원표 대조",
+  "method": "이조르스키·비크사·GAZ·KhTZ·NKL 공장 출고 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-871_verified.md"
+}

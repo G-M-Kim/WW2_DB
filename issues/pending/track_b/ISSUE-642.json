@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-642",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_07-combat-personnel_part3",
+  "topic": "Part 3 수록 항공 에이스·잠수함장·기습/특공·특수전 20개 항목(28명) 생몰·부대이력 및 1차 사료 원문 대조",
+  "detail": "하타·이자와 《일본 해군/육군 전투기대》, 《전사총서》, 맥베이 군법회의(NARA RG 125), 731부대 미군 면책 기록(NARA RG 153/331) 원문 페이지 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문(JACAR·NARA·원서) 대조 후 페이지·식별자 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-642_verified.md"
+}

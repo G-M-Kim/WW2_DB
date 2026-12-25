@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-207",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part2",
+  "topic": "Part 2 프랑스 해군·공군 지휘관 및 에이스 21개 항목(25명) 1차 인사기록·재판 판결문·주요 문헌 페이지 대조",
+  "detail": "해군 제독·함장·코만도(다르랑·장술·라보르드·아브리알·고드프루아·뮈즐리에·오부아노·다르장리외·르모니에·레르미니에·루슬로·르바쇠르·키페르) 및 공군·에이스(뷔유맹·발랭·클로스테르망·알베르·드모제·마랭 라 메슬레·르 글로앙·무쇼트·드 라 푸아프·앙드리외·르페브르·마리도르)를 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "SHD Marine/Air 인사기록·작전일지, 1946~47 고등법원 판결문, UK TNA ADM/AIR 및 Auphan & Mordal·Paxton·Jordan & Dumas·Shores & Williams·Ehrengardt·Courrière 원문 페이지 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-207_verified.md"
+}

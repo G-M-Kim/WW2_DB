@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-792",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_08-political-personnel_part2",
+  "topic": "7·25 대평의회 29인 공식 명단, 전후 특별중죄법원(CAS) 합법 사형 집행 건수 및 로마 은신 유대인 추산 대조",
+  "detail": "1943-07-25 파시스트 대평의회 반대표 7인(스코르차·부파리니 귀디·비지니·갈비아티·폴베렐리·트링갈리 카사노바·에토레 프라타리) 및 찬성 19인 전체 29명 참석자 공식 의사록 명단 재대조, 1945~47년 특별중죄법원(CAS) 합법 사형 집행 건수(약 50 vs 91건 편차) 및 톨리아티 사면 석방 인원(7,000~10,000명), 1943~44년 로마 성당·수도원 은신 유대인 정확한 인원 추산(4,000~4,700명+) 대조",
+  "method": "ACS·이탈리아 대법원·CDEC·바티칸 아카이브 및 Franzinelli·Woller·Zuccotti·Riccardi 1차 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-792_verified.md"
+}

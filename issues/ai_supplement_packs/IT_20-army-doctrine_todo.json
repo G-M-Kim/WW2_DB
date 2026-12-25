@@ -1,0 +1,326 @@
+{
+  "doc_id": "IT_20-army-doctrine",
+  "seq": 130,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "801d28505f2ea7f1"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-844",
+      "doc_id": "IT_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-844:** 이탈리아 육군 참모본부 공식 교범 1차 원문(1928 《Norme generali》, 1935 《Direttive》, 1938 《Norme per il combattimento della divisione》, USSME S1)의 세부 조항 및 미 전쟁부 《TM-E 30-420》(1943-08-03, S7)의 이원 사단·AS 사막 사단·기갑사단 정원·화포 편제 원표 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-845",
+      "doc_id": "IT_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-845:** 1940년 6월 10일 개전 당일 73개 사단의 완편(19)·부분(34)·미완편(20) 등급별 정확한 사단 명단과, 1940~1943년 각 전구(알프스·그리스·리비아·동아프리카·소련·발칸)별 MVSN 검은셔츠단 배속 대대·사단 전투 효율 비교 원표(S1·S2·S4) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-846",
+      "doc_id": "IT_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-846:** 1942년 3월 1일 마리오 로아타 장군의 《Circolare 3C》(S8) 원문 조항 및 유고슬라비아 점령지 대반란 작전 피해·수용소 통계, 그리고 1943년 9월 2~8일 *Memoria OP 44* 발령 보류 경위 및 1943-09 본토·발칸 독일군 억류 이탈리아군(IMI) 정확 총원(60만 vs 65만 vs 80만 명) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-847",
+      "doc_id": "IT_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-847:** 1943-12~1945-05 남부 공동교전 육군(CIL 및 4~6개 *Gruppi di Combattimento*)의 영국식 교리·장비 전환 편제표 및 북부 RSI 4개 사단의 독일군 통제 하 실전 배치 원표(S1·S2), 그리고 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Le operazioni delle unità italiane (알프스·그리스·북아프리카·동아프리카·소련 공식 전사 총서) & La storia della dottrina e degli ordinamenti dell'Esercito italiano",
+      "author": "Ufficio Storico dello Stato Maggiore dell'Esercito (USSME) / Filippo Stefani",
+      "date": "1946~1990s",
+      "url_or_id": "USSME (Roma) 공식 전사",
+      "locator": "1928/1935/1938 공식 교범 원문, 1940-06 73개 사단(완편 19·부분 34·미완 20) 편제표, 소말릴란드·케렌·알프스·그리스 작전 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Le operazioni delle unità italiane (알프스·그리스·북아프리카·동아프리카·소련 공식 전사 총서) & La storia della dottrina e degli ordinamenti dell'Esercito italiano",
+        "작성 주체": "Ufficio Storico dello Stato Maggiore dell'Esercito (USSME) / Filippo Stefani",
+        "작성일": "1946~1990s",
+        "URL 또는 식별자": "USSME (Roma) 공식 전사",
+        "페이지·표·문서번호": "1928/1935/1938 공식 교범 원문, 1940-06 73개 사단(완편 19·부분 34·미완 20) 편제표, 소말릴란드·케렌·알프스·그리스 작전 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Le forze armate (Storia delle forze armate italiane 1919–1945) & Le guerre italiane 1935–1943",
+      "author": "Lucio Ceva / Giorgio Rochat",
+      "date": "1981 / 2005",
+      "url_or_id": "UTET / Einaudi",
+      "locator": "파리아니 '신속 결전'·이원 사단 개편의 정치/군사적 배경, Comando Supremo–MVSN 갈등, 로아타 Circolare 3C 및 1943-09 붕괴 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Le forze armate (Storia delle forze armate italiane 1919–1945) & Le guerre italiane 1935–1943",
+        "작성 주체": "Lucio Ceva / Giorgio Rochat",
+        "작성일": "1981 / 2005",
+        "URL 또는 식별자": "UTET / Einaudi",
+        "페이지·표·문서번호": "파리아니 '신속 결전'·이원 사단 개편의 정치/군사적 배경, Comando Supremo–MVSN 갈등, 로아타 Circolare 3C 및 1943-09 붕괴 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Mussolini Unleashed, 1939–1941 & Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943",
+      "author": "MacGregor Knox",
+      "date": "1982 / 2000",
+      "url_or_id": "Cambridge Univ. Press",
+      "locator": "이탈리아 육군 지휘 문화(장교-사병 신분 격차·부사관 공백·명령 경직성), 공업-교리 괴리, 비르 엘 구비·엘 알라메인 실전 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Mussolini Unleashed, 1939–1941 & Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943",
+        "작성 주체": "MacGregor Knox",
+        "작성일": "1982 / 2000",
+        "URL 또는 식별자": "Cambridge Univ. Press",
+        "페이지·표·문서번호": "이탈리아 육군 지휘 문화(장교-사병 신분 격차·부사관 공백·명령 경직성), 공업-교리 괴리, 비르 엘 구비·엘 알라메인 실전 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "A Military History of Italy & The Italian Armed Forces 1918–1940 (in Military Effectiveness, Vol. 2–3)",
+      "author": "Ciro Paoletti / Brian R. Sullivan (Millett & Murray 편집)",
+      "date": "1988 / 2008",
+      "url_or_id": "Allen & Unwin / Cambridge Univ. Press / Praeger",
+      "locator": "전간기 이탈리아 군사 효율성(정치·전략·작전·전술 4계층 평가), 에티오피아·스페인 예산 출혈 및 1940-06 준비도 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "A Military History of Italy & The Italian Armed Forces 1918–1940 (in Military Effectiveness, Vol. 2–3)",
+        "작성 주체": "Ciro Paoletti / Brian R. Sullivan (Millett & Murray 편집)",
+        "작성일": "1988 / 2008",
+        "URL 또는 식별자": "Allen & Unwin / Cambridge Univ. Press / Praeger",
+        "페이지·표·문서번호": "전간기 이탈리아 군사 효율성(정치·전략·작전·전술 4계층 평가), 에티오피아·스페인 예산 출혈 및 1940-06 준비도 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa & The Italian Army 1940–45 (Vol. 1–3)",
+      "author": "Ian W. Walker / Philip Jowett",
+      "date": "2000~2003",
+      "url_or_id": "Crowood Press / Osprey Publishing",
+      "locator": "이원 사단 vs 삼원 사단·AS 사막 사단 편제표, Divisione Autotrasportabile 트럭 부재, Ariete·Semovente 75/18 전술 운용 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa & The Italian Army 1940–45 (Vol. 1–3)",
+        "작성 주체": "Ian W. Walker / Philip Jowett",
+        "작성일": "2000~2003",
+        "URL 또는 식별자": "Crowood Press / Osprey Publishing",
+        "페이지·표·문서번호": "이원 사단 vs 삼원 사단·AS 사막 사단 편제표, Divisione Autotrasportabile 트럭 부재, Ariete·Semovente 75/18 전술 운용 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The Italian Army in World War II: Reassessment & Fighting in the Desert / On the Russian Front",
+      "author": "James J. Sadkovich / Jack Greene & Alessandro Massignani / Thomas Schlemmer",
+      "date": "1989~2009",
+      "url_or_id": "Journal of Military History / Da Capo / Oldenbourg",
+      "locator": "구미권 이탈리아군 경멸 서사 비판 및 구조적 장비·보급 한계 재평가, ARMIR 돈 강 270km 방어·니콜라옙카 돌파전 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The Italian Army in World War II: Reassessment & Fighting in the Desert / On the Russian Front",
+        "작성 주체": "James J. Sadkovich / Jack Greene & Alessandro Massignani / Thomas Schlemmer",
+        "작성일": "1989~2009",
+        "URL 또는 식별자": "Journal of Military History / Da Capo / Oldenbourg",
+        "페이지·표·문서번호": "구미권 이탈리아군 경멸 서사 비판 및 구조적 장비·보급 한계 재평가, ARMIR 돈 강 270km 방어·니콜라옙카 돌파전 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Handbook on Italian Military Forces (TM-E 30-420)",
+      "author": "미국 전쟁부 군사정보국 (U.S. War Department, MIS)",
+      "date": "1943-08-03",
+      "url_or_id": "U.S. War Department Technical Manual TM-E 30-420",
+      "locator": "1940~1943 이탈리아 육군 사단 편제(이원·산악·기갑·기동·공수), 보병 분대(18명→축소), 포병·무기·전술 교리 미군 공식 분석 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Handbook on Italian Military Forces (TM-E 30-420)",
+        "작성 주체": "미국 전쟁부 군사정보국 (U.S. War Department, MIS)",
+        "작성일": "1943-08-03",
+        "URL 또는 식별자": "U.S. War Department Technical Manual TM-E 30-420",
+        "페이지·표·문서번호": "1940~1943 이탈리아 육군 사단 편제(이원·산악·기갑·기동·공수), 보병 분대(18명→축소), 포병·무기·전술 교리 미군 공식 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Mussolini's Concentration Camps & L'occupazione italiana della Jugoslavia (1941–1943) / La difesa di Roma (1943)",
+      "author": "Davide Rodogno / Carlo Spartaco Capogreco / Elena Aga Rossi",
+      "date": "2003~2006",
+      "url_or_id": "Cambridge Univ. Press / Bollati Boringhieri / Il Mulino",
+      "locator": "1942-03-01 마리오 로아타 《Circolare 3C》 원문 조항, 유고슬라비아 대반란 집단 보복·라브 수용소 및 1943-09 Memoria OP 44 미발령 경위 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Mussolini's Concentration Camps & L'occupazione italiana della Jugoslavia (1941–1943) / La difesa di Roma (1943)",
+        "작성 주체": "Davide Rodogno / Carlo Spartaco Capogreco / Elena Aga Rossi",
+        "작성일": "2003~2006",
+        "URL 또는 식별자": "Cambridge Univ. Press / Bollati Boringhieri / Il Mulino",
+        "페이지·표·문서번호": "1942-03-01 마리오 로아타 《Circolare 3C》 원문 조항, 유고슬라비아 대반란 집단 보복·라브 수용소 및 1943-09 Memoria OP 44 미발령 경위 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Military Effectiveness, Vol. 3: The Second World War (6대 교전국 육군 교리·전투 효율 비교)",
+      "author": "Allan R. Millett & Williamson Murray (편집)",
+      "date": "1988 / 2010",
+      "url_or_id": "Cambridge Univ. Press",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 육군 교리·임무형 지휘·부사관 체계·전시 학습 능력 비교 기준 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1QmizH5bDIfdUFPFfI16vBAh5apunO52OfsuUyRzJLC4/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Military Effectiveness, Vol. 3: The Second World War (6대 교전국 육군 교리·전투 효율 비교)",
+        "작성 주체": "Allan R. Millett & Williamson Murray (편집)",
+        "작성일": "1988 / 2010",
+        "URL 또는 식별자": "Cambridge Univ. Press",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 육군 교리·임무형 지휘·부사관 체계·전시 학습 능력 비교 기준 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

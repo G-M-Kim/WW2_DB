@@ -1,0 +1,282 @@
+{
+  "doc_id": "JP_12-population",
+  "seq": 100,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/12-population.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_12-population",
+      "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "ea2590799b18b341"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-670",
+      "doc_id": "JP_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-670: 1935·1940·1944·1945·1947년 일본 내각통계국 국세조사 원표(e-Stat/《일본장기통계총람》)를 직접 열람하여 1941~1946년 연도별 내지 총인구(파병군 포함 vs 총후 상주)·출생률·사망률 및 6대 도시별 공습 전후 인구(도쿄·오사카·나고야 등) 정확한 수치 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-671",
+      "doc_id": "JP_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-671: 1937~1945년 일본 육·해군 누적 동원 인원(910만 vs 970만 명) 및 후생성 원호국 전몰자 공식 원표(총 230만 명 중 후지와라 아키라의 아사·병사 약 140만 명 전구별 세목) 1차 사료 직접 열람·검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-672",
+      "doc_id": "JP_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-672: 식민지·점령지 강제동원 통계(조선인 군인·군속 36~41만·본토 노무동원 70~78만·재일조선인 1945년 200~240만, 대만인 207,183명, 중국인 38,935명, 사할린 한인 4.3만 명)의 한·일·대만 1차 통계 원표 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-673",
+      "doc_id": "JP_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-673: 오키나와전 주민 사망자(9.4만 vs 12~15만), 히로시마·나가사키 원폭 1945년 말 사망자(한국인 피폭자 분리 포함), 만주 개척단 피난 사망(약 8만/27만) 및 시베리아 억류자(57.5~60만 / 사망 5.5~6만) 1차 공문서(후생성 원호국·USSBS NARA RG 243) 교차 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "昭和15年国勢調査報告 (1940년 제5회 국세조사) & 日本長期統計総覧 (일본장기통계총람)",
+      "author": "내각통계국 / 일본통계협회 (총무성 통계국 감수)",
+      "date": "1940~1949 / 1987~2006",
+      "url_or_id": "일본 총무성 통계국(e-Stat) / 日本統計協会",
+      "locator": "1935·1940·1944·1945·1947년 내지·외지(조선·대만·가라후토·관동주·남양)·재일조선인·6대 도시 인구 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "昭和15年国勢調査報告 (1940년 제5회 국세조사) & 日本長期統計総覧 (일본장기통계총람)",
+        "작성 주체": "내각통계국 / 일본통계협회 (총무성 통계국 감수)",
+        "작성일": "1940~1949 / 1987~2006",
+        "URL 또는 식별자": "일본 총무성 통계국(e-Stat) / 日本統計協会",
+        "페이지·표·문서번호": "1935·1940·1944·1945·1947년 내지·외지(조선·대만·가라후토·관동주·남양)·재일조선인·6대 도시 인구 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Japan's Economy in War and Reconstruction & 人口政策確立要綱 (1941-01-22 각의 결정)",
+      "author": "Jerome B. Cohen / 일본 내각 기획원·후생성",
+      "date": "1949 / 1941-01",
+      "url_or_id": "Univ. of Minnesota Press / 국립공문서관(JACAR)",
+      "locator": "국민징용 616만, 학도동원 300만+, 여자정신대 47만, 1945 출생/사망률 추계 및 1941 인구정책요강 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Japan's Economy in War and Reconstruction & 人口政策確立要綱 (1941-01-22 각의 결정)",
+        "작성 주체": "Jerome B. Cohen / 일본 내각 기획원·후생성",
+        "작성일": "1949 / 1941-01",
+        "URL 또는 식별자": "Univ. of Minnesota Press / 국립공문서관(JACAR)",
+        "페이지·표·문서번호": "국민징용 616만, 학도동원 300만+, 여자정신대 47만, 1945 출생/사망률 추계 및 1941 인구정책요강 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "餓死した英霊たち (아사한 영령들) & 太平洋戦争史 / 후생성 원호국 전몰자 공식 집계",
+      "author": "후지와라 아키라 (藤原彰) / 일본 후생성 원호국",
+      "date": "2001 / 1964~1970년대",
+      "url_or_id": "青木書店 / 厚生省援護局",
+      "locator": "군인·군속 사망 230만 중 광의의 아사·병사 약 140만(60%) 산출 근거 및 육·해군 연도별 현역 병력 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "餓死した英霊たち (아사한 영령들) & 太平洋戦争史 / 후생성 원호국 전몰자 공식 집계",
+        "작성 주체": "후지와라 아키라 (藤原彰) / 일본 후생성 원호국",
+        "작성일": "2001 / 1964~1970년대",
+        "URL 또는 식별자": "青木書店 / 厚生省援護局",
+        "페이지·표·문서번호": "군인·군속 사망 230만 중 광의의 아사·병사 약 140만(60%) 산출 근거 및 육·해군 연도별 현역 병력 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Effects of Air Attack on Japanese Urban Economy & Summary Report (Pacific War)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "66개 도시 공습 사망 30~33만·이재민 850~920만, 도쿄·오사카 인구 59~66% 급감 및 학동 소개 통계 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Effects of Air Attack on Japanese Urban Economy & Summary Report (Pacific War)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "66개 도시 공습 사망 30~33만·이재민 850~920만, 도쿄·오사카 인구 59~66% 급감 및 학동 소개 통계 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "引揚げと援護三十年の歩み (인양과 원호 30년의 발자취) & Embracing Defeat",
+      "author": "일본 후생성 원호국 / John W. Dower",
+      "date": "1978 / 1999",
+      "url_or_id": "ぎょうせい / W. W. Norton",
+      "locator": "해외 660만 중 629만 귀환 통계, 시베리아 억류 57.5~60만(사망 5.5~6만), 1947~49 단카이 베이비붐 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "引揚げと援護三十年の歩み (인양과 원호 30년의 발자취) & Embracing Defeat",
+        "작성 주체": "일본 후생성 원호국 / John W. Dower",
+        "작성일": "1978 / 1999",
+        "URL 또는 식별자": "ぎょうせい / W. W. Norton",
+        "페이지·표·문서번호": "해외 660만 중 629만 귀환 통계, 시베리아 억류 57.5~60만(사망 5.5~6만), 1947~49 단카이 베이비붐 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "朝鮮人強制連行の記録 / 強制動員真相究明報告書 / 일본 외무성 1946 화인 노무자 보고서",
+      "author": "박경식 / 대한민국 국무총리실 / 일본 외무성",
+      "date": "1965 / 1946 / 2005~2015",
+      "url_or_id": "未来社 / 정부 보고서",
+      "locator": "조선인 군인·군속 36~41만·본토 노무동원 70~78만, 대만인 207,183명, 중국인 38,935명(사망 6,830명) 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "朝鮮人強制連行の記録 / 強制動員真相究明報告書 / 일본 외무성 1946 화인 노무자 보고서",
+        "작성 주체": "박경식 / 대한민국 국무총리실 / 일본 외무성",
+        "작성일": "1965 / 1946 / 2005~2015",
+        "URL 또는 식별자": "未来社 / 정부 보고서",
+        "페이지·표·문서번호": "조선인 군인·군속 36~41만·본토 노무동원 70~78만, 대만인 207,183명, 중국인 38,935명(사망 6,830명) 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "War Without Mercy: Race and Power in the Pacific War & 히로시마·나가사키 원폭 피해 통계 / 오키나와현 평화기념자료관 집계",
+      "author": "John W. Dower / 히로시마·나가사키시 / 오키나와현",
+      "date": "1986 / 1979~2000년대",
+      "url_or_id": "Pantheon / 각 지자체 공식 보고서",
+      "locator": "1945년 말 원폭 사망 약 21만(한국인 피폭 사망 3~4만 포함) 및 오키나와전 주민 사망 9.4만~15만 편차 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "War Without Mercy: Race and Power in the Pacific War & 히로시마·나가사키 원폭 피해 통계 / 오키나와현 평화기념자료관 집계",
+        "작성 주체": "John W. Dower / 히로시마·나가사키시 / 오키나와현",
+        "작성일": "1986 / 1979~2000년대",
+        "URL 또는 식별자": "Pantheon / 각 지자체 공식 보고서",
+        "페이지·표·문서번호": "1945년 말 원폭 사망 약 21만(한국인 피폭 사망 3~4만 포함) 및 오키나와전 주민 사망 9.4만~15만 편차 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "戦史叢書 (육·해군 동원·종전 편) & 日本陸海軍総合事典",
+      "author": "방위청 방위연수소 전사실 / 하타 이쿠히코",
+      "date": "1968~1980 / 2005",
+      "url_or_id": "朝雲新聞社 / 東京大学出版会",
+      "locator": "1937~1945 누적 군 동원 910만~970만 명 및 1945-08 본토/해외 주둔 병력 분할 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_12-population",
+        "drive_url": "https://docs.google.com/document/d/1cE96mVPvb-ScTEs1qaPh5nnKHnnDbMuLxyl3BVrjL7o/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "戦史叢書 (육·해군 동원·종전 편) & 日本陸海軍総合事典",
+        "작성 주체": "방위청 방위연수소 전사실 / 하타 이쿠히코",
+        "작성일": "1968~1980 / 2005",
+        "URL 또는 식별자": "朝雲新聞社 / 東京大学出版会",
+        "페이지·표·문서번호": "1937~1945 누적 군 동원 910만~970만 명 및 1945-08 본토/해외 주둔 병력 분할 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

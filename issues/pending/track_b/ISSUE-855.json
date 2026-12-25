@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-855",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_22-air-doctrine",
+  "topic": "1943~45 남부 ICAF(출격 ~1.1만 회) 및 북부 ANR(격추 260 vs 300+기) 공식 결산 원표 및 참고 문헌 ISBN 확인",
+  "detail": "1943-10~1945-05 남부 ICAF(출격 ~1.1만 회·공여 P-39/스핏파이어/볼티모어 기체별 전과) 및 북부 ANR(확정 격추 260 vs 300+기·독일 GCI 연동 전술) 공식 결산 원표(S1·S6)와 참고 문헌 S1~S10 미확인 ISBN 확인",
+  "method": "USAM(S1)·D'Amico & Valentini(S6) 원표 및 출판 카탈로그 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-855_verified.md"
+}

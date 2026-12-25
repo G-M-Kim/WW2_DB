@@ -1,0 +1,1117 @@
+{
+  "doc_id": "IT_01-tanks",
+  "seq": 111,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "IT_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "7a3f87a05856cd4d"
+    },
+    {
+      "title": "IT_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "7a247c2a6c10cfc9"
+    },
+    {
+      "title": "IT_01-tanks_part3",
+      "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "7cedff3b6c5d65ec"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-715",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S8",
+        "P1-S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-715] **원문검증필요:** P1-S1(USSME *Gli autoveicoli da combattimento*), P1-S2(Cappellano & Battistelli), P1-S8(USSME 동부전선 전사), P1-S9(Ceva & Curami) 등 핵심 1차·공식 전사 및 피아트-안살도 월별 출고 대장의 원문 직접 열람을 통한 세부 페이지·도표 번호·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-716",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-716] **수치 불일치:** L3 계열 총생산량(2,000~2,200대 vs 2,500대 및 CV 33→CV 35 개수 중복분 분리), L6/40 순수 전차(283대)와 파생형·독일 통제 생산분 구분, Fiat 3000 1943년 시칠리아 투입 2개 중대 정확 대수, 동부전선 제67기갑대대 L6/40 투입 대수(55대 vs 60대) 및 L3 cc 개조 대수(10~20대) 1차 출고/전투상보 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-717",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-717] **검증 대기 (아카이브 사진 식별자):** 본 문서 수록 전 기종(Fiat 3000 Mod. 21/30, CV 29, L3/33·35·38·lf·cc, L6/40·lf·Comando)의 Istituto Luce · USSME · Bundesarchiv · IWM 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    },
+    {
+      "issue_id": "ISSUE-718",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S8",
+        "P2-S9",
+        "P2-S11"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-718] **원문검증필요:** P2-S1(USSME *Gli autoveicoli da combattimento* Vol. 2), P2-S2(Cappellano & Battistelli Osprey NV 195), P2-S8(Cappellano *Le artiglierie del Regio Esercito*), P2-S9(Ceva & Curami), P2-S11(Jentz & Doyle *Panzer Tracts*) 등 핵심 1차·공식 전사 및 안살도 월별 출고 대장의 원문 직접 열람을 통한 세부 페이지·도표 번호·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-719",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-719] **수치 불일치:** M13/40(710 vs 799대)·M14/41(695 vs 752대)·M15/42(82~90 vs 112~120대) 순수 전차와 파생형/독일 통제 생산분 엄격 분리, P26/40 휴전 전 완성 대수(1~5대 vs 21대) 및 총 101~103대 중 가동 전차 vs 무동력 토치카 정확 비율, 1943년 9월 로마 방어전 *아리에테 II* 사단 실제 투입 M15/42 대수, 47/32·47/40·75/34 주포 0°/30° 공식 사표 관통력 수치 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-720",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-720] **검증 대기 (아카이브 사진 식별자):** 본 문서 수록 전 기종(M11/39, M13/40, M14/41, M15/42, Carro Comando M40/41/42, M15/42 Contraereo, P26/40)의 Istituto Luce · USSME · Bundesarchiv · IWM · Australian War Memorial(AWM) 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    },
+    {
+      "issue_id": "ISSUE-721",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S6",
+        "P3-S9",
+        "P3-S10",
+        "P3-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-721] **원문검증필요:** P3-S1(USSME *Gli autoveicoli da combattimento* Vol. 2), P3-S6(USSME 시칠리아 방어전 공식 전사), P3-S9(Jentz & Doyle *Panzer Tracts* 독일 WaA 1943~45년 월별 생산표), P3-S10(Pignato & Cappellano 시제품·목업 자료), P3-S12(Cappellano 포병 제원) 원문 직접 열람을 통한 세부 페이지·도표 번호·ISBN 확정 필요."
+    },
+    {
+      "issue_id": "ISSUE-722",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-722] **수치 불일치:** Semovente 75/18(M42 190 vs 245대)·75/34(141대 내 휴전 전후 구분)·75/46(11 vs 15대)·105/25(121대 내 휴전 전후 구분)의 독일 WaA 월별 인수 대장 대조, 시칠리아 방어전 제10자주포단(90/53 24대) 및 제131전차연대(R35 124대) 정확한 전투 손실·격파 전과, RSI *Leonessa* 기갑단 실보유 차량 편제표 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-723",
+      "doc_id": "IT_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "linked_sources": [
+        "S35"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-723] **검증 대기 (아카이브 사진 식별자):** 본 문서 수록 전 기종(Semovente 47/32·75/18·75/34·75/46·90/53·105/25·149/40, 이탈리아 운용 R35/S35/제1기갑사단 M 독일제 전차, M16/43 Celere Sahariano 시제차, P43 목업)의 Istituto Luce · USSME · Bundesarchiv · IWM · NARA 공식 아카이브 사진 식별자 원문 카탈로그 조회 및 매핑 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 1: Dalle origini fino al 1939; Vol. 2: 1940–1945)",
+      "author": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+      "date": "2002",
+      "url_or_id": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+      "locator": "Vol. 1~2 Fiat 3000·CV·L3·L6 제원 및 생산표 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 1: Dalle origini fino al 1939; Vol. 2: 1940–1945)",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+        "작성일": "2002",
+        "URL 또는 식별자": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+        "페이지·표·문서번호": "Vol. 1~2 Fiat 3000·CV·L3·L6 제원 및 생산표 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Italian Light Tanks 1919–45 (New Vanguard 191)",
+      "author": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+      "date": "2012",
+      "url_or_id": "ISBN 978-1-84908-777-3",
+      "locator": "Fiat 3000·CV 29·L3 계열·L6/40 개발·전투 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Italian Light Tanks 1919–45 (New Vanguard 191)",
+        "작성 주체": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+        "작성일": "2012",
+        "URL 또는 식별자": "ISBN 978-1-84908-777-3",
+        "페이지·표·문서번호": "Fiat 3000·CV 29·L3 계열·L6/40 개발·전투 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Italian Tanks and Combat Vehicles of World War II",
+      "author": "Ralph Riccio (Squadron/Signal Publications)",
+      "date": "2010",
+      "url_or_id": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+      "locator": "이탈리아 명명법·L3·L6/40 제원 및 파생형 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Italian Tanks and Combat Vehicles of World War II",
+        "작성 주체": "Ralph Riccio (Squadron/Signal Publications)",
+        "작성일": "2010",
+        "URL 또는 식별자": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "이탈리아 명명법·L3·L6/40 제원 및 파생형 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+      "author": "Nicola Pignato",
+      "date": "2004",
+      "url_or_id": "ISBN 0-89747-475-9",
+      "locator": "L3/L6 계열 파생형·독일군 노획·RSI 운용 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+        "작성 주체": "Nicola Pignato",
+        "작성일": "2004",
+        "URL 또는 식별자": "ISBN 0-89747-475-9",
+        "페이지·표·문서번호": "L3/L6 계열 파생형·독일군 노획·RSI 운용 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Mussolini's Army in the Second World War (또는 Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa)",
+      "author": "Ian Walker / MacGregor Knox",
+      "date": "2003 / 2000",
+      "url_or_id": "학술 단행본 (세부 ISBN 원문 대조 필요)",
+      "locator": "이탈리아 기갑 교리·산악전 편향·피아트-안살도 산업 제약",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Mussolini's Army in the Second World War (또는 Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa)",
+        "작성 주체": "Ian Walker / MacGregor Knox",
+        "작성일": "2003 / 2000",
+        "URL 또는 식별자": "학술 단행본 (세부 ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "이탈리아 기갑 교리·산악전 편향·피아트-안살도 산업 제약",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Tanks of the World 1915–1945",
+      "author": "Peter Chamberlain, Chris Ellis",
+      "date": "1972",
+      "url_or_id": "Cassell / Arms and Armour Press",
+      "locator": "Italy 섹션: Fiat 3000·CV 29·L3·L6/40 제원 비교표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Tanks of the World 1915–1945",
+        "작성 주체": "Peter Chamberlain, Chris Ellis",
+        "작성일": "1972",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press",
+        "페이지·표·문서번호": "Italy 섹션: Fiat 3000·CV 29·L3·L6/40 제원 비교표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Italian Medium Tanks 1939–45 / Armored Warfare in the Mediterranean 관련 연구",
+      "author": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+      "date": "2012",
+      "url_or_id": "Osprey New Vanguard 시리즈",
+      "locator": "북아프리카·시칠리아·동부전선 L5/L3/L6 실전 운용 맥락",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Italian Medium Tanks 1939–45 / Armored Warfare in the Mediterranean 관련 연구",
+        "작성 주체": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+        "작성일": "2012",
+        "URL 또는 식별자": "Osprey New Vanguard 시리즈",
+        "페이지·표·문서번호": "북아프리카·시칠리아·동부전선 L5/L3/L6 실전 운용 맥락",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Le operazioni delle unità italiane al fronte russo (1941–1943)",
+      "author": "Stato Maggiore dell'Esercito — Ufficio Storico (USSME)",
+      "date": "1977 (재판 1993)",
+      "url_or_id": "USSME 공식 전사",
+      "locator": "CSIR L3/35 및 ARMIR 제67기갑대대 L6/40 배치·손실 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Le operazioni delle unità italiane al fronte russo (1941–1943)",
+        "작성 주체": "Stato Maggiore dell'Esercito — Ufficio Storico (USSME)",
+        "작성일": "1977 (재판 1993)",
+        "URL 또는 식별자": "USSME 공식 전사",
+        "페이지·표·문서번호": "CSIR L3/35 및 ARMIR 제67기갑대대 L6/40 배치·손실 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "La meccanizzazione dell'Esercito fino al 1943 (Vol. 1~2)",
+      "author": "Lucio Ceva, Andrea Curami (USSME)",
+      "date": "1989 / 1994",
+      "url_or_id": "USSME 공식 연구서",
+      "locator": "피아트-안살도 독점 계약·전차 조달·기계화 예산 구조 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "La meccanizzazione dell'Esercito fino al 1943 (Vol. 1~2)",
+        "작성 주체": "Lucio Ceva, Andrea Curami (USSME)",
+        "작성일": "1989 / 1994",
+        "URL 또는 식별자": "USSME 공식 연구서",
+        "페이지·표·문서번호": "피아트-안살도 독점 계약·전차 조달·기계화 예산 구조 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+      "author": "Walter J. Spielberger",
+      "date": "1989",
+      "url_or_id": "Motorbuch Verlag",
+      "locator": "1943년 휴전 후 독일군 노획 Pz.Kpfw. L3/35 731(i)·L6 733(i) 제식 및 운용",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989",
+        "URL 또는 식별자": "Motorbuch Verlag",
+        "페이지·표·문서번호": "1943년 휴전 후 독일군 노획 Pz.Kpfw. L3/35 731(i)·L6 733(i) 제식 및 운용",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "The Economics of World War II (Ch. 5: Italy)",
+      "author": "Vera Zamagni (ed. Mark Harrison, Cambridge University Press)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "이탈리아 전시 조강 생산·군수 조달·기갑차량 생산량 거시 통계",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "The Economics of World War II (Ch. 5: Italy)",
+        "작성 주체": "Vera Zamagni (ed. Mark Harrison, Cambridge University Press)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "이탈리아 전시 조강 생산·군수 조달·기갑차량 생산량 거시 통계",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "I mezzi blindo-corazzati italiani 1923–1943",
+      "author": "Nicola Pignato",
+      "date": "2005",
+      "url_or_id": "Storia Militare Dossier",
+      "locator": "L3 파생형(lf, cc, Passerella, 47/32 시제) 및 수출형 분류 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "I mezzi blindo-corazzati italiani 1923–1943",
+        "작성 주체": "Nicola Pignato",
+        "작성일": "2005",
+        "URL 또는 식별자": "Storia Militare Dossier",
+        "페이지·표·문서번호": "L3 파생형(lf, cc, Passerella, 47/32 시제) 및 수출형 분류 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 2: 1940–1945)",
+      "author": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+      "date": "2002",
+      "url_or_id": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+      "locator": "Vol. 2 M11/39·M13/40·M14/41·M15/42·Carro Comando·P26/40 제원 및 생산표 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 2: 1940–1945)",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+        "작성일": "2002",
+        "URL 또는 식별자": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+        "페이지·표·문서번호": "Vol. 2 M11/39·M13/40·M14/41·M15/42·Carro Comando·P26/40 제원 및 생산표 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Italian Medium Tanks 1939–45 (New Vanguard 195)",
+      "author": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+      "date": "2012",
+      "url_or_id": "ISBN 978-1-84908-775-9",
+      "locator": "M11/39~M15/42·P26/40 개발 경위·제원·북아프리카 및 로마 방어전 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Italian Medium Tanks 1939–45 (New Vanguard 195)",
+        "작성 주체": "Filippo Cappellano, Pier Paolo Battistelli (Osprey Publishing)",
+        "작성일": "2012",
+        "URL 또는 식별자": "ISBN 978-1-84908-775-9",
+        "페이지·표·문서번호": "M11/39~M15/42·P26/40 개발 경위·제원·북아프리카 및 로마 방어전 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Italian Tanks and Combat Vehicles of World War II",
+      "author": "Ralph Riccio (Squadron/Signal Publications)",
+      "date": "2010",
+      "url_or_id": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+      "locator": "M 계열·Carro Comando·M15/42 Contraereo·P26/40 제원 및 파생형 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Italian Tanks and Combat Vehicles of World War II",
+        "작성 주체": "Ralph Riccio (Squadron/Signal Publications)",
+        "작성일": "2010",
+        "URL 또는 식별자": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "M 계열·Carro Comando·M15/42 Contraereo·P26/40 제원 및 파생형 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+      "author": "Nicola Pignato",
+      "date": "2004",
+      "url_or_id": "ISBN 0-89747-475-9",
+      "locator": "M14/41·M15/42·P26/40 휴전 후 독일군 접수·생산 및 노획 제식명 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+        "작성 주체": "Nicola Pignato",
+        "작성일": "2004",
+        "URL 또는 식별자": "ISBN 0-89747-475-9",
+        "페이지·표·문서번호": "M14/41·M15/42·P26/40 휴전 후 독일군 접수·생산 및 노획 제식명 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa",
+      "author": "Ian W. Walker",
+      "date": "2003",
+      "url_or_id": "Crowood Press (세부 ISBN 원문 대조 필요)",
+      "locator": "아리에테·리토리오·트리에스테 사단 편제, 컴퍼스·비르 엘 고비·가잘라·엘 알라메인 M11/M13/M14 실전 평가",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa",
+        "작성 주체": "Ian W. Walker",
+        "작성일": "2003",
+        "URL 또는 식별자": "Crowood Press (세부 ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "아리에테·리토리오·트리에스테 사단 편제, 컴퍼스·비르 엘 고비·가잘라·엘 알라메인 M11/M13/M14 실전 평가",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Tanks of the World 1915–1945",
+      "author": "Peter Chamberlain, Chris Ellis",
+      "date": "1972",
+      "url_or_id": "Cassell / Arms and Armour Press",
+      "locator": "Italy 섹션: M11/39~M15/42·P26/40 제원 및 타국 중형전차 비교 기준",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Tanks of the World 1915–1945",
+        "작성 주체": "Peter Chamberlain, Chris Ellis",
+        "작성일": "1972",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press",
+        "페이지·표·문서번호": "Italy 섹션: M11/39~M15/42·P26/40 제원 및 타국 중형전차 비교 기준",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Desert War / La seconda offensiva britannica in Africa Settentrionale e ripiegamento italo-tedesco",
+      "author": "Stato Maggiore dell'Esercito — Ufficio Storico (USSME) / Alan Moorehead",
+      "date": "1949 / 1945",
+      "url_or_id": "USSME 공식 전사",
+      "locator": "1941~1942년 북아프리카 크루세이더·비르 엘 고비·엘 알라메인 이탈리아 기갑부대 전투 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Desert War / La seconda offensiva britannica in Africa Settentrionale e ripiegamento italo-tedesco",
+        "작성 주체": "Stato Maggiore dell'Esercito — Ufficio Storico (USSME) / Alan Moorehead",
+        "작성일": "1949 / 1945",
+        "URL 또는 식별자": "USSME 공식 전사",
+        "페이지·표·문서번호": "1941~1942년 북아프리카 크루세이더·비르 엘 고비·엘 알라메인 이탈리아 기갑부대 전투 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale",
+      "author": "Filippo Cappellano",
+      "date": "1998",
+      "url_or_id": "Albertelli Edizioni",
+      "locator": "37/40·47/32·47/40·75/34 전차포 및 EP/EPS 성형작약탄 탄도·관통력 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale",
+        "작성 주체": "Filippo Cappellano",
+        "작성일": "1998",
+        "URL 또는 식별자": "Albertelli Edizioni",
+        "페이지·표·문서번호": "37/40·47/32·47/40·75/34 전차포 및 EP/EPS 성형작약탄 탄도·관통력 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "La meccanizzazione dell'Esercito fino al 1943 (Vol. 1~2)",
+      "author": "Lucio Ceva, Andrea Curami (USSME)",
+      "date": "1989 / 1994",
+      "url_or_id": "USSME 공식 연구서",
+      "locator": "피아트-안살도 중형·중전차 조달 계약 및 SPA 342 330hp 엔진 개발 지연 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "La meccanizzazione dell'Esercito fino al 1943 (Vol. 1~2)",
+        "작성 주체": "Lucio Ceva, Andrea Curami (USSME)",
+        "작성일": "1989 / 1994",
+        "URL 또는 식별자": "USSME 공식 연구서",
+        "페이지·표·문서번호": "피아트-안살도 중형·중전차 조달 계약 및 SPA 342 330hp 엔진 개발 지연 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+      "author": "Walter J. Spielberger",
+      "date": "1989",
+      "url_or_id": "Motorbuch Verlag",
+      "locator": "1943년 9월 이후 독일군 노획 Pz.Kpfw. M14/41 736(i)·M15/42 738(i)·P40 737(i)·Pz.Bef.Wg. 770~772(i) 수량 및 부대 배치",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989",
+        "URL 또는 식별자": "Motorbuch Verlag",
+        "페이지·표·문서번호": "1943년 9월 이후 독일군 노획 Pz.Kpfw. M14/41 736(i)·M15/42 738(i)·P40 737(i)·Pz.Bef.Wg. 770~772(i) 수량 및 부대 배치",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "Panzer Tracts No. 19-2: Beute-Panzerkampfwagen (또는 관련 Jentz & Doyle 연구)",
+      "author": "Thomas L. Jentz, Hilary Louis Doyle",
+      "date": "2008",
+      "url_or_id": "Panzer Tracts",
+      "locator": "독일군 통제하 북부 이탈리아 공장 P26/40·M15/42 추가 조립 및 무동력 토치카 배치 통계 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "Panzer Tracts No. 19-2: Beute-Panzerkampfwagen (또는 관련 Jentz & Doyle 연구)",
+        "작성 주체": "Thomas L. Jentz, Hilary Louis Doyle",
+        "작성일": "2008",
+        "URL 또는 식별자": "Panzer Tracts",
+        "페이지·표·문서번호": "독일군 통제하 북부 이탈리아 공장 P26/40·M15/42 추가 조립 및 무동력 토치카 배치 통계 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "Carro Armato P40 (Storia Militare / Bancarella Aeronautica 자료)",
+      "author": "Nicola Pignato, Filippo Cappellano",
+      "date": "2000s",
+      "url_or_id": "이탈리아 군사사 전문 모노그래프",
+      "locator": "P26/40 시제 변천(P75→P26/40), SPA 342 디젤 및 안치오·고딕 방어선 배치 내역 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "Carro Armato P40 (Storia Militare / Bancarella Aeronautica 자료)",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano",
+        "작성일": "2000s",
+        "URL 또는 식별자": "이탈리아 군사사 전문 모노그래프",
+        "페이지·표·문서번호": "P26/40 시제 변천(P75→P26/40), SPA 342 디젤 및 안치오·고딕 방어선 배치 내역 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 2: 1940–1945)",
+      "author": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+      "date": "2002",
+      "url_or_id": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+      "locator": "Vol. 2 Semovente 47/32~149/40·외산 공여·Celere Sahariano·P43 제원 및 출고표 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Gli autoveicoli da combattimento dell'Esercito Italiano (Vol. 2: 1940–1945)",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano (Stato Maggiore dell'Esercito — Ufficio Storico, USSME)",
+        "작성일": "2002",
+        "URL 또는 식별자": "USSME 공식 간행물 (이탈리아 육군 참모본부 전사실)",
+        "페이지·표·문서번호": "Vol. 2 Semovente 47/32~149/40·외산 공여·Celere Sahariano·P43 제원 및 출고표 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Italian Self-Propelled Guns 1940–45 (또는 Semovente da 75/18·90/53·105/25 Osprey/USSME 연구)",
+      "author": "Filippo Cappellano, Pier Paolo Battistelli / Nicola Pignato",
+      "date": "2012 / 2004",
+      "url_or_id": "Osprey / Storia Militare 전문서 (세부 ISBN 원문 대조 필요)",
+      "locator": "베를레세 대령 구상, Semovente 47/32·75/18·75/34·90/53·105/25 개발 및 북아프리카·시칠리아 실전 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Italian Self-Propelled Guns 1940–45 (또는 Semovente da 75/18·90/53·105/25 Osprey/USSME 연구)",
+        "작성 주체": "Filippo Cappellano, Pier Paolo Battistelli / Nicola Pignato",
+        "작성일": "2012 / 2004",
+        "URL 또는 식별자": "Osprey / Storia Militare 전문서 (세부 ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "베를레세 대령 구상, Semovente 47/32·75/18·75/34·90/53·105/25 개발 및 북아프리카·시칠리아 실전 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Italian Tanks and Combat Vehicles of World War II",
+      "author": "Ralph Riccio (Squadron/Signal Publications)",
+      "date": "2010",
+      "url_or_id": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+      "locator": "Semovente 전 계열·Fiat 2000·M16/43 Celere Sahariano·P43/P43 bis 목업 제원 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Italian Tanks and Combat Vehicles of World War II",
+        "작성 주체": "Ralph Riccio (Squadron/Signal Publications)",
+        "작성일": "2010",
+        "URL 또는 식별자": "서지 식별자 확인 (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "Semovente 전 계열·Fiat 2000·M16/43 Celere Sahariano·P43/P43 bis 목업 제원 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+      "author": "Nicola Pignato",
+      "date": "2004",
+      "url_or_id": "ISBN 0-89747-475-9",
+      "locator": "휴전 후 독일군 노획·생산 제식명(StuG 850~853(i)), RSI 레오네사·산 주스토 기갑부대, 프랑스 R35·독일 M사단 공여",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Italian Armored Vehicles of World War Two (Squadron/Signal Armor No. 4089)",
+        "작성 주체": "Nicola Pignato",
+        "작성일": "2004",
+        "URL 또는 식별자": "ISBN 0-89747-475-9",
+        "페이지·표·문서번호": "휴전 후 독일군 노획·생산 제식명(StuG 850~853(i)), RSI 레오네사·산 주스토 기갑부대, 프랑스 R35·독일 M사단 공여",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa",
+      "author": "Ian W. Walker",
+      "date": "2003",
+      "url_or_id": "Crowood Press (세부 ISBN 원문 대조 필요)",
+      "locator": "북아프리카 Semovente 75/18 EP 성형작약탄 전과 및 아리에테·리토리오 포병연대 운용 평가",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa",
+        "작성 주체": "Ian W. Walker",
+        "작성일": "2003",
+        "URL 또는 식별자": "Crowood Press (세부 ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "북아프리카 Semovente 75/18 EP 성형작약탄 전과 및 아리에테·리토리오 포병연대 운용 평가",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Le operazioni in Sicilia e in Calabria (Luglio–Settembre 1943)",
+      "author": "Alberto Santoni / Stato Maggiore dell'Esercito — Ufficio Storico (USSME)",
+      "date": "1983 (재판 1989)",
+      "url_or_id": "USSME 공식 전사",
+      "locator": "1943년 7월 시칠리아 방어전 제10자주포단(Semovente 90/53 24대) 및 제131전차연대(Renault R35) 전투 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Le operazioni in Sicilia e in Calabria (Luglio–Settembre 1943)",
+        "작성 주체": "Alberto Santoni / Stato Maggiore dell'Esercito — Ufficio Storico (USSME)",
+        "작성일": "1983 (재판 1989)",
+        "URL 또는 식별자": "USSME 공식 전사",
+        "페이지·표·문서번호": "1943년 7월 시칠리아 방어전 제10자주포단(Semovente 90/53 24대) 및 제131전차연대(Renault R35) 전투 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "La guerra di liberazione / L'Esercito della Repubblica Sociale Italiana 관련 공식·학술 연구",
+      "author": "USSME / Pier Paolo Battistelli, Andrea Molinari",
+      "date": "2007 / 1990s",
+      "url_or_id": "USSME / Osprey Men-at-Arms",
+      "locator": "1943~1945년 RSI(레오네사·산 주스토·Xª MAS) 및 남부 공동교전국(CIL) 기갑 운용 현황",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "La guerra di liberazione / L'Esercito della Repubblica Sociale Italiana 관련 공식·학술 연구",
+        "작성 주체": "USSME / Pier Paolo Battistelli, Andrea Molinari",
+        "작성일": "2007 / 1990s",
+        "URL 또는 식별자": "USSME / Osprey Men-at-Arms",
+        "페이지·표·문서번호": "1943~1945년 RSI(레오네사·산 주스토·Xª MAS) 및 남부 공동교전국(CIL) 기갑 운용 현황",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+      "author": "Walter J. Spielberger",
+      "date": "1989",
+      "url_or_id": "Motorbuch Verlag",
+      "locator": "1943년 9월 이후 독일군 이탈리아 노획·생산 Semovente 850~853(i) 수량 및 부대 배치",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989",
+        "URL 또는 식별자": "Motorbuch Verlag",
+        "페이지·표·문서번호": "1943년 9월 이후 독일군 이탈리아 노획·생산 Semovente 850~853(i) 수량 및 부대 배치",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Panzer Tracts No. 19-2 / 독일 육군병기국(WaA) 1943~1945년 이탈리아 생산 보고",
+      "author": "Thomas L. Jentz, Hilary Louis Doyle",
+      "date": "2008",
+      "url_or_id": "Panzer Tracts",
+      "locator": "독일 통제하 북부 이탈리아 공장 월별 Semovente 75/34·75/46·105/25·P26/40 인도 통계 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Panzer Tracts No. 19-2 / 독일 육군병기국(WaA) 1943~1945년 이탈리아 생산 보고",
+        "작성 주체": "Thomas L. Jentz, Hilary Louis Doyle",
+        "작성일": "2008",
+        "URL 또는 식별자": "Panzer Tracts",
+        "페이지·표·문서번호": "독일 통제하 북부 이탈리아 공장 월별 Semovente 75/34·75/46·105/25·P26/40 인도 통계 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "I mezzi blindo-corazzati italiani 1923–1943 & Progetti e prototipi",
+      "author": "Nicola Pignato, Filippo Cappellano",
+      "date": "2005",
+      "url_or_id": "Storia Militare Dossier",
+      "locator": "M16/43 Celere Sahariano 시제차, Semovente 149/40(미 Fort Sill 보존), P43·P43 bis 목업 기록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "I mezzi blindo-corazzati italiani 1923–1943 & Progetti e prototipi",
+        "작성 주체": "Nicola Pignato, Filippo Cappellano",
+        "작성일": "2005",
+        "URL 또는 식별자": "Storia Militare Dossier",
+        "페이지·표·문서번호": "M16/43 Celere Sahariano 시제차, Semovente 149/40(미 Fort Sill 보존), P43·P43 bis 목업 기록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "The Economics of World War II (Ch. 5: Italy)",
+      "author": "Vera Zamagni (ed. Mark Harrison, Cambridge University Press)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "1939~1945년 이탈리아 전체 전시 기갑차량 생산량 및 타국(미·소·독) 비교 거시 통계",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "The Economics of World War II (Ch. 5: Italy)",
+        "작성 주체": "Vera Zamagni (ed. Mark Harrison, Cambridge University Press)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "1939~1945년 이탈리아 전체 전시 기갑차량 생산량 및 타국(미·소·독) 비교 거시 통계",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S12",
+      "title": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale",
+      "author": "Filippo Cappellano",
+      "date": "1998",
+      "url_or_id": "Albertelli Edizioni",
+      "locator": "75/18·75/34·75/46·90/53·105/25·149/40 자주포 화포 탄도·EP/EPS 관통력 제원 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S12",
+        "문서명 / 저작물": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale",
+        "작성 주체": "Filippo Cappellano",
+        "작성일": "1998",
+        "URL 또는 식별자": "Albertelli Edizioni",
+        "페이지·표·문서번호": "75/18·75/34·75/46·90/53·105/25·149/40 자주포 화포 탄도·EP/EPS 관통력 제원 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "IT_01-tanks",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 대조 필요",
+      "snippet": "합산 시 별도 불일치 분석 참조) | 소수 (정확한 단독 출고수 원문 대조 필요) | 소수 (포탑 유지형 및 Semovente 47/32용 오픈톱 지휘형 구분)"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-714",
+      "doc_id": "IT_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1aXA5ya45TRUX5KmUCkOBoWR_rKem2p8TG77pKDMD-Ug/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-714",
+      "doc_id": "IT_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1blF3ir3gBt1E_J_XvPOkSeepN6cIPnUv7w8lXm7X8W8/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-714",
+      "doc_id": "IT_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "IT_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1c3Y-DP63P9qvkT2scGOlzGl3KKbnpgaMwUNnvrDugEU/edit"
+      }
+    }
+  ]
+}

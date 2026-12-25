@@ -1,0 +1,767 @@
+{
+  "meta": {
+    "doc_id": "DE_21-naval-doctrine",
+    "seq": 21,
+    "track": "B",
+    "country_code": "DE",
+    "country_slug": "germany",
+    "category_no": "21",
+    "category_name": "해군 교리",
+    "github_path": "germany/21-naval-doctrine.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-17",
+    "sha256": "bfc85e62888cdd8d",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 8,
+    "unverified_source_count": 8,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-144",
+      "ISSUE-145",
+      "ISSUE-146",
+      "ISSUE-147"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit",
+        "doc_last_modified": "2026-12-17",
+        "sha256": "bfc85e62888cdd8d"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:43Z"
+  },
+  "title": "DE_21-naval-doctrine — 독일 해군 교리 (1933~1945)",
+  "anchors": [
+    {
+      "anchor_id": "tb-de-21-1-핵심-교범-및-해양-군사-사상",
+      "level": "2",
+      "heading": "1. 핵심 교범 및 해양 군사 사상"
+    },
+    {
+      "anchor_id": "tb-de-21-1-1-핵심-해양-사상-교범-및-전략-노선-계보",
+      "level": "3",
+      "heading": "1.1 핵심 해양 사상, 교범 및 전략 노선 계보"
+    },
+    {
+      "anchor_id": "tb-de-21-2-훈련-방식-및-지휘-체계",
+      "level": "2",
+      "heading": "2. 훈련 방식 및 지휘 체계"
+    },
+    {
+      "anchor_id": "tb-de-21-2-1-해군-지휘-구조-및-최고지휘권-갈등",
+      "level": "3",
+      "heading": "2.1 해군 지휘 구조 및 최고지휘권 갈등"
+    },
+    {
+      "anchor_id": "tb-de-21-2-2-장교-승조원-양성-및-잠수함-훈련-체계",
+      "level": "3",
+      "heading": "2.2 장교·승조원 양성 및 잠수함 훈련 체계"
+    },
+    {
+      "anchor_id": "tb-de-21-3-이론적-교리-내용-수상-통상파괴-이리떼-전술-및-연안-기뢰-어뢰전",
+      "level": "2",
+      "heading": "3. 이론적 교리 내용: 수상 통상파괴, 이리떼 전술 및 연안 기뢰·어뢰전"
+    },
+    {
+      "anchor_id": "tb-de-21-3-1-대형-수상함-보조순양함-통상파괴-kreuzerkrieg-및-현존함대-e9bd14",
+      "level": "3",
+      "heading": "3.1 대형 수상함·보조순양함 통상파괴(Kreuzerkrieg) 및 현존함대(Fleet in Being) 교리"
+    },
+    {
+      "anchor_id": "tb-de-21-3-2-잠수함-교리-이리떼-전술-rudeltaktik-과-톤수전-tonnagekrieg",
+      "level": "3",
+      "heading": "3.2 잠수함 교리: 이리떼 전술(Rudeltaktik)과 톤수전(Tonnagekrieg)"
+    },
+    {
+      "anchor_id": "tb-de-21-3-3-연안-기뢰전-및-고속어뢰정-s-boot-교리",
+      "level": "3",
+      "heading": "3.3 연안 기뢰전 및 고속어뢰정(S-Boot) 교리"
+    },
+    {
+      "anchor_id": "tb-de-21-4-실제-작전-적용-사례-성공-사례",
+      "level": "2",
+      "heading": "4. 실제 작전 적용 사례 (성공 사례)"
+    },
+    {
+      "anchor_id": "tb-de-21-5-교리-한계-및-실패-사례",
+      "level": "2",
+      "heading": "5. 교리 한계 및 실패 사례"
+    },
+    {
+      "anchor_id": "tb-de-21-5-1-대표-실패-작전-및-교리-붕괴-국면",
+      "level": "3",
+      "heading": "5.1 대표 실패 작전 및 교리 붕괴 국면"
+    },
+    {
+      "anchor_id": "tb-de-21-5-2-독일-해군-교리의-4대-구조적-결함",
+      "level": "3",
+      "heading": "5.2 독일 해군 교리의 4대 구조적 결함"
+    },
+    {
+      "anchor_id": "tb-de-21-6-이론과-실전의-괴리-및-전시-수정-과정-검증",
+      "level": "2",
+      "heading": "6. 이론과 실전의 괴리 및 전시 수정 과정 검증"
+    },
+    {
+      "anchor_id": "tb-de-21-6-1-개전-전-교리-이상-vs-전장-실전-괴리-대조표",
+      "level": "3",
+      "heading": "6.1 개전 전 교리 이상 vs 전장 실전 괴리 대조표"
+    },
+    {
+      "anchor_id": "tb-de-21-6-2-전시-수정의-역사적-평가와-75-전사율의-비극",
+      "level": "3",
+      "heading": "6.2 전시 수정의 역사적 평가와 75% 전사율의 비극"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-de-21-1-핵심-교범-및-해양-군사-사상\"></a>\n## 1. 핵심 교범 및 해양 군사 사상\n\n제2차 세계대전기 독일 해군(Kriegsmarine)의 작전 교리는 제1차 세계대전 당시 독일 대양함대(Hochseeflotte)가 영국 본토함대의 원거리 해상봉쇄에 갇혀 북해에서 좌초했던 역사적 트라우마를 극복하려는 두 갈래 사상의 충돌과 타협 속에서 형성되었다 [S2, S3]. 전통적인 마한(A. T. Mahan)식 함대결전론의 잔재와 이를 정면 비판한 볼프강 베게너(Wolfgang Wegener)의 지정학적 해양전략론, 그리고 에리히 레더(Erich Raeder)의 **대양 균형함대·수상 통상파괴론(Z계획)**과 카를 되니츠(Karl Dönitz)의 **잠수함 집중 통상파괴론(이리떼 전술·톤수전)**이 공존·경합하였다 [S2, S3, S5].\n\n<a id=\"tb-de-21-1-1-핵심-해양-사상-교범-및-전략-노선-계보\"></a>\n### 1.1 핵심 해양 사상, 교범 및 전략 노선 계보\n\n| 사상 / 교범 / 전략 계획 | 공포·형성 시기 | 주도 인물·기관 | 핵심 내용 및 교리적 의의 |\n| --- | --- | --- | --- |\n| 티르피츠 위험함대론의 유산과 반성 (Risikogedanke) | 1898 ~ 1918 | 알프레트 폰 티르피츠, 제국 해군 | 북해 주력함대 결전을 통한 영국 견제 시도 → 1916 유틀란트 해전 이후에도 영국의 원거리 봉쇄(스캐퍼플로-도버)를 돌파하지 못해 패배한 반성에서 전간기 신교리 출발 [S2, S3] |\n| 《세계대전의 해군전략》 (Die Seestrategie des Weltkrieges) | 1926 (비밀 각서) / 1929 (출간) | 볼프강 베게너 (Wolfgang Wegener) 해군 중장 | 독일 해양전략의 지정학적 전환점. 함대 전력 자체보다 **'지리적 위치(Position)'**를 강조하며, 대서양 진출을 위해서는 독일만을 벗어나 노르웨이 및 프랑스 대서양 연안 기지 확보가 필수임을 역설(1940년 베저위붕 작전의 이론적 원천) [S2, S3] |\n| 《해전 교범》 (M.Dv. / Seekriegslehre) 및 레더의 대양 통상파괴·Z계획(Plan Z) | 1935 ~ 1939-01 | 에리히 레더 (Erich Raeder), 해군전쟁지도부(SKL) | 영국 해군과의 전면전을 1945~48년 이후로 상정하고, 초대형 전함(H급 6척)·항공모함(4척)·장갑함·순양함·잠수함(249척)을 결합해 **원양 수상함 통상파괴(Kreuzerkrieg)**와 유격·분산 함대전으로 영국 대양 호위망을 붕괴시키는 균형함대 구상 [S2, S3, S4] |\n| 《잠수함 병기》 (Die U-Bootswaffe) 및 이리떼 전술(Rudeltaktik)·톤수전(Tonnagekrieg) 교범 | 1935 ~ 1939-02 (집필·출간) | 카를 되니츠 (Karl Dönitz), 잠수함대 사령부(BdU) | 영국의 호송선단(Convoy) 체제에 맞서 단독 잠항 매복의 한계를 깨고, 복수의 잠수함이 야간 수상 고속 기동으로 집단 포위·파상 공격을 가하는 이리떼 전술과, 영국의 신규 상선 건조량을 초과하는 월간 격침 톤수 극대화(톤수전) 교리를 체계화 [S1, S5, S6] |\n| 《포획법규》 (Prisenordnung)와 무제한 잠수함전 이행 | 1939-09 ~ 1940-08 | 해군전쟁지도부(SKL), 히틀러 | 개전 직후(1939-09)에는 국제법(1936 런던 잠수함 의정서 — 사전 경고 및 승무원 안전 보장)을 형식적으로 준수하려 했으나, 1939-09-03 여객선 아테니아호 오인 격침과 영국의 무장상선·호송선단화 직후 단계적으로 제한을 철폐하여 1940-08 영국 주변 전면 봉쇄구역 내 무제한 잠수함전으로 전환 [S1, S2, S5] |\n\n<a id=\"tb-de-21-2-훈련-방식-및-지휘-체계\"></a>\n## 2. 훈련 방식 및 지휘 체계\n\n독일 육군이 현장 지휘관의 재량을 극대화하는 분권형 임무형 지휘(Auftragstaktik)를 채택한 것과 달리, 제2차 세계대전기 독일 해군 — 특히 대서양 잠수함전 — 은 **육상 사령부(SKL·BdU)가 단파 무선통신과 에니그마(Enigma) 암호를 통해 원양 함정의 기동과 집결을 실시간 통제하는 고도 중앙집권형 지휘 체계**를 발전시켰다 [S1, S5, S6].\n\n<a id=\"tb-de-21-2-1-해군-지휘-구조-및-최고지휘권-갈등\"></a>\n### 2.1 해군 지휘 구조 및 최고지휘권 갈등\n\n- **해군 총사령부(OKM) 및 해군전쟁지도부(Seekriegsleitung, SKL):** 해군 총사령관(1928~43-01 에리히 레더 → 1943-01~45-05 카를 되니츠)이 OKM과 SKL 총장을 겸임하여 전구 해군전략을 통괄하였다 [S2, S4]. 작전 실행은 북해·발트해 해군기지 사령부, 동부·서부·북부 해군집단사령부(Marinegruppenkommandos), **함대사령부(Flottenkommando, 수상함대)**, 그리고 **잠수함대 사령부(Befehlshaber der U-Boote, BdU)**로 분담되었다 [S2, S4].\n\n- **BdU의 중앙집권 무선 지휘(Funkführung):** 되니츠(파리·케르네벨·베를린-코랄 사령부)는 대서양 전 해역의 U-Boot로부터 매일 위치·연료·어뢰 잔량·기상·호송선단 접촉 보고를 단파(HF) 무전으로 수신한 뒤, 이를 상황판에 종합해 개별 잠수함의 초계선(Patrol Line) 이동과 이리떼 집결 명령을 직접 하달하였다. 이는 초계 밀도가 낮은 대서양에서 선단 포착 효율을 극대화했으나, **빈번한 무선 교신이 연합군의 고주파 방향탐지(HF/DF)와 블레츨리 파크의 해군용 에니그마(M3/M4 Triton) 해독(Ultra)에 치명적으로 노출되는 결정적 자충수**가 되었다 [S5, S6, S8].\n\n- **합동지휘 부재와 루프트바페(괴링)의 해상항공 독점:** 헤르만 괴링이 *\"하늘을 나는 모든 것은 내 것이다\"*라는 원칙을 관철해 독일 해군 독자 항공대 창설과 항공모함(Graf Zeppelin) 함재기 확보를 차단하였다 [S2, S3]. 이로 인해 해군은 대서양 장거리 해상정찰(Fw 200 콘도르, Fliegerführer Atlantik)과 항만 방공을 루프트바페에 구걸해야 했으며, 육·해·공 통합 합동참모 기구 부재가 대서양·북극해·지중해 전구에서 심각한 작전 단절을 낳았다 [S2, S3, S5].\n\n- **히틀러의 수상함대 불신과 1943-01 총사령관 교체:** 대륙 지상전 사고에 매몰된 히틀러는 대형 수상함이 손실될 때마다 정치적 위신 실추를 두려워해 1941-05 비스마르크 격침 이후 대형함 출격에 극단적 제약을 가했다(지휘관 자율성 박탈). 1942년 12월 31일 바렌츠해 해전(레겐보겐 작전) 패배 직후 히틀러가 대형 수상함 전량 폐기를 통보하자 레더가 사임했고, 1943년 1월 30일 되니츠가 해군 총사령관에 취임하면서 독일 해군 교리는 **잠수함전 절대 우선 노선**으로 최종 귀결되었다 [S2, S3, S5].\n\n<a id=\"tb-de-21-2-2-장교-승조원-양성-및-잠수함-훈련-체계\"></a>\n### 2.2 장교·승조원 양성 및 잠수함 훈련 체계\n\n- **플렌스부르크-뮈르비크 해군사관학교 및 전문 병과 훈련:** 바이마르 시기 15,000명 소수 정예 해군(Reichsmarine)의 엄격한 장교단 전통을 계승해 사관생도 교육·항해·포술·기관 훈련을 고도화하였다 [S4].\n\n- **발트해 잠수함 훈련전단(Agru-Front / U-Boot-Ausbildungsflottillen):** 되니츠는 신조 유보트를 즉각 대서양에 투입하지 않고 발트해(킬·노이슈타트·고텐하펜·필라우)에서 **최소 4~6개월간의 집중 잠항·야간 수상 공격·어뢰 발사·비상 손상통제 훈련**을 거쳐야만 작전 자격을 부여하였다 [S5, S6]. 그러나 1943년 하반기 이후 전사율이 폭증하고 발트해가 소련군 공세·연합군 기뢰로 위협받으면서 훈련 기간이 단축되고 신참 함장·승조원의 생존율이 급락하였다 [S5, S6].\n\n<a id=\"tb-de-21-3-이론적-교리-내용-수상-통상파괴-이리떼-전술-및-연안-기뢰-어뢰전\"></a>\n## 3. 이론적 교리 내용: 수상 통상파괴, 이리떼 전술 및 연안 기뢰·어뢰전\n\n<a id=\"tb-de-21-3-1-대형-수상함-보조순양함-통상파괴-kreuzerkrieg-및-현존함대-e9bd14\"></a>\n### 3.1 대형 수상함·보조순양함 통상파괴(Kreuzerkrieg) 및 현존함대(Fleet in Being) 교리\n\n영국 본토함대와 정면 함대결전을 벌일 수 없었던 독일 해군은 **적 주력함과의 교전을 회피하고 오직 적 해상 보급선(상선단)과 고립된 호위함만 타격하는 통상파괴 교리**를 수립하였다 [S2, S3].\n\n- **대형 수상함의 '주력함 회피' 수칙:** 장갑함(포켓전함)과 전함(Scharnhorst·Bismarck급)은 적 전함·순양전함이 출현하면 손상을 피하기 위해 즉시 이탈하도록 엄격한 교전 규칙(OKM 작전 훈령)을 부여받았다. 목적은 영국 해군으로 하여금 전 세계 해역에 주력함을 분산 호위하게 만들어 본토함대 집중력을 약화시키는 것이었다 [S2, S3].\n\n- **위장 보조순양함(Hilfskreuzer) 원양 유격전:** 중립국·연합국 상선으로 위장한 개조 화물선(15cm 포 6문·어뢰·기뢰·수상기 탑재)을 남대서양·인도양·태평양에 1년 이상 장기 파견해 영국 순양함 전력을 지구 반대편으로 유인·분산시켰다 [S2, S4].\n\n- **노르웨이 '현존함대(Fleet in Being)' 교리 (1942~44):** 대서양 돌파가 막힌 뒤 Tirpitz·Scharnhorst·중순양함들을 노르웨이 피오르드에 전진 배치하여, 출격하지 않고 존재 자체만으로 영국 본토함대 전함·항공모함 전력을 북해·북극해에 묶어두고 대소련 북극해 호송선단(PQ 선단)을 위협하였다 [S2, S3].\n\n<a id=\"tb-de-21-3-2-잠수함-교리-이리떼-전술-rudeltaktik-과-톤수전-tonnagekrieg\"></a>\n### 3.2 잠수함 교리: 이리떼 전술(Rudeltaktik)과 톤수전(Tonnagekrieg)\n\n되니츠가 정립한 이리떼 전술은 제2차 세계대전기 가장 정교한 비대칭 해전 교리였다 [S1, S5, S6].\n\n- **초계선(Patrol Line) 전개:** 10~20여 척의 U-Boot가 대서양 호송선단 예상 항로에 직각으로 15~20해리 간격의 갈퀴형 초계선을 형성하여 탐색 폭을 극대화한다.\n\n- **접촉 유지(Fühlungshalter) 및 집결 유도:** 1척이 호송선단을 발견하면 즉시 공격하지 않고 선단 외곽에서 추격하며 BdU에 선단 위치·침로·속도를 무전 보고하고, **장파 유도신호(Peilzeichen)**를 송출해 인근 U-Boot들을 집결시킨다.\n\n- **야간 수상 고속 침투 공격:** 당시 잠수함은 수중 속도가 7~8노트에 불과해 호송선단(8~10노트)을 추격할 수 없었던 반면, 수상에서는 17노트 고속 기동이 가능하고 낮은 함교 실루엣 덕분에 육안 탐지가 어렵고 영국의 수중 음파탐지기(**ASDIC/소나**)를 무력화할 수 있었다. 따라서 집결한 이리떼는 **야간에 수상 항주 상태로 선단 내부로 돌입**해 사방에서 어뢰를 집중 발사한 뒤 잠항 이탈하는 전술을 구사하였다 [S1, S5, S6].\n\n- **톤수전(Tonnagekrieg) 경제전략:** 되니츠는 특정 전략물자나 군함보다 **\"어느 해역에서든 가장 적은 손실로 가장 많은 상선 톤수(GRT)를 가라앉히는 것\"**을 최우선 목표로 삼았다. 영국 경제와 연합군 전쟁 수행을 질식시키기 위해 **월간 70만~80만 GRT 격침**을 전략적 분기점으로 설정하였다 [S1, S5].\n\n<a id=\"tb-de-21-3-3-연안-기뢰전-및-고속어뢰정-s-boot-교리\"></a>\n### 3.3 연안 기뢰전 및 고속어뢰정(S-Boot) 교리\n\n영국 해협·북해·지중해·발트해·흑해 연안에서는 **자기·음향·수압 감응기뢰** 대량 부설(구축함·항공기·잠수함 합동)과 디젤 추진 40노트급 **고속어뢰정(Schnellboot / E-Boat)**의 야간 기습 뇌격으로 영국 연안 수송선단을 지속적으로 소모시키는 연안 거부 교리를 병행하였다 [S2, S4].\n\n<a id=\"tb-de-21-4-실제-작전-적용-사례-성공-사례\"></a>\n## 4. 실제 작전 적용 사례 (성공 사례)\n\n| 작전 / 국면 | 시기 | 투입 핵심 전력 및 지휘관 | 교리 적용 양상 및 성공 요인 | 전략·작전적 결과 |\n| --- | --- | --- | --- | --- |\n| 노르웨이 침공 (베저위붕 작전, Weserübung) | 1940-04-09 ~ 06-10 | 독일 수상함대 전 전력 (레더 기획, 뤼첸스 등; 육·공군 합동) | 베게너 해양전략론의 실전 구현. 영국 제해권 하에서 고속 군함 기습 수송과 공군 엄호를 결합해 오슬로~나르비크 6개 항만 동시 상륙 [S2, S3] | 구축함 10척·순양함 3척 상실의 막대한 출혈을 치렀으나, 스웨덴 철광석 항로(나르비크)와 북대서양·북극해 진출 해군기지(트론헤임·베르겐) 확보 [S2, S3] |\n| 제1차 '행복한 시절' (Erste glückliche Zeit) | 1940-06 ~ 1940-10 | 프랑스 대서양 기지(로리앙·브레스트) 전개 U-Boot (크레치머·프린·셰프케 등) | 프랑스 항복으로 비스케이만 대서양 출격 기지 확보 → 영국 호위함 부족·초기 레이더 미비 틈을 타 야간 수상 이리떼 전술 첫 대성공(SC 7·HX 79 선단 궤멸) [S5, S6] | 약 5개월간 연합국 상선 약 270~280척(약 140만~150만 GRT) 격침; 유보트 손실 극소 [S5, S6] |\n| 베를린 작전 (Unternehmen Berlin) | 1941-01-22 ~ 03-22 | 전함 Scharnhorst · Gneisenau (귄터 뤼첸스 함대사령관) | 대형 수상함 통상파괴 교리의 최고 성공 사례. 덴마크 해협 돌파 후 영국 전함 호위 선단은 회피하고 비호위·분산 선단만 타격, 2개월간 보급선 해상 급유 후 프랑스 브레스트 무사 귀환 [S2, S3] | 영국 본토함대를 대서양 전역에 분산시키며 상선 22척(약 115,622 GRT) 격침·나포 [S2, S4] |\n| 제2차 '행복한 시절' (드럼비트 작전, Paukenschlag) | 1942-01 ~ 1942-06 | 원양형 Type IX·VII U-Boot (미 동부·카리브해·멕시코만 전개) | 미국 참전 직후 미 해군(어니스트 킹)의 호송선단제 도입 지연, 연안 등화관제 미비, 대잠 항공·함정 부족을 정확히 파고든 톤수전(Tonnagekrieg) 극대화 [S5, S6] | 약 6개월간 미 연안·카리브해에서 상선 약 400~600척(약 250만~310만 GRT) 격침, 독일 유보트 손실은 극소(20여 척 수준) [S5, S6] |\n| PQ 17 북극해 선단 궤멸 (뢰셀슈프룽 작전) | 1942-07-02 ~ 07-10 | 전함 Tirpitz 전투단(출격 위협) + U-Boot + 루프트바페 제5항공함대 | 노르웨이 '현존함대(Fleet in Being)' 교리의 대표적 성공. Tirpitz의 출항 첩보만으로 영국 해군성(더들리 파운드)이 PQ 17 선단에 해산 명령을 내리도록 유도해 잠수함·공군이 각개격파 [S2, S3, S5] | Tirpitz는 단 한 발도 쏘지 않고도 대소련 보급선단 35척 중 24척(약 14.2만 GRT) 및 전차 430대·항공기 210대 격침 달성 [S2, S5] |\n| 위장 보조순양함 원양 통상파괴 & 한니발 작전 | 1940~43 (보조순양함) / 1945-01~05 (한니발) | HSK 1~9(Atlantis·Pinguin·Kormoran 등) / 되니츠 지휘 발트해 전 함정 | 보조순양함 9척이 전 세계 대양에서 상선 130~140척(약 80만~85만 GRT) 격침·나포 및 호주 순양함 HMAS Sydney 격침. 1945년 한니발 작전은 발트해 제해권을 유지하며 동프로이센·쿠를란트 피난민·병력 약 200만 명 해상 철수 [S2, S4] | 극소수 자산으로 최대 전략 교란을 달성했고, 종전 직전 해군 역사상 최대 규모 해상 철수 작전 완수 [S2, S4] |\n\n<a id=\"tb-de-21-5-교리-한계-및-실패-사례\"></a>\n## 5. 교리 한계 및 실패 사례\n\n<a id=\"tb-de-21-5-1-대표-실패-작전-및-교리-붕괴-국면\"></a>\n### 5.1 대표 실패 작전 및 교리 붕괴 국면\n\n| 실패 작전 / 국면 | 시기 | 실패 양상 및 교리적·기술적 원인 | 전략적 결과 |\n| --- | --- | --- | --- |\n| 개전 초기 '어뢰 위기(Torpedokrise)' 및 나르비크 해전 | 1939-09 ~ 1940-05 | G7a/G7e 어뢰의 자기신관 조기 폭발·접촉신관 불발·심도유지 장치 결함(노르웨이 전역서 영국 전함·순양함 수십 발 불발) + 나르비크 협수로에 독일 구축함 10척 고립 전멸 [S2, S5, S6] | 노르웨이 전역 결정적 해전 기회 상실 및 독일 해군 구축함 전력의 절반(10척) 일거 상실 [S2, S5] |\n| 라인연습 작전 — 전함 비스마르크 격침 | 1941-05-18 ~ 05-27 | 덴마크 해협에서 HMS Hood 격침 직후 연료 유출 및 뤼첸스 제독의 불필요한 장문 무선 교신(영국 HF/DF 위치 노출) + 소드피시 복엽 뇌격기 1발의 방향타 파괴로 기동 불능 [S2, S3] | 대서양 대형 수상함 통상파괴 교리의 사실상 종언. 히틀러의 대서양 수상함 출격 금지로 주력함이 프랑스·노르웨이 항만에 봉쇄됨 [S2, S3] |\n| 바렌츠해 해전(1942-12) 및 노스케이프 해전(1943-12) | 1942-12-31 / 1943-12-26 | 히틀러의 \"함정 손실 절대 금지\" 훈령으로 중순양함 Hipper·Lützow가 영국 구축함 방어에 막혀 소극적 이탈(바렌츠해). 1943-12 Scharnhorst는 영국의 **Ultra 해독과 함재 사격통제 레이더(Type 273/284)**에 야간 폭풍 속 일방 피격 침몰 [S2, S3] | 레더 해임·되니츠 취임(1943-01) 및 대형 수상함 전투력 최종 소멸 [S2, S3] |\n| '검은 5월(Schwarzer Mai)' — 대서양 전투 패배 | 1943-05 | 1943-03 최고조(약 62만 GRT 격침) 직후 불과 2개월 만에 연합군의 ① 10cm 센티미터 레이더(H2S/ASV Mk III, 독일 Metox 탐지 불가), ② 호위항모(CVE)·초장거리 B-24 Liberator 투입으로 대서양 항공공백(Mid-Atlantic Gap) 소멸, ③ 해군 에니그마 M4(Triton) 해독 재개, ④ 호위전단(Support Group)·고주파 방향탐지(HF/DF)·헤지호그 대잠박격포 5중 결합망에 이리떼 전술 완전 붕괴 [S5, S6, S8] | 1943년 5월 한 달간 유보트 41~43척 격침(투입 전력의 약 1/3 상실). 1943-05-24 되니츠가 북대서양 이리떼 철수 명령 → 대서양 전투 연합군 결정적 승리 확정 [S1, S5, S6] |\n\n<a id=\"tb-de-21-5-2-독일-해군-교리의-4대-구조적-결함\"></a>\n### 5.2 독일 해군 교리의 4대 구조적 결함\n\n- **Z계획 조기 개전과 대영·대미 조선 산업력의 절대 격차:** 레더의 Z계획은 1945~48년 완공을 전제로 했으나 1939년 9월 전쟁이 조기 발발하면서 독일 해군은 함대결전도, 즉각적인 대서양 봉쇄도 불가능한 미완성 상태로 투입되었다 [S2, S3]. 특히 되니츠의 톤수전은 미국이 1942~43년 **리버티선(Liberty Ships)과 빅토리선을 연간 1,000만~1,400만 GRT 이상 양산**해 독일의 월간 격침량을 압도적으로 초과 건조하는 순간 전략적 성립 기반 자체가 소멸하였다 [S5, S8].\n\n- **중앙집권 무선 지휘(BdU)와 암호 보안 과신:** 이리떼 전술은 잦은 단파 무선 교신에 구조적으로 의존했으나, 되니츠와 SKL은 1943년 이후 대서양에서 U-Boot들이 기괴할 정도로 정확히 매복·격침되는 상황에서도 **에니그마(Enigma M4)가 해독되었을 가능성을 끝내 부정**하고 스파이·레이더 탓으로만 돌렸다 [S5, S6, S8].\n\n- **해군 자체 항공력 부재와 대잠 항공력 대응 실패:** 야간 수상 항주에 의존한 이리떼 전술은 연합군 초장거리 대잠초계기(B-24)와 호위항모가 센티미터 레이더와 라이 라이트(Leigh Light) 탐조등으로 야간 수면 위의 유보트를 일방 사냥하자 완전히 무력화되었다 [S5, S6]. 독일 해군은 자체 항공모함이나 직속 해상초계·전투기 전력을 전혀 갖추지 못해 비스케이만 출격로조차 방어하지 못하였다 [S2, S5].\n\n- **지나치게 늦은 '진정한 잠수함' 교리 전환:** 제2차 세계대전 주력 유보트(Type VII·IX)는 본질적으로 수상 항주 후 일시 잠항하는 **'가잠함(Submersible)'**이었다. 수중 고속 항주가 가능한 진정한 잠수함(Type XXI·XXIII 전기잠수함)으로의 교리·설계 전환은 1943년 5월 대참사 이후에야 착수되어 종전 전 실전 투입이 좌절되었다 [S5, S6, S7].\n\n<a id=\"tb-de-21-6-이론과-실전의-괴리-및-전시-수정-과정-검증\"></a>\n## 6. 이론과 실전의 괴리 및 전시 수정 과정 검증\n\n<a id=\"tb-de-21-6-1-개전-전-교리-이상-vs-전장-실전-괴리-대조표\"></a>\n### 6.1 개전 전 교리 이상 vs 전장 실전 괴리 대조표\n\n| 교리 영역 | 개전 전 이론·계획 (1935~1939-08) | 실제 전장 양상 (1939-09~1945-05) | 괴리 원인 및 전시 교리·기술 수정 |\n| --- | --- | --- | --- |\n| 함대 건설 중심축 | Z계획: 초대형 전함·항공모함 중심의 대양 균형함대(잠수함은 보조 전력) [S2, S3] | 1939-09 개전 즉시 Z계획 중단 → 대형함 건조 중지(1943-01 전면 폐기), U-Boot 단일 대량 양산(1,150여 척) 전환 [S2, S7] | 전쟁 조기 발발, 강철·조선소 병목 및 수상함대의 영국 해군·항공력 대비 생존 불능 [S2, S3] |\n| 잠수함 작전 방식 | 단독·소집단 야간 수상 고속 기동 이리떼 전술(Rudeltaktik) [S1] | 1943-05 '검은 5월'로 이리떼 전술 붕괴 → 수상 대공포 무장 강화(Flak-U-Boote) 시도 실패 → **단독 수중 매복·연안 침투(스노클)**로 강제 전환 [S5, S6] | 연합군 센티미터 레이더·대잠항공망·Ultra 해독·호위전단 완비로 수상 기동 자체가 자살 행위로 변질 [S5, S6, S8] |\n| 원양 작전 지속 능력 | 본토(빌헬름스하펜·킬) 출격 및 단기 대서양 초계 | 1940-06 프랑스 대서양 기지 확보 + 1942년 보급잠수함 Type XIV(\"Milchcow\") 투입으로 미 연안·카리브해·인도양(몬순 부대) 장기 작전 구현 [S5, S7] | 보급잠수함이 Ultra 해독으로 1943~44년 10척 전멸하면서 원양 보급 체계 재붕괴 [S5, S6] |\n| 어뢰 및 음향 교전 | 직진 고속 어뢰(G7a/G7e)로 상선 근접 정조준 사격 | 호위함 밀집으로 근접 불가 → 패턴주행어뢰(FAT/LUT) 및 호위함 스크루 소음 추적 음향유도어뢰(G7es Zaunkönig) 도입(1943-09) [S5, S7] | 연합군이 즉각 예인식 소음기만기(Foxer)를 배치해 음향어뢰 효과를 수개월 만에 상쇄 [S5, S6] |\n| 차세대 수중전 교리 | 가잠함(수상 17노트 / 수중 7노트) 전제 교리 | 1943-06 이후 스노클(Schnorchel) 장착으로 잠항 지속 + Type XXI(수중 17노트)·Type XXIII 진정한 잠수함 교리 수립 [S6, S7] | Type XXI 118척 취역했으나 블록 공법 품질 결함·공습·훈련 지연으로 종전 전 실전 초계 단 1~2척(U-2511 등, 교전 없음)에 그침 [S5, S7] |\n\n<a id=\"tb-de-21-6-2-전시-수정의-역사적-평가와-75-전사율의-비극\"></a>\n### 6.2 전시 수정의 역사적 평가와 75% 전사율의 비극\n\n1943년 5월 대서양 전투 패배 이후에도 되니츠는 *\"잠수함이 대서양에 남아 연합군의 막대한 대잠 함정·항공기·인력을 묶어두는 것 자체가 전략적 기여\"*라는 **견제(Pinning-down) 논리**를 앞세워, 신형 Type XXI가 완성될 때까지 구형 Type VII/IX 잠수함들의 자살적 출격을 멈추지 않았다 [S1, S5, S6]. 그 결과 제2차 세계대전 전 기간 독일 유보트 승조원 약 4만 명 중 약 2만 8,000~3만 명(약 70~75%)이 전사하여 전 참전국 전 군종을 통틀어 가장 높은 전사율을 기록하였다 [S5, S6]. 독일 해군 교리는 **1940~42년 비대칭 해양통상파괴전에서 연합국을 벼랑 끝까지 몰아붙이는 전술적·작전적 혁신**을 보여주었으나, **정보전(암호)·전자전(레이더)·해군항공·산업생산력이라는 현대 총력 해전의 4대 축에서 연합국에 완벽히 압도당하며 교리적 한계를 드러냈다** [S2, S5, S8].",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Die U-Bootswaffe (1939) 및 Zehn Jahre und zwanzig Tage (영역판 Memoirs: Ten Years and Twenty Days, 1959)",
+        "author": "Karl Dönitz",
+        "date": "1939 / 1958",
+        "url_or_id": "Mittler & Sohn / Athenäum Verlag (이리떼 전술 교범 원형 및 BdU 작전 회고)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Die U-Bootswaffe (1939) 및 Zehn Jahre und zwanzig Tage (영역판 Memoirs: Ten Years and Twenty Days, 1959)",
+          "작성 주체": "Karl Dönitz",
+          "작성일": "1939 / 1958",
+          "URL 또는 식별자": "Mittler & Sohn / Athenäum Verlag (이리떼 전술 교범 원형 및 BdU 작전 회고)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Die deutsche Seekriegsleitung 1935–1945 (Bd. 1~3) 및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 6, 10",
+        "author": "Michael Salewski / MGFA (Werner Rahn, Bernd Stegemann 등)",
+        "date": "1970~1975 / 1979~2008",
+        "url_or_id": "Bernard & Graefe Verlag / Deutsche Verlags-Anstalt (DVA)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Die deutsche Seekriegsleitung 1935–1945 (Bd. 1~3) 및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 6, 10",
+          "작성 주체": "Michael Salewski / MGFA (Werner Rahn, Bernd Stegemann 등)",
+          "작성일": "1970~1975 / 1979~2008",
+          "URL 또는 식별자": "Bernard & Graefe Verlag / Deutsche Verlags-Anstalt (DVA)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Kriegstagebuch der Seekriegsleitung 1939–1945 (SKL 전투일지) 및 The Naval Strategy of the World War (Wolfgang Wegener, 1929 / 영역 Holger Herwig 1989)",
+        "author": "독일 해군전쟁지도부(SKL) / Wolfgang Wegener",
+        "date": "1929 / 1939~1945",
+        "url_or_id": "BA-MA RM 7 / Naval Institute Press (ISBN 978-0-87021-489-9)",
+        "locator": "원문 권·일자·페이지 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Kriegstagebuch der Seekriegsleitung 1939–1945 (SKL 전투일지) 및 The Naval Strategy of the World War (Wolfgang Wegener, 1929 / 영역 Holger Herwig 1989)",
+          "작성 주체": "독일 해군전쟁지도부(SKL) / Wolfgang Wegener",
+          "작성일": "1929 / 1939~1945",
+          "URL 또는 식별자": "BA-MA RM 7 / Naval Institute Press (ISBN 978-0-87021-489-9)",
+          "페이지·표·문서번호": "원문 권·일자·페이지 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Die Organisation der Kriegsmarine 1935–1945 및 Chronik des Seekrieges 1939–1945",
+        "author": "Walter Lohmann & Hans H. Hildebrand / Jürgen Rohwer & Gerhard Hümmelchen",
+        "date": "1956~1964 / 1968",
+        "url_or_id": "Podzun Verlag / Württ. Landesbibliothek",
+        "locator": "원문 편제·작전 통계 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Die Organisation der Kriegsmarine 1935–1945 및 Chronik des Seekrieges 1939–1945",
+          "작성 주체": "Walter Lohmann & Hans H. Hildebrand / Jürgen Rohwer & Gerhard Hümmelchen",
+          "작성일": "1956~1964 / 1968",
+          "URL 또는 식별자": "Podzun Verlag / Württ. Landesbibliothek",
+          "페이지·표·문서번호": "원문 편제·작전 통계 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Hitler's U-Boat War: Vol. 1 The Hunters (1939–1942) & Vol. 2 The Hunted (1942–1945)",
+        "author": "Clay Blair",
+        "date": "1996 / 1998",
+        "url_or_id": "Random House, ISBN 978-0-394-58839-1 / 978-0-679-45742-8",
+        "locator": "원문 세부 부록표·페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Hitler's U-Boat War: Vol. 1 The Hunters (1939–1942) & Vol. 2 The Hunted (1942–1945)",
+          "작성 주체": "Clay Blair",
+          "작성일": "1996 / 1998",
+          "URL 또는 식별자": "Random House, ISBN 978-0-394-58839-1 / 978-0-679-45742-8",
+          "페이지·표·문서번호": "원문 세부 부록표·페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Axis Submarine Successes of World War Two / Critical Convoy Battles of March 1943 (및 Peter Padfield, Dönitz: The Last Führer, 1984)",
+        "author": "Jürgen Rohwer / Peter Padfield",
+        "date": "1977 / 1983 / 1984",
+        "url_or_id": "Naval Institute Press / Greenhill Books",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Axis Submarine Successes of World War Two / Critical Convoy Battles of March 1943 (및 Peter Padfield, Dönitz: The Last Führer, 1984)",
+          "작성 주체": "Jürgen Rohwer / Peter Padfield",
+          "작성일": "1977 / 1983 / 1984",
+          "URL 또는 식별자": "Naval Institute Press / Greenhill Books",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Geschichte des deutschen U-Bootbaus (영역판 The U-Boat: The Evolution and Technical History of German Submarines)",
+        "author": "Eberhard Rössler",
+        "date": "1975 (영역 1981)",
+        "url_or_id": "Bernard & Graefe Verlag / Arms & Armour Press",
+        "locator": "원문 세부 제원·건조표 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Geschichte des deutschen U-Bootbaus (영역판 The U-Boat: The Evolution and Technical History of German Submarines)",
+          "작성 주체": "Eberhard Rössler",
+          "작성일": "1975 (영역 1981)",
+          "URL 또는 식별자": "Bernard & Graefe Verlag / Arms & Armour Press",
+          "페이지·표·문서번호": "원문 세부 제원·건조표 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "The Battle of the Atlantic (및 S. W. Roskill, The War at Sea 1939–1945, Vol. I–III; Marc Milner, Battle of the Atlantic, 2003)",
+        "author": "Stephen W. Roskill / Marc Milner / David Syrett",
+        "date": "1954~1961 / 2003",
+        "url_or_id": "HMSO Official History / Tempus Publishing",
+        "locator": "원문 세부 통계표·페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "The Battle of the Atlantic (및 S. W. Roskill, The War at Sea 1939–1945, Vol. I–III; Marc Milner, Battle of the Atlantic, 2003)",
+          "작성 주체": "Stephen W. Roskill / Marc Milner / David Syrett",
+          "작성일": "1954~1961 / 2003",
+          "URL 또는 식별자": "HMSO Official History / Tempus Publishing",
+          "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "대서양 전투 전 기간 U-Boot의 연합국 상선 격침 총량",
+        "출처별 수치 / 해석": "Rohwer·Blair(S5·S6): 약 2,750~2,828척(약 1,420만~1,468만 GRT) / Roskill 영국 공식전사(S8): 약 2,603~2,779척(약 1,350만~1,450만 GRT)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "중립국 상선·소형 연안선·기뢰 격침분 포함 여부, 손상 후 예인 침몰·폐선 처리(CTL) 판정 기준 및 전구 범위(대서양 한정 대 지중해·인도양·북극해 합산) 차이"
+      },
+      {
+        "항목": "독일 U-Boot 총 손실 척수 및 승조원 전사율",
+        "출처별 수치 / 해석": "총 취역 약 1,150~1,162척 중 작전·사고·공습 손실 약 757~785척(종전 자침 Regenbogen 약 220여 척 별도, S5·S6·S7); 승조원 약 40,000~40,900명 중 전사 약 28,000~30,000명(약 70~75%)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "항만 공습 격침·훈련 사고 침몰·종전 자침분 포함 여부 및 기지 근무 요원 대 실전 출격 승조원 분모 설정 차이"
+      },
+      {
+        "항목": "1943년 5월 '검은 5월(Schwarzer Mai)' 유보트 월간 손실",
+        "출처별 수치 / 해석": "북대서양·전 해역 합산 41척(S6·S8) vs 43척(S5, 비전투·지중해·훈련 손실 일부 포함)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1943-05-01~31 기간 중 북대서양 작전 해역 한정 집계 대 전 해역·비스케이만 이동 중 손실·원인 불명 실종함 귀속 월 판정 차이"
+      },
+      {
+        "항목": "1942-09 '라코니아 명령(Laconia-Befehl)'의 법적·교리적 성격",
+        "출처별 수치 / 해석": "뉘른베르크 IMT 기소·비판론(S6): 격침 상선 생존자 구조 금지 및 사실상 무제한 인명 살상 방조 / 되니츠 변호 및 니미츠 진술서 반영 판결(S1·S5): 라코니아호 구조 중 미군 폭격기 공격에 따른 잠수함 생존성 보호 조치이자 태평양 미 해군 관행과 유사",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "군사적 자기방호 필요성(항공 공격 취약성)과 1936 런던 의정서 인도주의 의무 간의 충돌; IMT는 라코니아 명령 자체의 사형 사유는 부정하면서도 무제한 잠수함전 지휘 책임을 인정함"
+      },
+      {
+        "항목": "1945년 발트해 '한니발 작전' 해상 철수 인원",
+        "출처별 수치 / 해석": "구 서독·전통 추산: 약 200만~250만 명(S2) / 현대 정밀 연구(Heinz Schön·MGFA S2 후속 연구): 약 180만~220만 명(민간 피난민 + 국방군 병력 합산; 빌헬름 구스틀로프·고야·슈토이벤호 등 침몰 희생자 약 2~3만 명+)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1945년 1~5월 혼란기 승선 명부 미작성 및 소형 어선·해군 경정 비공식 탑승자 추산 방식 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-144",
+        "doc_id": "DE_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "linked_sources": [
+          "S3",
+          "S1"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-144] BA-MA RM 7(해군전쟁지도부 전투일지 SKL KTB, S3) 및 되니츠 《Die U-Bootswaffe》(1939, S1)·베게너 《Die Seestrategie des Weltkrieges》(1929, S3) 원문 직접 열람을 통한 핵심 교리 조문·문서번호·페이지 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-145",
+        "doc_id": "DE_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "linked_sources": [
+          "S6",
+          "S8",
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-145] 대서양 전투 전체 연합국 상선 격침 톤수(약 1,350만~1,468만 GRT) 및 독일 유보트 손실(757~785척)·승조원 전사율(70~75%)의 연도별·해역별 1차 통계표(Rohwer S6·Roskill S8·Blair S5) 원문 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-146",
+        "doc_id": "DE_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "linked_sources": [
+          "S6",
+          "S8"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-146] 1943년 5월 '검은 5월'(41 vs 43척) 및 1943년 3월 SC 122·HX 229 호송선단 전투 당시 Ultra(에니그마 M4 해독)·HF/DF·10cm 레이더(ASV Mk III)가 각 개별 교전 손실에 기여한 비중을 1차 전후 분석 보고서(영국 해군성·S6·S8)로 교차검증 필요."
+      },
+      {
+        "issue_id": "ISSUE-147",
+        "doc_id": "DE_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+        },
+        "linked_sources": [
+          "S2",
+          "S3"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-147] Z계획(1939-01 승인)의 최종 건조 목표(H급 전함 6척·항모 4척·잠수함 249척 등) 대 실제 전시 완공 척수, 그리고 1943-01-30 레더 사임·되니츠 취임 당시 히틀러-레더 회의록(Lagevorträge des Oberbefehlshabers der Kriegsmarine) 원문 대조(S2·S3) 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "military_doctrine",
+    "sections": [
+      {
+        "anchor_id": "tb-de-21-1-핵심-교범-및-해양-군사-사상",
+        "level": 2,
+        "heading": "1. 핵심 교범 및 해양 군사 사상",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "제2차 세계대전기 독일 해군(Kriegsmarine)의 작전 교리는 제1차 세계대전 당시 독일 대양함대(Hochseeflotte)가 영국 본토함대의 원거리 해상봉쇄에 갇혀 북해에서 좌초했던 역사적 트라우마를 극복하려는 두 갈래 사상의 충돌과 타협 속에서 형성되었다 [S2, S3]. 전통적인 마한(A. T. Mahan)식 함대결전론의 잔재와 이를 정면 비판한 볼프강 베게너(Wolfgang Wegener)의 지정학적 해양전략론, 그리고 에리히 레더(Erich Raeder)의 **대양 균형함대·수상 통상파괴론(Z계획)**과 카를 되니츠("
+      },
+      {
+        "anchor_id": "tb-de-21-1-1-핵심-해양-사상-교범-및-전략-노선-계보",
+        "level": 3,
+        "heading": "1.1 핵심 해양 사상, 교범 및 전략 노선 계보",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "사상 / 교범 / 전략 계획",
+              "공포·형성 시기",
+              "주도 인물·기관",
+              "핵심 내용 및 교리적 의의"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "사상 / 교범 / 전략 계획": "티르피츠 위험함대론의 유산과 반성 (Risikogedanke)",
+                "공포·형성 시기": "1898 ~ 1918",
+                "주도 인물·기관": "알프레트 폰 티르피츠, 제국 해군",
+                "핵심 내용 및 교리적 의의": "북해 주력함대 결전을 통한 영국 견제 시도 → 1916 유틀란트 해전 이후에도 영국의 원거리 봉쇄(스캐퍼플로-도버)를 돌파하지 못해 패배한 반성에서 전간기 신교리 출발 [S2, S3]"
+              },
+              {
+                "사상 / 교범 / 전략 계획": "《세계대전의 해군전략》 (Die Seestrategie des Weltkrieges)",
+                "공포·형성 시기": "1926 (비밀 각서) / 1929 (출간)",
+                "주도 인물·기관": "볼프강 베게너 (Wolfgang Wegener) 해군 중장",
+                "핵심 내용 및 교리적 의의": "독일 해양전략의 지정학적 전환점. 함대 전력 자체보다 **'지리적 위치(Position)'**를 강조하며, 대서양 진출을 위해서는 독일만을 벗어나 노르웨이 및 프랑스 대서양 연안 기지 확보가 필수임을 역설(1940년 베저위붕 작전의 이론적 원천) [S2, S3]"
+              },
+              {
+                "사상 / 교범 / 전략 계획": "《해전 교범》 (M.Dv. / Seekriegslehre) 및 레더의 대양 통상파괴·Z계획(Plan Z)",
+                "공포·형성 시기": "1935 ~ 1939-01",
+                "주도 인물·기관": "에리히 레더 (Erich Raeder), 해군전쟁지도부(SKL)",
+                "핵심 내용 및 교리적 의의": "영국 해군과의 전면전을 1945~48년 이후로 상정하고, 초대형 전함(H급 6척)·항공모함(4척)·장갑함·순양함·잠수함(249척)을 결합해 **원양 수상함 통상파괴(Kreuzerkrieg)**와 유격·분산 함대전으로 영국 대양 호위망을 붕괴시키는 균형함대 구상 [S2, S3, S4]"
+              },
+              {
+                "사상 / 교범 / 전략 계획": "《잠수함 병기》 (Die U-Bootswaffe) 및 이리떼 전술(Rudeltaktik)·톤수전(Tonnagekrieg) 교범",
+                "공포·형성 시기": "1935 ~ 1939-02 (집필·출간)",
+                "주도 인물·기관": "카를 되니츠 (Karl Dönitz), 잠수함대 사령부(BdU)",
+                "핵심 내용 및 교리적 의의": "영국의 호송선단(Convoy) 체제에 맞서 단독 잠항 매복의 한계를 깨고, 복수의 잠수함이 야간 수상 고속 기동으로 집단 포위·파상 공격을 가하는 이리떼 전술과, 영국의 신규 상선 건조량을 초과하는 월간 격침 톤수 극대화(톤수전) 교리를 체계화 [S1, S5, S6]"
+              },
+              {
+                "사상 / 교범 / 전략 계획": "《포획법규》 (Prisenordnung)와 무제한 잠수함전 이행",
+                "공포·형성 시기": "1939-09 ~ 1940-08",
+                "주도 인물·기관": "해군전쟁지도부(SKL), 히틀러",
+                "핵심 내용 및 교리적 의의": "개전 직후(1939-09)에는 국제법(1936 런던 잠수함 의정서 — 사전 경고 및 승무원 안전 보장)을 형식적으로 준수하려 했으나, 1939-09-03 여객선 아테니아호 오인 격침과 영국의 무장상선·호송선단화 직후 단계적으로 제한을 철폐하여 1940-08 영국 주변 전면 봉쇄구역 내 무제한 잠수함전으로 전환 [S1, S2, S5]"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-2-훈련-방식-및-지휘-체계",
+        "level": 2,
+        "heading": "2. 훈련 방식 및 지휘 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "독일 육군이 현장 지휘관의 재량을 극대화하는 분권형 임무형 지휘(Auftragstaktik)를 채택한 것과 달리, 제2차 세계대전기 독일 해군 — 특히 대서양 잠수함전 — 은 **육상 사령부(SKL·BdU)가 단파 무선통신과 에니그마(Enigma) 암호를 통해 원양 함정의 기동과 집결을 실시간 통제하는 고도 중앙집권형 지휘 체계**를 발전시켰다 [S1, S5, S6]."
+      },
+      {
+        "anchor_id": "tb-de-21-2-1-해군-지휘-구조-및-최고지휘권-갈등",
+        "level": 3,
+        "heading": "2.1 해군 지휘 구조 및 최고지휘권 갈등",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 4,
+        "tables": [],
+        "summary_excerpt": "- **해군 총사령부(OKM) 및 해군전쟁지도부(Seekriegsleitung, SKL):** 해군 총사령관(1928~43-01 에리히 레더 → 1943-01~45-05 카를 되니츠)이 OKM과 SKL 총장을 겸임하여 전구 해군전략을 통괄하였다 [S2, S4]. 작전 실행은 북해·발트해 해군기지 사령부, 동부·서부·북부 해군집단사령부(Marinegruppenkommandos), **함대사령부(Flottenkommando, 수상함대)**, 그리고 **잠수함대 사령부(Befehlshaber der U-Boote, BdU)**로 분담되었"
+      },
+      {
+        "anchor_id": "tb-de-21-2-2-장교-승조원-양성-및-잠수함-훈련-체계",
+        "level": 3,
+        "heading": "2.2 장교·승조원 양성 및 잠수함 훈련 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "- **플렌스부르크-뮈르비크 해군사관학교 및 전문 병과 훈련:** 바이마르 시기 15,000명 소수 정예 해군(Reichsmarine)의 엄격한 장교단 전통을 계승해 사관생도 교육·항해·포술·기관 훈련을 고도화하였다 [S4]. - **발트해 잠수함 훈련전단(Agru-Front / U-Boot-Ausbildungsflottillen):** 되니츠는 신조 유보트를 즉각 대서양에 투입하지 않고 발트해(킬·노이슈타트·고텐하펜·필라우)에서 **최소 4~6개월간의 집중 잠항·야간 수상 공격·어뢰 발사·비상 손상통제 훈련**을 거쳐야만 작전 자"
+      },
+      {
+        "anchor_id": "tb-de-21-3-이론적-교리-내용-수상-통상파괴-이리떼-전술-및-연안-기뢰-어뢰전",
+        "level": 2,
+        "heading": "3. 이론적 교리 내용: 수상 통상파괴, 이리떼 전술 및 연안 기뢰·어뢰전",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-3-1-대형-수상함-보조순양함-통상파괴-kreuzerkrieg-및-현존함대-e9bd14",
+        "level": 3,
+        "heading": "3.1 대형 수상함·보조순양함 통상파괴(Kreuzerkrieg) 및 현존함대(Fleet in Being) 교리",
+        "section_role": "general",
+        "prose_paragraphs": 4,
+        "tables": [],
+        "summary_excerpt": "영국 본토함대와 정면 함대결전을 벌일 수 없었던 독일 해군은 **적 주력함과의 교전을 회피하고 오직 적 해상 보급선(상선단)과 고립된 호위함만 타격하는 통상파괴 교리**를 수립하였다 [S2, S3]. - **대형 수상함의 '주력함 회피' 수칙:** 장갑함(포켓전함)과 전함(Scharnhorst·Bismarck급)은 적 전함·순양전함이 출현하면 손상을 피하기 위해 즉시 이탈하도록 엄격한 교전 규칙(OKM 작전 훈령)을 부여받았다. 목적은 영국 해군으로 하여금 전 세계 해역에 주력함을 분산 호위하게 만들어 본토함대 집중력을 약화시키는 "
+      },
+      {
+        "anchor_id": "tb-de-21-3-2-잠수함-교리-이리떼-전술-rudeltaktik-과-톤수전-tonnagekrieg",
+        "level": 3,
+        "heading": "3.2 잠수함 교리: 이리떼 전술(Rudeltaktik)과 톤수전(Tonnagekrieg)",
+        "section_role": "general",
+        "prose_paragraphs": 5,
+        "tables": [],
+        "summary_excerpt": "되니츠가 정립한 이리떼 전술은 제2차 세계대전기 가장 정교한 비대칭 해전 교리였다 [S1, S5, S6]. - **초계선(Patrol Line) 전개:** 10~20여 척의 U-Boot가 대서양 호송선단 예상 항로에 직각으로 15~20해리 간격의 갈퀴형 초계선을 형성하여 탐색 폭을 극대화한다."
+      },
+      {
+        "anchor_id": "tb-de-21-3-3-연안-기뢰전-및-고속어뢰정-s-boot-교리",
+        "level": 3,
+        "heading": "3.3 연안 기뢰전 및 고속어뢰정(S-Boot) 교리",
+        "section_role": "general",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "영국 해협·북해·지중해·발트해·흑해 연안에서는 **자기·음향·수압 감응기뢰** 대량 부설(구축함·항공기·잠수함 합동)과 디젤 추진 40노트급 **고속어뢰정(Schnellboot / E-Boat)**의 야간 기습 뇌격으로 영국 연안 수송선단을 지속적으로 소모시키는 연안 거부 교리를 병행하였다 [S2, S4]."
+      },
+      {
+        "anchor_id": "tb-de-21-4-실제-작전-적용-사례-성공-사례",
+        "level": 2,
+        "heading": "4. 실제 작전 적용 사례 (성공 사례)",
+        "section_role": "combat_application",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "작전 / 국면",
+              "시기",
+              "투입 핵심 전력 및 지휘관",
+              "교리 적용 양상 및 성공 요인",
+              "전략·작전적 결과"
+            ],
+            "row_count": 6,
+            "rows": [
+              {
+                "작전 / 국면": "노르웨이 침공 (베저위붕 작전, Weserübung)",
+                "시기": "1940-04-09 ~ 06-10",
+                "투입 핵심 전력 및 지휘관": "독일 수상함대 전 전력 (레더 기획, 뤼첸스 등; 육·공군 합동)",
+                "교리 적용 양상 및 성공 요인": "베게너 해양전략론의 실전 구현. 영국 제해권 하에서 고속 군함 기습 수송과 공군 엄호를 결합해 오슬로~나르비크 6개 항만 동시 상륙 [S2, S3]",
+                "전략·작전적 결과": "구축함 10척·순양함 3척 상실의 막대한 출혈을 치렀으나, 스웨덴 철광석 항로(나르비크)와 북대서양·북극해 진출 해군기지(트론헤임·베르겐) 확보 [S2, S3]"
+              },
+              {
+                "작전 / 국면": "제1차 '행복한 시절' (Erste glückliche Zeit)",
+                "시기": "1940-06 ~ 1940-10",
+                "투입 핵심 전력 및 지휘관": "프랑스 대서양 기지(로리앙·브레스트) 전개 U-Boot (크레치머·프린·셰프케 등)",
+                "교리 적용 양상 및 성공 요인": "프랑스 항복으로 비스케이만 대서양 출격 기지 확보 → 영국 호위함 부족·초기 레이더 미비 틈을 타 야간 수상 이리떼 전술 첫 대성공(SC 7·HX 79 선단 궤멸) [S5, S6]",
+                "전략·작전적 결과": "약 5개월간 연합국 상선 약 270~280척(약 140만~150만 GRT) 격침; 유보트 손실 극소 [S5, S6]"
+              },
+              {
+                "작전 / 국면": "베를린 작전 (Unternehmen Berlin)",
+                "시기": "1941-01-22 ~ 03-22",
+                "투입 핵심 전력 및 지휘관": "전함 Scharnhorst · Gneisenau (귄터 뤼첸스 함대사령관)",
+                "교리 적용 양상 및 성공 요인": "대형 수상함 통상파괴 교리의 최고 성공 사례. 덴마크 해협 돌파 후 영국 전함 호위 선단은 회피하고 비호위·분산 선단만 타격, 2개월간 보급선 해상 급유 후 프랑스 브레스트 무사 귀환 [S2, S3]",
+                "전략·작전적 결과": "영국 본토함대를 대서양 전역에 분산시키며 상선 22척(약 115,622 GRT) 격침·나포 [S2, S4]"
+              },
+              {
+                "작전 / 국면": "제2차 '행복한 시절' (드럼비트 작전, Paukenschlag)",
+                "시기": "1942-01 ~ 1942-06",
+                "투입 핵심 전력 및 지휘관": "원양형 Type IX·VII U-Boot (미 동부·카리브해·멕시코만 전개)",
+                "교리 적용 양상 및 성공 요인": "미국 참전 직후 미 해군(어니스트 킹)의 호송선단제 도입 지연, 연안 등화관제 미비, 대잠 항공·함정 부족을 정확히 파고든 톤수전(Tonnagekrieg) 극대화 [S5, S6]",
+                "전략·작전적 결과": "약 6개월간 미 연안·카리브해에서 상선 약 400~600척(약 250만~310만 GRT) 격침, 독일 유보트 손실은 극소(20여 척 수준) [S5, S6]"
+              },
+              {
+                "작전 / 국면": "PQ 17 북극해 선단 궤멸 (뢰셀슈프룽 작전)",
+                "시기": "1942-07-02 ~ 07-10",
+                "투입 핵심 전력 및 지휘관": "전함 Tirpitz 전투단(출격 위협) + U-Boot + 루프트바페 제5항공함대",
+                "교리 적용 양상 및 성공 요인": "노르웨이 '현존함대(Fleet in Being)' 교리의 대표적 성공. Tirpitz의 출항 첩보만으로 영국 해군성(더들리 파운드)이 PQ 17 선단에 해산 명령을 내리도록 유도해 잠수함·공군이 각개격파 [S2, S3, S5]",
+                "전략·작전적 결과": "Tirpitz는 단 한 발도 쏘지 않고도 대소련 보급선단 35척 중 24척(약 14.2만 GRT) 및 전차 430대·항공기 210대 격침 달성 [S2, S5]"
+              },
+              {
+                "작전 / 국면": "위장 보조순양함 원양 통상파괴 & 한니발 작전",
+                "시기": "1940~43 (보조순양함) / 1945-01~05 (한니발)",
+                "투입 핵심 전력 및 지휘관": "HSK 1~9(Atlantis·Pinguin·Kormoran 등) / 되니츠 지휘 발트해 전 함정",
+                "교리 적용 양상 및 성공 요인": "보조순양함 9척이 전 세계 대양에서 상선 130~140척(약 80만~85만 GRT) 격침·나포 및 호주 순양함 HMAS Sydney 격침. 1945년 한니발 작전은 발트해 제해권을 유지하며 동프로이센·쿠를란트 피난민·병력 약 200만 명 해상 철수 [S2, S4]",
+                "전략·작전적 결과": "극소수 자산으로 최대 전략 교란을 달성했고, 종전 직전 해군 역사상 최대 규모 해상 철수 작전 완수 [S2, S4]"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-5-교리-한계-및-실패-사례",
+        "level": 2,
+        "heading": "5. 교리 한계 및 실패 사례",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-5-1-대표-실패-작전-및-교리-붕괴-국면",
+        "level": 3,
+        "heading": "5.1 대표 실패 작전 및 교리 붕괴 국면",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "실패 작전 / 국면",
+              "시기",
+              "실패 양상 및 교리적·기술적 원인",
+              "전략적 결과"
+            ],
+            "row_count": 4,
+            "rows": [
+              {
+                "실패 작전 / 국면": "개전 초기 '어뢰 위기(Torpedokrise)' 및 나르비크 해전",
+                "시기": "1939-09 ~ 1940-05",
+                "실패 양상 및 교리적·기술적 원인": "G7a/G7e 어뢰의 자기신관 조기 폭발·접촉신관 불발·심도유지 장치 결함(노르웨이 전역서 영국 전함·순양함 수십 발 불발) + 나르비크 협수로에 독일 구축함 10척 고립 전멸 [S2, S5, S6]",
+                "전략적 결과": "노르웨이 전역 결정적 해전 기회 상실 및 독일 해군 구축함 전력의 절반(10척) 일거 상실 [S2, S5]"
+              },
+              {
+                "실패 작전 / 국면": "라인연습 작전 — 전함 비스마르크 격침",
+                "시기": "1941-05-18 ~ 05-27",
+                "실패 양상 및 교리적·기술적 원인": "덴마크 해협에서 HMS Hood 격침 직후 연료 유출 및 뤼첸스 제독의 불필요한 장문 무선 교신(영국 HF/DF 위치 노출) + 소드피시 복엽 뇌격기 1발의 방향타 파괴로 기동 불능 [S2, S3]",
+                "전략적 결과": "대서양 대형 수상함 통상파괴 교리의 사실상 종언. 히틀러의 대서양 수상함 출격 금지로 주력함이 프랑스·노르웨이 항만에 봉쇄됨 [S2, S3]"
+              },
+              {
+                "실패 작전 / 국면": "바렌츠해 해전(1942-12) 및 노스케이프 해전(1943-12)",
+                "시기": "1942-12-31 / 1943-12-26",
+                "실패 양상 및 교리적·기술적 원인": "히틀러의 \"함정 손실 절대 금지\" 훈령으로 중순양함 Hipper·Lützow가 영국 구축함 방어에 막혀 소극적 이탈(바렌츠해). 1943-12 Scharnhorst는 영국의 **Ultra 해독과 함재 사격통제 레이더(Type 273/284)**에 야간 폭풍 속 일방 피격 침몰 [S2, S3]",
+                "전략적 결과": "레더 해임·되니츠 취임(1943-01) 및 대형 수상함 전투력 최종 소멸 [S2, S3]"
+              },
+              {
+                "실패 작전 / 국면": "'검은 5월(Schwarzer Mai)' — 대서양 전투 패배",
+                "시기": "1943-05",
+                "실패 양상 및 교리적·기술적 원인": "1943-03 최고조(약 62만 GRT 격침) 직후 불과 2개월 만에 연합군의 ① 10cm 센티미터 레이더(H2S/ASV Mk III, 독일 Metox 탐지 불가), ② 호위항모(CVE)·초장거리 B-24 Liberator 투입으로 대서양 항공공백(Mid-Atlantic Gap) 소멸, ③ 해군 에니그마 M4(Triton) 해독 재개, ④ 호위전단(Support Group)·고주파 방향탐지(HF/DF)·헤지호그 대잠박격포 5중 결합망에 이리떼 전술 완전 붕괴 [S5, S6, S8]",
+                "전략적 결과": "1943년 5월 한 달간 유보트 41~43척 격침(투입 전력의 약 1/3 상실). 1943-05-24 되니츠가 북대서양 이리떼 철수 명령 → 대서양 전투 연합군 결정적 승리 확정 [S1, S5, S6]"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-5-2-독일-해군-교리의-4대-구조적-결함",
+        "level": 3,
+        "heading": "5.2 독일 해군 교리의 4대 구조적 결함",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 4,
+        "tables": [],
+        "summary_excerpt": "- **Z계획 조기 개전과 대영·대미 조선 산업력의 절대 격차:** 레더의 Z계획은 1945~48년 완공을 전제로 했으나 1939년 9월 전쟁이 조기 발발하면서 독일 해군은 함대결전도, 즉각적인 대서양 봉쇄도 불가능한 미완성 상태로 투입되었다 [S2, S3]. 특히 되니츠의 톤수전은 미국이 1942~43년 **리버티선(Liberty Ships)과 빅토리선을 연간 1,000만~1,400만 GRT 이상 양산**해 독일의 월간 격침량을 압도적으로 초과 건조하는 순간 전략적 성립 기반 자체가 소멸하였다 [S5, S8]. - **중앙집권 무"
+      },
+      {
+        "anchor_id": "tb-de-21-6-이론과-실전의-괴리-및-전시-수정-과정-검증",
+        "level": 2,
+        "heading": "6. 이론과 실전의 괴리 및 전시 수정 과정 검증",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-6-1-개전-전-교리-이상-vs-전장-실전-괴리-대조표",
+        "level": 3,
+        "heading": "6.1 개전 전 교리 이상 vs 전장 실전 괴리 대조표",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "교리 영역",
+              "개전 전 이론·계획 (1935~1939-08)",
+              "실제 전장 양상 (1939-09~1945-05)",
+              "괴리 원인 및 전시 교리·기술 수정"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "교리 영역": "함대 건설 중심축",
+                "개전 전 이론·계획 (1935~1939-08)": "Z계획: 초대형 전함·항공모함 중심의 대양 균형함대(잠수함은 보조 전력) [S2, S3]",
+                "실제 전장 양상 (1939-09~1945-05)": "1939-09 개전 즉시 Z계획 중단 → 대형함 건조 중지(1943-01 전면 폐기), U-Boot 단일 대량 양산(1,150여 척) 전환 [S2, S7]",
+                "괴리 원인 및 전시 교리·기술 수정": "전쟁 조기 발발, 강철·조선소 병목 및 수상함대의 영국 해군·항공력 대비 생존 불능 [S2, S3]"
+              },
+              {
+                "교리 영역": "잠수함 작전 방식",
+                "개전 전 이론·계획 (1935~1939-08)": "단독·소집단 야간 수상 고속 기동 이리떼 전술(Rudeltaktik) [S1]",
+                "실제 전장 양상 (1939-09~1945-05)": "1943-05 '검은 5월'로 이리떼 전술 붕괴 → 수상 대공포 무장 강화(Flak-U-Boote) 시도 실패 → **단독 수중 매복·연안 침투(스노클)**로 강제 전환 [S5, S6]",
+                "괴리 원인 및 전시 교리·기술 수정": "연합군 센티미터 레이더·대잠항공망·Ultra 해독·호위전단 완비로 수상 기동 자체가 자살 행위로 변질 [S5, S6, S8]"
+              },
+              {
+                "교리 영역": "원양 작전 지속 능력",
+                "개전 전 이론·계획 (1935~1939-08)": "본토(빌헬름스하펜·킬) 출격 및 단기 대서양 초계",
+                "실제 전장 양상 (1939-09~1945-05)": "1940-06 프랑스 대서양 기지 확보 + 1942년 보급잠수함 Type XIV(\"Milchcow\") 투입으로 미 연안·카리브해·인도양(몬순 부대) 장기 작전 구현 [S5, S7]",
+                "괴리 원인 및 전시 교리·기술 수정": "보급잠수함이 Ultra 해독으로 1943~44년 10척 전멸하면서 원양 보급 체계 재붕괴 [S5, S6]"
+              },
+              {
+                "교리 영역": "어뢰 및 음향 교전",
+                "개전 전 이론·계획 (1935~1939-08)": "직진 고속 어뢰(G7a/G7e)로 상선 근접 정조준 사격",
+                "실제 전장 양상 (1939-09~1945-05)": "호위함 밀집으로 근접 불가 → 패턴주행어뢰(FAT/LUT) 및 호위함 스크루 소음 추적 음향유도어뢰(G7es Zaunkönig) 도입(1943-09) [S5, S7]",
+                "괴리 원인 및 전시 교리·기술 수정": "연합군이 즉각 예인식 소음기만기(Foxer)를 배치해 음향어뢰 효과를 수개월 만에 상쇄 [S5, S6]"
+              },
+              {
+                "교리 영역": "차세대 수중전 교리",
+                "개전 전 이론·계획 (1935~1939-08)": "가잠함(수상 17노트 / 수중 7노트) 전제 교리",
+                "실제 전장 양상 (1939-09~1945-05)": "1943-06 이후 스노클(Schnorchel) 장착으로 잠항 지속 + Type XXI(수중 17노트)·Type XXIII 진정한 잠수함 교리 수립 [S6, S7]",
+                "괴리 원인 및 전시 교리·기술 수정": "Type XXI 118척 취역했으나 블록 공법 품질 결함·공습·훈련 지연으로 종전 전 실전 초계 단 1~2척(U-2511 등, 교전 없음)에 그침 [S5, S7]"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-de-21-6-2-전시-수정의-역사적-평가와-75-전사율의-비극",
+        "level": 3,
+        "heading": "6.2 전시 수정의 역사적 평가와 75% 전사율의 비극",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "1943년 5월 대서양 전투 패배 이후에도 되니츠는 *\"잠수함이 대서양에 남아 연합군의 막대한 대잠 함정·항공기·인력을 묶어두는 것 자체가 전략적 기여\"*라는 **견제(Pinning-down) 논리**를 앞세워, 신형 Type XXI가 완성될 때까지 구형 Type VII/IX 잠수함들의 자살적 출격을 멈추지 않았다 [S1, S5, S6]. 그 결과 제2차 세계대전 전 기간 독일 유보트 승조원 약 4만 명 중 약 2만 8,000~3만 명(약 70~75%)이 전사하여 전 참전국 전 군종을 통틀어 가장 높은 전사율을 기록하였다 [S5, "
+      }
+    ],
+    "items": [],
+    "summary": {
+      "total_sections": 16,
+      "by_role": {
+        "doctrine_theory": 3,
+        "command_and_training": 3,
+        "general": 3,
+        "combat_application": 1,
+        "failure_cases": 3,
+        "theory_vs_practice_gap": 3
+      },
+      "total_tables": 4
+    }
+  }
+}

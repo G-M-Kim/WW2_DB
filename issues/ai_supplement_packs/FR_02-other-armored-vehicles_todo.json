@@ -1,0 +1,266 @@
+{
+  "doc_id": "FR_02-other-armored-vehicles",
+  "seq": 24,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/02-other-armored-vehicles.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_02-other-armored-vehicles",
+      "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "ae51d4f3652e6e8d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-160",
+      "doc_id": "FR_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-160] SHD Vincennes(S6) 및 Vauvillier(S1)·Danjou(S2) 원문 직접 열람을 통한 Panhard 178(527 vs 551대 및 1940-05-10 부대별 배치), Renault UE/UE2(5,100~5,168대 제조사별 분배), Lorraine 37L/38L, Laffly W15 TCC(70대 포대별 전과)의 1차 생산·배치 장부 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-161",
+      "doc_id": "FR_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-161] 미 육군 공식전사 Marcel Vigneras 《Rearming the French》(CMH Pub 11-6, S5) 부록 표 원문 열람을 통한 1943~45년 대프랑스 랜드리스 비전차 기갑차량(M8, M20, M3 Scout Car, M2/M3/M5/M9 Half-Track, M15/M16, M7 Priest)의 세부 형식별 정확한 인도 수량 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-162",
+      "doc_id": "FR_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-162] 본 문서 수록 23개 항목(제식 17개 + 시제품·기획안 6개)의 공식 아카이브 사진 식별자(프랑스 ECPAD, 독일 Bundesarchiv, 미국 NARA, 영국 IWM 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-163",
+      "doc_id": "FR_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "linked_sources": [
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-163] 독일군 노획 프랑스 비전차 기갑차량(Renault UE 약 3,000대 중 3.7cm PaK·로켓 개조 수량, Lorraine 37L 기반 Marder I 170대 및 15cm sFH 13/1 94 vs 102대, Panhard 178 철도장갑차 43대)의 Spielberger(S7)·BA-MA 원문 통계 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+      "author": "François Vauvillier",
+      "date": "2014",
+      "url_or_id": "Histoire & Collections, ISBN 978-2-35250-322-4",
+      "locator": "원문 AMD·Chenillettes·Laffly·시제품 항목 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+        "작성 주체": "François Vauvillier",
+        "작성일": "2014",
+        "URL 또는 식별자": "Histoire & Collections, ISBN 978-2-35250-322-4",
+        "페이지·표·문서번호": "원문 AMD·Chenillettes·Laffly·시제품 항목 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Trackstory 시리즈 (No. 2 Panhard 178, No. 5 Lorraine 37L/38L, No. 8 Renault UE) 및 Guerre, Blindés & Matériel (GBM) 연재군",
+      "author": "Pascal Danjou / François Vauvillier",
+      "date": "2004 ~ 2012",
+      "url_or_id": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+      "locator": "권별 세부 생산량·배치·독일 개조표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Trackstory 시리즈 (No. 2 Panhard 178, No. 5 Lorraine 37L/38L, No. 8 Renault UE) 및 Guerre, Blindés & Matériel (GBM) 연재군",
+        "작성 주체": "Pascal Danjou / François Vauvillier",
+        "작성일": "2004 ~ 2012",
+        "URL 또는 식별자": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+        "페이지·표·문서번호": "권별 세부 생산량·배치·독일 개조표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "French Tanks of World War II (2): Cavalry Tanks and AFVs (New Vanguard 213)",
+      "author": "Steven J. Zaloga",
+      "date": "2014",
+      "url_or_id": "Osprey Publishing, ISBN 978-1-78200-392-2",
+      "locator": "원문 세부 페이지·제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "French Tanks of World War II (2): Cavalry Tanks and AFVs (New Vanguard 213)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2014",
+        "URL 또는 식별자": "Osprey Publishing, ISBN 978-1-78200-392-2",
+        "페이지·표·문서번호": "원문 세부 페이지·제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005) 및 Robert A. Doughty, The Breaking Point (1990)",
+      "author": "Karl-Heinz Frieser (MGFA) / Robert A. Doughty",
+      "date": "1995 / 1990",
+      "url_or_id": "Naval Institute Press / Archon Books",
+      "locator": "원문 1940 기병 정찰·W15 TCC 교전 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005) 및 Robert A. Doughty, The Breaking Point (1990)",
+        "작성 주체": "Karl-Heinz Frieser (MGFA) / Robert A. Doughty",
+        "작성일": "1995 / 1990",
+        "URL 또는 식별자": "Naval Institute Press / Archon Books",
+        "페이지·표·문서번호": "원문 1940 기병 정찰·W15 TCC 교전 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Rearming the French (United States Army in World War II — Special Studies) 및 L'Armée française de la Libération 1943–1945",
+      "author": "Marcel Vigneras (US Army CMH) / Paul Gaujac",
+      "date": "1957 / 1984~1990",
+      "url_or_id": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+      "locator": "랜드리스 M8·M20·M3 Scout·Half-Track·M7 Priest 공여 통계표 원문 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Rearming the French (United States Army in World War II — Special Studies) 및 L'Armée française de la Libération 1943–1945",
+        "작성 주체": "Marcel Vigneras (US Army CMH) / Paul Gaujac",
+        "작성일": "1957 / 1984~1990",
+        "URL 또는 식별자": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+        "페이지·표·문서번호": "랜드리스 M8·M20·M3 Scout·Half-Track·M7 Priest 공여 통계표 원문 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 육군 기갑·정찰대 전투서열 및 1943~45 재건 프랑스군 장비 편제표",
+      "author": "프랑스 국방역사처 (SHD)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "SHD Vincennes GR 7 N / GR 11 P / GR 34 N 시리즈",
+      "locator": "원문 문서번호·개별 인수 장부 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 육군 기갑·정찰대 전투서열 및 1943~45 재건 프랑스군 장비 편제표",
+        "작성 주체": "프랑스 국방역사처 (SHD)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "SHD Vincennes GR 7 N / GR 11 P / GR 34 N 시리즈",
+        "페이지·표·문서번호": "원문 문서번호·개별 인수 장부 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+      "author": "Walter J. Spielberger",
+      "date": "1989 (재간)",
+      "url_or_id": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (UE 3,000대·Lorraine 37L Marder I 170대/sFH 13 94~102대·Panhard 178 철도개조 통계)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989 (재간)",
+        "URL 또는 식별자": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (UE 3,000대·Lorraine 37L Marder I 170대/sFH 13 94~102대·Panhard 178 철도개조 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

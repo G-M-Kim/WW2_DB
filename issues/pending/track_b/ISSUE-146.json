@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-146",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_21-naval-doctrine",
+  "topic": "1943-05 '검은 5월' 유보트 손실(41 vs 43척) 및 Ultra·HF/DF·10cm 레이더 교전별 기여도 1차 대조",
+  "detail": "1943년 5월 손실 41척(S6·S8) vs 43척(S5, 비전투·지중해 포함) 차이 및 1943-03 SC 122·HX 229 선단전·검은 5월에서 Ultra(M4 Triton 해독)·ASV Mk III 레이더·HF/DF의 개별 기여 비중 미대조",
+  "method": "영국 해군성 전후 대잠전 분석 보고서 및 Rohwer(S6)·Roskill/Milner(S8) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-146_verified.md"
+}

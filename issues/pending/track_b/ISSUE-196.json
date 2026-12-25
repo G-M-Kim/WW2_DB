@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-196",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_06-essential-technology_part1",
+  "topic": "프랑스 암호(PC Bruno/Cadix)·레이더(DEM/M16)·마지노선/화포/추진 기술 제원 1차 사료 대조",
+  "detail": "PC Bruno/Cadix 에니그마 해독 건수(8,000~8,400건), Hagelin B-211/C-36·ER 무전기 배치량, CSF M16 마그네트론 1940-05-08 대영 전달, 피에르 다비드 바라주 링크(20~30여 개)·해군 DEM 탑재(Richelieu 1941-04 등), 마지노선 CORF·HS.404·Brandt 아구경/성형작약·Naeder·주조장갑·HS 12Y·550mm 어뢰 제원을 2차 인용·메타데이터 기준으로 수록",
+  "method": "SHD Vincennes·UK TNA HW/AVIA/HS 6·Yves Blanchard·Jean-Yves Mary 원문 직접 열람으로 페이지·문서번호 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/france/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-196_verified.md"
+}

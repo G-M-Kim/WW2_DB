@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-204",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part1",
+  "topic": "Part 1 프랑스 육군 지휘관 20개 항목(22명) 1차 인사기록·재판 판결문·주요 문헌 페이지 대조",
+  "detail": "제3공화국 본토 육군(가믈랭·베이강·조르주·비요트·블랑샤르·욍치제·코라프·프리우·올리·지로·들레스트랭) 및 자유프랑스/재건군·비시 대조(르클레르·드 라트르·죈·쾨니히·카트루·르장티욤·베투아르·브로세·가르베·아밀라크바리·피에르 비요트·당츠)를 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "SHD Vincennes 장성 개인 인사기록·전투일지(JMO), 1945~48 고등법원 판결문 및 May·Horne·Jackson·Frieser·Muracciole·Paxton·Notin·Miot 원문 페이지 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-204_verified.md"
+}

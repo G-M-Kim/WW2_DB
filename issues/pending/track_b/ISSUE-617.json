@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-617",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part1",
+  "topic": "38식·99식 소총, 100식 기관단총, 14년식·94식 권총, 해군 베식 및 4식 자동소총 생산량 편차 대조",
+  "detail": "38식(300~340만 정)·99식(350~380만 정), 100식 기관단총(일련번호 분석 10,000~11,500정 vs 구 문헌 24,000~27,000정), 14년식(27.9~28.2만 정)·94식(7.0~7.2만 정)·베식(3,000~6,000정), 4식 자동소총 시제(완성 100~125정 vs 부품 포함 250정) 편차",
+  "method": "조병창 일련번호 블록 건너뛰기(100식), 1945년 공습·해외 조병창 원장 소실, 기병총/수출분/미인도분 산입 기준 차이 1차 조병창 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-617_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-434",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_02-other-armored-vehicles_part2",
+  "topic": "Hunnicutt(P2-S1)·Zaloga(P2-S2)·미 병기국 공식사(P2-S7)·TM 9-2800/743/775(P2-S8) 장륜 장갑차·LVT·DUKW 생산·개조 통계 원문 대조",
+  "detail": "M3A1 Scout Car(20,894 vs 20,918대)·M8 Greyhound(8,523 vs 8,634대)·LVT-4(8,348 vs 8,351대)·전체 LVT(18,616~18,620대) 및 M6 GMC 5,380대 중 WC-52 환원 대수를 2차 인용·메타데이터 상태로 수록",
+  "method": "Hunnicutt 《Armored Car》·Zaloga 《Amtracs》·NARA RG 156 월별 인수표 및 TM 교범 원문 직접 열람으로 제조사별·연도별 수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-states/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-434_verified.md"
+}

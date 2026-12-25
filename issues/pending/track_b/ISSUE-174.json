@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-174",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part3",
+  "topic": "미완성 Le Hardi급 4척 독일 나포 ZF 함번 및 Alsace급·Saint-Louis급·Joffre급 공정률 원문 검증",
+  "detail": "Clemenceau(약 10%)·Joffre(약 28%) 공정률, Le Hardi급 미완성 4척의 독일군 나포 후 ZF 개장 번호 배정 내역, Alsace급(40,000~45,000t·380mm 9/12문안)·Saint-Louis급 기획안을 2차 인용 상태로 수록",
+  "method": "Jordan, Dumas, Moulin 3부작(P3-S3) 및 SHD Marine 원문 페이지·문서번호 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-174_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-743",
+  "registered_date": "2026-12-23",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part4",
+  "topic": "IT_03-naval-vessels_part4 수록 전 함정·특수병기 공식 아카이브 사진 식별자 조회",
+  "detail": "Calvi·Marcello·Marconi·Cagni·Foca/Brin/Micca·R급·600톤급(Scirè·Axum)·Flutto·CA/CB급 잠수함, MAS 500/551·MS CRDA·VAS, SLC Maiale·SSB·MTM Barchino·MTSM, RAMB I~IV·MZ 상륙주정, 유고/프랑스 노획함, UP.41·Costanzo Ciano 도면 등의 USMM·Istituto Luce·Bundesarchiv·IWM 사진 식별자 미확인 상태",
+  "method": "공식 아카이브 카탈로그(USMM, Istituto Luce, Bundesarchiv, IWM) 원문 조회를 통한 정확한 사진 식별자 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-743_verified.md"
+}

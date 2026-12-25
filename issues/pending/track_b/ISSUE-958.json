@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-958",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_15-resources",
+  "topic": "SU_15-resources 소련 전시자원·랜드리스 핵심 학술서(Harrison·Weeks·Yergin·Ericson·Mukhin·Milward·Motter) 원문 대조",
+  "detail": "S1(Barber/Harrison·1990 기밀해제 소련 전시경제 통계집), S2~S3(Harrison), S4(Voznesenskii·Kravchenko), S5(Overy·Tooze), S6(Weeks), S7(US FEA 1946 랜드리스 요약), S8(Yergin·Goralski), S9(Ericson), S10(Kotkin·Eliseeva), S11(Sobolev·Whitby), S12(Mukhin), S13(Milward·Fersman), S14(Gregory/Lazarev), S15(Motter·Woodman) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·공식 통계집 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-958_verified.md"
+}

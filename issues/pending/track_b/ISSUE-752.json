@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-752",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part3",
+  "topic": "SM.82·CANT Z.506·IMAM Ro.37·Ba.25·FN.305·P.108T 생산 대수 및 1943.4 튀니지 공수전 이탈리아 수송기 손실 대조",
+  "detail": "SM.82 총 생산량(휴전 전 720~726 vs 독일 통제 포함 875기) 및 독일 접수 정확 기수(200 vs 300기+); CANT Z.506 군용(324) vs 전체(360~363기); IMAM Ro.37(569 vs 619기+); Breda Ba.25(719 vs 760기+)·Nardi FN.305(258 vs 318기+); Piaggio P.108T(12 vs 16기) 및 1943년 4월 튀니지 공수전(Operation Flax) 이탈리아 수송기 단독 손실 대수 대조",
+  "method": "USAM·Bundesarchiv 1차 사료 및 제작사별 MM 시리얼 납품 대장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-752_verified.md"
+}

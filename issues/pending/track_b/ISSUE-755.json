@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-755",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part4",
+  "topic": "이탈리아 전시 총 군용기 생산량, 독일 공여 Bf 109·연합군 공여 P-39 수량, ANR 격추 전과 및 공군 총 인명 손실 대조",
+  "detail": "이탈리아 전시 총 군용기 생산량(휴전 전 10,500~11,500 vs 종전 합산 12,000~13,500기); 독일 공여 Bf 109 G/K(RA+ANR 합산 350~400기+ vs 300기 미만); 연합군 공여 ICAF P-39(149 vs 170기); ANR 총 격추 전과(260여 기 교차검증); 이탈리아 공군 총 전사·실종자(9,500~11,000 vs 12,000~13,000명) 대조",
+  "method": "USAM·UK TNA·NARA·Bundesarchiv 1차 사료 및 제작사·부대별 인도/손실 대장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-755_verified.md"
+}

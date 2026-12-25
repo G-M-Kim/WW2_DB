@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-629",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part2",
+  "topic": "USNTMJ Series O/A/M(NARA RG 38)·SCAP/ALSOS 핵보고서(RG 77)·USSBS·하바롭스크 재판록/방위연구소 원문 대조",
+  "detail": "수중/유도/풍선폭탄 6·광학/사통/야금/추진 6·생화학/원폭계획 4개 핵심 체계군 제원 및 실측·조사 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "미 해군 일본기술사절단 보고서 USNTMJ O-01-1·O-02·O-04·O-30·A-01·M-14(P2-S1), SCAP/ALSOS(P2-S5), USSBS(P2-S6), 하바롭스크 재판록·방위연구소 사료(P2-S7) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-629_verified.md"
+}

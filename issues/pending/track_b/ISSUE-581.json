@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-581",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_01-tanks_part3",
+  "topic": "호니 I~III·호로·호리·분진포차 생산량, 일본 전시 총생산량 산입 기준 및 노획 M3 대수 대조",
+  "detail": "호니 I(26)·II(54~62, 합산 80~124대)·III(31~41대), 호로(12~13 vs 25대), 호리(0대 vs 5대 착공설), 일본 총생산량(표준 6,400~6,515 vs 전시 4,500~4,800 vs 광의 ~7,400대), 노획 M3(15~20 vs 30+대) 편차",
+  "method": "히타치/미쓰비시 공습·종전 문서 소각에 따른 발주 vs 완성 혼동, 탱켓·해군 내화정·개조차 포함 기준 차이 및 노획 완동 vs 파손 차량 집계 기준 차이 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/japan/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-581_verified.md"
+}

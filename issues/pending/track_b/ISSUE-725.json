@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-725",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_02-other-armored-vehicles_part1",
+  "topic": "IT_02-other-armored-vehicles_part1 핵심 1차·공식 전사(USSME)·독일 WaA 생산표 원문 세부 페이지·ISBN 대조",
+  "detail": "P1-S1(USSME Gli autoveicoli da combattimento Vol. 1~2), P1-S2(Pignato/Cappellano 장갑차 모노그래프), P1-S7(Pignato Gli autoveicoli del Regio Esercito), P1-S9(USSME 사막 정찰 중대 전사), P1-S10(Jentz & Doyle Panzer Tracts 독일 WaA 통계) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USSME 공식 전사·안살도/란차/독일 WaA 원문 직접 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/italy/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-725_verified.md"
+}

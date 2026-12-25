@@ -1,0 +1,506 @@
+{
+  "doc_id": "US_08-political-personnel",
+  "seq": 74,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/08-political-personnel.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_08-political-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "3b31c807ba600c16"
+    },
+    {
+      "title": "US_08-political-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "cdd1a6d7b2a09228"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-501",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-501: Part 1 수록 최고 통수권자·전쟁내각 10개 항목(13명) 및 핵심 외교·전시경제·선전·방첩·노동 관료 8개 항목(16명)의 정확한 취임·해임 일자, 법령 번호 및 재정·생산 수치에 대한 1차 사료(FRUS 1941~1945, CPA WPB 공식사, Kennedy·Burns·McCullough·Wyman 원문) 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-502",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-502: Part 1 수록 미국 정치·행정 인물 18개 항목(29명)의 공식 NARA (RG 59 State, RG 107 War, RG 80 Navy, RG 179 WPB, RG 188 OPA, RG 208 OWI, RG 65 FBI) 및 FDR/Truman Presidential Library 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-503",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-503: 행정명령 9066호 억류 누적 인원(11만 vs 12만 313명) CWRIC 원문 표, 1944-08 매클로이 아우슈비츠 폭격 거부 서한 원문 식별자, 모건소 일기(Morgenthau Diaries) WRB 창설 및 모건소 플랜 원문, 트루먼 위원회 국고 절감 공식 의회 보고서 1차 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-504",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-504: Part 2 수록 연방의회·야당·고립주의 7개 항목(11명) 및 1940·1944 전시 대선·핵심 전시 입법 표결 수치(203:202, 60:31, 317:71, 388:1, 89:2 등)에 대한 1차 사료(Congressional Record 76th–79th Congress, Kennedy, Olson, Vandenberg Papers) 원문 직접 열람 및 페이지·법령번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-505",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-505: Part 2 수록 연방대법원·강제수용 위헌투쟁·시민권·노동·난민 갈등 7개 항목(12명)의 공식 판례 원문(U.S. Reports 317/320/323), 1983~87년 Coram Nobis 판결문, 행정명령 8802호·브레킨리지 롱 1940-06-26 비밀 메모 원문 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-506",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-506: Part 2 수록 미국 의회·사법·시민권·노동·난민 인물 14개 항목(23명)의 공식 NARA (RG 46/233 Congress, RG 228 FEPC, RG 202 NWLB, RG 59 State) 및 Library of Congress/Supreme Court Historical Society/Densho 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-507",
+      "doc_id": "US_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-507: AFC 실질 회원 수(25~40만 vs 80만 명), 브레킨리지 롱 1943년 의회 증언(58만 명 vs 실질 난민 20~25만 명·미사용 쿼터 90%), 1944년 대선 해외 장병 유효 우편투표 수(270만 vs 340만 표) 및 1988년 시민자유법 최종 배상 수령자(82,219명) 1차 통계 원표 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Freedom from Fear: The American People in Depression and War, 1929–1945 (Oxford History of the United States)",
+      "author": "David M. Kennedy",
+      "date": "1999",
+      "url_or_id": "Oxford University Press",
+      "locator": "루스벨트 전시내각·랜드리스·초당파 영입·WPB·OPA·전시재정·행정명령 9066호 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Freedom from Fear: The American People in Depression and War, 1929–1945 (Oxford History of the United States)",
+        "작성 주체": "David M. Kennedy",
+        "작성일": "1999",
+        "URL 또는 식별자": "Oxford University Press",
+        "페이지·표·문서번호": "루스벨트 전시내각·랜드리스·초당파 영입·WPB·OPA·전시재정·행정명령 9066호 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Roosevelt: The Soldier of Freedom, 1940–1945 & No Ordinary Time: Franklin and Eleanor Roosevelt",
+      "author": "James MacGregor Burns / Doris Kearns Goodwin",
+      "date": "1970 / 1994",
+      "url_or_id": "Harcourt Brace / Simon & Schuster",
+      "locator": "루스벨트-홉킨스-엘리너-월리스 백악관 의사결정 및 1944년 부통령 교체 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Roosevelt: The Soldier of Freedom, 1940–1945 & No Ordinary Time: Franklin and Eleanor Roosevelt",
+        "작성 주체": "James MacGregor Burns / Doris Kearns Goodwin",
+        "작성일": "1970 / 1994",
+        "URL 또는 식별자": "Harcourt Brace / Simon & Schuster",
+        "페이지·표·문서번호": "루스벨트-홉킨스-엘리너-월리스 백악관 의사결정 및 1944년 부통령 교체 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Truman & Prompt and Utter Destruction: Truman and the Use of Atomic Bombs Against Japan",
+      "author": "David McCullough / J. Samuel Walker",
+      "date": "1992 / 1997 (개정판 포함)",
+      "url_or_id": "Simon & Schuster / Univ. of North Carolina Press",
+      "locator": "트루먼 위원회 국고 절감·1945-04 승계·번스·스팀슨 임시위원회·교토 제외·포츠담 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Truman & Prompt and Utter Destruction: Truman and the Use of Atomic Bombs Against Japan",
+        "작성 주체": "David McCullough / J. Samuel Walker",
+        "작성일": "1992 / 1997 (개정판 포함)",
+        "URL 또는 식별자": "Simon & Schuster / Univ. of North Carolina Press",
+        "페이지·표·문서번호": "트루먼 위원회 국고 절감·1945-04 승계·번스·스팀슨 임시위원회·교토 제외·포츠담 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Foreign Relations of the United States (FRUS, 1941–1945: Conferences at Washington, Casablanca, Cairo, Tehran, Yalta, Potsdam) & Franklin D. Roosevelt and American Foreign Policy",
+      "author": "U.S. Department of State / Robert Dallek",
+      "date": "1955~1970 / 1979",
+      "url_or_id": "U.S. Government Printing Office / Oxford Univ. Press",
+      "locator": "헐 노트·스테티니어스 유엔·웰스·그루 1941 경보·해리먼·와이넌트 EAC·모건소 플랜 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Foreign Relations of the United States (FRUS, 1941–1945: Conferences at Washington, Casablanca, Cairo, Tehran, Yalta, Potsdam) & Franklin D. Roosevelt and American Foreign Policy",
+        "작성 주체": "U.S. Department of State / Robert Dallek",
+        "작성일": "1955~1970 / 1979",
+        "URL 또는 식별자": "U.S. Government Printing Office / Oxford Univ. Press",
+        "페이지·표·문서번호": "헐 노트·스테티니어스 유엔·웰스·그루 1941 경보·해리먼·와이넌트 EAC·모건소 플랜 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Personal Justice Denied (Commission on Wartime Relocation and Internment of Civilians Report) & The Abandonment of the Jews",
+      "author": "U.S. Congress CWRIC / David S. Wyman",
+      "date": "1982 / 1984",
+      "url_or_id": "U.S. Government Printing Office / Pantheon Books",
+      "locator": "행정명령 9066호(비들·후버 반대 vs 스팀슨·매클로이 추진)·모건소 WRB(20만 구조)·매클로이 아우슈비츠 거부 서한 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Personal Justice Denied (Commission on Wartime Relocation and Internment of Civilians Report) & The Abandonment of the Jews",
+        "작성 주체": "U.S. Congress CWRIC / David S. Wyman",
+        "작성일": "1982 / 1984",
+        "URL 또는 식별자": "U.S. Government Printing Office / Pantheon Books",
+        "페이지·표·문서번호": "행정명령 9066호(비들·후버 반대 vs 스팀슨·매클로이 추진)·모건소 WRB(20만 구조)·매클로이 아우슈비츠 거부 서한 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Freedom's Forge: How American Business Produced Victory in World War II & War Production Board Official History (Industrial Mobilization for War)",
+      "author": "Arthur Herman / Civilian Production Administration (CPA)",
+      "date": "2012 / 1947",
+      "url_or_id": "Random House / U.S. Government Printing Office",
+      "locator": "크누드센·넬슨·찰스 윌슨·바루크·포레스털·헨더슨·볼스·이키스 PAW·WMC 생산·물가 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Freedom's Forge: How American Business Produced Victory in World War II & War Production Board Official History (Industrial Mobilization for War)",
+        "작성 주체": "Arthur Herman / Civilian Production Administration (CPA)",
+        "작성일": "2012 / 1947",
+        "URL 또는 식별자": "Random House / U.S. Government Printing Office",
+        "페이지·표·문서번호": "크누드센·넬슨·찰스 윌슨·바루크·포레스털·헨더슨·볼스·이키스 PAW·WMC 생산·물가 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Chairman: John J. McCloy, the Making of the American Establishment & G-Man: J. Edgar Hoover and the Making of the American Century",
+      "author": "Kai Bird / Beverly Gage",
+      "date": "1992 / 2022",
+      "url_or_id": "Simon & Schuster / Viking",
+      "locator": "매클로이 전시 역할·비들 IMT·후버 파스토리우스 사보타주 검거 및 9066호 반대 의견 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Chairman: John J. McCloy, the Making of the American Establishment & G-Man: J. Edgar Hoover and the Making of the American Century",
+        "작성 주체": "Kai Bird / Beverly Gage",
+        "작성일": "1992 / 2022",
+        "URL 또는 식별자": "Simon & Schuster / Viking",
+        "페이지·표·문서번호": "매클로이 전시 역할·비들 IMT·후버 파스토리우스 사보타주 검거 및 9066호 반대 의견 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Freedom from Fear: The American People in Depression and War, 1929–1945 & The Congressional Record (76th–79th Congress)",
+      "author": "David M. Kennedy / U.S. Congress",
+      "date": "1999 / 1939~1945",
+      "url_or_id": "Oxford Univ. Press / U.S. GPO",
+      "locator": "1940·1944 대선 득표·1941 하원 203:202 표결·랜드리스·GI Bill·유엔 89:2 비준 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Freedom from Fear: The American People in Depression and War, 1929–1945 & The Congressional Record (76th–79th Congress)",
+        "작성 주체": "David M. Kennedy / U.S. Congress",
+        "작성일": "1999 / 1939~1945",
+        "URL 또는 식별자": "Oxford Univ. Press / U.S. GPO",
+        "페이지·표·문서번호": "1940·1944 대선 득표·1941 하원 203:202 표결·랜드리스·GI Bill·유엔 89:2 비준 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Politics of War: The Story of Two Wars Which Altered Forever the Political Life of the American Republic (1890–1920 / 1940–1945) & Rayburn / Dewey 전기",
+      "author": "Walter Karp / D. B. Hardeman & Donald C. Bacon / Richard Norton Smith",
+      "date": "1982~1987",
+      "url_or_id": "Simon & Schuster / Texas Monthly Press",
+      "locator": "레이번·바클리 1944 거부권 충돌·윌키·듀이 매직 암호 침묵 서한 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Politics of War: The Story of Two Wars Which Altered Forever the Political Life of the American Republic (1890–1920 / 1940–1945) & Rayburn / Dewey 전기",
+        "작성 주체": "Walter Karp / D. B. Hardeman & Donald C. Bacon / Richard Norton Smith",
+        "작성일": "1982~1987",
+        "URL 또는 식별자": "Simon & Schuster / Texas Monthly Press",
+        "페이지·표·문서번호": "레이번·바클리 1944 거부권 충돌·윌키·듀이 매직 암호 침묵 서한 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Those Angry Days: Roosevelt, Lindbergh, and America's Fight Over World War II, 1939–1941 & The Private Papers of Senator Vandenberg",
+      "author": "Lynne Olson / Arthur H. Vandenberg Jr. (편집)",
+      "date": "2013 / 1952",
+      "url_or_id": "Random House / Houghton Mifflin",
+      "locator": "반덴버그 1945-01-10 연설·태프트·휠러·조지프 케네디·나이 위원회·린드버그 디모인 연설·AFC 80만 명 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Those Angry Days: Roosevelt, Lindbergh, and America's Fight Over World War II, 1939–1941 & The Private Papers of Senator Vandenberg",
+        "작성 주체": "Lynne Olson / Arthur H. Vandenberg Jr. (편집)",
+        "작성일": "2013 / 1952",
+        "URL 또는 식별자": "Random House / Houghton Mifflin",
+        "페이지·표·문서번호": "반덴버그 1945-01-10 연설·태프트·휠러·조지프 케네디·나이 위원회·린드버그 디모인 연설·AFC 80만 명 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "U.S. Reports: Ex parte Quirin (317 U.S. 1), Hirabayashi (320 U.S. 81), Korematsu (323 U.S. 214), Ex parte Endo (323 U.S. 283)",
+      "author": "Supreme Court of the United States",
+      "date": "1942~1944",
+      "url_or_id": "U.S. Government Printing Office (공식 판례집)",
+      "locator": "스톤·블랙 다수의견 및 머피('ugly abyss of racism')·잭슨('loaded weapon') 소수의견·엔도 9:0 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "U.S. Reports: Ex parte Quirin (317 U.S. 1), Hirabayashi (320 U.S. 81), Korematsu (323 U.S. 214), Ex parte Endo (323 U.S. 283)",
+        "작성 주체": "Supreme Court of the United States",
+        "작성일": "1942~1944",
+        "URL 또는 식별자": "U.S. Government Printing Office (공식 판례집)",
+        "페이지·표·문서번호": "스톤·블랙 다수의견 및 머피('ugly abyss of racism')·잭슨('loaded weapon') 소수의견·엔도 9:0 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Justice at War: The Story of the Japanese American Internment Cases & Personal Justice Denied (CWRIC Report)",
+      "author": "Peter Irons / U.S. Congress CWRIC",
+      "date": "1983 / 1982",
+      "url_or_id": "Oxford Univ. Press / U.S. GPO",
+      "locator": "고레마쓰·히라바야시·엔도 소송, 1983~87 Coram Nobis 오심 취소, 1988 시민자유법(82,219명 배상) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Justice at War: The Story of the Japanese American Internment Cases & Personal Justice Denied (CWRIC Report)",
+        "작성 주체": "Peter Irons / U.S. Congress CWRIC",
+        "작성일": "1983 / 1982",
+        "URL 또는 식별자": "Oxford Univ. Press / U.S. GPO",
+        "페이지·표·문서번호": "고레마쓰·히라바야시·엔도 소송, 1983~87 Coram Nobis 오심 취소, 1988 시민자유법(82,219명 배상) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "A. Philip Randolph: A Biographical Portrait & Labor's War at Home: The CIO in World War II",
+      "author": "Jervis Anderson / Nelson Lichtenstein",
+      "date": "1973 / 1982",
+      "url_or_id": "Harcourt Brace / Cambridge Univ. Press",
+      "locator": "랜돌프 워싱턴 행진·EO 8802/FEPC·존 L. 루이스 1943 탄광 파업·스미스-코널리법·머리/그린 NWLB 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "A. Philip Randolph: A Biographical Portrait & Labor's War at Home: The CIO in World War II",
+        "작성 주체": "Jervis Anderson / Nelson Lichtenstein",
+        "작성일": "1973 / 1982",
+        "URL 또는 식별자": "Harcourt Brace / Cambridge Univ. Press",
+        "페이지·표·문서번호": "랜돌프 워싱턴 행진·EO 8802/FEPC·존 L. 루이스 1943 탄광 파업·스미스-코널리법·머리/그린 NWLB 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Abandonment of the Jews: America and the Holocaust, 1941–1945 & Paper Walls: America and the Refugee Crisis, 1938–1941",
+      "author": "David S. Wyman",
+      "date": "1968 / 1984",
+      "url_or_id": "Univ. of Massachusetts Press / Pantheon Books",
+      "locator": "브레킨리지 롱 1940-06-26 비밀 메모·법정 쿼터 약 90% 미사용·1943-11 의회 58만 명 허위 증언 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Abandonment of the Jews: America and the Holocaust, 1941–1945 & Paper Walls: America and the Refugee Crisis, 1938–1941",
+        "작성 주체": "David S. Wyman",
+        "작성일": "1968 / 1984",
+        "URL 또는 식별자": "Univ. of Massachusetts Press / Pantheon Books",
+        "페이지·표·문서번호": "브레킨리지 롱 1940-06-26 비밀 메모·법정 쿼터 약 90% 미사용·1943-11 의회 58만 명 허위 증언 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-500",
+      "doc_id": "US_08-political-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1fYF41HKxcv_az3keomTYxVKdEOiYJW-PfZ2Em2zNwmA/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-500",
+      "doc_id": "US_08-political-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/18W3e6c4BOYbfKmwy-VULUyfcbSW1x200qXqTJBfala4/edit"
+      }
+    }
+  ]
+}

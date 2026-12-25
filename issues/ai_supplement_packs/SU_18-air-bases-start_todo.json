@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_18-air-bases-start",
+  "seq": 150,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/18-air-bases-start.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_18-air-bases-start",
+      "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "7f5eb81705392cf8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-967",
+      "doc_id": "SU_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-967] (원문검증필요) S1~S16 수록 2차 인용 학술서(Bergström·Hardesty·Gordon·Solonin·Khazanov·Mukhin·Reid·Achkasov·Glantz·Pennington·Forczyk)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-968",
+      "doc_id": "SU_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-968] (수치불일치) SU-AIR-15(1941-06-22 시점 254개 신규 비행장 중 실제 완공·이착륙 가능 개소 수)·SU-AIR-16(내륙 군관구 순수 군용 활주로 제원)의 null 해소 가능성 검증 및 1941-06-22 66개 피습 비행장별(ZOVO 738기·KOVO·PribOVO·오데사) 정확한 기체 손실·활주로 길이(m) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-969",
+      "doc_id": "SU_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-969] (아카이브검증필요) TsAMO RF Fond 35(소련 공군본부 1941년 6월 전 군관구 개별 비행장 실측 대장 — 활주로 길이·포장 재질·격납고 수·유류 저장량) 및 GARF Fond 9401(ГУАС НКВД 비행장 건설총국 1941년 6월 공정 보고서) 1차 사료 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Black Cross / Red Star: Air War over the Eastern Front, Vol. 1: Operation Barbarossa 1941",
+      "author": "Christer Bergström, Andrey Mikhailov",
+      "date": "2000",
+      "url_or_id": "Pacifica Military History",
+      "locator": "1941-06-22 서부 5개 군관구 공군 배치(9,200~9,900기), 첫날 66개 비행장 피습(약 1,200기 손실) 및 오데사 군관구 분산 성공 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Black Cross / Red Star: Air War over the Eastern Front, Vol. 1: Operation Barbarossa 1941",
+        "작성 주체": "Christer Bergström, Andrey Mikhailov",
+        "작성일": "2000",
+        "URL 또는 식별자": "Pacifica Military History",
+        "페이지·표·문서번호": "1941-06-22 서부 5개 군관구 공군 배치(9,200~9,900기), 첫날 66개 비행장 피습(약 1,200기 손실) 및 오데사 군관구 분산 성공 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Red Phoenix Rising: The Soviet Air Force in World War II",
+      "author": "Von Hardesty, Ilya Grinberg",
+      "date": "2012",
+      "url_or_id": "University Press of Kansas",
+      "locator": "1941-06 소련 공군기지 인프라 취약성, 254개 콘크리트 비행장 미완성 공사, 모스크바/레닌그라드/키예프/극동 기지 체계 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Red Phoenix Rising: The Soviet Air Force in World War II",
+        "작성 주체": "Von Hardesty, Ilya Grinberg",
+        "작성일": "2012",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "1941-06 소련 공군기지 인프라 취약성, 254개 콘크리트 비행장 미완성 공사, 모스크바/레닌그라드/키예프/극동 기지 체계 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Soviet Air Power in World War 2",
+      "author": "Yefim Gordon",
+      "date": "2008",
+      "url_or_id": "Midland Publishing",
+      "locator": "1941-06 소련 공군(VVS)·방공군(PVO)·해군항공대(AV-VMF) 보유 기체 총수(1.8만~2.0만 기) 및 활주로·정비 인프라 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Soviet Air Power in World War 2",
+        "작성 주체": "Yefim Gordon",
+        "작성일": "2008",
+        "URL 또는 식별자": "Midland Publishing",
+        "페이지·표·문서번호": "1941-06 소련 공군(VVS)·방공군(PVO)·해군항공대(AV-VMF) 보유 기체 총수(1.8만~2.0만 기) 및 활주로·정비 인프라 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "22 июня 1941 года: Авиация в первые дни войны (개전 초기 소련 공군 아카이브 연구)",
+      "author": "M. S. Solonin / D. B. Khazanov",
+      "date": "2006 / 2008",
+      "url_or_id": "Yauza / Eksmo",
+      "locator": "ZOVO(738기·제9사단 347기 손실)·KOVO·PribOVO·오데사 군관구별 1941-06-22 비행장 피습 및 손실 TsAMO RF 원장 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "22 июня 1941 года: Авиация в первые дни войны (개전 초기 소련 공군 아카이브 연구)",
+        "작성 주체": "M. S. Solonin / D. B. Khazanov",
+        "작성일": "2006 / 2008",
+        "URL 또는 식별자": "Yauza / Eksmo",
+        "페이지·표·문서번호": "ZOVO(738기·제9사단 347기 손실)·KOVO·PribOVO·오데사 군관구별 1941-06-22 비행장 피습 및 손실 TsAMO RF 원장 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Строительство аэродромов ГУАС НКВД в 1941 году (1941년 NKVD 비행장 건설총국 연구)",
+      "author": "M. Yu. Mukhin / GARF·RGVA 자료집",
+      "date": "2006 / 2004",
+      "url_or_id": "ROSSPEN (Москва)",
+      "locator": "1941-03-24 인민위원회 결의 190~254개 서부 콘크리트 비행장 착공·6월 22일 공정률(20~60%) 및 미완성 현황 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Строительство аэродромов ГУАС НКВД в 1941 году (1941년 NKVD 비행장 건설총국 연구)",
+        "작성 주체": "M. Yu. Mukhin / GARF·RGVA 자료집",
+        "작성일": "2006 / 2004",
+        "URL 또는 식별자": "ROSSPEN (Москва)",
+        "페이지·표·문서번호": "1941-03-24 인민위원회 결의 190~254개 서부 콘크리트 비행장 착공·6월 22일 공정률(20~60%) 및 미완성 현황 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Битва за Москву: ПВО и ВВС (모스크바 방공전 및 중앙 공군기지사)",
+      "author": "N. A. Svetlishin / D. B. Khazanov",
+      "date": "1979 / 2006",
+      "url_or_id": "Nauka / Yauza",
+      "locator": "모스크바 제6방공전투기군단(500~600기+), 츠칼롭스키·모니노·쿠빈카·호딘카·브누코보 활주로 및 RUS-2 레이더 연동 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Битва за Москву: ПВО и ВВС (모스크바 방공전 및 중앙 공군기지사)",
+        "작성 주체": "N. A. Svetlishin / D. B. Khazanov",
+        "작성일": "1979 / 2006",
+        "URL 또는 식별자": "Nauka / Yauza",
+        "페이지·표·문서번호": "모스크바 제6방공전투기군단(500~600기+), 츠칼롭스키·모니노·쿠빈카·호딘카·브누코보 활주로 및 RUS-2 레이더 연동 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "История отечественной авиапромышленности / Soviet Long-Range Aviation (ADD)",
+      "author": "M. Yu. Mukhin / Viktor Kulikov",
+      "date": "2006 / 2013",
+      "url_or_id": "ROSSPEN / Osprey",
+      "locator": "엥겔스 비행학교·여성항공연대 편성, 모스크바·볼가·내륙 시험/출고 비행장 및 ALSIB 공수로(1942 개통) 전환 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "История отечественной авиапромышленности / Soviet Long-Range Aviation (ADD)",
+        "작성 주체": "M. Yu. Mukhin / Viktor Kulikov",
+        "작성일": "2006 / 2013",
+        "URL 또는 식별자": "ROSSPEN / Osprey",
+        "페이지·표·문서번호": "엥겔스 비행학교·여성항공연대 편성, 모스크바·볼가·내륙 시험/출고 비행장 및 ALSIB 공수로(1942 개통) 전환 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Leningrad: The Epic Siege / Авиация в битве за Ленинград",
+      "author": "Anna Reid / I. G. Inozemtsev",
+      "date": "2011 / 1978",
+      "url_or_id": "Walker & Co. / Voenizdat",
+      "locator": "레닌그라드 군관구(1,270기)·제7방공군단·레바쇼보/시베르스키/푸시킨/가치나 기지 및 토크소보 RUS-1/RUS-2 레이더 배치 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Leningrad: The Epic Siege / Авиация в битве за Ленинград",
+        "작성 주체": "Anna Reid / I. G. Inozemtsev",
+        "작성일": "2011 / 1978",
+        "URL 또는 식별자": "Walker & Co. / Voenizdat",
+        "페이지·표·문서번호": "레닌그라드 군관구(1,270기)·제7방공군단·레바쇼보/시베르스키/푸시킨/가치나 기지 및 토크소보 RUS-1/RUS-2 레이더 배치 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Soviet Naval Aviation in World War II (발트·흑해·북방·태평양함대 항공대)",
+      "author": "V. I. Achkasov, N. B. Pavlovich / M. Morozov",
+      "date": "1981 / 2010",
+      "url_or_id": "Naval Institute Press / Yauza",
+      "locator": "흑해함대(625기·카차/사키/세바스토폴)·발트함대(사레마 베를린 폭격)·북방함대(116기·바엥가) 1941-06 기지 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Soviet Naval Aviation in World War II (발트·흑해·북방·태평양함대 항공대)",
+        "작성 주체": "V. I. Achkasov, N. B. Pavlovich / M. Morozov",
+        "작성일": "1981 / 2010",
+        "URL 또는 식별자": "Naval Institute Press / Yauza",
+        "페이지·표·문서번호": "흑해함대(625기·카차/사키/세바스토폴)·발트함대(사레마 베를린 폭격)·북방함대(116기·바엥가) 1941-06 기지 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Operation Barbarossa: The German Invasion of Soviet Russia (Air Operations)",
+      "author": "David M. Glantz / Christer Bergström",
+      "date": "2010 / 2007",
+      "url_or_id": "Pen & Sword / Ian Allan",
+      "locator": "스몰렌스크·오르샤 볼바소보·보브루이스크·키예프 보리스필/브로바리·보로네시 기지 작전 및 점령 후 루프트바페 전용 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Operation Barbarossa: The German Invasion of Soviet Russia (Air Operations)",
+        "작성 주체": "David M. Glantz / Christer Bergström",
+        "작성일": "2010 / 2007",
+        "URL 또는 식별자": "Pen & Sword / Ian Allan",
+        "페이지·표·문서번호": "스몰렌스크·오르샤 볼바소보·보브루이스크·키예프 보리스필/브로바리·보로네시 기지 작전 및 점령 후 루프트바페 전용 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Wings, Women, and War: Soviet Airwomen in World War II Combat",
+      "author": "Reina Pennington",
+      "date": "2001",
+      "url_or_id": "University Press of Kansas",
+      "locator": "엥겔스 기지 인프라·활주로 및 보로네시/사라토프 후방 항공기지 운용 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Wings, Women, and War: Soviet Airwomen in World War II Combat",
+        "작성 주체": "Reina Pennington",
+        "작성일": "2001",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "엥겔스 기지 인프라·활주로 및 보로네시/사라토프 후방 항공기지 운용 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Sevastopol 1942 / Качинское авиационное училище",
+      "author": "Robert Forczyk / V. I. Ivanov",
+      "date": "2008 / 2005",
+      "url_or_id": "Osprey / Volgograd",
+      "locator": "크림 카차 비행학교·사키·벨베크·세바스토폴 수상기 기지 제원 및 1945 얄타회담 사키 기지 활용 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Sevastopol 1942 / Качинское авиационное училище",
+        "작성 주체": "Robert Forczyk / V. I. Ivanov",
+        "작성일": "2008 / 2005",
+        "URL 또는 식별자": "Osprey / Volgograd",
+        "페이지·표·문서번호": "크림 카차 비행학교·사키·벨베크·세바스토폴 수상기 기지 제원 및 1945 얄타회담 사키 기지 활용 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Закавказский фронт и ПВО Баку 1941–1945 (바쿠 방공군 및 자카프카스 공군사)",
+      "author": "소련 국방부 전사연구소 / A. B. Shirokorad",
+      "date": "1980 / 2004",
+      "url_or_id": "Voenizdat / AST",
+      "locator": "바쿠 칼라·나소스나야·트빌리시 바지아니 기지 제원, 자카프카스 공군(1,000~1,100기) 및 제8방공군단 편제 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Закавказский фронт и ПВО Баку 1941–1945 (바쿠 방공군 및 자카프카스 공군사)",
+        "작성 주체": "소련 국방부 전사연구소 / A. B. Shirokorad",
+        "작성일": "1980 / 2004",
+        "URL 또는 식별자": "Voenizdat / AST",
+        "페이지·표·문서번호": "바쿠 칼라·나소스나야·트빌리시 바지아니 기지 제원, 자카프카스 공군(1,000~1,100기) 및 제8방공군단 편제 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "The Air War in the Arctic 1941–1945 (북방함대·바엥가·영국 제151비행단)",
+      "author": "Christer Bergström / Yu. Rybin",
+      "date": "2004 / 2012",
+      "url_or_id": "Classic / Eksmo",
+      "locator": "무르만스크·바엥가(세베로모르스크-1)·무르마시·그랴즈나야 만 극지 활주로 제원 및 제14군·북방함대 공군 배치 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "The Air War in the Arctic 1941–1945 (북방함대·바엥가·영국 제151비행단)",
+        "작성 주체": "Christer Bergström / Yu. Rybin",
+        "작성일": "2004 / 2012",
+        "URL 또는 식별자": "Classic / Eksmo",
+        "페이지·표·문서번호": "무르만스크·바엥가(세베로모르스크-1)·무르마시·그랴즈나야 만 극지 활주로 제원 및 제14군·북방함대 공군 배치 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "The Soviet Strategic Offensive in Manchuria, 1945 (극동 공군 배치 배경 1941~1945)",
+      "author": "David M. Glantz",
+      "date": "2003",
+      "url_or_id": "Frank Cass",
+      "locator": "1941-06 극동전선군·자바이칼·태평양함대 공군(4,500~5,300기) 및 보즈드비젠카·스파스크-달니·하바롭스크·돔나 기지망 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "The Soviet Strategic Offensive in Manchuria, 1945 (극동 공군 배치 배경 1941~1945)",
+        "작성 주체": "David M. Glantz",
+        "작성일": "2003",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "1941-06 극동전선군·자바이칼·태평양함대 공군(4,500~5,300기) 및 보즈드비젠카·스파스크-달니·하바롭스크·돔나 기지망 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 공군본부 VVS 비행장대장 Fond 35) & GARF ГУАС НКВД 원장",
+      "author": "TsAMO RF / GARF (Москва)",
+      "date": "1941",
+      "url_or_id": "TsAMO RF Fond 35 · GARF Fond 9401 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "1941-06-22 기준 전 군관구 개별 비행장 활주로 실측(m)·포장 재질·격납고 수·수용 정원 1차 원장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/14Khr8aZA1i0xDbY1TTzOI9WM3yAbC8HtuHbF7xV46Oc/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 공군본부 VVS 비행장대장 Fond 35) & GARF ГУАС НКВД 원장",
+        "작성 주체": "TsAMO RF / GARF (Москва)",
+        "작성일": "1941",
+        "URL 또는 식별자": "TsAMO RF Fond 35 · GARF Fond 9401 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "1941-06-22 기준 전 군관구 개별 비행장 활주로 실측(m)·포장 재질·격납고 수·수용 정원 1차 원장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

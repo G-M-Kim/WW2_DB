@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-178",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_04-aircraft_part1",
+  "topic": "1940년 프랑스 공방전 격추 전과(공식 주장 vs 루프트바페 실손실)·비시/노르망디-니에멘 교전 통계 대조",
+  "detail": "1940-05~06 프랑스 전투기 격추 공식 주장(약 680~900+기; H-75A 230+80기·D.520 108~114기) 대 전후 루프트바페 실손실 간 대폭 괴리; FAFL 피에르 클로스터만 33승 vs 확정 11~19승 논쟁 및 노르망디-니에멘 273승·42명 전사 1차 검증 대기",
+  "method": "프랑스 공군의 공동 격추 중복 인정 관행 및 독일 영토 불시착 복구기 오인 집계 차이. Cornwell(P1-S5)·Ehrengardt(P1-S4)·SHD/BA-MA 1차 손실대장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/france/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-178_verified.md"
+}

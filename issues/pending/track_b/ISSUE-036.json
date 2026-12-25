@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-036",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "노획·접수 함정 및 미완성 건조 중단 함정(Phase 2-4) 아카이브 사진 식별자 미확인",
+  "detail": "Phase 2-4 수록 노획·접수 함정 및 미완성 건조 중단 함정 12개 항목의 Bundesarchiv(BArch Bild) 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. Bundesarchiv 디지털 아카이브 원문 카탈로그 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-036_verified.md"
+}

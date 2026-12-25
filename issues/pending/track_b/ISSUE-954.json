@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-954",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_13-historical-place-names",
+  "topic": "GARF Fond R-7523(소련 최고소비에트 공보 1938~61) 및 TsAMO/РГБ 1941~45 1:100,000 작전지도 원판 지명 표기 실물 대조",
+  "detail": "GARF Fond R-7523 1938~1961 개명 법령 원문 및 러시아 국립도서관(РГБ)·TsAMO RF 소장 1941~1945 소련군 1:100,000 작전지도 원판의 실제 지명·철도역 표기 미열람 상태",
+  "method": "GARF·РГБ 지도실·TsAMO RF 오프라인/직접 열람 후 1차 법령 공보 번호 및 작전지도 도엽 번호 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-954_verified.md"
+}

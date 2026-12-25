@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-845",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_20-army-doctrine",
+  "topic": "1940-06-10 73개 사단 완편(19)·부분(34)·미완편(20) 명단 및 전구별 MVSN 배속 효율 원표 대조",
+  "detail": "1940년 6월 10일 개전 당일 73개 사단의 완편(19)·부분(34)·미완편(20) 등급별 정확한 사단 명단과, 1940~1943년 각 전구(알프스·그리스·리비아·동아프리카·소련·발칸)별 MVSN 검은셔츠단 배속 대대·사단 전투 효율 비교 원표 대조",
+  "method": "USSME·Ceva·Rochat·Sullivan(S1·S2·S4) 1차 전투서열 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-845_verified.md"
+}

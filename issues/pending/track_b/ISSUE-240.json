@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-240",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_12-population",
+  "topic": "독일 파견 프랑스 노동력(PG·전환포로·릴레브·STO·추방자) 중복 제거 순인원 및 본토 내 OT·S-Betriebe 통계 대조",
+  "detail": "STO 단독 약 60만~65만 명, 민간노동자 합산 약 100만~120만 명, PG 포함 누적 약 230만~250만 명(1944년 중반 동시 체류 약 160만~180만 명); 본토 내 OT·S-Betriebe 약 100만~150만 명 편차",
+  "method": "1943년 이후 PG 약 22만~25만 명의 민간노동자(Transformés) 신분 전환에 따른 중복 집계 및 알자스-모젤 포함 여부 차이. BA-MA 독일 노동동원 통계 및 프랑스 국립문서보관소(AN) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/12-population.md",
+  "canonical_md_path": "content/track_b_countries/france/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-240_verified.md"
+}

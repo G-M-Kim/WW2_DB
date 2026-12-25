@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-392",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_16-industrial-centers-start",
+  "topic": "1939-09 null 처리 거점(19번 미가동 2기 섀도·ROF·지하분산 / 20번 영연방 자치령·인도 중공업) 1차 아카이브 검증",
+  "detail": "1939-09 시점 양산 산출 0인 19번 거점군과 영국 본토 외부 통계인 20번 영연방 자치령(캐나다·호주·인도·남아공, 1939 조강 약 380~420만t) 각 도시별 군수 직접 고용 1차 통계 결여로 null 처리",
+  "method": "TNA Kew(SUPP 14 / AVIA 10 / CAB 102) 및 자치령 공식전사 원문 확인 후 개전 null 유지 및 GB_17 종전 시점 정식 점수 전환 기준 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-392_verified.md"
+}

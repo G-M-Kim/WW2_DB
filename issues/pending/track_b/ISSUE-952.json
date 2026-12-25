@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-952",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_13-historical-place-names",
+  "topic": "SU_13-historical-place-names 소련 지명사전(Pospelov)·1941 행정구역 총람 및 2차 인용 학술서 원문 대조",
+  "detail": "S1(1941-01-01 소련 행정구역 총람), S2(Pospelov 1917~1992 지명사전), S3(Barber/Harrison·Samuelson), S4(Glantz/House), S5(우크라이나 탈공산화법), S6(Polian), S7(1946 칼리닌그라드·남사할린 개명령), S8(Snyder·Baranowski), S9(Lunde·Reid), S11(Holloway), S12(Erickson/Overy), S16(Hasegawa) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 공보·행정구역 총람 및 인쇄 단행본 실물 열람 후 세부 페이지·법령 조항·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-952_verified.md"
+}

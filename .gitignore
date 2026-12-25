@@ -1,0 +1,28 @@
+# Local raw inputs & legacy references (NEVER commit)
+_inputs/
+_legacy_ref/
+
+# Environment & secrets
+.env
+.env.local
+
+# Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Web build cache
+node_modules/
+web/wiki/dist/
+web/timeline/dist/

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-746",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part1",
+  "topic": "이탈리아 주요 전투기(CR.42·C.202·G.55·Re.2005·Re.2002·Re.2001) 공장별·휴전 전후 생산 대수 편차 대조",
+  "detail": "CR.42(1,781 vs 1,817기, 독일 통제 LW 포함 여부), C.202(1,100~1,150 vs 1,200기, C.205V 전환분 분리), G.55(휴전 전 30~35 · 전시 274 vs 전후 조립 포함 300기+), Re.2005(37 vs 48기), Re.2002(휴전 전 149 vs 독일 통제 포함 225~260기), Re.2001(237 vs 252기) 대조",
+  "method": "USAM 공식 통계 및 공장별(Macchi·Breda·Fiat·Reggiane·SAI Ambrosini) MM 시리얼 납품 대장 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-746_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-283",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part1",
+  "topic": "영국 경전차(Mk VI·Tetrarch)·순항전차(A13·Cromwell/Centaur·Comet) 세부 생산 대수 편차 1차 대조",
+  "detail": "Light Tank Mk VI(1,300~1,500 vs 1,682대), Tetrarch(100 vs 177대), A13 Mk III/IV(665 vs 720~730대), Cromwell 단독 3,066+Centaur 950 vs 통합 4,016대, Comet 총 1,186대 중 1945-05 VE-Day 이전 완성량(300~450대) 편차 확인",
+  "method": "AA 개조·인도 발주분 합산 기준, A27 통합/엔진별 분리 집계, 1945-05 이후 평시 계약분 포함 여부 차이. TNA Kew(WO 194/SUPP 14)·Postan(P1-S3)·Coombs(P1-S4) 원문 대장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-283_verified.md"
+}

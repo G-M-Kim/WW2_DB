@@ -1,0 +1,1255 @@
+{
+  "meta": {
+    "doc_id": "FR_02-other-armored-vehicles",
+    "seq": 24,
+    "track": "B",
+    "country_code": "FR",
+    "country_slug": "france",
+    "category_no": "02",
+    "category_name": "전차 제외 기갑장비, 무장, 성능",
+    "github_path": "france/02-other-armored-vehicles.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-17",
+    "sha256": "ae51d4f3652e6e8d",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 7,
+    "unverified_source_count": 7,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-160",
+      "ISSUE-161",
+      "ISSUE-162",
+      "ISSUE-163"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "FR_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit",
+        "doc_last_modified": "2026-12-17",
+        "sha256": "ae51d4f3652e6e8d"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:43Z"
+  },
+  "title": "FR_02-other-armored-vehicles — 프랑스 전차 제외 기갑장비, 무장, 성능 (1933~1945)",
+  "anchors": [
+    {
+      "anchor_id": "tb-fr-02-1-조사-범위-경계-및-전체-분류-체계",
+      "level": "2",
+      "heading": "1. 조사 범위 경계 및 전체 분류 체계"
+    },
+    {
+      "anchor_id": "tb-fr-02-1-1-카테고리-경계-기준-fr-02-vs-fr-01-fr-05",
+      "level": "3",
+      "heading": "1.1 카테고리 경계 기준 (FR_02 vs FR_01 / FR_05)"
+    },
+    {
+      "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+      "level": "3",
+      "heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록"
+    },
+    {
+      "anchor_id": "tb-fr-02-2-1939-40년-프랑스-비전차-기갑차량-개발-사상-및-특징-개요",
+      "level": "2",
+      "heading": "2. 1939~40년 프랑스 비전차 기갑차량 개발 사상 및 특징 개요"
+    },
+    {
+      "anchor_id": "tb-fr-02-3-상세-제원표-제식-채용-및-실전-배치-비전차-기갑차량군-17개-기종군",
+      "level": "2",
+      "heading": "3. 상세 제원표 — 제식 채용 및 실전 배치 비전차 기갑차량군 (17개 기종군)"
+    },
+    {
+      "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+      "level": "3",
+      "heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)"
+    },
+    {
+      "anchor_id": "tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc",
+      "level": "3",
+      "heading": "3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)"
+    },
+    {
+      "anchor_id": "tb-fr-02-3-3-1940년-긴급-차륜-자주대전차포-및-대공-대전차-자주포군-chas-b373ec",
+      "level": "3",
+      "heading": "3.3 1940년 긴급 차륜 자주대전차포 및 대공·대전차 자주포군 (Chasseurs de chars & Autocanons)"
+    },
+    {
+      "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+      "level": "3",
+      "heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)"
+    },
+    {
+      "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+      "level": "2",
+      "heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)"
+    },
+    {
+      "anchor_id": "tb-fr-02-5-운용-평가-및-전장-영향-종합",
+      "level": "2",
+      "heading": "5. 운용 평가 및 전장 영향 종합"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-fr-02-1-조사-범위-경계-및-전체-분류-체계\"></a>\n## 1. 조사 범위 경계 및 전체 분류 체계\n\n<a id=\"tb-fr-02-1-1-카테고리-경계-기준-fr-02-vs-fr-01-fr-05\"></a>\n### 1.1 카테고리 경계 기준 (FR_02 vs FR_01 / FR_05)\n\n- **본 문서(FR_02-other-armored-vehicles) 수록 범위:** 제2차 세계대전 시기 프랑스군(1939~40년 제3공화국 본토군, 1940~42년 비시 프랑스 식민지 잔존군, 1940~45년 자유프랑스군 FFL 및 재건 프랑스 제1군·제2기갑사단)이 제식 채용·실전 배치한 일체의 **전차 제외 기갑차량** — ① 장륜 정찰·식민지 장갑차(AMD · TOE 계열), ② 반궤도 전투장갑차(AMC P16), ③ 궤도식 장갑 보급트랙터 및 장갑 병력수송차(Renault UE/UE2, Lorraine 37L/38L), ④ 차륜·긴급 자주대전차포 및 자주포(Laffly W15 TCC, Autocanon de 75mm), ⑤ 1941~45년 자유프랑스·재건 프랑스군이 미·영으로부터 공여받은 비전차 기갑차량군(M8 Greyhound, M3 Scout Car, M2/M3/M5/M9 Half-Track, M7 Priest, Universal Carrier 등), ⑥ 시제품·미양산 기획안(Panhard AM 40 P, SOMUA SAu 40 등 — 제식 양산군과 엄격 분리)을 수록한다.\n\n- **타 카테고리 분리 범위:** 기병 병과 소속이라도 완전 궤도식 전차인 AMR 33/35, AMC 34/35, SOMUA S35와 미 공여 궤도식 전차·구축전차·돌격곡사포(M4 Sherman, M3/M5 Stuart, M10 Wolverine, M8 Scott)는 [참조: FR_01-tanks]에 주수록하였다. 순수 비장갑 군용 트럭 및 비장갑 포병 견인차(Laffly S20TL, SOMUA MCG 표준 비장갑형, Unic P107 비장갑형)는 본 기갑차량 목록에서 제외하고 교리·병참 맥락에서만 언급한다.\n\n<a id=\"tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록\"></a>\n### 1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록\n\n| 대분류 | 주력 제식 기종명 | 세부 주요 변형 및 역할 | 수록 절 |\n| --- | --- | --- | --- |\n| 장륜 정찰·식민지 장갑차 (AMD / TOE) | Panhard 178 (AMD 35), White-Laffly AMD 50, Laffly 80 AM, Panhard 165/175 TOE, Laffly S15 TOE, Berliet VUDB | 본토 기병 DLM/GRDI 고속 수색(Panhard 178) 및 북아프리카·레반트·인도차이나 식민지 치안·정찰 | 3.1절 |\n| 반궤도 전투차 및 궤도식 보급·병력수송차 | AMC Schneider P16, Renault UE / UE2, Lorraine 37L (TRC), Lorraine 38L (VBCP) | 기병 반궤도 화력지원(P16), 보병 탄약·보급 장갑트랙터(UE), 전차 연료·보급(37L), 기계화보병 수송(38L) | 3.2절 |\n| 긴급 자주대전차포 및 대공 자주포 | Laffly W15 TCC, Autocanon de 75mm (Mle 1897 탑재 트럭 / Conus) | 1940-05~06 독일 기갑 저지용 47mm 긴급 차륜 구축전차(W15 TCC) 및 75mm 이동 대전차·대공포 | 3.3절 |\n| 자유프랑스군 미·영 공여 비전차 기갑차 (1941~1945) | M8 Greyhound / M20, M3 Scout Car, M2/M3/M5/M9 Half-Track(M15/M16 포함), M7 Priest, Universal Carrier / Humber / Daimler | 제2기갑사단(2e DB)·제1군 정찰, 기계화보병 수송, 자주포병(105mm), 자주대공 방어 | 3.4절 |\n| 시제품 · 극소수 선행형 및 설계 기획안 | Panhard 178 47mm(전후 178B), Panhard AM 40 P (201), Gendron-SOMUA AM 39, SOMUA SAu 40, Lorraine 39L/47mm, 장갑열차 잔존 | 1940-06 휴전으로 양산 무산된 차세대 8x8 장갑차·75mm 자주포 시제군(제식 양산군과 엄격 분리) | 4절 |\n\n<a id=\"tb-fr-02-2-1939-40년-프랑스-비전차-기갑차량-개발-사상-및-특징-개요\"></a>\n## 2. 1939~40년 프랑스 비전차 기갑차량 개발 사상 및 특징 개요\n\n1930년대 프랑스 육군은 보병 지원 중심의 보수적 전차 교리와 달리, **장륜 고속 정찰장갑차(AMD)**와 **전장 보급용 궤도식 장갑 트랙터(Chenillettes)** 분야에서는 유럽에서 가장 선진적인 설계와 대량 양산 역량을 보유하였다 [S1, S2].\n\n- **세계 최상위 4x4 장륜 장갑차(Panhard 178)의 선구적 설계:** 1935년 제식화된 Panhard 178은 4륜구동, 전·후진 복수 조종석, **2인 포탑(APX-3)**, 고속 25mm 대전차포, 표준 무전기를 결합해 1940년 동급 독일 4륜/6륜 장갑차(Sd.Kfz. 222/231)를 장갑·화력·기동 전 면에서 압도하였다 [S1, S2, S4].\n\n- **전장 보급 장갑화의 선구자(Renault UE · Lorraine 37L)와 보병 수송 장갑차의 부족:** 프랑스는 전선 포화 속에서 보병 탄약(Renault UE 5,100여 대)과 중전차 연료(Lorraine 37L 430여 대)를 수송하기 위한 궤도식 장갑 보급차를 대량 배치했으나, 정작 기갑사단 기계화보병(Dragons Portés)이 탑승해 전차와 함께 돌격할 **장갑 병력수송차(Lorraine 38L 약 240대)**는 수량이 턱없이 부족해 대다수 기계화보병이 비장갑 트럭이나 반궤도차로 이동해야 했다 [S1, S2, S5].\n\n- **1940년 휴전 이후 독일군(Beutefahrzeuge)의 대규모 전용:** 1940년 6월 휴전으로 독일군은 Panhard 178, Renault UE, Lorraine 37L/38L 수천 대를 노획하여 동부전선·발칸·노르망디 방어에 대규모로 투입했으며, 특히 Lorraine 37L 차체는 독일군 주력 대전차자주포(Marder I)와 15cm 자주포의 핵심 플랫폼으로 개조되었다 [S2, S7].\n\n<a id=\"tb-fr-02-3-상세-제원표-제식-채용-및-실전-배치-비전차-기갑차량군-17개-기종군\"></a>\n## 3. 상세 제원표 — 제식 채용 및 실전 배치 비전차 기갑차량군 (17개 기종군)\n\n<a id=\"tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0\"></a>\n### 3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)\n\n| 기종명 | 생산기업 | 실전 투입 | 주무장 / 장갑 / 성능 | 생산량 (추정 범위) | 운용국가 (노획 포함) | 특징 및 특이사항 | 아카이브 사진 식별자 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Panhard 178 (AMD 35) (주력 4x4 정찰장갑차) | Panhard & Levassor (파리) / APX (포탑 APX-3) | 1940-05-10 ~ 06 (제1·2·3 DLM·DLC·GRDI 전 전선 수색) / 1941 (시리아) / 1944~45 (자유프랑스 재노획·인도차이나) | 25mm SA 35 L/47.2 고속 대전차포 1문(500m 약 40mm 관통) + 동축 7.5mm MAC 31 1정 / 리벳 장갑 전면 18~20mm·포탑 26mm / 약 8.2t, 4x4, Panhard 4기통 105마력, 최대 72km/h(후진 42km/h, 전·후방 복수 조종석), 항속 300km, 승무원 4명(2인 포탑, ER 29/26 ter 무전기) | 약 527~551대 (1937~1940-06; 1940-05-10 기준 약 370~400여 대 일선 배치; 전후 개량형 178B 414대 별도) | 프랑스(제3공화국·비시·자유프랑스), 독일 노획 약 190~200대(Panzerspähwagen P 204(f) — 동부전선·발칸·철도 순찰용 궤도개조 Schienenpanzer 43대 운용) | 1940년 유럽 최우수 4x4 장륜 장갑차. 2인 포탑·우수한 25mm 대전차포·72km/h 고속·후방 조종석·무선 표준화를 모두 달성해 1940년 5월 벨기에·프랑스 수색전에서 독일 경전차·장갑차를 상대로 압도적 전술 성능을 발휘. 단, 4x4 구조상 험지 야지 주파력은 반궤도·전차 대비 제한적이었고, 독일군은 노획분 다수를 소련 전선 정찰 및 철도 경비용 장갑궤도차로 활용 [S1, S2, S4, S7] | 미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요) |\n| White-Laffly AMD 50 (Laffly 50 AM) | White(원차체) / Laffly·Vincennes (1932~34 개장) | 1933~40 (본토 GRDI 일부 및 북아프리카·레반트·인도차이나) / 1940-05~06 (본토 제한 투입) / 1941 (시리아) | 37mm SA 18 L/21 1문 + 7.5mm MAC 31 1정(전후 반대 배치) / 장갑 6~8mm / 약 6.4~6.8t, 4x2, Laffly 4기통 50마력, 최대 60km/h, 항속 300km, 승무원 4명 | 98대 (1차 대전기 미제 White TBC 장갑차 차체를 1932~34년 Laffly 새시로 현대화 개장) | 프랑스(제3공화국·비시 북아프리카·레반트·인도차이나) | 노후한 1918년형 White 장갑차의 장갑 차체를 Laffly 신형 엔진·트럭 차대에 얹어 수명을 연장한 과도기 장갑차. Panhard 178 배치 후 대다수가 식민지로 이관되었으나 1940년 5월 일부 기병·정찰대에 남아 실전 교전 [S1, S2, S4] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n| Laffly 80 AM (AMD 80) | Laffly / Vincennes | 1934 ~ 1943 (주로 북아프리카 모로코·알제리·튀니지 배치; 1942-11 토치 작전·튀니지 교전) | 13.2mm Hotchkiss 중기관총 1정 + 7.5mm MAC 31 1정 / 장갑 7~20mm / 약 7.5t, 4x2, Laffly 6기통 80마력, 최대 70~80km/h, 항속 400km, 승무원 4명 | 28대 (1934~1935; Panhard 178 채택으로 소량 생산 종료) | 프랑스(주로 북아프리카 주둔; 1942~43 튀니지 자유프랑스 운용) | 50 AM을 80마력 6기통 엔진과 13.2mm 중기관총 포탑으로 개량한 고속 장륜 장갑차. 본토 주력은 4x4 Panhard 178에 넘겨주고 북아프리카 식민지 기동부대에서 운용 [S1, S2, S4] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n| Panhard 165 / 175 TOE (AMD TOE) | Panhard & Levassor | 1931 ~ 1943 (북아프리카 모로코·알제리·시리아; 1941 시리아·1942 토치·1943 튀니지 교전) | 37mm SA 18 L/21 1문 + 7.5mm 기관총 1정 / 장갑 6~9mm / 약 6.8t, 4x2, Panhard 86마력, 최대 75km/h, 항속 600km, 승무원 4명 | 59대 (165 TOE 19대 + 175 TOE 40대; 1930~1933) | 프랑스(외인부대·아프리카엽기병연대 모로코·시리아 배치) | 해외 작전전구(Théâtres d'Opérations Extérieurs, TOE) 전용 사막 장거리 정찰장갑차. 600km 장거리 항속력과 사막 냉각 설비로 식민지 치안 및 1941~43년 북아프리카·시리아 전역에 투입 [S1, S2] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n| Laffly S15 TOE (6x6 식민지 경장갑 정찰차) | Laffly | 1937 ~ 1943 (서아프리카·북아프리카·레반트·인도차이나) | 7.5mm FM 24/29 또는 MAC 31 기관총 1정(소형 포탑) / 경장갑 7~9mm / 약 4.6t, 6x6(전방 보조롤러 포함 험지 주파), Hotchkiss 55마력, 최대 65~72km/h, 항속 600km, 승무원 3명 | 45대 (1936~1938; 추가 발주분은 1940년 미완성) | 프랑스(세네갈·모로코·알제리·시리아·인도차이나 배치) | Laffly 특유의 6x6 전륜구동 및 차체 전방·중앙 보조 험지 롤러를 채택해 사막·비포장 도로 주파력이 뛰어났으나 소총탄 방호 수준의 경장갑·기관총 무장으로 정규 기갑전에는 부적합 [S1, S2] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n| Berliet VUDB / VUDB4 (4x4 경장갑 정찰·수송차) | Berliet (리옹) | 1931 ~ 1942 (알제리·모로코·레반트 및 벨기에군 1940-05 교전) | 7.5mm 기관총 1~2정(오픈탑/기관총거치대) / 경장갑 7mm / 약 5.2t, 4x4, Berliet 4기통 50마력, 최대 68km/h, 승무원 4~6명 | 약 50여 대 (프랑스 식민지용 VUDB 약 4~12대 + 벨기에 수출 VUDB4 약 40~50대) | 프랑스(아프리카), 벨기에(1940-05 아덴엽병대 운용) | 경량 4x4 무포탑 장갑 정찰·병력수송차. 프랑스 본토에서는 극소수 시험·식민지 배치에 머물렀으나 벨기에군에 수출되어 1940년 아르덴 지연전에 투입 [S1, S2] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n\n<a id=\"tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc\"></a>\n### 3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)\n\n| 기종명 | 생산기업 | 실전 투입 | 주무장 / 장갑 / 성능 | 생산량 (추정 범위) | 운용국가 (노획 포함) | 특징 및 특이사항 | 아카이브 사진 식별자 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| AMC Schneider P16 (Citroën-Kégresse M29) (반궤도 전투장갑차) | Citroën (케그레스 반궤도 차대) / Schneider (장갑 차체·포탑) | 1940-05 ~ 06 (제1·3 DLM 및 기병 정찰단 GRDI 배치, 벨기에·프랑스 교전) | 37mm SA 18 L/21 1문 + 동축 7.5mm Reibel 1정 / 리벳 장갑 11.4mm / 약 6.8t, 반궤도(고무 궤도), Panhard 60마력, 최대 50km/h, 항속 250km, 승무원 3명(전·후진 조종) | 정확히 100대 (1929~1931 생산; 1940-05 약 50~60여 대 현역 가동) | 프랑스, 독일 노획 소수(Panzerspähwagen Kégresse P 204(f) 치안·훈련용) | 케그레스 고무 반궤도 시스템을 채택한 프랑스 기병대 최초의 본격 전투장갑차(AMC). 1940년 기준 이미 노후화되어 엔진 출력 부족·고무 궤도 마모·11mm 얇은 장갑·단포신 37mm 한계를 드러냈으나 Panhard 178 보급이 덜 된 기병 정찰부대에서 실전 투입 [S1, S2, S4] | 미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요) |\n| Renault UE & UE2 (Chenillette de ravitaillement d'infanterie) (궤도식 보병 장갑 보급트랙터) | Renault (주력), AMX, Berliet, Fouga | 1939-09 ~ 1940-06 (프랑스 보병사단·연대 전 부대 표준 배치) / 1940~45 (독일·이탈리아·루마니아 대규모 전용) | 기본형 비무장(극소수 수출·개조형 7.5mm 기관총 포탑/거치대) / 리벳 장갑 7~9mm(소총탄·포탄 파편 방호) / 약 2.64t(초소형, 전고 1.25m), Renault 4기통 38마력, 최대 30km/h, 항속 100km, 승무원 2명(머리 위 반구형 방탄 덮개) + 후방 장갑 적재함(350kg) 및 전용 궤도식 장갑 트레일러(600kg) 견인 | 약 5,100~5,168대 (1932~1940-06; UE 약 2,848대 + 개량 변속기 UE2 약 2,300여 대 — 1940년 프랑스 최다 생산 장갑차량) | 프랑스(보병연대 대전차포 견인·탄약 보급), 독일 노획 약 3,000대(Infanterieschlepper UE 630(f) — 3.7cm PaK 36 자주포 약 700대·28/32cm Wurfrahmen 로켓발사차·비행장 견인차 개조), 이탈리아·루마니아·자유프랑스·태국 | 영국 Bren Carrier에 대응하는 프랑스 보병 최전선 탄약·식량·25mm 대전차포 견인용 초소형 장갑 트랙터. 극도로 낮은 차고(1.25m)로 포화 속 전선 보급에 탁월했으나 무장이 전혀 없어 기습 시 자위 능력 전무. 독일군이 약 3,000대를 노획해 대전차자주포·로켓차량·포병 견인차로 종전까지 광범위하게 활용 [S1, S2, S3, S7] | 미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요) |\n| Lorraine 37L (Tracteur blindé 37L / TRC) (궤도식 전차 보급 장갑트랙터) | Lorraine-Dietrich (바녜르-드-비고르·아르장퇴유), Fouga | 1940-05 ~ 06 (기갑사단 DCR·DLM·전차대대 연료/탄약 보급) / 1941~45 (독일군 대규모 자주포 개조) | 비무장 / 리벳 장갑 9~12mm / 약 5.2~6.2t, Delahaye 6기통 70마력, 최대 35km/h, 항속 137km, 승무원 2명 + 후방 적재함(810kg) 및 전용 궤도식 장갑 연료트레일러(565L 급유펌프 탑재) 견인 | 약 432~480대 (1939~1940-06; 1940-05-10 기준 약 212~300여 대 배치) | 프랑스, 독일 노획 약 300~360대(Munitionstransportkraftwagen Lorraine 37L(f) → Marder I 7.5cm PaK 40 자주포 170대, 15cm sFH 13/1 자주포 94~102대, 10.5cm leFH 18/4 자주포 12대, 관측차 30대 개조) | 연료 소모가 극심한 Char B1 bis 등 프랑스 전차부대에 전선 야지 급유·탄약 보급을 제공하기 위해 개발된 고속 궤도식 장갑 보급차. 견고한 현가장치와 높은 신뢰성 덕분에 1940년 이후 독일군이 차체를 노획해 알프레트 베커 소령 공창에서 280대 이상을 주력 대전차·야포 자주포(Marder I 등)로 개조해 동부전선과 노르망디에 투입 [S1, S2, S3, S7] | 미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요) |\n| Lorraine 38L (VBCP 38L — Voiture blindée de chasseurs portés) (궤도식 장갑 병력수송차) | Lorraine-Dietrich / Fouga | 1940-05 ~ 06 (제1·2·3·4예비기갑사단 DCR 기계화보병대대 BCP 배치) | 기본 무장 없음(탑승 보병 경기관총·소총 사격; 일부 개조형 방어 기관총) / 리벳 장갑 9mm / 약 7.7t(트레일러 별도), Delahaye 70마력, 최대 35km/h, 승무원 2명 + 보병 4명(차체) + 전용 궤도식 장갑 트레일러 보병 6명(총 1개 분대 10명 수송) | 약 240대 (1939~1940-06; 1940-05-10 기준 약 150~200여 대 배치) | 프랑스(제1~4 DCR), 독일 노획 다수(병력수송·포병견인·자주포 전용) | 37L 차체를 개조한 프랑스 육군 최초의 본격 궤도식 장갑 병력수송차(APC). 차체 4명 + 견인 장갑 트레일러 6명으로 기계화보병 분대를 Char B1 전차와 동일 야지 속도로 운반했으나, 독일 Sd.Kfz. 251과 달리 2량 분리 구조로 승하차·전투 중 협동에 제약이 있었고 생산 수량(240대)이 절대 부족 [S1, S2, S3] | 미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요) |\n\n<a id=\"tb-fr-02-3-3-1940년-긴급-차륜-자주대전차포-및-대공-대전차-자주포군-chas-b373ec\"></a>\n### 3.3 1940년 긴급 차륜 자주대전차포 및 대공·대전차 자주포군 (Chasseurs de chars & Autocanons)\n\n| 기종명 | 생산기업 | 실전 투입 | 주무장 / 장갑 / 성능 | 생산량 (추정 범위) | 운용국가 | 특징 및 특이사항 | 아카이브 사진 식별자 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Laffly W15 TCC (Chasseur de chars) (6x6 차륜 자주대전차포) | Laffly (6x6 저상 차대) / APX (47mm 포 및 경장갑 개조) | 1940-05-24 ~ 06-25 (제51~55·57~61 자주대전차포대 BAC — 솜·엔·우아즈강 방어전 및 후퇴전) | 47mm SA 37 L/53 초고속 대전차포 1문(후방 지향 탑재, 1,000m 약 60~80mm 관통 — 1940년 세계 최강급 대전차포) + 7.5mm 경기관총 / 운전석·포방패 부분 경장갑(7~15mm) / 약 4.8t, 6x6(보조롤러), Hotchkiss 55마력, 최대 48km/h, 승무원 4~5명 | 약 70대 (1940-05-17 긴급 발주 후 불과 3주 만에 5-24~6-17 집중 생산·전선 투입) | 프랑스(긴급 편성 자주대전차포대 BAC) | 1940년 5월 독일 기갑 돌파에 대응해 저상 6x6 포병견인차(W15 T)에 당대 최강 47mm SA 37 대전차포를 긴급 결합한 프랑스판 차륜 구축전차. 얇은 방호력과 후방 사격 구조에도 불구하고 높은 기동성과 압도적 47mm 관통력으로 6월 방어전에서 불과 수십 대로 **독일 전차·장갑차 수십 대(일부 기록 28~40대+)**를 격파하며 뛰어난 가성비 입증 [S1, S2, S4] | 미확인 (ECPAD / SHD 원문 카탈로그 조회 필요) |\n| Autocanon de 75mm Mle 1897 (트럭 탑재 75mm 자주포 · 1940 긴급 대전차/대공 차량 및 FFL Conus Gun) | De Dion-Bouton · Renault · Laffly 등 트럭 차대 (1940) / 자유프랑스 사막 야전공창 (Conus, 1941~42) | 1939~40 (본토 방공·긴급 대전차포대) / 1941-12 ~ 1943-05 (자유프랑스 리비아·비르 하켐·엘 알라메인) | 75mm Mle 1897 야포(또는 75mm 대공포) 1문 탑재 / 부분 포방패·간이 장갑판(비장갑 트럭 기반 포함) / 차대별 40~65km/h | 1940 본토 수십~백여 대(대공형 및 6월 긴급 대전차 개조) / 자유프랑스 Conus Gun 약 14~20대(비르 하켐 등) | 프랑스(제3공화국·자유프랑스 FFL) | 1940년 6월 붕괴기 대전차 화력 공백을 메우기 위해 트럭에 75mm 야포를 탑재해 이동 대전차전 수행. 이후 북아프리카 자유프랑스군의 에임 코뉘(Aimé Conus) 소령이 미제 Ford/Dodge 트럭에 프랑스 75mm 야포와 강철 장갑판을 장착한 **'Conus Gun'**을 제작해 리비아 사막전·비르 하켐에서 독일 아프리카 군단 전차를 상대로 실전 활약 [S1, S5] | 미확인 (ECPAD / IWM 원문 카탈로그 조회 필요) |\n\n<a id=\"tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5\"></a>\n### 3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)\n\n1943년 앙파 협정(Anfa Agreement)에 따른 미국 무기대여(Lend-Lease)로 재건된 프랑스 제1·2·5기갑사단 및 보병사단 정찰·기계화부대는 미제 장륜 장갑차·반궤도 장갑차·105mm 자주곡사포로 완전 표준화되었다 [S5, S6].\n\n| 기종명 (공여국) | 프랑스군 주요 운용 부대 | 실전 투입 기간 및 전역 | 주무장 / 장갑 / 성능 요약 | 프랑스군 수령·운용 규모 (추정 범위) | 특징 및 전장 평가 | 아카이브 사진 식별자 |\n| --- | --- | --- | --- | --- | --- | --- |\n| M8 Greyhound (6x6 정찰장갑차) & M20 지휘·유틸리티 장갑차 (미국 랜드리스) | 제1·2·5기갑사단 수색연대(1er RMSM, 3e RSAM 등) 및 보병사단 정찰대 | 1943 말 ~ 1945-05 (이탈리아, 노르망디, 파리 해방, 남프랑스 드라군, 로렌, 알자스, 독일 본토) | M8: 37mm M6 L/53 1문 + .30 동축 + .50 대공 / M20: 오픈탑 .50 중기관총 / 장갑 9~19mm / 약 7.9t, 6x6, Hercules 110마력, 최대 89km/h, 항속 560km, 승무원 4명 | M8 약 680~689대 + M20 약 200~208대 (1943~45 랜드리스 인도; 전후 인도차이나·알제리전까지 장기 운용) | 1940년 Panhard 178의 역할을 계승한 재건 프랑스군의 고속 수색 주력. 1944년 8월 파리 해방 선봉(제2기갑사단 스파히 수색연대)과 스트라스부르 진격의 최선두를 담당. 얇은 차체 바닥의 지뢰 취약성이 단점이었으나 탁월한 고속·정비성으로 전후까지 장기 애용 [S5, S6] | 미확인 (ECPAD / NARA 원문 카탈로그 조회 필요) |\n| M3 / M3A1 Scout Car (4x4 정찰장갑차, 미국 랜드리스) | 제2기갑사단·원정군(CEF)·제1군 수색·지휘연락부대 | 1943-05 ~ 1945-05 (이탈리아, 노르망디, 남프랑스, 독일) | 레일 마운트 .50 M2 중기관총 1정 + .30 기관총 1~2정 / 장갑 6~13mm(오픈탑) / 약 5.6t, 4x4, 87~110마력, 최대 80km/h, 승무원 2명+6명 | 약 1,000~1,500대+ (1943~45 랜드리스 대규모 인도; M8 배치 전 초기 수색·후기 지휘연락) | M8 Greyhound 대량 인도 이전 북아프리카·이탈리아 전선에서 프랑스 수색대의 핵심을 담당했고, 이후에도 기갑사단 지휘·통신·연락 장갑차로 광범위하게 활용 [S5, S6] | 미확인 (ECPAD / NARA 원문 카탈로그 조회 필요) |\n| M2 / M3 / M3A1 / M5 / M9 Half-Track 계열 (병력수송·M4/M21 박격포·M15/M16 대공자주포, 미국 랜드리스) | 제1·2·5기갑사단 기계화보병연대(RMT 차드 행군연대 등)·자주대공대대 | 1943-04 ~ 1945-05 (튀니지·이탈리아·노르망디·파리·남프랑스·알자스·독일 본토) | 수송형: .50 M2 및 .30 기관총 / M16 MGMC: 4연장 .50 M45 대공기관총탑 / M15A1: 37mm 기관포 + 2연장 .50 / 장갑 6~13mm / 약 9.0t, White 147마력, 최대 72km/h, 승무원 3명 + 보병 10명 | 전 계열 합산 약 2,300~2,800대+ (병력수송 M3/M3A1/M5 약 1,900~2,100대 + M15/M16 대공자주포 약 100~150대+ + 박격포/지휘형 포함) | 1940년 Lorraine 38L 수량 부족으로 좌절되었던 프랑스 기계화보병(RMT·외인부대·척탄병)의 전차 동반 기동을 완벽히 실현한 재건 프랑스 기갑사단의 중추. 1944-08-24 밤 파리 시청에 최초 진입한 드론(Dronne) 대위의 선견대('La Nueve') 주력 수송차량이 바로 M3 하프트랙이었음 [S5, S6] | 미확인 (ECPAD / NARA 원문 카탈로그 조회 필요) |\n| M7 Priest (105mm HMC) (궤도식 105mm 자주곡사포, 미국 랜드리스) | 제1·2·5기갑사단 자주포병연대 (3e RAC, 40e RANA, 64e RAA 등) | 1943-12 ~ 1945-05 (이탈리아·노르망디·파리·남프랑스·로렌·알자스·독일 본토) | 105mm M2A1 곡사포 1문(최대 사거리 11.2km) + .50 M2 대공기관총 1정(설교단형 원형 총좌) / 장갑 13~63mm(M3/M4 전차 차체, 오픈탑) / 약 22.9t, 350~400마력, 39km/h, 승무원 7명 | 약 180~210대 (3개 기갑사단 각 54문 편제 + 보충분; 1943~45 랜드리스 인도) | 1940년 프랑스 기갑사단이 전무했던 궤도식 자주포병 역량을 완벽히 충족. 기갑사단 돌파 속도에 맞춰 즉각적인 105mm 간접·직접 화력지원을 제공하며 1944~45년 서부전선 돌파전의 핵심 화력 중추 수행 [S5, S6] | 미확인 (ECPAD / NARA 원문 카탈로그 조회 필요) |\n| 영국 공여 초기 비전차 기갑차량군 — Universal Carrier (Bren Carrier) · Humber · Daimler · Marmon-Herrington (영국 공여) | 자유프랑스 제1여단(비르 하켐)·제1자유프랑스사단(1re DFL)·르클레르 L부대 | 1941 ~ 1944 (리비아·1942-05~06 비르 하켐 방어전·엘 알라메인·튀니지·이탈리아) | Universal Carrier: 경장갑 7~10mm, 3.7t, 브렌 경기관총·보이스 대전차소총·박격포 수송 / Humber·Daimler·Marmon-Herrington: 4x4 장갑차(15mm Besa·2파운더·기관총) | Universal Carrier 수백 대 + 영국·남아공제 4x4 장갑차 수십~백여 대 (1943~44년 다수 미제 장비로 교체, 1re DFL은 이탈리아전까지 일부 병행) | 1941~42년 미국 랜드리스 개시 이전, 자유프랑스군이 북아프리카 사막에서 독자적 기동 정찰과 비르 하켐(Bir Hakeim) 사막 요새 방어를 수행할 수 있게 지탱한 영국 공여 기갑 자산 [S3, S5] | 미확인 (ECPAD / IWM 원문 카탈로그 조회 필요) |\n\n<a id=\"tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리\"></a>\n## 4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)\n\n*주의: 아래 6개 항목은 1940년 6월 휴전으로 양산·실전 배치에 이르지 못한 시제품, 극소수 긴급 개조품 또는 비주력 잔존 전력으로, 제식 양산 차량군과 엄격히 구분한다.*\n\n| 기종명 (구분) | 개발 주체 | 개발 시기 / 도달 단계 | 계획 주무장 / 장갑 / 핵심 제원 | 제작 수량 | 설계 의도, 기술적 의의 및 중단 사유 |\n| --- | --- | --- | --- | --- | --- |\n| Panhard 178 47mm (긴급 시제) 및 전후 Panhard 178B | Panhard / Renault (포탑 FL1) | 1940-06 (긴급 시제 1대) → 1944~45 해방 후 178B(414대) 양산 | 1940 시제: 47mm SA 35 고정식 장갑실 탑재(1대) / 전후 178B: 47mm SA 35 신형 FL1 2인 포탑, 105마력, 72km/h | 1940-06 시제 1대 (전후 178B 414대 양산 — WW2 유럽전 미투입) | 1940년 6월 Panhard 178의 25mm 화력 한계를 극복하려 47mm SA 35를 긴급 장착한 1대가 시험·교전 투입 직전 휴전. 이 개념은 해방 직후 Panhard 178B로 완성되어 인도차이나·알제리에 투입됨 [S1, S2] |\n| Panhard AM 40 P (Panhard 201) (8x8 정찰장갑차 시제품) | Panhard & Levassor | 1939 ~ 1940-06 (시제 1대 완성; 600대 양산 계약 직전 휴전) | 25mm SA 35(후기 37mm·47mm 검토) / 최대 장갑 60mm(동급 장갑차 중 전무후무) / 약 8~9t, 8x8(중앙 4개 금속 야지바퀴 승강식), 80~100마력, 최대 80km/h | 시제 1대 (1940-06 모로코 대피 후 실종) | 전후 프랑스의 명작 8x8 장갑차 Panhard EBR-75의 직접적 설계 원형. 1940년 5월 600대 대량 발주가 내려졌으나 항복으로 중단 [S1, S2] |\n| Gendron-SOMUA AM 39 (4x4 정찰장갑차 시제품) | Gendron / SOMUA | 1935 ~ 1940-05 (시제 1~4대 완성; 150대 발주 후 휴전) | 25mm SA 35 + 7.5mm 기관총 / 장갑 15mm / 약 6.2t, 4x4, 75마력, 최대 69km/h, 승무원 3명 | 시제 1~4대 (양산 개시 전 휴전) | Panhard 178보다 가볍고 저렴한 기병·보병 정찰용 4x4 경장갑차. 1939-09 대량 발주됐으나 양산 설비 완비 전 휴전 [S1, S2] |\n| SOMUA SAu 40 (궤도식 75mm 자주포 시제품) | SOMUA | 1937 ~ 1940-06 (시제 1대 완성; 36대 발주 후 휴전) | 차체 전면 75mm APX(유탄포) + 포탑 7.5mm 기관총 / 장갑 40mm / 약 24t, SOMUA S40 차체 기반, 220마력, 37km/h, 승무원 5명 | 시제 1대 (1940-06 일부 전투 투입설 존재하나 미확정) | S35/S40 기병 기갑사단(DLM)에 75mm 직접 화력지원을 제공하기 위해 개발된 궤도식 자주포. ARL 40 V39와 경합하다 1940년 5월 36대 발주 직후 휴전으로 무산 [S1, S2] |\n| Lorraine 39L (확대 장갑수송차) & Lorraine 37L 47mm 긴급 자주대전차포 | Lorraine-Dietrich / 야전 개조 | 1940-05 ~ 06 (극소수 시제·긴급 개조 1~2대) | 39L: 38L의 트레일러를 없애고 단일 차체에 보병 8~10명 수용하는 일체형 APC 시제 / 37L 47mm: 37L 차체 후방에 47mm SA 37 탑재 긴급 개조 | 39L 시제 1대 / 37L 47mm 긴급 개조 1~2대 | 38L의 2량 분리 결함을 해결하려 한 단일 차체 APC(39L) 및 6월 긴급 자주대전차포 시도이나 종전으로 미양산 [S1, S2] |\n| 프랑스 장갑열차 (Trains blindés) 및 Laffly S25T/S45T 장갑 견인차 | 프랑스 철도공병 / Laffly | 1918 잔존 및 1939~40 극소수 운용 (비주력) | 구형 75mm 야포·기관총 탑재 장갑화차 편성 / Laffly 중견인차는 비장갑 표준(일부 경장갑 시제) | 1940년 본토 장갑열차 극소수 편성(전선 기여 미미) | 독일·소련·폴란드와 달리 1940년 프랑스 육군은 마지노선 고정 요새와 도로망에 의존해 장갑열차를 주력 전력으로 육성하지 않음 [S1, S4] |\n\n<a id=\"tb-fr-02-5-운용-평가-및-전장-영향-종합\"></a>\n## 5. 운용 평가 및 전장 영향 종합\n\n- **1940년 장륜 정찰·전선 보급의 우수성과 기계화보병 장갑 수송의 불균형:** 1940년 프랑스 육군의 Panhard 178은 2인 포탑·25mm 대전차포·무전기를 갖춘 당대 최정상급 정찰장갑차였고, Renault UE(5,100여 대)와 Lorraine 37L(430여 대)은 전선 보급 장갑화라는 선구적 개념을 실현하였다 [S1, S2, S4]. 또한 5월 위기 속에서 3주 만에 70대를 긴급 투입한 Laffly W15 TCC(47mm SA 37 탑재)는 프랑스 공학자들의 임기응변 역량을 입증하였다 [S1, S2]. 그러나 **기계화보병이 전차와 함께 기동전·돌파전을 수행할 일체형 장갑 병력수송차(Lorraine 38L 240대 한정)와 궤도식 자주포(SAu 40·ARL 40 미양산)의 결핍**은 독일 기갑사단(Sd.Kfz. 251 + StuG III 연계)과의 제병협동 속도 격차를 벌렸다 [S1, S2, S4].\n\n- **독일군 노획 전용을 통한 역설적 전쟁 지속 기여:** 1940년 6월 휴전으로 독일군이 손에 넣은 Renault UE 약 3,000대, Lorraine 37L 약 300~360대, Panhard 178 약 190~200대는 독일 국방군의 만성적인 궤도·장륜 차량 부족을 메우는 결정적 보충원이 되었다 [S7]. 특히 Lorraine 37L 차체 기반의 Marder I(170대)과 15cm sFH 13/1 자주포(94~102대)는 1942~44년 동부전선과 노르망디에서 연합군을 상대로 실전 운용되는 역사적 아이러니를 낳았다 [S2, S7].\n\n- **1943~45년 미국 랜드리스 비전차 기갑차량에 의한 완전 기계화 달성:** 1943~45년 재건 프랑스군이 수령한 M2/M3/M5/M9 Half-Track(2,300~2,800대+), M8/M20(약 880~900대), M3 Scout Car(1,000~1,500대+), M7 Priest(약 180~210대)는 1940년에 결여되었던 **기계화보병 장갑 수송 + 고속 장륜 수색 + 궤도식 자주포병 + 자주대공방어**의 4대 축을 일거에 완비시켰다 [S5, S6]. 이 장비들은 제2기갑사단(르클레르)과 제1군(드 라트르)이 파리 해방·스트라스부르 해방·독일 본토 진격에서 미·영 정예 기갑사단과 대등한 고속 기동전을 수행하는 물적 토대가 되었다 [S5, S6].",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+        "author": "François Vauvillier",
+        "date": "2014",
+        "url_or_id": "Histoire & Collections, ISBN 978-2-35250-322-4",
+        "locator": "원문 AMD·Chenillettes·Laffly·시제품 항목 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+          "작성 주체": "François Vauvillier",
+          "작성일": "2014",
+          "URL 또는 식별자": "Histoire & Collections, ISBN 978-2-35250-322-4",
+          "페이지·표·문서번호": "원문 AMD·Chenillettes·Laffly·시제품 항목 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Trackstory 시리즈 (No. 2 Panhard 178, No. 5 Lorraine 37L/38L, No. 8 Renault UE) 및 Guerre, Blindés & Matériel (GBM) 연재군",
+        "author": "Pascal Danjou / François Vauvillier",
+        "date": "2004 ~ 2012",
+        "url_or_id": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+        "locator": "권별 세부 생산량·배치·독일 개조표 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Trackstory 시리즈 (No. 2 Panhard 178, No. 5 Lorraine 37L/38L, No. 8 Renault UE) 및 Guerre, Blindés & Matériel (GBM) 연재군",
+          "작성 주체": "Pascal Danjou / François Vauvillier",
+          "작성일": "2004 ~ 2012",
+          "URL 또는 식별자": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+          "페이지·표·문서번호": "권별 세부 생산량·배치·독일 개조표 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "French Tanks of World War II (2): Cavalry Tanks and AFVs (New Vanguard 213)",
+        "author": "Steven J. Zaloga",
+        "date": "2014",
+        "url_or_id": "Osprey Publishing, ISBN 978-1-78200-392-2",
+        "locator": "원문 세부 페이지·제원표 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "French Tanks of World War II (2): Cavalry Tanks and AFVs (New Vanguard 213)",
+          "작성 주체": "Steven J. Zaloga",
+          "작성일": "2014",
+          "URL 또는 식별자": "Osprey Publishing, ISBN 978-1-78200-392-2",
+          "페이지·표·문서번호": "원문 세부 페이지·제원표 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005) 및 Robert A. Doughty, The Breaking Point (1990)",
+        "author": "Karl-Heinz Frieser (MGFA) / Robert A. Doughty",
+        "date": "1995 / 1990",
+        "url_or_id": "Naval Institute Press / Archon Books",
+        "locator": "원문 1940 기병 정찰·W15 TCC 교전 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005) 및 Robert A. Doughty, The Breaking Point (1990)",
+          "작성 주체": "Karl-Heinz Frieser (MGFA) / Robert A. Doughty",
+          "작성일": "1995 / 1990",
+          "URL 또는 식별자": "Naval Institute Press / Archon Books",
+          "페이지·표·문서번호": "원문 1940 기병 정찰·W15 TCC 교전 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Rearming the French (United States Army in World War II — Special Studies) 및 L'Armée française de la Libération 1943–1945",
+        "author": "Marcel Vigneras (US Army CMH) / Paul Gaujac",
+        "date": "1957 / 1984~1990",
+        "url_or_id": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+        "locator": "랜드리스 M8·M20·M3 Scout·Half-Track·M7 Priest 공여 통계표 원문 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Rearming the French (United States Army in World War II — Special Studies) 및 L'Armée française de la Libération 1943–1945",
+          "작성 주체": "Marcel Vigneras (US Army CMH) / Paul Gaujac",
+          "작성일": "1957 / 1984~1990",
+          "URL 또는 식별자": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+          "페이지·표·문서번호": "랜드리스 M8·M20·M3 Scout·Half-Track·M7 Priest 공여 통계표 원문 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 육군 기갑·정찰대 전투서열 및 1943~45 재건 프랑스군 장비 편제표",
+        "author": "프랑스 국방역사처 (SHD)",
+        "date": "1939 ~ 1945",
+        "url_or_id": "SHD Vincennes GR 7 N / GR 11 P / GR 34 N 시리즈",
+        "locator": "원문 문서번호·개별 인수 장부 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 육군 기갑·정찰대 전투서열 및 1943~45 재건 프랑스군 장비 편제표",
+          "작성 주체": "프랑스 국방역사처 (SHD)",
+          "작성일": "1939 ~ 1945",
+          "URL 또는 식별자": "SHD Vincennes GR 7 N / GR 11 P / GR 34 N 시리즈",
+          "페이지·표·문서번호": "원문 문서번호·개별 인수 장부 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+        "author": "Walter J. Spielberger",
+        "date": "1989 (재간)",
+        "url_or_id": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (UE 3,000대·Lorraine 37L Marder I 170대/sFH 13 94~102대·Panhard 178 철도개조 통계)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+          "작성 주체": "Walter J. Spielberger",
+          "작성일": "1989 (재간)",
+          "URL 또는 식별자": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (UE 3,000대·Lorraine 37L Marder I 170대/sFH 13 94~102대·Panhard 178 철도개조 통계)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "Panhard 178 (AMD 35) 1940년 총 생산량",
+        "출처별 수치": "Vauvillier·Danjou(S1·S2): 1940-06 휴전까지 약 527~551대 완성(이 중 1940-05-10 일선 배치 약 370~400여 대) / 일부 구문헌: 729대 또는 1,100대+ 혼기",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1940년 휴전 직전 미인도·무포탑 차체(약 20~30대), 점령기 비시 경찰용 소량 추가 조립분(약 64대 무포탑/기관총형), 그리고 전후 개량형 Panhard 178B(414대) 합산 여부 차이"
+      },
+      {
+        "항목": "Renault UE / UE2 총 생산량 및 독일 노획 수량",
+        "출처별 수치": "총 생산량: 약 5,100~5,168대(UE 약 2,848 + UE2 약 2,300여 대, S1·S2) / 독일 노획: 약 3,000대(S7) vs 일부 문헌 2,800~3,500대",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "4개 제조사(Renault·AMX·Berliet·Fouga)의 1940년 6월 마지막 주 출고분 집계 차이 및 독일군 노획 후 비전투 정비 폐기·부품 전용 차량 포함 여부 차이"
+      },
+      {
+        "항목": "Lorraine 37L (TRC) 생산량 및 독일 15cm 자주포 개조 수량",
+        "출처별 수치": "프랑스 총 생산량: 약 432대(S1·S2) vs 약 480대(S3, 미완성·38L 일부 혼산) / 독일 15cm sFH 13/1 개조: 94대(S7) vs 102대(일부 문헌)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "37L 보급트랙터와 38L 병력수송차(240대) 차체 생산 장부 경계 차이 및 베커 공창의 추가 개조·시제 차량 포함 여부 차이"
+      },
+      {
+        "항목": "1940-05~06 Laffly W15 TCC 생산 수량 및 전과",
+        "출처별 수치": "생산 수량: 약 70대(5-24~6-17, S1·S2; 당초 발주 50대+증산 20대) / 독일 전차·장갑차 격파 전과: 확인 보고 최소 28대+ ~ 일부 문헌 40대+",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1940년 6월 혼란기 후퇴 작전 중 다수 포대(BAC)의 전투일지 소실 및 손상·격파 중복 계상 차이"
+      },
+      {
+        "항목": "1943~45년 미국 랜드리스 대프랑스 비전차 기갑차량 인도량",
+        "출처별 수치": "Vigneras(S5)·Gaujac(S5): Half-Track 계열 약 2,300~2,800대+, M8 약 680~689대, M20 약 200~208대, M3 Scout Car 약 1,000~1,500대+, M7 Priest 약 180~210대",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "① 1945년 5월 종전 시점까지 유럽 전구 실전 배치분 한정 vs 1945년 8월 랜드리스 종료 시점까지 누적 선적분(신규 창설 사단·전투손실 보충분 포함) 집계 범위 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-160",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "linked_sources": [
+          "S6",
+          "S1",
+          "S2"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-160] SHD Vincennes(S6) 및 Vauvillier(S1)·Danjou(S2) 원문 직접 열람을 통한 Panhard 178(527 vs 551대 및 1940-05-10 부대별 배치), Renault UE/UE2(5,100~5,168대 제조사별 분배), Lorraine 37L/38L, Laffly W15 TCC(70대 포대별 전과)의 1차 생산·배치 장부 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-161",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "linked_sources": [
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-161] 미 육군 공식전사 Marcel Vigneras 《Rearming the French》(CMH Pub 11-6, S5) 부록 표 원문 열람을 통한 1943~45년 대프랑스 랜드리스 비전차 기갑차량(M8, M20, M3 Scout Car, M2/M3/M5/M9 Half-Track, M15/M16, M7 Priest)의 세부 형식별 정확한 인도 수량 검증 필요."
+      },
+      {
+        "issue_id": "ISSUE-162",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-162] 본 문서 수록 23개 항목(제식 17개 + 시제품·기획안 6개)의 공식 아카이브 사진 식별자(프랑스 ECPAD, 독일 Bundesarchiv, 미국 NARA, 영국 IWM 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+      },
+      {
+        "issue_id": "ISSUE-163",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_02-other-armored-vehicles",
+          "drive_url": "https://docs.google.com/document/d/1oF4gqf-g2mrD1rWglK4cadaE25z9mUJ3fuXvFX3F6uI/edit"
+        },
+        "linked_sources": [
+          "S7"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-163] 독일군 노획 프랑스 비전차 기갑차량(Renault UE 약 3,000대 중 3.7cm PaK·로켓 개조 수량, Lorraine 37L 기반 Marder I 170대 및 15cm sFH 13/1 94 vs 102대, Panhard 178 철도장갑차 43대)의 Spielberger(S7)·BA-MA 원문 통계 대조 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "equipment_technology",
+    "items": [
+      {
+        "entity_id": "ent-fr-02-001-panhard-178-amd-35-wh-f72a60",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록",
+        "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+        "name": "Panhard 178 (AMD 35), White-Laffly AMD 50, Laffly 80 AM, Panhard 165/175 TOE, Laffly S15 TOE, Berliet VUDB",
+        "display_name": "Panhard 178",
+        "native_name": "AMD 35",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "",
+        "specs": "",
+        "production_count": "",
+        "operators": "",
+        "notes": "본토 기병 DLM/GRDI 고속 수색(Panhard 178) 및 북아프리카·레반트·인도차이나 식민지 치안·정찰",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "대분류": "장륜 정찰·식민지 장갑차 (AMD / TOE)",
+          "주력 제식 기종명": "Panhard 178 (AMD 35), White-Laffly AMD 50, Laffly 80 AM, Panhard 165/175 TOE, Laffly S15 TOE, Berliet VUDB",
+          "세부 주요 변형 및 역할": "본토 기병 DLM/GRDI 고속 수색(Panhard 178) 및 북아프리카·레반트·인도차이나 식민지 치안·정찰",
+          "수록 절": "3.1절"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-002-amc-schneider-p16-ren-791d89",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록",
+        "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+        "name": "AMC Schneider P16, Renault UE / UE2, Lorraine 37L (TRC), Lorraine 38L (VBCP)",
+        "display_name": "AMC Schneider P16, Renault UE / UE2, Lorraine 37L",
+        "native_name": "TRC",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "",
+        "specs": "",
+        "production_count": "",
+        "operators": "",
+        "notes": "기병 반궤도 화력지원(P16), 보병 탄약·보급 장갑트랙터(UE), 전차 연료·보급(37L), 기계화보병 수송(38L)",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "대분류": "반궤도 전투차 및 궤도식 보급·병력수송차",
+          "주력 제식 기종명": "AMC Schneider P16, Renault UE / UE2, Lorraine 37L (TRC), Lorraine 38L (VBCP)",
+          "세부 주요 변형 및 역할": "기병 반궤도 화력지원(P16), 보병 탄약·보급 장갑트랙터(UE), 전차 연료·보급(37L), 기계화보병 수송(38L)",
+          "수록 절": "3.2절"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-003-laffly-w15-tcc-autoca-0776da",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록",
+        "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+        "name": "Laffly W15 TCC, Autocanon de 75mm (Mle 1897 탑재 트럭 / Conus)",
+        "display_name": "Mle 1897 탑재 트럭",
+        "native_name": "Laffly W15 TCC, Autocanon de 75mm",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "",
+        "specs": "",
+        "production_count": "",
+        "operators": "",
+        "notes": "1940-05~06 독일 기갑 저지용 47mm 긴급 차륜 구축전차(W15 TCC) 및 75mm 이동 대전차·대공포",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "대분류": "긴급 자주대전차포 및 대공 자주포",
+          "주력 제식 기종명": "Laffly W15 TCC, Autocanon de 75mm (Mle 1897 탑재 트럭 / Conus)",
+          "세부 주요 변형 및 역할": "1940-05~06 독일 기갑 저지용 47mm 긴급 차륜 구축전차(W15 TCC) 및 75mm 이동 대전차·대공포",
+          "수록 절": "3.3절"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-004-m8-greyhound-m20-m3-s-e2e008",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록",
+        "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+        "name": "M8 Greyhound / M20, M3 Scout Car, M2/M3/M5/M9 Half-Track(M15/M16 포함), M7 Priest, Universal Carrier / Humber / Daimler",
+        "display_name": "M15",
+        "native_name": "M8 Greyhound / M20, M3 Scout Car, M2/M3/M5/M9 Half-Track",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "",
+        "specs": "",
+        "production_count": "",
+        "operators": "",
+        "notes": "제2기갑사단(2e DB)·제1군 정찰, 기계화보병 수송, 자주포병(105mm), 자주대공 방어",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "대분류": "자유프랑스군 미·영 공여 비전차 기갑차 (1941~1945)",
+          "주력 제식 기종명": "M8 Greyhound / M20, M3 Scout Car, M2/M3/M5/M9 Half-Track(M15/M16 포함), M7 Priest, Universal Carrier / Humber / Daimler",
+          "세부 주요 변형 및 역할": "제2기갑사단(2e DB)·제1군 정찰, 기계화보병 수송, 자주포병(105mm), 자주대공 방어",
+          "수록 절": "3.4절"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-005-panhard-178-47mm-전후-1-a56d2c",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "1.2 전체 프랑스 전차 제외 기갑장비 마스터 목록",
+        "anchor_id": "tb-fr-02-1-2-전체-프랑스-전차-제외-기갑장비-마스터-목록",
+        "name": "Panhard 178 47mm(전후 178B), Panhard AM 40 P (201), Gendron-SOMUA AM 39, SOMUA SAu 40, Lorraine 39L/47mm, 장갑열차 잔존",
+        "display_name": "전후 178B",
+        "native_name": "Panhard 178 47mm",
+        "deployment_status": "계획",
+        "manufacturer": "",
+        "service_entry": "",
+        "specs": "",
+        "production_count": "",
+        "operators": "",
+        "notes": "1940-06 휴전으로 양산 무산된 차세대 8x8 장갑차·75mm 자주포 시제군(제식 양산군과 엄격 분리)",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "대분류": "시제품 · 극소수 선행형 및 설계 기획안",
+          "주력 제식 기종명": "Panhard 178 47mm(전후 178B), Panhard AM 40 P (201), Gendron-SOMUA AM 39, SOMUA SAu 40, Lorraine 39L/47mm, 장갑열차 잔존",
+          "세부 주요 변형 및 역할": "1940-06 휴전으로 양산 무산된 차세대 8x8 장갑차·75mm 자주포 시제군(제식 양산군과 엄격 분리)",
+          "수록 절": "4절"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-006-panhard-178-amd-35-주력-08cd62",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "Panhard 178 (AMD 35) (주력 4x4 정찰장갑차)",
+        "display_name": "Panhard 178",
+        "native_name": "AMD 35",
+        "deployment_status": "제식",
+        "manufacturer": "Panhard & Levassor (파리) / APX (포탑 APX-3)",
+        "service_entry": "1940-05-10 ~ 06 (제1·2·3 DLM·DLC·GRDI 전 전선 수색) / 1941 (시리아) / 1944~45 (자유프랑스 재노획·인도차이나)",
+        "specs": "25mm SA 35 L/47.2 고속 대전차포 1문(500m 약 40mm 관통) + 동축 7.5mm MAC 31 1정 / 리벳 장갑 전면 18~20mm·포탑 26mm / 약 8.2t, 4x4, Panhard 4기통 105마력, 최대 72km/h(후진 42km/h, 전·후방 복수 조종석), 항속 300km, 승무원 4명(2인 포탑, ER 29/26 ter 무전기)",
+        "production_count": "약 527~551대 (1937~1940-06; 1940-05-10 기준 약 370~400여 대 일선 배치; 전후 개량형 178B 414대 별도)",
+        "operators": "프랑스(제3공화국·비시·자유프랑스), 독일 노획 약 190~200대(Panzerspähwagen P 204(f) — 동부전선·발칸·철도 순찰용 궤도개조 Schienenpanzer 43대 운용)",
+        "notes": "1940년 유럽 최우수 4x4 장륜 장갑차. 2인 포탑·우수한 25mm 대전차포·72km/h 고속·후방 조종석·무선 표준화를 모두 달성해 1940년 5월 벨기에·프랑스 수색전에서 독일 경전차·장갑차를 상대로 압도적 전술 성능을 발휘. 단, 4x4 구조상 험지 야지 주파력은 반궤도·전차 대비 제한적이었고, 독일군은 노획분 다수를 소련 전선 정찰 및 철도 경비용 장갑궤도차로 활용 [S1, S2, S4, S7]",
+        "archive_photo_raw": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Panhard 178 (AMD 35) (주력 4x4 정찰장갑차)",
+          "생산기업": "Panhard & Levassor (파리) / APX (포탑 APX-3)",
+          "실전 투입": "1940-05-10 ~ 06 (제1·2·3 DLM·DLC·GRDI 전 전선 수색) / 1941 (시리아) / 1944~45 (자유프랑스 재노획·인도차이나)",
+          "주무장 / 장갑 / 성능": "25mm SA 35 L/47.2 고속 대전차포 1문(500m 약 40mm 관통) + 동축 7.5mm MAC 31 1정 / 리벳 장갑 전면 18~20mm·포탑 26mm / 약 8.2t, 4x4, Panhard 4기통 105마력, 최대 72km/h(후진 42km/h, 전·후방 복수 조종석), 항속 300km, 승무원 4명(2인 포탑, ER 29/26 ter 무전기)",
+          "생산량 (추정 범위)": "약 527~551대 (1937~1940-06; 1940-05-10 기준 약 370~400여 대 일선 배치; 전후 개량형 178B 414대 별도)",
+          "운용국가 (노획 포함)": "프랑스(제3공화국·비시·자유프랑스), 독일 노획 약 190~200대(Panzerspähwagen P 204(f) — 동부전선·발칸·철도 순찰용 궤도개조 Schienenpanzer 43대 운용)",
+          "특징 및 특이사항": "1940년 유럽 최우수 4x4 장륜 장갑차. 2인 포탑·우수한 25mm 대전차포·72km/h 고속·후방 조종석·무선 표준화를 모두 달성해 1940년 5월 벨기에·프랑스 수색전에서 독일 경전차·장갑차를 상대로 압도적 전술 성능을 발휘. 단, 4x4 구조상 험지 야지 주파력은 반궤도·전차 대비 제한적이었고, 독일군은 노획분 다수를 소련 전선 정찰 및 철도 경비용 장갑궤도차로 활용 [S1, S2, S4, S7]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-007-white-laffly-amd-50-l-d74f78",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "White-Laffly AMD 50 (Laffly 50 AM)",
+        "display_name": "White-Laffly AMD 50",
+        "native_name": "Laffly 50 AM",
+        "deployment_status": "제식",
+        "manufacturer": "White(원차체) / Laffly·Vincennes (1932~34 개장)",
+        "service_entry": "1933~40 (본토 GRDI 일부 및 북아프리카·레반트·인도차이나) / 1940-05~06 (본토 제한 투입) / 1941 (시리아)",
+        "specs": "37mm SA 18 L/21 1문 + 7.5mm MAC 31 1정(전후 반대 배치) / 장갑 6~8mm / 약 6.4~6.8t, 4x2, Laffly 4기통 50마력, 최대 60km/h, 항속 300km, 승무원 4명",
+        "production_count": "98대 (1차 대전기 미제 White TBC 장갑차 차체를 1932~34년 Laffly 새시로 현대화 개장)",
+        "operators": "프랑스(제3공화국·비시 북아프리카·레반트·인도차이나)",
+        "notes": "노후한 1918년형 White 장갑차의 장갑 차체를 Laffly 신형 엔진·트럭 차대에 얹어 수명을 연장한 과도기 장갑차. Panhard 178 배치 후 대다수가 식민지로 이관되었으나 1940년 5월 일부 기병·정찰대에 남아 실전 교전 [S1, S2, S4]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "White-Laffly AMD 50 (Laffly 50 AM)",
+          "생산기업": "White(원차체) / Laffly·Vincennes (1932~34 개장)",
+          "실전 투입": "1933~40 (본토 GRDI 일부 및 북아프리카·레반트·인도차이나) / 1940-05~06 (본토 제한 투입) / 1941 (시리아)",
+          "주무장 / 장갑 / 성능": "37mm SA 18 L/21 1문 + 7.5mm MAC 31 1정(전후 반대 배치) / 장갑 6~8mm / 약 6.4~6.8t, 4x2, Laffly 4기통 50마력, 최대 60km/h, 항속 300km, 승무원 4명",
+          "생산량 (추정 범위)": "98대 (1차 대전기 미제 White TBC 장갑차 차체를 1932~34년 Laffly 새시로 현대화 개장)",
+          "운용국가 (노획 포함)": "프랑스(제3공화국·비시 북아프리카·레반트·인도차이나)",
+          "특징 및 특이사항": "노후한 1918년형 White 장갑차의 장갑 차체를 Laffly 신형 엔진·트럭 차대에 얹어 수명을 연장한 과도기 장갑차. Panhard 178 배치 후 대다수가 식민지로 이관되었으나 1940년 5월 일부 기병·정찰대에 남아 실전 교전 [S1, S2, S4]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-008-laffly-80-am-amd-80",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "Laffly 80 AM (AMD 80)",
+        "display_name": "Laffly 80 AM",
+        "native_name": "AMD 80",
+        "deployment_status": "제식",
+        "manufacturer": "Laffly / Vincennes",
+        "service_entry": "1934 ~ 1943 (주로 북아프리카 모로코·알제리·튀니지 배치; 1942-11 토치 작전·튀니지 교전)",
+        "specs": "13.2mm Hotchkiss 중기관총 1정 + 7.5mm MAC 31 1정 / 장갑 7~20mm / 약 7.5t, 4x2, Laffly 6기통 80마력, 최대 70~80km/h, 항속 400km, 승무원 4명",
+        "production_count": "28대 (1934~1935; Panhard 178 채택으로 소량 생산 종료)",
+        "operators": "프랑스(주로 북아프리카 주둔; 1942~43 튀니지 자유프랑스 운용)",
+        "notes": "50 AM을 80마력 6기통 엔진과 13.2mm 중기관총 포탑으로 개량한 고속 장륜 장갑차. 본토 주력은 4x4 Panhard 178에 넘겨주고 북아프리카 식민지 기동부대에서 운용 [S1, S2, S4]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Laffly 80 AM (AMD 80)",
+          "생산기업": "Laffly / Vincennes",
+          "실전 투입": "1934 ~ 1943 (주로 북아프리카 모로코·알제리·튀니지 배치; 1942-11 토치 작전·튀니지 교전)",
+          "주무장 / 장갑 / 성능": "13.2mm Hotchkiss 중기관총 1정 + 7.5mm MAC 31 1정 / 장갑 7~20mm / 약 7.5t, 4x2, Laffly 6기통 80마력, 최대 70~80km/h, 항속 400km, 승무원 4명",
+          "생산량 (추정 범위)": "28대 (1934~1935; Panhard 178 채택으로 소량 생산 종료)",
+          "운용국가 (노획 포함)": "프랑스(주로 북아프리카 주둔; 1942~43 튀니지 자유프랑스 운용)",
+          "특징 및 특이사항": "50 AM을 80마력 6기통 엔진과 13.2mm 중기관총 포탑으로 개량한 고속 장륜 장갑차. 본토 주력은 4x4 Panhard 178에 넘겨주고 북아프리카 식민지 기동부대에서 운용 [S1, S2, S4]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-009-panhard-165-175-toe-amd-toe",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "Panhard 165 / 175 TOE (AMD TOE)",
+        "display_name": "Panhard 165 / 175 TOE",
+        "native_name": "AMD TOE",
+        "deployment_status": "제식",
+        "manufacturer": "Panhard & Levassor",
+        "service_entry": "1931 ~ 1943 (북아프리카 모로코·알제리·시리아; 1941 시리아·1942 토치·1943 튀니지 교전)",
+        "specs": "37mm SA 18 L/21 1문 + 7.5mm 기관총 1정 / 장갑 6~9mm / 약 6.8t, 4x2, Panhard 86마력, 최대 75km/h, 항속 600km, 승무원 4명",
+        "production_count": "59대 (165 TOE 19대 + 175 TOE 40대; 1930~1933)",
+        "operators": "프랑스(외인부대·아프리카엽기병연대 모로코·시리아 배치)",
+        "notes": "해외 작전전구(Théâtres d'Opérations Extérieurs, TOE) 전용 사막 장거리 정찰장갑차. 600km 장거리 항속력과 사막 냉각 설비로 식민지 치안 및 1941~43년 북아프리카·시리아 전역에 투입 [S1, S2]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Panhard 165 / 175 TOE (AMD TOE)",
+          "생산기업": "Panhard & Levassor",
+          "실전 투입": "1931 ~ 1943 (북아프리카 모로코·알제리·시리아; 1941 시리아·1942 토치·1943 튀니지 교전)",
+          "주무장 / 장갑 / 성능": "37mm SA 18 L/21 1문 + 7.5mm 기관총 1정 / 장갑 6~9mm / 약 6.8t, 4x2, Panhard 86마력, 최대 75km/h, 항속 600km, 승무원 4명",
+          "생산량 (추정 범위)": "59대 (165 TOE 19대 + 175 TOE 40대; 1930~1933)",
+          "운용국가 (노획 포함)": "프랑스(외인부대·아프리카엽기병연대 모로코·시리아 배치)",
+          "특징 및 특이사항": "해외 작전전구(Théâtres d'Opérations Extérieurs, TOE) 전용 사막 장거리 정찰장갑차. 600km 장거리 항속력과 사막 냉각 설비로 식민지 치안 및 1941~43년 북아프리카·시리아 전역에 투입 [S1, S2]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-010-laffly-s15-toe-6x6-식민-138d1f",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "Laffly S15 TOE (6x6 식민지 경장갑 정찰차)",
+        "display_name": "6x6 식민지 경장갑 정찰차",
+        "native_name": "Laffly S15 TOE",
+        "deployment_status": "계획",
+        "manufacturer": "Laffly",
+        "service_entry": "1937 ~ 1943 (서아프리카·북아프리카·레반트·인도차이나)",
+        "specs": "7.5mm FM 24/29 또는 MAC 31 기관총 1정(소형 포탑) / 경장갑 7~9mm / 약 4.6t, 6x6(전방 보조롤러 포함 험지 주파), Hotchkiss 55마력, 최대 65~72km/h, 항속 600km, 승무원 3명",
+        "production_count": "45대 (1936~1938; 추가 발주분은 1940년 미완성)",
+        "operators": "프랑스(세네갈·모로코·알제리·시리아·인도차이나 배치)",
+        "notes": "Laffly 특유의 6x6 전륜구동 및 차체 전방·중앙 보조 험지 롤러를 채택해 사막·비포장 도로 주파력이 뛰어났으나 소총탄 방호 수준의 경장갑·기관총 무장으로 정규 기갑전에는 부적합 [S1, S2]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Laffly S15 TOE (6x6 식민지 경장갑 정찰차)",
+          "생산기업": "Laffly",
+          "실전 투입": "1937 ~ 1943 (서아프리카·북아프리카·레반트·인도차이나)",
+          "주무장 / 장갑 / 성능": "7.5mm FM 24/29 또는 MAC 31 기관총 1정(소형 포탑) / 경장갑 7~9mm / 약 4.6t, 6x6(전방 보조롤러 포함 험지 주파), Hotchkiss 55마력, 최대 65~72km/h, 항속 600km, 승무원 3명",
+          "생산량 (추정 범위)": "45대 (1936~1938; 추가 발주분은 1940년 미완성)",
+          "운용국가 (노획 포함)": "프랑스(세네갈·모로코·알제리·시리아·인도차이나 배치)",
+          "특징 및 특이사항": "Laffly 특유의 6x6 전륜구동 및 차체 전방·중앙 보조 험지 롤러를 채택해 사막·비포장 도로 주파력이 뛰어났으나 소총탄 방호 수준의 경장갑·기관총 무장으로 정규 기갑전에는 부적합 [S1, S2]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-011-berliet-vudb-vudb4-4x-6c02e3",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.1 장륜 정찰 및 식민지 장갑차군 (Automitrailleuses de Découverte & TOE)",
+        "anchor_id": "tb-fr-02-3-1-장륜-정찰-및-식민지-장갑차군-automitrailleuses-de-5052e0",
+        "name": "Berliet VUDB / VUDB4 (4x4 경장갑 정찰·수송차)",
+        "display_name": "4x4 경장갑 정찰·수송차",
+        "native_name": "Berliet VUDB / VUDB4",
+        "deployment_status": "제식",
+        "manufacturer": "Berliet (리옹)",
+        "service_entry": "1931 ~ 1942 (알제리·모로코·레반트 및 벨기에군 1940-05 교전)",
+        "specs": "7.5mm 기관총 1~2정(오픈탑/기관총거치대) / 경장갑 7mm / 약 5.2t, 4x4, Berliet 4기통 50마력, 최대 68km/h, 승무원 4~6명",
+        "production_count": "약 50여 대 (프랑스 식민지용 VUDB 약 4~12대 + 벨기에 수출 VUDB4 약 40~50대)",
+        "operators": "프랑스(아프리카), 벨기에(1940-05 아덴엽병대 운용)",
+        "notes": "경량 4x4 무포탑 장갑 정찰·병력수송차. 프랑스 본토에서는 극소수 시험·식민지 배치에 머물렀으나 벨기에군에 수출되어 1940년 아르덴 지연전에 투입 [S1, S2]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Berliet VUDB / VUDB4 (4x4 경장갑 정찰·수송차)",
+          "생산기업": "Berliet (리옹)",
+          "실전 투입": "1931 ~ 1942 (알제리·모로코·레반트 및 벨기에군 1940-05 교전)",
+          "주무장 / 장갑 / 성능": "7.5mm 기관총 1~2정(오픈탑/기관총거치대) / 경장갑 7mm / 약 5.2t, 4x4, Berliet 4기통 50마력, 최대 68km/h, 승무원 4~6명",
+          "생산량 (추정 범위)": "약 50여 대 (프랑스 식민지용 VUDB 약 4~12대 + 벨기에 수출 VUDB4 약 40~50대)",
+          "운용국가 (노획 포함)": "프랑스(아프리카), 벨기에(1940-05 아덴엽병대 운용)",
+          "특징 및 특이사항": "경량 4x4 무포탑 장갑 정찰·병력수송차. 프랑스 본토에서는 극소수 시험·식민지 배치에 머물렀으나 벨기에군에 수출되어 1940년 아르덴 지연전에 투입 [S1, S2]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-012-amc-schneider-p16-cit-497d86",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)",
+        "anchor_id": "tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc",
+        "name": "AMC Schneider P16 (Citroën-Kégresse M29) (반궤도 전투장갑차)",
+        "display_name": "AMC Schneider P16",
+        "native_name": "Citroën-Kégresse M29",
+        "deployment_status": "제식",
+        "manufacturer": "Citroën (케그레스 반궤도 차대) / Schneider (장갑 차체·포탑)",
+        "service_entry": "1940-05 ~ 06 (제1·3 DLM 및 기병 정찰단 GRDI 배치, 벨기에·프랑스 교전)",
+        "specs": "37mm SA 18 L/21 1문 + 동축 7.5mm Reibel 1정 / 리벳 장갑 11.4mm / 약 6.8t, 반궤도(고무 궤도), Panhard 60마력, 최대 50km/h, 항속 250km, 승무원 3명(전·후진 조종)",
+        "production_count": "정확히 100대 (1929~1931 생산; 1940-05 약 50~60여 대 현역 가동)",
+        "operators": "프랑스, 독일 노획 소수(Panzerspähwagen Kégresse P 204(f) 치안·훈련용)",
+        "notes": "케그레스 고무 반궤도 시스템을 채택한 프랑스 기병대 최초의 본격 전투장갑차(AMC). 1940년 기준 이미 노후화되어 엔진 출력 부족·고무 궤도 마모·11mm 얇은 장갑·단포신 37mm 한계를 드러냈으나 Panhard 178 보급이 덜 된 기병 정찰부대에서 실전 투입 [S1, S2, S4]",
+        "archive_photo_raw": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "AMC Schneider P16 (Citroën-Kégresse M29) (반궤도 전투장갑차)",
+          "생산기업": "Citroën (케그레스 반궤도 차대) / Schneider (장갑 차체·포탑)",
+          "실전 투입": "1940-05 ~ 06 (제1·3 DLM 및 기병 정찰단 GRDI 배치, 벨기에·프랑스 교전)",
+          "주무장 / 장갑 / 성능": "37mm SA 18 L/21 1문 + 동축 7.5mm Reibel 1정 / 리벳 장갑 11.4mm / 약 6.8t, 반궤도(고무 궤도), Panhard 60마력, 최대 50km/h, 항속 250km, 승무원 3명(전·후진 조종)",
+          "생산량 (추정 범위)": "정확히 100대 (1929~1931 생산; 1940-05 약 50~60여 대 현역 가동)",
+          "운용국가 (노획 포함)": "프랑스, 독일 노획 소수(Panzerspähwagen Kégresse P 204(f) 치안·훈련용)",
+          "특징 및 특이사항": "케그레스 고무 반궤도 시스템을 채택한 프랑스 기병대 최초의 본격 전투장갑차(AMC). 1940년 기준 이미 노후화되어 엔진 출력 부족·고무 궤도 마모·11mm 얇은 장갑·단포신 37mm 한계를 드러냈으나 Panhard 178 보급이 덜 된 기병 정찰부대에서 실전 투입 [S1, S2, S4]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-013-renault-ue-ue2-chenil-f850fb",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)",
+        "anchor_id": "tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc",
+        "name": "Renault UE & UE2 (Chenillette de ravitaillement d'infanterie) (궤도식 보병 장갑 보급트랙터)",
+        "display_name": "Renault UE & UE2",
+        "native_name": "Chenillette de ravitaillement d'infanterie",
+        "deployment_status": "제식",
+        "manufacturer": "Renault (주력), AMX, Berliet, Fouga",
+        "service_entry": "1939-09 ~ 1940-06 (프랑스 보병사단·연대 전 부대 표준 배치) / 1940~45 (독일·이탈리아·루마니아 대규모 전용)",
+        "specs": "기본형 비무장(극소수 수출·개조형 7.5mm 기관총 포탑/거치대) / 리벳 장갑 7~9mm(소총탄·포탄 파편 방호) / 약 2.64t(초소형, 전고 1.25m), Renault 4기통 38마력, 최대 30km/h, 항속 100km, 승무원 2명(머리 위 반구형 방탄 덮개) + 후방 장갑 적재함(350kg) 및 전용 궤도식 장갑 트레일러(600kg) 견인",
+        "production_count": "약 5,100~5,168대 (1932~1940-06; UE 약 2,848대 + 개량 변속기 UE2 약 2,300여 대 — 1940년 프랑스 최다 생산 장갑차량)",
+        "operators": "프랑스(보병연대 대전차포 견인·탄약 보급), 독일 노획 약 3,000대(Infanterieschlepper UE 630(f) — 3.7cm PaK 36 자주포 약 700대·28/32cm Wurfrahmen 로켓발사차·비행장 견인차 개조), 이탈리아·루마니아·자유프랑스·태국",
+        "notes": "영국 Bren Carrier에 대응하는 프랑스 보병 최전선 탄약·식량·25mm 대전차포 견인용 초소형 장갑 트랙터. 극도로 낮은 차고(1.25m)로 포화 속 전선 보급에 탁월했으나 무장이 전혀 없어 기습 시 자위 능력 전무. 독일군이 약 3,000대를 노획해 대전차자주포·로켓차량·포병 견인차로 종전까지 광범위하게 활용 [S1, S2, S3, S7]",
+        "archive_photo_raw": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Renault UE & UE2 (Chenillette de ravitaillement d'infanterie) (궤도식 보병 장갑 보급트랙터)",
+          "생산기업": "Renault (주력), AMX, Berliet, Fouga",
+          "실전 투입": "1939-09 ~ 1940-06 (프랑스 보병사단·연대 전 부대 표준 배치) / 1940~45 (독일·이탈리아·루마니아 대규모 전용)",
+          "주무장 / 장갑 / 성능": "기본형 비무장(극소수 수출·개조형 7.5mm 기관총 포탑/거치대) / 리벳 장갑 7~9mm(소총탄·포탄 파편 방호) / 약 2.64t(초소형, 전고 1.25m), Renault 4기통 38마력, 최대 30km/h, 항속 100km, 승무원 2명(머리 위 반구형 방탄 덮개) + 후방 장갑 적재함(350kg) 및 전용 궤도식 장갑 트레일러(600kg) 견인",
+          "생산량 (추정 범위)": "약 5,100~5,168대 (1932~1940-06; UE 약 2,848대 + 개량 변속기 UE2 약 2,300여 대 — 1940년 프랑스 최다 생산 장갑차량)",
+          "운용국가 (노획 포함)": "프랑스(보병연대 대전차포 견인·탄약 보급), 독일 노획 약 3,000대(Infanterieschlepper UE 630(f) — 3.7cm PaK 36 자주포 약 700대·28/32cm Wurfrahmen 로켓발사차·비행장 견인차 개조), 이탈리아·루마니아·자유프랑스·태국",
+          "특징 및 특이사항": "영국 Bren Carrier에 대응하는 프랑스 보병 최전선 탄약·식량·25mm 대전차포 견인용 초소형 장갑 트랙터. 극도로 낮은 차고(1.25m)로 포화 속 전선 보급에 탁월했으나 무장이 전혀 없어 기습 시 자위 능력 전무. 독일군이 약 3,000대를 노획해 대전차자주포·로켓차량·포병 견인차로 종전까지 광범위하게 활용 [S1, S2, S3, S7]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-014-lorraine-37l-tracteur-8549e4",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)",
+        "anchor_id": "tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc",
+        "name": "Lorraine 37L (Tracteur blindé 37L / TRC) (궤도식 전차 보급 장갑트랙터)",
+        "display_name": "Lorraine 37L",
+        "native_name": "Tracteur blindé 37L / TRC",
+        "deployment_status": "제식",
+        "manufacturer": "Lorraine-Dietrich (바녜르-드-비고르·아르장퇴유), Fouga",
+        "service_entry": "1940-05 ~ 06 (기갑사단 DCR·DLM·전차대대 연료/탄약 보급) / 1941~45 (독일군 대규모 자주포 개조)",
+        "specs": "비무장 / 리벳 장갑 9~12mm / 약 5.2~6.2t, Delahaye 6기통 70마력, 최대 35km/h, 항속 137km, 승무원 2명 + 후방 적재함(810kg) 및 전용 궤도식 장갑 연료트레일러(565L 급유펌프 탑재) 견인",
+        "production_count": "약 432~480대 (1939~1940-06; 1940-05-10 기준 약 212~300여 대 배치)",
+        "operators": "프랑스, 독일 노획 약 300~360대(Munitionstransportkraftwagen Lorraine 37L(f) → Marder I 7.5cm PaK 40 자주포 170대, 15cm sFH 13/1 자주포 94~102대, 10.5cm leFH 18/4 자주포 12대, 관측차 30대 개조)",
+        "notes": "연료 소모가 극심한 Char B1 bis 등 프랑스 전차부대에 전선 야지 급유·탄약 보급을 제공하기 위해 개발된 고속 궤도식 장갑 보급차. 견고한 현가장치와 높은 신뢰성 덕분에 1940년 이후 독일군이 차체를 노획해 알프레트 베커 소령 공창에서 280대 이상을 주력 대전차·야포 자주포(Marder I 등)로 개조해 동부전선과 노르망디에 투입 [S1, S2, S3, S7]",
+        "archive_photo_raw": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Lorraine 37L (Tracteur blindé 37L / TRC) (궤도식 전차 보급 장갑트랙터)",
+          "생산기업": "Lorraine-Dietrich (바녜르-드-비고르·아르장퇴유), Fouga",
+          "실전 투입": "1940-05 ~ 06 (기갑사단 DCR·DLM·전차대대 연료/탄약 보급) / 1941~45 (독일군 대규모 자주포 개조)",
+          "주무장 / 장갑 / 성능": "비무장 / 리벳 장갑 9~12mm / 약 5.2~6.2t, Delahaye 6기통 70마력, 최대 35km/h, 항속 137km, 승무원 2명 + 후방 적재함(810kg) 및 전용 궤도식 장갑 연료트레일러(565L 급유펌프 탑재) 견인",
+          "생산량 (추정 범위)": "약 432~480대 (1939~1940-06; 1940-05-10 기준 약 212~300여 대 배치)",
+          "운용국가 (노획 포함)": "프랑스, 독일 노획 약 300~360대(Munitionstransportkraftwagen Lorraine 37L(f) → Marder I 7.5cm PaK 40 자주포 170대, 15cm sFH 13/1 자주포 94~102대, 10.5cm leFH 18/4 자주포 12대, 관측차 30대 개조)",
+          "특징 및 특이사항": "연료 소모가 극심한 Char B1 bis 등 프랑스 전차부대에 전선 야지 급유·탄약 보급을 제공하기 위해 개발된 고속 궤도식 장갑 보급차. 견고한 현가장치와 높은 신뢰성 덕분에 1940년 이후 독일군이 차체를 노획해 알프레트 베커 소령 공창에서 280대 이상을 주력 대전차·야포 자주포(Marder I 등)로 개조해 동부전선과 노르망디에 투입 [S1, S2, S3, S7]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-015-lorraine-38l-vbcp-38l-8c4756",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.2 반궤도 전투차 및 궤도식 장갑 보급트랙터·병력수송차군 (AMC 반궤도 · Chenillettes · VBCP)",
+        "anchor_id": "tb-fr-02-3-2-반궤도-전투차-및-궤도식-장갑-보급트랙터-병력수송차군-amc-반궤도-5716cc",
+        "name": "Lorraine 38L (VBCP 38L — Voiture blindée de chasseurs portés) (궤도식 장갑 병력수송차)",
+        "display_name": "Lorraine 38L",
+        "native_name": "VBCP 38L — Voiture blindée de chasseurs portés",
+        "deployment_status": "제식",
+        "manufacturer": "Lorraine-Dietrich / Fouga",
+        "service_entry": "1940-05 ~ 06 (제1·2·3·4예비기갑사단 DCR 기계화보병대대 BCP 배치)",
+        "specs": "기본 무장 없음(탑승 보병 경기관총·소총 사격; 일부 개조형 방어 기관총) / 리벳 장갑 9mm / 약 7.7t(트레일러 별도), Delahaye 70마력, 최대 35km/h, 승무원 2명 + 보병 4명(차체) + 전용 궤도식 장갑 트레일러 보병 6명(총 1개 분대 10명 수송)",
+        "production_count": "약 240대 (1939~1940-06; 1940-05-10 기준 약 150~200여 대 배치)",
+        "operators": "프랑스(제1~4 DCR), 독일 노획 다수(병력수송·포병견인·자주포 전용)",
+        "notes": "37L 차체를 개조한 프랑스 육군 최초의 본격 궤도식 장갑 병력수송차(APC). 차체 4명 + 견인 장갑 트레일러 6명으로 기계화보병 분대를 Char B1 전차와 동일 야지 속도로 운반했으나, 독일 Sd.Kfz. 251과 달리 2량 분리 구조로 승하차·전투 중 협동에 제약이 있었고 생산 수량(240대)이 절대 부족 [S1, S2, S3]",
+        "archive_photo_raw": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Lorraine 38L (VBCP 38L — Voiture blindée de chasseurs portés) (궤도식 장갑 병력수송차)",
+          "생산기업": "Lorraine-Dietrich / Fouga",
+          "실전 투입": "1940-05 ~ 06 (제1·2·3·4예비기갑사단 DCR 기계화보병대대 BCP 배치)",
+          "주무장 / 장갑 / 성능": "기본 무장 없음(탑승 보병 경기관총·소총 사격; 일부 개조형 방어 기관총) / 리벳 장갑 9mm / 약 7.7t(트레일러 별도), Delahaye 70마력, 최대 35km/h, 승무원 2명 + 보병 4명(차체) + 전용 궤도식 장갑 트레일러 보병 6명(총 1개 분대 10명 수송)",
+          "생산량 (추정 범위)": "약 240대 (1939~1940-06; 1940-05-10 기준 약 150~200여 대 배치)",
+          "운용국가 (노획 포함)": "프랑스(제1~4 DCR), 독일 노획 다수(병력수송·포병견인·자주포 전용)",
+          "특징 및 특이사항": "37L 차체를 개조한 프랑스 육군 최초의 본격 궤도식 장갑 병력수송차(APC). 차체 4명 + 견인 장갑 트레일러 6명으로 기계화보병 분대를 Char B1 전차와 동일 야지 속도로 운반했으나, 독일 Sd.Kfz. 251과 달리 2량 분리 구조로 승하차·전투 중 협동에 제약이 있었고 생산 수량(240대)이 절대 부족 [S1, S2, S3]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / Bundesarchiv 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-016-laffly-w15-tcc-chasse-e05a62",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.3 1940년 긴급 차륜 자주대전차포 및 대공·대전차 자주포군 (Chasseurs de chars & Autocanons)",
+        "anchor_id": "tb-fr-02-3-3-1940년-긴급-차륜-자주대전차포-및-대공-대전차-자주포군-chas-b373ec",
+        "name": "Laffly W15 TCC (Chasseur de chars) (6x6 차륜 자주대전차포)",
+        "display_name": "Laffly W15 TCC",
+        "native_name": "Chasseur de chars",
+        "deployment_status": "제식",
+        "manufacturer": "Laffly (6x6 저상 차대) / APX (47mm 포 및 경장갑 개조)",
+        "service_entry": "1940-05-24 ~ 06-25 (제51~55·57~61 자주대전차포대 BAC — 솜·엔·우아즈강 방어전 및 후퇴전)",
+        "specs": "47mm SA 37 L/53 초고속 대전차포 1문(후방 지향 탑재, 1,000m 약 60~80mm 관통 — 1940년 세계 최강급 대전차포) + 7.5mm 경기관총 / 운전석·포방패 부분 경장갑(7~15mm) / 약 4.8t, 6x6(보조롤러), Hotchkiss 55마력, 최대 48km/h, 승무원 4~5명",
+        "production_count": "약 70대 (1940-05-17 긴급 발주 후 불과 3주 만에 5-24~6-17 집중 생산·전선 투입)",
+        "operators": "프랑스(긴급 편성 자주대전차포대 BAC)",
+        "notes": "1940년 5월 독일 기갑 돌파에 대응해 저상 6x6 포병견인차(W15 T)에 당대 최강 47mm SA 37 대전차포를 긴급 결합한 프랑스판 차륜 구축전차. 얇은 방호력과 후방 사격 구조에도 불구하고 높은 기동성과 압도적 47mm 관통력으로 6월 방어전에서 불과 수십 대로 **독일 전차·장갑차 수십 대(일부 기록 28~40대+)**를 격파하며 뛰어난 가성비 입증 [S1, S2, S4]",
+        "archive_photo_raw": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Laffly W15 TCC (Chasseur de chars) (6x6 차륜 자주대전차포)",
+          "생산기업": "Laffly (6x6 저상 차대) / APX (47mm 포 및 경장갑 개조)",
+          "실전 투입": "1940-05-24 ~ 06-25 (제51~55·57~61 자주대전차포대 BAC — 솜·엔·우아즈강 방어전 및 후퇴전)",
+          "주무장 / 장갑 / 성능": "47mm SA 37 L/53 초고속 대전차포 1문(후방 지향 탑재, 1,000m 약 60~80mm 관통 — 1940년 세계 최강급 대전차포) + 7.5mm 경기관총 / 운전석·포방패 부분 경장갑(7~15mm) / 약 4.8t, 6x6(보조롤러), Hotchkiss 55마력, 최대 48km/h, 승무원 4~5명",
+          "생산량 (추정 범위)": "약 70대 (1940-05-17 긴급 발주 후 불과 3주 만에 5-24~6-17 집중 생산·전선 투입)",
+          "운용국가": "프랑스(긴급 편성 자주대전차포대 BAC)",
+          "특징 및 특이사항": "1940년 5월 독일 기갑 돌파에 대응해 저상 6x6 포병견인차(W15 T)에 당대 최강 47mm SA 37 대전차포를 긴급 결합한 프랑스판 차륜 구축전차. 얇은 방호력과 후방 사격 구조에도 불구하고 높은 기동성과 압도적 47mm 관통력으로 6월 방어전에서 불과 수십 대로 **독일 전차·장갑차 수십 대(일부 기록 28~40대+)**를 격파하며 뛰어난 가성비 입증 [S1, S2, S4]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / SHD 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-017-autocanon-de-75mm-mle-6572d0",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.3 1940년 긴급 차륜 자주대전차포 및 대공·대전차 자주포군 (Chasseurs de chars & Autocanons)",
+        "anchor_id": "tb-fr-02-3-3-1940년-긴급-차륜-자주대전차포-및-대공-대전차-자주포군-chas-b373ec",
+        "name": "Autocanon de 75mm Mle 1897 (트럭 탑재 75mm 자주포 · 1940 긴급 대전차/대공 차량 및 FFL Conus Gun)",
+        "display_name": "트럭 탑재 75mm 자주포 · 1940 긴급 대전차",
+        "native_name": "Autocanon de 75mm Mle 1897",
+        "deployment_status": "제식",
+        "manufacturer": "De Dion-Bouton · Renault · Laffly 등 트럭 차대 (1940) / 자유프랑스 사막 야전공창 (Conus, 1941~42)",
+        "service_entry": "1939~40 (본토 방공·긴급 대전차포대) / 1941-12 ~ 1943-05 (자유프랑스 리비아·비르 하켐·엘 알라메인)",
+        "specs": "75mm Mle 1897 야포(또는 75mm 대공포) 1문 탑재 / 부분 포방패·간이 장갑판(비장갑 트럭 기반 포함) / 차대별 40~65km/h",
+        "production_count": "1940 본토 수십~백여 대(대공형 및 6월 긴급 대전차 개조) / 자유프랑스 Conus Gun 약 14~20대(비르 하켐 등)",
+        "operators": "프랑스(제3공화국·자유프랑스 FFL)",
+        "notes": "1940년 6월 붕괴기 대전차 화력 공백을 메우기 위해 트럭에 75mm 야포를 탑재해 이동 대전차전 수행. 이후 북아프리카 자유프랑스군의 에임 코뉘(Aimé Conus) 소령이 미제 Ford/Dodge 트럭에 프랑스 75mm 야포와 강철 장갑판을 장착한 **'Conus Gun'**을 제작해 리비아 사막전·비르 하켐에서 독일 아프리카 군단 전차를 상대로 실전 활약 [S1, S5]",
+        "archive_photo_raw": "미확인 (ECPAD / IWM 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명": "Autocanon de 75mm Mle 1897 (트럭 탑재 75mm 자주포 · 1940 긴급 대전차/대공 차량 및 FFL Conus Gun)",
+          "생산기업": "De Dion-Bouton · Renault · Laffly 등 트럭 차대 (1940) / 자유프랑스 사막 야전공창 (Conus, 1941~42)",
+          "실전 투입": "1939~40 (본토 방공·긴급 대전차포대) / 1941-12 ~ 1943-05 (자유프랑스 리비아·비르 하켐·엘 알라메인)",
+          "주무장 / 장갑 / 성능": "75mm Mle 1897 야포(또는 75mm 대공포) 1문 탑재 / 부분 포방패·간이 장갑판(비장갑 트럭 기반 포함) / 차대별 40~65km/h",
+          "생산량 (추정 범위)": "1940 본토 수십~백여 대(대공형 및 6월 긴급 대전차 개조) / 자유프랑스 Conus Gun 약 14~20대(비르 하켐 등)",
+          "운용국가": "프랑스(제3공화국·자유프랑스 FFL)",
+          "특징 및 특이사항": "1940년 6월 붕괴기 대전차 화력 공백을 메우기 위해 트럭에 75mm 야포를 탑재해 이동 대전차전 수행. 이후 북아프리카 자유프랑스군의 에임 코뉘(Aimé Conus) 소령이 미제 Ford/Dodge 트럭에 프랑스 75mm 야포와 강철 장갑판을 장착한 **'Conus Gun'**을 제작해 리비아 사막전·비르 하켐에서 독일 아프리카 군단 전차를 상대로 실전 활약 [S1, S5]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / IWM 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-018-m8-greyhound-6x6-정찰장갑-cf2e75",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)",
+        "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+        "name": "M8 Greyhound (6x6 정찰장갑차) & M20 지휘·유틸리티 장갑차 (미국 랜드리스)",
+        "display_name": "6x6 정찰장갑차",
+        "native_name": "M8 Greyhound",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "1943 말 ~ 1945-05 (이탈리아, 노르망디, 파리 해방, 남프랑스 드라군, 로렌, 알자스, 독일 본토)",
+        "specs": "M8: 37mm M6 L/53 1문 + .30 동축 + .50 대공 / M20: 오픈탑 .50 중기관총 / 장갑 9~19mm / 약 7.9t, 6x6, Hercules 110마력, 최대 89km/h, 항속 560km, 승무원 4명",
+        "production_count": "",
+        "operators": "제1·2·5기갑사단 수색연대(1er RMSM, 3e RSAM 등) 및 보병사단 정찰대",
+        "notes": "1940년 Panhard 178의 역할을 계승한 재건 프랑스군의 고속 수색 주력. 1944년 8월 파리 해방 선봉(제2기갑사단 스파히 수색연대)과 스트라스부르 진격의 최선두를 담당. 얇은 차체 바닥의 지뢰 취약성이 단점이었으나 탁월한 고속·정비성으로 전후까지 장기 애용 [S5, S6]",
+        "archive_photo_raw": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명 (공여국)": "M8 Greyhound (6x6 정찰장갑차) & M20 지휘·유틸리티 장갑차 (미국 랜드리스)",
+          "프랑스군 주요 운용 부대": "제1·2·5기갑사단 수색연대(1er RMSM, 3e RSAM 등) 및 보병사단 정찰대",
+          "실전 투입 기간 및 전역": "1943 말 ~ 1945-05 (이탈리아, 노르망디, 파리 해방, 남프랑스 드라군, 로렌, 알자스, 독일 본토)",
+          "주무장 / 장갑 / 성능 요약": "M8: 37mm M6 L/53 1문 + .30 동축 + .50 대공 / M20: 오픈탑 .50 중기관총 / 장갑 9~19mm / 약 7.9t, 6x6, Hercules 110마력, 최대 89km/h, 항속 560km, 승무원 4명",
+          "프랑스군 수령·운용 규모 (추정 범위)": "M8 약 680~689대 + M20 약 200~208대 (1943~45 랜드리스 인도; 전후 인도차이나·알제리전까지 장기 운용)",
+          "특징 및 전장 평가": "1940년 Panhard 178의 역할을 계승한 재건 프랑스군의 고속 수색 주력. 1944년 8월 파리 해방 선봉(제2기갑사단 스파히 수색연대)과 스트라스부르 진격의 최선두를 담당. 얇은 차체 바닥의 지뢰 취약성이 단점이었으나 탁월한 고속·정비성으로 전후까지 장기 애용 [S5, S6]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-019-m3-m3a1-scout-car-4x4-77c7f3",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)",
+        "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+        "name": "M3 / M3A1 Scout Car (4x4 정찰장갑차, 미국 랜드리스)",
+        "display_name": "4x4 정찰장갑차, 미국 랜드리스",
+        "native_name": "M3 / M3A1 Scout Car",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "1943-05 ~ 1945-05 (이탈리아, 노르망디, 남프랑스, 독일)",
+        "specs": "레일 마운트 .50 M2 중기관총 1정 + .30 기관총 1~2정 / 장갑 6~13mm(오픈탑) / 약 5.6t, 4x4, 87~110마력, 최대 80km/h, 승무원 2명+6명",
+        "production_count": "",
+        "operators": "제2기갑사단·원정군(CEF)·제1군 수색·지휘연락부대",
+        "notes": "M8 Greyhound 대량 인도 이전 북아프리카·이탈리아 전선에서 프랑스 수색대의 핵심을 담당했고, 이후에도 기갑사단 지휘·통신·연락 장갑차로 광범위하게 활용 [S5, S6]",
+        "archive_photo_raw": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명 (공여국)": "M3 / M3A1 Scout Car (4x4 정찰장갑차, 미국 랜드리스)",
+          "프랑스군 주요 운용 부대": "제2기갑사단·원정군(CEF)·제1군 수색·지휘연락부대",
+          "실전 투입 기간 및 전역": "1943-05 ~ 1945-05 (이탈리아, 노르망디, 남프랑스, 독일)",
+          "주무장 / 장갑 / 성능 요약": "레일 마운트 .50 M2 중기관총 1정 + .30 기관총 1~2정 / 장갑 6~13mm(오픈탑) / 약 5.6t, 4x4, 87~110마력, 최대 80km/h, 승무원 2명+6명",
+          "프랑스군 수령·운용 규모 (추정 범위)": "약 1,000~1,500대+ (1943~45 랜드리스 대규모 인도; M8 배치 전 초기 수색·후기 지휘연락)",
+          "특징 및 전장 평가": "M8 Greyhound 대량 인도 이전 북아프리카·이탈리아 전선에서 프랑스 수색대의 핵심을 담당했고, 이후에도 기갑사단 지휘·통신·연락 장갑차로 광범위하게 활용 [S5, S6]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-020-m2-m3-m3a1-m5-m9-half-63584d",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)",
+        "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+        "name": "M2 / M3 / M3A1 / M5 / M9 Half-Track 계열 (병력수송·M4/M21 박격포·M15/M16 대공자주포, 미국 랜드리스)",
+        "display_name": "M2 / M3 / M3A1 / M5 / M9 Half-Track 계열",
+        "native_name": "병력수송·M4/M21 박격포·M15/M16 대공자주포, 미국 랜드리스",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "1943-04 ~ 1945-05 (튀니지·이탈리아·노르망디·파리·남프랑스·알자스·독일 본토)",
+        "specs": "수송형: .50 M2 및 .30 기관총 / M16 MGMC: 4연장 .50 M45 대공기관총탑 / M15A1: 37mm 기관포 + 2연장 .50 / 장갑 6~13mm / 약 9.0t, White 147마력, 최대 72km/h, 승무원 3명 + 보병 10명",
+        "production_count": "",
+        "operators": "제1·2·5기갑사단 기계화보병연대(RMT 차드 행군연대 등)·자주대공대대",
+        "notes": "1940년 Lorraine 38L 수량 부족으로 좌절되었던 프랑스 기계화보병(RMT·외인부대·척탄병)의 전차 동반 기동을 완벽히 실현한 재건 프랑스 기갑사단의 중추. 1944-08-24 밤 파리 시청에 최초 진입한 드론(Dronne) 대위의 선견대('La Nueve') 주력 수송차량이 바로 M3 하프트랙이었음 [S5, S6]",
+        "archive_photo_raw": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명 (공여국)": "M2 / M3 / M3A1 / M5 / M9 Half-Track 계열 (병력수송·M4/M21 박격포·M15/M16 대공자주포, 미국 랜드리스)",
+          "프랑스군 주요 운용 부대": "제1·2·5기갑사단 기계화보병연대(RMT 차드 행군연대 등)·자주대공대대",
+          "실전 투입 기간 및 전역": "1943-04 ~ 1945-05 (튀니지·이탈리아·노르망디·파리·남프랑스·알자스·독일 본토)",
+          "주무장 / 장갑 / 성능 요약": "수송형: .50 M2 및 .30 기관총 / M16 MGMC: 4연장 .50 M45 대공기관총탑 / M15A1: 37mm 기관포 + 2연장 .50 / 장갑 6~13mm / 약 9.0t, White 147마력, 최대 72km/h, 승무원 3명 + 보병 10명",
+          "프랑스군 수령·운용 규모 (추정 범위)": "전 계열 합산 약 2,300~2,800대+ (병력수송 M3/M3A1/M5 약 1,900~2,100대 + M15/M16 대공자주포 약 100~150대+ + 박격포/지휘형 포함)",
+          "특징 및 전장 평가": "1940년 Lorraine 38L 수량 부족으로 좌절되었던 프랑스 기계화보병(RMT·외인부대·척탄병)의 전차 동반 기동을 완벽히 실현한 재건 프랑스 기갑사단의 중추. 1944-08-24 밤 파리 시청에 최초 진입한 드론(Dronne) 대위의 선견대('La Nueve') 주력 수송차량이 바로 M3 하프트랙이었음 [S5, S6]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-021-m7-priest-105mm-hmc-궤-8db88c",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)",
+        "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+        "name": "M7 Priest (105mm HMC) (궤도식 105mm 자주곡사포, 미국 랜드리스)",
+        "display_name": "M7 Priest",
+        "native_name": "105mm HMC",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "1943-12 ~ 1945-05 (이탈리아·노르망디·파리·남프랑스·로렌·알자스·독일 본토)",
+        "specs": "105mm M2A1 곡사포 1문(최대 사거리 11.2km) + .50 M2 대공기관총 1정(설교단형 원형 총좌) / 장갑 13~63mm(M3/M4 전차 차체, 오픈탑) / 약 22.9t, 350~400마력, 39km/h, 승무원 7명",
+        "production_count": "",
+        "operators": "제1·2·5기갑사단 자주포병연대 (3e RAC, 40e RANA, 64e RAA 등)",
+        "notes": "1940년 프랑스 기갑사단이 전무했던 궤도식 자주포병 역량을 완벽히 충족. 기갑사단 돌파 속도에 맞춰 즉각적인 105mm 간접·직접 화력지원을 제공하며 1944~45년 서부전선 돌파전의 핵심 화력 중추 수행 [S5, S6]",
+        "archive_photo_raw": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명 (공여국)": "M7 Priest (105mm HMC) (궤도식 105mm 자주곡사포, 미국 랜드리스)",
+          "프랑스군 주요 운용 부대": "제1·2·5기갑사단 자주포병연대 (3e RAC, 40e RANA, 64e RAA 등)",
+          "실전 투입 기간 및 전역": "1943-12 ~ 1945-05 (이탈리아·노르망디·파리·남프랑스·로렌·알자스·독일 본토)",
+          "주무장 / 장갑 / 성능 요약": "105mm M2A1 곡사포 1문(최대 사거리 11.2km) + .50 M2 대공기관총 1정(설교단형 원형 총좌) / 장갑 13~63mm(M3/M4 전차 차체, 오픈탑) / 약 22.9t, 350~400마력, 39km/h, 승무원 7명",
+          "프랑스군 수령·운용 규모 (추정 범위)": "약 180~210대 (3개 기갑사단 각 54문 편제 + 보충분; 1943~45 랜드리스 인도)",
+          "특징 및 전장 평가": "1940년 프랑스 기갑사단이 전무했던 궤도식 자주포병 역량을 완벽히 충족. 기갑사단 돌파 속도에 맞춰 즉각적인 105mm 간접·직접 화력지원을 제공하며 1944~45년 서부전선 돌파전의 핵심 화력 중추 수행 [S5, S6]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / NARA 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-022-영국-공여-초기-비전차-기갑차량군-un-ea6aae",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "3.4 자유프랑스군(FFL / 재건 프랑스군) 미·영 공여 비전차 기갑차량군 (1941 ~ 1945)",
+        "anchor_id": "tb-fr-02-3-4-자유프랑스군-ffl-재건-프랑스군-미-영-공여-비전차-기갑차량군-1-9852c5",
+        "name": "영국 공여 초기 비전차 기갑차량군 — Universal Carrier (Bren Carrier) · Humber · Daimler · Marmon-Herrington (영국 공여)",
+        "display_name": "영국 공여 초기 비전차 기갑차량군 — Universal Carrier",
+        "native_name": "Bren Carrier",
+        "deployment_status": "제식",
+        "manufacturer": "",
+        "service_entry": "1941 ~ 1944 (리비아·1942-05~06 비르 하켐 방어전·엘 알라메인·튀니지·이탈리아)",
+        "specs": "Universal Carrier: 경장갑 7~10mm, 3.7t, 브렌 경기관총·보이스 대전차소총·박격포 수송 / Humber·Daimler·Marmon-Herrington: 4x4 장갑차(15mm Besa·2파운더·기관총)",
+        "production_count": "",
+        "operators": "자유프랑스 제1여단(비르 하켐)·제1자유프랑스사단(1re DFL)·르클레르 L부대",
+        "notes": "1941~42년 미국 랜드리스 개시 이전, 자유프랑스군이 북아프리카 사막에서 독자적 기동 정찰과 비르 하켐(Bir Hakeim) 사막 요새 방어를 수행할 수 있게 지탱한 영국 공여 기갑 자산 [S3, S5]",
+        "archive_photo_raw": "미확인 (ECPAD / IWM 원문 카탈로그 조회 필요)",
+        "archive_photo_ids": [
+          "ECPAD /"
+        ],
+        "raw_columns": {
+          "기종명 (공여국)": "영국 공여 초기 비전차 기갑차량군 — Universal Carrier (Bren Carrier) · Humber · Daimler · Marmon-Herrington (영국 공여)",
+          "프랑스군 주요 운용 부대": "자유프랑스 제1여단(비르 하켐)·제1자유프랑스사단(1re DFL)·르클레르 L부대",
+          "실전 투입 기간 및 전역": "1941 ~ 1944 (리비아·1942-05~06 비르 하켐 방어전·엘 알라메인·튀니지·이탈리아)",
+          "주무장 / 장갑 / 성능 요약": "Universal Carrier: 경장갑 7~10mm, 3.7t, 브렌 경기관총·보이스 대전차소총·박격포 수송 / Humber·Daimler·Marmon-Herrington: 4x4 장갑차(15mm Besa·2파운더·기관총)",
+          "프랑스군 수령·운용 규모 (추정 범위)": "Universal Carrier 수백 대 + 영국·남아공제 4x4 장갑차 수십~백여 대 (1943~44년 다수 미제 장비로 교체, 1re DFL은 이탈리아전까지 일부 병행)",
+          "특징 및 전장 평가": "1941~42년 미국 랜드리스 개시 이전, 자유프랑스군이 북아프리카 사막에서 독자적 기동 정찰과 비르 하켐(Bir Hakeim) 사막 요새 방어를 수행할 수 있게 지탱한 영국 공여 기갑 자산 [S3, S5]",
+          "아카이브 사진 식별자": "미확인 (ECPAD / IWM 원문 카탈로그 조회 필요)"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-023-panhard-178-47mm-긴급-시-401985",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "Panhard 178 47mm (긴급 시제) 및 전후 Panhard 178B",
+        "display_name": "긴급 시제",
+        "native_name": "Panhard 178 47mm",
+        "deployment_status": "시제품",
+        "manufacturer": "Panhard / Renault (포탑 FL1)",
+        "service_entry": "1940-06 (긴급 시제 1대) → 1944~45 해방 후 178B(414대) 양산",
+        "specs": "1940 시제: 47mm SA 35 고정식 장갑실 탑재(1대) / 전후 178B: 47mm SA 35 신형 FL1 2인 포탑, 105마력, 72km/h",
+        "production_count": "1940-06 시제 1대 (전후 178B 414대 양산 — WW2 유럽전 미투입)",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "Panhard 178 47mm (긴급 시제) 및 전후 Panhard 178B",
+          "개발 주체": "Panhard / Renault (포탑 FL1)",
+          "개발 시기 / 도달 단계": "1940-06 (긴급 시제 1대) → 1944~45 해방 후 178B(414대) 양산",
+          "계획 주무장 / 장갑 / 핵심 제원": "1940 시제: 47mm SA 35 고정식 장갑실 탑재(1대) / 전후 178B: 47mm SA 35 신형 FL1 2인 포탑, 105마력, 72km/h",
+          "제작 수량": "1940-06 시제 1대 (전후 178B 414대 양산 — WW2 유럽전 미투입)",
+          "설계 의도, 기술적 의의 및 중단 사유": "1940년 6월 Panhard 178의 25mm 화력 한계를 극복하려 47mm SA 35를 긴급 장착한 1대가 시험·교전 투입 직전 휴전. 이 개념은 해방 직후 Panhard 178B로 완성되어 인도차이나·알제리에 투입됨 [S1, S2]"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-024-panhard-am-40-p-panha-611ac1",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "Panhard AM 40 P (Panhard 201) (8x8 정찰장갑차 시제품)",
+        "display_name": "Panhard AM 40 P",
+        "native_name": "Panhard 201",
+        "deployment_status": "시제품",
+        "manufacturer": "Panhard & Levassor",
+        "service_entry": "1939 ~ 1940-06 (시제 1대 완성; 600대 양산 계약 직전 휴전)",
+        "specs": "25mm SA 35(후기 37mm·47mm 검토) / 최대 장갑 60mm(동급 장갑차 중 전무후무) / 약 8~9t, 8x8(중앙 4개 금속 야지바퀴 승강식), 80~100마력, 최대 80km/h",
+        "production_count": "시제 1대 (1940-06 모로코 대피 후 실종)",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "Panhard AM 40 P (Panhard 201) (8x8 정찰장갑차 시제품)",
+          "개발 주체": "Panhard & Levassor",
+          "개발 시기 / 도달 단계": "1939 ~ 1940-06 (시제 1대 완성; 600대 양산 계약 직전 휴전)",
+          "계획 주무장 / 장갑 / 핵심 제원": "25mm SA 35(후기 37mm·47mm 검토) / 최대 장갑 60mm(동급 장갑차 중 전무후무) / 약 8~9t, 8x8(중앙 4개 금속 야지바퀴 승강식), 80~100마력, 최대 80km/h",
+          "제작 수량": "시제 1대 (1940-06 모로코 대피 후 실종)",
+          "설계 의도, 기술적 의의 및 중단 사유": "전후 프랑스의 명작 8x8 장갑차 Panhard EBR-75의 직접적 설계 원형. 1940년 5월 600대 대량 발주가 내려졌으나 항복으로 중단 [S1, S2]"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-025-gendron-somua-am-39-4-489e09",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "Gendron-SOMUA AM 39 (4x4 정찰장갑차 시제품)",
+        "display_name": "4x4 정찰장갑차 시제품",
+        "native_name": "Gendron-SOMUA AM 39",
+        "deployment_status": "시제품",
+        "manufacturer": "Gendron / SOMUA",
+        "service_entry": "1935 ~ 1940-05 (시제 1~4대 완성; 150대 발주 후 휴전)",
+        "specs": "25mm SA 35 + 7.5mm 기관총 / 장갑 15mm / 약 6.2t, 4x4, 75마력, 최대 69km/h, 승무원 3명",
+        "production_count": "시제 1~4대 (양산 개시 전 휴전)",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "Gendron-SOMUA AM 39 (4x4 정찰장갑차 시제품)",
+          "개발 주체": "Gendron / SOMUA",
+          "개발 시기 / 도달 단계": "1935 ~ 1940-05 (시제 1~4대 완성; 150대 발주 후 휴전)",
+          "계획 주무장 / 장갑 / 핵심 제원": "25mm SA 35 + 7.5mm 기관총 / 장갑 15mm / 약 6.2t, 4x4, 75마력, 최대 69km/h, 승무원 3명",
+          "제작 수량": "시제 1~4대 (양산 개시 전 휴전)",
+          "설계 의도, 기술적 의의 및 중단 사유": "Panhard 178보다 가볍고 저렴한 기병·보병 정찰용 4x4 경장갑차. 1939-09 대량 발주됐으나 양산 설비 완비 전 휴전 [S1, S2]"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-026-somua-sau-40-궤도식-75mm-995f01",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "SOMUA SAu 40 (궤도식 75mm 자주포 시제품)",
+        "display_name": "궤도식 75mm 자주포 시제품",
+        "native_name": "SOMUA SAu 40",
+        "deployment_status": "시제품",
+        "manufacturer": "SOMUA",
+        "service_entry": "1937 ~ 1940-06 (시제 1대 완성; 36대 발주 후 휴전)",
+        "specs": "차체 전면 75mm APX(유탄포) + 포탑 7.5mm 기관총 / 장갑 40mm / 약 24t, SOMUA S40 차체 기반, 220마력, 37km/h, 승무원 5명",
+        "production_count": "시제 1대 (1940-06 일부 전투 투입설 존재하나 미확정)",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "SOMUA SAu 40 (궤도식 75mm 자주포 시제품)",
+          "개발 주체": "SOMUA",
+          "개발 시기 / 도달 단계": "1937 ~ 1940-06 (시제 1대 완성; 36대 발주 후 휴전)",
+          "계획 주무장 / 장갑 / 핵심 제원": "차체 전면 75mm APX(유탄포) + 포탑 7.5mm 기관총 / 장갑 40mm / 약 24t, SOMUA S40 차체 기반, 220마력, 37km/h, 승무원 5명",
+          "제작 수량": "시제 1대 (1940-06 일부 전투 투입설 존재하나 미확정)",
+          "설계 의도, 기술적 의의 및 중단 사유": "S35/S40 기병 기갑사단(DLM)에 75mm 직접 화력지원을 제공하기 위해 개발된 궤도식 자주포. ARL 40 V39와 경합하다 1940년 5월 36대 발주 직후 휴전으로 무산 [S1, S2]"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-027-lorraine-39l-확대-장갑수송차-275243",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "Lorraine 39L (확대 장갑수송차) & Lorraine 37L 47mm 긴급 자주대전차포",
+        "display_name": "확대 장갑수송차",
+        "native_name": "Lorraine 39L",
+        "deployment_status": "시제품",
+        "manufacturer": "Lorraine-Dietrich / 야전 개조",
+        "service_entry": "1940-05 ~ 06 (극소수 시제·긴급 개조 1~2대)",
+        "specs": "39L: 38L의 트레일러를 없애고 단일 차체에 보병 8~10명 수용하는 일체형 APC 시제 / 37L 47mm: 37L 차체 후방에 47mm SA 37 탑재 긴급 개조",
+        "production_count": "39L 시제 1대 / 37L 47mm 긴급 개조 1~2대",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "Lorraine 39L (확대 장갑수송차) & Lorraine 37L 47mm 긴급 자주대전차포",
+          "개발 주체": "Lorraine-Dietrich / 야전 개조",
+          "개발 시기 / 도달 단계": "1940-05 ~ 06 (극소수 시제·긴급 개조 1~2대)",
+          "계획 주무장 / 장갑 / 핵심 제원": "39L: 38L의 트레일러를 없애고 단일 차체에 보병 8~10명 수용하는 일체형 APC 시제 / 37L 47mm: 37L 차체 후방에 47mm SA 37 탑재 긴급 개조",
+          "제작 수량": "39L 시제 1대 / 37L 47mm 긴급 개조 1~2대",
+          "설계 의도, 기술적 의의 및 중단 사유": "38L의 2량 분리 결함을 해결하려 한 단일 차체 APC(39L) 및 6월 긴급 자주대전차포 시도이나 종전으로 미양산 [S1, S2]"
+        }
+      },
+      {
+        "entity_id": "ent-fr-02-028-프랑스-장갑열차-trains-blind-a2dec9",
+        "entity_type": "equipment",
+        "doc_id": "FR_02-other-armored-vehicles",
+        "country_slug": "france",
+        "category_no": "02",
+        "section_heading": "4. 시제품 · 극소수 선행형 및 미양산 설계 기획안 (제식 양산군과 엄격 분리)",
+        "anchor_id": "tb-fr-02-4-시제품-극소수-선행형-및-미양산-설계-기획안-제식-양산군과-엄격-분리",
+        "name": "프랑스 장갑열차 (Trains blindés) 및 Laffly S25T/S45T 장갑 견인차",
+        "display_name": "프랑스 장갑열차",
+        "native_name": "Trains blindés",
+        "deployment_status": "계획",
+        "manufacturer": "프랑스 철도공병 / Laffly",
+        "service_entry": "1918 잔존 및 1939~40 극소수 운용 (비주력)",
+        "specs": "구형 75mm 야포·기관총 탑재 장갑화차 편성 / Laffly 중견인차는 비장갑 표준(일부 경장갑 시제)",
+        "production_count": "1940년 본토 장갑열차 극소수 편성(전선 기여 미미)",
+        "operators": "",
+        "notes": "",
+        "archive_photo_raw": "",
+        "archive_photo_ids": [],
+        "raw_columns": {
+          "기종명 (구분)": "프랑스 장갑열차 (Trains blindés) 및 Laffly S25T/S45T 장갑 견인차",
+          "개발 주체": "프랑스 철도공병 / Laffly",
+          "개발 시기 / 도달 단계": "1918 잔존 및 1939~40 극소수 운용 (비주력)",
+          "계획 주무장 / 장갑 / 핵심 제원": "구형 75mm 야포·기관총 탑재 장갑화차 편성 / Laffly 중견인차는 비장갑 표준(일부 경장갑 시제)",
+          "제작 수량": "1940년 본토 장갑열차 극소수 편성(전선 기여 미미)",
+          "설계 의도, 기술적 의의 및 중단 사유": "독일·소련·폴란드와 달리 1940년 프랑스 육군은 마지노선 고정 요새와 도로망에 의존해 장갑열차를 주력 전력으로 육성하지 않음 [S1, S4]"
+        }
+      }
+    ],
+    "summary": {
+      "total_items": 28,
+      "by_deployment_status": {
+        "제식": 20,
+        "계획": 3,
+        "시제품": 5
+      },
+      "with_confirmed_archive_photo_id": 17
+    }
+  }
+}

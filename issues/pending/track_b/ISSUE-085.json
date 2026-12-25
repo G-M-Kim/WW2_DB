@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-085",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_08-political-personnel_part2",
+  "topic": "Part 2 SS·경찰·점령지 통치자·반나치 저항 보직·처형 일자 및 반제 회의·IMT·아이히만 판결문 원문 대조",
+  "detail": "Part 2 수록 20명의 정확한 보직·처형 일자, 반제 회의 의사록 원문(PA AA R 100857), IMT 24인 기소·22인 판결 원문(IMT Blue Series Vol. 1/22) 및 1961년 아이히만 예루살렘 판결문 원문 직접 열람 미완료",
+  "method": "PA AA·IMT Blue Series·이스라엘 국가아카이브 공식 기록 및 Hilberg·Stangneth·Hoffmann 원문 페이지 직접 열람 교차 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-085_verified.md"
+}

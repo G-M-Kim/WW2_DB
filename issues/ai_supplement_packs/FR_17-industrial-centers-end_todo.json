@@ -1,0 +1,318 @@
+{
+  "doc_id": "FR_17-industrial-centers-end",
+  "seq": 39,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/17-industrial-centers-end.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_17-industrial-centers-end",
+      "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "ab25be86139958ab"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-258",
+      "doc_id": "FR_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-258] 프랑스 정부 피해배상자문위원회(CCDR) 공식 전쟁피해 백서(S1) 및 INSEE 1945~1946 공식 통계연감(S2) 원문 열람을 통한 1945-05 시점 본토 18개 공업단지별 물리적 파괴율(%)·공작기계 반출량·월별 실질 가동률 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-259",
+      "doc_id": "FR_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-259] 1940-06 휴전 직후 본토 6대 분할 구역별(일반점령지·북부금지구역·알자스-모젤 합병지·비시 자유지대) 철강·석탄·항공·자동차 생산능력 귀속 비중(%)에 대한 Milward(S3)·Margairaz(S4)·Sauvy(S5) 원문 통계표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-260",
+      "doc_id": "FR_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-260] 1945-05 시점 null 유지 항목(해외 식민지 공업·제련 거점군 및 전시 부분 가동된 이수아르 SCAL·리모주 항공엔진 분산 거점)의 1945년 5월 당시 독립 가동률·직접 고용 인력에 대한 1차 아카이브(ANOM/CAOM·SHD·INSEE) 대조 후 점수 확정 또는 null 유지 최종 판정 필요."
+    },
+    {
+      "issue_id": "ISSUE-261",
+      "doc_id": "FR_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-261] 1945-05 VE-Day 시점 대서양 요새 포켓(생나제르·로리앙·라로셸·덩케르크 — 1945-05-08~11 항복)과 노르망디(캉 SMN·셰르부르)·센 하류(르아브르·곤프르빌 정유소)의 완파율(80~95%) 및 1945년 하반기~1946년 초기 복구 속도 편차에 대한 1차 사료(S1·S6·S7·S8) 원문 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Dommages subis par la France et l'Union française du fait de la guerre et de l'occupation ennemie (1939–1945) — Bilan des dommages industriels et portuaires",
+      "author": "Commission consultative des dommages et des réparations (CCDR, 프랑스 정부 피해배상자문위원회)",
+      "date": "1947 ~ 1951",
+      "url_or_id": "Imprimerie nationale (프랑스 공식 전쟁피해 백서 전 9권)",
+      "locator": "원문 권별 산업·항만·철도 피해표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Dommages subis par la France et l'Union française du fait de la guerre et de l'occupation ennemie (1939–1945) — Bilan des dommages industriels et portuaires",
+        "작성 주체": "Commission consultative des dommages et des réparations (CCDR, 프랑스 정부 피해배상자문위원회)",
+        "작성일": "1947 ~ 1951",
+        "URL 또는 식별자": "Imprimerie nationale (프랑스 공식 전쟁피해 백서 전 9권)",
+        "페이지·표·문서번호": "원문 권별 산업·항만·철도 피해표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Annuaire statistique de la France (1946, Résumé rétrospectif 1938–1945) 및 Bulletin de la Statistique générale de la France (1945)",
+      "author": "Institut national de la statistique et des études économiques (INSEE)",
+      "date": "1945 ~ 1947",
+      "url_or_id": "프랑스 공식 전후 통계연감 (1938~1945 석탄·조강·알루미늄·정유·공업생산지수)",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Annuaire statistique de la France (1946, Résumé rétrospectif 1938–1945) 및 Bulletin de la Statistique générale de la France (1945)",
+        "작성 주체": "Institut national de la statistique et des études économiques (INSEE)",
+        "작성일": "1945 ~ 1947",
+        "URL 또는 식별자": "프랑스 공식 전후 통계연감 (1938~1945 석탄·조강·알루미늄·정유·공업생산지수)",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The New Order and the French Economy",
+      "author": "Alan S. Milward",
+      "date": "1970",
+      "url_or_id": "Oxford University Press, ISBN 0-19-821483-9",
+      "locator": "원문 세부 페이지·수탈 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The New Order and the French Economy",
+        "작성 주체": "Alan S. Milward",
+        "작성일": "1970",
+        "URL 또는 식별자": "Oxford University Press, ISBN 0-19-821483-9",
+        "페이지·표·문서번호": "원문 세부 페이지·수탈 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "L'État, les finances et l'économie: Histoire d'une conversion 1932–1952 (Tomes I–II)",
+      "author": "Michel Margairaz",
+      "date": "1991",
+      "url_or_id": "Comité pour l'histoire économique et financière de la France (CHEFF)",
+      "locator": "원문 권·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "L'État, les finances et l'économie: Histoire d'une conversion 1932–1952 (Tomes I–II)",
+        "작성 주체": "Michel Margairaz",
+        "작성일": "1991",
+        "URL 또는 식별자": "Comité pour l'histoire économique et financière de la France (CHEFF)",
+        "페이지·표·문서번호": "원문 권·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "La Vie économique des Français de 1939 à 1945",
+      "author": "Alfred Sauvy",
+      "date": "1978",
+      "url_or_id": "Flammarion, ISBN 2-08-210654-3",
+      "locator": "원문 세부 페이지·통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "La Vie économique des Français de 1939 à 1945",
+        "작성 주체": "Alfred Sauvy",
+        "작성일": "1978",
+        "URL 또는 식별자": "Flammarion, ISBN 2-08-210654-3",
+        "페이지·표·문서번호": "원문 세부 페이지·통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "L'Industrie aéronautique en France 1900–1950 (및 USSBS European War — Effects of Strategic Bombing on Transportation / French Targets 관련 보고서)",
+      "author": "Emmanuel Chadeau / USSBS",
+      "date": "1945 ~ 1987",
+      "url_or_id": "Fayard (ISBN 2-213-02001-9) / USSBS Reports",
+      "locator": "원문 세부 페이지·폭격 피해표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "L'Industrie aéronautique en France 1900–1950 (및 USSBS European War — Effects of Strategic Bombing on Transportation / French Targets 관련 보고서)",
+        "작성 주체": "Emmanuel Chadeau / USSBS",
+        "작성일": "1945 ~ 1987",
+        "URL 또는 식별자": "Fayard (ISBN 2-213-02001-9) / USSBS Reports",
+        "페이지·표·문서번호": "원문 세부 페이지·폭격 피해표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Les Destructions de la Seconde Guerre mondiale en France (및 르아브르·캉·마르세유·알자스 지역 재건사 연구군)",
+      "author": "Danièle Voldman (La Reconstruction des villes françaises de 1940 à 1954)",
+      "date": "1997",
+      "url_or_id": "L'Harmattan, ISBN 2-7384-5194-2",
+      "locator": "원문 세부 페이지·도시/항만 파괴율표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Les Destructions de la Seconde Guerre mondiale en France (및 르아브르·캉·마르세유·알자스 지역 재건사 연구군)",
+        "작성 주체": "Danièle Voldman (La Reconstruction des villes françaises de 1940 à 1954)",
+        "작성일": "1997",
+        "URL 또는 식별자": "L'Harmattan, ISBN 2-7384-5194-2",
+        "페이지·표·문서번호": "원문 세부 페이지·도시/항만 파괴율표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Les Poches de l'Atlantique 1944–1945 (생나제르·로리앙·라로셸·루아양·덩케르크 대서양 요새 포켓 전사)",
+      "author": "Rémy Desquesnes",
+      "date": "2011",
+      "url_or_id": "Éditions Ouest-France, ISBN 978-2-7373-5019-1",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Les Poches de l'Atlantique 1944–1945 (생나제르·로리앙·라로셸·루아양·덩케르크 대서양 요새 포켓 전사)",
+        "작성 주체": "Rémy Desquesnes",
+        "작성일": "2011",
+        "URL 또는 식별자": "Éditions Ouest-France, ISBN 978-2-7373-5019-1",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "L'Empire français dans la Seconde Guerre mondiale (북아프리카·뉴칼레도니아·인도차이나 전시 경제·1945-03 명호작전 자료군)",
+      "author": "Jacques Marseille / Eric Jennings / CAOM 아카이브",
+      "date": "1984 ~ 2015",
+      "url_or_id": "Archives nationales d'outre-mer (ANOM/CAOM) 및 학술 연구서",
+      "locator": "원문 아카이브 식별자·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1y1O3_BhS5ECk607anPf6c8qk1926tSbKh217FIgn0gU/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "L'Empire français dans la Seconde Guerre mondiale (북아프리카·뉴칼레도니아·인도차이나 전시 경제·1945-03 명호작전 자료군)",
+        "작성 주체": "Jacques Marseille / Eric Jennings / CAOM 아카이브",
+        "작성일": "1984 ~ 2015",
+        "URL 또는 식별자": "Archives nationales d'outre-mer (ANOM/CAOM) 및 학술 연구서",
+        "페이지·표·문서번호": "원문 아카이브 식별자·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

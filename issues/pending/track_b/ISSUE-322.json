@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-322",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part1",
+  "topic": "미국 공여 소화기(S&W Victory·M1917·Thompson·M1 Carbine) 영국 정규군·홈가드·유럽 저항군 재공여 배분 통계 대조",
+  "detail": "영국 수령 S&W Victory(57만 정+)·M1917(70~80만 정+)·Thompson(50~65만 정+)·M1 Carbine(약 20만 정) 중 영국 정규군·홈가드 배치분 대 SOE 유럽 저항군·소련/중국 재공여(Re-transfer) 정확한 배분 수량을 2차 문헌(P1-S7) 기준으로 수록",
+  "method": "U.S. War Dept 랜드리스 최종 보고서(1946) 및 영국 SOE 보급 대장 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-322_verified.md"
+}

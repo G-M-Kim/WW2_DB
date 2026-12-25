@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_12-population",
+  "seq": 144,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/12-population.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_12-population",
+      "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "9650ba94bd30d00b"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-949",
+      "doc_id": "SU_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-949] (원문검증필요) S1~S16 수록 2차 인용 학술서(Polyakov/Zhiromskaya·Tolts·Andreev/Darskii/Kharkova·Barber/Harrison·Krivosheev·Ellman/Maksudov·Haynes·Polian·Evdokimov·Arad·Snyder·Zemskov·Davies/Wheatcroft·Reid)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-950",
+      "doc_id": "SU_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-950] (수치불일치) 1939 인구조사 조작 폭(170만 vs 300만), 1941.6.22 개전 직전 인구(1억 9,410만 vs 1억 9,670만 vs 1억 9,870만), 소련군 군인 회복불능 손실(크리보셰예프 866.8만 vs 확장 1,000~1,140만), 오스트아르바이터 사망(216만) 중 미귀환 난민 분리, 레닌그라드 봉쇄 및 벨라루스 민간인 최종 손실 1차 아카이브 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-951",
+      "doc_id": "SU_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-951] (아카이브검증필요) RGAE Fond 1562(1937·1939 인구조사 및 1941 공화국별 인구 추계 원장)·GARF Fond R-7021(비상국가위원회 ЧГК 점령지 피해 집계)·R-9479(NKVD 강제이주 원장) 1차 통계표 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Всесоюзная перепись населения 1937 года: Общие итоги / Всесоюзная перепись населения 1939 года",
+      "author": "Yu. A. Polyakov, V. B. Zhiromskaya (eds.) / РАН·RGAE",
+      "date": "1991 / 1992 / 2007",
+      "url_or_id": "Nauka / ROSSPEN (Москва)",
+      "locator": "1937 인구조사(1억 6,204만) 폐기·간부 처형 및 1939 인구조사(1억 7,056만 vs 실제 1억 6,730~1억 6,890만) 원장 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Всесоюзная перепись населения 1937 года: Общие итоги / Всесоюзная перепись населения 1939 года",
+        "작성 주체": "Yu. A. Polyakov, V. B. Zhiromskaya (eds.) / РАН·RGAE",
+        "작성일": "1991 / 1992 / 2007",
+        "URL 또는 식별자": "Nauka / ROSSPEN (Москва)",
+        "페이지·표·문서번호": "1937 인구조사(1억 6,204만) 폐기·간부 처형 및 1939 인구조사(1억 7,056만 vs 실제 1억 6,730~1억 6,890만) 원장 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Soviet Population Census of 1937 and 1939 (Demography & Archive Studies)",
+      "author": "Mark Tolts / Stephen G. Wheatcroft",
+      "date": "1990 / 1995",
+      "url_or_id": "Europe-Asia Studies / Soviet Studies",
+      "locator": "1939 인구조사 170만~300만 과대계상 및 NKVD 굴라그 인원 분산 조작 규명 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Soviet Population Census of 1937 and 1939 (Demography & Archive Studies)",
+        "작성 주체": "Mark Tolts / Stephen G. Wheatcroft",
+        "작성일": "1990 / 1995",
+        "URL 또는 식별자": "Europe-Asia Studies / Soviet Studies",
+        "페이지·표·문서번호": "1939 인구조사 170만~300만 과대계상 및 NKVD 굴라그 인원 분산 조작 규명 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Население Советского Союза: 1922–1991 (소련 인구사 1922–1991, ADKh 보고서)",
+      "author": "E. M. Andreev, L. E. Darskii, T. L. Kharkova (ADKh)",
+      "date": "1993",
+      "url_or_id": "Nauka (Москва)",
+      "locator": "1941-06-22 인구(1억 9,670만), 1945-12-31 인구(1억 7,050만), 총 초과사망 2,660만 명 및 1946 성비 붕괴 공식 표준 모델 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Население Советского Союза: 1922–1991 (소련 인구사 1922–1991, ADKh 보고서)",
+        "작성 주체": "E. M. Andreev, L. E. Darskii, T. L. Kharkova (ADKh)",
+        "작성일": "1993",
+        "URL 또는 식별자": "Nauka (Москва)",
+        "페이지·표·문서번호": "1941-06-22 인구(1억 9,670만), 1945-12-31 인구(1억 7,050만), 총 초과사망 2,660만 명 및 1946 성비 붕괴 공식 표준 모델 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Soviet Home Front, 1941–1945 / Accounting for War",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991 / 1996",
+      "url_or_id": "Longman / Cambridge Univ. Press",
+      "locator": "1939~41 공화국·도시 인구, 1941~42 소개 인원(1,000~1,700만), 후방 여성 노동력 비율(38.9%→55.3%·농촌 80%) (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Accounting for War",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991 / 1996",
+        "URL 또는 식별자": "Longman / Cambridge Univ. Press",
+        "페이지·표·문서번호": "1939~41 공화국·도시 인구, 1941~42 소개 인원(1,000~1,700만), 후방 여성 노동력 비율(38.9%→55.3%·농촌 80%) (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+      "author": "G. F. Krivosheev (ed.) / 러시아 국방부",
+      "date": "1993 / 1997 / 2001",
+      "url_or_id": "Voenizdat / Greenhill Books",
+      "locator": "소련군 누적 동원 3,447.6만 명 및 군인 회복불능 손실 8,668,400명 공식 산정 원장 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+        "작성 주체": "G. F. Krivosheev (ed.) / 러시아 국방부",
+        "작성일": "1993 / 1997 / 2001",
+        "URL 또는 식별자": "Voenizdat / Greenhill Books",
+        "페이지·표·문서번호": "소련군 누적 동원 3,447.6만 명 및 군인 회복불능 손실 8,668,400명 공식 산정 원장 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Counting Soviet Deaths in the Great Patriotic War: A Note / Soviet Deaths in the Great Patriotic War",
+      "author": "Michael Ellman, S. Maksudov / Michael Haynes",
+      "date": "1994 / 2003",
+      "url_or_id": "Europe-Asia Studies, Vol. 46 & Vol. 55",
+      "locator": "ADKh 2,660만 명·크리보셰예프 866.8만 명 비평, 군인 vs 민간인 손실 경계 및 오스트아르바이터 미귀환자 분리 검토 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Counting Soviet Deaths in the Great Patriotic War: A Note / Soviet Deaths in the Great Patriotic War",
+        "작성 주체": "Michael Ellman, S. Maksudov / Michael Haynes",
+        "작성일": "1994 / 2003",
+        "URL 또는 식별자": "Europe-Asia Studies, Vol. 46 & Vol. 55",
+        "페이지·표·문서번호": "ADKh 2,660만 명·크리보셰예프 866.8만 명 비평, 군인 vs 민간인 손실 경계 및 오스트아르바이터 미귀환자 분리 검토 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+      "author": "Pavel Polian",
+      "date": "2004",
+      "url_or_id": "Central European University Press",
+      "locator": "1941~44 소수민족 강제이주(180~200만+) 및 독일 연행 오스트아르바이터(420~500만)·전후 송환 GARF 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+        "작성 주체": "Pavel Polian",
+        "작성일": "2004",
+        "URL 또는 식별자": "Central European University Press",
+        "페이지·표·문서번호": "1941~44 소수민족 강제이주(180~200만+) 및 독일 연행 오스트아르바이터(420~500만)·전후 송환 GARF 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Людские потери СССР в период Второй мировой войны (소련 제2차대전 인명손실 학술총서)",
+      "author": "R. B. Evdokimov (ed.) / 러시아 과학아카데미",
+      "date": "1995",
+      "url_or_id": "Blitz (Санкт-Петербург)",
+      "locator": "공화국별(벨라루스 25%+·우크라이나 16~19%·러시아 1,390만) 인명손실 및 1959년 인구조사 성비 후유증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Людские потери СССР в период Второй мировой войны (소련 제2차대전 인명손실 학술총서)",
+        "작성 주체": "R. B. Evdokimov (ed.) / 러시아 과학아카데미",
+        "작성일": "1995",
+        "URL 또는 식별자": "Blitz (Санкт-Петербург)",
+        "페이지·표·문서번호": "공화국별(벨라루스 25%+·우크라이나 16~19%·러시아 1,390만) 인명손실 및 1959년 인구조사 성비 후유증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "The Holocaust in the Soviet Union",
+      "author": "Yitzhak Arad",
+      "date": "2009",
+      "url_or_id": "University of Nebraska Press / Yad Vashem",
+      "locator": "1941 국경 소련 영토 내 유대인(~500만) 분포 및 홀로코스트 희생자 약 250~270만 명 지역별 집계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "The Holocaust in the Soviet Union",
+        "작성 주체": "Yitzhak Arad",
+        "작성일": "2009",
+        "URL 또는 식별자": "University of Nebraska Press / Yad Vashem",
+        "페이지·표·문서번호": "1941 국경 소련 영토 내 유대인(~500만) 분포 및 홀로코스트 희생자 약 250~270만 명 지역별 집계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Bloodlands: Europe Between Hitler and Stalin",
+      "author": "Timothy Snyder",
+      "date": "2010",
+      "url_or_id": "Basic Books",
+      "locator": "1939~41 서부 병합지 인구, 나치 기아계획·소련 포로 330만 사망·벨라루스/우크라이나 민간인 학살 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Bloodlands: Europe Between Hitler and Stalin",
+        "작성 주체": "Timothy Snyder",
+        "작성일": "2010",
+        "URL 또는 식별자": "Basic Books",
+        "페이지·표·문서번호": "1939~41 서부 병합지 인구, 나치 기아계획·소련 포로 330만 사망·벨라루스/우크라이나 민간인 학살 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Victims of the Soviet Penal System / GARF GULAG 통계 연구",
+      "author": "J. Arch Getty, Gábor T. Rittersporn, Viktor N. Zemskov",
+      "date": "1993",
+      "url_or_id": "American Historical Review, Vol. 98, No. 4",
+      "locator": "1941~45 굴라그 연평균 수감자(120~190만)·사망자(93~100만)·전선 징집 석방(97.5만) GARF 원장 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Victims of the Soviet Penal System / GARF GULAG 통계 연구",
+        "작성 주체": "J. Arch Getty, Gábor T. Rittersporn, Viktor N. Zemskov",
+        "작성일": "1993",
+        "URL 또는 식별자": "American Historical Review, Vol. 98, No. 4",
+        "페이지·표·문서번호": "1941~45 굴라그 연평균 수감자(120~190만)·사망자(93~100만)·전선 징집 석방(97.5만) GARF 원장 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The Years of Hunger: Soviet Agriculture, 1931–1933 / The 1947 Famine in the USSR",
+      "author": "R. W. Davies, Stephen G. Wheatcroft / Michael Ellman",
+      "date": "2004 / 2000",
+      "url_or_id": "Palgrave Macmillan / Cambridge Journal of Economics",
+      "locator": "1932~33 대기근(550~700만 초과사망)과 1946~47 전후 기근(100~150만 사망)의 소련 인구 충격 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The Years of Hunger: Soviet Agriculture, 1931–1933 / The 1947 Famine in the USSR",
+        "작성 주체": "R. W. Davies, Stephen G. Wheatcroft / Michael Ellman",
+        "작성일": "2004 / 2000",
+        "URL 또는 식별자": "Palgrave Macmillan / Cambridge Journal of Economics",
+        "페이지·표·문서번호": "1932~33 대기근(550~700만 초과사망)과 1946~47 전후 기근(100~150만 사망)의 소련 인구 충격 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "The Economics of World War II: Six Great Powers in International Comparison",
+      "author": "Mark Harrison (ed.)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "7대 참전국 개전 인구·동원 병력·인명손실률 비교 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "The Economics of World War II: Six Great Powers in International Comparison",
+        "작성 주체": "Mark Harrison (ed.)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "7대 참전국 개전 인구·동원 병력·인명손실률 비교 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "러시아 국립경제아카이브 (РГАЭ / RGAE, Fond 1562 — ЦУНХУ/ЦСУ 인구조사 원장)",
+      "author": "RGAE (Москва)",
+      "date": "1937~1959",
+      "url_or_id": "RGAE Fond 1562 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "1937·1939 인구조사 원본 집계표, 1941 공화국별 인구 추계 및 1945~46 출생/사망 등록 원장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "러시아 국립경제아카이브 (РГАЭ / RGAE, Fond 1562 — ЦУНХУ/ЦСУ 인구조사 원장)",
+        "작성 주체": "RGAE (Москва)",
+        "작성일": "1937~1959",
+        "URL 또는 식별자": "RGAE Fond 1562 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "1937·1939 인구조사 원본 집계표, 1941 공화국별 인구 추계 및 1945~46 출생/사망 등록 원장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "러시아 연방국립문서보관소 (ГАРФ / GARF — 비상국가위원회 ЧГК·소개위원회·NKVD 원장)",
+      "author": "GARF (Москва)",
+      "date": "1941~1946",
+      "url_or_id": "GARF Fond R-7021(ЧГК) · R-9479 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "점령지 민간인 학살·오스트아르바이터 연행·대동방 소개·강제이주 1차 집계 문서 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "러시아 연방국립문서보관소 (ГАРФ / GARF — 비상국가위원회 ЧГК·소개위원회·NKVD 원장)",
+        "작성 주체": "GARF (Москва)",
+        "작성일": "1941~1946",
+        "URL 또는 식별자": "GARF Fond R-7021(ЧГК) · R-9479 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "점령지 민간인 학살·오스트아르바이터 연행·대동방 소개·강제이주 1차 집계 문서 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "Leningrad: The Epic Siege of World War II, 1941–1944 / 1959 전연방 인구조사 총람",
+      "author": "Anna Reid / ЦСУ СССР",
+      "date": "2011 / 1962",
+      "url_or_id": "Walker & Co. / Gosstatizdat",
+      "locator": "레닌그라드 봉쇄 민간인 아사자(공식 63.2만 vs 현대 80~100만+) 및 1959년 인구조사(2억 882만 명) 대조 대상",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_12-population",
+        "drive_url": "https://docs.google.com/document/d/1CXBET9GwF7H3zkC9tNsR8O7IqAEJBmXsRuJBHjA0bJs/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "Leningrad: The Epic Siege of World War II, 1941–1944 / 1959 전연방 인구조사 총람",
+        "작성 주체": "Anna Reid / ЦСУ СССР",
+        "작성일": "2011 / 1962",
+        "URL 또는 식별자": "Walker & Co. / Gosstatizdat",
+        "페이지·표·문서번호": "레닌그라드 봉쇄 민간인 아사자(공식 63.2만 vs 현대 80~100만+) 및 1959년 인구조사(2억 882만 명) 대조 대상",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

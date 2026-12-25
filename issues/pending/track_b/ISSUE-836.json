@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-836",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_18-air-bases-start",
+  "topic": "1940-06-10 왕립공군 공식 전투서열 및 20개 핵심 기지별 활주로 길이·포장 여부·격납고 수 원표 대조",
+  "detail": "이탈리아 공군성(Ministero dell'Aeronautica) 1940-06-10 공식 전투서열 및 비행장 원표(USAM, S1·S7)에서 20개 핵심 기지별(구이도니아·참피노·로나테 포촐로·말펜사·카메리·카셀레·아비아노·고리치아·카타니아·코미소·카스텔베트라노·엘마스·포자·그로타글리에·카포디키노·아우구스타·카스텔 베니토·베니나·마리차·티라나·아디스아바바) 정확한 활주로 길이(m)·포장 여부·영구 격납고 동수·개전 당일 주둔 비행단(Stormo) 원표 대조",
+  "method": "USAM 공식 전투서열·비행장 아틀라스(S1·S7) 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-836_verified.md"
+}

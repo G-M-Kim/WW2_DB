@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-785",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part3",
+  "topic": "북부 파르티잔(CVL) 총병력·전사자·해방 직후 즉결처형 및 남부 공동교전국(CIL) 사상자 통계 대조",
+  "detail": "북부 파르티잔(CVL) 총병력(1944 여름 7~8만 vs 1945-04 총봉기 20~25만[보조 포함 30만+])·전사자(3.5만~4.5만 명), 해방 직후 RSI 부역자 즉결처형 수(학계 정설 1만~1.5만 vs 극우 과장 5만~30만), 및 남부 공동교전국 지상군(다피노 제1자동차화전투단 몬테 룽고·우틸리 CIL·6개 전투단) 공식 사상자 원표 대조",
+  "method": "AUSSME 공식 전사, INSMLI 아카이브 및 Battaglia·Pavone·Loi 원문 표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-785_verified.md"
+}

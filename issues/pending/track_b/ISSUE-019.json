@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-019",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_02-other-armored-vehicles",
+  "topic": "Sd.Kfz. 221/222/223 중화민국 수출 및 불가리아 등 동맹국 공여 수량 교차검증",
+  "detail": "1937~1938년 중화민국 수출(약 10~18대 규모, 221/222/223 세부 구성 불일치) 및 불가리아 소수 공여 내역의 1차 사료 교차검증 미완료",
+  "method": "독일 외무부·육군병기국 수출 장부 및 Panzer Tracts No. 13-1 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/germany/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-019_verified.md"
+}

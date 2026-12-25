@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-653",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_09-scientific-personnel_part1",
+  "topic": "Part 1 수록 전시 과학동원·핵물리·전자/레이더·암호·야금·수학 연구자 15개 항목(22명) 생몰·보직 및 1차 사료 원문 대조",
+  "detail": "나카지마 시게루·다나베 가즈오 정확한 생몰년/계급 및 USNTMJ 보고서(NARA RG 38/77), 《전사총서》, Grunden·야마자키·Low·Dower 원서 페이지 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문(NARA·JACAR·RIKEN·원서) 대조 후 생몰·페이지 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-653_verified.md"
+}

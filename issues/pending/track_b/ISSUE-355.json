@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-355",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_08-political-personnel_part2",
+  "topic": "1940 SOE 창설 지침·1941 커틴 대미 선언·1939 남아공 참전 표결·MI5 모즐리 자금 파일 원문 대조",
+  "detail": "1940-07-22 처칠-돌턴 SOE 창설 지침(HS 8), 1941-12-27 호주 존 커틴 대미 전환 신년 기고 원문, 1939-09-04 남아공 의회 참전 표결(80:67) 의사록 및 2002년 공개 MI5 모즐리 이탈리아 자금 지원 파일(KV 2) 원문 미대조",
+  "method": "TNA Kew(HS 8·KV 2·PREM 4) 및 호주/남아공 국립아카이브 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-355_verified.md"
+}

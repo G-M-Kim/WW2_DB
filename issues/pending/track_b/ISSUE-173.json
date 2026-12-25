@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-173",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part3",
+  "topic": "미국 랜드리스(Cannon·PC-461·YMS) 및 영국 대여(Hunt·River·Flower·U/V급) 대프랑스 함정 인도·반환 일자 원문 대조",
+  "detail": "Cannon급 전시 6척(전후 MDAP 8척 별도), PC-461 약 30~32척, YMS 약 30~31척 편차(1945-05 유럽 종전 대 1945-08 종료·MDAP 포함 여부) 및 Aconit의 U-444 공동 격침 기여도 판정 대조 필요",
+  "method": "Vigneras(CMH Pub 11-6, P3-S1)·NARA RG 19 BuShips 기록 및 영국 해군성 공식 문서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-173_verified.md"
+}

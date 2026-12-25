@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-298",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_02-other-armored-vehicles_part2",
+  "topic": "튀니지 AEC Deacon 교전 기록·제79기갑사단 LVT Buffalo 도하 대수·본토 장갑열차 폴란드군 편성 1차 대조",
+  "detail": "1942~43년 제76대전차연대 AEC Deacon(175대) 엘함마 교전, 1944~45년 제79기갑사단 LVT Buffalo 스헬데·발헤런·라인강 도하 대수, 1940년 본토 방위 장갑열차(12~13개 편성) 중 폴란드군 운용 명세를 2차 문헌(P2-S5·P2-S6·P2-S8) 기준으로 수록",
+  "method": "TNA Kew WO 169/171·제79기갑사단 작전일지 및 본토방위군 철도 편성 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-298_verified.md"
+}

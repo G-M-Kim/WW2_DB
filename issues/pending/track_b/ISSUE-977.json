@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-977",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_21-naval-doctrine",
+  "topic": "소련 잠수함 전시 최종 격침 전과·해군항공대 전과 비중·상륙작전 정확 횟수·해군보병 차출 인원 및 구스틀로프 희생자 수 대조",
+  "detail": "소련 잠수함 전시 격침(구소련 공식 ~320~350척/100만+톤 vs 현대 교차검증 ~128~158척/32~45만 GRT); 해군항공대 전과 비중(60~65%+); 해군 상륙작전 총횟수(110~114회); 해군보병 지상 차출 인원(40만 vs 50만 명); 1945-01-30 S-13 빌헬름 구스틀로프 희생자(7,000~9,400명) 및 대숙청 해군 장교 피해(~3,000~3,500명) 교차검증",
+  "method": "TsVMA·RGAVMF 1차 원장 및 독일·루마니아·핀란드 선박 손실 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-977_verified.md"
+}

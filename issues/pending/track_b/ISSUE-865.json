@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-865",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part3",
+  "topic": "SU_01-tanks_part3 수록 9개 중전차 기종군 공식 아카이브 사진 식별자 조회",
+  "detail": "본 Part 3 수록 9개 중전차 기종군(T-35, KV-1 1939~42/KV-1E, KV-2, KV-8/8S, KV-1S, KV-85, IS-1, IS-2 1943/1944, IS-3)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·Bundesarchiv·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·쿠빈카·Bundesarchiv·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-865_verified.md"
+}

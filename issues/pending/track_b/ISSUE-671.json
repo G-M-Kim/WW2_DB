@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-671",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_12-population",
+  "topic": "일본인 전시 총사망자(후생성 310만 vs Dower 260~270만)·아사 60% 비중·본토 공습/원폭/오키나와/만주/시베리아 사망자 원표 교차검증",
+  "detail": "군인·군속 212만 vs 230만, 본토 공습(USSBS 33만 vs 일본 정부 50만+), 원폭 급성 15~21만 vs 장기 후유증, 중일전쟁·식민지 전몰자 포함 범위 편차",
+  "method": "집계 시기·원폭 만발성 질환·식민지 전몰자 포함 기준 차이; 후생성 《인양과 원호 30년사》 및 USSBS NARA RG 243 원표 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/12-population.md",
+  "canonical_md_path": "content/track_b_countries/japan/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-671_verified.md"
+}

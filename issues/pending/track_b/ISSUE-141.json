@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-141",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_20-army-doctrine",
+  "topic": "1939~1945 기갑사단·보병사단 전시편제표(KStN) 변동 및 바르바로사 투입 사단·마필 수, 바그라티온 손실 편차 대조",
+  "detail": "바르바로사 독일 사단 148~153개(기갑 17~19개)·마필 60~62.5만 필(추산 ~75만 필), 기갑사단 전차 정원 324대(1939)→100~160대(1943~44), 바그라티온 중부집단군 손실 30~35만(S3) vs 40~45만 명(S5) 편차 확인",
+  "method": "BA-MA RH 2 공식 KStN 편제표 및 MGFA Bd. 4·8(S3) 원문 통계표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-141_verified.md"
+}

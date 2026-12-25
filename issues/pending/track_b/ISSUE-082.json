@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-082",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_08-political-personnel_part1",
+  "topic": "Part 1 나치 최고 권력층·내각 관료 보직 일자 및 IMT 판결문·핵심 명령 원문 대조",
+  "detail": "Part 1 수록 18명의 정확한 취임·해임 일자, IMT Blue Series 판결문 원문 페이지 및 1941-07-31 괴링 지령·1943-10 포젠 연설·슈페어 아우슈비츠 자재 결재 문건 원문 아카이브 식별자 직접 열람 미완료",
+  "method": "IMT Blue Series 공식 기록집, BA-MA/BArch 원문 및 Kershaw·Longerich·Brechtken·Tooze 원문 페이지 직접 열람 교차 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-082_verified.md"
+}

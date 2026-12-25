@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-172",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part3",
+  "topic": "SHD Marine(P3-S5)·Auphan & Mordal/Masson(P3-S4) 1942-11-27 툴롱 자침(77 vs 80여 척) 및 토치 작전 손실 세부 대조",
+  "detail": "툴롱 자침 총계 전통 요약 77척(~22.5만 톤) vs 보조함·예인선 포함 ~80척+(~23~24만 톤), 탈출 잠수함 5척 중 Vénus 외항 자침 집계 기준 및 토치 작전 손실 세부 인원 편차 확인",
+  "method": "SHD Marine(TT 시리즈) 및 Auphan & Mordal·Masson(P3-S4) 원문 전체 함정 명단 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-172_verified.md"
+}

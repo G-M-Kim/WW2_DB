@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-631",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part2",
+  "topic": "93/95식 산소어뢰, 후고 풍선폭탄 도달 수, 제731부대 세균전 희생자, 오쿠노시마 독가스 및 니호/F호 원폭 예산 대조",
+  "detail": "93식(2,700~3,000+ vs 카이텐 포함 3,300발), 후고 풍선폭탄(발사 9,300·확인 285~361건 vs 추정 ~1,000발), 제731부대 세균전 희생자(생체실험 3,000+·실전 수만~수십만 명), 오쿠노시마 독가스(6,600~7,500t·2,000여 회) 및 니호/F호 실집행 예산 편차",
+  "method": "카이텐 개조 전용분 중복 경계, 북미 미발견 추락 추정치, 1945년 문서 소각에 따른 2차 전염 희생자 산입 범위 및 비치사/치사 작용제 구분 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-631_verified.md"
+}

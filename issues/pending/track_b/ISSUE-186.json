@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-186",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_05-infantry-equipment_part1",
+  "topic": "프랑스 자국산·긴급확보 개인 소화기군 1940-05-10 일선 배치량 및 휴전 전/점령기/전후 생산 구분 1차 대조",
+  "detail": "MAS-36(휴전 전 약 240,000~250,000정·5-10 일선 배치 편차), MAS-38(휴전 전 약 1,958~2,000정·총 190,000~195,000정), Mle 1935A(휴전 전 10,700정·점령기 23,850정)·1935S(휴전 전 1,404~1,500정), Ruby(1차대전 구매 58~71만 정 중 잔존), Erma EMP-35(확보 700~3,250정), Thompson M1928(도착 약 3,000정) 수치를 2차 인용·메타데이터 기준으로 수록",
+  "method": "SHD Châtellerault/Vincennes MAS 생산 원장·Jean Huon·Stéphane Ferrard 원문 직접 열람으로 페이지·일련번호·시점별 인수표 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/france/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-186_verified.md"
+}

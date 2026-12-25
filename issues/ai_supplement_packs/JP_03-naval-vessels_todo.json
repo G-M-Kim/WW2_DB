@@ -1,0 +1,1164 @@
+{
+  "doc_id": "JP_03-naval-vessels",
+  "seq": 91,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/03-naval-vessels.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_03-naval-vessels_part1",
+      "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "4acda71db45200d6"
+    },
+    {
+      "title": "JP_03-naval-vessels_part2",
+      "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "725a6c1ce605985a"
+    },
+    {
+      "title": "JP_03-naval-vessels_part3",
+      "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "7d4f2d6df6480417"
+    },
+    {
+      "title": "JP_03-naval-vessels_part4",
+      "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "d75e3ee2838bc828"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-589",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "linked_sources": [
+        "P1-S5",
+        "P1-S6",
+        "P1-S8",
+        "P1-S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-589 (원문검증필요):** 방위연구소 전사총서 『海軍軍戦備〈1〉·〈2〉』(P1-S5), 미 해군정보국 ONI 41-42(P1-S6), USSBS 해군분석부 보고서(P1-S8, NARA RG 243), JACAR 해군함정본부 마루계획 원문(P1-S9) 직접 대조를 통해 전함·항공모함 세부 배수량·대공화기 증설 이력·마루계획 건조 예산의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-590",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-590 (검증 대기):** Part 1 수록 전함 6개 함급/계획군 및 항공모함 12개 함급/계획군(총 18개 항목)의 NARA(RG 80/19)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-591",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-591 (수치 불일치):** 야마토급 기준/공시/최종 만재 배수량(64,000~72,809t), 무사시·야마토 피격 탄수, 각 항모의 정원 vs 실전 탑재기 수, 그리고 해군 항모 25척 vs 육군/특설항모 포함 29척 산입 기준의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-593",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S6",
+        "P2-S8",
+        "P2-S3",
+        "P2-S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-593 (원문검증필요):** 방위연구소 전사총서 『海軍軍戦備〈1〉·〈2〉』(P2-S5), 미 해군정보국 ONI 41-42(P2-S6), USSBS 해군분석부 보고서(P2-S8, NARA RG 243), Lacroix & Wells(P2-S3) 인용 일본 해군함정본부 원문 도면(P2-S9) 직접 대조를 통해 중·경순양함 및 구축함 함급별 세부 배수량·말기 대공기총 증설 수치의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-594",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-594 (검증 대기):** Part 2 수록 중순양함 7개 함급/계획군, 경순양함·연습순양함 9개 함급/계획군, 구축함 12개 함급/계획군(총 28개 항목)의 NARA(RG 80/19)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-595",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-595 (수치 불일치):** 모가미·묘코·타카오급 조약 공칭 vs 실제 배수량, 초카이 사마르 해전 침몰 원인(5인치 어뢰 유폭 vs 항공폭탄 직격), 1·2등 구축함 및 타치바나급 말기 완공/미완성 경계(14 vs 18척), 주요 야전(사보섬·타사파롱가·수리가오) 명중 어뢰 수량의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-596",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-596 (원문검증필요):** 방위연구소 전사총서 『海軍軍戦備〈1〉·〈2〉』·『潜水艦史』(P3-S5), 주일 미 해군기술조사단 보고서(P3-S7, NavTechMisJap S-01), JANAC/USSBS 보고서(P3-S8, NARA RG 243), JACAR 해군함정본부 원문 도면(P3-S9) 직접 대조를 통해 잠수함·해방함·특공정 세부 제원 및 손실 통계의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-597",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-597 (검증 대기):** Part 3 수록 잠수함 10개 함급/계획군, 해방함·소형전투정 6개 함급군, 특공잠수정·자살특공정 5개 기종군(총 21개 항목)의 NARA(RG 80/19)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-598",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-598 (수치 불일치):** 일본 잠수함 전시 총운용 척수(174~190 vs 200척+, 독일 양도 U보트·미인도함 산입 기준), 병형 해방함(53 vs 56척)·전체 해방함 완공 척수(166 vs 175척), 어뢰정(240 vs 300척+), 코류·카이류·카이텐·신요의 완공/반제품 경계 수량에 대한 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-599",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "linked_sources": [
+        "P4-S5",
+        "P4-S6",
+        "P4-S8",
+        "P4-S7",
+        "P4-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-599 (원문검증필요):** 방위연구소 전사총서 『海軍軍戦備〈1〉·〈2〉』·『海上護衛戦』(P4-S5), 『陸軍船舶戦史』(P4-S6), JANAC 공식 손실 보고서(P4-S8), USSBS 보고서 No. 53·54(P4-S7, NARA RG 243), ONI 41-42(P4-S4) 원문 직접 대조를 통해 보조함·육군 선박부대 함정·상선대 손실 통계의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-600",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-600 (검증 대기):** Part 4 수록 보조함·수송함 7개 함급군, 일본 육군 선박부대 독자 함정 5개 기종군, 노획·양도·접수 함정 3개 운용군(총 15개 항목)의 NARA(RG 80/111)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-601",
+      "doc_id": "JP_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-601 (수치 불일치):** 다이하쓰(3,200 vs 6,000척+)·마루레(2,000 vs 3,000척+)·마루유(38 vs 40척+) 총생산량, JANAC(686척/196.5만t·상선 861만t) vs 일본 방위연구소/USSBS(880~890만t) 전시 함정·상선 손실 집계 기준 및 마루5·개마루5 미완성 계획함 세부 척수 1차 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Warships of the Imperial Japanese Navy, 1869–1945",
+      "author": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+      "date": "1977",
+      "url_or_id": "ISBN 978-0-87021-893-4",
+      "locator": "Battleships & Aircraft Carriers 전 함급 제원표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Warships of the Imperial Japanese Navy, 1869–1945",
+        "작성 주체": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+        "작성일": "1977",
+        "URL 또는 식별자": "ISBN 978-0-87021-893-4",
+        "페이지·표·문서번호": "Battleships & Aircraft Carriers 전 함급 제원표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Conway's All the World's Fighting Ships, 1922–1946",
+      "author": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+      "date": "1980",
+      "url_or_id": "ISBN 978-0-85177-146-5",
+      "locator": "Japan Section (pp. 167–186: 마루계획·전함·항모 제원·손실)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships, 1922–1946",
+        "작성 주체": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+        "작성일": "1980",
+        "URL 또는 식별자": "ISBN 978-0-85177-146-5",
+        "페이지·표·문서번호": "Japan Section (pp. 167–186: 마루계획·전함·항모 제원·손실)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+      "author": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-192-8",
+      "locator": "점감요격작전·개함우월주의·토모즈루/제4함대 사건·기동부대 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+        "작성 주체": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8",
+        "페이지·표·문서번호": "점감요격작전·개함우월주의·토모즈루/제4함대 사건·기동부대 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Shattered Sword: The Untold Story of the Battle of Midway",
+      "author": "Jonathan Parshall & Anthony Tully (Potomac Books)",
+      "date": "2005",
+      "url_or_id": "ISBN 978-1-57488-923-9",
+      "locator": "일본 항모 밀폐 격납고·손상통제 구조·미드웨이 4척 손실 재검증",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Shattered Sword: The Untold Story of the Battle of Midway",
+        "작성 주체": "Jonathan Parshall & Anthony Tully (Potomac Books)",
+        "작성일": "2005",
+        "URL 또는 식별자": "ISBN 978-1-57488-923-9",
+        "페이지·표·문서번호": "일본 항모 밀폐 격납고·손상통제 구조·미드웨이 4척 손실 재검증",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "戦史叢書 海軍軍戦備〈1〉·〈2〉 (전사총서 해군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1969 / 1975",
+      "url_or_id": "아사구모 신문사 전사총서 제31권·제88권",
+      "locator": "마루1~마루전 군비보충계획·야마토급·개마루5·미완성 계획함 원자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "戦史叢書 海軍軍戦備〈1〉·〈2〉 (전사총서 해군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1969 / 1975",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제31권·제88권",
+        "페이지·표·문서번호": "마루1~마루전 군비보충계획·야마토급·개마루5·미완성 계획함 원자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "ONI 41-42: Japanese Naval Vessels (Division of Naval Intelligence)",
+      "author": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+      "date": "1942~1945",
+      "url_or_id": "NARA RG 38 / ONI 41-42 Series",
+      "locator": "일본 전함·항공모함 식별 및 당대 연합군 추정 제원",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "ONI 41-42: Japanese Naval Vessels (Division of Naval Intelligence)",
+        "작성 주체": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+        "작성일": "1942~1945",
+        "URL 또는 식별자": "NARA RG 38 / ONI 41-42 Series",
+        "페이지·표·문서번호": "일본 전함·항공모함 식별 및 당대 연합군 추정 제원",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Yamato-Class Battleships / Imperial Japanese Navy Aircraft Carriers",
+      "author": "Hans Lengerer / Skulski (Naval Institute Press / Conway)",
+      "date": "2004~2020",
+      "url_or_id": "Anatomy of the Ship / Lengerer Monographs",
+      "locator": "야마토급(야마토·무사시·시나노)·다이호·A-150/B-65 상세 설계·피해 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Yamato-Class Battleships / Imperial Japanese Navy Aircraft Carriers",
+        "작성 주체": "Hans Lengerer / Skulski (Naval Institute Press / Conway)",
+        "작성일": "2004~2020",
+        "URL 또는 식별자": "Anatomy of the Ship / Lengerer Monographs",
+        "페이지·표·문서번호": "야마토급(야마토·무사시·시나노)·다이호·A-150/B-65 상세 설계·피해 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "The Campaigns of the Pacific War & Interrogation of Japanese Officials (USSBS Naval Analysis Division)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "NARA RG 243 / USSBS Naval Analysis Division",
+      "locator": "일본 해군 주력함 손실 원인·대공/레이더 격차·조선소 강재 병목 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "The Campaigns of the Pacific War & Interrogation of Japanese Officials (USSBS Naval Analysis Division)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Naval Analysis Division",
+        "페이지·표·문서번호": "일본 해군 주력함 손실 원인·대공/레이더 격차·조선소 강재 병목 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+      "date": "1913~1945",
+      "url_or_id": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+      "locator": "일본 전함·항공모함 원문 설계도면 및 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+        "작성일": "1913~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+        "페이지·표·문서번호": "일본 전함·항공모함 원문 설계도면 및 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Warships of the Imperial Japanese Navy, 1869–1945",
+      "author": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+      "date": "1977",
+      "url_or_id": "ISBN 978-0-87021-893-4",
+      "locator": "Heavy Cruisers, Light Cruisers & Destroyers 전 함급 제원표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Warships of the Imperial Japanese Navy, 1869–1945",
+        "작성 주체": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+        "작성일": "1977",
+        "URL 또는 식별자": "ISBN 978-0-87021-893-4",
+        "페이지·표·문서번호": "Heavy Cruisers, Light Cruisers & Destroyers 전 함급 제원표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Conway's All the World's Fighting Ships, 1922–1946",
+      "author": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+      "date": "1980",
+      "url_or_id": "ISBN 978-0-85177-146-5",
+      "locator": "Japan Section (pp. 186–198: 순양함·구축함 제원 및 상실 일자)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships, 1922–1946",
+        "작성 주체": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+        "작성일": "1980",
+        "URL 또는 식별자": "ISBN 978-0-85177-146-5",
+        "페이지·표·문서번호": "Japan Section (pp. 186–198: 순양함·구축함 제원 및 상실 일자)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Japanese Cruisers of the Pacific War",
+      "author": "Eric Lacroix & Linton Wells II (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-311-3",
+      "locator": "전권 (후루타카~오요도 1차 일본 해군 도면·산소어뢰·야전 교리·유폭 분석)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Japanese Cruisers of the Pacific War",
+        "작성 주체": "Eric Lacroix & Linton Wells II (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-311-3",
+        "페이지·표·문서번호": "전권 (후루타카~오요도 1차 일본 해군 도면·산소어뢰·야전 교리·유폭 분석)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+      "author": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-192-8",
+      "locator": "수뢰전대 야전 교리·93식 산소어뢰 개발·토모즈루/제4함대 사건 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+        "작성 주체": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8",
+        "페이지·표·문서번호": "수뢰전대 야전 교리·93식 산소어뢰 개발·토모즈루/제4함대 사건 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "戦史叢書 海軍軍戦備〈1〉·〈2〉 (전사총서 해군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1969 / 1975",
+      "url_or_id": "아사구모 신문사 전사총서 제31권·제88권",
+      "locator": "마루1~마루전 순양함·구축함 건조 실적 및 미완성 계획함(이부키·C-44·개시마카제 등)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "戦史叢書 海軍軍戦備〈1〉·〈2〉 (전사총서 해군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1969 / 1975",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제31권·제88권",
+        "페이지·표·문서번호": "마루1~마루전 순양함·구축함 건조 실적 및 미완성 계획함(이부키·C-44·개시마카제 등)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "ONI 41-42: Japanese Naval Vessels",
+      "author": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+      "date": "1942~1945",
+      "url_or_id": "NARA RG 38 / ONI 41-42 Series",
+      "locator": "일본 중·경순양함 및 구축함 식별·당대 추정 배수량 비교",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "ONI 41-42: Japanese Naval Vessels",
+        "작성 주체": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+        "작성일": "1942~1945",
+        "URL 또는 식별자": "NARA RG 38 / ONI 41-42 Series",
+        "페이지·표·문서번호": "일본 중·경순양함 및 구축함 식별·당대 추정 배수량 비교",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Imperial Japanese Navy Heavy Cruisers 1941–45 / Light Cruisers / Destroyers (New Vanguard Series)",
+      "author": "Mark Stille (Osprey Publishing)",
+      "date": "2011~2013",
+      "url_or_id": "ISBN 978-1-84908-148-1 / 978-1-84908-562-5 / 978-1-78096-986-2",
+      "locator": "전권 (함급별 말기 대공화기 증설·레이테만·솔로몬 손실 집계)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Imperial Japanese Navy Heavy Cruisers 1941–45 / Light Cruisers / Destroyers (New Vanguard Series)",
+        "작성 주체": "Mark Stille (Osprey Publishing)",
+        "작성일": "2011~2013",
+        "URL 또는 식별자": "ISBN 978-1-84908-148-1 / 978-1-84908-562-5 / 978-1-78096-986-2",
+        "페이지·표·문서번호": "전권 (함급별 말기 대공화기 증설·레이테만·솔로몬 손실 집계)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "The Campaigns of the Pacific War & Interrogation of Japanese Officials (USSBS Naval Analysis Division)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "NARA RG 243 / USSBS Naval Analysis Division",
+      "locator": "레이더/CIC 격차·산소어뢰 유폭 피해·비스마르크해 및 야전 패배 원인 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "The Campaigns of the Pacific War & Interrogation of Japanese Officials (USSBS Naval Analysis Division)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Naval Analysis Division",
+        "페이지·표·문서번호": "레이더/CIC 격차·산소어뢰 유폭 피해·비스마르크해 및 야전 패배 원인 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+      "date": "1918~1945",
+      "url_or_id": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+      "locator": "중·경순양함·구축함 원문 도면 및 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+        "작성일": "1918~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+        "페이지·표·문서번호": "중·경순양함·구축함 원문 도면 및 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Warships of the Imperial Japanese Navy, 1869–1945",
+      "author": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+      "date": "1977",
+      "url_or_id": "ISBN 978-0-87021-893-4",
+      "locator": "Submarines, Escorts, Torpedo Boats, Sub-chasers & Special Attack Craft 제원표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Warships of the Imperial Japanese Navy, 1869–1945",
+        "작성 주체": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+        "작성일": "1977",
+        "URL 또는 식별자": "ISBN 978-0-87021-893-4",
+        "페이지·표·문서번호": "Submarines, Escorts, Torpedo Boats, Sub-chasers & Special Attack Craft 제원표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Conway's All the World's Fighting Ships, 1922–1946",
+      "author": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+      "date": "1980",
+      "url_or_id": "ISBN 978-0-85177-146-5",
+      "locator": "Japan Section (pp. 198–216: 잠수함·해방함·소형정·특공잠수정 제원 및 손실)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships, 1922–1946",
+        "작성 주체": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+        "작성일": "1980",
+        "URL 또는 식별자": "ISBN 978-0-85177-146-5",
+        "페이지·표·문서번호": "Japan Section (pp. 198–216: 잠수함·해방함·소형정·특공잠수정 제원 및 손실)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The Japanese Submarine Force and World War II",
+      "author": "Carl Boyd & Akihiko Yoshida (Naval Institute Press)",
+      "date": "1995",
+      "url_or_id": "ISBN 978-1-55750-015-1",
+      "locator": "전권 (순잠·해대·이-400·이-201·갑표적·카이텐·상선 격침 통계 및 교리 평가)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The Japanese Submarine Force and World War II",
+        "작성 주체": "Carl Boyd & Akihiko Yoshida (Naval Institute Press)",
+        "작성일": "1995",
+        "URL 또는 식별자": "ISBN 978-1-55750-015-1",
+        "페이지·표·문서번호": "전권 (순잠·해대·이-400·이-201·갑표적·카이텐·상선 격침 통계 및 교리 평가)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+      "author": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-192-8",
+      "locator": "점감요격 잠수함 교리·토모즈루 전복 사건·대잠호위 경시 구조 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+        "작성 주체": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8",
+        "페이지·표·문서번호": "점감요격 잠수함 교리·토모즈루 전복 사건·대잠호위 경시 구조 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "戦史叢書 海軍軍戦備〈1〉·〈2〉 및 潜水艦史 (전사총서 해군군전비·잠수함사)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1969 / 1975 / 1979",
+      "url_or_id": "아사구모 신문사 전사총서 제31·88·98권",
+      "locator": "잠수함·해방함·특공정(코류·카이류·카이텐·신요) 건조 실적 및 손실 원자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "戦史叢書 海軍軍戦備〈1〉·〈2〉 및 潜水艦史 (전사총서 해군군전비·잠수함사)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1969 / 1975 / 1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제31·88·98권",
+        "페이지·표·문서번호": "잠수함·해방함·특공정(코류·카이류·카이텐·신요) 건조 실적 및 손실 원자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Submarines of the Imperial Japanese Navy 1904–1945 / Imperial Japanese Navy Submarines 1941–45",
+      "author": "Dorr Carpenter & Norman Polmar / Mark Stille",
+      "date": "1986 / 2007",
+      "url_or_id": "ISBN 0-85177-396-6 / 978-1-84603-090-1",
+      "locator": "함급별 제원·잉글랜드 대잠전·카이텐 전과 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Submarines of the Imperial Japanese Navy 1904–1945 / Imperial Japanese Navy Submarines 1941–45",
+        "작성 주체": "Dorr Carpenter & Norman Polmar / Mark Stille",
+        "작성일": "1986 / 2007",
+        "URL 또는 식별자": "ISBN 0-85177-396-6 / 978-1-84603-090-1",
+        "페이지·표·문서번호": "함급별 제원·잉글랜드 대잠전·카이텐 전과 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "ONI 41-42: Japanese Naval Vessels & US Naval Technical Mission to Japan (Submarine Reports)",
+      "author": "미국 해군성 정보국(ONI) / 주일 미 해군기술조사단(NavTechMisJap)",
+      "date": "1942~1946",
+      "url_or_id": "NARA RG 38 / NavTechMisJap S-01 Series",
+      "locator": "이-400·이-201급 전후 실측 조사 및 일본 잠수함 기술 평가",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "ONI 41-42: Japanese Naval Vessels & US Naval Technical Mission to Japan (Submarine Reports)",
+        "작성 주체": "미국 해군성 정보국(ONI) / 주일 미 해군기술조사단(NavTechMisJap)",
+        "작성일": "1942~1946",
+        "URL 또는 식별자": "NARA RG 38 / NavTechMisJap S-01 Series",
+        "페이지·표·문서번호": "이-400·이-201급 전후 실측 조사 및 일본 잠수함 기술 평가",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "The Campaigns of the Pacific War & Japanese Naval and Merchant Shipping Losses During WWII (JANAC / USSBS)",
+      "author": "미 합동육해군평가위원회(JANAC) / 미국 전략폭격조사단(USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / JANAC Official Report",
+      "locator": "일본 잠수함 상선 격침(184척/90.7만t) vs 일본 상선 손실·해방함 호위 붕괴 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "The Campaigns of the Pacific War & Japanese Naval and Merchant Shipping Losses During WWII (JANAC / USSBS)",
+        "작성 주체": "미 합동육해군평가위원회(JANAC) / 미국 전략폭격조사단(USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / JANAC Official Report",
+        "페이지·표·문서번호": "일본 잠수함 상선 격침(184척/90.7만t) vs 일본 상선 손실·해방함 호위 붕괴 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+      "date": "1920~1945",
+      "url_or_id": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+      "locator": "잠수함·해방함·특공정 원문 도면 및 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "일본 해군함정본부 도면군 및 미·영 해군 아카이브 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 80, RG 19) / NHHC / IWM",
+        "작성일": "1920~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 80·19 / NHHC / IWM Catalog",
+        "페이지·표·문서번호": "잠수함·해방함·특공정 원문 도면 및 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "Warships of the Imperial Japanese Navy, 1869–1945",
+      "author": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+      "date": "1977",
+      "url_or_id": "ISBN 978-0-87021-893-4",
+      "locator": "Auxiliaries, Transports, Army Vessels & Captured Ships 전 함급 제원표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "Warships of the Imperial Japanese Navy, 1869–1945",
+        "작성 주체": "Hansgeorg Jentschura, Dieter Jung & Peter Mickel (Naval Institute Press)",
+        "작성일": "1977",
+        "URL 또는 식별자": "ISBN 978-0-87021-893-4",
+        "페이지·표·문서번호": "Auxiliaries, Transports, Army Vessels & Captured Ships 전 함급 제원표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "Conway's All the World's Fighting Ships, 1922–1946",
+      "author": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+      "date": "1980",
+      "url_or_id": "ISBN 978-0-85177-146-5",
+      "locator": "Japan Section (pp. 207–218: 보조함·수송함·육군 함정·노획함·총괄 통계)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships, 1922–1946",
+        "작성 주체": "Roger Chesneau (Ed.) (Conway Maritime Press)",
+        "작성일": "1980",
+        "URL 또는 식별자": "ISBN 978-0-85177-146-5",
+        "페이지·표·문서번호": "Japan Section (pp. 207–218: 보조함·수송함·육군 함정·노획함·총괄 통계)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+      "author": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-192-8",
+      "locator": "함대 군수·보조함 경시 구조 및 일본 해군 전략 종합 평가",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+        "작성 주체": "David C. Evans & Mark R. Peattie (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8",
+        "페이지·표·문서번호": "함대 군수·보조함 경시 구조 및 일본 해군 전략 종합 평가",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "ONI 41-42: Japanese Naval Vessels & Allied Recognition Manuals",
+      "author": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+      "date": "1942~1945",
+      "url_or_id": "NARA RG 38 / ONI 41-42 Series",
+      "locator": "일본 보조함·수송함·육군 신슈마루/아키쓰마루·다이하쓰 식별 자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "ONI 41-42: Japanese Naval Vessels & Allied Recognition Manuals",
+        "작성 주체": "미국 해군성 정보국 (US Office of Naval Intelligence)",
+        "작성일": "1942~1945",
+        "URL 또는 식별자": "NARA RG 38 / ONI 41-42 Series",
+        "페이지·표·문서번호": "일본 보조함·수송함·육군 신슈마루/아키쓰마루·다이하쓰 식별 자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "戦史叢書 海軍軍戦備〈1〉·〈2〉 및 海上護衛戦 (전사총서 해군군전비·해상호위전)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1969 / 1971 / 1975",
+      "url_or_id": "아사구모 신문사 전사총서 제31·46·88권",
+      "locator": "보조함·1/2등 수송함·특설함·노획함·상선대 손실 및 마루계획 결산 원자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "戦史叢書 海軍軍戦備〈1〉·〈2〉 및 海上護衛戦 (전사총서 해군군전비·해상호위전)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1969 / 1971 / 1975",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제31·46·88권",
+        "페이지·표·문서번호": "보조함·1/2등 수송함·특설함·노획함·상선대 손실 및 마루계획 결산 원자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "陸軍船舶戦争 (육군 선박전쟁) 및 Japanese Army Vessels of WWII 관련 연구",
+      "author": "마쓰하라 시게오(松原茂生) · 엔도 아키라(遠藤昭) / 방위연구소 전사총서",
+      "date": "1970~1996",
+      "url_or_id": "전사총서 『陸軍船舶戦史』 계열 / 戦誌刊行会",
+      "locator": "신슈마루·아키쓰마루·쿠마노마루·마루유·마루레·다이하쓰 육군 선박부대 건조 실적",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "陸軍船舶戦争 (육군 선박전쟁) 및 Japanese Army Vessels of WWII 관련 연구",
+        "작성 주체": "마쓰하라 시게오(松原茂生) · 엔도 아키라(遠藤昭) / 방위연구소 전사총서",
+        "작성일": "1970~1996",
+        "URL 또는 식별자": "전사총서 『陸軍船舶戦史』 계열 / 戦誌刊行会",
+        "페이지·표·문서번호": "신슈마루·아키쓰마루·쿠마노마루·마루유·마루레·다이하쓰 육군 선박부대 건조 실적",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "The War Against Japanese Transportation 1941–1945 (USSBS Report No. 54) & The Effects of Strategic Bombing on Japan's War Economy (No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / USSBS Reports 53 & 54",
+      "locator": "일본 상선대 개전(600만t)·신조(410만t)·손실(860~890만t)·종전 잔존(55만t 항행가능) 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "The War Against Japanese Transportation 1941–1945 (USSBS Report No. 54) & The Effects of Strategic Bombing on Japan's War Economy (No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Reports 53 & 54",
+        "페이지·표·문서번호": "일본 상선대 개전(600만t)·신조(410만t)·손실(860~890만t)·종전 잔존(55만t 항행가능) 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S8",
+      "title": "Japanese Naval and Merchant Shipping Losses During World War II by All Causes (JANAC Official Report)",
+      "author": "미국 합동육해군평가위원회 (JANAC)",
+      "date": "1947-02",
+      "url_or_id": "US Government Printing Office / NARA RG 38",
+      "locator": "IJN 전투함정(686척+/약 196만 톤) 및 일본 상선(2,346척/약 860만+ 총톤) 공식 손실 결산표",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S8",
+        "문서명 / 저작물": "Japanese Naval and Merchant Shipping Losses During World War II by All Causes (JANAC Official Report)",
+        "작성 주체": "미국 합동육해군평가위원회 (JANAC)",
+        "작성일": "1947-02",
+        "URL 또는 식별자": "US Government Printing Office / NARA RG 38",
+        "페이지·표·문서번호": "IJN 전투함정(686척+/약 196만 톤) 및 일본 상선(2,346척/약 860만+ 총톤) 공식 손실 결산표",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S9",
+      "title": "일본 해군함정본부·육군선박사령부 도면군 및 미·영 아카이브 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 80, RG 111) / NHHC / IWM",
+      "date": "1920~1945",
+      "url_or_id": "JACAR / NARA RG 80·111 / NHHC / IWM Catalog",
+      "locator": "보조함·육군 특수선·노획함 원문 도면 및 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part4",
+        "drive_url": "https://docs.google.com/document/d/1kw77pytrCXmw03vhrJgC1FIVRwaVCOZFZE8mYRO27eg/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S9",
+        "문서명 / 저작물": "일본 해군함정본부·육군선박사령부 도면군 및 미·영 아카이브 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 80, RG 111) / NHHC / IWM",
+        "작성일": "1920~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 80·111 / NHHC / IWM Catalog",
+        "페이지·표·문서번호": "보조함·육군 특수선·노획함 원문 도면 및 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-592",
+      "doc_id": "JP_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1GTb3Rw7qQB53M4tjZ1orQFXm6cCrFZassnFQ0cA0fDo/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-592",
+      "doc_id": "JP_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1oTks634TY0OZbeHynKk1sXmSutj501KeEgTyxAbETnM/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-592",
+      "doc_id": "JP_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1EDJAFI8GwkPqzd8PfF-uVOKxChaxAJGC7bpt-dEGb_Y/edit"
+      }
+    }
+  ]
+}

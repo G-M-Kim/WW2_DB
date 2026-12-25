@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-551",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_17-industrial-centers-end",
+  "topic": "1945년 미국 세계 제조업 점유율(45~50%)·VJ-Day 계약 취소액(200억 vs 350억$)·20번 해외령 파괴율 대조",
+  "detail": "1945~46년 미국 세계 제조업 점유율 45~50% 추산, VJ-Day 취소액(200~250억$) vs VE-Day 이후 누적 취소액(350억$+), 20번 항목 필리핀 마닐라/카비테 파괴율 80%+ vs 하와이 진주만 수리공창 200%+ 확장",
+  "method": "WPB 최종 보고서(S1), Bairoch/Maddison 경제사 원표 및 미 해군 BuShips/CMH 태평양 보고서(S5) 1차 사료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-states/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-551_verified.md"
+}

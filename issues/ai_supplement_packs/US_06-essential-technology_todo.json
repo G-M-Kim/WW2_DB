@@ -1,0 +1,833 @@
+{
+  "doc_id": "US_06-essential-technology",
+  "seq": 72,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "1b8dc1d81c17e7ee"
+    },
+    {
+      "title": "US_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "7c20423766e4a658"
+    },
+    {
+      "title": "US_06-essential-technology_part3",
+      "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "f42fe8d3ebc59cab"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-477",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-477: Part 1 수록 미국 암호·통신·항법·자동계산·레이더·전자전 체계(SIGABA, PURPLE Analog, Desch Bombe, SIGSALY, SCR-300/536/508/299, LORAN-A, Harvard Mark I, SCR-270/584, CXAM/SC/SK/SG, Mk 8/12/22/13, H2X/APQ-13/APQ-7, SCR-720/APS-4/APS-2, MEW, Carpet)의 세부 생산량·제원·작전 통계에 대한 1차 사료(CMH Signal Corps Green Books, OSRD/MIT Rad Lab 공식 보고서, NSA CCH 문헌, Friedman 원문 표) 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-478",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-478: Part 1 수록 16개 핵심 기술 체계 항목의 공식 NARA (RG 111 Signal Corps, RG 80 Navy, RG 18/342 USAAF, RG 26 USCG, RG 457 NSA) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-479",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-479: H2X/AN/APQ-13 맹목폭격 정확도(USSBS vs 제8·20공군 작전통계), SCR-584+M9+VT 대 V-1 방공 요격률 세부 기여도, 그리고 NCR Desch Bombe(120~121대)·SIGABA(약 10,000대+) 최종 계약·생산 장부의 1차 사료 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-480",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-480: Part 2 수록 미국 정밀조준·사통·VT 근접신관·유도/수중/소이병기 7개군(Norden·Sperry S-1/GE CFC·Mk 37/Ford Mk 1A·TDC/Mk 14/Mk 18/Mk 24 Fido·VT Fuze·ASM-N-2 Bat/VB-1 Azon·Napalm M69)의 세부 생산량·제원·작전 통계에 대한 1차 사료(OSRD 공식사, Friedman, Blair, McFarland, Baldwin, CWS Green Book) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-481",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "linked_sources": [
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-481: Part 2 수록 글로벌 투사·상륙·공병·군수·조선 8개군(Jeep·CCKW/US6·DUKW·Marston Mat·Bailey Bridge·Caterpillar D7/D8·ABSD/UNREP·리버티선 블록 용접조선)의 최종 생산·랜드리스·취성파괴 통계에 대한 1차 사료(CMH Ordnance/Engineers/Transportation Green Books, Lane *Ships for Victory*, Carter *Beans, Bullets, and Black Oil*) 원문 표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-482",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-482: Part 2 수록 15개 핵심 기술 체계 항목의 공식 NARA (RG 111, RG 156, RG 77, RG 80, RG 18/342, RG 175, RG 178) 및 NHHC/JHU APL 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-483",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-483: 노르덴 폭격조준기 총 생산량(72,000 vs 90,000대)·실전 CEP 통계, VT 근접신관 2,200만 발 세부 탄종별 배분, Mk 24 Fido 37척 격침 전후 BdU 교차검증, 및 리버티선 취성파괴 전시·전후 척수 편차(12 vs 19척) 1차 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-484",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-484: Part 3 맨해튼 프로젝트 핵심 인프라·핵병기 4개군(Oak Ridge Y-12/K-25/S-50, CP-1/X-10/Hanford B·D·F 원자로 및 T/B-Plant, Little Boy, Trinity Gadget/Fat Man)의 공식 비용·인력·농축량·위력·사망자 통계에 대한 1차 사료(AEC 공식사 Hewlett & Anderson, Smyth Report, USSBS/RERF 보고서) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-485",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-485: Part 3 전시 의학·방역·합성소재·고폭약 7개군(페니실린 심부발효, 건조혈장·Cohn 알부민, DDT·Atabrine·설파제, GR-S 합성고무, 100옥탄 FCC 항공유, DuPont Nylon, Holston RDX/Comp B/Torpex)의 연도별 생산·임상·사망률 통계에 대한 1차 사료(CMH Medical Dept. Green Books, OSRD 공식사, WPB·PAW 통계 원표) 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-486",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-486: Part 3 수록 19개 항목(실전 11개 체계군 + 시제품·전후 완성·중단 프로젝트 8개 항목)의 공식 NARA (RG 77 MED, RG 112 Medical, RG 179 WPB, RG 253 PAW, RG 156 BRL/Ordnance, RG 227 OSRD, RG 80, RG 342) 및 DOE/LANL/Smithsonian 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-487",
+      "doc_id": "US_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-487: 히로시마·나가사키 1945년 말 누적 사망자 범위(9~14만 / 6~8만 명) 및 초기 vs 현대 폭발위력 재평가(15kt / 21kt), 맨해튼 프로젝트 최종 회계 정산(18.89억 vs 22억 달러), GR-S 롱톤/숏톤 환산 및 TDR-1·JB-2 최종 인수 수량 편차의 1차 원문 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Signal Corps: The Test (Dec 1941 to July 1943) & The Outcome (Mid-1943 through 1945) — U.S. Army in World War II (Green Book Series)",
+      "author": "George Raynor Thompson & Dixie R. Harris (U.S. Army Center of Military History)",
+      "date": "1957 / 1966",
+      "url_or_id": "CMH Pub 10-17, 10-18 (U.S. Government Printing Office)",
+      "locator": "SCR-270/271·SCR-300·SCR-536·SCR-508·SCR-299·SIGABA·SIGSALY 생산·운용 표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Signal Corps: The Test (Dec 1941 to July 1943) & The Outcome (Mid-1943 through 1945) — U.S. Army in World War II (Green Book Series)",
+        "작성 주체": "George Raynor Thompson & Dixie R. Harris (U.S. Army Center of Military History)",
+        "작성일": "1957 / 1966",
+        "URL 또는 식별자": "CMH Pub 10-17, 10-18 (U.S. Government Printing Office)",
+        "페이지·표·문서번호": "SCR-270/271·SCR-300·SCR-536·SCR-508·SCR-299·SIGABA·SIGSALY 생산·운용 표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Scientists Against Time (OSRD 공식사) & The Invention That Changed the World",
+      "author": "James Phinney Baxter III / Robert Buderi",
+      "date": "1946 / 1996",
+      "url_or_id": "Little, Brown & Co. / Simon & Schuster",
+      "locator": "Tizard Mission·MIT Rad Lab·SCR-584+M9·LORAN-A·MEW 개발·전과 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Scientists Against Time (OSRD 공식사) & The Invention That Changed the World",
+        "작성 주체": "James Phinney Baxter III / Robert Buderi",
+        "작성일": "1946 / 1996",
+        "URL 또는 식별자": "Little, Brown & Co. / Simon & Schuster",
+        "페이지·표·문서번호": "Tizard Mission·MIT Rad Lab·SCR-584+M9·LORAN-A·MEW 개발·전과 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Naval Radar & U.S. Naval Weapons",
+      "author": "Norman Friedman",
+      "date": "1981 / 1983",
+      "url_or_id": "Naval Institute Press (Annapolis)",
+      "locator": "CXAM·SC·SK·SG·SM/SP·Mk 3/4/8/12/22/13 제원·배치량 및 CIC 통합 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Naval Radar & U.S. Naval Weapons",
+        "작성 주체": "Norman Friedman",
+        "작성일": "1981 / 1983",
+        "URL 또는 식별자": "Naval Institute Press (Annapolis)",
+        "페이지·표·문서번호": "CXAM·SC·SK·SG·SM/SP·Mk 3/4/8/12/22/13 제원·배치량 및 CIC 통합 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Codebreakers & United States Cryptologic History (Series IV, World War II)",
+      "author": "David Kahn / NSA Center for Cryptologic History (CCH)",
+      "date": "1967 (1996 개정) / 1990년대",
+      "url_or_id": "Scribner / NSA CCH",
+      "locator": "SIGABA(ECM Mk II)·PURPLE Analog·JN-25·NCR Desch Bombe(N530)·SIGSALY 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Codebreakers & United States Cryptologic History (Series IV, World War II)",
+        "작성 주체": "David Kahn / NSA Center for Cryptologic History (CCH)",
+        "작성일": "1967 (1996 개정) / 1990년대",
+        "URL 또는 식별자": "Scribner / NSA CCH",
+        "페이지·표·문서번호": "SIGABA(ECM Mk II)·PURPLE Analog·JN-25·NCR Desch Bombe(N530)·SIGSALY 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Radar: A Report on Science at War & Five Years at the Radiation Laboratory",
+      "author": "Joint Board on Scientific Information Policy (OSRD) / MIT Radiation Laboratory",
+      "date": "1945 / 1946",
+      "url_or_id": "U.S. Government Printing Office / MIT",
+      "locator": "SCR-584·SG·H2X(AN/APS-15)·AN/APQ-13·AN/APQ-7·AN/APS-4·LORAN-A·MEW 공식 제원·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Radar: A Report on Science at War & Five Years at the Radiation Laboratory",
+        "작성 주체": "Joint Board on Scientific Information Policy (OSRD) / MIT Radiation Laboratory",
+        "작성일": "1945 / 1946",
+        "URL 또는 식별자": "U.S. Government Printing Office / MIT",
+        "페이지·표·문서번호": "SCR-584·SG·H2X(AN/APS-15)·AN/APQ-13·AN/APQ-7·AN/APS-4·LORAN-A·MEW 공식 제원·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The History of US Electronic Warfare, Vol. I: The Years of Innovation — Beginnings to 1946",
+      "author": "Alfred Price",
+      "date": "1984",
+      "url_or_id": "Association of Old Crows (Alexandria, VA)",
+      "locator": "Harvard RRL·Carpet(AN/APT-2)·AN/APR-4·Chaff·IFF Mk III 생산량 및 대공포 손실 저감 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The History of US Electronic Warfare, Vol. I: The Years of Innovation — Beginnings to 1946",
+        "작성 주체": "Alfred Price",
+        "작성일": "1984",
+        "URL 또는 식별자": "Association of Old Crows (Alexandria, VA)",
+        "페이지·표·문서번호": "Harvard RRL·Carpet(AN/APT-2)·AN/APR-4·Chaff·IFF Mk III 생산량 및 대공포 손실 저감 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Army Air Forces in World War II (Vol. 3: Europe Argument to V-E Day / Vol. 5: Pacific Matterhorn to Nagasaki / Vol. 6: Men and Planes)",
+      "author": "Wesley Frank Craven & James Lea Cate (편집)",
+      "date": "1951 / 1953 / 1955",
+      "url_or_id": "University of Chicago Press",
+      "locator": "H2X·AN/APQ-13·AN/APQ-7 폭격 정확도·SCR-720·SCR-522 배치 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vol. 3: Europe Argument to V-E Day / Vol. 5: Pacific Matterhorn to Nagasaki / Vol. 6: Men and Planes)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (편집)",
+        "작성일": "1951 / 1953 / 1955",
+        "URL 또는 식별자": "University of Chicago Press",
+        "페이지·표·문서번호": "H2X·AN/APQ-13·AN/APQ-7 폭격 정확도·SCR-720·SCR-522 배치 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "A History of Modern Computing & The First Computers: History and Architectures",
+      "author": "Paul E. Ceruzzi / Raúl Rojas & Ulf Hashagen (편집)",
+      "date": "1998 / 2000",
+      "url_or_id": "MIT Press",
+      "locator": "Harvard Mark I (IBM ASCC) 1944 가동·전시 연산 및 ENIAC 1945-12 완성 시기 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "A History of Modern Computing & The First Computers: History and Architectures",
+        "작성 주체": "Paul E. Ceruzzi / Raúl Rojas & Ulf Hashagen (편집)",
+        "작성일": "1998 / 2000",
+        "URL 또는 식별자": "MIT Press",
+        "페이지·표·문서번호": "Harvard Mark I (IBM ASCC) 1944 가동·전시 연산 및 ENIAC 1945-12 완성 시기 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "United States Army in World War II (Green Book Series): The Ordnance Department (Planning Munitions for War / Procurement and Supply) · The Corps of Engineers · The Transportation Corps",
+      "author": "Constance McLaughlin Green, Harry C. Thomson, Lida Mayo, Karl C. Dod, Chester Wardlow (U.S. Army CMH)",
+      "date": "1955~1966",
+      "url_or_id": "U.S. Army Center of Military History (CMH Pub 10-9, 10-10, 10-20 등)",
+      "locator": "Jeep·CCKW·Studebaker US6·DUKW·Marston Mat·Bailey Bridge·불도저·레드볼 익스프레스 원문 생산·수송 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "United States Army in World War II (Green Book Series): The Ordnance Department (Planning Munitions for War / Procurement and Supply) · The Corps of Engineers · The Transportation Corps",
+        "작성 주체": "Constance McLaughlin Green, Harry C. Thomson, Lida Mayo, Karl C. Dod, Chester Wardlow (U.S. Army CMH)",
+        "작성일": "1955~1966",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH Pub 10-9, 10-10, 10-20 등)",
+        "페이지·표·문서번호": "Jeep·CCKW·Studebaker US6·DUKW·Marston Mat·Bailey Bridge·불도저·레드볼 익스프레스 원문 생산·수송 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Scientists Against Time (OSRD 공식사) & New Weapons for Air Warfare",
+      "author": "James Phinney Baxter III / Joseph C. Boyce (편집, OSRD)",
+      "date": "1946 / 1947",
+      "url_or_id": "Little, Brown & Co.",
+      "locator": "VT 근접신관(Section T)·DUKW(NDRC)·Mk 24 Fido·ASM-N-2 Bat·VB-1 Azon·Napalm 개발·전과 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Scientists Against Time (OSRD 공식사) & New Weapons for Air Warfare",
+        "작성 주체": "James Phinney Baxter III / Joseph C. Boyce (편집, OSRD)",
+        "작성일": "1946 / 1947",
+        "URL 또는 식별자": "Little, Brown & Co.",
+        "페이지·표·문서번호": "VT 근접신관(Section T)·DUKW(NDRC)·Mk 24 Fido·ASM-N-2 Bat·VB-1 Azon·Napalm 개발·전과 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Deadly Fuze: The Secret Weapon of World War II",
+      "author": "Ralph B. Baldwin",
+      "date": "1980",
+      "url_or_id": "Presidio Press",
+      "locator": "VT 근접신관 2,200만 발 생산·20,000G 진공관·USS Helena 최초 격추·대 V-1·벌지 전투 투입 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Deadly Fuze: The Secret Weapon of World War II",
+        "작성 주체": "Ralph B. Baldwin",
+        "작성일": "1980",
+        "URL 또는 식별자": "Presidio Press",
+        "페이지·표·문서번호": "VT 근접신관 2,200만 발 생산·20,000G 진공관·USS Helena 최초 격추·대 V-1·벌지 전투 투입 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "U.S. Naval Weapons & Naval Firepower: Battleship Guns and Gunnery in the Dreadnought Era",
+      "author": "Norman Friedman",
+      "date": "1983 / 2008",
+      "url_or_id": "Naval Institute Press (Annapolis)",
+      "locator": "Mk 37 GFCS·Ford Mk 1/1A·Mk 8 Rangekeeper·TDC Mk III/IV·VT 신관·ASM-N-2 Bat·ABSD/UNREP 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "U.S. Naval Weapons & Naval Firepower: Battleship Guns and Gunnery in the Dreadnought Era",
+        "작성 주체": "Norman Friedman",
+        "작성일": "1983 / 2008",
+        "URL 또는 식별자": "Naval Institute Press (Annapolis)",
+        "페이지·표·문서번호": "Mk 37 GFCS·Ford Mk 1/1A·Mk 8 Rangekeeper·TDC Mk III/IV·VT 신관·ASM-N-2 Bat·ABSD/UNREP 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Silent Victory: The U.S. Submarine War Against Japan",
+      "author": "Clay Blair Jr.",
+      "date": "1975",
+      "url_or_id": "J. B. Lippincott (Naval Institute Press 재판)",
+      "locator": "Mk 14 어뢰 3중 결함(과심·Mk 6 자기신관·접촉신관)·1943년 가을 교정·Mk 18 전기어뢰·TDC 운용 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Silent Victory: The U.S. Submarine War Against Japan",
+        "작성 주체": "Clay Blair Jr.",
+        "작성일": "1975",
+        "URL 또는 식별자": "J. B. Lippincott (Naval Institute Press 재판)",
+        "페이지·표·문서번호": "Mk 14 어뢰 3중 결함(과심·Mk 6 자기신관·접촉신관)·1943년 가을 교정·Mk 18 전기어뢰·TDC 운용 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "America's Pursuit of Precision Bombing, 1910–1945",
+      "author": "Stephen L. McFarland",
+      "date": "1995",
+      "url_or_id": "Smithsonian Institution Press",
+      "locator": "Norden Bombsight(Mk XV)·C-1 AFCE·Sperry S-1 생산량·총비용·실전 탄착률(CEP) 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "America's Pursuit of Precision Bombing, 1910–1945",
+        "작성 주체": "Stephen L. McFarland",
+        "작성일": "1995",
+        "URL 또는 식별자": "Smithsonian Institution Press",
+        "페이지·표·문서번호": "Norden Bombsight(Mk XV)·C-1 AFCE·Sperry S-1 생산량·총비용·실전 탄착률(CEP) 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Army Air Forces in World War II (Vol. 5: Pacific Matterhorn to Nagasaki / Vol. 6: Men and Planes) & The Chemical Warfare Service (CMH Green Book)",
+      "author": "Wesley F. Craven & James L. Cate / Leo P. Brophy 외 (CMH)",
+      "date": "1953~1968",
+      "url_or_id": "Univ. of Chicago Press / U.S. Army CMH",
+      "locator": "B-29 GE CFC 사통컴퓨터·VB-1 Azon 교량 파괴·M69/M47 네이팜 생산·도쿄 대공습 투하량 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vol. 5: Pacific Matterhorn to Nagasaki / Vol. 6: Men and Planes) & The Chemical Warfare Service (CMH Green Book)",
+        "작성 주체": "Wesley F. Craven & James L. Cate / Leo P. Brophy 외 (CMH)",
+        "작성일": "1953~1968",
+        "URL 또는 식별자": "Univ. of Chicago Press / U.S. Army CMH",
+        "페이지·표·문서번호": "B-29 GE CFC 사통컴퓨터·VB-1 Azon 교량 파괴·M69/M47 네이팜 생산·도쿄 대공습 투하량 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission in World War II & Beans, Bullets, and Black Oil",
+      "author": "Frederic C. Lane / Worrall Reed Carter",
+      "date": "1951 / 1953",
+      "url_or_id": "Johns Hopkins Press / Dept. of the Navy (NHHC)",
+      "locator": "리버티선 2,710척 블록 용접·42일 건조·취성파괴 사고 통계·Service Squadron 10(ABSD·UNREP)·Seabees 건설 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission in World War II & Beans, Bullets, and Black Oil",
+        "작성 주체": "Frederic C. Lane / Worrall Reed Carter",
+        "작성일": "1951 / 1953",
+        "URL 또는 식별자": "Johns Hopkins Press / Dept. of the Navy (NHHC)",
+        "페이지·표·문서번호": "리버티선 2,710척 블록 용접·42일 건조·취성파괴 사고 통계·Service Squadron 10(ABSD·UNREP)·Seabees 건설 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "The Making of the Atomic Bomb",
+      "author": "Richard Rhodes",
+      "date": "1986",
+      "url_or_id": "Simon & Schuster (New York)",
+      "locator": "CP-1·Oak Ridge(Y-12/K-25/S-50)·Hanford(B-Reactor 제논 독극물)·Trinity·Little Boy·Fat Man 개발·위력 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "The Making of the Atomic Bomb",
+        "작성 주체": "Richard Rhodes",
+        "작성일": "1986",
+        "URL 또는 식별자": "Simon & Schuster (New York)",
+        "페이지·표·문서번호": "CP-1·Oak Ridge(Y-12/K-25/S-50)·Hanford(B-Reactor 제논 독극물)·Trinity·Little Boy·Fat Man 개발·위력 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "The New World, 1939–1946: Volume I of a History of the United States Atomic Energy Commission",
+      "author": "Richard G. Hewlett & Oscar E. Anderson Jr.",
+      "date": "1962",
+      "url_or_id": "Pennsylvania State University Press (AEC 공식사)",
+      "locator": "맨해튼 프로젝트 총비용(약 20억 달러)·인력(약 13만 명)·U-235 64kg·Pu-239 분리·원자로 제원 공식 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "The New World, 1939–1946: Volume I of a History of the United States Atomic Energy Commission",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson Jr.",
+        "작성일": "1962",
+        "URL 또는 식별자": "Pennsylvania State University Press (AEC 공식사)",
+        "페이지·표·문서번호": "맨해튼 프로젝트 총비용(약 20억 달러)·인력(약 13만 명)·U-235 64kg·Pu-239 분리·원자로 제원 공식 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Now It Can Be Told: The Story of the Manhattan Project & Atomic Energy for Military Purposes (Smyth Report)",
+      "author": "Leslie R. Groves / Henry DeWolf Smyth",
+      "date": "1962 / 1945-08",
+      "url_or_id": "Harper & Row / Princeton University Press (U.S. GPO)",
+      "locator": "Y-12 재무부 은괴 14,700톤 차용·K-25·Hanford·MED 조직 및 공식 기술 보고 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Now It Can Be Told: The Story of the Manhattan Project & Atomic Energy for Military Purposes (Smyth Report)",
+        "작성 주체": "Leslie R. Groves / Henry DeWolf Smyth",
+        "작성일": "1962 / 1945-08",
+        "URL 또는 식별자": "Harper & Row / Princeton University Press (U.S. GPO)",
+        "페이지·표·문서번호": "Y-12 재무부 은괴 14,700톤 차용·K-25·Hanford·MED 조직 및 공식 기술 보고 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "The Effects of Atomic Bombs on Hiroshima and Nagasaki (USSBS) & Radiation Effects Research Foundation (RERF) / Manhattan Engineer District Report (1946)",
+      "author": "U.S. Strategic Bombing Survey / MED / RERF",
+      "date": "1946 / 후속 개정",
+      "url_or_id": "U.S. GPO / RERF 공식 보고서",
+      "locator": "히로시마(15kt, 9~14만 명)·나가사키(21kt, 6~8만 명) 폭발 위력 및 1945년 말 누적 사망자 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "The Effects of Atomic Bombs on Hiroshima and Nagasaki (USSBS) & Radiation Effects Research Foundation (RERF) / Manhattan Engineer District Report (1946)",
+        "작성 주체": "U.S. Strategic Bombing Survey / MED / RERF",
+        "작성일": "1946 / 후속 개정",
+        "URL 또는 식별자": "U.S. GPO / RERF 공식 보고서",
+        "페이지·표·문서번호": "히로시마(15kt, 9~14만 명)·나가사키(21kt, 6~8만 명) 폭발 위력 및 1945년 말 누적 사망자 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Scientists Against Time (OSRD 공식사) & Chemistry: A History of the Chemistry Components of the NDRC",
+      "author": "James Phinney Baxter III / W. A. Noyes Jr. (편집, OSRD)",
+      "date": "1946 / 1948",
+      "url_or_id": "Little, Brown & Co.",
+      "locator": "페니실린(CMR)·건조혈장·DDT·Atabrine·RDX 바흐만 공정·Torpex·JB-2·Project Pigeon 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Scientists Against Time (OSRD 공식사) & Chemistry: A History of the Chemistry Components of the NDRC",
+        "작성 주체": "James Phinney Baxter III / W. A. Noyes Jr. (편집, OSRD)",
+        "작성일": "1946 / 1948",
+        "URL 또는 식별자": "Little, Brown & Co.",
+        "페이지·표·문서번호": "페니실린(CMR)·건조혈장·DDT·Atabrine·RDX 바흐만 공정·Torpex·JB-2·Project Pigeon 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "United States Army in World War II — The Medical Department (Blood Program / Preventive Medicine / Surgery in World War II)",
+      "author": "U.S. Army Center of Military History (CMH — Office of the Surgeon General)",
+      "date": "1955~1976",
+      "url_or_id": "U.S. Government Printing Office (CMH Medical Series)",
+      "locator": "페니실린 1944~45 생산량·적십자 채혈 1,330만 파인트·나폴리 DDT 방역·Atabrine 말라리아 저감·부상자 사망률 4.5% 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "United States Army in World War II — The Medical Department (Blood Program / Preventive Medicine / Surgery in World War II)",
+        "작성 주체": "U.S. Army Center of Military History (CMH — Office of the Surgeon General)",
+        "작성일": "1955~1976",
+        "URL 또는 식별자": "U.S. Government Printing Office (CMH Medical Series)",
+        "페이지·표·문서번호": "페니실린 1944~45 생산량·적십자 채혈 1,330만 파인트·나폴리 DDT 방역·Atabrine 말라리아 저감·부상자 사망률 4.5% 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Synthetic Rubber: A Project That Had to Succeed & Oil and War: How the Deadly Struggle for Fuel in WWII Meant Victory or Defeat",
+      "author": "Vernon Herbert & Attilio Bisio / Robert Goralski & Russell W. Freeburg",
+      "date": "1985 / 1987",
+      "url_or_id": "Greenwood Press / William Morrow",
+      "locator": "Baruch Report·GR-S 51개 공장·연간 82~83만 톤·100옥탄 항공유 일 50만+배럴(FCC)·DuPont Nylon·Holston RDX 생산 원문 표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Synthetic Rubber: A Project That Had to Succeed & Oil and War: How the Deadly Struggle for Fuel in WWII Meant Victory or Defeat",
+        "작성 주체": "Vernon Herbert & Attilio Bisio / Robert Goralski & Russell W. Freeburg",
+        "작성일": "1985 / 1987",
+        "URL 또는 식별자": "Greenwood Press / William Morrow",
+        "페이지·표·문서번호": "Baruch Report·GR-S 51개 공장·연간 82~83만 톤·100옥탄 항공유 일 50만+배럴(FCC)·DuPont Nylon·Holston RDX 생산 원문 표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "ENIAC: The Triumphs and Tragedies of the World's First Computer & Unmanned Aerial Vehicles / Secret Weapons of WWII",
+      "author": "Scott McCartney / Bill Yenne / Gerald Pawle",
+      "date": "1999 / 2004 / 1956",
+      "url_or_id": "Walker & Co. / Zenith Press",
+      "locator": "ENIAC(17,468 진공관·1945-12 완공)·TDR-1(189~195기·46기 실전)·BQ-7 Aphrodite·JB-2(1,391기)·Bat Bomb·Habakkuk 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "ENIAC: The Triumphs and Tragedies of the World's First Computer & Unmanned Aerial Vehicles / Secret Weapons of WWII",
+        "작성 주체": "Scott McCartney / Bill Yenne / Gerald Pawle",
+        "작성일": "1999 / 2004 / 1956",
+        "URL 또는 식별자": "Walker & Co. / Zenith Press",
+        "페이지·표·문서번호": "ENIAC(17,468 진공관·1945-12 완공)·TDR-1(189~195기·46기 실전)·BQ-7 Aphrodite·JB-2(1,391기)·Bat Bomb·Habakkuk 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-476",
+      "doc_id": "US_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/10FH9aFfOw6YphqgIRnQVXgHS8IW-uO1mfnumGxOesiw/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-476",
+      "doc_id": "US_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1PR8qH8tLAd058uXngV28FP4QXGott-aXa3U5bFau_-w/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-476",
+      "doc_id": "US_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1xhGfOB0TPsCVOmUBD8sheeM7g3EdIOYhhsm633ijG58/edit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-632",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part3",
+  "topic": "USNTMJ S-01·X-38·A-01(NARA RG 38)·USSBS Report No.51/53(RG 243)·야나기 작전 ULTRA 기록(RG 457) 원문 대조",
+  "detail": "공병/상륙/수송 6·대용연료/의료/방재 5개 체계군 및 야나기 작전 6개 항차/군 제원·통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "미 해군 일본기술사절단 USNTMJ S-01·X-38·A-01(P3-S1), USSBS Report No. 51/53(P3-S3·S6), NARA RG 457 야나기 작전 ULTRA 감청 기록(P3-S8) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-632_verified.md"
+}

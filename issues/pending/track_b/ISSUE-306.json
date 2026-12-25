@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-306",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_03-naval-vessels_part3",
+  "topic": "Flower급 코르벳 총량·Captain급 DE 전손 기준·잠수함 총 손실 및 왕립해군 인명 손실 1차 대조",
+  "detail": "Flower급 총 건조(267 vs 미 해군 역랜드리스·프랑스 징발 포함 294척), Captain급 DE 손실(직접 침몰 7 vs 전손 폐기 CTL 포함 15척), 잠수함 손실(74~76 vs 대여함 포함 77척+), 왕립해군·해병대 전사·실종(50,758명 vs 상선대 30,248명·영연방 합산 8.5만 명+) 편차 확인",
+  "method": "역랜드리스·타국 대여함 귀속, 완전 침몰 대 CTL 전손 기준 및 상선대·자치령 해군 포함 범위 차이. TNA Kew ADM 186/234·Roskill(P3-S3)·Hague/Lenton(P3-S4) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-306_verified.md"
+}

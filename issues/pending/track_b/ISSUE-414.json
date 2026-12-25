@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-414",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_22-air-doctrine",
+  "topic": "TNA Kew(AIR 2/8/14) 《AP 1300 RAF War Manual》·1941-08 버트 보고서·1942-02-14 지역폭격 지령 원문 대조",
+  "detail": "전간기 AP 1300(1928·1935·1940), 1941-08-18 버트 보고서(표적 5마일 이내 명중 1/3 미만·루르 1/10), 1942-02-14 Area Bombing Directive를 메타데이터/2차 인용 상태로 수록",
+  "method": "TNA Kew AIR 2 / AIR 8 / AIR 14 원문 직접 열람으로 조항·문서번호 확인 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-414_verified.md"
+}

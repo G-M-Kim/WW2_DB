@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-200",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_06-essential-technology_part2",
+  "topic": "Part 2 핵물리·중수반출·화생방/대체에너지/전시의학·시제품 1차 사료 원문·페이지 대조",
+  "detail": "CNRS 1939 특허 Cas 1~5·벨기에 우라늄 5~8톤·노르웨이 벰오르크 중수 185.5kg SS Broompark 반출·케임브리지/몬트리올/ZEEP·ANP 31/화학작용제·Gazogène 10~15만 대·파스퇴르 TABDT·Leduc 0.10/Rateau/Clerget/랑주뱅/케그레스 VP·1940 대영 반출 연구서류를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "SHD·CNRS·INPI·Archives Nationales·Institut Pasteur·UK TNA AB/AVIA 및 Weart·Gowing·Dahl 원문 직접 열람으로 페이지·문서번호 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/france/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-200_verified.md"
+}

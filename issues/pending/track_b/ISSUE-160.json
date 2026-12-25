@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-160",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_02-other-armored-vehicles",
+  "topic": "SHD(S6)·Vauvillier(S1)·Danjou(S2) 프랑스 본토 비전차 기갑차량 생산·배치량 1차 대조",
+  "detail": "Panhard 178(1940-06 완성 527~551대 vs 점령기·전후 178B 혼기 729~1,100대+), Renault UE/UE2(5,100~5,168대 제조사별 분배), Lorraine 37L(432 vs 480대), Laffly W15 TCC(70대 포대별 전과 28 vs 40대+) 편차 확인",
+  "method": "SHD Vincennes(GR 7 N/GR 34 N) 원문 생산·인수 장부 및 Vauvillier·Danjou 원문 표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/france/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-160_verified.md"
+}

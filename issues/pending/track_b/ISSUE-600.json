@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-600",
+  "registered_date": "2026-12-21",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part4",
+  "topic": "보조함·육군 선박부대 독자 함정·노획함 15개 함급/운용군 아카이브 사진 식별자 미확인",
+  "detail": "Part 4 수록 보조함·수송함 7, 육군 선박부대 독자 함정 5, 노획·양도·접수 함정 3개(총 15개 항목)의 NARA(RG 80/111)·NHHC·IWM·JACAR 공식 사진 카탈로그 ID 미기재",
+  "method": "열람 상태 날조 금지 원칙 준수로 임의 기재 배제; NARA·NHHC·IWM·JACAR 디지털 아카이브 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-600_verified.md"
+}

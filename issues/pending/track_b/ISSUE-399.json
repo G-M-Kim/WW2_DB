@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-399",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_18-air-bases-start",
+  "topic": "1939-09 RAF 확장기 정규 기지(밀든홀·스캠프턴·비긴힐·혼처치 등) 잔디 활주 지반 치수·Type C 격납고 동수 및 콘크리트 포장 연월 대조",
+  "detail": "Action Stations(S5)·Falconer/Francis(S6) 기준 1939-09 대부분 주력 기지는 1,000~1,400m 배수 잔디 지반 + 콘크리트 주기장이나, 일부 사후 개론서가 1940~44년 Class A 콘크리트 활주로를 개전 제원으로 혼동",
+  "method": "Action Stations Vol. 1–10(S5) 및 Falconer/Francis(S6) 원문 표 대조를 통해 기지별 1939-09 잔디 치수·격납고 동수·포장 개시 연월 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-399_verified.md"
+}

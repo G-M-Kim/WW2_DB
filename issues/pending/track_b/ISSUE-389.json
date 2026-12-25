@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-389",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_15-resources",
+  "topic": "UKCC 터키 크롬·이베리아(포르투갈 파나스케이라·스페인) 텅스텐 선매전쟁 매입량 및 본토 실반입량 분리 검증",
+  "detail": "영국 본토 텅스텐 정광 수입(1943~44 연 6,000~7,000t) 및 크롬 수입(연 5만~10만t) 대비 대독 차단 목적 중립국 현지 매입·비축 물량(본토 미반입분)과 광석/정광/페로합금/순금속 환산 편차 확인",
+  "method": "Medlicott The Economic Blockade(S7) 및 TNA Kew(FO 837 / BT 28 / SUPP 14) UKCC 원문 장부 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-389_verified.md"
+}

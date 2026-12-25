@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-931",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_08-political-personnel_part1",
+  "topic": "1941.6 스탈린 다차 은둔·카틴 학살 희생자·소수민족 강제이주·대동방 소개 기업 수·전시 굴라그 사망자 사료 불일치",
+  "detail": "1941.6 스탈린 다차 은둔 기간(흐루쇼프 1956 주장 1주일+ vs 크렘린 방문자 일지 원문 6월 29~30일 1.5~2일); 카틴 학살(베리야 메모 승인 상한 25,700명 vs 1959 셸레핀 보고서 실제 총살 21,857명); 1941~44 소수민족 강제이주(GARF ~180~200만 명, NKVD 초기 사망 30~40만+ vs 확장 인구손실 40~50만+); 1941 대동방 소개 기업 수(대형 1,523 vs 총 2,593); 전시 굴라그 등록 사망자(GARF 원장 ~93~100만 명 vs 빈사 퇴소자 누락분/서방 구추산)",
+  "method": "RGASPI(Fond 644·정치국 의사록)·GARF(NKVD·GULAG·특수이주민 원장)·AP RF(스탈린 방문자 일지·카틴 특별파일) 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-931_verified.md"
+}

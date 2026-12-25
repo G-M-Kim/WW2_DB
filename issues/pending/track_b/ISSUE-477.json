@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-477",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part1",
+  "topic": "Part 1 미국 암호·통신·항법·자동계산·레이더·전자전 16개 체계 1차 사료 원문 대조",
+  "detail": "SIGABA, PURPLE Analog, NCR Desch Bombe, SIGSALY, SCR-300/536/508/299, LORAN-A, Harvard Mark I, SCR-270/584, CXAM/SC/SK/SG, Mk 8/12/22/13, H2X/APQ-13/APQ-7, SCR-720/APS-4/APS-2, MEW, Carpet의 생산·제원·작전 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Signal Corps Green Books(P1-S1), OSRD/MIT Rad Lab 공식 보고서(P1-S5), NSA CCH 문헌(P1-S4), Friedman(P1-S3) 원문 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-477_verified.md"
+}

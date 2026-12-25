@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-247",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_14-territory",
+  "topic": "1939년 프랑스 식민지 제국 총면적 및 사하라·1939 하타이·1941 태국 할양지 실측 면적 대조",
+  "detail": "제국 총면적 남극 제외 약 1,230만~1,285만 km² vs 남극 아델리 랜드(43.2만 km²)·사하라 확장 포함 1,300만+ km²; 1941 도쿄 조약 태국 할양지 약 65,000 vs 67,000~69,000 km² 편차",
+  "method": "사하라 미확정 국경(알제리 남부·AOF·AEF)·남극 및 뉴헤브리디스 공동통치령 포함 여부, 캄보디아·라오스 산악 국경 측량 기준 차이. SGF·식민지부 연감 및 ANOM 1차 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/france/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-247_verified.md"
+}

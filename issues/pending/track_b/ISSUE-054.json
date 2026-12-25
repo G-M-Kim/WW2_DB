@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-054",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_05-infantry-equipment_part1",
+  "topic": "점령지 제식 편입 소화기 생산량 및 동맹국 공여 내역 교차검증",
+  "detail": "폴란드 P 35(p)(약 31만~31.5만 정), 벨기에 P 640(b)(약 31.9만 정), 체코 P 27(t)(약 45만+정)·G 24(t), 이탈리아 Beretta MAB 38(약 10만~15만+정 추정)의 독일군용 생산 수량 및 추축 동맹국 공여 내역 1차 사료 교차검증 미완료",
+  "method": "점령지 공장(Radom·FN·Brünn·CZ·Beretta) 전시 납품 장부 및 독일 병기국 원장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/germany/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-054_verified.md"
+}

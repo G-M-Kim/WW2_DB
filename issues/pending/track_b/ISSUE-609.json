@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-609",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_04-aircraft_part3",
+  "topic": "방위연구소 전사총서 제87·95권·USSBS Report No.15(NARA RG 243)·TAIC Manual No.1 원문 대조",
+  "detail": "정찰/연락/대잠기 6·수상기/대형비행정 7·수송기/글라이더/훈련기 7개 기종군 제원 및 조종사 훈련시간 추락 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 『陸軍航空兵器の開発・生産・補給』·『海軍航空概史』(P3-S5)·USSBS Report No.15(P3-S6)·TAIC Manual No.1(P3-S4) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/japan/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-609_verified.md"
+}

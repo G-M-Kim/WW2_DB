@@ -1,0 +1,294 @@
+{
+  "doc_id": "FR_18-air-bases-start",
+  "seq": 40,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/18-air-bases-start.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_18-air-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "e46154afcfbe1ec2"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-262",
+      "doc_id": "FR_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-262] SHD Vincennes 공군 문서군(Série B / 2B, S1) 원문 열람을 통한 1939년 9월 3일 개전 당일 프랑스 공군 15개 주요 정규 BA(BA 101~128) 및 북아프리카·레반트 기지별 정확한 주둔 비행대대(GC/GB/GR) 편성표(Ordre de bataille)와 유류 저장량(m³) 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-263",
+      "doc_id": "FR_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-263] 1939년 9월 시점 빌라쿠블레(BA 107)·르부르제(BA 104)·이스트르(BA 125)·보르도-메리냐크(BA 106)·랭스(BA 112)의 콘크리트 포장 활주로 유무·정확한 길이(m)·영구 격납고 동수에 대해 1940년 이후 독일 점령기 확장분을 완전히 배제한 1939-09 당대 제원 1차 검증 필요(S1·S3)."
+    },
+    {
+      "issue_id": "ISSUE-264",
+      "doc_id": "FR_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "linked_sources": [
+        "S7",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-264] SHD Marine(S7) 및 ARDHAN(S6) 원문 대조를 통한 1939-09 해군항공기지(BAN 베르·랑베옥-풀미크·이에르·생라파엘·카루바 및 미수록 보조 BAN 우르탱·케르케빌·아르주 등)별 정확한 수상기·육상기 정원 및 경사로·격납고 제원 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-265",
+      "doc_id": "FR_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S3",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-265] 1939-09 시점 null 처리된 북동부 전방 분산 비행장군(Terrains de desserrement 100여 개소) 및 원격 식민지 비행장군(하노이 바크마이·사이공 탄손녓·다카르 와캄·포르라미·이바토)의 개별 활주로 제원·가용기 수 1차 사료(S1·S3·S8) 확보 후 대표 개별 거점 분리 승격 또는 null 유지 최종 판정 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Les Bases aériennes de l'Armée de l'Air (1934–1940) 및 1939-09 공군 기지·관구 편성표 자료군",
+      "author": "Service historique de l'Armée de l'Air / Service historique de la Défense (SHD, Vincennes)",
+      "date": "1939 ~ 1940",
+      "url_or_id": "SHD Vincennes Série B / 2B (Armée de l'Air, 1939–1940 기지·배치 문서군)",
+      "locator": "원문 아카이브 상자·문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Les Bases aériennes de l'Armée de l'Air (1934–1940) 및 1939-09 공군 기지·관구 편성표 자료군",
+        "작성 주체": "Service historique de l'Armée de l'Air / Service historique de la Défense (SHD, Vincennes)",
+        "작성일": "1939 ~ 1940",
+        "URL 또는 식별자": "SHD Vincennes Série B / 2B (Armée de l'Air, 1939–1940 기지·배치 문서군)",
+        "페이지·표·문서번호": "원문 아카이브 상자·문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "L'Armée de l'Air dans la tourmente: La bataille de France 1939–1940",
+      "author": "Patrick Facon",
+      "date": "1997",
+      "url_or_id": "Economica, ISBN 2-7178-3319-6",
+      "locator": "원문 세부 페이지·배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "L'Armée de l'Air dans la tourmente: La bataille de France 1939–1940",
+        "작성 주체": "Patrick Facon",
+        "작성일": "1997",
+        "URL 또는 식별자": "Economica, ISBN 2-7178-3319-6",
+        "페이지·표·문서번호": "원문 세부 페이지·배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Atlas des bases aériennes et terrains d'aviation militaires en France (1914–1945) / Anciens Aérodromes 아카이브 연구군",
+      "author": "SHD / Association Anciens Aérodromes (프랑스 군사비행장 사료 편찬)",
+      "date": "1995 ~ 2018",
+      "url_or_id": "프랑스 공군기지(BA 101~145) 및 전방 분산장(Terrains de desserrement) 역사 제원록",
+      "locator": "개별 기지 활주로·격납고 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Atlas des bases aériennes et terrains d'aviation militaires en France (1914–1945) / Anciens Aérodromes 아카이브 연구군",
+        "작성 주체": "SHD / Association Anciens Aérodromes (프랑스 군사비행장 사료 편찬)",
+        "작성일": "1995 ~ 2018",
+        "URL 또는 식별자": "프랑스 공군기지(BA 101~145) 및 전방 분산장(Terrains de desserrement) 역사 제원록",
+        "페이지·표·문서번호": "개별 기지 활주로·격납고 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "La Chasse française en 1939–1940 / L'Armée de l'Air de la victoire à la défaite (1938–1940)",
+      "author": "Philippe Garraud / Claude d'Abzac-Epezy / Thierry Vivier",
+      "date": "1997 ~ 2012",
+      "url_or_id": "CNRS Éditions / L'Harmattan / Revue historique des armées",
+      "locator": "원문 세부 페이지·ZOA 편성표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "La Chasse française en 1939–1940 / L'Armée de l'Air de la victoire à la défaite (1938–1940)",
+        "작성 주체": "Philippe Garraud / Claude d'Abzac-Epezy / Thierry Vivier",
+        "작성일": "1997 ~ 2012",
+        "URL 또는 식별자": "CNRS Éditions / L'Harmattan / Revue historique des armées",
+        "페이지·표·문서번호": "원문 세부 페이지·ZOA 편성표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Collapse of the French Air Force 1940 (및 French Air Force 1939–1940: Organization & Infrastructure 연구군)",
+      "author": "Robert Jackson / William Waern / Emmanuel Chadeau",
+      "date": "1987 ~ 2005",
+      "url_or_id": "Fayard / Airlife / Oxford University Press",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Collapse of the French Air Force 1940 (및 French Air Force 1939–1940: Organization & Infrastructure 연구군)",
+        "작성 주체": "Robert Jackson / William Waern / Emmanuel Chadeau",
+        "작성일": "1987 ~ 2005",
+        "URL 또는 식별자": "Fayard / Airlife / Oxford University Press",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "L'Aéronautique navale française 1910–1962 (및 1939-09 BAN 기지·비행대 배치 기록)",
+      "author": "Lucien Morareau / Robert Feuilloy (ARDHAN — Association pour la recherche de documentation sur l'histoire de l'aéronautique navale)",
+      "date": "1998 ~ 2008",
+      "url_or_id": "ARDHAN 공식 편찬사 (SHD Marine Vincennes 원사료 기반)",
+      "locator": "원문 세부 페이지·BAN 목록표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "L'Aéronautique navale française 1910–1962 (및 1939-09 BAN 기지·비행대 배치 기록)",
+        "작성 주체": "Lucien Morareau / Robert Feuilloy (ARDHAN — Association pour la recherche de documentation sur l'histoire de l'aéronautique navale)",
+        "작성일": "1998 ~ 2008",
+        "URL 또는 식별자": "ARDHAN 공식 편찬사 (SHD Marine Vincennes 원사료 기반)",
+        "페이지·표·문서번호": "원문 세부 페이지·BAN 목록표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Les Bases de l'Aéronautique navale (Berre, Lanvéoc-Poulmic, Hyères, Saint-Raphaël, Karouba) 1939–1940",
+      "author": "Service historique de la Marine / SHD Vincennes (Série TT / BB)",
+      "date": "1939 ~ 1940",
+      "url_or_id": "SHD Marine Vincennes 해군항공대 기지·작전 문서군",
+      "locator": "원문 아카이브 식별자·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Les Bases de l'Aéronautique navale (Berre, Lanvéoc-Poulmic, Hyères, Saint-Raphaël, Karouba) 1939–1940",
+        "작성 주체": "Service historique de la Marine / SHD Vincennes (Série TT / BB)",
+        "작성일": "1939 ~ 1940",
+        "URL 또는 식별자": "SHD Marine Vincennes 해군항공대 기지·작전 문서군",
+        "페이지·표·문서번호": "원문 아카이브 식별자·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "L'Armée de l'Air en Afrique du Nord et au Levant (1939–1940)",
+      "author": "Vital Ferry / Christian-Jacques Ehrengardt",
+      "date": "1995 ~ 2005",
+      "url_or_id": "Aéro-Éditions / Éditions du Gerfaut",
+      "locator": "원문 세부 페이지·해외 기지표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1AfNMd2bZ-iG9yBaLhdAa89ZAb-_1TO6qXkBmLcYZoUQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "L'Armée de l'Air en Afrique du Nord et au Levant (1939–1940)",
+        "작성 주체": "Vital Ferry / Christian-Jacques Ehrengardt",
+        "작성일": "1995 ~ 2005",
+        "URL 또는 식별자": "Aéro-Éditions / Éditions du Gerfaut",
+        "페이지·표·문서번호": "원문 세부 페이지·해외 기지표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

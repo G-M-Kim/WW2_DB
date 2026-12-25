@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-782",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part2",
+  "topic": "BETASOM·지중해 잠수함 에이스 격침 기록 편차 및 엔초 그로시 MOVM 박탈 보고서 원문 대조",
+  "detail": "가차나 프리아로자(11척·90,601 GRT vs 12척·95,000+ GRT)·페차 디 코사토(16척·86,545 GRT vs 18척·약 10만 GRT) 단독/합동 격침 기준 교차검증, 토다로·롱고바르도·아릴로·페리니 전과 대조, 및 1949·1962년 이탈리아 해군 진상조사위원회 엔초 그로시 MOVM 2회 박탈(USS Milwaukee·HMS Petunia 오인) 결정문 원문 대조",
+  "method": "USMM 아카이브, Jürgen Rohwer Axis Submarine Successes 및 Francesco Mattesini BETASOM 원문 표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-782_verified.md"
+}

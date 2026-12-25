@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-495",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part2",
+  "topic": "잠수함 에이스 JANAC/전시 전과·부요 마루 사건·레이테만 전문·태풍 코브라 손실·펠렐리우 사상률 교차검증",
+  "detail": "오케인 24척(93,824톤) vs 33척·플래키 17척(95,160톤) vs 29척, 1943-01 부요 마루 총 사망 약 282명(인도인 포로 195명 포함) 세부 분리, 1944-12 태풍 코브라 사망 775~802명(약 790명), 1944-09 펠렐리우 제1해병연대 사상률 56% 및 1944-10 레이테만 홀시-킨케이드-니미츠 전문 원문",
+  "method": "전시 목시 보고 대 JANAC 1947 공식 대조, 해군 사문위원회(Court of Inquiry) 판정 원문 및 USMC 공식 사상 통계 원표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-495_verified.md"
+}

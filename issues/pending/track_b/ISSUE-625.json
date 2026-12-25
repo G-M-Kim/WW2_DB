@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-625",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part1",
+  "topic": "USNTMJ Series E(E-01·E-05·E-10, NARA RG 38)·NSA 암호사(NARA RG 457)·USSBS 전자산업 보고서 원문 대조",
+  "detail": "암호·통신·SIGINT 5개 및 레이더·전자전·소나·MAD·쿠호 9개 핵심 체계군 제원 및 생산·실측 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "미 해군 일본기술사절단 보고서 USNTMJ E-01·E-05·E-10(P1-S1)·NSA 암호사(P1-S5)·USSBS 전자산업 보고서(P1-S6) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-625_verified.md"
+}

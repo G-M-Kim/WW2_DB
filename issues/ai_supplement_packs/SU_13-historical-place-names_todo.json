@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_13-historical-place-names",
+  "seq": 145,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/13-historical-place-names.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_13-historical-place-names",
+      "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "0b07d1cb238fcf55"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-952",
+      "doc_id": "SU_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-952] (원문검증필요) S1~S16 수록 2차 인용 문헌(Pospelov·Barber/Harrison·Samuelson·Glantz·Polian·Snyder·Lunde·Reid·Holloway·Erickson·Hasegawa) 및 1941 소련 행정구역 총람(S1)의 세부 페이지·법령 조항·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-953",
+      "doc_id": "SU_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-953] (수치불일치) 크림반도 1944~48년 개명 지명 총건수(1,000여 곳 vs 1,300~1,400여 곳) 세부 법령별 분해, 볼가 독일인 자치공화국 1941~42년 독일어 지명 교체 목록, 1946~47년 동프로이센(칼리닌그라드 주) 및 남사할린/쿠릴 개명 총건수 1차 공보 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-954",
+      "doc_id": "SU_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-954] (아카이브검증필요) GARF Fond R-7523(소련 최고소비에트 간부회 공보 1938~1961 개명 법령 원문) 및 러시아 국립도서관(РГБ)·TsAMO RF 1941~1945 소련군 1:100,000 작전지도 원판의 실제 지명 표기 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "СССР: Административно-территориальное деление союзных республик (1941-01-01 기준 소련 행정구역 총람)",
+      "author": "소련 최고소비에트 간부회 정보통계부",
+      "date": "1941",
+      "url_or_id": "Izvestiya Sovetov Deputatov Trudyashchikhsya (Москва)",
+      "locator": "1941년 1월 1일 기준 16개 공화국·주(Область)·자치공화국·공식 도시 명칭 1차 법정 목록 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "СССР: Административно-территориальное деление союзных республик (1941-01-01 기준 소련 행정구역 총람)",
+        "작성 주체": "소련 최고소비에트 간부회 정보통계부",
+        "작성일": "1941",
+        "URL 또는 식별자": "Izvestiya Sovetov Deputatov Trudyashchikhsya (Москва)",
+        "페이지·표·문서번호": "1941년 1월 1일 기준 16개 공화국·주(Область)·자치공화국·공식 도시 명칭 1차 법정 목록 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Поспелов Е. М.: Географические названия мира / Имена городов: вчера и сегодня (1917–1992)",
+      "author": "E. M. Pospelov (Е. М. Поспелов)",
+      "date": "1993 / 1998",
+      "url_or_id": "Russkie Slovari (Москва)",
+      "locator": "1917~1992년 소련·러시아 도시 개명·복원 연도 및 법령 표준 지명사전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Поспелов Е. М.: Географические названия мира / Имена городов: вчера и сегодня (1917–1992)",
+        "작성 주체": "E. M. Pospelov (Е. М. Поспелов)",
+        "작성일": "1993 / 1998",
+        "URL 또는 식별자": "Russkie Slovari (Москва)",
+        "페이지·표·문서번호": "1917~1992년 소련·러시아 도시 개명·복원 연도 및 법령 표준 지명사전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Soviet Home Front, 1941–1945 / Tankograd",
+      "author": "John Barber, Mark Harrison / Lennart Samuelson",
+      "date": "1991 / 2011",
+      "url_or_id": "Longman / Palgrave Macmillan",
+      "locator": "쿠이비셰프(베지먠카)·몰로토프·고리키·스베르들롭스크·탄코그라드 전시 군수 거점 지명·역할 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Tankograd",
+        "작성 주체": "John Barber, Mark Harrison / Lennart Samuelson",
+        "작성일": "1991 / 2011",
+        "URL 또는 식별자": "Longman / Palgrave Macmillan",
+        "페이지·표·문서번호": "쿠이비셰프(베지먠카)·몰로토프·고리키·스베르들롭스크·탄코그라드 전시 군수 거점 지명·역할 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1995 / 2015",
+      "url_or_id": "University Press of Kansas",
+      "locator": "독소전쟁 주요 전선 지명(스탈린그라드·레닌그라드·칼리닌·오르조니키제·스탈리노·보로실로프그라드·브레스트·비보르크) 작전 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "When Titans Clashed: How the Red Army Stopped Hitler",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "독소전쟁 주요 전선 지명(스탈린그라드·레닌그라드·칼리닌·오르조니키제·스탈리노·보로실로프그라드·브레스트·비보르크) 작전 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Post-Soviet Toponymy & Ukrainian Decommunization Laws (2015–2024)",
+      "author": "우크라이나 최고라다 법령 / Serhii Plokhy",
+      "date": "2015~2024",
+      "url_or_id": "우크라이나 법령 제317-VIII호 등",
+      "locator": "드네프로페트로프스크→드니프로, 키로보그라드→크로피우니츠키, 아르툐몹스크→바흐무트 등 탈공산화 개명 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Post-Soviet Toponymy & Ukrainian Decommunization Laws (2015–2024)",
+        "작성 주체": "우크라이나 최고라다 법령 / Serhii Plokhy",
+        "작성일": "2015~2024",
+        "URL 또는 식별자": "우크라이나 법령 제317-VIII호 등",
+        "페이지·표·문서번호": "드네프로페트로프스크→드니프로, 키로보그라드→크로피우니츠키, 아르툐몹스크→바흐무트 등 탈공산화 개명 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+      "author": "Pavel Polian",
+      "date": "2004",
+      "url_or_id": "Central European University Press",
+      "locator": "볼가 독일인 ASSR 해체(마르크스슈타트)·크림 ASSR 타타르 지명 대량 개명·체첸/칼미크(엘리스타→스테프노이) 지명 말소 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+        "작성 주체": "Pavel Polian",
+        "작성일": "2004",
+        "URL 또는 식별자": "Central European University Press",
+        "페이지·표·문서번호": "볼가 독일인 ASSR 해체(마르크스슈타트)·크림 ASSR 타타르 지명 대량 개명·체첸/칼미크(엘리스타→스테프노이) 지명 말소 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Калининградская область: переименование 1946–1947 / Южно-Сахалинск и Курилы 1945–1947",
+      "author": "러시아 연방국립문서보관소(GARF) / 소련 최고소비에트 간부회 령",
+      "date": "1946~1947",
+      "url_or_id": "1946-07-04(칼리닌그라드)·1946-06-04(남사할린) 간부회 령",
+      "locator": "쾨니히스베르크→칼리닌그라드 및 토요하라→유즈노사할린스크 등 점령·편입지 공식 개명 법령 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Калининградская область: переименование 1946–1947 / Южно-Сахалинск и Курилы 1945–1947",
+        "작성 주체": "러시아 연방국립문서보관소(GARF) / 소련 최고소비에트 간부회 령",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "1946-07-04(칼리닌그라드)·1946-06-04(남사할린) 간부회 령",
+        "페이지·표·문서번호": "쾨니히스베르크→칼리닌그라드 및 토요하라→유즈노사할린스크 등 점령·편입지 공식 개명 법령 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Bloodlands: Europe Between Hitler and Stalin / Nazi Empire",
+      "author": "Timothy Snyder / Shelley Baranowski",
+      "date": "2010 / 2011",
+      "url_or_id": "Basic Books / Cambridge Univ. Press",
+      "locator": "RKO(오스트란트)·RKU(우크라이나)·갈리치아 지구·트란스니스트리아 점령기 행정구역 및 명칭 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Bloodlands: Europe Between Hitler and Stalin / Nazi Empire",
+        "작성 주체": "Timothy Snyder / Shelley Baranowski",
+        "작성일": "2010 / 2011",
+        "URL 또는 식별자": "Basic Books / Cambridge Univ. Press",
+        "페이지·표·문서번호": "RKO(오스트란트)·RKU(우크라이나)·갈리치아 지구·트란스니스트리아 점령기 행정구역 및 명칭 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Finland in the Second World War / Leningrad: The Epic Siege",
+      "author": "Henrik O. Lunde / Anna Reid",
+      "date": "2011",
+      "url_or_id": "Casemate / Walker & Co.",
+      "locator": "비보르크/비푸리·페차모/페쳉가·페트로자보츠크/애니스린나·슐리셀부르크/페트로크레포스트·생명의 길 지명 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Finland in the Second World War / Leningrad: The Epic Siege",
+        "작성 주체": "Henrik O. Lunde / Anna Reid",
+        "작성일": "2011",
+        "URL 또는 식별자": "Casemate / Walker & Co.",
+        "페이지·표·문서번호": "비보르크/비푸리·페차모/페쳉가·페트로자보츠크/애니스린나·슐리셀부르크/페트로크레포스트·생명의 길 지명 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Ведомости Верховного Совета СССР (소련 최고소비에트 공보 1938~1961)",
+      "author": "소련 최고소비에트 간부회",
+      "date": "1938~1961",
+      "url_or_id": "GARF Fond R-7523 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "1940-03 몰로토프·1944-02 자우지카우·1944-12 크림 개명·1957-09-11 생존인물 지명금지령·1961-11 스탈린 지명 폐지령 원문 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Ведомости Верховного Совета СССР (소련 최고소비에트 공보 1938~1961)",
+        "작성 주체": "소련 최고소비에트 간부회",
+        "작성일": "1938~1961",
+        "URL 또는 식별자": "GARF Fond R-7523 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "1940-03 몰로토프·1944-02 자우지카우·1944-12 크림 개명·1957-09-11 생존인물 지명금지령·1961-11 스탈린 지명 폐지령 원문 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Stalin and the Bomb (Ch. 5: 레니나바드 우라늄 콤비나트)",
+      "author": "David Holloway",
+      "date": "1994",
+      "url_or_id": "Yale University Press",
+      "locator": "타지크 SSR 레니나바드(현 후잔트) 제6우라늄 콤비나트(1944~45) 전략적 위상 확인 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Stalin and the Bomb (Ch. 5: 레니나바드 우라늄 콤비나트)",
+        "작성 주체": "David Holloway",
+        "작성일": "1994",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "타지크 SSR 레니나바드(현 후잔트) 제6우라늄 콤비나트(1944~45) 전략적 위상 확인 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The Soviet Union in the Second World War: Historical Atlas & Toponymic Reference",
+      "author": "John Erickson / Richard Overy",
+      "date": "1997 / 1999",
+      "url_or_id": "Penguin / Routledge",
+      "locator": "동부전선 주요 지리 축선(프리퍄티 습지·돈바스·쿠즈바스·쿠르스크 돌출부·발다이 고지) 영문-러시아어 표준 표기 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The Soviet Union in the Second World War: Historical Atlas & Toponymic Reference",
+        "작성 주체": "John Erickson / Richard Overy",
+        "작성일": "1997 / 1999",
+        "URL 또는 식별자": "Penguin / Routledge",
+        "페이지·표·문서번호": "동부전선 주요 지리 축선(프리퍄티 습지·돈바스·쿠즈바스·쿠르스크 돌출부·발다이 고지) 영문-러시아어 표준 표기 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "국립국어원 외래어 표기법 용례집 (러시아어·우크라이나어·벨라루스어·카자흐어)",
+      "author": "대한민국 국립국어원",
+      "date": "2022~2024",
+      "url_or_id": "국립국어원 외래어 표기 기준",
+      "locator": "키예프→키이우, 하르코프→하르키우, 리보프→르비우, 알마아타→알마티 등 한국어 역사/현대 표기 대조 기준",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "국립국어원 외래어 표기법 용례집 (러시아어·우크라이나어·벨라루스어·카자흐어)",
+        "작성 주체": "대한민국 국립국어원",
+        "작성일": "2022~2024",
+        "URL 또는 식별자": "국립국어원 외래어 표기 기준",
+        "페이지·표·문서번호": "키예프→키이우, 하르코프→하르키우, 리보프→르비우, 알마아타→알마티 등 한국어 역사/현대 표기 대조 기준",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "러시아 국립 군사지형국(ВТУ ГШ) 1941~1945 소련군 1:100,000 작전지도 컬렉션",
+      "author": "TsAMO RF / 러시아 국립도서관(РГБ)",
+      "date": "1941~1945",
+      "url_or_id": "РГБ 지도실 아카이브 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "전시 작전지도 상 실제 표기된 소련·점령지 세부 지명 및 철도역 명칭 원문 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "러시아 국립 군사지형국(ВТУ ГШ) 1941~1945 소련군 1:100,000 작전지도 컬렉션",
+        "작성 주체": "TsAMO RF / 러시아 국립도서관(РГБ)",
+        "작성일": "1941~1945",
+        "URL 또는 식별자": "РГБ 지도실 아카이브 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "전시 작전지도 상 실제 표기된 소련·점령지 세부 지명 및 철도역 명칭 원문 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "크림 자치공화국 1944~1948 지명 일괄 개명 법령집 (RSFSR 최고소비에트 간부회)",
+      "author": "RSFSR 최고소비에트 간부회 / GARF",
+      "date": "1944-12-14 / 1945-08-21 / 1948-05-18",
+      "url_or_id": "GARF RSFSR 법령 원장 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "크림반도 내 크림 타타르어·독일어·그리스어 지명 약 1,000~1,300여 곳의 러시아어 개명 목록 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "크림 자치공화국 1944~1948 지명 일괄 개명 법령집 (RSFSR 최고소비에트 간부회)",
+        "작성 주체": "RSFSR 최고소비에트 간부회 / GARF",
+        "작성일": "1944-12-14 / 1945-08-21 / 1948-05-18",
+        "URL 또는 식별자": "GARF RSFSR 법령 원장 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "크림반도 내 크림 타타르어·독일어·그리스어 지명 약 1,000~1,300여 곳의 러시아어 개명 목록 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "일본 가라후토청(남사할린) 및 쿠릴 열도 1945~1947 지명 대조 편람",
+      "author": "사할린 주 국립아카이브 / 하세가와 쓰요시",
+      "date": "1947 / 2005",
+      "url_or_id": "사할린 아카이브 / Harvard Univ. Press",
+      "locator": "토요하라→유즈노사할린스크, 오토마리→코르사코프, 마오카→홀름스크 등 일본어-러시아어 공식 대조 원장 (원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1aZYvBxdZa9Jj3HvCb8WoHIWQcQ0irU9avbTNXMSIVu0/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "일본 가라후토청(남사할린) 및 쿠릴 열도 1945~1947 지명 대조 편람",
+        "작성 주체": "사할린 주 국립아카이브 / 하세가와 쓰요시",
+        "작성일": "1947 / 2005",
+        "URL 또는 식별자": "사할린 아카이브 / Harvard Univ. Press",
+        "페이지·표·문서번호": "토요하라→유즈노사할린스크, 오토마리→코르사코프, 마오카→홀름스크 등 일본어-러시아어 공식 대조 원장 (원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

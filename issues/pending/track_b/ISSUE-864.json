@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-864",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part3",
+  "topic": "KV-1/1E(3,115 vs 3,200)·KV-2(204 vs 334)·KV-1S(1,083 vs 1,232 vs 1,370)·IS-1/2/3 월간 출고 및 만주 투입 대조",
+  "detail": "KV-1/1E(3,115 vs 3,200대)·KV-2(204 vs 3,34대)·KV-1S(1,083 vs 1,232 vs 1,370대)·IS-1(107 vs 130대)·IS-2(전시 3,385 vs 1945 말 3,483대)·IS-3(1945-05 25~29대 및 1945-08 만주 실전 미투입 최종 검증) 공장별 월간 출고 원표 대조",
+  "method": "LKZ·ChKZ 1차 공장 출고 원장(Svirin·Kolomiets) 및 TsAMO 1945-08 극동 부대 일지 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-864_verified.md"
+}

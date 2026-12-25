@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-979",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_22-air-doctrine",
+  "topic": "SU_22-air-doctrine 소련 공군 교리·동부전선 항공전 핵심 학술서(Sterrett·Hardesty·Gordon·Kulikov·Bergström·Schwabedissen·Kozhevnikov·Pokryshkin·Krivosheev) 원문 대조",
+  "detail": "S1(Sterrett/Higham), S2(Hardesty/Grinberg), S3(Gordon), S4(Kulikov/Golovanov), S5(Bergström/Mikhailov), S6(Schwabedissen/Solonin/Khazanov), S7(Kozhevnikov/Novikov), S8(Zaloga/Glantz), S9(Svetlishin/Khazanov), S10(Pokryshkin/Emelianenko), S11(Hayward/Bergström), S12(Moore/Rastrenin), S13(Pennington), S14(Beevor/Glantz), S15(Krivosheev/Mukhin) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·공군 전사 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-979_verified.md"
+}

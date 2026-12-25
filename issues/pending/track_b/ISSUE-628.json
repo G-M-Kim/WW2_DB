@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-628",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part1",
+  "topic": "해·육군 전탐(13/22/H-6/타치)·3식 KMX 자기탐지기 생산량, JN-25b 미드웨이 해독률 및 22호 개4 사통 유효성 대조",
+  "detail": "해군 전탐(13호 1,000+·22호 300~500+·H-6 2,000+·총합 5,000~7,000기), 육군 전탐(타치-6 350·총합 1,200~2,100기), KMX(200~400기·격침 대조), JN-25b 미드웨이 해독률(전체 10~15% vs 핵심 전문 85~90%) 및 22호 개4 사격통제 평가 편차",
+  "method": "1945년 전자공장 공습 파괴·미인도 반제품 완공 판정, 야전 자기 이상 오인 보고 대 JANAC 대조 및 보조 측거 vs 단독 블라인드 사격 기준 차이 1차 사료 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-628_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-221",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_09-scientific-personnel_part1",
+  "topic": "Part 1 프랑스 핵물리·기초물리(8개 항목 15명) 및 레이더·전자·수학·전산통계학자(7개 항목 10명) 1차 기록·주요 저작 페이지 대조",
+  "detail": "졸리오-퀴리 부부·할반·코바르스키·골드슈미트·게롱·페랭 부자·오제·랑주뱅·드 브로이·네엘·올베크·솔로몽·폴리체르 및 퐁트·구통·다비드·로카르·아다마르·베유·르레·슈바르츠·카르탕·카르미유를 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "CNRS·Musée Curie·Académie des Sciences·INSEE·UK TNA AB 1 및 Weart·Pinault·Gowing·Goldschmidt·Dahl·Blanchard·Audin·Schwartz 원문 페이지 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-221_verified.md"
+}

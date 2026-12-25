@@ -1,0 +1,943 @@
+{
+  "doc_id": "IT_07-combat-personnel",
+  "seq": 117,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "b72edf3fad428fb7"
+    },
+    {
+      "title": "IT_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "e81e6c813a3a9ce2"
+    },
+    {
+      "title": "IT_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "b091a0373e9c6f6c"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-778",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-778: Part 1 수록 최고군령부·육군 지휘관 16개 항목(26명)의 정확한 보직 취임·해임 일자, UNWCC(유엔 전범위원회) 등재 번호(바돌리오·그라치아니·로아타·암브로시오·피르치오 비롤리 등), 그라치아니 1950년 재판 판결문 및 1943-09-09 로마 방어 조사위원회(카르보니·로아타) 원문(AUSSME 공식 전사, Diario Storico del Comando Supremo, Knox·Rochat·Del Boca·Aga-Rossi 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-779",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-779: 우고 카발레로 1943-09-14 프라스카티 사망 경위(자살 vs 암살) 1차 증언 대조, 1937 예카티트 12 학살 희생자 범위(3,000 vs 19,200명), ARMIR 동부전선 최종 손실 및 니콜라예프카 탈출 인원(이탈리아군 단독 vs 추축군 합산), 1943-09 케팔로니아 아퀴 사단 전사·처형·익사 세부 분류(AUSSME·BA-MA 원장) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-780",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-780: Part 1 수록 이탈리아 최고군령부·육군 주요 지휘관 16개 항목(26명)의 공식 아카이브 사진 식별자(AUSSME, Archivio Storico Istituto Luce, IWM, Bundesarchiv, NARA, Museo Nazionale Storico degli Alpini) 원문 카탈로그 조회 및 기입 필요."
+    },
+    {
+      "issue_id": "ISSUE-781",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-781:** Part 2 수록 해군 수뇌부·함대 제독 및 Decima MAS 지휘관(카바냐리·리카르디·산소네티·캄피오니·이아키노·베르가미니·다 자라·카타네오·토스카노·데 쿠르텐·마스케르파·보르게세 등)의 정확한 보직 취임·해임 일자, 1943-09-09 Roma 승무원 최종 전사자 수(1,352 vs 1,393명), 1944-05-24 파르마 특별재판소(캄피오니·마스케르파) 판결문 및 1949년 로마 보르게세 재판 판결문 원문(USMM Uomini della Marina, O'Hara·Greene/Massignani·Aga-Rossi 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-782",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-782:** BETASOM 및 지중해 잠수함 에이스(가차나 프리아로자 11 vs 12척, 페차 디 코사토 16 vs 18척, 토다로, 롱고바르도, 아릴로, 페리니)의 연합국 상선·함정 최종 교차검증 목록 및 1949·1962년 이탈리아 해군 진상조사위원회의 엔초 그로시 MOVM 박탈 보고서 원문(USMM·Rohwer Axis Submarine Successes·Mattesini 원문 표) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-783",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-783:** Part 2 수록 이탈리아 해군 제독·Decima MAS 특수전 영웅·잠수함 에이스 18개 항목(27명+)의 공식 아카이브 사진 식별자(USMM, Archivio Storico Istituto Luce, Museo Tecnico Navale La Spezia, IWM, Bundesarchiv, NARA) 원문 카탈로그 조회 및 기입 필요."
+    },
+    {
+      "issue_id": "ISSUE-784",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-784:** Part 3 수록 이탈리아 공군 수뇌부 및 전투기·뇌격기 에이스(발보·바예·프리콜로·푸지에르·산달리·피아첸티니·보토·보노미·마르티놀리·루키니·페룰리·보르도니 비슬레리·고리니·마리오 비신티니·아드리아노 비스콘티·드라고·부스카글리아·파조니·체니)의 단독 vs 공동 격추 최종 대장 및 MOVM 서훈·1940-06-28 *San Giorgio* 사격 일지 원문(USAM 공식 기록, Massimello/Apostolo·Dunning·Segrè 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-785",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-785:** 북부 파르티잔(CVL: 파리·롱고·디 디오·마르티니·페세·디 난니) 총병력·전사자·해방 직후 즉결처형 공식 통계 및 남부 공동교전국 지상군(다피노 제1자동차화전투단 몬테 룽고 전투·우틸리 CIL·6개 전투단) 공식 사상자 원표(AUSSME 공식 전사·INSMLI 아카이브·Battaglia/Pavone 원문) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-786",
+      "doc_id": "IT_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-786:** Part 3 수록 이탈리아 공군 지휘관·에이스·파르티잔·공동교전국 지상군 지휘관 16개 항목(27명)의 공식 아카이브 사진 식별자(USAM, AUSSME, INSMLI, Archivio Storico Istituto Luce, ANPI, IWM, Bundesarchiv, NARA) 원문 카탈로그 조회 및 기입 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & Mussolini Unleashed",
+      "author": "MacGregor Knox",
+      "date": "1982 / 2000",
+      "url_or_id": "Cambridge University Press (ISBN 0-521-79047-6)",
+      "locator": "국왕–두체 이원 충성, 바돌리오·카발레로·그라치아니·비스콘티 프라스카·암브로시오·로아타 지휘 결함 및 1943-09 붕괴 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & Mussolini Unleashed",
+        "작성 주체": "MacGregor Knox",
+        "작성일": "1982 / 2000",
+        "URL 또는 식별자": "Cambridge University Press (ISBN 0-521-79047-6)",
+        "페이지·표·문서번호": "국왕–두체 이원 충성, 바돌리오·카발레로·그라치아니·비스콘티 프라스카·암브로시오·로아타 지휘 결함 및 1943-09 붕괴 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Le guerre italiane 1935–1943: Dall'impero d'Etiopia alla disfatta",
+      "author": "Giorgio Rochat",
+      "date": "2005",
+      "url_or_id": "Einaudi (Torino; ISBN 88-06-16118-0)",
+      "locator": "최고군령부 인사 교체, 그리스·북아프리카·동부전선·발칸 전역 지휘관 평가 및 카발레로 사망·9월 휴전 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Le guerre italiane 1935–1943: Dall'impero d'Etiopia alla disfatta",
+        "작성 주체": "Giorgio Rochat",
+        "작성일": "2005",
+        "URL 또는 식별자": "Einaudi (Torino; ISBN 88-06-16118-0)",
+        "페이지·표·문서번호": "최고군령부 인사 교체, 그리스·북아프리카·동부전선·발칸 전역 지휘관 평가 및 카발레로 사망·9월 휴전 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Italiani, brava gente? Un mito duro a morire & Il cattivo tedesco e il bravo italiano",
+      "author": "Angelo Del Boca / Filippo Focardi",
+      "date": "2005 / 2013",
+      "url_or_id": "Neri Pozza / Laterza (Roma-Bari)",
+      "locator": "'Italiani brava gente' 신화 해체, 바돌리오·그라치아니·로아타·피르치오 비롤리 전범 혐의 및 전후 영·미의 전범 인도 거부 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Italiani, brava gente? Un mito duro a morire & Il cattivo tedesco e il bravo italiano",
+        "작성 주체": "Angelo Del Boca / Filippo Focardi",
+        "작성일": "2005 / 2013",
+        "URL 또는 식별자": "Neri Pozza / Laterza (Roma-Bari)",
+        "페이지·표·문서번호": "'Italiani brava gente' 신화 해체, 바돌리오·그라치아니·로아타·피르치오 비롤리 전범 혐의 및 전후 영·미의 전범 인도 거부 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "I gas di Mussolini: Il fascismo e la guerra d'Etiopia & Rodolfo Graziani / Badoglio 전기 연구",
+      "author": "Angelo Del Boca / Giorgio Rochat / Piero Pieri",
+      "date": "1970s~2000s",
+      "url_or_id": "Editori Riuniti / UTET / Laterza",
+      "locator": "리비아 키레나이카 강제수용소, 에티오피아 독가스, 1937 예카티트 12 학살 및 그라치아니 1950년 재판 판결 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "I gas di Mussolini: Il fascismo e la guerra d'Etiopia & Rodolfo Graziani / Badoglio 전기 연구",
+        "작성 주체": "Angelo Del Boca / Giorgio Rochat / Piero Pieri",
+        "작성일": "1970s~2000s",
+        "URL 또는 식별자": "Editori Riuniti / UTET / Laterza",
+        "페이지·표·문서번호": "리비아 키레나이카 강제수용소, 에티오피아 독가스, 1937 예카티트 12 학살 및 그라치아니 1950년 재판 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Le operazioni delle unità italiane nel 1940–1943 (이탈리아 육군 역사국 공식 전사 시리즈) & Diario Storico del Comando Supremo",
+      "author": "Ufficio Storico Stato Maggiore Esercito (AUSSME)",
+      "date": "1950s~1990s",
+      "url_or_id": "AUSSME (Roma) 공식 간행물 (오프라인 인쇄본)",
+      "locator": "최고군령부 작전일지, 3군 수뇌부 보직 취임·해임 일자, 그리스·북아프리카·동부전선 공식 전투상보 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Le operazioni delle unità italiane nel 1940–1943 (이탈리아 육군 역사국 공식 전사 시리즈) & Diario Storico del Comando Supremo",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (AUSSME)",
+        "작성일": "1950s~1990s",
+        "URL 또는 식별자": "AUSSME (Roma) 공식 간행물 (오프라인 인쇄본)",
+        "페이지·표·문서번호": "최고군령부 작전일지, 3군 수뇌부 보직 취임·해임 일자, 그리스·북아프리카·동부전선 공식 전투상보 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Mussolini's Concentration Camps for Civilians: An Insight into the Nature of Fascist Racism & Circolare 3C 관련 발칸 점령사 연구",
+      "author": "Carlo Spartaco Capogreco / Davide Rodogno / James Burgwyn",
+      "date": "2004~2019",
+      "url_or_id": "Routledge / Cambridge Univ. Press / Berghahn",
+      "locator": "로아타 1942-03-01 '회람 3C' 원문, 라브·고나르스 수용소, 피르치오 비롤리 몬테네그로 탄압, 젤로소 그리스 점령 및 유대인 이송 거부 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Mussolini's Concentration Camps for Civilians: An Insight into the Nature of Fascist Racism & Circolare 3C 관련 발칸 점령사 연구",
+        "작성 주체": "Carlo Spartaco Capogreco / Davide Rodogno / James Burgwyn",
+        "작성일": "2004~2019",
+        "URL 또는 식별자": "Routledge / Cambridge Univ. Press / Berghahn",
+        "페이지·표·문서번호": "로아타 1942-03-01 '회람 3C' 원문, 라브·고나르스 수용소, 피르치오 비롤리 몬테네그로 탄압, 젤로소 그리스 점령 및 유대인 이송 거부 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa & The Italian Army 1940–45 (Vol. 1~3)",
+      "author": "Ian W. Walker / Philip Jowett",
+      "date": "2000~2003",
+      "url_or_id": "Crowood Press / Osprey Publishing",
+      "locator": "메세(튀니지 제1군)·아오스타 공작·나시(소말릴란드·곤다르)·카르니메오(케렌)·텔라라(베다 폼)·프라티니(폴고레)·카차 도미니오니 전과 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Iron Hulls, Iron Hearts: Mussolini's Elite Armoured Divisions in North Africa & The Italian Army 1940–45 (Vol. 1~3)",
+        "작성 주체": "Ian W. Walker / Philip Jowett",
+        "작성일": "2000~2003",
+        "URL 또는 식별자": "Crowood Press / Osprey Publishing",
+        "페이지·표·문서번호": "메세(튀니지 제1군)·아오스타 공작·나시(소말릴란드·곤다르)·카르니메오(케렌)·텔라라(베다 폼)·프라티니(폴고레)·카차 도미니오니 전과 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Italiani sul fronte russo (ARMIR 동부전선 사료) & Alamein 1933–1962",
+      "author": "Giulio Bedeschi / Giorgio Scotoni / Paolo Caccia Dominioni",
+      "date": "1962~2000s",
+      "url_or_id": "Longanesi / AUSSME",
+      "locator": "메세 CSIR, 가리볼디 ARMIR, 가브리엘레 나시 알피니 군단·레베르베리 1943-01-26 니콜라예프카 돌파전 및 카차 도미니오니 엘 알라메인 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Italiani sul fronte russo (ARMIR 동부전선 사료) & Alamein 1933–1962",
+        "작성 주체": "Giulio Bedeschi / Giorgio Scotoni / Paolo Caccia Dominioni",
+        "작성일": "1962~2000s",
+        "URL 또는 식별자": "Longanesi / AUSSME",
+        "페이지·표·문서번호": "메세 CSIR, 가리볼디 ARMIR, 가브리엘레 나시 알피니 군단·레베르베리 1943-01-26 니콜라예프카 돌파전 및 카차 도미니오니 엘 알라메인 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Cefalonia 1943: Una storia italiana & La Divisione Acqui a Cefalonia",
+      "author": "Giorgio Rochat / Marcello Venturi / Elena Aga-Rossi",
+      "date": "1990s~2010s",
+      "url_or_id": "Mursia / Il Mulino / AUSSME",
+      "locator": "1943-09-15~24 안토니오 간딘 제33사단 '아퀴' 항전 및 케팔로니아 학살 사상자·독일 제1산악사단 책임 규명 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Cefalonia 1943: Una storia italiana & La Divisione Acqui a Cefalonia",
+        "작성 주체": "Giorgio Rochat / Marcello Venturi / Elena Aga-Rossi",
+        "작성일": "1990s~2010s",
+        "URL 또는 식별자": "Mursia / Il Mulino / AUSSME",
+        "페이지·표·문서번호": "1943-09-15~24 안토니오 간딘 제33사단 '아퀴' 항전 및 케팔로니아 학살 사상자·독일 제1산악사단 책임 규명 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "A Nation Collapses: The Italian Surrender of September 1943 & La riscossa (CVL 저항군 사료)",
+      "author": "Elena Aga-Rossi / Raffaele Cadorna",
+      "date": "1948 / 2000",
+      "url_or_id": "Cambridge University Press / Rizzoli",
+      "locator": "1943-09-08~10 휴전 붕괴·카르보니 로마 방어 논란·바돌리오/로아타 도피 및 라파엘레 카도르나 CVL 총사령관 활동 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "A Nation Collapses: The Italian Surrender of September 1943 & La riscossa (CVL 저항군 사료)",
+        "작성 주체": "Elena Aga-Rossi / Raffaele Cadorna",
+        "작성일": "1948 / 2000",
+        "URL 또는 식별자": "Cambridge University Press / Rizzoli",
+        "페이지·표·문서번호": "1943-09-08~10 휴전 붕괴·카르보니 로마 방어 논란·바돌리오/로아타 도피 및 라파엘레 카도르나 CVL 총사령관 활동 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Struggle for the Middle Sea: The Great Navies at War in the Mediterranean Theater, 1940–1945",
+      "author": "Vincent P. O'Hara",
+      "date": "2009",
+      "url_or_id": "Naval Institute Press (Annapolis, MD; ISBN 978-1-59114-648-3)",
+      "locator": "칼라브리아·타란토·스파르티벤토·마타판·시르테·판텔레리아(다 자라)·본 곶(토스카노)·Roma 침몰(베르가미니) 교차 분석 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Struggle for the Middle Sea: The Great Navies at War in the Mediterranean Theater, 1940–1945",
+        "작성 주체": "Vincent P. O'Hara",
+        "작성일": "2009",
+        "URL 또는 식별자": "Naval Institute Press (Annapolis, MD; ISBN 978-1-59114-648-3)",
+        "페이지·표·문서번호": "칼라브리아·타란토·스파르티벤토·마타판·시르테·판텔레리아(다 자라)·본 곶(토스카노)·Roma 침몰(베르가미니) 교차 분석 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Naval War in the Mediterranean 1940–1943 & The Italian Navy in World War II",
+      "author": "Jack Greene & Alessandro Massignani / James J. Sadkovich",
+      "date": "1994 / 1998",
+      "url_or_id": "Greenwood Press / Chatham Publishing (ISBN 1-86176-057-4)",
+      "locator": "카바냐리·리카르디·산소네티·캄피오니·이아키노 지휘 평가, Supermarina 중앙집권 통제 및 연료·Ultra 제약 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Naval War in the Mediterranean 1940–1943 & The Italian Navy in World War II",
+        "작성 주체": "Jack Greene & Alessandro Massignani / James J. Sadkovich",
+        "작성일": "1994 / 1998",
+        "URL 또는 식별자": "Greenwood Press / Chatham Publishing (ISBN 1-86176-057-4)",
+        "페이지·표·문서번호": "카바냐리·리카르디·산소네티·캄피오니·이아키노 지휘 평가, Supermarina 중앙집권 통제 및 연료·Ultra 제약 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (이탈리아 해군 역사국 공식 전사 시리즈) & Uomini della Marina 1861–1946",
+      "author": "Ufficio Storico della Marina Militare (USMM) / Paolo Alberini & Franco Prosperini",
+      "date": "1950s~2015",
+      "url_or_id": "USMM (Roma) 공식 간행물 (오프라인 인쇄본)",
+      "locator": "해군 수뇌부·함대 제독 전원의 공식 계급·보직 취임/해임 일자, MOVM 서훈 사유 및 Roma 승무원 손실 공식 대장 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (이탈리아 해군 역사국 공식 전사 시리즈) & Uomini della Marina 1861–1946",
+        "작성 주체": "Ufficio Storico della Marina Militare (USMM) / Paolo Alberini & Franco Prosperini",
+        "작성일": "1950s~2015",
+        "URL 또는 식별자": "USMM (Roma) 공식 간행물 (오프라인 인쇄본)",
+        "페이지·표·문서번호": "해군 수뇌부·함대 제독 전원의 공식 계급·보직 취임/해임 일자, MOVM 서훈 사유 및 Roma 승무원 손실 공식 대장 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Il vero traditore: Il ruolo documentato di Ultra nella guerra del Mediterraneo",
+      "author": "Alberto Santoni",
+      "date": "1981 (개정판 포함)",
+      "url_or_id": "Mursia (Milano)",
+      "locator": "마타판 곶·본 곶 해전 및 지중해 수송선단전에서 C-38m 암호 해독(Ultra)이 해군 제독 지휘에 미친 영향 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Il vero traditore: Il ruolo documentato di Ultra nella guerra del Mediterraneo",
+        "작성 주체": "Alberto Santoni",
+        "작성일": "1981 (개정판 포함)",
+        "URL 또는 식별자": "Mursia (Milano)",
+        "페이지·표·문서번호": "마타판 곶·본 곶 해전 및 지중해 수송선단전에서 C-38m 암호 해독(Ultra)이 해군 제독 지휘에 미친 영향 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale — Vol. XIV: I mezzi d'assalto & I mezzi d'assalto italiani 1940–1945",
+      "author": "Carlo De Risio (USMM) / Erminio Bagnasco & Marco Spertini",
+      "date": "1964 / 1991",
+      "url_or_id": "USMM (Roma) / Ermanno Albertelli Editore (Parma)",
+      "locator": "테세이·토스키·모카가타·두란드 데 라 페네·파조니·비신티니·페라로·토다로 공식 작전 기록 및 전과 검증 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale — Vol. XIV: I mezzi d'assalto & I mezzi d'assalto italiani 1940–1945",
+        "작성 주체": "Carlo De Risio (USMM) / Erminio Bagnasco & Marco Spertini",
+        "작성일": "1964 / 1991",
+        "URL 또는 식별자": "USMM (Roma) / Ermanno Albertelli Editore (Parma)",
+        "페이지·표·문서번호": "테세이·토스키·모카가타·두란드 데 라 페네·파조니·비신티니·페라로·토다로 공식 작전 기록 및 전과 검증 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Black Prince and the Sea Devils: The Story of Valerio Borghese and the Elite Units of the Decima MAS & La Xª Flottiglia MAS (1943–1945)",
+      "author": "Jack Greene & Alessandro Massignani / Sergio Nesi / Luigi Borgomaneri",
+      "date": "1990s~2004",
+      "url_or_id": "Da Capo Press (ISBN 0-306-81311-4) / Mursia / FrancoAngeli",
+      "locator": "보르게세 Scirè 지휘, 1943~1945년 RSI Xª MAS 반파르티잔 토벌·처형 기록, 1949년 로마 재판 및 1970년 보르게세 쿠데타 미수 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Black Prince and the Sea Devils: The Story of Valerio Borghese and the Elite Units of the Decima MAS & La Xª Flottiglia MAS (1943–1945)",
+        "작성 주체": "Jack Greene & Alessandro Massignani / Sergio Nesi / Luigi Borgomaneri",
+        "작성일": "1990s~2004",
+        "URL 또는 식별자": "Da Capo Press (ISBN 0-306-81311-4) / Mursia / FrancoAngeli",
+        "페이지·표·문서번호": "보르게세 Scirè 지휘, 1943~1945년 RSI Xª MAS 반파르티잔 토벌·처형 기록, 1949년 로마 재판 및 1970년 보르게세 쿠데타 미수 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Uomini sul fondo: Storia del sommergibilismo italiano dalle origini a oggi & I sommergibili italiani 1940–1943",
+      "author": "Giorgio Giorgerini / Erminio Bagnasco",
+      "date": "1994 / 2000s",
+      "url_or_id": "Mondadori / USMM / Storia Militare",
+      "locator": "BETASOM 및 지중해 잠수함 에이스(가차나 프리아로자·페차 디 코사토·토다로·롱고바르도·아릴로·페리니) 격침 톤수·척수 공식 대조표 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Uomini sul fondo: Storia del sommergibilismo italiano dalle origini a oggi & I sommergibili italiani 1940–1943",
+        "작성 주체": "Giorgio Giorgerini / Erminio Bagnasco",
+        "작성일": "1994 / 2000s",
+        "URL 또는 식별자": "Mondadori / USMM / Storia Militare",
+        "페이지·표·문서번호": "BETASOM 및 지중해 잠수함 에이스(가차나 프리아로자·페차 디 코사토·토다로·롱고바르도·아릴로·페리니) 격침 톤수·척수 공식 대조표 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "BETASOM: La guerra negli oceani (1940–1943) & Axis Submarine Successes of World War Two",
+      "author": "Francesco Mattesini / Jürgen Rohwer",
+      "date": "1999 / 2003",
+      "url_or_id": "USMM (Roma) / Greenhill Books (ISBN 1-85367-340-4)",
+      "locator": "가차나 프리아로자(11척·90,601 GRT)·페차 디 코사토(16척·86,545 GRT) 연합국 상선 손실 교차검증 및 토다로 Kabalo 구조 기록 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "BETASOM: La guerra negli oceani (1940–1943) & Axis Submarine Successes of World War Two",
+        "작성 주체": "Francesco Mattesini / Jürgen Rohwer",
+        "작성일": "1999 / 2003",
+        "URL 또는 식별자": "USMM (Roma) / Greenhill Books (ISBN 1-85367-340-4)",
+        "페이지·표·문서번호": "가차나 프리아로자(11척·90,601 GRT)·페차 디 코사토(16척·86,545 GRT) 연합국 상선 손실 교차검증 및 토다로 Kabalo 구조 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Il caso Grossi (1949·1962 이탈리아 해군 진상조사위원회 보고서 및 관련 연구)",
+      "author": "USMM 진상조사위원회 / Giorgio Giorgerini / Francesco Mattesini",
+      "date": "1949 / 1962 / 1994",
+      "url_or_id": "USMM (Roma) 아카이브 (P2-S7·S8 간접 인용)",
+      "locator": "1942-05-20 USS Milwaukee 및 1942-10-06 HMS Petunia 교전 기록 대조, 엔초 그로시 MOVM 2회 박탈 결정문 원문 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Il caso Grossi (1949·1962 이탈리아 해군 진상조사위원회 보고서 및 관련 연구)",
+        "작성 주체": "USMM 진상조사위원회 / Giorgio Giorgerini / Francesco Mattesini",
+        "작성일": "1949 / 1962 / 1994",
+        "URL 또는 식별자": "USMM (Roma) 아카이브 (P2-S7·S8 간접 인용)",
+        "페이지·표·문서번호": "1942-05-20 USS Milwaukee 및 1942-10-06 HMS Petunia 교전 기록 대조, 엔초 그로시 MOVM 2회 박탈 결정문 원문 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "A Nation Collapses: The Italian Surrender of September 1943 & La Marina italiana dall'8 settembre 1943 alla fine della guerra",
+      "author": "Elena Aga-Rossi / Giuliano Manzari / Gianni Rocca",
+      "date": "1987~2000",
+      "url_or_id": "Cambridge Univ. Press / USMM / Mondadori",
+      "locator": "1943-09-09 베르가미니 Roma 침몰, 데 쿠르텐 몰타 인도 결정, 캄피오니·마스케르파 1944-05-24 파르마 처형 및 페차 디 코사토 바스티아 해전·자살 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "A Nation Collapses: The Italian Surrender of September 1943 & La Marina italiana dall'8 settembre 1943 alla fine della guerra",
+        "작성 주체": "Elena Aga-Rossi / Giuliano Manzari / Gianni Rocca",
+        "작성일": "1987~2000",
+        "URL 또는 식별자": "Cambridge Univ. Press / USMM / Mondadori",
+        "페이지·표·문서번호": "1943-09-09 베르가미니 Roma 침몰, 데 쿠르텐 몰타 인도 결정, 캄피오니·마스케르파 1944-05-24 파르마 처형 및 페차 디 코사토 바스티아 해전·자살 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Courage Alone: The Italian Air Force 1940–1943 & Regia Aeronautica: The Italian Air Force 1923–1945",
+      "author": "Chris Dunning",
+      "date": "1998 / 2009",
+      "url_or_id": "Hikoki Publications (ISBN 1-902109-02-3)",
+      "locator": "발보·바예·프리콜로·푸지에르·산달리·보토 지휘 경력, ICAF/ANR 2분할, 마르티놀리·루키니·부스카글리아 활동 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Courage Alone: The Italian Air Force 1940–1943 & Regia Aeronautica: The Italian Air Force 1923–1945",
+        "작성 주체": "Chris Dunning",
+        "작성일": "1998 / 2009",
+        "URL 또는 식별자": "Hikoki Publications (ISBN 1-902109-02-3)",
+        "페이지·표·문서번호": "발보·바예·프리콜로·푸지에르·산달리·보토 지휘 경력, ICAF/ANR 2분할, 마르티놀리·루키니·부스카글리아 활동 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "La Regia Aeronautica 1939–1943 & Le guerre italiane 1935–1943",
+      "author": "Giuseppe Santoro / Giorgio Rochat",
+      "date": "1957 / 2005",
+      "url_or_id": "USAM / Einaudi (ISBN 88-06-16118-0)",
+      "locator": "바예 전간기 허위 전력 보고 및 에티오피아 독가스 항공 수송, 발보 토브루크 오사 경위, 프리콜로·푸지에르 해공 협동 한계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "La Regia Aeronautica 1939–1943 & Le guerre italiane 1935–1943",
+        "작성 주체": "Giuseppe Santoro / Giorgio Rochat",
+        "작성일": "1957 / 2005",
+        "URL 또는 식별자": "USAM / Einaudi (ISBN 88-06-16118-0)",
+        "페이지·표·문서번호": "바예 전간기 허위 전력 보고 및 에티오피아 독가스 항공 수송, 발보 토브루크 오사 경위, 프리콜로·푸지에르 해공 협동 한계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Aeronautica Nazionale Repubblicana 1943–1945 & Italian Co-Belligerent Air Force (ICAF) 연구",
+      "author": "Nino Arena / Ferdinando D'Amico & Gabriele Valentini",
+      "date": "1980s~2000s",
+      "url_or_id": "Albertelli / USAM / Osprey",
+      "locator": "에르네스토 보토 ANR 창설 및 사임, 테사리·보노미 독일 '피닉스 작전' 저항, 아드리아노 비스콘티 1945-04-29 밀라노 처형, 산달리·피아첸티니 ICAF 출격 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Aeronautica Nazionale Repubblicana 1943–1945 & Italian Co-Belligerent Air Force (ICAF) 연구",
+        "작성 주체": "Nino Arena / Ferdinando D'Amico & Gabriele Valentini",
+        "작성일": "1980s~2000s",
+        "URL 또는 식별자": "Albertelli / USAM / Osprey",
+        "페이지·표·문서번호": "에르네스토 보토 ANR 창설 및 사임, 테사리·보노미 독일 '피닉스 작전' 저항, 아드리아노 비스콘티 1945-04-29 밀라노 처형, 산달리·피아첸티니 ICAF 출격 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Savoia-Marchetti S.79 Sparviero Torpedo-Bomber Units (Osprey CA 106) & Carlo Emanuele Buscaglia 전기",
+      "author": "Marco Mattioli / Martino Aichner / Orazio Pavolini",
+      "date": "1990s~2014",
+      "url_or_id": "Osprey Publishing / Mursia",
+      "locator": "부스카글리아 SM.79 뇌격대 창설·1942-11 피격 포로·1944-08 ICAF 순직, 카를로 파조니 안치오 전사, 주세페 체니 칼라브리아 전사 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Savoia-Marchetti S.79 Sparviero Torpedo-Bomber Units (Osprey CA 106) & Carlo Emanuele Buscaglia 전기",
+        "작성 주체": "Marco Mattioli / Martino Aichner / Orazio Pavolini",
+        "작성일": "1990s~2014",
+        "URL 또는 식별자": "Osprey Publishing / Mursia",
+        "페이지·표·문서번호": "부스카글리아 SM.79 뇌격대 창설·1942-11 피격 포로·1944-08 ICAF 순직, 카를로 파조니 안치오 전사, 주세페 체니 칼라브리아 전사 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Italian Aces of World War 2 (Osprey Aircraft of the Aces No. 34) & Assi dell'Aviazione Italiana",
+      "author": "Giovanni Massimello & Giorgio Apostolo",
+      "date": "2000",
+      "url_or_id": "Osprey Publishing (Oxford; ISBN 1-84176-078-1)",
+      "locator": "마르티놀리(22+14)·루키니(21~22+52)·페룰리(21~22)·보르도니 비슬레리(19)·고리니(19)·마리오 비신티니(16~17)·드라고(15~17)·아드리아노 비스콘티(10) 교차검증 격추표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Italian Aces of World War 2 (Osprey Aircraft of the Aces No. 34) & Assi dell'Aviazione Italiana",
+        "작성 주체": "Giovanni Massimello & Giorgio Apostolo",
+        "작성일": "2000",
+        "URL 또는 식별자": "Osprey Publishing (Oxford; ISBN 1-84176-078-1)",
+        "페이지·표·문서번호": "마르티놀리(22+14)·루키니(21~22+52)·페룰리(21~22)·보르도니 비슬레리(19)·고리니(19)·마리오 비신티니(16~17)·드라고(15~17)·아드리아노 비스콘티(10) 교차검증 격추표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Italo Balbo: A Fascist Life & La morte di Italo Balbo (토브루크 오사 사료 검증)",
+      "author": "Claudio G. Segrè / Giorgio Rochat / Giordano Bruno Guerri",
+      "date": "1987~2000s",
+      "url_or_id": "University of California Press / Feltrinelli / Mondadori",
+      "locator": "1940-06-28 토브루크 San Giorgio 및 대공포대 사격 일지 대조, 무솔리니 암살설 반박 검증 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Italo Balbo: A Fascist Life & La morte di Italo Balbo (토브루크 오사 사료 검증)",
+        "작성 주체": "Claudio G. Segrè / Giorgio Rochat / Giordano Bruno Guerri",
+        "작성일": "1987~2000s",
+        "URL 또는 식별자": "University of California Press / Feltrinelli / Mondadori",
+        "페이지·표·문서번호": "1940-06-28 토브루크 San Giorgio 및 대공포대 사격 일지 대조, 무솔리니 암살설 반박 검증 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Ufficio Storico Aeronautica Militare (USAM) 공식 에이스·MOVM 서훈 대장 및 전사 기록",
+      "author": "Stato Maggiore Aeronautica — Ufficio Storico (USAM)",
+      "date": "1950s~2000s",
+      "url_or_id": "USAM (Roma) 공식 간행물 (오프라인 인쇄본)",
+      "locator": "개인 단독 vs 공동 격추 공식 산정 규정, 고리니 1958년 지연 MOVM 서훈, 마르티놀리·루키니·페룰리·비신티니·체니 MOVM 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Ufficio Storico Aeronautica Militare (USAM) 공식 에이스·MOVM 서훈 대장 및 전사 기록",
+        "작성 주체": "Stato Maggiore Aeronautica — Ufficio Storico (USAM)",
+        "작성일": "1950s~2000s",
+        "URL 또는 식별자": "USAM (Roma) 공식 간행물 (오프라인 인쇄본)",
+        "페이지·표·문서번호": "개인 단독 vs 공동 격추 공식 산정 규정, 고리니 1958년 지연 MOVM 서훈, 마르티놀리·루키니·페룰리·비신티니·체니 MOVM 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Storia della Resistenza italiana & Una guerra civile: Saggio storico sulla moralità nella Resistenza",
+      "author": "Roberto Battaglia / Claudio Pavone / Santo Peli",
+      "date": "1953~2004",
+      "url_or_id": "Einaudi / Bollati Boringhieri",
+      "locator": "CVL(파리·롱고·카도르나) 조직·병력·전사자 통계, 디 디오 오솔라 공화국, 마르티니('마우리'), 페세·디 난니 GAP 활동 및 내전 성격 분석 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Storia della Resistenza italiana & Una guerra civile: Saggio storico sulla moralità nella Resistenza",
+        "작성 주체": "Roberto Battaglia / Claudio Pavone / Santo Peli",
+        "작성일": "1953~2004",
+        "URL 또는 식별자": "Einaudi / Bollati Boringhieri",
+        "페이지·표·문서번호": "CVL(파리·롱고·카도르나) 조직·병력·전사자 통계, 디 디오 오솔라 공화국, 마르티니('마우리'), 페세·디 난니 GAP 활동 및 내전 성격 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Senza tregua (GAP 1차 회고록) & Istituto Nazionale Ferruccio Parri (INSMLI) 아카이브 사료",
+      "author": "Giovanni Pesce / INSMLI (구 국립해방운동사연구소, 밀라노)",
+      "date": "1967 / 아카이브",
+      "url_or_id": "Feltrinelli / INSMLI (오프라인·카탈로그)",
+      "locator": "토리노·밀라노 GAP 작전 일지, 1944-05-18 단테 디 난니 교전, 1945-04-25 북부 총봉기 지령 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Senza tregua (GAP 1차 회고록) & Istituto Nazionale Ferruccio Parri (INSMLI) 아카이브 사료",
+        "작성 주체": "Giovanni Pesce / INSMLI (구 국립해방운동사연구소, 밀라노)",
+        "작성일": "1967 / 아카이브",
+        "URL 또는 식별자": "Feltrinelli / INSMLI (오프라인·카탈로그)",
+        "페이지·표·문서번호": "토리노·밀라노 GAP 작전 일지, 1944-05-18 단테 디 난니 교전, 1945-04-25 북부 총봉기 지령 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "Il Primo Raggruppamento Motorizzato (1943–1944) & Il Corpo Italiano di Liberazione (CIL) 공식 전사",
+      "author": "Ufficio Storico Stato Maggiore Esercito (AUSSME) / Salvatore Loi",
+      "date": "1970s~1990s",
+      "url_or_id": "AUSSME (Roma) 공식 간행물 (오프라인 인쇄본)",
+      "locator": "빈첸초 다피노 1943-12 몬테 룽고 전투, 움베르토 우틸리 CIL·레냐노 전투단 편제 및 1943~1945 공동교전국 지상군 사상자 공식 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "Il Primo Raggruppamento Motorizzato (1943–1944) & Il Corpo Italiano di Liberazione (CIL) 공식 전사",
+        "작성 주체": "Ufficio Storico Stato Maggiore Esercito (AUSSME) / Salvatore Loi",
+        "작성일": "1970s~1990s",
+        "URL 또는 식별자": "AUSSME (Roma) 공식 간행물 (오프라인 인쇄본)",
+        "페이지·표·문서번호": "빈첸초 다피노 1943-12 몬테 룽고 전투, 움베르토 우틸리 CIL·레냐노 전투단 편제 및 1943~1945 공동교전국 지상군 사상자 공식 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "IT_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1O6vh3EIADq5pKN4EK6DY-SiURE3fb4mKavOT54FEg-E/edit"
+      },
+      "kind": "unverified_note",
+      "match": "미검증",
+      "snippet": "탈리아 공습 방어 총괄(공식 확인 10기; 일부 26기 주장은 미검증 과대 집계로 기각). 드라고: 왕국 공군 + ANR 합산 15~17기 격추(AN"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-777",
+      "doc_id": "IT_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1__RlnoCi-imTWvyO0P8yfEUtKfHBduiY0TN6UUFIx1E/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-777",
+      "doc_id": "IT_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1P6CeJHoHtai1TXudZtWlKNrkVsPCF8_uJHGzO5nti9k/edit"
+      }
+    }
+  ]
+}

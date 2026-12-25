@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-735",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part2",
+  "topic": "IT_03-naval-vessels_part2 핵심 1차·공식 전사(USMM) 및 순양함 전문서 원문 세부 페이지·ISBN 대조",
+  "detail": "P2-S1(Conway's 1922–1946 Italy), P2-S3(Whitley Cruisers of World War Two), P2-S7(Andò/Bagnasco Capitani Romani), P2-S8(USMM Almanacco Storico), P2-S10(USMM 공식 전사 마타판·본 곶·판텔레리아), P2-S11(Etna급 모노그래프) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USMM 공식 전사 및 순양함 전문서 원문 직접 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-735_verified.md"
+}

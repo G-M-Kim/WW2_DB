@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-370",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_11-military-industry_part1",
+  "topic": "쇼트 브라더스·파워 제츠 전시 국유화 및 클라이드뱅크/벨파스트 조선소 공습 복구 원문 대조",
+  "detail": "1943-03 쇼트 브라더스 및 1944-04 파워 제츠 국유화 의회 의사록·보상 협정과, 1941년 클라이드뱅크·벨파스트 대공습 직후 조선소별 복구 소요일수 1차 보고서 원문 미대조",
+  "method": "UK Parliament Hansard 및 TNA Kew(ADM 1·AVIA 15) 1차 공문서 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-370_verified.md"
+}

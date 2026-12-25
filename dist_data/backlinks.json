@@ -1,0 +1,684 @@
+{
+  "generated_at": "2026-12-25T15:40:02Z",
+  "pipeline_version": "2.0-v1.3-compat",
+  "a_to_b": {},
+  "b_to_a": {},
+  "b_to_b": {
+    "france/01-tanks.md": [
+      "FR_02-other-armored-vehicles",
+      "FR_20-army-doctrine"
+    ],
+    "france/02-other-armored-vehicles.md": [
+      "FR_01-tanks"
+    ],
+    "france/03-naval-vessels.md": [
+      "FR_04-aircraft",
+      "FR_19-naval-bases-start",
+      "FR_21-naval-doctrine"
+    ],
+    "france/07-combat-personnel.md": [
+      "FR_03-naval-vessels",
+      "FR_04-aircraft",
+      "FR_08-political-personnel",
+      "FR_09-scientific-personnel"
+    ],
+    "france/08-political-personnel.md": [
+      "FR_07-combat-personnel",
+      "FR_09-scientific-personnel",
+      "FR_10-speech-videos",
+      "FR_11-military-industry"
+    ],
+    "france/09-scientific-personnel.md": [
+      "FR_06-essential-technology",
+      "FR_08-political-personnel",
+      "FR_11-military-industry"
+    ],
+    "france/10-speech-videos.md": [
+      "DE_10-speech-videos",
+      "FR_06-essential-technology",
+      "FR_07-combat-personnel",
+      "FR_08-political-personnel"
+    ],
+    "france/11-military-industry.md": [
+      "FR_08-political-personnel",
+      "FR_09-scientific-personnel",
+      "FR_15-resources",
+      "FR_16-industrial-centers-start",
+      "FR_17-industrial-centers-end"
+    ],
+    "france/12-population.md": [
+      "DE_12-population",
+      "FR_07-combat-personnel",
+      "FR_08-political-personnel",
+      "FR_11-military-industry",
+      "FR_14-territory"
+    ],
+    "france/13-historical-place-names.md": [
+      "DE_13-historical-place-names",
+      "FR_12-population",
+      "FR_14-territory",
+      "FR_16-industrial-centers-start",
+      "FR_17-industrial-centers-end",
+      "FR_18-air-bases-start",
+      "FR_19-naval-bases-start"
+    ],
+    "france/14-territory.md": [
+      "DE_14-territory",
+      "FR_12-population",
+      "FR_13-historical-place-names",
+      "FR_15-resources",
+      "FR_19-naval-bases-start"
+    ],
+    "france/15-resources.md": [
+      "DE_15-resources",
+      "FR_06-essential-technology",
+      "FR_11-military-industry",
+      "FR_14-territory",
+      "FR_16-industrial-centers-start",
+      "FR_17-industrial-centers-end"
+    ],
+    "france/17-industrial-centers-end.md": [
+      "FR_16-industrial-centers-start"
+    ],
+    "germany/02-other-armored-vehicles.md": [
+      "DE_01-tanks",
+      "DE_05-infantry-equipment",
+      "DE_06-essential-technology",
+      "DE_07-combat-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources",
+      "DE_20-army-doctrine"
+    ],
+    "germany/03-naval-vessels.md": [
+      "DE_04-aircraft",
+      "DE_06-essential-technology",
+      "DE_07-combat-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources",
+      "DE_19-naval-bases-start",
+      "DE_21-naval-doctrine"
+    ],
+    "germany/04-aircraft.md": [
+      "DE_03-naval-vessels",
+      "DE_06-essential-technology",
+      "DE_07-combat-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources",
+      "DE_18-air-bases-start",
+      "DE_22-air-doctrine"
+    ],
+    "germany/05-infantry-equipment.md": [
+      "DE_01-tanks",
+      "DE_02-other-armored-vehicles",
+      "DE_06-essential-technology",
+      "DE_07-combat-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources",
+      "DE_20-army-doctrine"
+    ],
+    "germany/06-essential-technology.md": [
+      "DE_01-tanks",
+      "DE_02-other-armored-vehicles",
+      "DE_03-naval-vessels",
+      "DE_04-aircraft",
+      "DE_05-infantry-equipment",
+      "DE_09-scientific-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources"
+    ],
+    "germany/07-combat-personnel.md": [
+      "DE_01-tanks",
+      "DE_03-naval-vessels",
+      "DE_04-aircraft",
+      "DE_05-infantry-equipment",
+      "DE_08-political-personnel",
+      "DE_09-scientific-personnel",
+      "DE_20-army-doctrine",
+      "DE_21-naval-doctrine",
+      "DE_22-air-doctrine"
+    ],
+    "germany/08-political-personnel.md": [
+      "DE_07-combat-personnel",
+      "DE_09-scientific-personnel",
+      "DE_10-speech-videos",
+      "DE_11-military-industry",
+      "DE_12-population",
+      "DE_14-territory"
+    ],
+    "germany/09-scientific-personnel.md": [
+      "DE_01-tanks",
+      "DE_03-naval-vessels",
+      "DE_04-aircraft",
+      "DE_05-infantry-equipment",
+      "DE_06-essential-technology",
+      "DE_08-political-personnel",
+      "DE_11-military-industry",
+      "DE_15-resources",
+      "SU_09-scientific-personnel",
+      "US_09-scientific-personnel"
+    ],
+    "germany/10-speech-videos.md": [
+      "DE_06-essential-technology",
+      "DE_07-combat-personnel",
+      "DE_08-political-personnel"
+    ],
+    "germany/11-military-industry.md": [
+      "DE_01-tanks",
+      "DE_02-other-armored-vehicles",
+      "DE_03-naval-vessels",
+      "DE_04-aircraft",
+      "DE_05-infantry-equipment",
+      "DE_06-essential-technology",
+      "DE_08-political-personnel",
+      "DE_09-scientific-personnel",
+      "DE_15-resources",
+      "DE_16-industrial-centers-start",
+      "DE_17-industrial-centers-end"
+    ],
+    "germany/12-population.md": [
+      "DE_07-combat-personnel",
+      "DE_08-political-personnel",
+      "DE_11-military-industry",
+      "DE_13-historical-place-names",
+      "DE_14-territory",
+      "DE_20-army-doctrine",
+      "FR_12-population",
+      "GB_12-population",
+      "SU_12-population",
+      "US_12-population"
+    ],
+    "germany/13-historical-place-names.md": [
+      "DE_11-military-industry",
+      "DE_12-population",
+      "DE_14-territory",
+      "DE_16-industrial-centers-start",
+      "DE_17-industrial-centers-end",
+      "DE_18-air-bases-start",
+      "DE_19-naval-bases-start"
+    ],
+    "germany/17-industrial-centers-end.md": [
+      "DE_16-industrial-centers-start"
+    ],
+    "italy/01-tanks.md": [
+      "IT_02-other-armored-vehicles",
+      "IT_11-military-industry",
+      "IT_15-resources",
+      "IT_20-army-doctrine"
+    ],
+    "italy/02-other-armored-vehicles.md": [
+      "IT_11-military-industry"
+    ],
+    "italy/03-naval-vessels.md": [
+      "IT_15-resources",
+      "IT_21-naval-doctrine"
+    ],
+    "italy/04-aircraft.md": [
+      "IT_11-military-industry",
+      "IT_21-naval-doctrine",
+      "IT_22-air-doctrine"
+    ],
+    "italy/05-infantry-equipment.md": [
+      "IT_11-military-industry",
+      "IT_15-resources",
+      "IT_20-army-doctrine"
+    ],
+    "italy/06-essential-technology.md": [
+      "IT_01-tanks",
+      "IT_02-other-armored-vehicles",
+      "IT_03-naval-vessels",
+      "IT_04-aircraft",
+      "IT_05-infantry-equipment",
+      "IT_09-scientific-personnel",
+      "IT_11-military-industry",
+      "IT_15-resources"
+    ],
+    "italy/07-combat-personnel.md": [
+      "IT_03-naval-vessels",
+      "IT_04-aircraft",
+      "IT_06-essential-technology",
+      "IT_08-political-personnel",
+      "IT_09-scientific-personnel",
+      "IT_20-army-doctrine",
+      "IT_21-navy-doctrine",
+      "IT_22-air-doctrine"
+    ],
+    "italy/08-political-personnel.md": [
+      "IT_09-scientific-personnel",
+      "IT_10-speech-videos",
+      "IT_11-military-industry"
+    ],
+    "italy/09-scientific-personnel.md": [
+      "IT_03-naval-vessels",
+      "IT_04-aircraft",
+      "IT_05-infantry-equipment",
+      "IT_06-essential-technology",
+      "IT_11-military-industry"
+    ],
+    "italy/10-speech-videos.md": [
+      "DE_10-speech-videos",
+      "JP_10-speech-videos"
+    ],
+    "italy/11-military-industry.md": [
+      "IT_03-naval-vessels",
+      "IT_06-essential-technology",
+      "IT_15-resources",
+      "IT_16-industrial-centers-start",
+      "IT_17-industrial-centers-end"
+    ],
+    "italy/12-population.md": [
+      "IT_14-territory"
+    ],
+    "italy/13-historical-place-names.md": [
+      "IT_14-territory",
+      "IT_16-industrial-centers-start",
+      "IT_19-naval-bases-start"
+    ],
+    "italy/14-territory.md": [
+      "IT_12-population",
+      "IT_13-historical-place-names",
+      "IT_15-resources",
+      "IT_16-industrial-centers-start",
+      "IT_19-naval-bases-start"
+    ],
+    "italy/16-industrial-centers-start.md": [
+      "IT_17-industrial-centers-end"
+    ],
+    "italy/17-industrial-centers-end.md": [
+      "IT_16-industrial-centers-start"
+    ],
+    "japan/07-combat-personnel.md": [
+      "JP_08-political-personnel",
+      "JP_09-scientific-personnel",
+      "JP_20-army-doctrine",
+      "JP_21-navy-doctrine",
+      "JP_22-air-doctrine"
+    ],
+    "japan/08-political-personnel.md": [
+      "JP_09-scientific-personnel",
+      "JP_10-speech-videos",
+      "JP_11-military-industry",
+      "JP_12-population",
+      "JP_14-territory",
+      "JP_15-resources",
+      "JP_20-army-doctrine",
+      "JP_21-navy-doctrine",
+      "JP_22-air-doctrine"
+    ],
+    "japan/09-scientific-personnel.md": [
+      "FR_09-scientific-personnel",
+      "JP_11-military-industry"
+    ],
+    "japan/10-speech-videos.md": [
+      "DE_10-speech-videos",
+      "FR_10-speech-videos",
+      "GB_10-speech-videos",
+      "US_10-speech-videos"
+    ],
+    "japan/11-military-industry.md": [
+      "JP_02-other-armored-vehicles",
+      "JP_15-resources",
+      "JP_16-industrial-centers-start",
+      "JP_17-industrial-centers-end"
+    ],
+    "japan/12-population.md": [
+      "DE_12-population",
+      "FR_12-population",
+      "GB_12-population",
+      "JP_13-historical-place-names",
+      "JP_14-territory",
+      "JP_15-resources",
+      "US_12-population"
+    ],
+    "japan/13-historical-place-names.md": [
+      "DE_13-historical-place-names",
+      "FR_13-historical-place-names",
+      "GB_13-historical-place-names",
+      "JP_12-population",
+      "JP_14-territory",
+      "JP_16-industrial-centers-start",
+      "JP_19-naval-bases-start",
+      "US_13-historical-place-names"
+    ],
+    "japan/14-territory.md": [
+      "DE_14-territory",
+      "FR_14-territory",
+      "GB_14-territory",
+      "JP_12-population",
+      "JP_13-historical-place-names",
+      "JP_15-resources",
+      "JP_16-industrial-centers-start",
+      "JP_19-naval-bases-start",
+      "US_14-territory"
+    ],
+    "japan/15-resources.md": [
+      "DE_15-resources",
+      "FR_15-resources",
+      "GB_15-resources",
+      "JP_12-population",
+      "JP_14-territory",
+      "JP_16-industrial-centers-start",
+      "US_15-resources"
+    ],
+    "japan/16-industrial-centers-start.md": [
+      "DE_16-industrial-centers-start",
+      "FR_16-industrial-centers-start",
+      "GB_16-industrial-centers-start",
+      "JP_15-resources",
+      "JP_17-industrial-centers-end",
+      "US_16-industrial-centers-start"
+    ],
+    "japan/17-industrial-centers-end.md": [
+      "DE_17-industrial-centers-end",
+      "FR_17-industrial-centers-end",
+      "GB_17-industrial-centers-end",
+      "JP_14-territory",
+      "JP_15-resources",
+      "JP_16-industrial-centers-start",
+      "US_17-industrial-centers-end"
+    ],
+    "japan/18-air-bases-start.md": [
+      "DE_18-air-bases-start",
+      "FR_18-air-bases-start",
+      "GB_18-air-bases-start",
+      "JP_16-industrial-centers-start",
+      "JP_19-naval-bases-start",
+      "JP_22-air-doctrine",
+      "US_18-air-bases-start"
+    ],
+    "japan/19-naval-bases-start.md": [
+      "DE_19-naval-bases-start",
+      "FR_19-naval-bases-start",
+      "GB_19-naval-bases-start",
+      "JP_16-industrial-centers-start",
+      "JP_18-air-bases-start",
+      "JP_21-naval-doctrine",
+      "US_19-naval-bases-start"
+    ],
+    "japan/20-army-doctrine.md": [
+      "DE_20-army-doctrine",
+      "FR_20-army-doctrine",
+      "GB_20-army-doctrine",
+      "JP_21-naval-doctrine",
+      "JP_22-air-doctrine",
+      "US_20-army-doctrine"
+    ],
+    "japan/21-naval-doctrine.md": [
+      "DE_21-naval-doctrine",
+      "FR_21-naval-doctrine",
+      "GB_21-naval-doctrine",
+      "JP_15-resources",
+      "JP_19-naval-bases-start",
+      "JP_20-army-doctrine",
+      "JP_22-air-doctrine",
+      "US_21-naval-doctrine"
+    ],
+    "japan/22-air-doctrine.md": [
+      "DE_22-air-doctrine",
+      "FR_22-air-doctrine",
+      "GB_22-air-doctrine",
+      "JP_18-air-bases-start",
+      "JP_20-army-doctrine",
+      "JP_21-naval-doctrine",
+      "US_22-air-doctrine"
+    ],
+    "soviet-union/01-tanks.md": [
+      "SU_02-other-armored-vehicles"
+    ],
+    "soviet-union/02-other-armored-vehicles.md": [
+      "SU_06-essential-technology",
+      "SU_11-military-industry",
+      "SU_20-army-doctrine"
+    ],
+    "soviet-union/06-essential-technology.md": [
+      "SU_01-tanks",
+      "SU_04-aircraft",
+      "SU_05-infantry-equipment",
+      "SU_09-scientific-personnel",
+      "SU_11-military-industry",
+      "SU_15-resources"
+    ],
+    "soviet-union/07-combat-personnel.md": [
+      "SU_01-tanks",
+      "SU_08-political-personnel",
+      "SU_20-army-doctrine",
+      "SU_21-naval-doctrine",
+      "SU_22-air-doctrine"
+    ],
+    "soviet-union/08-political-personnel.md": [
+      "SU_07-combat-personnel",
+      "SU_09-scientific-personnel",
+      "SU_11-military-industry"
+    ],
+    "soviet-union/09-scientific-personnel.md": [
+      "SU_01-tanks",
+      "SU_04-aircraft",
+      "SU_05-infantry-equipment",
+      "SU_06-essential-technology",
+      "SU_10-speech-videos",
+      "SU_11-military-industry"
+    ],
+    "soviet-union/10-speech-videos.md": [
+      "SU_07-combat-personnel",
+      "SU_08-political-personnel"
+    ],
+    "soviet-union/11-military-industry.md": [
+      "SU_01-tanks",
+      "SU_04-aircraft",
+      "SU_09-scientific-personnel",
+      "SU_16-industrial-centers-start"
+    ],
+    "soviet-union/12-population.md": [
+      "SU_11-military-industry",
+      "SU_13-historical-place-names",
+      "SU_14-territory"
+    ],
+    "soviet-union/13-historical-place-names.md": [
+      "SU_12-population",
+      "SU_14-territory",
+      "SU_16-industrial-centers-start"
+    ],
+    "soviet-union/14-territory.md": [
+      "SU_12-population",
+      "SU_13-historical-place-names",
+      "SU_15-resources"
+    ],
+    "soviet-union/15-resources.md": [
+      "SU_11-military-industry",
+      "SU_14-territory",
+      "SU_16-industrial-centers-start"
+    ],
+    "soviet-union/16-industrial-centers-start.md": [
+      "SU_11-military-industry",
+      "SU_15-resources",
+      "SU_17-industrial-centers-end"
+    ],
+    "soviet-union/17-industrial-centers-end.md": [
+      "SU_11-military-industry",
+      "SU_15-resources",
+      "SU_16-industrial-centers-start",
+      "SU_18-air-bases-start"
+    ],
+    "soviet-union/18-air-bases-start.md": [
+      "SU_04-aircraft",
+      "SU_16-industrial-centers-start",
+      "SU_19-naval-bases-start",
+      "SU_22-air-doctrine"
+    ],
+    "soviet-union/19-naval-bases-start.md": [
+      "SU_03-naval-vessels",
+      "SU_16-industrial-centers-start",
+      "SU_18-air-bases-start",
+      "SU_21-navy-doctrine"
+    ],
+    "soviet-union/20-army-doctrine.md": [
+      "SU_01-tanks",
+      "SU_05-infantry-equipment",
+      "SU_07-combat-personnel",
+      "SU_21-navy-doctrine",
+      "SU_22-air-doctrine"
+    ],
+    "soviet-union/21-naval-doctrine.md": [
+      "SU_03-naval-vessels",
+      "SU_19-naval-bases-start",
+      "SU_20-army-doctrine",
+      "SU_22-air-doctrine"
+    ],
+    "soviet-union/22-air-doctrine.md": [
+      "SU_04-aircraft",
+      "SU_18-air-bases-start",
+      "SU_20-army-doctrine",
+      "SU_21-naval-doctrine"
+    ],
+    "united-kingdom/01-tanks.md": [
+      "GB_02-other-armored-vehicles",
+      "GB_20-army-doctrine"
+    ],
+    "united-kingdom/03-naval-vessels.md": [
+      "GB_04-aircraft",
+      "GB_06-essential-technology",
+      "GB_19-naval-bases-start",
+      "GB_21-naval-doctrine"
+    ],
+    "united-kingdom/04-aircraft.md": [
+      "GB_06-essential-technology",
+      "GB_11-military-industry",
+      "GB_18-air-bases-start",
+      "GB_22-air-doctrine"
+    ],
+    "united-kingdom/05-infantry-equipment.md": [
+      "GB_01-tanks",
+      "GB_06-essential-technology",
+      "GB_11-military-industry",
+      "GB_20-army-doctrine"
+    ],
+    "united-kingdom/06-essential-technology.md": [
+      "GB_01-tanks",
+      "GB_04-aircraft",
+      "GB_05-infantry-equipment",
+      "GB_09-scientific-personnel",
+      "GB_11-military-industry",
+      "GB_20-army-doctrine",
+      "GB_22-air-doctrine"
+    ],
+    "united-kingdom/07-combat-personnel.md": [
+      "GB_08-political-personnel",
+      "GB_09-scientific-personnel",
+      "GB_20-army-doctrine",
+      "GB_21-naval-doctrine",
+      "GB_22-air-doctrine"
+    ],
+    "united-kingdom/08-political-personnel.md": [
+      "GB_09-scientific-personnel",
+      "GB_10-speech-videos",
+      "GB_14-territory"
+    ],
+    "united-kingdom/10-speech-videos.md": [
+      "DE_10-speech-videos"
+    ],
+    "united-kingdom/11-military-industry.md": [
+      "GB_15-resources",
+      "GB_16-industrial-centers-start",
+      "GB_17-industrial-centers-end"
+    ],
+    "united-kingdom/12-population.md": [
+      "GB_14-territory"
+    ],
+    "united-kingdom/13-historical-place-names.md": [
+      "GB_14-territory",
+      "GB_16-industrial-centers-start",
+      "GB_22-shipyards-end"
+    ],
+    "united-kingdom/14-territory.md": [
+      "GB_12-population",
+      "GB_13-historical-place-names",
+      "GB_15-resources"
+    ],
+    "united-kingdom/17-industrial-centers-end.md": [
+      "GB_16-industrial-centers-start"
+    ],
+    "united-states/01-tanks.md": [
+      "US_02-other-armored-vehicles",
+      "US_11-military-industry",
+      "US_20-army-doctrine"
+    ],
+    "united-states/02-other-armored-vehicles.md": [
+      "US_11-military-industry",
+      "US_20-army-doctrine"
+    ],
+    "united-states/03-naval-vessels.md": [
+      "US_04-aircraft",
+      "US_06-essential-technology",
+      "US_11-military-industry",
+      "US_19-naval-bases",
+      "US_21-naval-doctrine"
+    ],
+    "united-states/04-aircraft.md": [
+      "US_06-essential-technology",
+      "US_11-military-industry",
+      "US_18-airbases",
+      "US_22-air-doctrine"
+    ],
+    "united-states/05-infantry-equipment.md": [
+      "US_06-essential-technology",
+      "US_11-military-industry",
+      "US_20-army-doctrine"
+    ],
+    "united-states/06-essential-technology.md": [
+      "US_01-tanks",
+      "US_02-other-armored-vehicles",
+      "US_03-naval-vessels",
+      "US_04-aircraft",
+      "US_05-infantry-equipment",
+      "US_09-scientific-personnel",
+      "US_11-military-industry",
+      "US_15-resources"
+    ],
+    "united-states/07-combat-personnel.md": [
+      "US_08-political-personnel",
+      "US_09-scientific-personnel",
+      "US_20-army-doctrine",
+      "US_22-air-doctrine"
+    ],
+    "united-states/08-political-personnel.md": [
+      "US_09-scientific-personnel",
+      "US_10-speech-videos",
+      "US_11-military-industry"
+    ],
+    "united-states/09-scientific-personnel.md": [
+      "US_11-military-industry"
+    ],
+    "united-states/10-speech-videos.md": [
+      "DE_10-speech-videos",
+      "FR_10-speech-videos",
+      "GB_10-speech-videos"
+    ],
+    "united-states/11-military-industry.md": [
+      "US_15-resources",
+      "US_16-industrial-centers-start",
+      "US_17-industrial-centers-end"
+    ],
+    "united-states/12-population.md": [
+      "US_14-territory"
+    ],
+    "united-states/13-historical-place-names.md": [
+      "US_14-territory",
+      "US_16-industrial-centers-start",
+      "US_22-shipyards-end"
+    ],
+    "united-states/14-territory.md": [
+      "US_12-population",
+      "US_13-historical-place-names",
+      "US_15-resources",
+      "US_18-air-bases-start",
+      "US_20-naval-bases-end"
+    ],
+    "united-states/17-industrial-centers-end.md": [
+      "US_16-industrial-centers-start"
+    ]
+  },
+  "stats": {
+    "track_a_events_with_b_refs": 0,
+    "track_b_docs_referenced_by_a": 0,
+    "track_b_docs_with_cross_refs": 105
+  }
+}

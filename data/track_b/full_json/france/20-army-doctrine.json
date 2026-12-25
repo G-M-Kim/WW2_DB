@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "doc_id": "FR_20-army-doctrine",
+    "seq": 42,
+    "track": "B",
+    "country_code": "FR",
+    "country_slug": "france",
+    "category_no": "20",
+    "category_name": "육군 교리",
+    "github_path": "france/20-army-doctrine.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-19",
+    "sha256": "f6ab2bd5d2bf1c82",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 8,
+    "unverified_source_count": 8,
+    "discrepancy_count": 4,
+    "issue_ids": [
+      "ISSUE-270",
+      "ISSUE-271",
+      "ISSUE-272",
+      "ISSUE-273"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit",
+        "doc_last_modified": "2026-12-19",
+        "sha256": "f6ab2bd5d2bf1c82"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:44Z"
+  },
+  "title": "FR_20-army-doctrine — 프랑스 육군 교리 (1919~1945)",
+  "anchors": [
+    {
+      "anchor_id": "tb-fr-20-1-핵심-교범-및-군사-사상",
+      "level": "2",
+      "heading": "1. 핵심 교범 및 군사 사상"
+    },
+    {
+      "anchor_id": "tb-fr-20-1-1-핵심-공식-교범-및-사상적-계보",
+      "level": "2",
+      "heading": "1.1 핵심 공식 교범 및 사상적 계보"
+    },
+    {
+      "anchor_id": "tb-fr-20-2-훈련-방식-및-지휘-체계",
+      "level": "2",
+      "heading": "2. 훈련 방식 및 지휘 체계"
+    },
+    {
+      "anchor_id": "tb-fr-20-2-1-중앙집권적-지휘-철학과-통신-의사결정-지연-구조",
+      "level": "2",
+      "heading": "2.1 중앙집권적 지휘 철학과 통신·의사결정 지연 구조"
+    },
+    {
+      "anchor_id": "tb-fr-20-2-2-징병제-예비군-동원-등급-a-b급-사단-및-훈련-체계의-구조적-한계",
+      "level": "2",
+      "heading": "2.2 징병제, 예비군 동원 등급(A/B급 사단) 및 훈련 체계의 구조적 한계"
+    },
+    {
+      "anchor_id": "tb-fr-20-3-이론적-교리-내용-방법론적-전투-bataille-conduite-와-이-57af1e",
+      "level": "2",
+      "heading": "3. 이론적 교리 내용: '방법론적 전투(Bataille conduite)'와 이원화된 기갑·방어 체계"
+    },
+    {
+      "anchor_id": "tb-fr-20-3-1-방법론적-전투-bataille-conduite-의-4단계-이론과-화력-만능주의",
+      "level": "2",
+      "heading": "3.1 방법론적 전투(Bataille conduite)의 4단계 이론과 화력 만능주의"
+    },
+    {
+      "anchor_id": "tb-fr-20-3-2-전차-운용-교리의-이원화-보병지원전차-대-기병-dlm-급조-기갑사단-dcr",
+      "level": "2",
+      "heading": "3.2 전차 운용 교리의 이원화: 보병지원전차 대 기병(DLM)·급조 기갑사단(DCR)"
+    },
+    {
+      "anchor_id": "tb-fr-20-3-3-마지노선과-딜-브레다-작전-계획-plan-dyle-breda-의-전략적-결합",
+      "level": "2",
+      "heading": "3.3 마지노선과 딜-브레다 작전 계획(Plan Dyle-Breda)의 전략적 결합"
+    },
+    {
+      "anchor_id": "tb-fr-20-4-실제-작전-적용-사례-성공-및-국지적-성과-사례",
+      "level": "2",
+      "heading": "4. 실제 작전 적용 사례 (성공 및 국지적 성과 사례)"
+    },
+    {
+      "anchor_id": "tb-fr-20-4-1-1940년-본토-전역의-국지적-성공-사례",
+      "level": "2",
+      "heading": "4.1 1940년 본토 전역의 국지적 성공 사례"
+    },
+    {
+      "anchor_id": "tb-fr-20-4-2-1942-1945년-자유프랑스군-ffl-및-재건-프랑스군의-교리-전환-전승-사례",
+      "level": "2",
+      "heading": "4.2 1942~1945년 자유프랑스군(FFL) 및 재건 프랑스군의 교리 전환 전승 사례"
+    },
+    {
+      "anchor_id": "tb-fr-20-5-교리-한계-및-실패-사례-1940년-본토-붕괴의-구조적-원인",
+      "level": "2",
+      "heading": "5. 교리 한계 및 실패 사례 (1940년 본토 붕괴의 구조적 원인)"
+    },
+    {
+      "anchor_id": "tb-fr-20-5-1-아르덴-스당-디낭-뫼즈-강-돌파-저지-실패-1940-05-10-05-15",
+      "level": "2",
+      "heading": "5.1 아르덴-스당·디낭 뫼즈 강 돌파 저지 실패 (1940-05-10 ~ 05-15)"
+    },
+    {
+      "anchor_id": "tb-fr-20-5-2-역습-템포-붕괴와-제병협동-군수-마비-플라비옹-몽코르네-아라스",
+      "level": "2",
+      "heading": "5.2 역습 템포 붕괴와 제병협동·군수 마비 (플라비옹·몽코르네·아라스)"
+    },
+    {
+      "anchor_id": "tb-fr-20-6-이론과-실전의-괴리-및-전시-수정-과정-검증-1940-1945",
+      "level": "2",
+      "heading": "6. 이론과 실전의 괴리 및 전시 수정 과정 검증 (1940~1945)"
+    },
+    {
+      "anchor_id": "tb-fr-20-6-1-1940년-6월-응급-교리-전환-베이강의-고슴도치-h-risson-종심-방어",
+      "level": "2",
+      "heading": "6.1 1940년 6월 응급 교리 전환: 베이강의 '고슴도치(Hérisson) 종심 방어'"
+    },
+    {
+      "anchor_id": "tb-fr-20-6-2-1940-1945년-분열과-전면-교리-혁신-비시-휴전군-vs-자유프-bdb863",
+      "level": "2",
+      "heading": "6.2 1940~1945년 분열과 전면 교리 혁신 (비시 휴전군 vs 자유프랑스·재건 육군)"
+    },
+    {
+      "anchor_id": "tb-fr-20-6-3-1939-1940년-개전-시점-프랑스-육군-교리-vs-독일-육군-교-6507f2",
+      "level": "2",
+      "heading": "6.3 1939~1940년 개전 시점 프랑스 육군 교리 vs 독일 육군 교리(DE_20) 핵심 대조표"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-fr-20-1-핵심-교범-및-군사-사상\"></a>\n## 1. 핵심 교범 및 군사 사상\n\n제2차 세계대전 개전 시점 프랑스 육군(Armée de terre)의 작전 교리는 흔히 \"마지노선 뒤의 수동적 방어주의\"로 단순화되곤 하나, 실제 공식 교리의 본질은 제1차 세계대전의 막대한 인명 손실(전사 약 135~140만 명)과 저출산 인구 구조(FR_12)라는 제약 속에서 도출된 **'방법론적 전투(Bataille conduite / Methodical Battle)'** 체계였다(S1, S2, S3). 프랑스 군 수뇌부(필리프 페탱, 막심 베이강, 모리스 가믈랭)는 단기 총력 기습이 아니라, 치밀하게 통제된 포병 화력과 연속 방어선(Front continu)으로 적의 초기 공세를 분쇄·소모시킨 뒤(1단계), 동원된 국가 총력 산업력과 연합군(영국·미국) 자원을 바탕으로 압도적 물량 공세로 전환(2단계)하는 **장기 총력전(Guerre de longue durée)** 교리를 정립하였다(S2, S3, S7).\n\n<a id=\"tb-fr-20-1-1-핵심-공식-교범-및-사상적-계보\"></a>\n## 1.1 핵심 공식 교범 및 사상적 계보\n\n| 교범 / 사상 체계 | 공포·형성 시기 | 주도 인물·기관 | 핵심 내용 및 교리적 의의 |\n| --- | --- | --- | --- |\n| 1차 대전 말기 전훈 — \"화력이 살상한다(Le feu tue)\" 및 장기전 사상 | 1917 ~ 1920 | 필리프 페탱 (Philippe Pétain), 에드몽 뷔아 (Edmond Buat) | 1914년 무모한 '공세 일변도(Offensive à outrance)'의 참사를 반성하고, 압도적 포병 화력 집중·단계적 전진·인명 절약·국가 총동원(Nation armée)을 전간기 교리의 절대 공리로 확립 (S2, S3) |\n| 《대부대 전술운용 임시교범》 (Instruction provisoire sur l'emploi tactique des grandes unités, IGU 1921) | 1921-10-06 | 페탱 위원회 (육군성·고등전쟁회의 CSG) | 전간기 프랑스 육군 교리의 모체. '방법론적 전투(Bataille conduite)'·연속 전선·포병 화력 중심의 단계적 기동·상급 사령부의 엄격한 작전 통제 원칙을 최초 명문화 (S1, S2) |\n| 마지노선(Ligne Maginot) 축성 및 1927~1928 군제 개혁법 | 1927 ~ 1936 | 앙드레 마지노, 폴 팽르베, 필리프 페탱, 모리스 가믈랭 | 1년 단기 의무복무제(1928)로 전환하면서 알자스-로렌 국경을 영구 요새화해 소수 정예 요새부대로 동부 국경을 방어하고, 주력 야전군을 벨기에·북부 기동전과 전략 예비로 전용하려는 병력 절약형 전략 구상 (S2, S3, S7) |\n| 《대부대 전술운용 교범》 개정판 (Instruction sur l'emploi tactique des grandes unités, IGU 1936) | 1936-08-12 | 조르주 위원회 (알퐁스 조르주, 모리스 가믈랭, 육군성) | 1939~1940년 개전 시점 프랑스 육군의 공식 최고 교범. 전차·항공기 기술 발전을 일부 인정했으나 1921년 교범의 '방법론적 전투'·화력 우위·연속 전선 원칙을 사실상 그대로 유지하고, 독립 기갑부대의 전략적 돌파 가능성을 명시적으로 부정 (S1, S2, S4) |\n| 기동·기갑 개혁 소수파 이론 (《직업군대를 향하여》 등) | 1920 ~ 1939 | 장바티스트 에스티엔 (J.-B. Estienne), 샤를 드골 (Charles de Gaulle), 폴 레노 (정치적 후원) | 에스티엔의 1920년대 독립 기갑군 구상과 드골의 1934년 저서 《Vers l'armée de métier》(10만 직업군인·6개 기갑사단 편성론)은 기동력·기습·독립 기갑돌파를 주장했으나, 공화파의 '직업군대 쿠데타 우려'와 군 수뇌부의 보수성으로 공식 교리 채택에 실패 (S2, S3, S8) |\n\n<a id=\"tb-fr-20-2-훈련-방식-및-지휘-체계\"></a>\n## 2. 훈련 방식 및 지휘 체계\n\n프랑스 육군의 지휘 철학과 인력·훈련 구조는 독일 육군의 분권형 임무형 지휘(Auftragstaktik, DE_20)와 정반대 극단에 서 있었다. 1921년·1936년 교범은 **중앙집권적 명령형 지휘(Commandement centralisé)**를 통해 전장의 혼란을 제거하고 모든 제대의 화력을 시계처럼 정밀하게 동기화하는 것을 이상으로 삼았다(S1, S2, S3).\n\n<a id=\"tb-fr-20-2-1-중앙집권적-지휘-철학과-통신-의사결정-지연-구조\"></a>\n## 2.1 중앙집권적 지휘 철학과 통신·의사결정 지연 구조\n\n- **상급 사령부 중심의 시나리오 통제:** 프랑스 교범은 야전 사단·연대 지휘관의 즉흥적 재량(Initiative)을 '전체 화력 계획과 인접 부대 간 연속 전선을 교란하는 위험 요소'로 경계하였다(S1, S2). 사단장은 군단과 군(Armée) 사령부가 지정한 구간·시간표·포병 화력 지원선(Ligne de bond)을 엄수해야 했으며, 예상치 못한 돌파나 위기 발생 시 현장 즉결 판단보다 상급 사령부에 보고하고 수정 명령을 하달받는 수직 절차를 중시하였다(S2, S4, S5).\n\n- **최상위 지휘 구조의 3중 중첩과 뱅센(Vincennes)의 고립:** 1939~1940년 프랑스 육군 최상위 지휘 체계는 극도로 기형적이었다. 국방참모총장 겸 지상군 총사령관 **모리스 가믈랭(Maurice Gamelin)**은 파리 동부 뱅센 성에 소규모 참모부만 두고 앉아 있으면서 **보안(독일군 감청 우려)을 이유로 무선송신기(Radio) 설치를 거부하고 유선 전화와 오토바이 전령에만 의존**하였다(S2, S4, S6). 그 아래에 북동부 전구 사령관 **알퐁스 조르주(Alphonse Georges)**(라페르테수주아르 본부)와 총참모본부(몽트리 본부), 그리고 가믈랭이 1940년 1월 조르주의 권한을 견제하려 중간에 끼워 넣은 **에메 두망(Aimé Doumenc)** 참모부가 중첩되어 명령 하달에만 수십 시간에서 48시간이 소요되는 의사결정 마비를 자초하였다(S2, S4, S6).\n\n- **무선통신(TSF) 불신과 전차 1인승 포탑의 전술적 병목:** 프랑스 육군은 독일의 무선 감청을 과도하게 우려한 나머지, 일선 사단·연대·전차 대대까지 유선 전화·전령·신호기(깃발)에 과도하게 의존하였다. 보병지원전차(R35·H35/39·FCM 36)는 물론 초기 기병전차 다수에도 무선기가 미장착되거나 수신 전용에 그쳤고(S35·B1 bis도 초기 배치·정비 불량으로 무선 운용 미흡), 결정적으로 프랑스 주력 전차 대다수가 **전차장 1명이 지휘·관측·표적 지시·장전·사격을 모두 떠안는 1인승 포탑(Tourelle monoplace)** 구조여서 독일의 3인승 포탑(전차장·포수·장전수 분리 + 전 차량 무전기 탑재) 대비 상황 인식과 교전 반응 속도에서 치명적 열세를 드러냈다(S2, S4, S5).\n\n<a id=\"tb-fr-20-2-2-징병제-예비군-동원-등급-a-b급-사단-및-훈련-체계의-구조적-한계\"></a>\n## 2.2 징병제, 예비군 동원 등급(A/B급 사단) 및 훈련 체계의 구조적 한계\n\n- **1년 의무복무제와 '국민개병 예비군(Nation armée)' 의존:** 1928년 복무기간이 1년으로 단축(1935년 히틀러 재군비에 대응해 2년으로 환원)되면서, 프랑스 육군은 평시 소수 현역(Active) 골격 위에 전시 동원령으로 수백만 예비군을 쏟아붓는 구조에 매달렸다(S3). 1939년 9월 동원된 본토 90~100여 개 사단은 현역(Active), A급 예비사단(Série A — 최근 전역자 중심), **B급 예비사단(Série B — 30대 후반~40대 고령 예비역 및 예비역 장교 중심, 중화기·대전차포·수송차량 심각 부족)**으로 질적 격차가 극심하였다(S2, S3, S4).\n\n- **제병협동 실기동 훈련의 결핍:** 제1차 대전 이후 긴축 예산과 정치적 반군사주의(인민전선기 포함)로 대규모 사단·군단급 제병협동 기동훈련이 크게 위축되었으며, 1939년 9월~1940년 5월 '가짜 전쟁(Drôle de guerre)' 8개월 동안에도 프랑스 야전군은 기동·대전차·공지합동 훈련 대신 마지노선 연장 참호 굴착과 사기 저하 속에 시간을 허비하였다(S3, S4, S6). 결정적으로 1940년 5월 독일 기갑군 주공이 들이닥친 **스당(Sedan)과 뫼즈 강 중류 전선**에 가장 훈련도와 장비가 열악한 **B급 예비사단(제55·71보병사단 등)**이 배치되어 있었다(S2, S4).\n\n<a id=\"tb-fr-20-3-이론적-교리-내용-방법론적-전투-bataille-conduite-와-이-57af1e\"></a>\n## 3. 이론적 교리 내용: '방법론적 전투(Bataille conduite)'와 이원화된 기갑·방어 체계\n\n<a id=\"tb-fr-20-3-1-방법론적-전투-bataille-conduite-의-4단계-이론과-화력-만능주의\"></a>\n## 3.1 방법론적 전투(Bataille conduite)의 4단계 이론과 화력 만능주의\n\n1936년 IGU 교범이 규정한 표준 전투 전개는 철저히 단계적이고 예측 가능한 시간표에 따라 설계되었다(S1, S2).\n\n- **엄호 및 접적(Couverture et Prise de contact):** 국경 요새(마지노선)와 전방 기병·차량화 정찰부대가 적의 주공 방향을 식별하고 동원·집결 시간을 확보한다.\n\n- **방어선 고수 및 포병 화력 집중(Arrêt par le feu):** 연속 방어선(Front continu)에서 밀집된 야포·중포 화력(프랑스 육군은 1940년 개전 시점 야포 약 1만~1만 1,000문으로 독일보다 수적 우위 보유)으로 적의 보병과 전차를 분리·소모시킨다.\n\n- **준비된 반격 및 단계적 전진(Contre-attaque préparée):** 현장 부대의 즉흥 역습이 아니라, 상급 사령부가 포병 사격 계획·보병지원전차 배속·인접 부대 경계선을 완비한 뒤 '제한된 목표선(Objectifs successifs)'까지 단계적으로 전진·정지·재편성한다.\n\n- **전략적 총공세 전환(1941~1942년 상정):** 영·불 해상 봉쇄로 독일 경제가 고갈되고 연합국 군수생산이 정점에 달한 시점에 대규모 화력·기갑 공세로 승부를 결정짓는다(S2, S3, S7).\n\n<a id=\"tb-fr-20-3-2-전차-운용-교리의-이원화-보병지원전차-대-기병-dlm-급조-기갑사단-dcr\"></a>\n## 3.2 전차 운용 교리의 이원화: 보병지원전차 대 기병(DLM)·급조 기갑사단(DCR)\n\n프랑스 육군이 \"전차를 모두 보병에 흩어 배치하기만 했다\"는 통설은 절반의 오해이다. 실제로는 1939~1940년 프랑스 육군도 수량 면에서 독일보다 많은 약 3,200~3,500대의 전차를 보유했으며, 운용 교리는 세 갈래로 분화되어 있었다(S2, S4, S5).\n\n| 기갑 편제 유형 | 1940-05 편성 규모 | 주력 보유 전차 | 공식 교리상 임무 및 구조적 한계 |\n| --- | --- | --- | --- |\n| 독립 보병지원전차 대대 (BCC — Bataillons de chars de combat) | 약 40여 개 독립 대대 (총 전차의 과반수 분산 배속) | R35, H35/39, FCM 36, FT-17 (소수) | 보병사단에 일시 배속되어 보병 보행 속도(시속 4~6km)로 적 기관총 진지·철조망 돌파 지원. 보병과 분리된 독립 기동 금지 (S1, S2) |\n| 기병 경장갑사단 (DLM — Divisions légères mécaniques) | 3개 사단 (1re, 2e, 3e DLM — 1935년 세계 최초급 기계화 기갑사단 창설) | SOMUA S35 (주력 중전차급), Hotchkiss H35/39, Panhard 178 장갑차 | 기병 병과 소속의 정예 제병협동 기동부대(전차·차량화 용기병·견인포병 통합). 전략 정찰·전방 엄호·적 기갑 저지 담당 — 실제로 프랑스군 중 독일 기갑사단에 가장 근접한 편제였으나, 주 임무가 돌파가 아닌 '정찰·엄호'로 제한됨 (S2, S4, S5) |\n| 예비 기갑사단 (DCR — Divisions cuirassées de réserve) | 3개 사단 (1940-01 창설: 1re, 2e, 3e DCR) + 4e DCR (1940-05 드골 급조) | Char B1 bis 중전차, Hotchkiss H39 | 적 요새·방어선 정면 돌파(대형 공성망치) 전용으로 1940년 1월 뒤늦게 창설. 차량화 보병 단 1개 대대·빈약한 정찰/보급(연료 보급차 부족)·훈련 미숙으로 독립 종심 기동 불가 (S2, S4, S5) |\n\n<a id=\"tb-fr-20-3-3-마지노선과-딜-브레다-작전-계획-plan-dyle-breda-의-전략적-결합\"></a>\n## 3.3 마지노선과 딜-브레다 작전 계획(Plan Dyle-Breda)의 전략적 결합\n\n프랑스 육군 전략 교리에서 마지노선은 단순한 방패가 아니라 **북부 벨기에 평원 기동전의 지렛대**였다(S2, S7). 가믈랭은 1936년 벨기에의 중립 선언으로 국경 요새 연장이 막히자, 독일 침공 즉시 프랑스 최정예 기동군(제1군·제7군·기병군단 DLM 3개 사단 전원 + 영국 원정군 BEF)을 벨기에 딜 강(Dyle) 방어선까지 전진 배치해 프랑스 북부 공업지대(FR_16) 바깥에서 독일군을 저지하는 **딜 계획(Plan Dyle)**을 수립하였다. 나아가 1940년 3월 가믈랭은 본래 중앙 전략 예비군이었던 최정예 **제7군(지라르 장군)**까지 네덜란드 **브레다(Breda)**로 무리하게 북상시키는 **브레다 변형안(Variante Breda)**을 강행하여, 남쪽 아르덴-스당 정면에 투입할 중앙 예비군을 사실상 텅 비워놓는 치명적 전략 자충수를 두었다(S2, S4, S5).\n\n<a id=\"tb-fr-20-4-실제-작전-적용-사례-성공-및-국지적-성과-사례\"></a>\n## 4. 실제 작전 적용 사례 (성공 및 국지적 성과 사례)\n\n1940년 본토 전역의 전략적 대패에도 불구하고, 프랑스 육군 교리와 부대가 방어·지연·국지 반격 조건에 부합했거나 전시 후기 연합군 교리로 재편된 전역에서는 뚜렷한 전술·작전적 성과를 거두었다.\n\n<a id=\"tb-fr-20-4-1-1940년-본토-전역의-국지적-성공-사례\"></a>\n## 4.1 1940년 본토 전역의 국지적 성공 사례\n\n- **안뉘(Hannut) 및 장블루(Gembloux) 기갑전 (1940-05-12 ~ 05-15):** 르네 프리우(René Prioux) 장군 휘하 기병군단(제2·3 DLM, SOMUA S35·H35 약 400여 대)은 벨기에 안뉘 평원에서 에리히 회프너의 독일 제16기갑군단(제3·4기갑사단)과 역사상 최초의 대규모 전차 대 전차 기갑전을 치렀다(S4, S5). S35 전차의 47mm 포와 40mm 경사장갑이 독일 3·4호 전차를 압도해 독일 기갑군에 상당한 손실(격파·손상 약 160대 내외 편차)을 강요하고 제1군이 장블루 방어선을 구축할 48시간을 벌어주는 데 성공하였다. 이어 5월 14~15일 장블루에서 제1군 모로코 사단과 포병·대전차포는 방법론적 화력 방어로 독일 제16기갑군단의 정면 돌파를 완강히 저지하였다(S2, S4, S5).\n\n- **스톤느(Stonne) 공방전 및 몽코르네(Montcornet)·아브빌(Abbeville) 국지 반격 (1940-05-15 ~ 05-30):** 스당 돌파 직후인 5월 15~17일, 스톤느 고지에서 프랑스 제3기갑사단(3e DCR, 피에르 비요트 대위의 B1 bis 'Eure'호가 독일 전차 13대 단독 격파)과 제3차량화보병사단은 독일 제10기갑사단 및 그로스도이칠란트 연대와 고지를 17차례나 주고받는 혈전을 벌여 독일군의 남하 확장을 일시 저지하였다(S4, S5). 또한 샤를 드골 대령의 급조 제4기갑사단(4e DCR)은 5월 17·19일 몽코르네·크레시쉬르세르와 5월 28~30일 솜 강 남안 아브빌 교두보 반격에서 독일 보급종대와 보병사단을 압박해 국지적 전과를 올렸다(S2, S4).\n\n- **알프스 전선 '마지노선 알프스 지구' 완승 방어 (1940-06-10 ~ 06-25):** 르네 올리(René Olry) 장군 휘하 **알프스군(Armée des Alpes — 약 17.5만~19만 명, 주력 상당수 북부 차출 상태)**은 6월 10일 이탈리아 참전 이후 약 30만 명 이상의 이탈리아 서부 집단군이 알프스 산악 고개와 망통(Menton) 해안으로 총공세를 가했음에도, 알프스 요새(Ouvrages)의 사전 측량 포병 화력과 정예 산악엽병(Chasseurs alpins)의 협동으로 이탈리아군 전 전선의 돌파를 완벽히 분쇄하였다(프랑스 전사 약 40명대 vs 이탈리아 사상·동상자 약 5,000~6,000명대)(S2, S4, S8). 이는 적의 기동 우회가 불가능한 산악 지형에서 프랑스식 '요새+사전 측량 포병' 교리가 발휘할 수 있는 최대 위력을 입증한 사례였다.\n\n<a id=\"tb-fr-20-4-2-1942-1945년-자유프랑스군-ffl-및-재건-프랑스군의-교리-전환-전승-사례\"></a>\n## 4.2 1942~1945년 자유프랑스군(FFL) 및 재건 프랑스군의 교리 전환 전승 사례\n\n- **비르하케임(Bir Hakeim) 사막 방어전 (1942-05-26 ~ 06-11):** 마리피에르 쾨니히(Marie-Pierre Kœnig) 장군 휘하 자유프랑스 제1여단(약 3,700명)은 리비아 사막 남단에서 롬멜의 독일-이탈리아 기갑군 포위·공습을 16일간 버텨내 영국 제8군의 엘알라메인 재집결 시간을 벌어주며 1940년 치욕을 씻는 방어전 교범 사례를 남겼다(S8).\n\n- **이탈리아 가리글리아노 돌파(1944-05) 및 프랑스 해방 전역(1944-08 ~ 1945-04):** 1943~1944년 미군 장비·통신·제병협동 교리로 재무장한 알퐁스 쥐앵(Alphonse Juin)의 **프랑스 원정군단(CEF, 약 11만 명)**은 1944년 5월 아우룬치 산맥 우회 기동으로 독일 구스타프 방어선을 돌파해 로마 함락의 결정적 돌파구를 열었다(S8). 이어 **프랑스 제1군(장 드 라트르 드 타시니)**과 **제2기갑사단(필리프 르클레르)**은 프로방스 상륙(툴롱·마르세유 조기 탈환), 파리 해방(1944-08), 사베른 협곡 기갑 돌파 및 스트라스부르 해방(1944-11), 콜마르 포위망 소탕(1945-01~02), 라인강 도하 및 남부 독일 진격에서 완벽한 현대 기동전 역량을 실증하였다(S8).\n\n<a id=\"tb-fr-20-5-교리-한계-및-실패-사례-1940년-본토-붕괴의-구조적-원인\"></a>\n## 5. 교리 한계 및 실패 사례 (1940년 본토 붕괴의 구조적 원인)\n\n1940년 5월 10일~6월 25일 프랑스 본토 전역(Bataille de France)은 물적 열세가 아니라 **교리·작전 템포·지휘통신 속도의 구조적 불일치**가 어떻게 거대 육군을 6주 만에 붕괴시키는지 보여준 결정적 실패 사례였다(S2, S4, S5, S6).\n\n<a id=\"tb-fr-20-5-1-아르덴-스당-디낭-뫼즈-강-돌파-저지-실패-1940-05-10-05-15\"></a>\n## 5.1 아르덴-스당·디낭 뫼즈 강 돌파 저지 실패 (1940-05-10 ~ 05-15)\n\n- **'아르덴 통과 불가' 가정과 B급 예비사단 배치의 치명적 오판:** 프랑스 육군 수뇌부(페탱·가믈랭)는 험준한 아르덴 삼림을 대규모 기갑부대가 통과하더라도 뫼즈 강 앞에서 포병을 전개하고 본격 도하 준비를 마치려면 **최소 5~9일**이 걸릴 것이라 계산하였다(S2, S4, S5). 이는 독일군 역시 프랑스식 '방법론적 전투'의 시간표로 움직일 것이라는 거울상 오판(Mirror-imaging)이었다. 실제로 독일 A집단군(클라이스트 기갑집단 — 7개 기갑사단, 전차 약 1,200~1,500대+)은 불과 3일 만인 5월 12일 저녁 뫼즈 강에 도달했고, 포병이 완전히 집결하기도 전인 **5월 13일 오후 루프트바페의 집중 급강하폭격(Ju 87 슈투카)을 '날아다니는 포병'으로 대체 투입**해 스당(구데리안 제19기갑군단)과 디낭·우(롬멜·라인하르트)에서 단숨에 강을 건넜다(S4, S5).\n\n- **스당 B급 예비사단(제55·71사단)의 심리적 붕괴와 '뷜송 공황':** 스당 정면을 방어하던 샤를 욍치제(Charles Huntziger) 제2군 예하 제55·71사단은 1936년 교범이 상정한 2선급 B급 예비사단으로, 대전차포와 대공포가 극도로 부족하고 콘크리트 벙커 공사조차 미완성이었다(S2, S4). 5월 13일 5시간에 걸친 독일 공군의 집중 공습으로 직접 사상자는 비교적 적었으나 통신선이 절단되고 심리적 마비가 확산되면서, 그날 저녁 포병 진지에서 \"독일 전차가 돌파했다\"는 오보(**뷜송 공황 Panique de Bulson**)가 터져 후방 포병과 보병 대열이 붕괴하였다(S2, S4, S5).\n\n<a id=\"tb-fr-20-5-2-역습-템포-붕괴와-제병협동-군수-마비-플라비옹-몽코르네-아라스\"></a>\n## 5.2 역습 템포 붕괴와 제병협동·군수 마비 (플라비옹·몽코르네·아라스)\n\n- **'시간표'를 따라잡지 못한 중앙집권 지휘와 1re·2e·3e DCR의 허무한 소모:** 5월 13일 뫼즈 강이 돌파된 뒤 프랑스 사령부가 반격 명령을 작성·전달하고 예비 기갑사단(DCR)을 철도·도로로 집결시키는 데 **48~72시간**이 허비되었다. 그 결과 5월 15일 **플라비옹(Flavion)**에 도착한 최정예 제1기갑사단(1re DCR, B1 bis 중전차 주력)은 보급차량 지연으로 **연료가 바닥나 정차·급유하던 도중 롬멜의 제7기갑사단에 기습당해 궤멸**되었고, 제2기갑사단(2e DCR)은 궤도차량(철도 수송)과 차륜보급대(도로 이동)가 분리된 채 전선에 분산 투입되어 지휘 체계가 와해되었다(S2, S4, S5).\n\n- **보병·포병·항공 지원 없는 고립된 기갑 반격:** 5월 17~21일 몽코르네(4e DCR)와 아라스(영국 프랭크포스 + 프랑스 3e DLM 일부) 반격은 독일 기갑종대의 노출된 측면을 강타해 독일 수뇌부(룬트슈테트·히틀러)를 일시 공황에 빠뜨렸으나, **프랑스 공군의 근접항공지원(CAS) 연동 부재, 무선통신 단절, 차량화 보병·자주포병 후속 부족**으로 전과를 확대하지 못하고 독일 88mm 대공포 직사와 슈투카 반격에 밀려 격퇴되었다(S4, S5, S6).\n\n- **전략 예비군 고갈 (브레다 변형안의 파국):** 가믈랭이 유일한 전략 예비군이던 제7군을 네덜란드 브레다로 북상시켜 놓은 탓에, 5월 15~16일 스당-디낭 사이 약 80km 폭의 거대한 공백이 뚫렸을 때(윈스턴 처칠이 파리에서 \"전략 예비군(Masse de manœuvre)은 어디 있소?\"라고 묻자 가믈랭이 **\"없소(Aucune)\"**라고 답한 유명한 일화) 독일 기갑군의 도버 해협 낫질 돌진(Sichelschnitt)을 차단할 기동 예비 전력이 존재하지 않았다(S2, S4, S6).\n\n<a id=\"tb-fr-20-6-이론과-실전의-괴리-및-전시-수정-과정-검증-1940-1945\"></a>\n## 6. 이론과 실전의 괴리 및 전시 수정 과정 검증 (1940~1945)\n\n<a id=\"tb-fr-20-6-1-1940년-6월-응급-교리-전환-베이강의-고슴도치-h-risson-종심-방어\"></a>\n## 6.1 1940년 6월 응급 교리 전환: 베이강의 '고슴도치(Hérisson) 종심 방어'\n\n1940년 5월 19일 가믈랭을 경질하고 총사령관에 취임한 **막심 베이강(Maxime Weygand)** 장군은 덩케르크 포위망으로 최정예 제1군·제7군·DLM 전력을 상실한 절망적 상황 속에서, 1936년 교범의 '선형 연속 전선(Front continu)'을 즉각 폐기하고 솜(Somme) 강~엔(Aisne) 강 전선에 새로운 **'고슴도치 거점 종심 방어(Défense en hérisson / Quadrillage)'** 교리를 긴급 하달하였다(5월 24~26일 지침)(S2, S4, S5).\n\n- **수정 내용:** 얇은 1열 참호선으로 적 전차를 막으려 하지 않고, 마을·숲·도로 교차점마다 대전차포·75mm 야포(직사 대전차 운용)·기관총·보병을 360도 전방위 거점('고슴도치')으로 바둑판처럼 종심 배치하여, **독일 전차가 돌파해 지나가더라도 절대 철수하지 않고 끝까지 버티며 후속 독일 보병·보급대를 절단**하는 전술이었다(S2, S4).\n\n- **실전 검증 및 한계:** 1940년 6월 5일 독일군의 적색 상황(Fall Rot) 2차 공세가 개시되었을 때, 베이강 방어선의 잔존 프랑스 사단들은 5월과는 전혀 다르게 완강히 저항해 독일 기갑사단에 막대한 전차 손실(6월 5~9일 독일 기갑군 대량 출혈)을 강요하며 교리 수정의 유효성을 입증하였다(S4, S5). 그러나 이미 프랑스 육군 정예 사단 30여 개와 기갑·중장비의 70% 이상을 북부에서 상실한 뒤였고, 예비 전력과 제공권이 완전히 고갈된 시점이어서 6월 9~10일 전선 돌파와 파리 함락·휴전을 막기에는 너무 늦어 있었다(S2, S4).\n\n<a id=\"tb-fr-20-6-2-1940-1945년-분열과-전면-교리-혁신-비시-휴전군-vs-자유프-bdb863\"></a>\n## 6.2 1940~1945년 분열과 전면 교리 혁신 (비시 휴전군 vs 자유프랑스·재건 육군)\n\n- **비시 휴전군(Armée d'armistice, 1940-07 ~ 1942-11)의 제약과 은밀한 반성:** 휴전협정으로 본토 10만 명·중화기/전차 금지 제약에 묶인 비시 육군은 1940년 패인 조사위원회를 열어 무선통신 부족·1인승 포탑·경직된 지휘를 분석했으나, 실전 기갑·항공 협동 훈련이 금지된 채 1942년 11월 독일군 안톤 작전으로 강제 해산되었다(S7, S8).\n\n- **1943~1945년 북아프리카 재건군(Armée d'Afrique · FFL 통합 → 프랑스 제1군·제2기갑사단)의 전면 교리 전환:** 1942년 11월 연합군 북아프리카 상륙(횃불 작전) 이후 프랑스 육군은 미국의 랜드리스(Anfa 협정)를 통해 M4 셔먼 전차·M10 구축전차·하프트랙·지프·무선통신망을 전면 보급받으면서, 1936년 IGU '방법론적 전투' 교리를 **완전히 폐기하고 미군 야전교범(FM 100-5) 기반의 현대적 제병협동 기동전 교리로 전면 개편**하였다(S8).\n\n  - **전투단(Combat Command / Groupement tactique) 편제 도입:** 르클레르 제2기갑사단과 드 라트르 제1군 예하 제1·5기갑사단은 고정된 보병·전차 분리를 버리고, 전차·기계화보병·자주포병·공병을 임무별로 유연하게 조합한 미군식 전투단(GTL·GTV·GTD 등)과 전 차량 양방향 무선망, 전선 항공통제장교(공지합동 CAS) 체계를 완전 습득하였다(S8).\n\n  - **실전 입증:** 이 교리 혁신은 1944년 이탈리아·프로방스·알자스·독일 본토 진격에서 프랑스 육군이 1940년의 경직성을 완전히 탈피해 미·영군과 대등한 현대 기동전 역량을 회복했음을 증명하였다(S8).\n\n<a id=\"tb-fr-20-6-3-1939-1940년-개전-시점-프랑스-육군-교리-vs-독일-육군-교-6507f2\"></a>\n## 6.3 1939~1940년 개전 시점 프랑스 육군 교리 vs 독일 육군 교리(DE_20) 핵심 대조표\n\n| 비교 항목 | 프랑스 육군 교리 (IGU 1936 — Bataille conduite) | 독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg) | 1940-05 실전 충돌 결과 |\n| --- | --- | --- | --- |\n| 핵심 전략 전제 | 장기 총력전(해상봉쇄 + 1941~42년 물량 총공세) · 인명 절약 (S2, S3) | 단기 기동 결전 · 포위섬멸전(Kesselschlacht)으로 양면 장기전 회피 (S4, S5) | 독일의 초고속 종심 돌파가 프랑스의 장기전 시간표 자체를 6주 만에 붕괴시킴 |\n| 지휘 철학 | 중앙집권 명령형 지휘(Commandement centralisé) · 상부 시간표 준수 (S1, S2) | 분권형 임무형 지휘(Auftragstaktik) · 현장 선두 지휘(Führen von vorn) (S4, S5) | 프랑스 의사결정 지연(24~48시간) vs 독일 현장 즉결 판단(수 시간)으로 OODA 루프 완패 |\n| 통신 수단 | 감청 우려로 유선 전화·전령·신호기 의존 (뱅센 본부 무전기 미설치) (S2, S6) | 전 지휘부·전 전차·공군연락장교(Flivo) 양방향 무선통신(Funk) 통합 (S4, S5) | 전선 이동 즉시 유선 절단으로 프랑스 지휘 마비; 독일은 기동 중 실시간 지휘 유지 |\n| 기갑 운용 및 포탑 | 보병지원전차 대대(과반수) + DLM(정찰) + DCR(급조 돌파) 삼분화 / 1인승 포탑 주류 (S2, S5) | 독립 제병협동 기갑사단(Panzerdivision) 집중 운용(Schwerpunkt) / 3인승 포탑 표준 (S4, S5) | 프랑스 전차의 개별 장갑·화력 우위(S35·B1 bis)가 지휘·기동·보급 열세로 무력화됨 |\n| 화력 지원 및 공지협동 | 지상 야포·중포의 사전 측량 집중 화력 중심(공군 근접지원 체계 미비) (S1, S2) | 기동 자주·견인포 + 루프트바페 급강하폭격기(Ju 87) 실시간 근접항공지원 결합 (S4, S5) | 스당 뫼즈 강 도하 시 독일 슈투카가 지상 포병 전개 시간을 생략시키며 돌파 성공 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Instruction sur l'emploi tactique des grandes unités (12 août 1936) 및 Instruction provisoire (6 octobre 1921)",
+        "author": "Ministère de la Guerre / État-Major de l'Armée (프랑스 육군성 참모본부)",
+        "date": "1921 / 1936",
+        "url_or_id": "Charles-Lavauzelle 공식 교범 간행본 (SHD Vincennes 소장)",
+        "locator": "원문 조항·페이지 번호 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Instruction sur l'emploi tactique des grandes unités (12 août 1936) 및 Instruction provisoire (6 octobre 1921)",
+          "작성 주체": "Ministère de la Guerre / État-Major de l'Armée (프랑스 육군성 참모본부)",
+          "작성일": "1921 / 1936",
+          "URL 또는 식별자": "Charles-Lavauzelle 공식 교범 간행본 (SHD Vincennes 소장)",
+          "페이지·표·문서번호": "원문 조항·페이지 번호 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "The Seeds of Disaster: The Development of French Army Doctrine 1919–1939",
+        "author": "Robert A. Doughty",
+        "date": "1985",
+        "url_or_id": "Archon Books / Stackpole Books, ISBN 978-0-8117-1460-0",
+        "locator": "원문 세부 장·페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "The Seeds of Disaster: The Development of French Army Doctrine 1919–1939",
+          "작성 주체": "Robert A. Doughty",
+          "작성일": "1985",
+          "URL 또는 식별자": "Archon Books / Stackpole Books, ISBN 978-0-8117-1460-0",
+          "페이지·표·문서번호": "원문 세부 장·페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Arming Against Hitler: France and the Limits of Military Planning",
+        "author": "Eugenia C. Kiesling",
+        "date": "1996",
+        "url_or_id": "University Press of Kansas, ISBN 978-0-7006-0764-8",
+        "locator": "원문 세부 페이지·동원/훈련 통계 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Arming Against Hitler: France and the Limits of Military Planning",
+          "작성 주체": "Eugenia C. Kiesling",
+          "작성일": "1996",
+          "URL 또는 식별자": "University Press of Kansas, ISBN 978-0-7006-0764-8",
+          "페이지·표·문서번호": "원문 세부 페이지·동원/훈련 통계 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "The Breaking Point: Sedan and the Fall of France, 1940 (및 To Lose a Battle: France 1940, Alistair Horne)",
+        "author": "Robert A. Doughty",
+        "date": "1990",
+        "url_or_id": "Archon Books / Stackpole Books, ISBN 978-0-8117-1459-4",
+        "locator": "원문 세부 페이지·스당 전투 분석 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "The Breaking Point: Sedan and the Fall of France, 1940 (및 To Lose a Battle: France 1940, Alistair Horne)",
+          "작성 주체": "Robert A. Doughty",
+          "작성일": "1990",
+          "URL 또는 식별자": "Archon Books / Stackpole Books, ISBN 978-0-8117-1459-4",
+          "페이지·표·문서번호": "원문 세부 페이지·스당 전투 분석 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "The Blitzkrieg Legend: The 1940 Campaign in the West (Blitzkrieg-Legende)",
+        "author": "Karl-Heinz Frieser (MGFA)",
+        "date": "1995 (영역 2005)",
+        "url_or_id": "Naval Institute Press, ISBN 978-1-59114-294-2",
+        "locator": "원문 세부 페이지·전차/기동 비교표 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "The Blitzkrieg Legend: The 1940 Campaign in the West (Blitzkrieg-Legende)",
+          "작성 주체": "Karl-Heinz Frieser (MGFA)",
+          "작성일": "1995 (영역 2005)",
+          "URL 또는 식별자": "Naval Institute Press, ISBN 978-1-59114-294-2",
+          "페이지·표·문서번호": "원문 세부 페이지·전차/기동 비교표 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "L'Étrange Défaite (이상한 패배 — 1940년 현역 정보장교 1차 증언 및 분석) / Strange Victory (Ernest R. May, 2000)",
+        "author": "Marc Bloch (마르크 블로크) / Ernest R. May",
+        "date": "1940 (간행 1946) / 2000",
+        "url_or_id": "Gallimard / Hill and Wang (ISBN 978-0-8090-8854-6)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "L'Étrange Défaite (이상한 패배 — 1940년 현역 정보장교 1차 증언 및 분석) / Strange Victory (Ernest R. May, 2000)",
+          "작성 주체": "Marc Bloch (마르크 블로크) / Ernest R. May",
+          "작성일": "1940 (간행 1946) / 2000",
+          "URL 또는 식별자": "Gallimard / Hill and Wang (ISBN 978-0-8090-8854-6)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Les Forces terrestres françaises en 1939–1940 (GUF — Les Grandes Unités Françaises, Historiques succincts)",
+        "author": "Service historique de l'Armée de terre (SHAT / SHD Vincennes)",
+        "date": "1967 ~ 1980",
+        "url_or_id": "Imprimerie nationale (프랑스 육군 공식 사단 전사 총서)",
+        "locator": "원문 권·사단 편제표 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Les Forces terrestres françaises en 1939–1940 (GUF — Les Grandes Unités Françaises, Historiques succincts)",
+          "작성 주체": "Service historique de l'Armée de terre (SHAT / SHD Vincennes)",
+          "작성일": "1967 ~ 1980",
+          "URL 또는 식별자": "Imprimerie nationale (프랑스 육군 공식 사단 전사 총서)",
+          "페이지·표·문서번호": "원문 권·사단 편제표 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "Histoire de l'Armée française / The French Army in World War II (알프스 방어·FFL 비르하케임·1943~45 재건군 교리 전환)",
+        "author": "Anthony Clayton / Jean Delmas / Olivier Wieviorka",
+        "date": "1988 ~ 2015",
+        "url_or_id": "Osprey / PUF / Perrin (Histoire militaire de la France)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "Histoire de l'Armée française / The French Army in World War II (알프스 방어·FFL 비르하케임·1943~45 재건군 교리 전환)",
+          "작성 주체": "Anthony Clayton / Jean Delmas / Olivier Wieviorka",
+          "작성일": "1988 ~ 2015",
+          "URL 또는 식별자": "Osprey / PUF / Perrin (Histoire militaire de la France)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "1940-05-10 서부전역 개시 시점 프랑스 육군 가용 전차 대수",
+        "출처별 수치": "북동부 전구 일선 실전 배치(S2·S5): 약 2,200~2,500대(현대적 전차 중심) / 본토 창고·훈련·남부·구식 FT-17 포함 총 보유량(S4·S5): 약 3,200~3,500대+ (독일 서부 투입 약 2,439~2,574대)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1차 대전 구식 FT-17 전차(약 500대+), 공장 출고 대기 및 후방 훈련부대 보유분, 북아프리카 주둔분을 포함할지 북동부 전구 전투편제만 셀지의 집계 범위 차이"
+      },
+      {
+        "항목": "1940년 5~6월 프랑스군 전사자 집계",
+        "출처별 수치": "전통적 전후 추산(S6·구 문헌): 약 90,000~92,000명 / 최신 SHD 개인 신원 데이터베이스 재검증(S8·2000년대 이후 연구): 약 58,000~65,000명대(행방불명·포로수용소 사망·전상 후 사망 분리 기준에 따라 85,000명 전후까지 편차)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1940년 5~6월 전투 중 직접 전사자(Tués au combat)만 집계하는지, 휴전 직후 부상 사망·행방불명 추정 사망·식민지군 처형 피해자를 합산하는지의 통계 기준 차이"
+      },
+      {
+        "항목": "1940년 프랑스 패배의 주원인에 관한 사학계 해석 충돌",
+        "출처별 수치": "전통적 '도덕·정치 붕괴론'(S6 일부 및 전후 비시/좌우 논쟁): 인민전선·사회 분열·반전 패배주의 강조 / 현대 군사사 '교리·작전·정보 실패론'(S2·S3·S4·S5·S6 May): 프랑스 병사·장교의 전투 의지 결여보다 IGU 1936 방법론적 전투 교리의 경직성, 지휘 지연, 브레다 변형안의 전략 예비 소진이 결정적 패인",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "전후 리옹·리옹 재판(Riom Trial)의 정치적 책임 공방에서 유래한 정치·사회 결정론과, 1980년대 이후 SHD 1차 작전 기록 분석에 기반한 군사교리·작전술 중심 해석의 관점 차이"
+      },
+      {
+        "항목": "샤를 드골의 전간기 기갑 개혁론(《Vers l'armée de métier》) 평가 차이",
+        "출처별 수치": "전후 드골주의 서사: 드골이 독일식 전격전을 단독 예견했으나 보수 군부가 묵살 / 현대 군사사 검증(S2·S3·S5): 드골 역시 포병·공군 근접지원 통합이나 무선 지휘 세부 설계는 미흡했고 프랑스 군부 내에서도 에스티엔·플라비니(DLM 창설) 등 독자적 기계화 흐름이 병존했으나, 정치적 '직업군대 거부감'과 예산·교리 타협이 한계로 작용",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "전후 정치적 신화화와 1930년대 프랑스 군부 내 기병(DLM)·보병(DCR)·포병 병과 간 실제 교리 논쟁의 1차 사료 대조 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-270",
+        "doc_id": "FR_20-army-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "linked_sources": [
+          "S1"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-270] 프랑스 육군 공식 교범 《Instruction sur l'emploi tactique des grandes unités》(1921·1936, S1) 원문 직접 열람을 통한 '방법론적 전투(Bataille conduite)'·독립 기갑운용 부정 조항·연속 전선 규정의 정확한 조항 번호 및 원문 인용 페이지 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-271",
+        "doc_id": "FR_20-army-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "linked_sources": [
+          "S7",
+          "S2",
+          "S4",
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-271] SHAT/SHD 공식 사단 전사 총서(GUF, S7) 및 Doughty(S2·S4)·Frieser(S5) 원문 대조를 통한 1940-05-10 프랑스 육군 현역/A급/B급 사단 정확한 편성 수, 3개 DLM·4개 DCR 및 약 40여 개 독립 BCC 대대별 전차·무전기 장착률(%) 1차 통계 검증 필요."
+      },
+      {
+        "issue_id": "ISSUE-272",
+        "doc_id": "FR_20-army-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "linked_sources": [
+          "S4",
+          "S5",
+          "S8"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-272] 1940년 5~6월 프랑스 육군 직접 전사자 최신 SHD 집계(약 5.8~6.5만 명) 대 전통 집계(약 9만 명) 및 안뉘·스톤느·베이강 고슴도치 방어선(1940-06-05~09) 구간 독일군 전차 손실 수치에 대한 1차 사료 교차검증 필요(S4·S5·S8)."
+      },
+      {
+        "issue_id": "ISSUE-273",
+        "doc_id": "FR_20-army-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "FR_20-army-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+        },
+        "linked_sources": [
+          "S8"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-273] 1943~1945년 북아프리카 재건 프랑스 육군(CEF·프랑스 제1군·제2기갑사단)의 미군 야전교범(FM 100-5) 및 전투단(Combat Command) 편제 도입 과정과 기존 프랑스 교범 잔존 요소의 결합 양상에 대한 SHD 1차 훈련 지침 원문 대조 필요(S8)."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "military_doctrine",
+    "sections": [
+      {
+        "anchor_id": "tb-fr-20-1-핵심-교범-및-군사-사상",
+        "level": 2,
+        "heading": "1. 핵심 교범 및 군사 사상",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "제2차 세계대전 개전 시점 프랑스 육군(Armée de terre)의 작전 교리는 흔히 \"마지노선 뒤의 수동적 방어주의\"로 단순화되곤 하나, 실제 공식 교리의 본질은 제1차 세계대전의 막대한 인명 손실(전사 약 135~140만 명)과 저출산 인구 구조(FR_12)라는 제약 속에서 도출된 **'방법론적 전투(Bataille conduite / Methodical Battle)'** 체계였다(S1, S2, S3). 프랑스 군 수뇌부(필리프 페탱, 막심 베이강, 모리스 가믈랭)는 단기 총력 기습이 아니라, 치밀하게 통제된 포병 화력과 연"
+      },
+      {
+        "anchor_id": "tb-fr-20-1-1-핵심-공식-교범-및-사상적-계보",
+        "level": 2,
+        "heading": "1.1 핵심 공식 교범 및 사상적 계보",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "교범 / 사상 체계",
+              "공포·형성 시기",
+              "주도 인물·기관",
+              "핵심 내용 및 교리적 의의"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "교범 / 사상 체계": "1차 대전 말기 전훈 — \"화력이 살상한다(Le feu tue)\" 및 장기전 사상",
+                "공포·형성 시기": "1917 ~ 1920",
+                "주도 인물·기관": "필리프 페탱 (Philippe Pétain), 에드몽 뷔아 (Edmond Buat)",
+                "핵심 내용 및 교리적 의의": "1914년 무모한 '공세 일변도(Offensive à outrance)'의 참사를 반성하고, 압도적 포병 화력 집중·단계적 전진·인명 절약·국가 총동원(Nation armée)을 전간기 교리의 절대 공리로 확립 (S2, S3)"
+              },
+              {
+                "교범 / 사상 체계": "《대부대 전술운용 임시교범》 (Instruction provisoire sur l'emploi tactique des grandes unités, IGU 1921)",
+                "공포·형성 시기": "1921-10-06",
+                "주도 인물·기관": "페탱 위원회 (육군성·고등전쟁회의 CSG)",
+                "핵심 내용 및 교리적 의의": "전간기 프랑스 육군 교리의 모체. '방법론적 전투(Bataille conduite)'·연속 전선·포병 화력 중심의 단계적 기동·상급 사령부의 엄격한 작전 통제 원칙을 최초 명문화 (S1, S2)"
+              },
+              {
+                "교범 / 사상 체계": "마지노선(Ligne Maginot) 축성 및 1927~1928 군제 개혁법",
+                "공포·형성 시기": "1927 ~ 1936",
+                "주도 인물·기관": "앙드레 마지노, 폴 팽르베, 필리프 페탱, 모리스 가믈랭",
+                "핵심 내용 및 교리적 의의": "1년 단기 의무복무제(1928)로 전환하면서 알자스-로렌 국경을 영구 요새화해 소수 정예 요새부대로 동부 국경을 방어하고, 주력 야전군을 벨기에·북부 기동전과 전략 예비로 전용하려는 병력 절약형 전략 구상 (S2, S3, S7)"
+              },
+              {
+                "교범 / 사상 체계": "《대부대 전술운용 교범》 개정판 (Instruction sur l'emploi tactique des grandes unités, IGU 1936)",
+                "공포·형성 시기": "1936-08-12",
+                "주도 인물·기관": "조르주 위원회 (알퐁스 조르주, 모리스 가믈랭, 육군성)",
+                "핵심 내용 및 교리적 의의": "1939~1940년 개전 시점 프랑스 육군의 공식 최고 교범. 전차·항공기 기술 발전을 일부 인정했으나 1921년 교범의 '방법론적 전투'·화력 우위·연속 전선 원칙을 사실상 그대로 유지하고, 독립 기갑부대의 전략적 돌파 가능성을 명시적으로 부정 (S1, S2, S4)"
+              },
+              {
+                "교범 / 사상 체계": "기동·기갑 개혁 소수파 이론 (《직업군대를 향하여》 등)",
+                "공포·형성 시기": "1920 ~ 1939",
+                "주도 인물·기관": "장바티스트 에스티엔 (J.-B. Estienne), 샤를 드골 (Charles de Gaulle), 폴 레노 (정치적 후원)",
+                "핵심 내용 및 교리적 의의": "에스티엔의 1920년대 독립 기갑군 구상과 드골의 1934년 저서 《Vers l'armée de métier》(10만 직업군인·6개 기갑사단 편성론)은 기동력·기습·독립 기갑돌파를 주장했으나, 공화파의 '직업군대 쿠데타 우려'와 군 수뇌부의 보수성으로 공식 교리 채택에 실패 (S2, S3, S8)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-fr-20-2-훈련-방식-및-지휘-체계",
+        "level": 2,
+        "heading": "2. 훈련 방식 및 지휘 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "프랑스 육군의 지휘 철학과 인력·훈련 구조는 독일 육군의 분권형 임무형 지휘(Auftragstaktik, DE_20)와 정반대 극단에 서 있었다. 1921년·1936년 교범은 **중앙집권적 명령형 지휘(Commandement centralisé)**를 통해 전장의 혼란을 제거하고 모든 제대의 화력을 시계처럼 정밀하게 동기화하는 것을 이상으로 삼았다(S1, S2, S3)."
+      },
+      {
+        "anchor_id": "tb-fr-20-2-1-중앙집권적-지휘-철학과-통신-의사결정-지연-구조",
+        "level": 2,
+        "heading": "2.1 중앙집권적 지휘 철학과 통신·의사결정 지연 구조",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **상급 사령부 중심의 시나리오 통제:** 프랑스 교범은 야전 사단·연대 지휘관의 즉흥적 재량(Initiative)을 '전체 화력 계획과 인접 부대 간 연속 전선을 교란하는 위험 요소'로 경계하였다(S1, S2). 사단장은 군단과 군(Armée) 사령부가 지정한 구간·시간표·포병 화력 지원선(Ligne de bond)을 엄수해야 했으며, 예상치 못한 돌파나 위기 발생 시 현장 즉결 판단보다 상급 사령부에 보고하고 수정 명령을 하달받는 수직 절차를 중시하였다(S2, S4, S5). - **최상위 지휘 구조의 3중 중첩과 뱅센(Vi"
+      },
+      {
+        "anchor_id": "tb-fr-20-2-2-징병제-예비군-동원-등급-a-b급-사단-및-훈련-체계의-구조적-한계",
+        "level": 2,
+        "heading": "2.2 징병제, 예비군 동원 등급(A/B급 사단) 및 훈련 체계의 구조적 한계",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "- **1년 의무복무제와 '국민개병 예비군(Nation armée)' 의존:** 1928년 복무기간이 1년으로 단축(1935년 히틀러 재군비에 대응해 2년으로 환원)되면서, 프랑스 육군은 평시 소수 현역(Active) 골격 위에 전시 동원령으로 수백만 예비군을 쏟아붓는 구조에 매달렸다(S3). 1939년 9월 동원된 본토 90~100여 개 사단은 현역(Active), A급 예비사단(Série A — 최근 전역자 중심), **B급 예비사단(Série B — 30대 후반~40대 고령 예비역 및 예비역 장교 중심, 중화기·대전차포·수송차"
+      },
+      {
+        "anchor_id": "tb-fr-20-3-이론적-교리-내용-방법론적-전투-bataille-conduite-와-이-57af1e",
+        "level": 2,
+        "heading": "3. 이론적 교리 내용: '방법론적 전투(Bataille conduite)'와 이원화된 기갑·방어 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-fr-20-3-1-방법론적-전투-bataille-conduite-의-4단계-이론과-화력-만능주의",
+        "level": 2,
+        "heading": "3.1 방법론적 전투(Bataille conduite)의 4단계 이론과 화력 만능주의",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 5,
+        "tables": [],
+        "summary_excerpt": "1936년 IGU 교범이 규정한 표준 전투 전개는 철저히 단계적이고 예측 가능한 시간표에 따라 설계되었다(S1, S2). - **엄호 및 접적(Couverture et Prise de contact):** 국경 요새(마지노선)와 전방 기병·차량화 정찰부대가 적의 주공 방향을 식별하고 동원·집결 시간을 확보한다."
+      },
+      {
+        "anchor_id": "tb-fr-20-3-2-전차-운용-교리의-이원화-보병지원전차-대-기병-dlm-급조-기갑사단-dcr",
+        "level": 2,
+        "heading": "3.2 전차 운용 교리의 이원화: 보병지원전차 대 기병(DLM)·급조 기갑사단(DCR)",
+        "section_role": "general",
+        "prose_paragraphs": 1,
+        "tables": [
+          {
+            "header": [
+              "기갑 편제 유형",
+              "1940-05 편성 규모",
+              "주력 보유 전차",
+              "공식 교리상 임무 및 구조적 한계"
+            ],
+            "row_count": 3,
+            "rows": [
+              {
+                "기갑 편제 유형": "독립 보병지원전차 대대 (BCC — Bataillons de chars de combat)",
+                "1940-05 편성 규모": "약 40여 개 독립 대대 (총 전차의 과반수 분산 배속)",
+                "주력 보유 전차": "R35, H35/39, FCM 36, FT-17 (소수)",
+                "공식 교리상 임무 및 구조적 한계": "보병사단에 일시 배속되어 보병 보행 속도(시속 4~6km)로 적 기관총 진지·철조망 돌파 지원. 보병과 분리된 독립 기동 금지 (S1, S2)"
+              },
+              {
+                "기갑 편제 유형": "기병 경장갑사단 (DLM — Divisions légères mécaniques)",
+                "1940-05 편성 규모": "3개 사단 (1re, 2e, 3e DLM — 1935년 세계 최초급 기계화 기갑사단 창설)",
+                "주력 보유 전차": "SOMUA S35 (주력 중전차급), Hotchkiss H35/39, Panhard 178 장갑차",
+                "공식 교리상 임무 및 구조적 한계": "기병 병과 소속의 정예 제병협동 기동부대(전차·차량화 용기병·견인포병 통합). 전략 정찰·전방 엄호·적 기갑 저지 담당 — 실제로 프랑스군 중 독일 기갑사단에 가장 근접한 편제였으나, 주 임무가 돌파가 아닌 '정찰·엄호'로 제한됨 (S2, S4, S5)"
+              },
+              {
+                "기갑 편제 유형": "예비 기갑사단 (DCR — Divisions cuirassées de réserve)",
+                "1940-05 편성 규모": "3개 사단 (1940-01 창설: 1re, 2e, 3e DCR) + 4e DCR (1940-05 드골 급조)",
+                "주력 보유 전차": "Char B1 bis 중전차, Hotchkiss H39",
+                "공식 교리상 임무 및 구조적 한계": "적 요새·방어선 정면 돌파(대형 공성망치) 전용으로 1940년 1월 뒤늦게 창설. 차량화 보병 단 1개 대대·빈약한 정찰/보급(연료 보급차 부족)·훈련 미숙으로 독립 종심 기동 불가 (S2, S4, S5)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": "프랑스 육군이 \"전차를 모두 보병에 흩어 배치하기만 했다\"는 통설은 절반의 오해이다. 실제로는 1939~1940년 프랑스 육군도 수량 면에서 독일보다 많은 약 3,200~3,500대의 전차를 보유했으며, 운용 교리는 세 갈래로 분화되어 있었다(S2, S4, S5)."
+      },
+      {
+        "anchor_id": "tb-fr-20-3-3-마지노선과-딜-브레다-작전-계획-plan-dyle-breda-의-전략적-결합",
+        "level": 2,
+        "heading": "3.3 마지노선과 딜-브레다 작전 계획(Plan Dyle-Breda)의 전략적 결합",
+        "section_role": "general",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "프랑스 육군 전략 교리에서 마지노선은 단순한 방패가 아니라 **북부 벨기에 평원 기동전의 지렛대**였다(S2, S7). 가믈랭은 1936년 벨기에의 중립 선언으로 국경 요새 연장이 막히자, 독일 침공 즉시 프랑스 최정예 기동군(제1군·제7군·기병군단 DLM 3개 사단 전원 + 영국 원정군 BEF)을 벨기에 딜 강(Dyle) 방어선까지 전진 배치해 프랑스 북부 공업지대(FR_16) 바깥에서 독일군을 저지하는 **딜 계획(Plan Dyle)**을 수립하였다. 나아가 1940년 3월 가믈랭은 본래 중앙 전략 예비군이었던 최정예 **제7군"
+      },
+      {
+        "anchor_id": "tb-fr-20-4-실제-작전-적용-사례-성공-및-국지적-성과-사례",
+        "level": 2,
+        "heading": "4. 실제 작전 적용 사례 (성공 및 국지적 성과 사례)",
+        "section_role": "combat_application",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "1940년 본토 전역의 전략적 대패에도 불구하고, 프랑스 육군 교리와 부대가 방어·지연·국지 반격 조건에 부합했거나 전시 후기 연합군 교리로 재편된 전역에서는 뚜렷한 전술·작전적 성과를 거두었다."
+      },
+      {
+        "anchor_id": "tb-fr-20-4-1-1940년-본토-전역의-국지적-성공-사례",
+        "level": 2,
+        "heading": "4.1 1940년 본토 전역의 국지적 성공 사례",
+        "section_role": "combat_application",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **안뉘(Hannut) 및 장블루(Gembloux) 기갑전 (1940-05-12 ~ 05-15):** 르네 프리우(René Prioux) 장군 휘하 기병군단(제2·3 DLM, SOMUA S35·H35 약 400여 대)은 벨기에 안뉘 평원에서 에리히 회프너의 독일 제16기갑군단(제3·4기갑사단)과 역사상 최초의 대규모 전차 대 전차 기갑전을 치렀다(S4, S5). S35 전차의 47mm 포와 40mm 경사장갑이 독일 3·4호 전차를 압도해 독일 기갑군에 상당한 손실(격파·손상 약 160대 내외 편차)을 강요하고 제1군이 장블루 방"
+      },
+      {
+        "anchor_id": "tb-fr-20-4-2-1942-1945년-자유프랑스군-ffl-및-재건-프랑스군의-교리-전환-전승-사례",
+        "level": 2,
+        "heading": "4.2 1942~1945년 자유프랑스군(FFL) 및 재건 프랑스군의 교리 전환 전승 사례",
+        "section_role": "general",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "- **비르하케임(Bir Hakeim) 사막 방어전 (1942-05-26 ~ 06-11):** 마리피에르 쾨니히(Marie-Pierre Kœnig) 장군 휘하 자유프랑스 제1여단(약 3,700명)은 리비아 사막 남단에서 롬멜의 독일-이탈리아 기갑군 포위·공습을 16일간 버텨내 영국 제8군의 엘알라메인 재집결 시간을 벌어주며 1940년 치욕을 씻는 방어전 교범 사례를 남겼다(S8). - **이탈리아 가리글리아노 돌파(1944-05) 및 프랑스 해방 전역(1944-08 ~ 1945-04):** 1943~1944년 미군 장비·통신·제병협"
+      },
+      {
+        "anchor_id": "tb-fr-20-5-교리-한계-및-실패-사례-1940년-본토-붕괴의-구조적-원인",
+        "level": 2,
+        "heading": "5. 교리 한계 및 실패 사례 (1940년 본토 붕괴의 구조적 원인)",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "1940년 5월 10일~6월 25일 프랑스 본토 전역(Bataille de France)은 물적 열세가 아니라 **교리·작전 템포·지휘통신 속도의 구조적 불일치**가 어떻게 거대 육군을 6주 만에 붕괴시키는지 보여준 결정적 실패 사례였다(S2, S4, S5, S6)."
+      },
+      {
+        "anchor_id": "tb-fr-20-5-1-아르덴-스당-디낭-뫼즈-강-돌파-저지-실패-1940-05-10-05-15",
+        "level": 2,
+        "heading": "5.1 아르덴-스당·디낭 뫼즈 강 돌파 저지 실패 (1940-05-10 ~ 05-15)",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "- **'아르덴 통과 불가' 가정과 B급 예비사단 배치의 치명적 오판:** 프랑스 육군 수뇌부(페탱·가믈랭)는 험준한 아르덴 삼림을 대규모 기갑부대가 통과하더라도 뫼즈 강 앞에서 포병을 전개하고 본격 도하 준비를 마치려면 **최소 5~9일**이 걸릴 것이라 계산하였다(S2, S4, S5). 이는 독일군 역시 프랑스식 '방법론적 전투'의 시간표로 움직일 것이라는 거울상 오판(Mirror-imaging)이었다. 실제로 독일 A집단군(클라이스트 기갑집단 — 7개 기갑사단, 전차 약 1,200~1,500대+)은 불과 3일 만인 5월 12일"
+      },
+      {
+        "anchor_id": "tb-fr-20-5-2-역습-템포-붕괴와-제병협동-군수-마비-플라비옹-몽코르네-아라스",
+        "level": 2,
+        "heading": "5.2 역습 템포 붕괴와 제병협동·군수 마비 (플라비옹·몽코르네·아라스)",
+        "section_role": "general",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **'시간표'를 따라잡지 못한 중앙집권 지휘와 1re·2e·3e DCR의 허무한 소모:** 5월 13일 뫼즈 강이 돌파된 뒤 프랑스 사령부가 반격 명령을 작성·전달하고 예비 기갑사단(DCR)을 철도·도로로 집결시키는 데 **48~72시간**이 허비되었다. 그 결과 5월 15일 **플라비옹(Flavion)**에 도착한 최정예 제1기갑사단(1re DCR, B1 bis 중전차 주력)은 보급차량 지연으로 **연료가 바닥나 정차·급유하던 도중 롬멜의 제7기갑사단에 기습당해 궤멸**되었고, 제2기갑사단(2e DCR)은 궤도차량(철도 수송)"
+      },
+      {
+        "anchor_id": "tb-fr-20-6-이론과-실전의-괴리-및-전시-수정-과정-검증-1940-1945",
+        "level": 2,
+        "heading": "6. 이론과 실전의 괴리 및 전시 수정 과정 검증 (1940~1945)",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-fr-20-6-1-1940년-6월-응급-교리-전환-베이강의-고슴도치-h-risson-종심-방어",
+        "level": 2,
+        "heading": "6.1 1940년 6월 응급 교리 전환: 베이강의 '고슴도치(Hérisson) 종심 방어'",
+        "section_role": "general",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "1940년 5월 19일 가믈랭을 경질하고 총사령관에 취임한 **막심 베이강(Maxime Weygand)** 장군은 덩케르크 포위망으로 최정예 제1군·제7군·DLM 전력을 상실한 절망적 상황 속에서, 1936년 교범의 '선형 연속 전선(Front continu)'을 즉각 폐기하고 솜(Somme) 강~엔(Aisne) 강 전선에 새로운 **'고슴도치 거점 종심 방어(Défense en hérisson / Quadrillage)'** 교리를 긴급 하달하였다(5월 24~26일 지침)(S2, S4, S5). - **수정 내용:** 얇은 1열 "
+      },
+      {
+        "anchor_id": "tb-fr-20-6-2-1940-1945년-분열과-전면-교리-혁신-비시-휴전군-vs-자유프-bdb863",
+        "level": 2,
+        "heading": "6.2 1940~1945년 분열과 전면 교리 혁신 (비시 휴전군 vs 자유프랑스·재건 육군)",
+        "section_role": "general",
+        "prose_paragraphs": 4,
+        "tables": [],
+        "summary_excerpt": "- **비시 휴전군(Armée d'armistice, 1940-07 ~ 1942-11)의 제약과 은밀한 반성:** 휴전협정으로 본토 10만 명·중화기/전차 금지 제약에 묶인 비시 육군은 1940년 패인 조사위원회를 열어 무선통신 부족·1인승 포탑·경직된 지휘를 분석했으나, 실전 기갑·항공 협동 훈련이 금지된 채 1942년 11월 독일군 안톤 작전으로 강제 해산되었다(S7, S8). - **1943~1945년 북아프리카 재건군(Armée d'Afrique · FFL 통합 → 프랑스 제1군·제2기갑사단)의 전면 교리 전환:** 1942"
+      },
+      {
+        "anchor_id": "tb-fr-20-6-3-1939-1940년-개전-시점-프랑스-육군-교리-vs-독일-육군-교-6507f2",
+        "level": 2,
+        "heading": "6.3 1939~1940년 개전 시점 프랑스 육군 교리 vs 독일 육군 교리(DE_20) 핵심 대조표",
+        "section_role": "general",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "비교 항목",
+              "프랑스 육군 교리 (IGU 1936 — Bataille conduite)",
+              "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)",
+              "1940-05 실전 충돌 결과"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "비교 항목": "핵심 전략 전제",
+                "프랑스 육군 교리 (IGU 1936 — Bataille conduite)": "장기 총력전(해상봉쇄 + 1941~42년 물량 총공세) · 인명 절약 (S2, S3)",
+                "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)": "단기 기동 결전 · 포위섬멸전(Kesselschlacht)으로 양면 장기전 회피 (S4, S5)",
+                "1940-05 실전 충돌 결과": "독일의 초고속 종심 돌파가 프랑스의 장기전 시간표 자체를 6주 만에 붕괴시킴"
+              },
+              {
+                "비교 항목": "지휘 철학",
+                "프랑스 육군 교리 (IGU 1936 — Bataille conduite)": "중앙집권 명령형 지휘(Commandement centralisé) · 상부 시간표 준수 (S1, S2)",
+                "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)": "분권형 임무형 지휘(Auftragstaktik) · 현장 선두 지휘(Führen von vorn) (S4, S5)",
+                "1940-05 실전 충돌 결과": "프랑스 의사결정 지연(24~48시간) vs 독일 현장 즉결 판단(수 시간)으로 OODA 루프 완패"
+              },
+              {
+                "비교 항목": "통신 수단",
+                "프랑스 육군 교리 (IGU 1936 — Bataille conduite)": "감청 우려로 유선 전화·전령·신호기 의존 (뱅센 본부 무전기 미설치) (S2, S6)",
+                "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)": "전 지휘부·전 전차·공군연락장교(Flivo) 양방향 무선통신(Funk) 통합 (S4, S5)",
+                "1940-05 실전 충돌 결과": "전선 이동 즉시 유선 절단으로 프랑스 지휘 마비; 독일은 기동 중 실시간 지휘 유지"
+              },
+              {
+                "비교 항목": "기갑 운용 및 포탑",
+                "프랑스 육군 교리 (IGU 1936 — Bataille conduite)": "보병지원전차 대대(과반수) + DLM(정찰) + DCR(급조 돌파) 삼분화 / 1인승 포탑 주류 (S2, S5)",
+                "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)": "독립 제병협동 기갑사단(Panzerdivision) 집중 운용(Schwerpunkt) / 3인승 포탑 표준 (S4, S5)",
+                "1940-05 실전 충돌 결과": "프랑스 전차의 개별 장갑·화력 우위(S35·B1 bis)가 지휘·기동·보급 열세로 무력화됨"
+              },
+              {
+                "비교 항목": "화력 지원 및 공지협동",
+                "프랑스 육군 교리 (IGU 1936 — Bataille conduite)": "지상 야포·중포의 사전 측량 집중 화력 중심(공군 근접지원 체계 미비) (S1, S2)",
+                "독일 육군 교리 (H.Dv. 300 Truppenführung — Bewegungskrieg)": "기동 자주·견인포 + 루프트바페 급강하폭격기(Ju 87) 실시간 근접항공지원 결합 (S4, S5)",
+                "1940-05 실전 충돌 결과": "스당 뫼즈 강 도하 시 독일 슈투카가 지상 포병 전개 시간을 생략시키며 돌파 성공"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      }
+    ],
+    "items": [],
+    "summary": {
+      "total_sections": 19,
+      "by_role": {
+        "doctrine_theory": 3,
+        "command_and_training": 3,
+        "failure_cases": 3,
+        "general": 7,
+        "combat_application": 2,
+        "theory_vs_practice_gap": 1
+      },
+      "total_tables": 3
+    }
+  }
+}

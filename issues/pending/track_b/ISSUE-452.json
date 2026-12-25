@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-452",
+  "registered_date": "2026-12-20",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part4",
+  "topic": "미국 미완성·취소·전후 완공 및 설계 기획안 함정군(Part 4, 10개 함급군) 아카이브 사진·도면 식별자 미확인",
+  "detail": "Part 4 수록 10개 함급군(Montana·Illinois/Kentucky·Hawaii·Reprisal·Saipan·CVA-58 United States·Des Moines·Worcester·Gearing/Tench/Norfolk 취소계보·1920 South Dakota/Lexington 순양전함)의 NHHC·NARA RG 19 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제; NHHC·NARA RG 19 디지털 아카이브 직접 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-452_verified.md"
+}

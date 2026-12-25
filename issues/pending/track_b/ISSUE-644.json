@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-644",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_07-combat-personnel_part3",
+  "topic": "Part 3 주요 격추·특공·피해 수치(해·육군 에이스 격추 과장·카미카제 전과·인디애나폴리스·731부대 희생) 1차 사료 교차검증",
+  "detail": "니시자와 87 vs 103~147기, 이와모토 80 vs 202기, 사카이 28 vs 64기, 시노하라 58기 vs 소련 실손실, 아나부키 30~39 vs 51기, 카미카제 격침 34~47 vs 50~70척대, 731부대 3,000명+ vs 야전 수만~20만+명",
+  "method": "건카메라 미보급·1943년 개인기록 폐지·전후 원장 소각 및 회고록 과장·집계 범위 차이; 영·미·소 상대국 일일 손실 원표 및 NARA/JACAR 1차 원표 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-644_verified.md"
+}

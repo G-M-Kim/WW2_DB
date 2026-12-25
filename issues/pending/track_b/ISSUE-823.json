@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-823",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_14-territory",
+  "topic": "1934 사르라·1935 미비준 아오주 회랑, 1950~60 소말리아 AFIS 신탁 경계 및 참고 문헌 ISBN 확인",
+  "detail": "1934년 영국령 수단 사르라 삼각지대 양도 협정(~9.7만 km²), 1935년 미비준 라발–무솔리니 아오주 회랑 협정(~11.4만 km²), 1949-11-21 유엔 총회 결의 제289호에 따른 이탈리아령 소말리아 신탁통치령(AFIS 1950~1960) 공식 경계·면적(S3·S9) 및 참고 문헌 S1~S10 미확인 ISBN 확인",
+  "method": "UN 공식 결의문·Labanca/Del Boca/Morone(S3·S9) 및 출판 메타데이터 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/italy/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-823_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-947",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_11-military-industry",
+  "topic": "대동방 소개 규모·제183공장 T-34 출고·전시 총생산·랜드리스 기여 비중·강제노동 투입 인원 사료 불일치",
+  "detail": "1941~42 대동방 소개(대형 1,523 vs 총 2,593개·1,000만 vs 1,600~1,700만 명); 제183공장 우랄바곤자보드 T-34 단독 출고(25,266~25,914 vs 확장 35,000대); 소련 전체 전차/자주포(102,800~105,251 vs 108,000~119,000대)·군용기(125,655 vs 136,800~157,000대); 랜드리스 기여 비중(보즈네센스키 4% vs 해리슨 GDP 10%·병목 품목 50~70%+); 베지먠라그·노동군 등 강제노동 군수 투입 인원",
+  "method": "RGAE(4대 군수인민위원회 연도별 출고 원장)·GARF(소개위원회·NKVD 굴라그 건설총국 원장) 1차 문서 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-947_verified.md"
+}

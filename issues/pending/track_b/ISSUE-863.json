@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-863",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part3",
+  "topic": "TsAMO·LKZ/ChKZ 출고 원장, 쿠빈카 122mm 실사격 보고서, 애버딘 KV-1 보고서 및 참고 문헌 P3-S1~P3-S12 대조",
+  "detail": "러시아 국방부 중앙문서보관소(TsAMO, P3-S1), LKZ(레닌그라드)·ChKZ(첼랴빈스크) 공장 출고 원장(Svirin P3-S4/S5·Kolomiets P3-S6), NIIBT 쿠빈카 122mm 실사격 시험 보고서(P3-S12) 및 미 애버딘 시험장 KV-1 보고서(NARA RG 156, P3-S9) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·NIIBT·NARA RG 156·Svirin·Kolomiets 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-863_verified.md"
+}

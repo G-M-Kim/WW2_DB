@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-754",
+  "registered_date": "2026-12-24",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part4",
+  "topic": "IT_04-aircraft_part4 핵심 1차·공식 전사(USAM)·ANR/ICAF 및 시제품 전문서 원문 세부 페이지·ISBN 대조",
+  "detail": "P4-S1(Thompson), P4-S3(Alegi/Ciampaglia Campini N.1), P4-S4(Cernuschi SM.79 ARP·AR.4), P4-S5(독일 공여·프랑스 노획기 대장), P4-S7(D'Amico & Valentini ANR), P4-S8(Dimensione Cielo 시제품편), P4-S9(Re.2007 진위 논쟁 원문), P4-S11(USAM 공식 손실·ICAF 전사) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USAM 공식 전사 및 항공 전문서 원문 직접 열람 후 세부 페이지·시리얼(MM) 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-754_verified.md"
+}

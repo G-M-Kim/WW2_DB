@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-401",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_18-air-bases-start",
+  "topic": "1939-09 null 거점(21번 전시 신설 Class A 콘크리트 기지 / 22번 영연방 자치령·인도·지브롤터 간이장) 검증 및 GB_19 해군기지 경계 정합 확인",
+  "detail": "1939-09 미착공 전시 기지군(21번) 및 독립 자치령 공군(RCAF/RAAF/RNZAF/SAAF)·인도 분산장·지브롤터 North Front 경마장 간이장(700~800m 미만)(22번) 1차 정량 통계 결여로 null 처리; FAA 이관 직후 RNAS 관할 경계 확인 필요",
+  "method": "TNA Kew AIR 2 / ADM 199 및 자치령 공식전사 원문 확인 및 GB_19-naval-bases-start(포츠머스·스캐퍼플로·몰타·지브롤터·싱가포르)와 시설 경계 최종 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-401_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-102",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_11-military-industry_part1",
+  "topic": "체코 3대 군수기업(Škoda·BMM·Waffenwerke Brünn) 및 프랑스 자동차 3사 대독 납품 통계 검증",
+  "detail": "1940~1944년 체코·프랑스 점령지 기업별 연도별 무기·차량 납품 정확한 수량 및 독일 전체 생산 대비 점유율의 1차 원사료 교차 검증 미완료",
+  "method": "BA-MA 군수부 통계 및 점령지 군정청 보고서·체코/프랑스 기업사 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/germany/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-102_verified.md"
+}

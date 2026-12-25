@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-318",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part3",
+  "topic": "타란토·텅스텐·팔렘방(메리디안)·페가수스 교량 공수작전 및 BCATP 131,553명 양성 통계 원문 대조",
+  "detail": "1940-11 타란토(Swordfish), 1944-04 티르피츠 텅스텐(Barracuda 14발 명중), 1945-01 팔렘방 메리디안(Corsair/Hellcat/Avenger/Firefly), 1944-06 페가수스 교량(Horsa 6기), BCATP 131,553명 승무원 양성을 2차 문헌(P3-S3·P3-S5·P3-S6) 기준으로 수록",
+  "method": "TNA Kew ADM/AIR 작전일지 및 캐나다 RCAF 공식사(Hatch P3-S6) 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-318_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-973",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_20-army-doctrine",
+  "topic": "SU_20-army-doctrine 소련 육군 교리·작전술 핵심 학술서(Glantz·House·Svechin·Triandafillov·Isserson·Bellamy·Stahel·Citino) 원문 대조",
+  "detail": "S1(Scott/Corum), S2(Glantz Deep Battle), S3(Svechin Strategy), S4(Triandafillov), S5(Isserson), S6(Glantz Colossus Reborn), S7(Glantz/House When Titans Clashed), S8(Glantz/Zaloga), S9(Bellamy/Shukman), S10(Bellamy Red God of War), S11(Glantz Deception/Operation Mars), S12(Glantz/House Kursk), S13(Beevor), S14(Glantz August Storm), S15(Stahel/Citino) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·영역 원전 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-973_verified.md"
+}

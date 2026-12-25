@@ -1,0 +1,289 @@
+{
+  "doc_id": "GB_10-speech-videos",
+  "seq": 54,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/10-speech-videos.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_10-speech-videos",
+      "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "7232d72d8fdbfff1"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-363",
+      "doc_id": "GB_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-363] 본 문서 수록 16개 영국 전시 연설·영상/음성 사료의 Imperial War Museums(IWM Film & Sound Archive)·BBC Sound Archive(Caversham)·British Pathé·British Movietone·NARA·Library and Archives Canada 공식 카탈로그 ID 및 정확한 러닝타임(초 단위) 원문 조회 후 각 항목 아카이브 ID 보완 및 영상 인적 직접 검증 필요(원문 미열람 원칙에 따라 임의 ID 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-364",
+      "doc_id": "GB_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-364] UK Parliament Hansard 원문(1940-05-13 Vol. 360, 1940-06-04 Vol. 361, 1940-06-18, 1940-08-20 Vol. 364, S8)과 1949년 Decca Records 처칠 사후 재녹음 음원 간의 문구 차이(처칠이 1949년 재녹음 시 일부 구절을 축약·변형한 여부) 및 1940-06-18 BBC 당일 생방송 원고와의 정밀 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-365",
+      "doc_id": "GB_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "linked_sources": [
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-365] 1942년 배우 노먼 셸리(Norman Shelley)의 영국문화원(British Council) 처칠 대역 음반 관련 BBC Written Archives Centre(Caversham, S7) 원문 서신과 1940-06-04 밤 9시 BBC 뉴스 알바 리델(Alvar Lidell) 낭독 스크립트 원문 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-366",
+      "doc_id": "GB_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-366] 1938-09-30 체임벌린 헤스턴 비행장 유성 뉴스릴 대 다우닝가 10번지 창문(\"Peace for our time\") 촬영본의 원본 릴 구분(S1·S4) 및 1945-05-08 VE-Day 처칠 15:00 다우닝가 BBC 방송과 화이트홀 보건부 발코니 군중 연설 원본 필름·음원 동기화 기록(IWM / British Pathé) 원문 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "British Newsreels and the Second World War / Imperial War Museums Film & Sound Collections (체임벌린·처칠·몽고메리·AFPU)",
+      "author": "Anthony Aldgate / Imperial War Museums (IWM)",
+      "date": "1979 ~ 2020",
+      "url_or_id": "IWM Film & Sound Archive / British Universities Film & Video Council (BUFVC)",
+      "locator": "원문 헤스턴 공항·뤼네부르크·VE-Day 뉴스릴 카탈로그 번호 대조 필요",
+      "read_status": "메타데이터 확인 / 2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "British Newsreels and the Second World War / Imperial War Museums Film & Sound Collections (체임벌린·처칠·몽고메리·AFPU)",
+        "작성 주체": "Anthony Aldgate / Imperial War Museums (IWM)",
+        "작성일": "1979 ~ 2020",
+        "URL 또는 식별자": "IWM Film & Sound Archive / British Universities Film & Video Council (BUFVC)",
+        "페이지·표·문서번호": "원문 헤스턴 공항·뤼네부르크·VE-Day 뉴스릴 카탈로그 번호 대조 필요",
+        "열람 상태": "메타데이터 확인 / 2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Roar of the Lion: The Untold Story of Churchill's World War II Speeches (처칠 전시 연설·녹음·여론 정밀 연구)",
+      "author": "Richard Toye",
+      "date": "2013",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-964252-6",
+      "locator": "원문 1940 하원 비녹음·1949 Decca 재녹음·BBC 06-18 생방송·여론조사 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Roar of the Lion: The Untold Story of Churchill's World War II Speeches (처칠 전시 연설·녹음·여론 정밀 연구)",
+        "작성 주체": "Richard Toye",
+        "작성일": "2013",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-964252-6",
+        "페이지·표·문서번호": "원문 1940 하원 비녹음·1949 Decca 재녹음·BBC 06-18 생방송·여론조사 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "In Command of History: Churchill Fighting and Writing the Second World War & Never Give In! (처칠 연설 정본집)",
+      "author": "David Reynolds / Winston S. Churchill (Grandson Ed.)",
+      "date": "2003 / 2004",
+      "url_or_id": "Allen Lane / Bloomsbury",
+      "locator": "원문 Hansard 속기록 대조·1940-06-04 알바 리델 낭독·1941-06-22 콜빌 일화 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "In Command of History: Churchill Fighting and Writing the Second World War & Never Give In! (처칠 연설 정본집)",
+        "작성 주체": "David Reynolds / Winston S. Churchill (Grandson Ed.)",
+        "작성일": "2003 / 2004",
+        "URL 또는 식별자": "Allen Lane / Bloomsbury",
+        "페이지·표·문서번호": "원문 Hansard 속기록 대조·1940-06-04 알바 리델 낭독·1941-06-22 콜빌 일화 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "British Pathé Archive / British Movietone Archive / Projection of Britain (Crown Film Unit · 영국 전시 영화사)",
+      "author": "Anthony Aldgate & Jeffrey Richards / James Chapman",
+      "date": "1994 ~ 2007",
+      "url_or_id": "I. B. Tauris / British Pathé · Movietone Digital Archive",
+      "locator": "원문 5대 뉴스릴 배급·Crown Film Unit·맨션 하우스·화이트홀 발코니 릴 ID 대조 필요",
+      "read_status": "2차 인용 / 메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "British Pathé Archive / British Movietone Archive / Projection of Britain (Crown Film Unit · 영국 전시 영화사)",
+        "작성 주체": "Anthony Aldgate & Jeffrey Richards / James Chapman",
+        "작성일": "1994 ~ 2007",
+        "URL 또는 식별자": "I. B. Tauris / British Pathé · Movietone Digital Archive",
+        "페이지·표·문서번호": "원문 5대 뉴스릴 배급·Crown Film Unit·맨션 하우스·화이트홀 발코니 릴 ID 대조 필요",
+        "열람 상태": "2차 인용 / 메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The War of Words: The History of Broadcasting in the United Kingdom (Vol. III, 1939–1945) & Ministry of Information (MOI)",
+      "author": "Asa Briggs / Ian McLaine",
+      "date": "1970 / 1979",
+      "url_or_id": "Oxford University Press / Allen & Unwin",
+      "locator": "원문 BBC 선전포고·유럽 서비스·브래큰 진실 원칙·로드 호-호 청취율 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The War of Words: The History of Broadcasting in the United Kingdom (Vol. III, 1939–1945) & Ministry of Information (MOI)",
+        "작성 주체": "Asa Briggs / Ian McLaine",
+        "작성일": "1970 / 1979",
+        "URL 또는 식별자": "Oxford University Press / Allen & Unwin",
+        "페이지·표·문서번호": "원문 BBC 선전포고·유럽 서비스·브래큰 진실 원칙·로드 호-호 청취율 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The King's Speech (실제 기록 연구) / King George VI / Clement Attlee (1945 VJ-Day Broadcast)",
+      "author": "Mark Logue & Peter Conradi / John W. Wheeler-Bennett / Kenneth Harris",
+      "date": "1958 ~ 2010",
+      "url_or_id": "Quercus / Macmillan / Weidenfeld & Nicolson",
+      "locator": "원문 1939-09-03 18:00·1944-06-06 21:00 국왕 연설 및 1945-08-15 자정 애틀리 방송 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The King's Speech (실제 기록 연구) / King George VI / Clement Attlee (1945 VJ-Day Broadcast)",
+        "작성 주체": "Mark Logue & Peter Conradi / John W. Wheeler-Bennett / Kenneth Harris",
+        "작성일": "1958 ~ 2010",
+        "URL 또는 식별자": "Quercus / Macmillan / Weidenfeld & Nicolson",
+        "페이지·표·문서번호": "원문 1939-09-03 18:00·1944-06-06 21:00 국왕 연설 및 1945-08-15 자정 애틀리 방송 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Norman Shelley & Churchill Speech Myth Verification (BBC Written Archives Centre / International Churchill Society)",
+      "author": "Richard Langworth / BBC Written Archives Centre (Caversham)",
+      "date": "2000 ~ 2017",
+      "url_or_id": "International Churchill Society (Finest Hour) / BBC WAC",
+      "locator": "원문 1942년 셸리 British Council 녹음 경위 및 1940 BBC 대역설 반박 보고 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Norman Shelley & Churchill Speech Myth Verification (BBC Written Archives Centre / International Churchill Society)",
+        "작성 주체": "Richard Langworth / BBC Written Archives Centre (Caversham)",
+        "작성일": "2000 ~ 2017",
+        "URL 또는 식별자": "International Churchill Society (Finest Hour) / BBC WAC",
+        "페이지·표·문서번호": "원문 1942년 셸리 British Council 녹음 경위 및 1940 BBC 대역설 반박 보고 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "UK Parliament Hansard (Official Report, House of Commons 1938–1945) & The National Archives (TNA Kew INF 1 MOI / CAB 65)",
+      "author": "UK Parliament / MOI / TNA Kew",
+      "date": "1938 ~ 1945",
+      "url_or_id": "Hansard Online (1938~45) · TNA Kew INF 1 · IWM · BBC WAC",
+      "locator": "원문 연설 속기록(Vol. 360·361·364) 및 개별 아카이브 영상·음원 카탈로그 ID 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1Q3IdbbtYlK1lASPR8PAtE93FRZShnJN_oBn52LWtixY/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "UK Parliament Hansard (Official Report, House of Commons 1938–1945) & The National Archives (TNA Kew INF 1 MOI / CAB 65)",
+        "작성 주체": "UK Parliament / MOI / TNA Kew",
+        "작성일": "1938 ~ 1945",
+        "URL 또는 식별자": "Hansard Online (1938~45) · TNA Kew INF 1 · IWM · BBC WAC",
+        "페이지·표·문서번호": "원문 연설 속기록(Vol. 360·361·364) 및 개별 아카이브 영상·음원 카탈로그 ID 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

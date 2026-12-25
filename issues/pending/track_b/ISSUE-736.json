@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-736",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part2",
+  "topic": "Zara급 함별 실측 배수량, 마타판·본 곶 해전 전사자 수, 순양함 EC-3 레이더 장착일 및 Etna급 공정률 대조",
+  "detail": "Zara급 4척별 실측 기준 배수량(11,508~11,900t vs 조약 공표 10,000t); 마타판 곶 해전 전체 전사자(2,300~2,303명 vs 2,400명+) 및 본 곶 해전(약 900명) 함별 명부; Condottieri 후기함(Montecuccoli·Eugenio di Savoia·Abruzzi) 및 Capitani Romani급 EC-3/ter Gufo 레이더 함별 정확한 장착 일자; Capitani Romani급 전시 취역 3척 vs 4척 분류 및 Etna급 1943.9 공정률(50 vs 60%) 대조",
+  "method": "USMM 공식 전사상보, 조선소 건함 기록 및 전사자 명부 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-736_verified.md"
+}

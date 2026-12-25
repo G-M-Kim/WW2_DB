@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-611",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_04-aircraft_part3",
+  "topic": "K5Y 아카톰보·E13A·Ki-57/MC-20·L2D·Ku-8 글라이더 생산량 및 A6M2-K/5-K 중복 집계 경계 대조",
+  "detail": "K5Y(5,591 vs 5,770대), E13A(1,418 vs 1,423대), Ki-57(507 vs 민간 MC-20 포함 515대), L2D(487 vs 수입 DC-3 포함 507대), Ku-8(619 vs 700대), A6M2-K/5-K(515~517대) 제로센 총량 산입 경계 편차",
+  "method": "다수 중소 제작사 분산 양산 원장 소실, 민간 항공사 납품·수입 원형기 합산 기준 및 Part 1 제로센과 Part 3 연습전투기 간 이중 계상 방지 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/japan/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-611_verified.md"
+}

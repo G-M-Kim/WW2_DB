@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-560",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_20-army-doctrine",
+  "topic": "FM 100-5(1941/1944)·FM 100-20(1943)·FM 18-5(1942/1944) 원문 조항·발행일 대조",
+  "detail": "FM 100-5(1941-05-22/1944-06-15판), FM 100-20(1943-07-21 \"동등·상호의존\" 선언), FM 18-5(1942-06/1944-07 개정)의 조항 번호·편제 개편 문구 및 발행일을 메타데이터 확인 상태로 수록",
+  "method": "U.S. War Department 교범 원문(CARL Digital Library, S1) 및 Leavenworth Papers No. 12(Gabel, S5) 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-states/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-560_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-678",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_14-territory",
+  "topic": "1940년 내각통계국 《일본제국통계연감》 및 국세조사 내지·외지 실측 면적 원표 대조",
+  "detail": "내지(382,545 km², 치시마 도서별 세부 포함)·조선(220,788)·대만(35,961)·가라후토(36,090)·관동주(3,462)·남양군도(2,149) 방리→km² 환산 원표 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; e-Stat·NDL 디지털컬렉션 1940 원표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/japan/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-678_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-122",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_15-resources",
+  "topic": "슈페어 1943-11-12 크롬 위기 각서 및 터키·이베리아(포르투갈·스페인) 크롬·텅스텐 공식·밀수 반입량 검증",
+  "detail": "터키 크롬(1943 약 4.6만~5만t, 1944-04 중단) 및 포르투갈·스페인 텅스텐(1941~43 연 3,000~4,000t 정광, 1944-05~06 중단)의 공식 수출·밀수 추산치 및 슈페어 크롬 각서 원문 대조 미완료",
+  "method": "Boelcke(S9) 원문 각서 및 Christian Leitz(S10) 중립국 무역 통계 원문 페이지 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/germany/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-122_verified.md"
+}

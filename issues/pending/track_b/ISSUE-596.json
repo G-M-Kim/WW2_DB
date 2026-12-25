@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-596",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part3",
+  "topic": "방위연구소 전사총서 『海軍軍戦備』·『潜水艦史』·NavTechMisJap(S-01)·JANAC/USSBS·JACAR 함정본부 원문 대조",
+  "detail": "잠수함 10·해방함/소형전투정 6·특공잠수정/자살특공정 5개 함급/기종군 제원 및 손실·격침 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 제31·88·98권(P3-S5)·주일 미 해군기술조사단 보고서(P3-S7)·JANAC/USSBS 보고서(P3-S8)·JACAR 원문 도면(P3-S9) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-596_verified.md"
+}

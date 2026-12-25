@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-428",
+  "registered_date": "2026-12-20",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part3",
+  "topic": "US_01-tanks_part3 수록 10개 시제품·설계 기획안 기종군 NARA/APG/Patton Museum 공식 아카이브 사진 ID 조회",
+  "detail": "Part 3 수록 10개 시제품군(M6·T14·M7·T23·T25E1·T26E5·T28/T95·T29/T30·T32/T34·T92/T93)의 NARA RG 156 / Aberdeen Proving Ground / Patton Museum 공식 카탈로그 사진 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제; NARA·APG·Patton Museum 디지털 아카이브 직접 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-428_verified.md"
+}

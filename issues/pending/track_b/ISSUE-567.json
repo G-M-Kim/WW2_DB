@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-567",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_21-naval-doctrine",
+  "topic": "레이테만 해전 통신 전문·타라와/사이판/오키나와 사전 함포사격 및 LVT 투입 수 원표 대조",
+  "detail": "레이테만 해전 제3/제7함대 통신 전문(\"WHERE IS RPT WHERE IS TASK FORCE THIRTY FOUR\" 등) 및 홀시/스프루언스 판단 논쟁, 타라와(1943-11 사전포격 3시간·사상자 3,000+명)~오키나와 사전 포격 일수·포탄 소모량·LVT 수량을 메타데이터 확인 상태로 수록",
+  "method": "Morison 해군사(S2), Hughes/Carter(S4), USMC 공식사(S6) 1차 사료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-states/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-567_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-656",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_09-scientific-personnel_part2",
+  "topic": "Part 2 수록 공학자 11항목(19명) 및 전시 의학·731부대 연구자 6항목(9명) 생몰·계급 및 1차 사료 원문 대조",
+  "detail": "가와시마 기요시 정확한 몰년 및 USNTMJ 보고서(NARA RG 38), 호리코시·하라 회고록, 포트 데트릭 펠·힐 보고서(NARA RG 153/331), 하바롭스크·요코하마 공판기록 원문 페이지 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문(NARA·JACAR·원서) 대조 후 생몰·페이지 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-656_verified.md"
+}

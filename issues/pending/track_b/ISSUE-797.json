@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-797",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_09-scientific-personnel_part1",
+  "topic": "IT_09 Part 1 수록 학자·연구자 15개 항목(25명) 공식 초상화 아카이브 사진 식별자 조회",
+  "detail": "Part 1 인물표 수록 18개 항목(33명: 페르미·세그레·폰테코르보·아말디·라세티·마요라나·로시·오키알리니·콘베르시·판치니·피치오니·위크·페레티·코르비노·페르시코·볼테라·레비-치비타·카스텔누오보·엔리케스·마르코니·발라우리·사코·티베리오·카라라·베키아키·피코네·카초폴리·로 수르도·베르나르디니·나타·파우세르·파르라바노·M. G. 레비) 공식 초상화 아카이브 사진 식별자 미기입 상태",
+  "method": "Museo Enrico Fermi·Archivio Storico Sapienza·Accademia dei Lincei·CNR·USMM·Fondazione Marconi·Politecnico di Milano·INFN·CERN·LANL·NARA 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-797_verified.md"
+}

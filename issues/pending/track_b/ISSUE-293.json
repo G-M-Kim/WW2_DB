@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-293",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_02-other-armored-vehicles_part1",
+  "topic": "영국·영연방 장륜 정찰차·장갑차(Humber AC·Humber Scout Car·LRC·인도 ACV-IP) 세부 생산량 1차 대조",
+  "detail": "Humber Armoured Car(4,400~4,800 vs 5,200~5,400대), Humber Scout Car(4,102 vs 4,298대), Humber LRC(3,500 vs 3,600대), 인도 ACV-IP(4,500 vs 4,655대) 등 변형·개조분 합산 편차 확인",
+  "method": "AA/지휘차 개조분, 1945 계약 취소분·RAF 직접 납품분 및 타타 철강/조립 인도 기준 차이. TNA Kew WO 194/SUPP 14·Postan(P1-S3)·영연방 대장 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-293_verified.md"
+}

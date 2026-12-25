@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-804",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_10-speech-videos",
+  "topic": "1940-06-10 OVRA 비밀 민심 보고서 원문 및 참고 문헌 S1~S10 세부 페이지·ISBN 대조",
+  "detail": "1940-06-10 팔라초 베네치아 선전포고 당시 경찰청장 보키니(OVRA)·지방장관 비밀 민심 보고서(ACS 원문)와 루체 뉴스릴 편집본 대조, 그리고 S1~S10 참고 문헌(Laura·Brunetta·Monteleone·Caprioli·De Felice·Susmel Opera Omnia·Luzzatto·Smith/Aga Rossi·Fondazione De Gasperi) 원문 세부 페이지·미확인 ISBN 대조",
+  "method": "ACS 원문 및 참고 단행본·공식 아카이브 서지 직접 열람·확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/italy/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-804_verified.md"
+}

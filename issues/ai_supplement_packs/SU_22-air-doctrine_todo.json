@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_22-air-doctrine",
+  "seq": 154,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/22-air-doctrine.md",
+  "generated_at": "2026-12-25T15:39:51Z",
+  "source_parts": [
+    {
+      "title": "SU_22-air-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "19c54c30cb4cb868"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-979",
+      "doc_id": "SU_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-979] (원문검증필요) S1~S16 수록 2차 인용 학술서(Sterrett·Higham·Hardesty/Grinberg·Gordon·Kulikov·Bergström·Schwabedissen·Solonin·Khazanov·Kozhevnikov·Svetlishin·Pokryshkin·Hayward·Moore·Pennington·Krivosheev·Mukhin)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-980",
+      "doc_id": "SU_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-980] (수치불일치) 소련 공군 전시 총손실 106,400기 내 실제 전투 기인 손실 재분류(46,100 vs 55,000~65,000기), 쿠르스크 Il-2 PTAB 단독 독일 전차 격파 정확 수치, 1943 쿠반 공중전 양측 최종 손실 및 베를린/만주 공세 항공군별 일일 출격 소티 수 1차 원장 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-981",
+      "doc_id": "SU_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-981] (아카이브검증필요) TsAMO RF(Fond 35 소련 공군본부) 소장 БУИА-40·БУША-40·БУБА-40·БУИА-43 교범 원문, 1942-05-05 국방인민위원회 명령 제0081호(항공군 창설) 원문 및 각 항공군 일일 손실·격추 대장 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Soviet Air Force Theory, 1918–1945 / Soviet Air Power",
+      "author": "James Sterrett / Robin Higham, Jacob W. Kipp (eds.)",
+      "date": "2007 / 1978",
+      "url_or_id": "Routledge / Westview",
+      "locator": "라프친스키(전술 지원) vs 흐리핀(전략폭격·АОН) 교리 대립, 1937~38 대숙청(알크스니스 처형) 및 교범 변천 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Soviet Air Force Theory, 1918–1945 / Soviet Air Power",
+        "작성 주체": "James Sterrett / Robin Higham, Jacob W. Kipp (eds.)",
+        "작성일": "2007 / 1978",
+        "URL 또는 식별자": "Routledge / Westview",
+        "페이지·표·문서번호": "라프친스키(전술 지원) vs 흐리핀(전략폭격·АОН) 교리 대립, 1937~38 대숙청(알크스니스 처형) 및 교범 변천 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Red Phoenix Rising: The Soviet Air Force in World War II",
+      "author": "Von Hardesty, Ilya Grinberg",
+      "date": "2012",
+      "url_or_id": "University Press of Kansas",
+      "locator": "1941-06 개전 참사, 1942-05 노비코프 항공군(VA) 개혁, 3원 분리 지휘(ВВС/АДД/ПВО), 항공공세 및 전시 진화 종합 표준 연구서 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Red Phoenix Rising: The Soviet Air Force in World War II",
+        "작성 주체": "Von Hardesty, Ilya Grinberg",
+        "작성일": "2012",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "1941-06 개전 참사, 1942-05 노비코프 항공군(VA) 개혁, 3원 분리 지휘(ВВС/АДД/ПВО), 항공공세 및 전시 진화 종합 표준 연구서 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Soviet Air Power in World War 2",
+      "author": "Yefim Gordon",
+      "date": "2008",
+      "url_or_id": "Midland Publishing",
+      "locator": "소련 공군 기종별 운용 교리, Il-2·Yak·La·Pe-2 전술 제원 및 저·중고도 설계 철학 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Soviet Air Power in World War 2",
+        "작성 주체": "Yefim Gordon",
+        "작성일": "2008",
+        "URL 또는 식별자": "Midland Publishing",
+        "페이지·표·문서번호": "소련 공군 기종별 운용 교리, Il-2·Yak·La·Pe-2 전술 제원 및 저·중고도 설계 철학 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Soviet Long-Range Aviation (ADD) / Дальняя авиация СССР",
+      "author": "Viktor Kulikov / A. E. Golovanov (회고록)",
+      "date": "2013 / 2004",
+      "url_or_id": "Osprey / Tsentrpoligraf",
+      "locator": "특수목적항공군(АОН) 해체, 1941-08 베를린 폭격, 1942-03 АДД 창설·Pe-8(93기) 한계 및 1944-12 제18항공군 통합 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Soviet Long-Range Aviation (ADD) / Дальняя авиация СССР",
+        "작성 주체": "Viktor Kulikov / A. E. Golovanov (회고록)",
+        "작성일": "2013 / 2004",
+        "URL 또는 식별자": "Osprey / Tsentrpoligraf",
+        "페이지·표·문서번호": "특수목적항공군(АОН) 해체, 1941-08 베를린 폭격, 1942-03 АДД 창설·Pe-8(93기) 한계 및 1944-12 제18항공군 통합 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Black Cross / Red Star: Air War over the Eastern Front, Vol. 1–4",
+      "author": "Christer Bergström, Andrey Mikhailov",
+      "date": "2000~2006",
+      "url_or_id": "Pacifica / Eagle Editions",
+      "locator": "1941-06-22 첫날 1,200기 손실, 1941~42년 3기 편대·무선 부재 취약성, 스탈린그라드·쿠반·쿠르스크 공중전 양측 원장 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Black Cross / Red Star: Air War over the Eastern Front, Vol. 1–4",
+        "작성 주체": "Christer Bergström, Andrey Mikhailov",
+        "작성일": "2000~2006",
+        "URL 또는 식별자": "Pacifica / Eagle Editions",
+        "페이지·표·문서번호": "1941-06-22 첫날 1,200기 손실, 1941~42년 3기 편대·무선 부재 취약성, 스탈린그라드·쿠반·쿠르스크 공중전 양측 원장 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The Russian Air Force in the Eyes of German Commanders / 22 июня 1941 года",
+      "author": "Walter Schwabedissen / M. S. Solonin, D. B. Khazanov",
+      "date": "1960 / 2006",
+      "url_or_id": "USAF Historical Div. / Yauza",
+      "locator": "독일군 시각의 소련 공군 전술 변화, 1941 리차고프·스무시케비치 숙청 및 소련 공군 전투/비전투 총손실(10.6만 기) 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The Russian Air Force in the Eyes of German Commanders / 22 июня 1941 года",
+        "작성 주체": "Walter Schwabedissen / M. S. Solonin, D. B. Khazanov",
+        "작성일": "1960 / 2006",
+        "URL 또는 식별자": "USAF Historical Div. / Yauza",
+        "페이지·표·문서번호": "독일군 시각의 소련 공군 전술 변화, 1941 리차고프·스무시케비치 숙청 및 소련 공군 전투/비전투 총손실(10.6만 기) 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Советские Военно-Воздушные Силы в Великой Отечественной войне 1941–1945 (소련 공군 공식 전사) / 노비코프 회고록",
+      "author": "M. N. Kozhevnikov / A. A. Novikov",
+      "date": "1977 / 1970",
+      "url_or_id": "Voenizdat / Nauka",
+      "locator": "1942-05-05 명령 제0081호 항공군 창설, 17~18개 항공군·스타브카 예비 항공군단 운용, '항공공세' 3단계 교리 정식화 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Советские Военно-Воздушные Силы в Великой Отечественной войне 1941–1945 (소련 공군 공식 전사) / 노비코프 회고록",
+        "작성 주체": "M. N. Kozhevnikov / A. A. Novikov",
+        "작성일": "1977 / 1970",
+        "URL 또는 식별자": "Voenizdat / Nauka",
+        "페이지·표·문서번호": "1942-05-05 명령 제0081호 항공군 창설, 17~18개 항공군·스타브카 예비 항공군단 운용, '항공공세' 3단계 교리 정식화 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Bagration 1944 / Soviet Air Operations in Deep Battle",
+      "author": "Steven J. Zaloga / David M. Glantz",
+      "date": "1996 / 1991",
+      "url_or_id": "Osprey / Frank Cass",
+      "locator": "1944 바그라티온 5개 항공군(5,300~6,000기·15만+소티) 항공공세 및 육군 전차군 직협 실전 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Bagration 1944 / Soviet Air Operations in Deep Battle",
+        "작성 주체": "Steven J. Zaloga / David M. Glantz",
+        "작성일": "1996 / 1991",
+        "URL 또는 식별자": "Osprey / Frank Cass",
+        "페이지·표·문서번호": "1944 바그라티온 5개 항공군(5,300~6,000기·15만+소티) 항공공세 및 육군 전차군 직협 실전 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Битва за Москву: ПВО и ВВС (모스크바 방공전사)",
+      "author": "N. A. Svetlishin / D. B. Khazanov",
+      "date": "1979 / 2006",
+      "url_or_id": "Nauka / Yauza",
+      "locator": "1941-11 ПВО 독립 사령부 개편, 모스크바 제6방공전투기군단·RUS-2 레이더·고사포 4중 방공망(도심 돌파율 3% 미만) 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Битва за Москву: ПВО и ВВС (모스크바 방공전사)",
+        "작성 주체": "N. A. Svetlishin / D. B. Khazanov",
+        "작성일": "1979 / 2006",
+        "URL 또는 식별자": "Nauka / Yauza",
+        "페이지·표·문서번호": "1941-11 ПВО 독립 사령부 개편, 모스크바 제6방공전투기군단·RUS-2 레이더·고사포 4중 방공망(도심 돌파율 3% 미만) 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Познать себя в бою (포크리시킨 회고록) / Red Star Against the Swastika",
+      "author": "A. I. Pokryshkin / Vasily Emelianenko",
+      "date": "1986 / 2005",
+      "url_or_id": "DOSAAF / Greenhill",
+      "locator": "1943 쿠반 공중전 '고도–속도–기동–화력' 공식, 2기 편대(Пара)·고도계단(Этажерка)·'자유 사냥' 전술 혁신 실전 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Познать себя в бою (포크리시킨 회고록) / Red Star Against the Swastika",
+        "작성 주체": "A. I. Pokryshkin / Vasily Emelianenko",
+        "작성일": "1986 / 2005",
+        "URL 또는 식별자": "DOSAAF / Greenhill",
+        "페이지·표·문서번호": "1943 쿠반 공중전 '고도–속도–기동–화력' 공식, 2기 편대(Пара)·고도계단(Этажерка)·'자유 사냥' 전술 혁신 실전 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Air Power on the Eastern Front (스탈린그라드·쿠반·쿠르스크 공중전)",
+      "author": "Joel S. A. Hayward / Christer Bergström",
+      "date": "1998 / 2007",
+      "url_or_id": "Univ. Press of Kansas / Chevron",
+      "locator": "1942~43 스탈린그라드 공중 봉쇄(독일 수송기 488~495기 격추), 쿠반 무선유도관(Авианаводчик) 및 쿠르스크 제공권 장악 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Air Power on the Eastern Front (스탈린그라드·쿠반·쿠르스크 공중전)",
+        "작성 주체": "Joel S. A. Hayward / Christer Bergström",
+        "작성일": "1998 / 2007",
+        "URL 또는 식별자": "Univ. Press of Kansas / Chevron",
+        "페이지·표·문서번호": "1942~43 스탈린그라드 공중 봉쇄(독일 수송기 488~495기 격추), 쿠반 무선유도관(Авианаводчик) 및 쿠르스크 제공권 장악 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Il-2 Shturmovik: Red Avenger / Штурмовик Ил-2",
+      "author": "Jason Nicholas Moore / Oleg Rastrenin",
+      "date": "2015 / 2007",
+      "url_or_id": "Fonthill / Eksmo",
+      "locator": "Il-2 슈투르모비크(36,183기 생산) 저공 CAS 교리, '방어원(Круг)' 전술 및 1943 쿠르스크 PTAB 대전차 집속탄 운용 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Il-2 Shturmovik: Red Avenger / Штурмовик Ил-2",
+        "작성 주체": "Jason Nicholas Moore / Oleg Rastrenin",
+        "작성일": "2015 / 2007",
+        "URL 또는 식별자": "Fonthill / Eksmo",
+        "페이지·표·문서번호": "Il-2 슈투르모비크(36,183기 생산) 저공 CAS 교리, '방어원(Круг)' 전술 및 1943 쿠르스크 PTAB 대전차 집속탄 운용 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Wings, Women, and War: Soviet Airwomen in World War II Combat",
+      "author": "Reina Pennington",
+      "date": "2001",
+      "url_or_id": "University Press of Kansas",
+      "locator": "제586/587/588(제46근위) 여성항공연대 편성 및 Po-2 '밤의 마녀들' 야간 무음 활강 교란 폭격 교리 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Wings, Women, and War: Soviet Airwomen in World War II Combat",
+        "작성 주체": "Reina Pennington",
+        "작성일": "2001",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "제586/587/588(제46근위) 여성항공연대 편성 및 Po-2 '밤의 마녀들' 야간 무음 활강 교란 폭격 교리 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "Berlin 1945 / The Soviet Strategic Offensive in Manchuria, 1945",
+      "author": "Antony Beevor / David M. Glantz",
+      "date": "2002 / 2003",
+      "url_or_id": "Viking / Frank Cass",
+      "locator": "1945-04 베를린 ~7,500기(9.1만+소티) 집중 지원 및 1945-08 만주 3개 항공군(~5,000기+) 제6근위전차군 공수 급유·공수 강습 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "Berlin 1945 / The Soviet Strategic Offensive in Manchuria, 1945",
+        "작성 주체": "Antony Beevor / David M. Glantz",
+        "작성일": "2002 / 2003",
+        "URL 또는 식별자": "Viking / Frank Cass",
+        "페이지·표·문서번호": "1945-04 베를린 ~7,500기(9.1만+소티) 집중 지원 및 1945-08 만주 3개 항공군(~5,000기+) 제6근위전차군 공수 급유·공수 강습 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century / Lend-Lease Aircraft in the USSR",
+      "author": "G. F. Krivosheev (ed.) / M. Yu. Mukhin",
+      "date": "1997 / 2006",
+      "url_or_id": "Greenhill / ROSSPEN",
+      "locator": "소련 공군 전시 총손실 106,400기(전투 46,100 vs 비전투 60,300기) 공식 통계 및 랜드리스 항공기(~1.8만 기)·항공유(40~57%) 기여 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Soviet Casualties and Combat Losses in the Twentieth Century / Lend-Lease Aircraft in the USSR",
+        "작성 주체": "G. F. Krivosheev (ed.) / M. Yu. Mukhin",
+        "작성일": "1997 / 2006",
+        "URL 또는 식별자": "Greenhill / ROSSPEN",
+        "페이지·표·문서번호": "소련 공군 전시 총손실 106,400기(전투 46,100 vs 비전투 60,300기) 공식 통계 및 랜드리스 항공기(~1.8만 기)·항공유(40~57%) 기여 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 공군본부 VVS Fond 35 교범·명령 제0081호 및 일일 손실 원장)",
+      "author": "TsAMO RF (Подольск)",
+      "date": "1936~1945",
+      "url_or_id": "TsAMO RF Fond 35 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "БУИА/БУША/БУБА-40·БУИА-43 원문, 1942-05-05 명령 제0081호 원문 및 항공군별 일일 출격·손실·격추 대장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1OUkbzXwC03YeYchIPdCgvzMDg3YEZ-dJfuvL1Ajbg6g/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 공군본부 VVS Fond 35 교범·명령 제0081호 및 일일 손실 원장)",
+        "작성 주체": "TsAMO RF (Подольск)",
+        "작성일": "1936~1945",
+        "URL 또는 식별자": "TsAMO RF Fond 35 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "БУИА/БУША/БУБА-40·БУИА-43 원문, 1942-05-05 명령 제0081호 원문 및 항공군별 일일 출격·손실·격추 대장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

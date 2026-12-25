@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-692",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_17-industrial-centers-end",
+  "topic": "1945년 일본 항공기 지하 터널 분산 공장군 실제 공작기계 이전 대수 및 완제품 산출량 대조",
+  "detail": "나카지마 아사카와·오야 채석장 터널, 미쓰비시 미즈시마(06-22 피폭)·지하 분산 및 마쓰시로 대본영 지하호의 실제 이전 공작기계 수(10~20%), 지하 완성 면적 및 1945년 7~8월 지하 완제품 실제 산출량(계획 대비 10~20% 미만) 1차 통계 검증 필요",
+  "method": "군수성 기록 및 USSBS Japanese Aircraft Industry Report 원표 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/japan/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-692_verified.md"
+}

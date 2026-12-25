@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-695",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_18-air-bases-start",
+  "topic": "1941-12-08 대만(다카오·타이난·헤이토) 및 남부 인도차이나(사이공·투다우못) 개전 전개 기수 대조",
+  "detail": "《전사총서》 남부 불인 합산 약 580~600기(육군 제3비행집단 450 + 해군 제22항전 130~150) vs 영연방 전사 초기 직접 투입 450~500기 편차, 및 대만 제11항공함대·제5비행집단 개별 기지별 가동 기수·활주로 제원 1차 대조 필요",
+  "method": "《비도공략작전》·《말래진공작전》 부대 배치 원표 및 영연방 공식전사 교차 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-695_verified.md"
+}

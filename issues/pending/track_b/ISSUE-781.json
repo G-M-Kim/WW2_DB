@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-781",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part2",
+  "topic": "이탈리아 해군 제독·Decima MAS 지휘관 보직 일자·Roma 전사자·파르마/보르게세 재판 판결문 대조",
+  "detail": "Part 2 수록 해군 수뇌부·함대 제독·Decima MAS 지휘관(카바냐리·리카르디·산소네티·캄피오니·이아키노·베르가미니·다 자라·카타네오·토스카노·데 쿠르텐·마스케르파·보르게세)의 정확한 보직 취임·해임 일자, 1943-09-09 전함 Roma 최종 전사자 수(1,352 vs 1,393명), 1944-05-24 파르마 특별재판소(캄피오니·마스케르파) 판결문 및 1949년 로마 보르게세 재판 판결문 원문 대조",
+  "method": "USMM Uomini della Marina·공식 전사, O'Hara·Greene/Massignani·Aga-Rossi 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-781_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-840",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_19-naval-bases-start",
+  "topic": "타란토·라스페치아·나폴리·제노바·베네치아·트리에스테·팔레르모 건선거 유효 치수 원표 대조",
+  "detail": "이탈리아 해군 전사편찬국(USMM, S1·S4) 및 영국 해군본부 지리핸드북(Admiralty NID B.R. 517, S8) 원문에서 타란토(프린치페 디 나폴리 독 246 vs 250m + 부유독 GO 1)·라스페치아(석조독 6기, 215m급)·나폴리(바치노 그란데 335 vs 349m)·제노바(제4호 독 270 vs 280m)·베네치아(제3호 독 250m)·트리에스테·팔레르모(172m)·메시나(150m)·리보르노(138m)의 정확한 건선거 유효 길이·폭·수심 원표 대조",
+  "method": "USMM 공창 사료(S4)·Admiralty NID B.R. 517(S8) 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-840_verified.md"
+}

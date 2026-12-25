@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-338",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part3",
+  "topic": "1943 퀘벡 협정 파견 과학자단·1941 페니실린 NRRL 이관 및 판잔드럼/디즈니 폭탄 1차 보고서 대조",
+  "detail": "퀘벡 협정 로스앨러모스·오크리지 영국 파견 과학자 정확 명단(19~25명+), 1941-06 플로리·히틀리 피오리아 NRRL 기술 이전 기록, 1944-01 판잔드럼 웨스트워드 호 시험 및 1945-02~04 디즈니 폭탄 미 제8공군 158발 실전 보고서 원문 미대조",
+  "method": "TNA Kew(CAB 126·ADM 1·AVIA 15), Gowing(P3-S4), Lax(P3-S5), Pawle(P3-S7) 및 NARA USAAF 기록 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-338_verified.md"
+}

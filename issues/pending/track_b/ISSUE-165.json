@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-165",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part1",
+  "topic": "FR_03-naval-vessels_part1 수록 13개 프랑스 대형 수상함급 아카이브 사진 식별자 미확인",
+  "detail": "Part 1 수록 13개 함급군(전함·항모·수상기모함·중/경순양함)의 프랑스 ECPAD·SHD Marine, 미국 NARA, 영국 IWM 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD·SHD Marine·NARA·IWM 디지털 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-165_verified.md"
+}

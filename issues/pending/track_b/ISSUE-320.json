@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-320",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part1",
+  "topic": "Sten 총생산(375~450만 정)·No. 4/No. 5 전시 완성량 및 Welrod 생산량(2,800 vs 14,000정) 1차 대조",
+  "detail": "Sten 기관단총(보수 375~400만 vs 광의 450~460만 정), No. 4(전시 410~500만 정+)·No. 5(총 251,136정 중 1945-08 이전 완성량), Welrod 소음권총(전시 BSA 1차 ~2,800정 vs 전후 포함 추계 14,000정) 편차 확인",
+  "method": "분산 하청 예비부품·캐나다/뉴질랜드 합산, 종전 후 생산분 절단선, SOE 기밀 조달 기록 유실 차이. TNA Kew SUPP 4/WO 185·Postan(P1-S2)·Skennerton(P1-S4)·Laidler(P1-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-320_verified.md"
+}

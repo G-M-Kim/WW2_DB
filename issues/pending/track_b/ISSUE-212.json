@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-212",
+  "registered_date": "2026-12-18",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part3",
+  "topic": "FR_07-combat-personnel 검증 항목",
+  "detail": "- ISSUE-212: 1944년 FFI 무장 병력 시계열 집계(10만 vs 30~40만), 1944-07 베르코르 고원 희생자(600~840명) 세부 내역, 밀리스·LVF·SS 샤를마뉴 중복 제거 순인원, 해방기 숙청(Épuration) IHTP 전국 통계(약 9,000~10,500명) 및 1945-04-29 앙리 페네 기사철십자훈장 BA-MA 원부 등재 여부 1차 사료 교차검증 필요",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-212_verified.md"
+}

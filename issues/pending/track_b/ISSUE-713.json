@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-713",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_22-air-doctrine",
+  "topic": "1945-08-15 종전 시점 본토 결전용 보존 특공기·작전기 수(5,350기 vs 10,000~12,700기) 대조",
+  "detail": "대본영 결호작전 계획·Richard Frank 추산 가용 특공기 약 5,350기(본토 총 가용기 약 10,000~12,700기) vs USSBS 실전 즉각 가동 가능기 절반 이하 평가 간 기종별·가동률별 1차 원표 대조 필요",
+  "method": "대본영 종전 시점 보유기 원표 및 GHQ 접수 보고서(NARA) 직접 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-713_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-576",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_01-tanks_part2",
+  "topic": "방위연구소 전사총서·미 육군 아베딘 보고서(NARA RG 156)·TM-E 30-480·하라 토미오 원문 대조",
+  "detail": "제식 중형전차 6·시제 중형전차 4·해군 수륙양용/육군 도하 4개 기종군의 제원·연도별 생산량·47mm/75mm 관통 수치를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 『陸軍軍戦備』(P2-S4)·미 육군 병기국 노획 보고서(P2-S7)·TM-E 30-480(P2-S1)·하라 토미오(P2-S5) 원문 직접 열람으로 수치 교차검증 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/japan/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-576_verified.md"
+}

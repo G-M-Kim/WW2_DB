@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-193",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_05-infantry-equipment_part3",
+  "topic": "프랑스 수류탄·총류탄·지뢰·화염방사기·개인 장구류·통신장비 및 시제품(MAS-40·CR39·Brandt 120mm) 1차 대조",
+  "detail": "F1·OF 37·VB 총류탄·Mle 1936 지뢰(20~40만+발)·Mle 1935/39 지뢰·Schilt 화염방사기·Adrian Mle 26·ANP 31·ER 40/17 무전기 실보급률 및 MAS-40(약 50정)·CR39 시제 수량과 독일 노획(Beutewaffen) 수치를 2차 인용·메타데이터 기준으로 수록",
+  "method": "SHD Vincennes/Châtellerault 병기국·조병창 원장·Ferrard·Huon·OKH D 50 원문 직접 열람으로 페이지·표번호 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/france/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-193_verified.md"
+}

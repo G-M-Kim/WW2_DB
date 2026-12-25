@@ -1,0 +1,316 @@
+{
+  "doc_id": "FR_12-population",
+  "seq": 34,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/12-population.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_12-population",
+      "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "bc5e733dcbd118f8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-238",
+      "doc_id": "FR_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-238] (원문검증필요) SGF 1936년 국세조사(S1), INSEE 1946년 국세조사(S2), INED 전시 인구동태(S3) 및 핵심 학술서(S4~S9)의 원문 직접 열람을 통해 정확한 표 번호·페이지 및 1941~1944년 87개 주 행정통계 대 90개 주 복원 추계의 연도별 보정 수치 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-239",
+      "doc_id": "FR_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-239] (수치 불일치) 1940년 프랑스 전역 정규군 전사자(전통적 92,000명 대 SHD 재검증 58,000~85,000명) 및 제2차 세계대전 프랑스 전체 직접 사망자(55만~60만 명)의 세부 부문별(식민지군·연합군 공습 민간인·말그레-누·해방기 숙청) 1차 공문서(SHD / INSEE) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-240",
+      "doc_id": "FR_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-240] (수치 불일치) 독일 본토 파견 프랑스 노동력(전쟁포로 PG·전환포로 Transformés·릴레브·STO·강제수용소 이송자)의 중복 제거 순인원 및 본토 내 토트 기구(OT)·S-Betriebe 동원 인원의 독일·비시 1차 노동통계(BA-MA / Archives nationales) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-241",
+      "doc_id": "FR_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-241] (검증 대기) 프랑스 식민지 제국(알제리·모로코·튀니지·AOF·AEF·인도차이나·마다가스카르 등)의 1936~1945년 권역별 인구 추계 및 1939~1945년 식민지군 징집·전사·포로 학살(1940년 세네갈 저격병 학살 및 1944년 티아로예 사건 등) 세부 1차 사료(SHD / ANOM) 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Résultats statistiques du recensement général de la population effectué le 8 mars 1936",
+      "author": "프랑스 일반통계국 (Statistique générale de la France, SGF)",
+      "date": "1938~1944",
+      "url_or_id": "Imprimerie nationale (Paris), SGF 공식 인구조사 보고서",
+      "locator": "본토 90개 주 법정·현재인구·연령·외국인·경제활동인구 총괄표 (세부 페이지 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Résultats statistiques du recensement général de la population effectué le 8 mars 1936",
+        "작성 주체": "프랑스 일반통계국 (Statistique générale de la France, SGF)",
+        "작성일": "1938~1944",
+        "URL 또는 식별자": "Imprimerie nationale (Paris), SGF 공식 인구조사 보고서",
+        "페이지·표·문서번호": "본토 90개 주 법정·현재인구·연령·외국인·경제활동인구 총괄표 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Résultats statistiques du recensement général de la population effectué le 10 mars 1946",
+      "author": "프랑스 국립통계경제연구소 (INSEE)",
+      "date": "1948~1953",
+      "url_or_id": "Imprimerie nationale / PUF (Paris), INSEE 공식 인구조사 보고서",
+      "locator": "1946년 본토 90개 주 총인구 및 1936년 대비 변동표 (세부 페이지 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Résultats statistiques du recensement général de la population effectué le 10 mars 1946",
+        "작성 주체": "프랑스 국립통계경제연구소 (INSEE)",
+        "작성일": "1948~1953",
+        "URL 또는 식별자": "Imprimerie nationale / PUF (Paris), INSEE 공식 인구조사 보고서",
+        "페이지·표·문서번호": "1946년 본토 90개 주 총인구 및 1936년 대비 변동표 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Mouvement de la population en France au cours de la guerre 1939–1945 및 Annuaire statistique de la France",
+      "author": "프랑스 국립인구학연구소 (INED) / INSEE",
+      "date": "1946~1951",
+      "url_or_id": "학술지 Population 및 INSEE 통계연보 공식 간행물",
+      "locator": "1939~1946년 연도별 출생·사망·초과사망·전쟁손실 재추계 (세부 호수·페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Mouvement de la population en France au cours de la guerre 1939–1945 및 Annuaire statistique de la France",
+        "작성 주체": "프랑스 국립인구학연구소 (INED) / INSEE",
+        "작성일": "1946~1951",
+        "URL 또는 식별자": "학술지 Population 및 INSEE 통계연보 공식 간행물",
+        "페이지·표·문서번호": "1939~1946년 연도별 출생·사망·초과사망·전쟁손실 재추계 (세부 호수·페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Histoire de la population française, Tome 4: De 1914 à nos jours",
+      "author": "Jacques Dupâquier (편)",
+      "date": "1988",
+      "url_or_id": "Presses Universitaires de France (PUF), ISBN 978-2-13-042070-5",
+      "locator": "제1차 대전 공허한 세대·1939~1945 전시 인구동태·전후 베이비붐 장 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Histoire de la population française, Tome 4: De 1914 à nos jours",
+        "작성 주체": "Jacques Dupâquier (편)",
+        "작성일": "1988",
+        "URL 또는 식별자": "Presses Universitaires de France (PUF), ISBN 978-2-13-042070-5",
+        "페이지·표·문서번호": "제1차 대전 공허한 세대·1939~1945 전시 인구동태·전후 베이비붐 장 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944",
+      "author": "Robert O. Paxton",
+      "date": "1972 (개정 2001)",
+      "url_or_id": "Columbia University Press, ISBN 978-0-231-12469-0",
+      "locator": "비시 체제 노동동원·릴레브·STO·슈페어-비슐론 협정·유대인 박해 분석 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944",
+        "작성 주체": "Robert O. Paxton",
+        "작성일": "1972 (개정 2001)",
+        "URL 또는 식별자": "Columbia University Press, ISBN 978-0-231-12469-0",
+        "페이지·표·문서번호": "비시 체제 노동동원·릴레브·STO·슈페어-비슐론 협정·유대인 박해 분석 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "France: The Dark Years, 1940–1944",
+      "author": "Julian Jackson",
+      "date": "2001",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820706-1",
+      "locator": "1940년 엑소드·본토 분할 구역·전쟁포로·STO 기피자·FFI·말그레-누·숙청 통계 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "France: The Dark Years, 1940–1944",
+        "작성 주체": "Julian Jackson",
+        "작성일": "2001",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820706-1",
+        "페이지·표·문서번호": "1940년 엑소드·본토 분할 구역·전쟁포로·STO 기피자·FFI·말그레-누·숙청 통계 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Le Mémorial de la déportation des Juifs de France (및 Vichy-Auschwitz)",
+      "author": "Serge Klarsfeld",
+      "date": "1978 (개정 2012)",
+      "url_or_id": "Association des Fils et Filles des Déportés Juifs de France (FFDJF)",
+      "locator": "프랑스 내 유대인 추방자 75,721명 수송열차별 명부 및 생존율 집계 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Le Mémorial de la déportation des Juifs de France (및 Vichy-Auschwitz)",
+        "작성 주체": "Serge Klarsfeld",
+        "작성일": "1978 (개정 2012)",
+        "URL 또는 식별자": "Association des Fils et Filles des Déportés Juifs de France (FFDJF)",
+        "페이지·표·문서번호": "프랑스 내 유대인 추방자 75,721명 수송열차별 명부 및 생존율 집계 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "La Main-d'œuvre française exploitée par le IIIe Reich / Histoire du STO",
+      "author": "Patrice Arnaud / Raphaël Spina",
+      "date": "2003 / 2017",
+      "url_or_id": "CRHQ (Caen) / Éditions Perrin",
+      "locator": "독일 파견 프랑스 노동력(PG·전환포로·지원자·릴레브·STO) 인원·사망 추계 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "La Main-d'œuvre française exploitée par le IIIe Reich / Histoire du STO",
+        "작성 주체": "Patrice Arnaud / Raphaël Spina",
+        "작성일": "2003 / 2017",
+        "URL 또는 식별자": "CRHQ (Caen) / Éditions Perrin",
+        "페이지·표·문서번호": "독일 파견 프랑스 노동력(PG·전환포로·지원자·릴레브·STO) 인원·사망 추계 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "France, Soldiers and Africa 및 SHD 식민지군·해방군 전력 연구",
+      "author": "Anthony Clayton / Service historique de la Défense (SHD)",
+      "date": "1988 / 2000s",
+      "url_or_id": "Brassey's / SHD Vincennes",
+      "locator": "1939~1945년 북아프리카·서아프리카·식민지군 동원 및 1944년 백인화 통계 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_12-population",
+        "drive_url": "https://docs.google.com/document/d/1ooGI4Xu1uq6JBxvlRktCpO9tFNRf4KLB_FOhlEGRX4o/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "France, Soldiers and Africa 및 SHD 식민지군·해방군 전력 연구",
+        "작성 주체": "Anthony Clayton / Service historique de la Défense (SHD)",
+        "작성일": "1988 / 2000s",
+        "URL 또는 식별자": "Brassey's / SHD Vincennes",
+        "페이지·표·문서번호": "1939~1945년 북아프리카·서아프리카·식민지군 동원 및 1944년 백인화 통계 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

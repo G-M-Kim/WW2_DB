@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-422",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part2",
+  "topic": "Hunnicutt 《Pershing》·《Sherman》 및 NARA RG 156 병기국 월간 인수표 원문 대조(M26·M36·M40 생산량)",
+  "detail": "M26 퍼싱 1,436대(1945-08 종전) vs 2,202대(1945-10 마감), M36 기본형 1,298 vs 1,413대(B1 187·B2 724대 포함 총 2,324대, M10 차체 재활용 중복 주의), M40 311대(종전) vs 418대(1945 말) 월별 공장 인수표 2차 인용 수록",
+  "method": "Hunnicutt(P2-S1·S3) 원문 부록표 및 NARA RG 156(P2-S7) 병기국 인수 기록 직접 열람 후 열람 상태 및 정밀 수치 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-422_verified.md"
+}

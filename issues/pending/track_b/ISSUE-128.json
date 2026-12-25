@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-128",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_17-industrial-centers-end",
+  "topic": "USSBS Report No. 3 및 분야·지역별 보고서(S1) 1945-03~05 주요 공업단지 파괴율·출하량 원문 대조",
+  "detail": "1945년 봄 루르·대베를린·중부독일·함부르크·카셀·푈리츠·브뤽스 등 24개 거점의 물리적 파괴율(%)·월간 석탄/철강/합성석유 출하량 수치를 2차 인용 상태로 수록",
+  "method": "USSBS Report No. 3 및 Oil/Transportation/Area Studies Division 원문 직접 열람으로 표 번호·페이지·수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/germany/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-128_verified.md"
+}

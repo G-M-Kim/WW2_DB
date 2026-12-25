@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-911",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part1",
+  "topic": "자국산 레이더(RUS-2s·SON-2·Gneis-2) 대 영미 랜드리스(2,000 vs 2,500기+), 자국 무전기(20만 vs 25만+) 및 Tamir 소나 출고량 대조",
+  "detail": "소련 자국산 레이더(RUS-2s ~600·SON-2 124~130·Gneis-2 ~230·Gyuis-1 ~30기) 대 영·미 랜드리스 레이더(2,000기+ vs 2,500기+) 세부 품목별 대조, 자국산 군용 무전기 전시 총생산량(20만 vs 25만 대+) 및 해군 Tamir 소나 정확 출고량 원표 대조",
+  "method": "GKO 레이더위원회·NKES 출고 원장 및 미·영 랜드리스 선적 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-911_verified.md"
+}

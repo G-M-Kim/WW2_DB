@@ -1,0 +1,526 @@
+{
+  "doc_id": "JP_08-political-personnel",
+  "seq": 96,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/08-political-personnel.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_08-political-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "50226ad9e1710e39"
+    },
+    {
+      "title": "JP_08-political-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "fa3bbc9242ff1bb2"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-646",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-646: Part 1 수록 천황·궁중 중신·전시 내각총리대신·외교관 20개 항목(27명)의 정확한 취임·사임 일자, 어전회의 발언 및 도쿄재판 판결문 원문(《기도 고이치 일기》, 《쇼와 천황 실록》, IMTFE 판결문, 마루야마·빅스·프랭크 원서) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-647",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-647: Part 1 수록 일본 주요 정치 인물 20개 항목(27명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL 근대일본인의 초상, JACAR 아시아역사자료센터, NARA·궁내청 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-648",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-648: Part 1 핵심 사학사·외교 사료 논쟁(쇼와 천황 《독백록》 대 《실록》 대조, 1941-12-07 14개 항목 통첩 주미 대사관 타자 지연 경위 MAGIC 원문, 1945-07-28 스즈키 '묵살' 기자회견 원문 속기, 히로타 고키 도쿄재판 6:5 판결문 원문) 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-649",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-649: Part 2 수록 전시경제·혁신관료·군무국장·총독·의회/우익/치안/반전 인물 18개 항목(26명)의 정확한 보직 일자, 법정 판결 및 1차 사료 원문(NDL 제국의회 회의록, IMTFE A급 28명 판결문, Chalmers Johnson·John Dower 원서, 사법성 조르게 사건 기록) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-650",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-650: Part 2 수록 일본 정치·관료·의회·반전 인물 18개 항목(26명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL 근대일본인의 초상, JACAR, NARA 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-651",
+      "doc_id": "JP_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-651: Part 2 주요 통계·사료 논쟁(1942 익찬선거 비추천 85석 원내 흡수 추이, 1940 사이토 제명 표결 기권자 세부 명단, 도쿄재판 종신형 16명 가석방·사면 일자 원표, 1948-12-24 스가모 석방 19명 GHQ 법무국 원문, 오자키·조르게 첩보 대 소련 극동사단 이동 일자 대조) 1차 사료 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "現代政治の思想と行動 (현대정치의 사상과 행동 — '초국가주의의 논리와 심리'·'군국지배자의 정신형태')",
+      "author": "마루야마 마사오 (丸山眞男)",
+      "date": "1946~1956 (1964 증보판)",
+      "url_or_id": "未来社 (Miraisha)",
+      "locator": "'무책임의 체계' 개념 및 도쿄재판 피고인 심문 분석 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "現代政治の思想と行動 (현대정치의 사상과 행동 — '초국가주의의 논리와 심리'·'군국지배자의 정신형태')",
+        "작성 주체": "마루야마 마사오 (丸山眞男)",
+        "작성일": "1946~1956 (1964 증보판)",
+        "URL 또는 식별자": "未来社 (Miraisha)",
+        "페이지·표·문서번호": "'무책임의 체계' 개념 및 도쿄재판 피고인 심문 분석 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "木戸幸一日記 (기도 고이치 일기) 및 昭和天皇独白録 (쇼와 천황 독백록)",
+      "author": "기도 고이치 / 데라사키 히데나리 기록",
+      "date": "1930~1945 / 1946 (1966·1990 간행)",
+      "url_or_id": "東京大学出版会 / 文藝春秋",
+      "locator": "1941-10 도조 지명 경위·어전회의·1945-08 성단 원문 일자·페이지 직접 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "木戸幸一日記 (기도 고이치 일기) 및 昭和天皇独白録 (쇼와 천황 독백록)",
+        "작성 주체": "기도 고이치 / 데라사키 히데나리 기록",
+        "작성일": "1930~1945 / 1946 (1966·1990 간행)",
+        "URL 또는 식별자": "東京大学出版会 / 文藝春秋",
+        "페이지·표·문서번호": "1941-10 도조 지명 경위·어전회의·1945-08 성단 원문 일자·페이지 직접 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Hirohito and the Making of Modern Japan & 昭和天皇実録 (쇼와 천황 실록)",
+      "author": "Herbert P. Bix / 일본 궁내청 (宮内庁)",
+      "date": "2000 / 2014~2019",
+      "url_or_id": "HarperCollins / 東京書籍 (전 19권)",
+      "locator": "쇼와 천황의 전시 작전 개입·고노에 상주문 반응·1945년 종전 지연 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Hirohito and the Making of Modern Japan & 昭和天皇実録 (쇼와 천황 실록)",
+        "작성 주체": "Herbert P. Bix / 일본 궁내청 (宮内庁)",
+        "작성일": "2000 / 2014~2019",
+        "URL 또는 식별자": "HarperCollins / 東京書籍 (전 19권)",
+        "페이지·표·문서번호": "쇼와 천황의 전시 작전 개입·고노에 상주문 반응·1945년 종전 지연 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Tokyo War Crimes Trial (극동국제군사재판소 판결문 및 속기록)",
+      "author": "극동국제군사재판소 (IMTFE)",
+      "date": "1946~1948",
+      "url_or_id": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+      "locator": "도조·히로타(6:5 표결)·기도·히라누마·고이소·도고·시게미쓰·오시마·시라토리 판결 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Tokyo War Crimes Trial (극동국제군사재판소 판결문 및 속기록)",
+        "작성 주체": "극동국제군사재판소 (IMTFE)",
+        "작성일": "1946~1948",
+        "URL 또는 식별자": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+        "페이지·표·문서번호": "도조·히로타(6:5 표결)·기도·히라누마·고이소·도고·시게미쓰·오시마·시라토리 판결 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Japan's Decision for War: Records of the 1941 Policy Conferences & Japan's Decision to Surrender",
+      "author": "Nobutaka Ike (편역) / Robert J. C. Butow",
+      "date": "1967 / 1954",
+      "url_or_id": "Stanford University Press",
+      "locator": "1941년 연락회의·어전회의 속기록 및 1945년 스즈키·도고·기도 종전 공작 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Japan's Decision for War: Records of the 1941 Policy Conferences & Japan's Decision to Surrender",
+        "작성 주체": "Nobutaka Ike (편역) / Robert J. C. Butow",
+        "작성일": "1967 / 1954",
+        "URL 또는 식별자": "Stanford University Press",
+        "페이지·표·문서번호": "1941년 연락회의·어전회의 속기록 및 1945년 스즈키·도고·기도 종전 공작 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Tojo and the Coming of the War / Konoe Fumimaro: A Political Biography / Emperor Hirohito and Shōwa Japan",
+      "author": "Robert J. C. Butow / Yoshitake Oka / Stephen S. Large",
+      "date": "1961 / 1983 / 1992",
+      "url_or_id": "Princeton Univ. Press / Univ. of Tokyo Press / Routledge",
+      "locator": "도조·고노에·쇼와 천황 전기적 사실 및 '입헌군주 대 능동적 지도자' 논쟁 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Tojo and the Coming of the War / Konoe Fumimaro: A Political Biography / Emperor Hirohito and Shōwa Japan",
+        "작성 주체": "Robert J. C. Butow / Yoshitake Oka / Stephen S. Large",
+        "작성일": "1961 / 1983 / 1992",
+        "URL 또는 식별자": "Princeton Univ. Press / Univ. of Tokyo Press / Routledge",
+        "페이지·표·문서번호": "도조·고노에·쇼와 천황 전기적 사실 및 '입헌군주 대 능동적 지도자' 논쟁 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Downfall: The End of the Imperial Japanese Empire & The Magic Background of Pearl Harbor",
+      "author": "Richard B. Frank / U.S. Department of Defense",
+      "date": "1999 / 1977~1978",
+      "url_or_id": "Random House / U.S. Government Printing Office (Vol. 1~5)",
+      "locator": "1941-12-07 14개 항목 통첩 지연, 오시마 MAGIC 해독, 1945-07 '묵살(Mokusatsu)' 파동 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Downfall: The End of the Imperial Japanese Empire & The Magic Background of Pearl Harbor",
+        "작성 주체": "Richard B. Frank / U.S. Department of Defense",
+        "작성일": "1999 / 1977~1978",
+        "URL 또는 식별자": "Random House / U.S. Government Printing Office (Vol. 1~5)",
+        "페이지·표·문서번호": "1941-12-07 14개 항목 통첩 지연, 오시마 MAGIC 해독, 1945-07 '묵살(Mokusatsu)' 파동 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "日本近現代史辞典 / 昭和史の天皇 / 時代の一面 (도고 시게노리 회고록)",
+      "author": "하타 이쿠히코 등 / 도고 시게노리",
+      "date": "1952 / 2000년대",
+      "url_or_id": "東洋経済新報社 / 原書房 등",
+      "locator": "11개 전시 내각 총리·외무대신 정확한 취임/사임 일자 및 생몰년 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "日本近現代史辞典 / 昭和史の天皇 / 時代の一面 (도고 시게노리 회고록)",
+        "작성 주체": "하타 이쿠히코 등 / 도고 시게노리",
+        "작성일": "1952 / 2000년대",
+        "URL 또는 식별자": "東洋経済新報社 / 原書房 등",
+        "페이지·표·문서번호": "11개 전시 내각 총리·외무대신 정확한 취임/사임 일자 및 생몰년 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "現代政治の思想と行動 / 昭和史 (쇼와사) / 日本のファシズム",
+      "author": "마루야마 마사오 / 도야마 시게키 등 / 이토 다카시",
+      "date": "1946~1980년대",
+      "url_or_id": "未来社 / 岩波新書 / 講談社",
+      "locator": "'위로부터의 파시즘', 대정익찬회·혁신관료·익찬선거(1942) 분석 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "現代政治の思想と行動 / 昭和史 (쇼와사) / 日本のファシズム",
+        "작성 주체": "마루야마 마사오 / 도야마 시게키 등 / 이토 다카시",
+        "작성일": "1946~1980년대",
+        "URL 또는 식별자": "未来社 / 岩波新書 / 講談社",
+        "페이지·표·문서번호": "'위로부터의 파시즘', 대정익찬회·혁신관료·익찬선거(1942) 분석 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "MITI and the Japanese Miracle: The Growth of Industrial Policy, 1925–1975 & 岸信介 (기시 노부스케 연구)",
+      "author": "Chalmers Johnson / 하라 요시히사 (原彬久)",
+      "date": "1982 / 1995",
+      "url_or_id": "Stanford Univ. Press / 岩波新書",
+      "locator": "만주국 혁신관료(기시·호시노) → 상공성/군수성 → 전후 통산성(MITI)·55년 체제 연속성 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "MITI and the Japanese Miracle: The Growth of Industrial Policy, 1925–1975 & 岸信介 (기시 노부스케 연구)",
+        "작성 주체": "Chalmers Johnson / 하라 요시히사 (原彬久)",
+        "작성일": "1982 / 1995",
+        "URL 또는 식별자": "Stanford Univ. Press / 岩波新書",
+        "페이지·표·문서번호": "만주국 혁신관료(기시·호시노) → 상공성/군수성 → 전후 통산성(MITI)·55년 체제 연속성 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Embracing Defeat: Japan in the Wake of World War II",
+      "author": "John W. Dower",
+      "date": "1999",
+      "url_or_id": "W. W. Norton & Company",
+      "locator": "도쿄재판 A급 28명 처우, 1945-10 GHQ 인권 지령(미키 기요시 옥사), 냉전 역코스(기시 석방) 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Embracing Defeat: Japan in the Wake of World War II",
+        "작성 주체": "John W. Dower",
+        "작성일": "1999",
+        "URL 또는 식별자": "W. W. Norton & Company",
+        "페이지·표·문서번호": "도쿄재판 A급 28명 처우, 1945-10 GHQ 인권 지령(미키 기요시 옥사), 냉전 역코스(기시 석방) 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The Tokyo War Crimes Trial (IMTFE 판결문 및 공판속기록)",
+      "author": "극동국제군사재판소 (IMTFE)",
+      "date": "1946~1948",
+      "url_or_id": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+      "locator": "A급 전범 28명 전원 죄목·양형·가석방/옥사 기록(무토·호시노·가야·스즈키·미나미·사토·오카·하시모토·오카와) 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The Tokyo War Crimes Trial (IMTFE 판결문 및 공판속기록)",
+        "작성 주체": "극동국제군사재판소 (IMTFE)",
+        "작성일": "1946~1948",
+        "URL 또는 식별자": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+        "페이지·표·문서번호": "A급 전범 28명 전원 죄목·양형·가석방/옥사 기록(무토·호시노·가야·스즈키·미나미·사토·오카·하시모토·오카와) 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "帝国議会衆議院議事速記録 (제75회 제국의회 사이토 다카오 반군 연설 · 국가총동원법 '다마레' 사건 속기록)",
+      "author": "대일본제국 의회 중의원 사무국",
+      "date": "1938-03 / 1940-02~03",
+      "url_or_id": "국립국회도서관(NDL) 제국의회 회의록 검색 시스템",
+      "locator": "사이토 다카오 1940-02-02 연설(삭제분 포함)·03-07 제명 표결(296:7) 및 사토 겐료 1938-03-03 발언 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "帝国議会衆議院議事速記録 (제75회 제국의회 사이토 다카오 반군 연설 · 국가총동원법 '다마레' 사건 속기록)",
+        "작성 주체": "대일본제국 의회 중의원 사무국",
+        "작성일": "1938-03 / 1940-02~03",
+        "URL 또는 식별자": "국립국회도서관(NDL) 제국의회 회의록 검색 시스템",
+        "페이지·표·문서번호": "사이토 다카오 1940-02-02 연설(삭제분 포함)·03-07 제명 표결(296:7) 및 사토 겐료 1938-03-03 발언 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 조선총독부 전시동원 사료",
+      "author": "Louise Young / 미즈노 나오키 등",
+      "date": "1998 / 2000년대",
+      "url_or_id": "Univ. of California Press / 岩波書店",
+      "locator": "만주국 통제경제 및 미나미 지로·고이소·아베 조선총독부 황민화·창씨개명·징병제 사료 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 조선총독부 전시동원 사료",
+        "작성 주체": "Louise Young / 미즈노 나오키 등",
+        "작성일": "1998 / 2000년대",
+        "URL 또는 식별자": "Univ. of California Press / 岩波書店",
+        "페이지·표·문서번호": "만주국 통제경제 및 미나미 지로·고이소·아베 조선총독부 황민화·창씨개명·징병제 사료 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "An Instance of Treason: Ozaki Hotsumi and the Sorge Spy Ring",
+      "author": "Chalmers Johnson",
+      "date": "1964 (1990 개정판)",
+      "url_or_id": "Stanford University Press",
+      "locator": "오자키 호쓰미·리하르트 조르게 첩보망 활동 및 1941년 일본 남진 정보 보고 원문(사법성 형사국 기록) 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "An Instance of Treason: Ozaki Hotsumi and the Sorge Spy Ring",
+        "작성 주체": "Chalmers Johnson",
+        "작성일": "1964 (1990 개정판)",
+        "URL 또는 식별자": "Stanford University Press",
+        "페이지·표·문서번호": "오자키 호쓰미·리하르트 조르게 첩보망 활동 및 1941년 일본 남진 정보 보고 원문(사법성 형사국 기록) 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "昭和特高弾圧史 / 抵抗の新聞人 桐生悠々 / 矢内原忠雄伝",
+      "author": "아카시 히로타카·마쓰우라 소조 / 오타 마사타카 등",
+      "date": "1975~1990년대",
+      "url_or_id": "太平出版社 / 岩波書店",
+      "locator": "아베 겐키 특고 탄압, 미키 기요시 옥사, 야나이바라·기류·도쿠다·노사카 반전 활동 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fMcyBIMkA6N5lchefeKjkEVH-E06qZJ35Y5iGJfdCro/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "昭和特高弾圧史 / 抵抗の新聞人 桐生悠々 / 矢内原忠雄伝",
+        "작성 주체": "아카시 히로타카·마쓰우라 소조 / 오타 마사타카 등",
+        "작성일": "1975~1990년대",
+        "URL 또는 식별자": "太平出版社 / 岩波書店",
+        "페이지·표·문서번호": "아베 겐키 특고 탄압, 미키 기요시 옥사, 야나이바라·기류·도쿠다·노사카 반전 활동 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-645",
+      "doc_id": "JP_08-political-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Ps4ccSM4HAyMfyDCbcIkmqydoucprObeIVqhfL0xVrg/edit"
+      }
+    }
+  ]
+}

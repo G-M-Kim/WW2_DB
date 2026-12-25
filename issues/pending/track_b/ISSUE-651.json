@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-651",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_08-political-personnel_part2",
+  "topic": "Part 2 주요 통계·사료 논쟁(1942 익찬선거 비추천 85석 원내 흡수·사이토 제명 기권자·A급 종신형 옥사/가석방·1948-12-24 석방 19명·조르게 첩보 평가) 1차 사료 교차검증",
+  "detail": "1942 익찬선거 비추천 85석 vs 순수 잔존 비판파 30~40명, 사이토 제명 반대 7 vs 기권/불참 140~160여 명, A급 종신형 옥사 3명 vs 병보석 직후 사망 포함 4~5명, 1948-12-24 스가모 석방 19명 GHQ 법무국 기록, 조르게 첩보와 소련 극동사단 이동 일자 대조",
+  "method": "원내 교섭단체 재편·구금/가석방 분류 기준·냉전 역코스 문서 및 소련 GRU/스타브카 1차 원표 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-651_verified.md"
+}

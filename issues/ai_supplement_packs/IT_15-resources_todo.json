@@ -1,0 +1,350 @@
+{
+  "doc_id": "IT_15-resources",
+  "seq": 125,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/15-resources.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "46ea13695989d653"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-824",
+      "doc_id": "IT_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-824: ISTAT 《Annuario Statistico Italiano》(1938~1943) 및 전후 《Sommario di statistiche storiche》(S1·S10)의 1938~1945년 조강·선철·철광석·술치스/아르사 석탄·갈탄·보크사이트·1차 알루미늄·수력전력·수은·유황 연도별 공식 원표 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-825",
+      "doc_id": "IT_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-825: 카를로 파바그로사 《Perché perdemmo la guerra》(1946)의 1939-08-26 '몰리브덴 목록' 전 품목 원문 수량, 1940-06 개전 시점 육·해·공 3군별 석유·고무·합금철 비축 원표, 그리고 1940~1943년 루마니아 석유 및 알바니아 데볼리 원유 연도별 실제 도착량(USMM·Fabbriguerra, S2·S5) 직접 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-826",
+      "doc_id": "IT_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-826: 1940-03 독·이 석탄협정 및 1940~1943년 알프스 횡단(브레네로·고타르트·타르비시오) 월별 독일 석탄 인도 실적(Raspin, S6), 그리고 1943-09~1945-04 북부 이탈리아 독일 RuK(한스 라이어스)의 보크사이트·알루미늄·수은·유황·기계 설비 대독 반출 총계(Klinkhammer·Scherner, S8) 원사료 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-827",
+      "doc_id": "IT_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-827: SAIGS 페라라·테르니 합성고무 공장(1942~44) 실제 연도별 생산량(S4), 알바니아 불키저·그리스 점령지 크롬 광산 채굴·대이탈리아/대독 배분량 및 사르데냐 텅스텐 생산 원표(S7), 1938~1945년 밀 수확량·도시 1일 빵 배급 규정 원문(S9) 및 S1~S10 미확인 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Annuario Statistico Italiano (1938~1943) & Sommario di statistiche storiche dell'Italia (광업·철강·전력·무역 원표)",
+      "author": "ISTAT (Istituto Centrale di Statistica)",
+      "date": "1938~1958",
+      "url_or_id": "ISTAT (Roma) 공식 간행물",
+      "locator": "1938~45 조강(2,323→395천 MT)·선철·철광석·석탄/갈탄·보크사이트(571천 MT)·알루미늄(48.2천 MT)·수력(207억 kWh)·수은 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Annuario Statistico Italiano (1938~1943) & Sommario di statistiche storiche dell'Italia (광업·철강·전력·무역 원표)",
+        "작성 주체": "ISTAT (Istituto Centrale di Statistica)",
+        "작성일": "1938~1958",
+        "URL 또는 식별자": "ISTAT (Roma) 공식 간행물",
+        "페이지·표·문서번호": "1938~45 조강(2,323→395천 MT)·선철·철광석·석탄/갈탄·보크사이트(571천 MT)·알루미늄(48.2천 MT)·수력(207억 kWh)·수은 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Perché perdemmo la guerra (왜 우리는 전쟁에서 패배했는가) & La preparazione economica dell'Italia",
+      "author": "Carlo Favagrossa (전시생산차관) / Fortunato Minniti",
+      "date": "1946 / 1978~2000",
+      "url_or_id": "Rizzoli / FrancoAngeli / Il Mulino",
+      "locator": "1939-08-26 '몰리브덴 목록'(1,700만 톤·열차 17,000량), 개전 비축량·원자재 80~85% 해상 의존·Fabbriguerra 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Perché perdemmo la guerra (왜 우리는 전쟁에서 패배했는가) & La preparazione economica dell'Italia",
+        "작성 주체": "Carlo Favagrossa (전시생산차관) / Fortunato Minniti",
+        "작성일": "1946 / 1978~2000",
+        "URL 또는 식별자": "Rizzoli / FrancoAngeli / Il Mulino",
+        "페이지·표·문서번호": "1939-08-26 '몰리브덴 목록'(1,700만 톤·열차 17,000량), 개전 비축량·원자재 80~85% 해상 의존·Fabbriguerra 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Economic History of Italy 1860–1990 & L'economia italiana nel periodo fascista / Autarchia",
+      "author": "Vera Zamagni / Gianni Toniolo / Rolf Petri",
+      "date": "1993~2001",
+      "url_or_id": "Oxford Univ. Press / Il Mulino / Laterza",
+      "locator": "1936 자급자족(Autarchia) 정책, AGIP·ANIC·ACAI·IRI·SNIA·SAIGS 투자·생산성 및 식량 '밀의 전투' 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Economic History of Italy 1860–1990 & L'economia italiana nel periodo fascista / Autarchia",
+        "작성 주체": "Vera Zamagni / Gianni Toniolo / Rolf Petri",
+        "작성일": "1993~2001",
+        "URL 또는 식별자": "Oxford Univ. Press / Il Mulino / Laterza",
+        "페이지·표·문서번호": "1936 자급자족(Autarchia) 정책, AGIP·ANIC·ACAI·IRI·SNIA·SAIGS 투자·생산성 및 식량 '밀의 전투' 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "La politica economica del fascismo & L'industria italiana nella Seconda guerra mondiale",
+      "author": "Valerio Castronovo / Luciano Segreto / Franco Amatori",
+      "date": "1980~2000s",
+      "url_or_id": "Einaudi / Laterza / Il Mulino",
+      "locator": "SAIGS 페라라·테르니 합성고무 공장(1942 가동·생산량), SNIA 라니탈/레이온, 구리 공출 및 Cogefag~Miproguerra 조직사 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "La politica economica del fascismo & L'industria italiana nella Seconda guerra mondiale",
+        "작성 주체": "Valerio Castronovo / Luciano Segreto / Franco Amatori",
+        "작성일": "1980~2000s",
+        "URL 또는 식별자": "Einaudi / Laterza / Il Mulino",
+        "페이지·표·문서번호": "SAIGS 페라라·테르니 합성고무 공장(1942 가동·생산량), SNIA 라니탈/레이온, 구리 공출 및 Cogefag~Miproguerra 조직사 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (전시 연료 통계) & Oil and War (Italian Petroleum Supply)",
+      "author": "Ufficio Storico Marina Militare (USMM) / Matteo Pizzigallo / Robert Goralski & Russell Freeburg",
+      "date": "1950s~1987",
+      "url_or_id": "USMM / Giuffrè / William Morrow",
+      "locator": "1940-06 해군 중유 비축(160만~180만 MT), 알바니아 데볼리 유전(12만~16만 MT), 루마니아 대이탈리아 할당량 및 1942 함대 연료 마비 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (전시 연료 통계) & Oil and War (Italian Petroleum Supply)",
+        "작성 주체": "Ufficio Storico Marina Militare (USMM) / Matteo Pizzigallo / Robert Goralski & Russell Freeburg",
+        "작성일": "1950s~1987",
+        "URL 또는 식별자": "USMM / Giuffrè / William Morrow",
+        "페이지·표·문서번호": "1940-06 해군 중유 비축(160만~180만 MT), 알바니아 데볼리 유전(12만~16만 MT), 루마니아 대이탈리아 할당량 및 1942 함대 연료 마비 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The Economics of World War II: Italy & L'economia di guerra italiana (1940–1943)",
+      "author": "Vera Zamagni (in Mark Harrison ed.) / Raspin (The Italian War Economy 1940–1943)",
+      "date": "1986 / 1998",
+      "url_or_id": "Garland / Cambridge Univ. Press",
+      "locator": "1940-03 독·이 석탄협정(연 1,000만~1,200만 MT 알프스 철도 수송), 조강·선철·고철 수급 및 1940~43년 전시 경제 결산 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The Economics of World War II: Italy & L'economia di guerra italiana (1940–1943)",
+        "작성 주체": "Vera Zamagni (in Mark Harrison ed.) / Raspin (The Italian War Economy 1940–1943)",
+        "작성일": "1986 / 1998",
+        "URL 또는 식별자": "Garland / Cambridge Univ. Press",
+        "페이지·표·문서번호": "1940-03 독·이 석탄협정(연 1,000만~1,200만 MT 알프스 철도 수송), 조강·선철·고철 수급 및 1940~43년 전시 경제 결산 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Il sistema minerario italiano, AMMI & L'industria dell'alluminio e delle leghe leggere in Italia",
+      "author": "Roberto Maiocchi / Rolf Petri / Marco Bertilorenzi",
+      "date": "1990s~2015",
+      "url_or_id": "FrancoAngeli / Il Mulino / Routledge",
+      "locator": "이스트리아·풀리아 보크사이트(57만 MT), INA·SAVA 알루미늄(48.2천 MT), 알바니아 불키저 크롬(2만~4만 MT), 사르데냐 텅스텐·아연·수은 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Il sistema minerario italiano, AMMI & L'industria dell'alluminio e delle leghe leggere in Italia",
+        "작성 주체": "Roberto Maiocchi / Rolf Petri / Marco Bertilorenzi",
+        "작성일": "1990s~2015",
+        "URL 또는 식별자": "FrancoAngeli / Il Mulino / Routledge",
+        "페이지·표·문서번호": "이스트리아·풀리아 보크사이트(57만 MT), INA·SAVA 알루미늄(48.2천 MT), 알바니아 불키저 크롬(2만~4만 MT), 사르데냐 텅스텐·아연·수은 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "L'occupazione tedesca in Italia (1943–1945) — RuK (Hans Leyers) 자원 수탈 통계",
+      "author": "Lutz Klinkhammer / Maximiliane Rieder / Jonas Scherner",
+      "date": "1993~2012",
+      "url_or_id": "Bollati Boringhieri / Oldenbourg",
+      "locator": "1943-09~1945-04 북부 이탈리아 독일 RuK 석탄 공급 축소 및 보크사이트·알루미늄·수은·유황·기계 설비 대독 반출 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "L'occupazione tedesca in Italia (1943–1945) — RuK (Hans Leyers) 자원 수탈 통계",
+        "작성 주체": "Lutz Klinkhammer / Maximiliane Rieder / Jonas Scherner",
+        "작성일": "1993~2012",
+        "URL 또는 식별자": "Bollati Boringhieri / Oldenbourg",
+        "페이지·표·문서번호": "1943-09~1945-04 북부 이탈리아 독일 RuK 석탄 공급 축소 및 보크사이트·알루미늄·수은·유황·기계 설비 대독 반출 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "La fame in Italia (1940–1945): Razionamento, mercato nero e 'Battaglia del grano'",
+      "author": "Stefano Cavazza / Daniele Gagliani / Miriam Mafai",
+      "date": "1987~2000s",
+      "url_or_id": "Mondadori / Il Mulino / Carocci",
+      "locator": "1938 밀 810만 MT→1943~45 급락, 1942~44 도시 빵 배급량(1일 150~200g) 및 1943-03 북부 파업 식량 배경 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "La fame in Italia (1940–1945): Razionamento, mercato nero e 'Battaglia del grano'",
+        "작성 주체": "Stefano Cavazza / Daniele Gagliani / Miriam Mafai",
+        "작성일": "1987~2000s",
+        "URL 또는 식별자": "Mondadori / Il Mulino / Carocci",
+        "페이지·표·문서번호": "1938 밀 810만 MT→1943~45 급락, 1942~44 도시 빵 배급량(1일 150~200g) 및 1943-03 북부 파업 식량 배경 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "International Historical Statistics: Europe 1750–2005 & Comparative WWII War Economies",
+      "author": "B. R. Mitchell / Mark Harrison (편집)",
+      "date": "1998 / 2007",
+      "url_or_id": "Palgrave Macmillan / Cambridge Univ. Press",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 석유·조강·석탄·고무·알루미늄 미터톤 환산 비교 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1DNBHcEes2ZQXqMaA4Jsr819MpsQS-ho-P968GmCPDKU/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "International Historical Statistics: Europe 1750–2005 & Comparative WWII War Economies",
+        "작성 주체": "B. R. Mitchell / Mark Harrison (편집)",
+        "작성일": "1998 / 2007",
+        "URL 또는 식별자": "Palgrave Macmillan / Cambridge Univ. Press",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 석유·조강·석탄·고무·알루미늄 미터톤 환산 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

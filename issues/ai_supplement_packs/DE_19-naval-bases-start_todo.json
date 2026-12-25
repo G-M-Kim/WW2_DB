@@ -1,0 +1,269 @@
+{
+  "doc_id": "DE_19-naval-bases-start",
+  "seq": 19,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/19-naval-bases-start.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_19-naval-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "d1e3449e0385bde5"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-136",
+      "doc_id": "DE_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S2",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-136] BA-MA RM 7(해군전쟁지도부 전투일지 S3) 및 Lohmann & Hildebrand(S2)·Breyer(S5) 원문 직접 열람을 통한 킬·빌헬름스하펜·함부르크·브레머하펜의 1939-09-01 당일 가동 건선거·부유독 개별 길이(m)·폭(m)·최대 부양 톤수 및 지하 중유 저장 용량(톤) 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-137",
+      "doc_id": "DE_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S3",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-137] 스비네뮌데·필라우·쿠크스하펜·브룬스뷔텔코크·헬골란트 5개 중급 작전 군항의 1939-09-01 당일 주둔 전대(구축함·어뢰정·소해정·기뢰부설함) 전투서열 및 해안포대 구경·문수 1차 기록(S2·S3·S6) 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-138",
+      "doc_id": "DE_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-138] 1939-09 시점 null 처리된 도나우강 하천함대 기지(린츠·빈 Donauflottille) 및 발트·북해 소규모 임시 정박지군(콜베르크·슈톨프뮌데·뷔줌 등)의 개전 당시 물리적 계류·수리·연료 인프라 1차 아카이브(BA-MA RM 7·RM 45) 확인 후 점수 확정 또는 null 유지 판정 필요."
+    },
+    {
+      "issue_id": "ISSUE-139",
+      "doc_id": "DE_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-139] 1939년 3월 합병된 메멜(Memel) 항의 1939-09-01 기준 독일 해군 시설 개보수 진척도(해안포대 배치 완료 시점 및 잠수함·경함정 보급 능력) 1차 사료(S2·S3) 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Die deutschen Kriegsschiffe 1815–1945 (Bd. 1~8) 및 Chronik des Seekrieges 1939–1945",
+      "author": "Erich Gröner / Jürgen Rohwer & Gerhard Hümmelchen",
+      "date": "1982~1994 / 1968",
+      "url_or_id": "Bernard & Graefe Verlag / Bibliothek für Zeitgeschichte (Württ. Landesbibliothek)",
+      "locator": "원문 함정 건조·취역 및 1939-09 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Bd. 1~8) 및 Chronik des Seekrieges 1939–1945",
+        "작성 주체": "Erich Gröner / Jürgen Rohwer & Gerhard Hümmelchen",
+        "작성일": "1982~1994 / 1968",
+        "URL 또는 식별자": "Bernard & Graefe Verlag / Bibliothek für Zeitgeschichte (Württ. Landesbibliothek)",
+        "페이지·표·문서번호": "원문 함정 건조·취역 및 1939-09 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Die Organisation der Kriegsmarine 1935–1945 (및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+      "author": "Walter Lohmann & Hans H. Hildebrand / MGFA (Klaus A. Maier 등)",
+      "date": "1956~1964 / 1979",
+      "url_or_id": "Podzun Verlag / Deutsche Verlags-Anstalt (DVA)",
+      "locator": "Marinestation der Ostsee/Nordsee 편제·기지 목록 원문 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Die Organisation der Kriegsmarine 1935–1945 (및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+        "작성 주체": "Walter Lohmann & Hans H. Hildebrand / MGFA (Klaus A. Maier 등)",
+        "작성일": "1956~1964 / 1979",
+        "URL 또는 식별자": "Podzun Verlag / Deutsche Verlags-Anstalt (DVA)",
+        "페이지·표·문서번호": "Marinestation der Ostsee/Nordsee 편제·기지 목록 원문 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Kriegstagebuch der Seekriegsleitung 1939–1945, Teil A, Bd. 1 (1939년 8~9월)",
+      "author": "독일 해군전쟁지도부(SKL) / Werner Rahn & Gerhard Schreiber (ed.)",
+      "date": "1939-08~09 (간행 1988)",
+      "url_or_id": "BA-MA RM 7 / Mittler & Sohn Verlag",
+      "locator": "1939-08~09 개전 기지·출격 원문 일지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Kriegstagebuch der Seekriegsleitung 1939–1945, Teil A, Bd. 1 (1939년 8~9월)",
+        "작성 주체": "독일 해군전쟁지도부(SKL) / Werner Rahn & Gerhard Schreiber (ed.)",
+        "작성일": "1939-08~09 (간행 1988)",
+        "URL 또는 식별자": "BA-MA RM 7 / Mittler & Sohn Verlag",
+        "페이지·표·문서번호": "1939-08~09 개전 기지·출격 원문 일지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Hitler's U-Boat War: The Hunters 1939–1942 (및 Gerhard Koop & Klaus-Peter Schmolke, Battleships of the Bismarck/Scharnhorst Class)",
+      "author": "Clay Blair / Michael Salewski (Die deutsche Seekriegsleitung 1935–1945)",
+      "date": "1996 / 1970",
+      "url_or_id": "Random House / Bernard & Graefe Verlag",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Hitler's U-Boat War: The Hunters 1939–1942 (및 Gerhard Koop & Klaus-Peter Schmolke, Battleships of the Bismarck/Scharnhorst Class)",
+        "작성 주체": "Clay Blair / Michael Salewski (Die deutsche Seekriegsleitung 1935–1945)",
+        "작성일": "1996 / 1970",
+        "URL 또는 식별자": "Random House / Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Die deutschen Kriegshäfen und Marinestützpunkte (및 Eberhard Rössler, Geschichte des deutschen U-Bootbaus; Siegfried Breyer, Die deutsche Kriegsmarine 1935–1945)",
+      "author": "Siegfried Breyer / Eberhard Rössler",
+      "date": "1985~1996",
+      "url_or_id": "Podzun-Pallas / Bernard & Graefe Verlag",
+      "locator": "기지별 건선거·갑문·공창 제원 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Die deutschen Kriegshäfen und Marinestützpunkte (및 Eberhard Rössler, Geschichte des deutschen U-Bootbaus; Siegfried Breyer, Die deutsche Kriegsmarine 1935–1945)",
+        "작성 주체": "Siegfried Breyer / Eberhard Rössler",
+        "작성일": "1985~1996",
+        "URL 또는 식별자": "Podzun-Pallas / Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "기지별 건선거·갑문·공창 제원 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "U-Boot-Bunker im Zweiten Weltkrieg (및 Claude Fröhle & Hans-Jürgen Kühn, Hochseefestung Helgoland)",
+      "author": "Jak P. Mallmann Showell / Claude Fröhle & Hans-Jürgen Kühn",
+      "date": "2002 / 1998",
+      "url_or_id": "Naval Institute Press / Fröhle-Kühn (헬골란트 후머셰레·Elbe 17·유보트 벙커 착공 시점 검증)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "U-Boot-Bunker im Zweiten Weltkrieg (및 Claude Fröhle & Hans-Jürgen Kühn, Hochseefestung Helgoland)",
+        "작성 주체": "Jak P. Mallmann Showell / Claude Fröhle & Hans-Jürgen Kühn",
+        "작성일": "2002 / 1998",
+        "URL 또는 식별자": "Naval Institute Press / Fröhle-Kühn (헬골란트 후머셰레·Elbe 17·유보트 벙커 착공 시점 검증)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Die Kriegsmarinewerft Wilhelmshaven 1918–1945",
+      "author": "Friedrich-Wilhelm Lüttmann / G. Koop",
+      "date": "1990s",
+      "url_or_id": "Bernard & Graefe Verlag (빌헬름스하펜 공창 건선거·제3/제4갑문 제원)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Die Kriegsmarinewerft Wilhelmshaven 1918–1945",
+        "작성 주체": "Friedrich-Wilhelm Lüttmann / G. Koop",
+        "작성일": "1990s",
+        "URL 또는 식별자": "Bernard & Graefe Verlag (빌헬름스하펜 공창 건선거·제3/제4갑문 제원)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

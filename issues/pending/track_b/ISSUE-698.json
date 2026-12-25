@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-698",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_19-naval-bases-start",
+  "topic": "1941-12 일본 4대 진수부 및 민간 대형조선소 건선거(Dry Dock) 정밀 치수 1차 원표 대조",
+  "detail": "구레 제4호 독(유효 314m/전장 331m×45m)·요코스카 제6호 독(유효 317m/전장 335m×45m)·사세보 제7호 독(340~342m×34~35m)·마이즈루 제3호 독 및 나가사키/고베/요코하마/우라가 민간 건선거의 1941-12 기준 정밀 유효 길이·폭·수심·입거 배수량 대조 필요",
+  "method": "《구레·요코스카·사세보·마이즈루 해군공창사》 및 USNTMJ 건선거 보고서(NARA/NHHC) 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-698_verified.md"
+}

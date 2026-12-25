@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-475",
+  "registered_date": "2026-12-20",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part3",
+  "topic": "미국 보병 폭발물·장구·통신·시제기군(Part 3, 16개 기종군) 아카이브 사진 식별자 미확인",
+  "detail": "Part 3 수록 16개 기종군(Mk 2/M15·M7/M9A1·M1/M6/M2 지뢰·M2-2 화염방사기·방갈로어/C2·M1 철모·M1943 피복·C/K-레이션·SCR-300/536·KA-BAR/M1 총검·T20/T26/M2 Hyde/T24/T44/3.5인치 바주카)의 NARA RG 92/111/156/175·Springfield Armory NHS·Army Signal Museum 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제; NARA·조병창·통신박물관 디지털 아카이브 직접 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-475_verified.md"
+}

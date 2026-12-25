@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-464",
+  "registered_date": "2026-12-20",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part4",
+  "topic": "US_04-aircraft 검증 항목",
+  "detail": "- [ISSUE-464] 《Army Air Forces Statistical Digest (1945-12)》(P4-S4), WPB 최종 보고서(NARA RG 179 — P4-S6), 랜드리스 국별 인도표(NARA RG 18/169 — P4-S7) 원문 대조를 통한 미국 총생산량(1940-07~1945-08 295,959~296,429기 vs 1940~45 303,713기), 1944년 정점(96,318기), 기체 중량 비교 및 대영·대소(14,795 발송 vs 14,018~14,126 실수령) 랜드리스 회계 수치의 1차 검증 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-464_verified.md"
+}

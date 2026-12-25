@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-372",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_11-military-industry_part2",
+  "topic": "BSA 67개소 분산 공장·ICI Tube Alloys 실적·BTM 레치워스 봄브 211대 계약 원문 대조",
+  "detail": "1940-11 BSA 스몰 히스 피폭 직후 67개소 분산 공장 목록, ICI 아디어·빌링엄·위드네스(Tube Alloys 화학공정) 전시 출고 실적 및 BTM 레치워스 공장 튜링-웰치먼 봄브 211대 제작 계약서 원문 미대조",
+  "method": "TNA Kew(HW 25·SUPP 14) 및 Reader(P2-S5)·Keen 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-372_verified.md"
+}

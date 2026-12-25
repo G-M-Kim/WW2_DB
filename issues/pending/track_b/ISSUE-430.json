@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-430",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_02-other-armored-vehicles_part1",
+  "topic": "Hunnicutt(P1-S1)·미 병기국 공식사(P1-S6)·TM 9-2800/TM 9-710(P1-S7) 반궤도차 제조사별 생산·환원 개조 통계 원문 대조",
+  "detail": "M2/M3/M5/M9 및 반궤도 자주화기(M3 GMC·T48·T19·T30·M4/M21·M13~M17·T28E1) 총생산 53,813대(Hunnicutt) vs 일반 문헌 41,000~53,000+대 및 M16 신규 2,877 vs 개조 포함 3,505~3,605대 편차를 2차 인용·메타데이터 상태로 수록",
+  "method": "Hunnicutt 《Half-Track》 생산 총괄표, NARA RG 156 월별 인수표 및 TM 9-2800 원문 직접 열람으로 제조사별·연도별 수치 및 환원 개조 대수 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-states/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-430_verified.md"
+}

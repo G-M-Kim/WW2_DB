@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-862",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part2",
+  "topic": "SU_01-tanks_part2 수록 8개 중형전차 기종군 공식 아카이브 사진 식별자 조회",
+  "detail": "본 Part 2 수록 8개 중형전차 기종군(T-28, T-28E, T-34/76 1940/41/42/43년형, T-34-57, OT-34/OT-34-85, T-34-85 D-5T, T-34-85 ZiS-S-53, T-44)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·핀란드 SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·쿠빈카·SA-kuva·Bundesarchiv·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-862_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-535",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_13-historical-place-names",
+  "topic": "전시 암호명·특수 군사지리 8개 항목 정량 통계 및 개명 이력 1차 사료 교차검증",
+  "detail": "The Hump 공수 약 65만 톤·수송기 손실 590기+, Ledo/Stilwell Road 1,736km, Red Ball Express 5,958대·41.2만 톤(흑인 75%), Shangri-La→Camp David(1953 개명) 및 Station HYPO/NEGAT/Arlington Hall 기록을 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "U.S. Army CMH 공식사(S3) 및 NHHC DANFS(S6) 1차 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-states/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-535_verified.md"
+}

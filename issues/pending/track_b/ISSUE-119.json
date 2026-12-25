@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-119",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_14-territory",
+  "topic": "1945 포츠담 협정 동부 상실지 및 잔존 4개 점령지대 경계 확정 면적 편차",
+  "detail": "동부 상실지 약 114,296~114,549 km²(폴란드 이관 약 101,000~102,700 / 소련 이관 약 11,700~13,200), 잔존 4개 점령지대 약 356,000~357,000 km²",
+  "method": "1945-09 슈체친·스비노우이시치에 서안 경계 확정, 칼리닌그라드 분할선·석호 수역 포함 여부 및 1946~47 자르 경계 조정 차이. 전후 연합국 관리이사회·독일연방통계청 1차 자료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/germany/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-119_verified.md"
+}

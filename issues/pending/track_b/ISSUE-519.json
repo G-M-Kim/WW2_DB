@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-519",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_10-speech-videos",
+  "topic": "진주만 연설 청취율(79~81%)·'민주주의의 병기창' 라디오/뉴스릴 문구 차이·존 휴스턴 다큐 군부 보류 기록 대조",
+  "detail": "1941-12-08 후퍼 청취율 79~81%(6,000만~6,200만 명) vs 집단 청취 합산 8,000만 명+, 1940-12-29 라디오 완본 대 뉴스릴 별도 테이크 차이, 패튼 제3군 연설 복수 회차/판본 및 존 휴스턴 《Let There Be Light》 군부 공개 보류(1946~1980) 문건",
+  "method": "Barnouw·Fielding(S3), Patton Papers(S5), Harris(S6) 및 NARA/LOC 1차 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/united-states/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-519_verified.md"
+}

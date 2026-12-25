@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-445",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part2",
+  "topic": "BuShips 피해복구 보고서(NARA RG 19)·JANAC 기록 기준 순양함·구축함 피해 및 Indianapolis·England 세부 검증",
+  "detail": "New Orleans·Minneapolis 함수 절단 생존, Savannah 프리츠X 피격, Laffey(DD-724) 오키나와 피탄 수, Indianapolis(CA-35) 승조원 명부(1,195 vs 1,196명·전사 879 vs 880명) 및 England(DE-635) 일본 잠수함 6척 격침(Ro-105 공동 판정) 세부 대조 필요",
+  "method": "NARA RG 19 BuShips War Damage Reports 및 JANAC 공식 전과 보고서 원문 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-445_verified.md"
+}

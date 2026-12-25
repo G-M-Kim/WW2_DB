@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-786",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part3",
+  "topic": "IT_07 Part 3 수록 공군 지휘관·에이스·파르티잔/공동교전국 지상군 16개 항목(27명) 공식 아카이브 사진 식별자 조회",
+  "detail": "Part 3 인물표 수록 발보·바예·프리콜로·푸지에르·산달리·보토·마르티놀리·루키니·페룰리·보르도니 비슬레리·고리니·비신티니·비스콘티·부스카글리아·파리·롱고·디 디오·페세·다피노·우틸리 등 16개 항목(27명) 공식 아카이브 사진 식별자 미기입 상태",
+  "method": "USAM·AUSSME·INSMLI·Archivio Storico Istituto Luce·ANPI·IWM·Bundesarchiv·NARA 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-786_verified.md"
+}

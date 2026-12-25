@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-917",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part3",
+  "topic": "1941 공장소개(1,523 vs 2,593)·국내 기관차(92 vs 446~825)·랜드리스 트럭(409,500 vs 427,000)·화학전 비축·크루스토진 생산량 대조",
+  "detail": "1941년 공장소개 수량(1,523 대형 vs 2,593 전체 / 피난 1,000만 vs 1,650만 명), 전시 자국 기관차 생산(92 vs 446~825대) 대 랜드리스(1,900~1,981대), 랜드리스 트럭(409,500 vs 427,000대 / 스튜드베이커 15.2만 vs 19.7만 대), 화학전 비축량(~10만~11만 톤+), 예르몰예바 크루스토진 전시 실생산량 원표 대조",
+  "method": "GKO·NKPS·미 전쟁부 랜드리스 원장 및 군사의학 아카이브 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-917_verified.md"
+}

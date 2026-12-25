@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-846",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_20-army-doctrine",
+  "topic": "1942-03 로아타 Circolare 3C 원문, 1943-09 Memoria OP 44 보류 경위 및 IMI 정확 총원 대조",
+  "detail": "1942년 3월 1일 마리오 로아타 장군의 Circolare 3C(S8) 원문 조항 및 유고슬라비아 점령지 대반란 작전 피해·수용소 통계, 1943년 9월 2~8일 Memoria OP 44 발령 보류 경위 및 1943-09 본토·발칸 독일군 억류 이탈리아군(IMI) 정확 총원(60만 vs 65만 vs 80만 명) 원문 대조",
+  "method": "Rodogno·Capogreco·Aga Rossi(S8) 및 USSME 1차 문건 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-846_verified.md"
+}

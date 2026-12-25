@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-557",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_19-naval-bases-start",
+  "topic": "1941-12-07 미 해군 3대 함대 취역 척수 및 진주만 정박 총 함정 수 대조",
+  "detail": "전함 17·항모 7(+CVE 1)·순양함 37·구축함 171(영국 대여 50척 제외)·잠수함 111~112척(NHHC S1) vs 예산/의장 포함 분류 차이; 진주만 정박 함정 94~100여 척(전투함 ~70척, 보조함 포함) vs 개설서 86~96척",
+  "method": "NHHC DANFS/Naval Chronology(S1) 및 1946 미 합동조사위 보고서(S4) 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-557_verified.md"
+}

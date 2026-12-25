@@ -1,0 +1,940 @@
+{
+  "doc_id": "DE_04-aircraft",
+  "seq": 4,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "2140d5d15779b591"
+    },
+    {
+      "title": "DE_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "aa053a00b942e867"
+    },
+    {
+      "title": "DE_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "64b35b978df7a788"
+    },
+    {
+      "title": "DE_04-aircraft_part4",
+      "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "eb80bbe695429567"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-038",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-038: Part 1 주간·중·야간전투기군(Bf 109, Fw 190 A/D, Ta 152, Bf 110, Me 210/410, Ju 88C/G, He 219 등) 세부 형별 생산량·재생(Reparatur) 분리 기준 및 1944년 Jägerstab 월별 통계의 1차 사료(BA-MA RL 3 RLM 인수 원장, USSBS 보고서, Green·Nowarra 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-039",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-039: Part 1 수록 전투기·야간전투기 17개 기종/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-040",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-040: Bf 109·Fw 190·Bf 110·Me 210의 추축 동맹국·중립국(핀란드, 헝가리, 루마니아, 불가리아, 이탈리아, 크로아티아, 슬로바키아, 스위스, 터키, 스페인) 정확한 인도·면허생산 대수 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-042",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-042: Part 2 폭격기·급강하폭격기·지상공격기군(Do 17/217, He 111, Ju 88 A/S, Ju 188, He 177, Fw 200, Ju 87, Hs 123/129, Fw 190 F/G, Mistel) 세부 형별 생산량·개조(Umbau) 분리 통계의 1차 사료(BA-MA RL 3 RLM 인수 원장, USSBS, Green·Nowarra 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-043",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-043: Part 2 수록 폭격기·급강하폭격기·지상공격기 17개 기종/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-044",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-044: He 111·Ju 87·Ju 88·Hs 129·Fw 190 F의 추축 동맹국·중립국(이탈리아, 루마니아, 헝가리, 불가리아, 핀란드, 슬로바키아, 크로아티아, 스페인, 중화민국 등) 정확한 인도·면허생산 대수 및 Fw 200 단독/간접 격침 GRT 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-045",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-045: Part 3 정찰·해상·수송·글라이더·훈련기군(Fw 189, Fi 156, Ar 196, BV 138, Do 24, Ju 52/3m, Me 321/323, Go 242/244, DFS 230, Ar 96, Bü 131/181 등) 세부 생산·개조량 및 스탈린그라드·크레타·튀니지 공수 손실 통계의 1차 사료(BA-MA RL 3 RLM 인수 원장, Green·Nowarra·Hayward 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-046",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-046: Part 3 수록 정찰·해상·수송·글라이더·훈련기 23개 기종/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-047",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-047: 체코(Avia·Letov·Aero·Zlín·Mráz), 프랑스(Amiot·Morane-Saulnier·SNCASO·SNCAC), 네덜란드(Fokker·Aviolanda) 점령지 공장의 전시 독일 항공기 생산분과 전후 현지 생산분 경계 및 추축 동맹국·중립국 수출·면허생산 대수 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-038",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-041 [해결 2026-12-16]: DE_04-aircraft 4부 물리적 분할(Part 1~4) 전 구간 집필 및 Part 3 제어판 정합 복구 완료 (개별 사료·사진 ID 검증은 ISSUE-038~040, 042~050에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-039",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-041 [해결 2026-12-16]: DE_04-aircraft 4부 물리적 분할(Part 1~4) 전 구간 집필 및 Part 3 제어판 정합 복구 완료 (개별 사료·사진 ID 검증은 ISSUE-038~040, 042~050에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-040",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-041 [해결 2026-12-16]: DE_04-aircraft 4부 물리적 분할(Part 1~4) 전 구간 집필 및 Part 3 제어판 정합 복구 완료 (개별 사료·사진 ID 검증은 ISSUE-038~040, 042~050에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-048",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-048: Part 4 실전 제트·로켓기(Me 262, Ar 234, Me 163, He 162) 및 시제품(Do 335, Ju 390, Fl 282, Fa 223) 세부 생산·실전 투입 수량과 Ju 390 V2 뉴욕 정찰설 반증 근거의 1차 사료(BA-MA RL 3, USSBS, Smith & Creek·Green·Nowarra 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-049",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-049: Part 4 수록 제트·로켓기, 노획기, 시제품 15개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-050",
+      "doc_id": "DE_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-050: 독일 공군(Luftwaffe) 1939~1945년 전 기종 총생산량(약 113,000~119,000+대) 및 연합국(미국·소련·영국) 비교 종합 결산표의 1차 RLM·USSBS 원표 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Warplanes of the Third Reich (Rev. Ed.) — Messerschmitt, Focke-Wulf, Heinkel, Dornier, Junkers 전투기 부문",
+      "author": "William Green",
+      "date": "1970~1990 (개정판 포함)",
+      "url_or_id": "Macdonald and Jane's / Galahad Books",
+      "locator": "기종별 제원·세부 형별 생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Warplanes of the Third Reich (Rev. Ed.) — Messerschmitt, Focke-Wulf, Heinkel, Dornier, Junkers 전투기 부문",
+        "작성 주체": "William Green",
+        "작성일": "1970~1990 (개정판 포함)",
+        "URL 또는 식별자": "Macdonald and Jane's / Galahad Books",
+        "페이지·표·문서번호": "기종별 제원·세부 형별 생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: 항공기 기종별 제원 및 생산 총람)",
+      "author": "Heinz J. Nowarra",
+      "date": "1993",
+      "url_or_id": "Bernard & Graefe Verlag",
+      "locator": "Bf 109·Fw 190·Bf 110·Ju 88G 세부 생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: 항공기 기종별 제원 및 생산 총람)",
+        "작성 주체": "Heinz J. Nowarra",
+        "작성일": "1993",
+        "URL 또는 식별자": "Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "Bf 109·Fw 190·Bf 110·Ju 88G 세부 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Luftwaffe Night Fighter Combat Claims & Nachtjagd 연구서 (Bf 110G, Ju 88G, Do 217J/N, He 219 작전·레이더 체계)",
+      "author": "Gebhard Aders / Martin Streetly / John Foreman 등",
+      "date": "1978~2004",
+      "url_or_id": "Jane's / Hikoki / Arms and Armour Press",
+      "locator": "캄후버 방어선·뉘른베르크 요격·야간기 생산표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Luftwaffe Night Fighter Combat Claims & Nachtjagd 연구서 (Bf 110G, Ju 88G, Do 217J/N, He 219 작전·레이더 체계)",
+        "작성 주체": "Gebhard Aders / Martin Streetly / John Foreman 등",
+        "작성일": "1978~2004",
+        "URL 또는 식별자": "Jane's / Hikoki / Arms and Armour Press",
+        "페이지·표·문서번호": "캄후버 방어선·뉘른베르크 요격·야간기 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945",
+      "author": "Williamson Murray",
+      "date": "1983",
+      "url_or_id": "Air University Press (Maxwell AFB)",
+      "locator": "조종사 훈련시간 감소·손실률·영국 본토 항공전 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945",
+        "작성 주체": "Williamson Murray",
+        "작성일": "1983",
+        "URL 또는 식별자": "Air University Press (Maxwell AFB)",
+        "페이지·표·문서번호": "조종사 훈련시간 감소·손실률·영국 본토 항공전 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "제국항공부(RLM) 항공기 월별 인수 통계(C-Amt / Lieferpläne) 및 미 전략폭격조사단(USSBS) 항공기·석유 산업 보고서",
+      "author": "Reichsluftfahrtministerium (BA-MA RL 3) / USSBS",
+      "date": "1939~1946",
+      "url_or_id": "BA-MA 소장 원사료 및 USSBS 보고서 (P1-S1·S4·S6 간접 인용)",
+      "locator": "개별 파일번호 및 USSBS 보고서 번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "제국항공부(RLM) 항공기 월별 인수 통계(C-Amt / Lieferpläne) 및 미 전략폭격조사단(USSBS) 항공기·석유 산업 보고서",
+        "작성 주체": "Reichsluftfahrtministerium (BA-MA RL 3) / USSBS",
+        "작성일": "1939~1946",
+        "URL 또는 식별자": "BA-MA 소장 원사료 및 USSBS 보고서 (P1-S1·S4·S6 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 USSBS 보고서 번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Wages of Destruction / 독일 전시 항공기 생산 및 Jägerstab(전투기참모부) 1944년 분산 생산 통계",
+      "author": "Adam Tooze / Lutz Budrass / Richard Overy",
+      "date": "1980~2006",
+      "url_or_id": "Allen Lane / Oxford / Penguin",
+      "locator": "1944년 Bf 109·Fw 190 월별 생산·연료 소비 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Wages of Destruction / 독일 전시 항공기 생산 및 Jägerstab(전투기참모부) 1944년 분산 생산 통계",
+        "작성 주체": "Adam Tooze / Lutz Budrass / Richard Overy",
+        "작성일": "1980~2006",
+        "URL 또는 식별자": "Allen Lane / Oxford / Penguin",
+        "페이지·표·문서번호": "1944년 Bf 109·Fw 190 월별 생산·연료 소비 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Warplanes of the Third Reich (Rev. Ed.) — Dornier, Heinkel, Junkers, Focke-Wulf, Henschel 폭격기·공격기 부문",
+      "author": "William Green",
+      "date": "1970~1990 (개정판 포함)",
+      "url_or_id": "Macdonald and Jane's / Galahad Books",
+      "locator": "기종별 제원·형별 생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Warplanes of the Third Reich (Rev. Ed.) — Dornier, Heinkel, Junkers, Focke-Wulf, Henschel 폭격기·공격기 부문",
+        "작성 주체": "William Green",
+        "작성일": "1970~1990 (개정판 포함)",
+        "URL 또는 식별자": "Macdonald and Jane's / Galahad Books",
+        "페이지·표·문서번호": "기종별 제원·형별 생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: He 111, Ju 87, Ju 88, Do 17/217, Hs 129, Fw 190 F/G 부문)",
+      "author": "Heinz J. Nowarra",
+      "date": "1993",
+      "url_or_id": "Bernard & Graefe Verlag",
+      "locator": "세부 형별 생산·개조표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: He 111, Ju 87, Ju 88, Do 17/217, Hs 129, Fw 190 F/G 부문)",
+        "작성 주체": "Heinz J. Nowarra",
+        "작성일": "1993",
+        "URL 또는 식별자": "Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "세부 형별 생산·개조표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Heinkel He 177 Greif / Dornier Do 217 및 독일 대함 유도폭탄(Fritz X·Hs 293)·Mistel 복합기 전문 연구서",
+      "author": "Manfred Griehl & Joachim Dressel / Robert Forsyth 등",
+      "date": "1998~2004",
+      "url_or_id": "Airlife / Osprey / Classic Publications",
+      "locator": "He 177 화재·생산표, KG 100 Roma 격침, Mistel 수량 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Heinkel He 177 Greif / Dornier Do 217 및 독일 대함 유도폭탄(Fritz X·Hs 293)·Mistel 복합기 전문 연구서",
+        "작성 주체": "Manfred Griehl & Joachim Dressel / Robert Forsyth 등",
+        "작성일": "1998~2004",
+        "URL 또는 식별자": "Airlife / Osprey / Classic Publications",
+        "페이지·표·문서번호": "He 177 화재·생산표, KG 100 Roma 격침, Mistel 수량 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945 & The Luftwaffe War Diaries",
+      "author": "Williamson Murray / Cajus Bekker",
+      "date": "1964~1983",
+      "url_or_id": "Air University Press / Macdonald",
+      "locator": "Ural Bomber 중단·영국 본토 항공전 손실·Fw 200·CAS 전환 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945 & The Luftwaffe War Diaries",
+        "작성 주체": "Williamson Murray / Cajus Bekker",
+        "작성일": "1964~1983",
+        "URL 또는 식별자": "Air University Press / Macdonald",
+        "페이지·표·문서번호": "Ural Bomber 중단·영국 본토 항공전 손실·Fw 200·CAS 전환 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "제국항공부(RLM) 월별 항공기 인수 원장(BA-MA RL 3) 및 미 전략폭격조사단(USSBS) 독일 항공산업 보고서",
+      "author": "Reichsluftfahrtministerium / USSBS",
+      "date": "1939~1946",
+      "url_or_id": "BA-MA 소장 원사료 및 USSBS (P2-S1·S4 간접 인용)",
+      "locator": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "제국항공부(RLM) 월별 항공기 인수 원장(BA-MA RL 3) 및 미 전략폭격조사단(USSBS) 독일 항공산업 보고서",
+        "작성 주체": "Reichsluftfahrtministerium / USSBS",
+        "작성일": "1939~1946",
+        "URL 또는 식별자": "BA-MA 소장 원사료 및 USSBS (P2-S1·S4 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Luftwaffe Ground Attack & Tank-Buster 연구 (Ju 87 Stuka, Hs 129 Panzerknacker, Fw 190 Schlachtgeschwader)",
+      "author": "Martin Pegg / Peter C. Smith / Christer Bergström 등",
+      "date": "1997~2008",
+      "url_or_id": "Classic Publications / Osprey / Crowood",
+      "locator": "Hs 129·Ju 87G·Fw 190 F/G 동부전선 작전·가동률 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Luftwaffe Ground Attack & Tank-Buster 연구 (Ju 87 Stuka, Hs 129 Panzerknacker, Fw 190 Schlachtgeschwader)",
+        "작성 주체": "Martin Pegg / Peter C. Smith / Christer Bergström 등",
+        "작성일": "1997~2008",
+        "URL 또는 식별자": "Classic Publications / Osprey / Crowood",
+        "페이지·표·문서번호": "Hs 129·Ju 87G·Fw 190 F/G 동부전선 작전·가동률 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Warplanes of the Third Reich (Rev. Ed.) — 정찰·연락·수상·수송·글라이더·훈련기 부문",
+      "author": "William Green",
+      "date": "1970~1990 (개정판 포함)",
+      "url_or_id": "Macdonald and Jane's / Galahad Books",
+      "locator": "기종별 제원·생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Warplanes of the Third Reich (Rev. Ed.) — 정찰·연락·수상·수송·글라이더·훈련기 부문",
+        "작성 주체": "William Green",
+        "작성일": "1970~1990 (개정판 포함)",
+        "URL 또는 식별자": "Macdonald and Jane's / Galahad Books",
+        "페이지·표·문서번호": "기종별 제원·생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: Fw 189, Fi 156, Ar 96, Ar 196, BV 138/222, Do 24, Ju 52, Me 321/323, Bü 131/181 부문)",
+      "author": "Heinz J. Nowarra",
+      "date": "1993",
+      "url_or_id": "Bernard & Graefe Verlag",
+      "locator": "세부 형별 생산·점령지 면허생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: Fw 189, Fi 156, Ar 96, Ar 196, BV 138/222, Do 24, Ju 52, Me 321/323, Bü 131/181 부문)",
+        "작성 주체": "Heinz J. Nowarra",
+        "작성일": "1993",
+        "URL 또는 식별자": "Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "세부 형별 생산·점령지 면허생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "German Seaplanes & Flying Boats of World War II / Maritime Reconnaissance 연구 (Ar 196, He 115, Do 18/24, BV 138/222, Ju 290)",
+      "author": "Karl-Heinz Regnat / Manfred Griehl / Jean-Denis Lepage 등",
+      "date": "1995~2009",
+      "url_or_id": "Schiffer / Airlife / McFarland",
+      "locator": "해상초계·해난구조 실적 및 생산표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "German Seaplanes & Flying Boats of World War II / Maritime Reconnaissance 연구 (Ar 196, He 115, Do 18/24, BV 138/222, Ju 290)",
+        "작성 주체": "Karl-Heinz Regnat / Manfred Griehl / Jean-Denis Lepage 등",
+        "작성일": "1995~2009",
+        "URL 또는 식별자": "Schiffer / Airlife / McFarland",
+        "페이지·표·문서번호": "해상초계·해난구조 실적 및 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Luftwaffe Airlift & Glider Operations 연구 (Ju 52, Me 321/323, DFS 230, Go 242 — 크레타·스탈린그라드·튀니지 공수)",
+      "author": "Joel S. A. Hayward / Fritz Morzik / James E. Mrazek 등",
+      "date": "1961~1998",
+      "url_or_id": "USAF Historical Studies / University Press of Kansas",
+      "locator": "스탈린그라드 공수 손실(약 488~495대)·크레타·튀니지 손실 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Luftwaffe Airlift & Glider Operations 연구 (Ju 52, Me 321/323, DFS 230, Go 242 — 크레타·스탈린그라드·튀니지 공수)",
+        "작성 주체": "Joel S. A. Hayward / Fritz Morzik / James E. Mrazek 등",
+        "작성일": "1961~1998",
+        "URL 또는 식별자": "USAF Historical Studies / University Press of Kansas",
+        "페이지·표·문서번호": "스탈린그라드 공수 손실(약 488~495대)·크레타·튀니지 손실 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945 & 제국항공부(RLM) 월별 인수 원장(BA-MA RL 3)",
+      "author": "Williamson Murray / Reichsluftfahrtministerium",
+      "date": "1939~1983",
+      "url_or_id": "Air University Press / BA-MA 소장 원사료 (2차 간접 인용)",
+      "locator": "조종사 훈련시간 추이·스탈린그라드 교관 차출·지휘권 갈등 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945 & 제국항공부(RLM) 월별 인수 원장(BA-MA RL 3)",
+        "작성 주체": "Williamson Murray / Reichsluftfahrtministerium",
+        "작성일": "1939~1983",
+        "URL 또는 식별자": "Air University Press / BA-MA 소장 원사료 (2차 간접 인용)",
+        "페이지·표·문서번호": "조종사 훈련시간 추이·스탈린그라드 교관 차출·지휘권 갈등 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Luftwaffe Training & Auxiliary Aircraft 연구 (Bü 131/181, Ar 96, Fw 58, Go 145 및 체코·프랑스 점령지 항공생산)",
+      "author": "Hans-Peter Dabrowski / Miroslav Balous / Lutz Budrass 등",
+      "date": "1990~2005",
+      "url_or_id": "Schiffer / MBI / Klartext",
+      "locator": "보헤미아(Avia·Letov·Aero·Zlín) 및 프랑스(SNCASO·Morane-Saulnier) 전시 생산량 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Luftwaffe Training & Auxiliary Aircraft 연구 (Bü 131/181, Ar 96, Fw 58, Go 145 및 체코·프랑스 점령지 항공생산)",
+        "작성 주체": "Hans-Peter Dabrowski / Miroslav Balous / Lutz Budrass 등",
+        "작성일": "1990~2005",
+        "URL 또는 식별자": "Schiffer / MBI / Klartext",
+        "페이지·표·문서번호": "보헤미아(Avia·Letov·Aero·Zlín) 및 프랑스(SNCASO·Morane-Saulnier) 전시 생산량 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "Warplanes of the Third Reich (Rev. Ed.) — 제트·로켓기 및 시제품·기획안 부문",
+      "author": "William Green",
+      "date": "1970~1990 (개정판 포함)",
+      "url_or_id": "Macdonald and Jane's / Galahad Books",
+      "locator": "Me 262·Ar 234·Me 163·He 162·Do 335 제원·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "Warplanes of the Third Reich (Rev. Ed.) — 제트·로켓기 및 시제품·기획안 부문",
+        "작성 주체": "William Green",
+        "작성일": "1970~1990 (개정판 포함)",
+        "URL 또는 식별자": "Macdonald and Jane's / Galahad Books",
+        "페이지·표·문서번호": "Me 262·Ar 234·Me 163·He 162·Do 335 제원·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: 제트·로켓·회전익·시제품·기획안 총람)",
+      "author": "Heinz J. Nowarra",
+      "date": "1993",
+      "url_or_id": "Bernard & Graefe Verlag",
+      "locator": "세부 시제기(V-기체) 및 말기 생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "Die deutsche Luftrüstung 1933–1945 (Vol. 1~4: 제트·로켓·회전익·시제품·기획안 총람)",
+        "작성 주체": "Heinz J. Nowarra",
+        "작성일": "1993",
+        "URL 또는 식별자": "Bernard & Graefe Verlag",
+        "페이지·표·문서번호": "세부 시제기(V-기체) 및 말기 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "Me 262 (Vol. 1~4) / Arado Ar 234 Blitz / Me 163 Rocket Interceptor / He 162 Volksjäger 전문 연구 시리즈",
+      "author": "J. Richard Smith & Eddie J. Creek / Robert Forsyth / Manfred Griehl 등",
+      "date": "1992~2006",
+      "url_or_id": "Classic Publications / Osprey / Airlife",
+      "locator": "Me 262 실전 투입 수량·Jumo 004 수명·Me 163 격추 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "Me 262 (Vol. 1~4) / Arado Ar 234 Blitz / Me 163 Rocket Interceptor / He 162 Volksjäger 전문 연구 시리즈",
+        "작성 주체": "J. Richard Smith & Eddie J. Creek / Robert Forsyth / Manfred Griehl 등",
+        "작성일": "1992~2006",
+        "URL 또는 식별자": "Classic Publications / Osprey / Airlife",
+        "페이지·표·문서번호": "Me 262 실전 투입 수량·Jumo 004 수명·Me 163 격추 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "Luftwaffe Secret Projects (Fighters / Strategic Bombers / Ground Attack & Special Purpose) & German Helicopters (Fl 282·Fa 223)",
+      "author": "Walter Schick & Ingolf Meyer / Dieter Herwig & Heinz Rode / Steve Coates",
+      "date": "1997~2003",
+      "url_or_id": "Midland Publishing / Ian Allan / Schiffer",
+      "locator": "Ho 229·Ju 287·Ta 183·P.1101·Ju 390·Ba 349·Fl 282·Fa 223 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "Luftwaffe Secret Projects (Fighters / Strategic Bombers / Ground Attack & Special Purpose) & German Helicopters (Fl 282·Fa 223)",
+        "작성 주체": "Walter Schick & Ingolf Meyer / Dieter Herwig & Heinz Rode / Steve Coates",
+        "작성일": "1997~2003",
+        "URL 또는 식별자": "Midland Publishing / Ian Allan / Schiffer",
+        "페이지·표·문서번호": "Ho 229·Ju 287·Ta 183·P.1101·Ju 390·Ba 349·Fl 282·Fa 223 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "제국항공부(RLM) 1939~1945년 월별·연도별 항공기 생산 원장(BA-MA RL 3) 및 미 전략폭격조사단(USSBS) Aircraft Division Industry Report",
+      "author": "Reichsluftfahrtministerium / USSBS",
+      "date": "1939~1947",
+      "url_or_id": "BA-MA 소장 원사료 및 USSBS (2차 문헌 간접 인용)",
+      "locator": "연도별 총생산(1944년 약 39,800대 등)·기종별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "제국항공부(RLM) 1939~1945년 월별·연도별 항공기 생산 원장(BA-MA RL 3) 및 미 전략폭격조사단(USSBS) Aircraft Division Industry Report",
+        "작성 주체": "Reichsluftfahrtministerium / USSBS",
+        "작성일": "1939~1947",
+        "URL 또는 식별자": "BA-MA 소장 원사료 및 USSBS (2차 문헌 간접 인용)",
+        "페이지·표·문서번호": "연도별 총생산(1944년 약 39,800대 등)·기종별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945 & The Air War 1939–1945",
+      "author": "Williamson Murray / Richard J. Overy",
+      "date": "1980~1983",
+      "url_or_id": "Air University Press / Europa",
+      "locator": "전략폭격 부재·히틀러 Me 262 지시 논쟁·석유 폭격과 훈련 붕괴 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945 & The Air War 1939–1945",
+        "작성 주체": "Williamson Murray / Richard J. Overy",
+        "작성일": "1980~1983",
+        "URL 또는 식별자": "Air University Press / Europa",
+        "페이지·표·문서번호": "전략폭격 부재·히틀러 Me 262 지시 논쟁·석유 폭격과 훈련 붕괴 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "The Wages of Destruction & 제2차 세계대전 주요 참전국(독·미·소·영) 항공기 총생산 비교 통계 종합",
+      "author": "Adam Tooze / R. J. Overy / Mark Harrison 등",
+      "date": "1998~2006",
+      "url_or_id": "Allen Lane / Cambridge University Press",
+      "locator": "참전국별 전시 항공기 총생산 비교 원표 직접 열람 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "The Wages of Destruction & 제2차 세계대전 주요 참전국(독·미·소·영) 항공기 총생산 비교 통계 종합",
+        "작성 주체": "Adam Tooze / R. J. Overy / Mark Harrison 등",
+        "작성일": "1998~2006",
+        "URL 또는 식별자": "Allen Lane / Cambridge University Press",
+        "페이지·표·문서번호": "참전국별 전시 항공기 총생산 비교 원표 직접 열람 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-041",
+      "doc_id": "DE_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1Q2mPypNLlDrNHbaA1g1SRbfWbbwGMDwEc4E-DYugfnw/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-041",
+      "doc_id": "DE_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1709yiGUxbD8xaMMNNG2e6qldCBzoKYOA_-CPzGS3mUU/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-041",
+      "doc_id": "DE_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1j9h4-YGc42toZ_qk0S8kjr-n5IaBS4BsU2hC6zyzQa4/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-041",
+      "doc_id": "DE_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1mXyckyvCzgWrcjgvAb2sIcsuaY6TQMwusJ0r-aYc5tw/edit"
+      }
+    }
+  ]
+}

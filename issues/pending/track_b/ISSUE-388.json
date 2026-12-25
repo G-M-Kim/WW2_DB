@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-388",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_15-resources",
+  "topic": "1942년 동남아 상실 이후 실론 천연고무 극한 채취·미국 GR-S 합성고무 인도량 및 기아나-캐나다 알루미늄 배분 검증",
+  "detail": "실론 'Slaughter Tapping'(연 9만~10.5만t)·미국 GR-S 본토 수입(1944년 9.12만t)·재생고무(연 2.5만~3.5만t) 및 캐나다 Alcan 1943년 45만t 생산 중 영국 본토·미국·소련 배분 비율 원문 대조 미완료",
+  "method": "Hurstfield(S3)·Postan(S5)·CRMB 원문 보고서 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-388_verified.md"
+}

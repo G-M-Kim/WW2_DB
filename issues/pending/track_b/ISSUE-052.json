@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-052",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_05-infantry-equipment_part1",
+  "topic": "Part 1 개인 소화기군(Kar 98k·MP 38/40·G 41/43·StG 44·말기 간이화기) 세부 생산량 차이",
+  "detail": "Kar 98k 약 1,400만~1,460만 정, MP 38/40 약 110만~120만 정(MP 41 약 2.6만 정 별도), G 41(W) 11.5만~14.5만·G 41(M) 6,600~15,000정, G 43/K 43 약 40.2만~45만 정, MKb 42(H) 8,000~11,800정·StG 44 계열 약 42.5만~44.6만 정, VG 1-5·MP 3008 각 약 1만 정 추정",
+  "method": "1945년 3~5월 공장 기록 유실 구간 추정치, 개장·전환기 시리얼 경계, 국민돌격대 지역 공작소 분산 제작에 따른 중앙 장부 부재 차이. BA-MA RH 8 Wa Prüf 2 월별 인수 원장 및 Law·Weaver·Handrich 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/germany/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-052_verified.md"
+}

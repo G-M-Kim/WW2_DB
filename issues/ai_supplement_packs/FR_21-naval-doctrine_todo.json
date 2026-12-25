@@ -1,0 +1,296 @@
+{
+  "doc_id": "FR_21-naval-doctrine",
+  "seq": 43,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "4cf382c9005b1550"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-274",
+      "doc_id": "FR_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-274] 라울 카스텍스 《Théories stratégiques》(전 5권) 및 SHD Marine 소장 《Instructions générales sur la conduite des forces maritimes》(S1) 원문 열람을 통한 '기동(*Manœuvre*)'·'북아프리카 해상교통로 방호'·'대형구축함 운용' 핵심 조항 및 정확한 페이지 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-275",
+      "doc_id": "FR_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S5",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-275] 1939-09 개전 시점 프랑스 해군의 대공포(37mm/90mm/100mm), 대잠 음탐기(ASDIC) 장착 함정 비율(%) 및 1941~1942년 비시 해군 함정(*Strasbourg*·*Algérie*·*Richelieu*)에 시험 탑재된 국산 DEM 레이더의 실측 탐지 성능 원문 사료 대조 필요(S3·S5·S7)."
+    },
+    {
+      "issue_id": "ISSUE-276",
+      "doc_id": "FR_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S4",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-276] 1940-06-14 제노바 포격(*Opération Vado*), 1941-01-17 코창 해전, 1942-11-08 카사블랑카 해전 및 1942-11-27 툴롱 자침 함정 명세(77척 기준 vs 보조정 포함)의 SHD Marine 1차 작전보고서 원문 교차검증 필요(S1·S4·S7)."
+    },
+    {
+      "issue_id": "ISSUE-277",
+      "doc_id": "FR_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S4",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-277] 1943~1945년 미국 조선소(뉴욕·보스턴·필라델피아 등)에서 현대화 개장된 재건 프랑스 해군 함정 목록, 공여 호위구축함(Cannon급 6척)·호위항모(*Dixmude*) 인수 일정 및 1944-08 드라군 작전 투입 정확한 척수(34척+) 1차 사료 대조 필요(S3·S4·S8)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Théories stratégiques (Tomes I–V) 및 Instructions générales sur la conduite des forces maritimes (SHD Marine 자료군)",
+      "author": "Raoul Castex / État-Major général de la Marine (SHD Vincennes 소장)",
+      "date": "1929 ~ 1939",
+      "url_or_id": "Société d'éditions géographiques, maritimes et coloniales / SHD Marine Série BB",
+      "locator": "원문 권별 장·조항 페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Théories stratégiques (Tomes I–V) 및 Instructions générales sur la conduite des forces maritimes (SHD Marine 자료군)",
+        "작성 주체": "Raoul Castex / État-Major général de la Marine (SHD Vincennes 소장)",
+        "작성일": "1929 ~ 1939",
+        "URL 또는 식별자": "Société d'éditions géographiques, maritimes et coloniales / SHD Marine Série BB",
+        "페이지·표·문서번호": "원문 권별 장·조항 페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "La Marine française et la guerre 1939–1945 (및 Histoire de la Marine, Tome II)",
+      "author": "Philippe Masson",
+      "date": "1991",
+      "url_or_id": "Tallandier, ISBN 2-235-02041-0",
+      "locator": "원문 세부 장·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "La Marine française et la guerre 1939–1945 (및 Histoire de la Marine, Tome II)",
+        "작성 주체": "Philippe Masson",
+        "작성일": "1991",
+        "URL 또는 식별자": "Tallandier, ISBN 2-235-02041-0",
+        "페이지·표·문서번호": "원문 세부 장·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "French Battleships 1922–1956 / French Cruisers 1922–1956 / French Destroyers: Torpilleurs d'Escadre & Contre-Torpilleurs 1922–1956",
+      "author": "John Jordan & Robert Dumas / John Jordan & Jean Moulin",
+      "date": "2009 ~ 2015",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press",
+      "locator": "원문 함종별 교리·무장/레이더 제원 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "French Battleships 1922–1956 / French Cruisers 1922–1956 / French Destroyers: Torpilleurs d'Escadre & Contre-Torpilleurs 1922–1956",
+        "작성 주체": "John Jordan & Robert Dumas / John Jordan & Jean Moulin",
+        "작성일": "2009 ~ 2015",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press",
+        "페이지·표·문서번호": "원문 함종별 교리·무장/레이더 제원 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The French Navy in World War II (원제: La Marine française pendant la Seconde Guerre mondiale)",
+      "author": "Paul Auphan & Jacques Mordal",
+      "date": "1959",
+      "url_or_id": "United States Naval Institute (USNI)",
+      "locator": "원문 세부 페이지·작전 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The French Navy in World War II (원제: La Marine française pendant la Seconde Guerre mondiale)",
+        "작성 주체": "Paul Auphan & Jacques Mordal",
+        "작성일": "1959",
+        "URL 또는 식별자": "United States Naval Institute (USNI)",
+        "페이지·표·문서번호": "원문 세부 페이지·작전 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Histoire de la Marine française (및 La Marine française en 1939–1940 — 레이더 DEM·대공포·ASDIC·항모 연구군)",
+      "author": "Henri Le Masson / Claude Huan / Jean Meyer & Martine Acerra",
+      "date": "1969 ~ 1994",
+      "url_or_id": "Charles-Lavauzelle / Ouest-France / Economica",
+      "locator": "원문 기술·교리 평가 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Histoire de la Marine française (및 La Marine française en 1939–1940 — 레이더 DEM·대공포·ASDIC·항모 연구군)",
+        "작성 주체": "Henri Le Masson / Claude Huan / Jean Meyer & Martine Acerra",
+        "작성일": "1969 ~ 1994",
+        "URL 또는 식별자": "Charles-Lavauzelle / Ouest-France / Economica",
+        "페이지·표·문서번호": "원문 기술·교리 평가 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "L'Aéronautique navale française 1910–1962 (해군항공대 관할 갈등·베아른·조프르·전시 전환)",
+      "author": "Lucien Morareau / Robert Feuilloy (ARDHAN)",
+      "date": "1998 ~ 2008",
+      "url_or_id": "ARDHAN 공식 편찬사 (SHD Marine 원사료 기반)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "L'Aéronautique navale française 1910–1962 (해군항공대 관할 갈등·베아른·조프르·전시 전환)",
+        "작성 주체": "Lucien Morareau / Robert Feuilloy (ARDHAN)",
+        "작성일": "1998 ~ 2008",
+        "URL 또는 식별자": "ARDHAN 공식 편찬사 (SHD Marine 원사료 기반)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Darlan / Mers-el-Kébir (1940) / Toulon 1942 (비시 해군·다를랑 지휘·카사블랑카·툴롱 자침 연구총서)",
+      "author": "Hervé Coutau-Bégarie & Claude Huan",
+      "date": "1989 ~ 1994",
+      "url_or_id": "Fayard / Economica",
+      "locator": "원문 세부 페이지·자침 함정표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Darlan / Mers-el-Kébir (1940) / Toulon 1942 (비시 해군·다를랑 지휘·카사블랑카·툴롱 자침 연구총서)",
+        "작성 주체": "Hervé Coutau-Bégarie & Claude Huan",
+        "작성일": "1989 ~ 1994",
+        "URL 또는 식별자": "Fayard / Economica",
+        "페이지·표·문서번호": "원문 세부 페이지·자침 함정표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The French Empire at War 1940–45 / Parades and Politics at Vichy / Les Forces navales françaises libres (FNFL)",
+      "author": "Martin Thomas / Robert O. Paxton / Émile Chaline & Pierre Santarelli",
+      "date": "1966 ~ 2006",
+      "url_or_id": "Manchester University Press / Princeton University Press / SHM",
+      "locator": "원문 세부 페이지·재건 해군 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1IybGYQKrmEwvb6Xjgw_7m0W9q7r4Xfkhjm0cXSUiuQI/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The French Empire at War 1940–45 / Parades and Politics at Vichy / Les Forces navales françaises libres (FNFL)",
+        "작성 주체": "Martin Thomas / Robert O. Paxton / Émile Chaline & Pierre Santarelli",
+        "작성일": "1966 ~ 2006",
+        "URL 또는 식별자": "Manchester University Press / Princeton University Press / SHM",
+        "페이지·표·문서번호": "원문 세부 페이지·재건 해군 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

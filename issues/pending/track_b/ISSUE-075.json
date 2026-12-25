@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-075",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_07-combat-personnel_part2",
+  "topic": "Part 2 해군·공군 에이스 격침 톤수·격추 기록 과대계상 및 IMT/NMT·베네치아 판결문 원문 대조",
+  "detail": "크레치머 전시 31만 vs 로이드 검증 26.6만~27.4만 GRT, 하르트만 352기·마르세유 158기(09-01 17기 주장 vs 영국 전체 손실 11기 내외) 등 주장치 대 실제 적군 손실 약 40~70% 수준; 레더·되니츠·밀히·케셀링·슈투덴트 판결문 원문 대조 미완료",
+  "method": "야간 톤수 육안 오측, 혼전 과대계상(Overclaiming) 및 독일식 1인 단독 인정 규칙 차이. IMT/NMT Case 2·12 원판결문, Blair·Busch/Röll·Bergström·von Lingen 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-075_verified.md"
+}

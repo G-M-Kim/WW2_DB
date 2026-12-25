@@ -1,0 +1,633 @@
+{
+  "doc_id": "IT_11-military-industry",
+  "seq": 121,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "c09fba3cacece6a3"
+    },
+    {
+      "title": "IT_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "f099ad9e64e616ac"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-806",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-806:** Part 1 수록 11개 기업군(FIAT·Ansaldo·Breda·OTO/Terni·Lancia/Alfa Romeo/Isotta Fraschini·Beretta/육군조병창·Caproni/Reggiane·SIAI-Marchetti·Macchi/Piaggio·CANT/IMAM·중소 항공군)의 연도별(1940~1945) 공장별 정확 출고 대수·최성기 고용 인원·전시 매출 원표 및 연합군 폭격 피해(토리노 미라피오리·테르니 1943-08-11·레조 에밀리아 1944-01·바레세 1944-04·폰테데라) 세부 일지(Castronovo·USSME·USAM·USSBS 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-807",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-807:** 1940~1943년 이탈리아 전시 항공기 연도별 확정 생산량(11,508기 원표 대조 및 RSI 독일 통제분 1,500~2,000기 분리), Fiat-Ansaldo 전차·자주포 기종별 최종 납품 대수(L3 전전분·독일 직납분 구분), Alfa Romeo RA.1000(DB 601) 및 Fiat RA.1050(DB 605) 월별 출고량, 그리고 1943-03(10만+)·1944-03(30만+) 북부 파업 공식 집계 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-808",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-808:** Part 1 수록 주요 군수기업 공장·생산라인(FIAT Mirafiori, Ansaldo Sestri Ponente/Fossati, Breda Sesto San Giovanni, OTO Melara/Terni, Alfa Romeo Portello/Pomigliano, Beretta Gardone, Caproni Taliedo/Reggiane, SIAI Sesto Calende, Macchi Varese, Piaggio Pontedera) 공식 아카이브 사진 식별자(Archivio Storico Istituto Luce, Centro Storico Fiat, Fondazione Ansaldo, Fondazione ISEC, Archivio Storico Beretta, Fondazione Piaggio, USAM, USSME, IWM, NARA) 원문 카탈로그 조회 및 기입 필요."
+    },
+    {
+      "issue_id": "ISSUE-809",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-809:** Part 2 수록 11개 기업군(CRDA 조선·Tirreno/CNR/Tosi/Baglietto/CABI·왕립해군 5대 공창·Whitehead/Silurificio Italiano/Pignone·ILVA/Finsider/Dalmine/SIAC·Falck/Cogne·Montecatini/SAVA/INA/ACNA·AGIP/ANIC·Pirelli/SAIGS·SNIA Viscosa/Edison/SADE/SIP·Officine Galileo/San Giorgio/Magneti Marelli/SAFAR/Allocchio Bacchini/Ducati)의 연도별 공장 생산량·고용 인원·독일 RuK '보호공장' 지정 명단 및 1943~45년 코르닐리아노 일관제철소 설비 반출·이탈리아은행 금괴 119톤 반출 원표(Castronovo·Zamagni·Klinkhammer·P2-S1~S10 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-810",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-810:** 1940~1945년 이탈리아 연도별 조강(226만→103만→39만 톤)·알루미늄(4.8만~4.9만 톤)·수력전력(208억 kWh)·ANIC 바리/리보르노 실제 항공유 산출량·SAIGS 페라라 합성고무 실생산량·Whitehead Fiume 독일 수출 어뢰 정확 발수(800~1,200발+) 및 1943~45년 RSI 점령비 총액(1,800억~2,000억 리라) 1차 통계 원표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-811",
+      "doc_id": "IT_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-811:** Part 2 수록 주요 조선소·제철소·화학/전력/광학/전자 공장(CRDA San Marco/Monfalcone, La Spezia/Taranto Arsenale, Whitehead Fiume, ILVA Bagnoli/Piombino/Cornigliano, Cogne Aosta, Montecatini Porto Marghera/Bolzano, ANIC Bari/Livorno, Pirelli Bicocca, SNIA Torviscosa, Officine Galileo Firenze, Ducati Borgo Panigale) 공식 아카이브 사진 식별자(Archivio Storico Istituto Luce, Fondazione Fincantieri, USMM, Fondazione Pirelli, Archivio Storico ENI, Archivio Storico Intesa Sanpaolo/IRI, Archivio Storico Ducati, IWM, NARA) 원문 카탈로그 조회 및 기입 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Economic History of Italy 1860–1990 & L'economia italiana nella seconda guerra mondiale",
+      "author": "Vera Zamagni / Fortunato Minniti / Pierluigi Ciocca",
+      "date": "1993 / 2000s",
+      "url_or_id": "Oxford Univ. Press / Laterza / Il Mulino",
+      "locator": "이탈리아 전시 GDP·조강 230만 톤·IRI 지분율·Fabbriguerra 한계 및 북부 산업삼각지대 비중 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Economic History of Italy 1860–1990 & L'economia italiana nella seconda guerra mondiale",
+        "작성 주체": "Vera Zamagni / Fortunato Minniti / Pierluigi Ciocca",
+        "작성일": "1993 / 2000s",
+        "URL 또는 식별자": "Oxford Univ. Press / Laterza / Il Mulino",
+        "페이지·표·문서번호": "이탈리아 전시 GDP·조강 230만 톤·IRI 지분율·Fabbriguerra 한계 및 북부 산업삼각지대 비중 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Storia dell'IRI — Vol. 1: Dalle origini al dopoguerra (1933–1948)",
+      "author": "Valerio Castronovo (편집)",
+      "date": "2012",
+      "url_or_id": "Laterza (Roma-Bari)",
+      "locator": "베네두체 IRI 설립(1933)·영구화(1937), Ansaldo·OTO·Terni·Alfa Romeo·CRDA 지배 구조 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Storia dell'IRI — Vol. 1: Dalle origini al dopoguerra (1933–1948)",
+        "작성 주체": "Valerio Castronovo (편집)",
+        "작성일": "2012",
+        "URL 또는 식별자": "Laterza (Roma-Bari)",
+        "페이지·표·문서번호": "베네두체 IRI 설립(1933)·영구화(1937), Ansaldo·OTO·Terni·Alfa Romeo·CRDA 지배 구조 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Fiat 1899–1999: Un secolo di storia italiana & Confindustria 전시 산업사 연구",
+      "author": "Valerio Castronovo / Giuseppe Berta / Duccio Bigazzi",
+      "date": "1999 / 2000s",
+      "url_or_id": "Rizzoli / Il Mulino",
+      "locator": "FIAT 아녤리·발레타 경영, 미라피오리(1939) 준공, Consorzio Fiat-Ansaldo 독점, Alfa Romeo 포밀리아노 다르코 신설 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Fiat 1899–1999: Un secolo di storia italiana & Confindustria 전시 산업사 연구",
+        "작성 주체": "Valerio Castronovo / Giuseppe Berta / Duccio Bigazzi",
+        "작성일": "1999 / 2000s",
+        "URL 또는 식별자": "Rizzoli / Il Mulino",
+        "페이지·표·문서번호": "FIAT 아녤리·발레타 경영, 미라피오리(1939) 준공, Consorzio Fiat-Ansaldo 독점, Alfa Romeo 포밀리아노 다르코 신설 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Perché perdemmo la guerra (1946) & La preparazione industriale dell'Italia alla seconda guerra mondiale",
+      "author": "Carlo Favagrossa / Lucio Ceva / Andrea Curami",
+      "date": "1946 / 1989~1990s",
+      "url_or_id": "Rizzoli / FrancoAngeli / Laterza",
+      "locator": "Fabbriguerra 원자재·석탄(연 ~1,200만 톤 독일 의존) 수급 보고, 항공기 11,000~11,500기·전차 ~3,000~3,500대 생산 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Perché perdemmo la guerra (1946) & La preparazione industriale dell'Italia alla seconda guerra mondiale",
+        "작성 주체": "Carlo Favagrossa / Lucio Ceva / Andrea Curami",
+        "작성일": "1946 / 1989~1990s",
+        "URL 또는 식별자": "Rizzoli / FrancoAngeli / Laterza",
+        "페이지·표·문서번호": "Fabbriguerra 원자재·석탄(연 ~1,200만 톤 독일 의존) 수급 보고, 항공기 11,000~11,500기·전차 ~3,000~3,500대 생산 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Gli scioperi del marzo 1943 & L'industria italiana sotto l'occupazione tedesca (1943–1945)",
+      "author": "Umberto Massola / Nicola De Ianni / Lutz Klinkhammer",
+      "date": "1973 / 1993 / 2000s",
+      "url_or_id": "Editori Riuniti / Bollati Boringhieri / Il Mulino",
+      "locator": "1943-03-05 FIAT 미라피오리 파업(10만+)·1944-03 총파업(30만+), 세스토 산 조반니 Breda 노동자 강제수용소 추방 및 독일 RuK(한스 라이어스) 통제 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Gli scioperi del marzo 1943 & L'industria italiana sotto l'occupazione tedesca (1943–1945)",
+        "작성 주체": "Umberto Massola / Nicola De Ianni / Lutz Klinkhammer",
+        "작성일": "1973 / 1993 / 2000s",
+        "URL 또는 식별자": "Editori Riuniti / Bollati Boringhieri / Il Mulino",
+        "페이지·표·문서번호": "1943-03-05 FIAT 미라피오리 파업(10만+)·1944-03 총파업(30만+), 세스토 산 조반니 Breda 노동자 강제수용소 추방 및 독일 RuK(한스 라이어스) 통제 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "La meccanizzazione dell'esercito fino al 1943 & Italian Armored Vehicles / Military Trucks 연구",
+      "author": "Lucio Ceva & Andrea Curami / Nicola Pignato & Filippo Cappellano",
+      "date": "1989 / 2002",
+      "url_or_id": "Ufficio Storico Stato Maggiore Esercito (USSME)",
+      "locator": "Fiat-Ansaldo 전차·자주포·AB 41, Lancia 3Ro(약 1.2만 대+), Fiat 626/666·SPA 트럭 공장별 출고 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "La meccanizzazione dell'esercito fino al 1943 & Italian Armored Vehicles / Military Trucks 연구",
+        "작성 주체": "Lucio Ceva & Andrea Curami / Nicola Pignato & Filippo Cappellano",
+        "작성일": "1989 / 2002",
+        "URL 또는 식별자": "Ufficio Storico Stato Maggiore Esercito (USSME)",
+        "페이지·표·문서번호": "Fiat-Ansaldo 전차·자주포·AB 41, Lancia 3Ro(약 1.2만 대+), Fiat 626/666·SPA 트럭 공장별 출고 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Storia dell'Ansaldo (전 9권 중 Vol. 6: Dall'IRI alla ricostruzione 1930–1950) & OTO / Terni 사사",
+      "author": "Valerio Castronovo / Marco Doria / Franco Bonelli",
+      "date": "1994~2003",
+      "url_or_id": "Laterza (Roma-Bari)",
+      "locator": "Ansaldo 아고스티노 로카 경영·세스트리 포넨테/포사티 공장, OTO 무자노·멜라라, 테르니 1943-08-11 폭격 피해 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Storia dell'Ansaldo (전 9권 중 Vol. 6: Dall'IRI alla ricostruzione 1930–1950) & OTO / Terni 사사",
+        "작성 주체": "Valerio Castronovo / Marco Doria / Franco Bonelli",
+        "작성일": "1994~2003",
+        "URL 또는 식별자": "Laterza (Roma-Bari)",
+        "페이지·표·문서번호": "Ansaldo 아고스티노 로카 경영·세스트리 포넨테/포사티 공장, OTO 무자노·멜라라, 테르니 1943-08-11 폭격 피해 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Italian Civil and Military Aircraft 1930–1945 & L'industria aeronautica italiana nella Seconda Guerra Mondiale",
+      "author": "Jonathan W. Thompson / Paolo Ferrari / Gregory Alegi",
+      "date": "1963 / 2000s",
+      "url_or_id": "Aero Publishers / FrancoAngeli / USAM",
+      "locator": "Caproni 그룹·Reggiane(1944-01 폭격)·SIAI-Marchetti·Macchi(1944-04 폭격)·Piaggio(폰테데라 폭격)·CANT·IMAM·중소 하청사 공장별 납품 대수 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Italian Civil and Military Aircraft 1930–1945 & L'industria aeronautica italiana nella Seconda Guerra Mondiale",
+        "작성 주체": "Jonathan W. Thompson / Paolo Ferrari / Gregory Alegi",
+        "작성일": "1963 / 2000s",
+        "URL 또는 식별자": "Aero Publishers / FrancoAngeli / USAM",
+        "페이지·표·문서번호": "Caproni 그룹·Reggiane(1944-01 폭격)·SIAI-Marchetti·Macchi(1944-04 폭격)·Piaggio(폰테데라 폭격)·CANT·IMAM·중소 하청사 공장별 납품 대수 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "La Beretta: La dinastia industriale più antica al mondo & Le armi della fanteria italiana (1940–1945)",
+      "author": "Marco Morin & Robert Held / Filippo Cappellano",
+      "date": "1980 / 2000s",
+      "url_or_id": "Acquafresca / Albertelli / USSME",
+      "locator": "Beretta MAB 38·M1934/35 전시 출고량, 테르니 국영조병창(FAT) Carcano 양산, Brixia·SRCM 생산 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "La Beretta: La dinastia industriale più antica al mondo & Le armi della fanteria italiana (1940–1945)",
+        "작성 주체": "Marco Morin & Robert Held / Filippo Cappellano",
+        "작성일": "1980 / 2000s",
+        "URL 또는 식별자": "Acquafresca / Albertelli / USSME",
+        "페이지·표·문서번호": "Beretta MAB 38·M1934/35 전시 출고량, 테르니 국영조병창(FAT) Carcano 양산, Brixia·SRCM 생산 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "The Economics of World War II (Chapter on Italy) & United States Strategic Bombing Survey (Mediterranean)",
+      "author": "Vera Zamagni (Mark Harrison 편) / USSBS / RAF Bomber Command Records",
+      "date": "1945 / 1998",
+      "url_or_id": "Cambridge Univ. Press (ISBN 0-521-62046-5) / NARA",
+      "locator": "1942~44 연합군 토리노·밀라노·제노바·나폴리·테르니 폭격 피해 및 이탈리아 전시 산업 생산 지수 하락 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "The Economics of World War II (Chapter on Italy) & United States Strategic Bombing Survey (Mediterranean)",
+        "작성 주체": "Vera Zamagni (Mark Harrison 편) / USSBS / RAF Bomber Command Records",
+        "작성일": "1945 / 1998",
+        "URL 또는 식별자": "Cambridge Univ. Press (ISBN 0-521-62046-5) / NARA",
+        "페이지·표·문서번호": "1942~44 연합군 토리노·밀라노·제노바·나폴리·테르니 폭격 피해 및 이탈리아 전시 산업 생산 지수 하락 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Economic History of Italy 1860–1990 & The Economics of World War II (Chapter on Italy)",
+      "author": "Vera Zamagni (Mark Harrison 편)",
+      "date": "1993 / 1998",
+      "url_or_id": "Oxford Univ. Press / Cambridge Univ. Press (ISBN 0-521-62046-5)",
+      "locator": "1940~45 연도별 조강(226만→103만 톤)·알루미늄(4.9만 톤)·전력(208억 kWh) 생산표, 독일 RuK 점령비 및 전후 설비 80%+ 보존 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Economic History of Italy 1860–1990 & The Economics of World War II (Chapter on Italy)",
+        "작성 주체": "Vera Zamagni (Mark Harrison 편)",
+        "작성일": "1993 / 1998",
+        "URL 또는 식별자": "Oxford Univ. Press / Cambridge Univ. Press (ISBN 0-521-62046-5)",
+        "페이지·표·문서번호": "1940~45 연도별 조강(226만→103만 톤)·알루미늄(4.9만 톤)·전력(208억 kWh) 생산표, 독일 RuK 점령비 및 전후 설비 80%+ 보존 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Storia dell'IRI (Vol. 1: 1933–1948) & Storia della cantieristica italiana (CRDA · OTO · Tirreno · CNR)",
+      "author": "Valerio Castronovo / Paolo Fragiacomo / Ufficio Storico Marina Militare (USMM)",
+      "date": "2010~2012",
+      "url_or_id": "Laterza / FrancoAngeli / USMM",
+      "locator": "CRDA(산 마르코·몬팔코네 Vittorio Veneto·Roma·잠수함 80척+), Tirreno·CNR·Franco Tosi, 왕립해군 5대 공창 건조·수리 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Storia dell'IRI (Vol. 1: 1933–1948) & Storia della cantieristica italiana (CRDA · OTO · Tirreno · CNR)",
+        "작성 주체": "Valerio Castronovo / Paolo Fragiacomo / Ufficio Storico Marina Militare (USMM)",
+        "작성일": "2010~2012",
+        "URL 또는 식별자": "Laterza / FrancoAngeli / USMM",
+        "페이지·표·문서번호": "CRDA(산 마르코·몬팔코네 Vittorio Veneto·Roma·잠수함 80척+), Tirreno·CNR·Franco Tosi, 왕립해군 5대 공창 건조·수리 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Le navi da battaglia classe Littorio & I sommergibili italiani / Silurificio Whitehead di Fiume 연구",
+      "author": "Erminio Bagnasco · Augusto de Toro / Alessandro Turrini / USMM",
+      "date": "2002~2011",
+      "url_or_id": "Ermanno Albertelli / USMM / Seaforth",
+      "locator": "라 스페치아 산 바르톨로메오 SLC 제작, Whitehead Fiume 450mm 항공어뢰 독일 수출량, Silurificio Italiano(바이아) 및 Pignone 기뢰 생산 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Le navi da battaglia classe Littorio & I sommergibili italiani / Silurificio Whitehead di Fiume 연구",
+        "작성 주체": "Erminio Bagnasco · Augusto de Toro / Alessandro Turrini / USMM",
+        "작성일": "2002~2011",
+        "URL 또는 식별자": "Ermanno Albertelli / USMM / Seaforth",
+        "페이지·표·문서번호": "라 스페치아 산 바르톨로메오 SLC 제작, Whitehead Fiume 450mm 항공어뢰 독일 수출량, Silurificio Italiano(바이아) 및 Pignone 기뢰 생산 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Storia dell'industria chimica italiana & Autarchia: Montecatini, ANIC, Pirelli, SNIA Viscosa 연구",
+      "author": "Vera Zamagni / Franco Amatori · Bruno Bezza / Roberto Maiocchi",
+      "date": "1990~2006",
+      "url_or_id": "Il Mulino / Laterza / FrancoAngeli",
+      "locator": "Montecatini(INA·SAVA 알루미늄·Dinamite Nobel·ACNA), ANIC(바리·리보르노 공칭 24~30만 톤), Pirelli·SAIGS 페라라, SNIA 토르비스코사 Lanital 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Storia dell'industria chimica italiana & Autarchia: Montecatini, ANIC, Pirelli, SNIA Viscosa 연구",
+        "작성 주체": "Vera Zamagni / Franco Amatori · Bruno Bezza / Roberto Maiocchi",
+        "작성일": "1990~2006",
+        "URL 또는 식별자": "Il Mulino / Laterza / FrancoAngeli",
+        "페이지·표·문서번호": "Montecatini(INA·SAVA 알루미늄·Dinamite Nobel·ACNA), ANIC(바리·리보르노 공칭 24~30만 톤), Pirelli·SAIGS 페라라, SNIA 토르비스코사 Lanital 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Storia della siderurgia italiana (ILVA · Finsider · Falck · Cogne · Piano Sinigaglia)",
+      "author": "Franco Bonelli / Margherita Balconi / Gian Lupo Osti",
+      "date": "1982~1993",
+      "url_or_id": "Il Mulino / Laterza / Einaudi",
+      "locator": "Finsider(1937) 선철 75~80%·조강 45% 지배, 코르닐리아노 일관제철소 독일 반출, Falck 전기로 vs Cogne 아오스타 특수강 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Storia della siderurgia italiana (ILVA · Finsider · Falck · Cogne · Piano Sinigaglia)",
+        "작성 주체": "Franco Bonelli / Margherita Balconi / Gian Lupo Osti",
+        "작성일": "1982~1993",
+        "URL 또는 식별자": "Il Mulino / Laterza / Einaudi",
+        "페이지·표·문서번호": "Finsider(1937) 선철 75~80%·조강 45% 지배, 코르닐리아노 일관제철소 독일 반출, Falck 전기로 vs Cogne 아오스타 특수강 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Storia dell'industria elettrica in Italia (Vol. 3~4: 1926–1962) & ENI / AGIP 연구",
+      "author": "Valerio Castronovo · Giuseppe Galasso / Nico Perrone / Daniele Pozzi",
+      "date": "1993~2009",
+      "url_or_id": "Laterza / Marsilio / Il Mulino",
+      "locator": "Edison·SADE·SIP '백색 석탄' 수력발전(90~95%), 1942~43 가뭄 전력난, AGIP·AIPA 알바니아 원유(15~20만 톤) 및 전후 마테이 ENI 전환 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Storia dell'industria elettrica in Italia (Vol. 3~4: 1926–1962) & ENI / AGIP 연구",
+        "작성 주체": "Valerio Castronovo · Giuseppe Galasso / Nico Perrone / Daniele Pozzi",
+        "작성일": "1993~2009",
+        "URL 또는 식별자": "Laterza / Marsilio / Il Mulino",
+        "페이지·표·문서번호": "Edison·SADE·SIP '백색 석탄' 수력발전(90~95%), 1942~43 가뭄 전력난, AGIP·AIPA 알바니아 원유(15~20만 톤) 및 전후 마테이 ENI 전환 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Officine Galileo, San Giorgio, Magneti Marelli, SAFAR & Ducati 전시 산업사 연구",
+      "author": "Piero Baroni / Gaspare Galati / Archivio Storico Ducati · Magneti Marelli",
+      "date": "1990s~2016",
+      "url_or_id": "Springer / Mursia / FrancoAngeli",
+      "locator": "Officine Galileo·San Giorgio 광학·사격통제장치 국산화, SAFAR·Allocchio Bacchini·Marelli Gufo 레이더 양산 병목, 1944-10-12 Ducati 보르고 파니갈레 폭격 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Officine Galileo, San Giorgio, Magneti Marelli, SAFAR & Ducati 전시 산업사 연구",
+        "작성 주체": "Piero Baroni / Gaspare Galati / Archivio Storico Ducati · Magneti Marelli",
+        "작성일": "1990s~2016",
+        "URL 또는 식별자": "Springer / Mursia / FrancoAngeli",
+        "페이지·표·문서번호": "Officine Galileo·San Giorgio 광학·사격통제장치 국산화, SAFAR·Allocchio Bacchini·Marelli Gufo 레이더 양산 병목, 1944-10-12 Ducati 보르고 파니갈레 폭격 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Perché perdemmo la guerra & La preparazione industriale dell'Italia (1940–1943)",
+      "author": "Carlo Favagrossa / Lucio Ceva · Andrea Curami / Fortunato Minniti",
+      "date": "1946 / 1989~2000s",
+      "url_or_id": "Rizzoli / FrancoAngeli / Laterza",
+      "locator": "1940~43 항공기·전차·군용트럭·포병 총생산 결산표 및 파바그로사 1939년 전쟁 불가 보고서 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Perché perdemmo la guerra & La preparazione industriale dell'Italia (1940–1943)",
+        "작성 주체": "Carlo Favagrossa / Lucio Ceva · Andrea Curami / Fortunato Minniti",
+        "작성일": "1946 / 1989~2000s",
+        "URL 또는 식별자": "Rizzoli / FrancoAngeli / Laterza",
+        "페이지·표·문서번호": "1940~43 항공기·전차·군용트럭·포병 총생산 결산표 및 파바그로사 1939년 전쟁 불가 보고서 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "L'occupazione tedesca in Italia 1943–1945 & Il saccheggio nazista (RuK · Hans Leyers · 점령비)",
+      "author": "Lutz Klinkhammer / Maximiliane Rieder / Nicola De Ianni",
+      "date": "1993~2005",
+      "url_or_id": "Bollati Boringhieri / Il Mulino / Oldenbourg",
+      "locator": "독일 RuK(한스 라이어스) '보호공장' 지정, RSI 월 70억~100억 리라(총 1,800억~2,000억 리라) 점령비, 이탈리아은행 금괴 119톤 반출 및 1944-03 총파업 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "L'occupazione tedesca in Italia 1943–1945 & Il saccheggio nazista (RuK · Hans Leyers · 점령비)",
+        "작성 주체": "Lutz Klinkhammer / Maximiliane Rieder / Nicola De Ianni",
+        "작성일": "1993~2005",
+        "URL 또는 식별자": "Bollati Boringhieri / Il Mulino / Oldenbourg",
+        "페이지·표·문서번호": "독일 RuK(한스 라이어스) '보호공장' 지정, RSI 월 70억~100억 리라(총 1,800억~2,000억 리라) 점령비, 이탈리아은행 금괴 119톤 반출 및 1944-03 총파업 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Il miracolo economico italiano & L'industria italiana dalla ricostruzione al boom (1945–1963)",
+      "author": "Valerio Castronovo / Vera Zamagni / Rolf Petri",
+      "date": "1995~2002",
+      "url_or_id": "Laterza / Il Mulino / Carocci",
+      "locator": "1945-04 북부 공장 설비 80~85% 보존률, 전후 IRI(Finmeccanica·Fincantieri)·ENI·FIAT·Piaggio·Montecatini의 경제 기적 전환 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1Ih98O_q23lst555_mr3dQhFp-ZZjWPSwVZSOgO7U1o0/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Il miracolo economico italiano & L'industria italiana dalla ricostruzione al boom (1945–1963)",
+        "작성 주체": "Valerio Castronovo / Vera Zamagni / Rolf Petri",
+        "작성일": "1995~2002",
+        "URL 또는 식별자": "Laterza / Il Mulino / Carocci",
+        "페이지·표·문서번호": "1945-04 북부 공장 설비 80~85% 보존률, 전후 IRI(Finmeccanica·Fincantieri)·ENI·FIAT·Piaggio·Montecatini의 경제 기적 전환 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-805",
+      "doc_id": "IT_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1CFHdckNSLvuEHJ67hHUTkxKDZYTGHIpBvDLCyrM_KsE/edit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "doc_id": "DE_18-air-bases-start",
+  "seq": 18,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/18-air-bases-start.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_18-air-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "166ec8474bbb9398"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-132",
+      "doc_id": "DE_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-132] BA-MA RL 2(공군 총사령부 작전·기지 문서) 및 Ries & Dierich(S5)·deZeng(S3) 원문 직접 열람을 통한 22개 확정 기지의 1939-09-01 당일 정확한 활주로 길이(m)·포장 여부·영구 격납고 동수·지하 유류 저장 용량(L) 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-133",
+      "doc_id": "DE_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "linked_sources": [
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-133] MGFA Bd. 2(S2) 및 루프트바페 1939-09-01 전투서열(Kriegsgliederung der Luftwaffe) 원문 대조를 통한 Luftflotte 1~4 및 해군항공대 예하 각 비행대대(Gruppe)의 개전 당일 정확한 주둔 기지·기체 보유/가용 대수 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-134",
+      "doc_id": "DE_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-134] 1939-09 시점 null 처리된 슬로바키아 보호지대 협정 사용 비행장군(피에슈탸니·말라츠키·스피슈스카노바베스) 및 동부 국경 임시 야전 비행장군(Feldflugplätze)의 개별 기지별 1939년 8~9월 물리적 제원·전개 기체 수 1차 아카이브(BA-MA RL 2·RL 19) 확인 후 점수 확정 또는 null 유지 판정 필요."
+    },
+    {
+      "issue_id": "ISSUE-135",
+      "doc_id": "DE_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "linked_sources": [
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-135] 1939년 9월~12월 북해 연안 방공 기지(예버·질트 등)와 초기 프레야(Freya) 조기경보 레이더(방어로게 등) 간의 실제 관제 연동 범위 및 지휘 통신 체계 1차 기록(S6) 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945",
+      "author": "Williamson Murray",
+      "date": "1983",
+      "url_or_id": "Air University Press (Maxwell AFB), ISBN 0-16-002160-X",
+      "locator": "원문 세부 페이지·편제표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945",
+        "작성 주체": "Williamson Murray",
+        "작성일": "1983",
+        "URL 또는 식별자": "Air University Press (Maxwell AFB), ISBN 0-16-002160-X",
+        "페이지·표·문서번호": "원문 세부 페이지·편제표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Luftwaffe in the Polish Campaign, 1939 (및 Horst Boog et al., Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+      "author": "E. R. Hooton / MGFA (Klaus A. Maier, Horst Rohde 등)",
+      "date": "1979 / 1994",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA) / Arms & Armour Press",
+      "locator": "원문 1939-09-01 Luftflotte 1~4 기지 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Luftwaffe in the Polish Campaign, 1939 (및 Horst Boog et al., Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+        "작성 주체": "E. R. Hooton / MGFA (Klaus A. Maier, Horst Rohde 등)",
+        "작성일": "1979 / 1994",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA) / Arms & Armour Press",
+        "페이지·표·문서번호": "원문 1939-09-01 Luftflotte 1~4 기지 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Luftwaffe Airfields 1935–45: Germany (1937 Borders) / Austria / Czechoslovakia (BA-MA RL 2·RL 19 기반 집성)",
+      "author": "Henry L. deZeng IV",
+      "date": "2014",
+      "url_or_id": "WW2.dk Archival Compendium (Bundesarchiv-Militärarchiv 기반 비행장 목록)",
+      "locator": "개별 기지별 원문 항목·BA-MA 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Luftwaffe Airfields 1935–45: Germany (1937 Borders) / Austria / Czechoslovakia (BA-MA RL 2·RL 19 기반 집성)",
+        "작성 주체": "Henry L. deZeng IV",
+        "작성일": "2014",
+        "URL 또는 식별자": "WW2.dk Archival Compendium (Bundesarchiv-Militärarchiv 기반 비행장 목록)",
+        "페이지·표·문서번호": "개별 기지별 원문 항목·BA-MA 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Luftwaffe War Diaries / The Luftwaffe Creating the Operational Air War, 1918–1940",
+      "author": "Cajus Bekker / James S. Corum",
+      "date": "1964 / 1997",
+      "url_or_id": "University Press of Kansas, ISBN 978-0-7006-0836-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Luftwaffe War Diaries / The Luftwaffe Creating the Operational Air War, 1918–1940",
+        "작성 주체": "Cajus Bekker / James S. Corum",
+        "작성일": "1964 / 1997",
+        "URL 또는 식별자": "University Press of Kansas, ISBN 978-0-7006-0836-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Fliegerhorste und Einsatzhäfen der Luftwaffe: Planskizzen 1935–1945 (및 Karl Ries, Luftwaffe Airfields)",
+      "author": "Karl Ries & Wolfgang Dierich",
+      "date": "1993",
+      "url_or_id": "Motorbuch Verlag, ISBN 978-3-613-01486-2",
+      "locator": "개별 기지 도면·활주로 제원 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Fliegerhorste und Einsatzhäfen der Luftwaffe: Planskizzen 1935–1945 (및 Karl Ries, Luftwaffe Airfields)",
+        "작성 주체": "Karl Ries & Wolfgang Dierich",
+        "작성일": "1993",
+        "URL 또는 식별자": "Motorbuch Verlag, ISBN 978-3-613-01486-2",
+        "페이지·표·문서번호": "개별 기지 도면·활주로 제원 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "History of German Night Fighting / The Battle of the Heligoland Bight (1939-12-18) 및 Luftwaffe 방공망 연구",
+      "author": "Gebhard Aders / Robin Holmes",
+      "date": "1979 / 2010",
+      "url_or_id": "Jane's / Grub Street (1939 북해 Freya 레이더-예버 기지 요격 기록)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "History of German Night Fighting / The Battle of the Heligoland Bight (1939-12-18) 및 Luftwaffe 방공망 연구",
+        "작성 주체": "Gebhard Aders / Robin Holmes",
+        "작성일": "1979 / 2010",
+        "URL 또는 식별자": "Jane's / Grub Street (1939 북해 Freya 레이더-예버 기지 요격 기록)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Erprobungsstellen der Luftwaffe: Rechlin (및 Heinrich Beauvais et al., Flugerprobungsstellen bis 1945)",
+      "author": "Heinrich Beauvais, Karl Kössler, Max Mayer, Christoph Regel",
+      "date": "1998",
+      "url_or_id": "Bernard & Graefe Verlag, ISBN 978-3-7637-6117-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1VDaLS7D-WWILG1sssf0DPT1LPsuytG_breOeB_zNA7E/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Erprobungsstellen der Luftwaffe: Rechlin (및 Heinrich Beauvais et al., Flugerprobungsstellen bis 1945)",
+        "작성 주체": "Heinrich Beauvais, Karl Kössler, Max Mayer, Christoph Regel",
+        "작성일": "1998",
+        "URL 또는 식별자": "Bernard & Graefe Verlag, ISBN 978-3-7637-6117-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

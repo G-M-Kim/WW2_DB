@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-672",
+  "registered_date": "2026-12-22",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_12-population",
+  "topic": "조선인·중국인·대만인·연합군 포로·동남아 로무샤 강제노동 및 일본군 '위안부' 피해 1차 사료·공식 조사 보고서 대조",
+  "detail": "조선인 본토 노무동원 66.7~72.5만·군인/군속 20.9~24.2만·원폭 피폭자, 중국인 38,935명(사망 6,830명), 대만인 207,183명, 서방 포로 사망률 27.1%, 로무샤 및 위안부 피해 규모 1차 원표 대조 필요",
+  "method": "1945년 패전 시 명부 소각 및 집계 범위 차이; 1946년 일본 외무성 보고서·한국 진상규명위·연합군 전범재판 기록 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/12-population.md",
+  "canonical_md_path": "content/track_b_countries/japan/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-672_verified.md"
+}

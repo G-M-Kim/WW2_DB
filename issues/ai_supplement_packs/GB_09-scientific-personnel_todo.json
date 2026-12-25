@@ -1,0 +1,546 @@
+{
+  "doc_id": "GB_09-scientific-personnel",
+  "seq": 53,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "a1eacbd332438b34"
+    },
+    {
+      "title": "GB_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "a34ae3f945ad5013"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-357",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-357] 영국 공식 정사(HMSO, P1-S1)·Royal Society Biographical Memoirs(P1-S2)·Copeland(P1-S8) 및 TNA Kew(HW 25 · AIR 20 · ADM 219) 원문 대조를 통한 1935-02-12 왓슨-와트 각서 원문, 1942-06-07 블룸라인 추락 사고 보고서, 1941-10 튜링 등 처칠 직보 서한 및 플라워스 1,000파운드 포상 기록 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-358",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-358] Part 1 수록 16인(왓슨-와트·랜들·부트·러벨·블룸라인·R. V. 존스·티저드·린데만·튜링·웰치먼·텃·플라워스·뉴먼·녹스·클라크·블래킷)의 Imperial War Museums(IWM)·National Portrait Gallery(NPG)·Royal Society·Science Museum London·Bletchley Park Trust 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-359",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-359] 1942-03-30 처웰 경 '주택 파괴 각서' 및 티저드·블래킷 반박 문건 원문(TNA Kew PREM 3 / CAB 66), 1941-11~1942-01 빌 텃 로렌츠 역설계 공식 보고서(TNA Kew HW 25) 및 1982년 고든 웰치먼 보안인가 박탈 관련 GCHQ/NSA 공식 기록 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-360",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "linked_sources": [
+        "P2-S3",
+        "P2-S1",
+        "P2-S7",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-360] 영국 원자력청 공식 정사(Gowing, P2-S3)·HMSO 정사(P2-S1)·Lax(P2-S7) 및 TNA Kew(CAB 126 · AB 1 · AVIA 15 · WO 222, P2-S8) 원문 대조를 통한 1940-03 프리슈-파이얼스 각서 원문 수치, 1941-07 MAUD 보고서 채드윅 초안, 1945-09-05 캐나다 ZEEP 초임계 기록 및 매킨도 기니피그 클럽 649명·ABTS 170만 파인트 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-361",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-361] Part 2 수록 22인(채드윅·프리슈·파이얼스·올리펀트·콕크로프트·사이먼·페니·푹스·휘틀·후커·미첼·캠·반즈 월리스·실링·베일리·플레밍·플로리·체인·히틀리·매킨도·자넷 본·휘트비)의 Imperial War Museums(IWM)·NPG·Royal Society·Science Museum London·Wellcome Collection·AWM 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-362",
+      "doc_id": "GB_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-362] 1950년 1월 클라우스 푹스 자백서 및 올드 베일리 재판 공소장 원문(TNA Kew KV 2), 1944년 파워 제츠 국유화 관련 휘틀-크립스 왕복 서신(TNA Kew AVIA 15), 1945년 5월 자넷 본의 베르겐-벨젠 의학조사 보고서 및 1941년 옥스퍼드 페니실린 팀 특허 미출원 관련 영국 의학연구위원회(MRC) 회의록 원문 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Design and Development of Weapons & Science at War (영국 공식 전시 과학기술 정사)",
+      "author": "M. M. Postan, D. Hay, J. D. Scott / J. G. Crowther & R. Whiddington",
+      "date": "1947 / 1964",
+      "url_or_id": "HMSO (UK Civil Series)",
+      "locator": "원문 레이더·마그네트론·티저드 사절단·OR·블레츨리 동원 구조 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Design and Development of Weapons & Science at War (영국 공식 전시 과학기술 정사)",
+        "작성 주체": "M. M. Postan, D. Hay, J. D. Scott / J. G. Crowther & R. Whiddington",
+        "작성일": "1947 / 1964",
+        "URL 또는 식별자": "HMSO (UK Civil Series)",
+        "페이지·표·문서번호": "원문 레이더·마그네트론·티저드 사절단·OR·블레츨리 동원 구조 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Biographical Memoirs of Fellows of the Royal Society & Oxford Dictionary of National Biography (ODNB)",
+      "author": "Royal Society / Oxford University Press",
+      "date": "1955 ~ 2015",
+      "url_or_id": "Royal Society Publishing / OUP",
+      "locator": "원문 16인 생몰년·보직 연혁·수훈·연구 경력 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Biographical Memoirs of Fellows of the Royal Society & Oxford Dictionary of National Biography (ODNB)",
+        "작성 주체": "Royal Society / Oxford University Press",
+        "작성일": "1955 ~ 2015",
+        "URL 또는 식별자": "Royal Society Publishing / OUP",
+        "페이지·표·문서번호": "원문 16인 생몰년·보직 연혁·수훈·연구 경력 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Three Steps to Victory (Watson-Watt 자서전) / Echoes of War (Lovell) / The Life and Times of Alan Dower Blumlein / The Invention That Changed the World",
+      "author": "Robert Watson-Watt / Bernard Lovell / Russell Burns / Robert Buderi",
+      "date": "1957 ~ 2000",
+      "url_or_id": "Odhams / Adam Hilger / IEE / Simon & Schuster",
+      "locator": "원문 1935 데번트리·1940-02-21 마그네트론·1942-06-07 블룸라인 순직 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Three Steps to Victory (Watson-Watt 자서전) / Echoes of War (Lovell) / The Life and Times of Alan Dower Blumlein / The Invention That Changed the World",
+        "작성 주체": "Robert Watson-Watt / Bernard Lovell / Russell Burns / Robert Buderi",
+        "작성일": "1957 ~ 2000",
+        "URL 또는 식별자": "Odhams / Adam Hilger / IEE / Simon & Schuster",
+        "페이지·표·문서번호": "원문 1935 데번트리·1940-02-21 마그네트론·1942-06-07 블룸라인 순직 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Most Secret War: British Scientific Intelligence 1939–1945",
+      "author": "R. V. Jones",
+      "date": "1978",
+      "url_or_id": "Hamish Hamilton / Penguin",
+      "locator": "원문 오슬로 보고서·빔 전쟁·브뤼네발·V-2 처웰 논쟁 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Most Secret War: British Scientific Intelligence 1939–1945",
+        "작성 주체": "R. V. Jones",
+        "작성일": "1978",
+        "URL 또는 식별자": "Hamish Hamilton / Penguin",
+        "페이지·표·문서번호": "원문 오슬로 보고서·빔 전쟁·브뤼네발·V-2 처웰 논쟁 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Tizard / The Prof in Two Worlds (Cherwell) / Science and Government / Top Secret Exchange / Blackett: Physics, War, and Politics",
+      "author": "Ronald W. Clark / Earl of Birkenhead / C. P. Snow / David Zimmerman / Mary Jo Nye",
+      "date": "1960 ~ 2004",
+      "url_or_id": "Methuen / Collins / Harvard Univ. Press / McGill-Queen's",
+      "locator": "원문 티저드-린데만 갈등·1940 티저드 사절단·1942 주택파괴 각서·OR 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Tizard / The Prof in Two Worlds (Cherwell) / Science and Government / Top Secret Exchange / Blackett: Physics, War, and Politics",
+        "작성 주체": "Ronald W. Clark / Earl of Birkenhead / C. P. Snow / David Zimmerman / Mary Jo Nye",
+        "작성일": "1960 ~ 2004",
+        "URL 또는 식별자": "Methuen / Collins / Harvard Univ. Press / McGill-Queen's",
+        "페이지·표·문서번호": "원문 티저드-린데만 갈등·1940 티저드 사절단·1942 주택파괴 각서·OR 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "British Intelligence in the Second World War (Vols. I–V) / The Hut Six Story / Dilly: The Man Who Broke Enigmas",
+      "author": "F. H. Hinsley et al. / Gordon Welchman / Mavis Batey",
+      "date": "1979 ~ 2009",
+      "url_or_id": "HMSO / McGraw-Hill / Biteback",
+      "locator": "원문 웰치먼 대각선판·1982 보안인가 박탈·녹스 마타판/아프베어 해독 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "British Intelligence in the Second World War (Vols. I–V) / The Hut Six Story / Dilly: The Man Who Broke Enigmas",
+        "작성 주체": "F. H. Hinsley et al. / Gordon Welchman / Mavis Batey",
+        "작성일": "1979 ~ 2009",
+        "URL 또는 식별자": "HMSO / McGraw-Hill / Biteback",
+        "페이지·표·문서번호": "원문 웰치먼 대각선판·1982 보안인가 박탈·녹스 마타판/아프베어 해독 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Alan Turing: The Enigma (튜링 표준 평전) & Codebreakers: The Inside Story of Bletchley Park / Joan Clarke",
+      "author": "Andrew Hodges / F. H. Hinsley & Alan Stripp (Eds.) / Kerry Howard",
+      "date": "1983 ~ 2014",
+      "url_or_id": "Burnett Books / Oxford Univ. Press",
+      "locator": "원문 튜링 Hut 8·반부리즘·1941-10 처칠 서한·1952~54 기소/사망·클라크 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Alan Turing: The Enigma (튜링 표준 평전) & Codebreakers: The Inside Story of Bletchley Park / Joan Clarke",
+        "작성 주체": "Andrew Hodges / F. H. Hinsley & Alan Stripp (Eds.) / Kerry Howard",
+        "작성일": "1983 ~ 2014",
+        "URL 또는 식별자": "Burnett Books / Oxford Univ. Press",
+        "페이지·표·문서번호": "원문 튜링 Hut 8·반부리즘·1941-10 처칠 서한·1952~54 기소/사망·클라크 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Colossus: The Secrets of Bletchley Park's Codebreaking Computers / Operational Research in War and Peace & TNA Kew (HW 25 · AIR 20 · CAB 122 · ADM 219)",
+      "author": "B. Jack Copeland (Ed.) / Maurice Kirby / TNA Kew",
+      "date": "2003 ~ 2006 / 1939~45",
+      "url_or_id": "Oxford Univ. Press / Imperial College Press · TNA Kew HW 25 · ADM 219",
+      "locator": "원문 빌 텃 1941-11 역설계·플라워스 1,000파운드·블래킷 선단 증명 및 초상화 ID 조회 필요",
+      "read_status": "2차 인용 / 메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Colossus: The Secrets of Bletchley Park's Codebreaking Computers / Operational Research in War and Peace & TNA Kew (HW 25 · AIR 20 · CAB 122 · ADM 219)",
+        "작성 주체": "B. Jack Copeland (Ed.) / Maurice Kirby / TNA Kew",
+        "작성일": "2003 ~ 2006 / 1939~45",
+        "URL 또는 식별자": "Oxford Univ. Press / Imperial College Press · TNA Kew HW 25 · ADM 219",
+        "페이지·표·문서번호": "원문 빌 텃 1941-11 역설계·플라워스 1,000파운드·블래킷 선단 증명 및 초상화 ID 조회 필요",
+        "열람 상태": "2차 인용 / 메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Design and Development of Weapons & Science at War (영국 공식 전시 과학기술 정사)",
+      "author": "M. M. Postan, D. Hay, J. D. Scott / J. G. Crowther & R. Whiddington",
+      "date": "1947 / 1964",
+      "url_or_id": "HMSO (UK Civil Series)",
+      "locator": "원문 제트엔진·멀린·베일리·페니실린·혈액수혈·원자력 개발 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Design and Development of Weapons & Science at War (영국 공식 전시 과학기술 정사)",
+        "작성 주체": "M. M. Postan, D. Hay, J. D. Scott / J. G. Crowther & R. Whiddington",
+        "작성일": "1947 / 1964",
+        "URL 또는 식별자": "HMSO (UK Civil Series)",
+        "페이지·표·문서번호": "원문 제트엔진·멀린·베일리·페니실린·혈액수혈·원자력 개발 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Biographical Memoirs of Fellows of the Royal Society & Oxford Dictionary of National Biography (ODNB)",
+      "author": "Royal Society / Oxford University Press",
+      "date": "1955 ~ 2016",
+      "url_or_id": "Royal Society Publishing / OUP",
+      "locator": "원문 Part 2 수록 22인 생몰년·보직 연혁·수훈·노벨상 이력 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Biographical Memoirs of Fellows of the Royal Society & Oxford Dictionary of National Biography (ODNB)",
+        "작성 주체": "Royal Society / Oxford University Press",
+        "작성일": "1955 ~ 2016",
+        "URL 또는 식별자": "Royal Society Publishing / OUP",
+        "페이지·표·문서번호": "원문 Part 2 수록 22인 생몰년·보직 연혁·수훈·노벨상 이력 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Britain and Atomic Energy, 1939–1945 (영국 원자력청 공식 정사) / The Making of the Atomic Bomb / The Neutron and the Bomb (Chadwick) / Oliphant",
+      "author": "Margaret Gowing / Richard Rhodes / Andrew Brown / Stewart Cockburn & David Ellyard",
+      "date": "1964 ~ 1997",
+      "url_or_id": "Macmillan / Simon & Schuster / Oxford Univ. Press / Axiom",
+      "locator": "원문 1940-03 프리슈-파이얼스 각서·1941-07 MAUD·1941-08 올리펀트 방미·ZEEP·사이먼 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Britain and Atomic Energy, 1939–1945 (영국 원자력청 공식 정사) / The Making of the Atomic Bomb / The Neutron and the Bomb (Chadwick) / Oliphant",
+        "작성 주체": "Margaret Gowing / Richard Rhodes / Andrew Brown / Stewart Cockburn & David Ellyard",
+        "작성일": "1964 ~ 1997",
+        "URL 또는 식별자": "Macmillan / Simon & Schuster / Oxford Univ. Press / Axiom",
+        "페이지·표·문서번호": "원문 1940-03 프리슈-파이얼스 각서·1941-07 MAUD·1941-08 올리펀트 방미·ZEEP·사이먼 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Klaus Fuchs, Atom Spy / Trinity's Children / William Penney (Biographical Memoirs)",
+      "author": "Robert Chadwell Williams / Frank Close / Lorna Arnold",
+      "date": "1987 ~ 2019",
+      "url_or_id": "Harvard Univ. Press / Allen Lane / Royal Society",
+      "locator": "원문 푹스 1941~49 소련 전달·1950 징역 14년 및 페니 나가사키 관측기 탑승 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Klaus Fuchs, Atom Spy / Trinity's Children / William Penney (Biographical Memoirs)",
+        "작성 주체": "Robert Chadwell Williams / Frank Close / Lorna Arnold",
+        "작성일": "1987 ~ 2019",
+        "URL 또는 식별자": "Harvard Univ. Press / Allen Lane / Royal Society",
+        "페이지·표·문서번호": "원문 푹스 1941~49 소련 전달·1950 징역 14년 및 페니 나가사키 관측기 탑승 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Jet (Whittle 자서전) / Not Much of an Engineer (Stanley Hooker) / R. J. Mitchell / Sydney Camm",
+      "author": "Frank Whittle / Stanley Hooker / Gordon Mitchell / John W. Fozard",
+      "date": "1953 ~ 1991",
+      "url_or_id": "Frederick Muller / Airlife / Nelson & Saunders / Airlife",
+      "locator": "원문 1930 특허·1937-04-12 시운전·1944 국유화·멀린 61·스핏파이어/허리케인 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Jet (Whittle 자서전) / Not Much of an Engineer (Stanley Hooker) / R. J. Mitchell / Sydney Camm",
+        "작성 주체": "Frank Whittle / Stanley Hooker / Gordon Mitchell / John W. Fozard",
+        "작성일": "1953 ~ 1991",
+        "URL 또는 식별자": "Frederick Muller / Airlife / Nelson & Saunders / Airlife",
+        "페이지·표·문서번호": "원문 1930 특허·1937-04-12 시운전·1944 국유화·멀린 61·스핏파이어/허리케인 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Barnes Wallis: A Biography / Negative Gravity: A Life of Beatrice Shilling / The Bailey Bridge",
+      "author": "J. E. Morpurgo / Matthew Freudenberg / Gordon Bailey (MEXE)",
+      "date": "1972 ~ 2003",
+      "url_or_id": "Longman / Charlton Publications / RE Museum",
+      "locator": "원문 댐버스터 1만 파운드 기부·1941-03 실링 오리피스·베일리 1.2만 파운드 보상 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Barnes Wallis: A Biography / Negative Gravity: A Life of Beatrice Shilling / The Bailey Bridge",
+        "작성 주체": "J. E. Morpurgo / Matthew Freudenberg / Gordon Bailey (MEXE)",
+        "작성일": "1972 ~ 2003",
+        "URL 또는 식별자": "Longman / Charlton Publications / RE Museum",
+        "페이지·표·문서번호": "원문 댐버스터 1만 파운드 기부·1941-03 실링 오리피스·베일리 1.2만 파운드 보상 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Mold in Dr. Florey's Coat / Alexander Fleming / The Guinea Pig Club (McIndoe) / Janet Vaughan / Army Medical Services",
+      "author": "Eric Lax / Gwyn Macfarlane / Emily Mayhew / F. A. E. Crew",
+      "date": "1953 ~ 2004",
+      "url_or_id": "Henry Holt / Chatto & Windus / Greenhill / HMSO",
+      "locator": "원문 1940-05-25 생쥐·1941-02-12 인체·히틀리 노벨상·매킨도 649명·ABTS 170만 파인트 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Mold in Dr. Florey's Coat / Alexander Fleming / The Guinea Pig Club (McIndoe) / Janet Vaughan / Army Medical Services",
+        "작성 주체": "Eric Lax / Gwyn Macfarlane / Emily Mayhew / F. A. E. Crew",
+        "작성일": "1953 ~ 2004",
+        "URL 또는 식별자": "Henry Holt / Chatto & Windus / Greenhill / HMSO",
+        "페이지·표·문서번호": "원문 1940-05-25 생쥐·1941-02-12 인체·히틀리 노벨상·매킨도 649명·ABTS 170만 파인트 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "The National Archives (TNA Kew CAB 126 · AB 1 · AVIA 15 · KV 2 Fuchs · WO 195 · WO 222) & IWM / NPG / Science Museum / Wellcome Collection",
+      "author": "UK War Cabinet / UKAEA / MI5 / MAP / Wellcome / IWM",
+      "date": "1939 ~ 1950",
+      "url_or_id": "TNA Kew CAB 126 · AB 1 · KV 2 · AVIA 15 · IWM · NPG · Wellcome",
+      "locator": "원문 공문서·조사보고서 및 Part 2 수록 22인 공식 초상화 카탈로그 ID 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew CAB 126 · AB 1 · AVIA 15 · KV 2 Fuchs · WO 195 · WO 222) & IWM / NPG / Science Museum / Wellcome Collection",
+        "작성 주체": "UK War Cabinet / UKAEA / MI5 / MAP / Wellcome / IWM",
+        "작성일": "1939 ~ 1950",
+        "URL 또는 식별자": "TNA Kew CAB 126 · AB 1 · KV 2 · AVIA 15 · IWM · NPG · Wellcome",
+        "페이지·표·문서번호": "원문 공문서·조사보고서 및 Part 2 수록 22인 공식 초상화 카탈로그 ID 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-356",
+      "doc_id": "GB_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1jBEWQ8Q8q1vwF4cgshDDUSW6ruwcRGCBEP2XEezmf2M/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-356",
+      "doc_id": "GB_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1CiRPfYE0OaDKBdgLuY0uKCxFo0XAiwcbTy84a94M4Sc/edit"
+      }
+    }
+  ]
+}

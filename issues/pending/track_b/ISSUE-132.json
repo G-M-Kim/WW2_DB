@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-132",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_18-air-bases-start",
+  "topic": "BA-MA RL 2·Ries & Dierich(S5)·deZeng(S3) 22개 확정 공군기지 1939-09-01 물리적 제원 원문 대조",
+  "detail": "22개 확정 기지의 활주로 길이(1,000~1,800m급)·포장 여부(잔디 Rollfeld vs 콘크리트)·영구 격납고 동수·지하 유류고 용량을 메타데이터 확인 및 2차 인용 상태로 수록; 1940~44년 전시 콘크리트 확장분과 1939-09 개전 제원 구분 확인 필요",
+  "method": "BA-MA RL 2·RL 19 및 Ries & Dierich(S5)·deZeng(S3) 원문 직접 열람으로 개별 기지 1939-09 제원 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-132_verified.md"
+}

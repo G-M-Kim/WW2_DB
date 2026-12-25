@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-818",
+  "registered_date": "2026-12-25",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_13-historical-place-names",
+  "topic": "IT_13-historical-place-names 검증 항목",
+  "detail": "- **ISSUE-818:** 이탈리아령 동아프리카(AOI) 6개 총독부 경계·리비아 1939년 4개 주 편입 왕령·도데카니사 14개 도서 공식 명단·알바니아 'Porto Edda'(1940-04) 개명 칙령·1941~43 발칸 점령지(류블랴나 주·달마티아 총독부·라브 섬 수용소·몬테네그로·이오니아 제도) 공식 행정구역도(S3·S6·S7) 원문 대조 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "italy/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/italy/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-818_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-499",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part3",
+  "topic": "보잉턴 AVG 격추·터스키기 피호위 손실·도스 구출 인원·명예훈장 총수·소이폭격 사망자 편차",
+  "detail": "보잉턴 26 vs 28기(AVG 2~3.5 vs 6기), 터스키기 피호위 폭격기 손실 대중통설 0기 vs AFHRA 2007 조사 25~27기, 도스 구출 50 vs 75 vs 100명, 명예훈장 전시 433~440명 vs 재심 포함 472~473명, 1945년 대일 소이폭격 누적 사망자 24만~33만(USSBS) vs 35만~50만 명",
+  "method": "USAF Study No. 85(P3-S2), AFHRA 2007 보고서(P3-S6), CMH 명예훈장 표창장 원문(P3-S4) 및 USSBS 폭격조사 원문(P3-S1/S3) 직접 대조로 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-499_verified.md"
+}

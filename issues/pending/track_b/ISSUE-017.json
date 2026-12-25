@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-017",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_02-other-armored-vehicles",
+  "topic": "장륜 정찰장갑차군(Sd.Kfz. 221~223, 260/261, 231~234, 263) 세부 생산량 및 6-Rad 집계 차이",
+  "detail": "221 약 339~340대, 222 약 989~990대, 223 약 550~567대, 260/261 약 483~493대; 6-Rad 231/232 약 123대+263 약 28대(최신 연구) vs 구문헌 900~1,000+대 과대추정; 8-Rad 231/232 약 607대, 233 109 vs 119대; 234 계열 약 478~508대(234/1 200 vs 230대)",
+  "method": "1930년대 3사 트럭 차대 혼용·모의장갑차 오인, 231/232 및 260/261 통합 인수 기재, 263→233 개조 10대 포함 여부, 1945년 초 말기 기록 유실 차이. BA-MA Wa Prüf 6 월별 인수표 및 Panzer Tracts No. 13~13-3 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/germany/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-017_verified.md"
+}

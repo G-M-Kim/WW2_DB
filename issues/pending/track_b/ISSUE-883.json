@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-883",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part3",
+  "topic": "RGAVMF 잠수함 작전일지, 프로젝트 훌라 원장, Pr.23/69/68 공정 보고서 및 참고 문헌 P3-S1~S12 대조",
+  "detail": "러시아 국립해군문서보관소(RGAVMF)·Morozov(P3-S3)·Platonov(P3-S4) 잠수함 작전일지, 미 해군성 프로젝트 훌라 원장(Russell P3-S9), Pr.23/69/68 조선소 공정 보고서(Vasiliev P3-S10) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인",
+  "method": "RGAVMF·NARA·Morozov·Platonov·Russell·Vasiliev 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-883_verified.md"
+}

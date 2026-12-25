@@ -1,0 +1,326 @@
+{
+  "doc_id": "IT_22-air-doctrine",
+  "seq": 132,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/22-air-doctrine.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_22-air-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "841cb2457f0a9c50"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-852",
+      "doc_id": "IT_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-852:** 이탈리아 공군 전사편찬국(USAM, S1·S2) 원문에서 1938년 공식 공군 작전규범, 줄리오 두에 《제공권》 1927년 개정판 핵심 조항 및 아메데오 메코치의 강습항공론(Aviazione d'Assalto) 공식 논쟁 문건 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-853",
+      "doc_id": "IT_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-853:** 1940-10~1941-01 벨기에 파견 이탈리아 항공군단(CAI)의 정확한 파견 기수(BR.20M·CR.42·G.50)·총 출격 횟수·전투/사고 손실 내역(USAM S1 대 영국 TNA AIR 20/24 S8) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-854",
+      "doc_id": "IT_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-854:** 1940-06~1943-09 왕립공군 전체 조종사 양성 인원·항공유(87옥탄 vs 100옥탄) 연간 소비 원표 및 1942~1943년 독일 공여 Freya·Würzburg 레이더 배치 거점과 본토 방공 요격률 원표(S5·S7) 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-855",
+      "doc_id": "IT_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-855:** 1943-10~1945-05 남부 ICAF(출격 ~1.1만 회·공여 기체별 전과) 및 북부 ANR(확정 격추 260 vs 300+기·독일 GCI 연동 전술) 공식 결산 원표(S1·S6)와 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "L'Aeronautica Italiana nella Seconda Guerra Mondiale (전 2권) & La Regia Aeronautica nella Seconda Guerra Mondiale",
+      "author": "Giuseppe Santoro / Ufficio Storico Aeronautica Militare (USAM)",
+      "date": "1957 / 1980s~2000s",
+      "url_or_id": "Edizioni Esse / USAM (Roma)",
+      "locator": "1938 공군 작전규범, SM.79 뇌격대 창설(1940-08), 바레인 폭격(1940-10-19), CAI 영국 파견·ICAF 1.1만+ 출격 공식 통계 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "L'Aeronautica Italiana nella Seconda Guerra Mondiale (전 2권) & La Regia Aeronautica nella Seconda Guerra Mondiale",
+        "작성 주체": "Giuseppe Santoro / Ufficio Storico Aeronautica Militare (USAM)",
+        "작성일": "1957 / 1980s~2000s",
+        "URL 또는 식별자": "Edizioni Esse / USAM (Roma)",
+        "페이지·표·문서번호": "1938 공군 작전규범, SM.79 뇌격대 창설(1940-08), 바레인 폭격(1940-10-19), CAI 영국 파견·ICAF 1.1만+ 출격 공식 통계 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Command of the Air (Il dominio dell'aria) & Amedeo Mecozzi / La dottrina della Regia Aeronautica",
+      "author": "Giulio Douhet / Ferruccio Botti & Virgilio Ilari / Giorgio Rochat",
+      "date": "1921·1927 / 1985~2005",
+      "url_or_id": "USAM / Einaudi / Praeger",
+      "locator": "두에 《제공권》 원문 논지, 메코치 강습항공론(Aviazione d'Assalto) 논쟁, 발보·발레 체제의 '반쪽짜리 두에주의' 형성 과정 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Command of the Air (Il dominio dell'aria) & Amedeo Mecozzi / La dottrina della Regia Aeronautica",
+        "작성 주체": "Giulio Douhet / Ferruccio Botti & Virgilio Ilari / Giorgio Rochat",
+        "작성일": "1921·1927 / 1985~2005",
+        "URL 또는 식별자": "USAM / Einaudi / Praeger",
+        "페이지·표·문서번호": "두에 《제공권》 원문 논지, 메코치 강습항공론(Aviazione d'Assalto) 논쟁, 발보·발레 체제의 '반쪽짜리 두에주의' 형성 과정 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Air Power in the Mediterranean 1940–1943 & The Paths of Heaven: The Evolution of Airpower Theory (Douhet Chapter)",
+      "author": "Phillip S. Meilinger (편집) / Brian R. Sullivan / MacGregor Knox",
+      "date": "1997 / 2000",
+      "url_or_id": "Air University Press / Cambridge Univ. Press",
+      "locator": "두에 이론과 이탈리아 공업력 간 괴리, '불침항모 반도' 교리 및 3군 합동 실패의 전략적 원인 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Air Power in the Mediterranean 1940–1943 & The Paths of Heaven: The Evolution of Airpower Theory (Douhet Chapter)",
+        "작성 주체": "Phillip S. Meilinger (편집) / Brian R. Sullivan / MacGregor Knox",
+        "작성일": "1997 / 2000",
+        "URL 또는 식별자": "Air University Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "두에 이론과 이탈리아 공업력 간 괴리, '불침항모 반도' 교리 및 3군 합동 실패의 전략적 원인 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Dimensione Cielo (Vol. 1–11) · Ali d'Italia 총서 & Courage Alone: The Italian Air Force 1940–1943",
+      "author": "Emilio Brotzu · Michele Caso · Gherardo Cosolo / Chris Dunning",
+      "date": "1972~2000",
+      "url_or_id": "Edizioni Bizzarri / Hikoki Publications",
+      "locator": "CR.42·MC.200/202/205·G.55·Re.2005·SM.79·P.108B·Ba.88 실전 운용 교리, 무전기 미장착 관행 및 SM.79 뇌격전술 발전 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Dimensione Cielo (Vol. 1–11) · Ali d'Italia 총서 & Courage Alone: The Italian Air Force 1940–1943",
+        "작성 주체": "Emilio Brotzu · Michele Caso · Gherardo Cosolo / Chris Dunning",
+        "작성일": "1972~2000",
+        "URL 또는 식별자": "Edizioni Bizzarri / Hikoki Publications",
+        "페이지·표·문서번호": "CR.42·MC.200/202/205·G.55·Re.2005·SM.79·P.108B·Ba.88 실전 운용 교리, 무전기 미장착 관행 및 SM.79 뇌격전술 발전 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Mussolini's Air Force: The Regia Aeronautica 1935–1943 & Air War for Yugoslavia, Greece and Crete / Malta: The Hurricane Years",
+      "author": "Giorgio Rochat / Christopher Shores · Brian Cull · Nicola Malizia",
+      "date": "1987~2005",
+      "url_or_id": "Grub Street / Einaudi",
+      "locator": "칼라브리아 아군 오폭(3~5시간 지연), 초기 몰타·그리스 겨울 항공전 마비, 1941-01 독일 제10항공군단 진주 및 본토 방공 취약 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Mussolini's Air Force: The Regia Aeronautica 1935–1943 & Air War for Yugoslavia, Greece and Crete / Malta: The Hurricane Years",
+        "작성 주체": "Giorgio Rochat / Christopher Shores · Brian Cull · Nicola Malizia",
+        "작성일": "1987~2005",
+        "URL 또는 식별자": "Grub Street / Einaudi",
+        "페이지·표·문서번호": "칼라브리아 아군 오폭(3~5시간 지연), 초기 몰타·그리스 겨울 항공전 마비, 1941-01 독일 제10항공군단 진주 및 본토 방공 취약 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Italian Aces of World War 2 · Regia Aeronautica & Aeronautica Nazionale Repubblicana (ANR) / ICAF (1943–1945)",
+      "author": "Giovanni Massimello & Giorgio Apostolo / Ferdinando D'Amico & Gabriele Valentini",
+      "date": "1991 / 2000",
+      "url_or_id": "Osprey Publishing / Squadron/Signal",
+      "locator": "3기 V자 편대→일격이탈 전환, 부스칼리아 뇌격대, 1943-09 이후 남부 ICAF(P-39/스핏파이어) 및 북부 ANR(세리에 5/Bf 109, 260기+ 격추) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Italian Aces of World War 2 · Regia Aeronautica & Aeronautica Nazionale Repubblicana (ANR) / ICAF (1943–1945)",
+        "작성 주체": "Giovanni Massimello & Giorgio Apostolo / Ferdinando D'Amico & Gabriele Valentini",
+        "작성일": "1991 / 2000",
+        "URL 또는 식별자": "Osprey Publishing / Squadron/Signal",
+        "페이지·표·문서번호": "3기 V자 편대→일격이탈 전환, 부스칼리아 뇌격대, 1943-09 이후 남부 ICAF(P-39/스핏파이어) 및 북부 ANR(세리에 5/Bf 109, 260기+ 격추) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Bombardate l'Italia (1940–1945) & La difesa antiaerea dell'Italia (DICAT · Radar)",
+      "author": "Marco Gioannini & Giulio Massobrio / Nicola Della Volpe / Luigi Carillo",
+      "date": "1980s~2007",
+      "url_or_id": "Rizzoli / USSME / USMM",
+      "locator": "본토 방공 지휘 이원화(DICAT 대 공군성), 1940-06 레이더 0기 및 1942~43 독일 Freya/Würzburg 도입·본토 방공 붕괴 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Bombardate l'Italia (1940–1945) & La difesa antiaerea dell'Italia (DICAT · Radar)",
+        "작성 주체": "Marco Gioannini & Giulio Massobrio / Nicola Della Volpe / Luigi Carillo",
+        "작성일": "1980s~2007",
+        "URL 또는 식별자": "Rizzoli / USSME / USMM",
+        "페이지·표·문서번호": "본토 방공 지휘 이원화(DICAT 대 공군성), 1940-06 레이더 0기 및 1942~43 독일 Freya/Würzburg 도입·본토 방공 붕괴 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Italian Air Force in the Battle of Britain (Corpo Aereo Italiano, CAI) & UK Air Ministry Reports",
+      "author": "Peter Haining / Marco Mattioli / UK TNA AIR 20/24",
+      "date": "1940~1941 / 2005~2010",
+      "url_or_id": "Osprey / UK TNA",
+      "locator": "1940-10~1941-01 벨기에 파견 CAI(약 180~200기: BR.20M·CR.42·G.50) 출격 횟수·11-11 하위치 공습 손실·영국 측 격추 대조 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Italian Air Force in the Battle of Britain (Corpo Aereo Italiano, CAI) & UK Air Ministry Reports",
+        "작성 주체": "Peter Haining / Marco Mattioli / UK TNA AIR 20/24",
+        "작성일": "1940~1941 / 2005~2010",
+        "URL 또는 식별자": "Osprey / UK TNA",
+        "페이지·표·문서번호": "1940-10~1941-01 벨기에 파견 CAI(약 180~200기: BR.20M·CR.42·G.50) 출격 횟수·11-11 하위치 공습 손실·영국 측 격추 대조 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "The Air Forces of World War II & Why Air Forces Fail (Comparative Air Doctrine 1939–1945)",
+      "author": "Williamson Murray / Richard Overy / Robin Higham & Stephen J. Harris (편집)",
+      "date": "1983~2006",
+      "url_or_id": "Air University Press / Univ. Press of Kentucky",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 공군 교리·전략폭격·통합방공·공지합동·조종사 순환 체계 비교 기준 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "The Air Forces of World War II & Why Air Forces Fail (Comparative Air Doctrine 1939–1945)",
+        "작성 주체": "Williamson Murray / Richard Overy / Robin Higham & Stephen J. Harris (편집)",
+        "작성일": "1983~2006",
+        "URL 또는 식별자": "Air University Press / Univ. Press of Kentucky",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 공군 교리·전략폭격·통합방공·공지합동·조종사 순환 체계 비교 기준 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

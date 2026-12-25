@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-529",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_12-population",
+  "topic": "선발징병청 4차 보고서 및 BLS 노동통계 원표(징집·4-F·실업률·여성 취업·브라세로) 대조",
+  "detail": "병역 등록 4,900~5,000만·징집 1,011만·4-F 탈락 500~520만(28~30%), 실업률 14.6%→1.2%(1944), 여성 취업자 1,200~1,380만→1,850~1,950만(순증 500~650만), 브라세로 농업 16.8~22만/철도 포함 22~35만 수치를 메타데이터 확인 상태로 수록",
+  "method": "Selective Service and Victory(S3) 및 BLS Handbook of Labor Statistics(S4) 원표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-states/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-529_verified.md"
+}

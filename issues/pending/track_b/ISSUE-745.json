@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-745",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part1",
+  "topic": "IT_04-aircraft_part1 핵심 1차·공식 전사(USAM) 및 이탈리아 항공 전문서 원문 세부 페이지·ISBN 대조",
+  "detail": "P1-S1(Thompson Italian Civil and Military Aircraft), P1-S4(Dimensione Cielo Vol. 1~3), P1-S7(Govi Reggiane 시리즈), P1-S8(Alegi Fiat G.55·레히린 평가 보고서), P1-S10(D'Amico & Valentini ANR), P1-S11(USAM 공식 생산 통계) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USAM 공식 전사 및 항공 전문서 원문 직접 열람 후 세부 페이지·시리얼 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-745_verified.md"
+}

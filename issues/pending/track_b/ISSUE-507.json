@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-507",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_08-political-personnel_part2",
+  "topic": "AFC 실질 회원 수·브레킨리지 롱 비자 통계·1943 탄광파업·1944 해외 장병 투표·1988 배상 수령자 편차",
+  "detail": "AFC 25~40만(실질) vs 80만 명(등록), 브레킨리지 롱 1943 증언 58만 명 vs 실질 난민 20~25만 명·미사용 쿼터 90%, 1943 UMW 파업 35~53만 명, 1944 해외 장병 유효 우편투표 270~340만 표, 1988 시민자유법 생존 수령자 82,219명 vs 총 억류 12만 명",
+  "method": "집계 범위(서명자 vs 회비 납부, 비이민 비자 중복, 발송 vs 유효 개표, 1988년 시점 생존자) 차이를 1차 원문 통계표(P2-S1~S7) 직접 대조로 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-507_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-291",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part3",
+  "topic": "1945-05 A41 Centurion 선행 6대 독일 시험 배치(Operation Sentry) 및 D-Day 해변별 Sherman DD 손실 통계 1차 대조",
+  "detail": "Centurion Mk I 선행 6대의 1945-05 제22기갑여단 시험 배치(미교전), D-Day 영국·캐나다·미군 해변별 Sherman DD 발진·침몰 수치 및 1944-08-08 비트만 격파전 공적 논란을 2차 문헌(P3-S2·P3-S5·P3-S6·P3-S7) 기준으로 수록",
+  "method": "TNA Kew WO 194·Operation Sentry 원문 보고서 및 제79기갑사단 D-Day 작전일지 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-291_verified.md"
+}

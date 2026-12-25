@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-586",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_02-other-armored-vehicles_part2",
+  "topic": "방위연구소 전사총서·USSBS No.53(NARA RG 243)·TM-E 30-480·하라 토미오·JACAR 철도연대 편제표 원문 대조",
+  "detail": "APC·반궤도·탄약/관측/견인차 6개, 공병·구난·대공 제식 4·시제 4개, 장갑열차 2개 편제군 및 노획차량 제원과 생산 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 『陸軍軍戦備』(P2-S4)·USSBS 보고서 No.53(P2-S7)·TM-E 30-480(P2-S1)·하라 토미오(P2-S5)·JACAR 원문 편제표(P2-S8) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/japan/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-586_verified.md"
+}

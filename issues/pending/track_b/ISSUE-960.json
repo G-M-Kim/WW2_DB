@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-960",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_15-resources",
+  "topic": "RGAE Fond 4372(고스플란 자원 수지·국가비축국·НКВТ 원장) 및 NARA RG 169(미국 FEA 랜드리스 최종 보고서) 1차 통계표 대조",
+  "detail": "RGAE Fond 4372 6대 전략자원 연도별 국내 생산·국가비축(Госрезерв) 잔고 및 대외무역인민위원회(НКВТ) 랜드리스 인수 원장, NARA RG 169 미국 FEA 대소 랜드리스 최종 통계표 실물 미열람 상태",
+  "method": "RGAE·NARA 오프라인/직접 열람 후 1차 통계표 문서번호 및 세부 연도별 잔고 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-960_verified.md"
+}

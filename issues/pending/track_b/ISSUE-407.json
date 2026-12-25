@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-407",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_20-army-doctrine",
+  "topic": "왕립포병(AGRA) 편제·Mike/Uncle/Victor 목표 집중 탄막 소요 시간 및 주요 전투별 포탄 소모량 통계 검증",
+  "detail": "엘 알라메인 882~900문급 집중 탄막·베리터블 1,000문+ 집중 화력 및 수 분 내 연대/사단/군단 화력 집중(Mike/Uncle/Victor Target) 세부 1차 통계 미대조",
+  "method": "Bidwell & Graham Fire-Power(S2) 및 TNA WO 277 왕립포병 전사 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-407_verified.md"
+}

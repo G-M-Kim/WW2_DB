@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-227",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_10-speech-videos",
+  "topic": "15개 핵심 연설·영상/음성 사료의 공식 공공 아카이브 카탈로그 ID·URL 확보 및 원문 시청·청취 검증",
+  "detail": "FR_10-speech-videos 수록 15건(달라디에·레노·페탱 6·17/10·30/재판·드 골 6·18/22/브라자빌/D-Day/파리/종전·콩피에뉴·BBC/라디오 파리·라발)의 개별 릴·음반 카탈로그 ID 미기재 및 원문 미열람 상태",
+  "method": "열람 상태 날조 금지 원칙 준수. INA·ECPAD·BBC Sound Archive·BnF·Bundesarchiv-Filmarchiv·NARA 공식 카탈로그 직접 조회 및 인적 시청/청취 검토 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/france/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-227_verified.md"
+}

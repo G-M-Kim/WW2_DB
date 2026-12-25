@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-016",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "1943-09 이후 독일군 접수·신규생산 이탈리아제 전차·세모벤테 월별 인수 통계 검증",
+  "detail": "M15/42·P40(약 100여 대, 상당수 무엔진 고정포대 전환) 및 Semovente 75/18·75/34·75/46·105/25(약 300대 이상)의 정확한 접수·신규생산 구분 통계 1차 사료 교차검증 미완료",
+  "method": "북부 이탈리아 안살도·피아트 공장 독일 군수감독관 보고서 및 이탈리아·독일 1차 사료 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-016_verified.md"
+}

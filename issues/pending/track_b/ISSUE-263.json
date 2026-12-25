@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-263",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_18-air-bases-start",
+  "topic": "1939-09 주요 정규 BA(빌라쿠블레·르부르제·이스트르·보르도·랭스) 콘크리트 포장 활주로 유무·길이 및 점령기 확장분 분리 검증",
+  "detail": "후대 문헌·독일 점령기 자료의 1,500m+ 콘크리트 활주로 기록 vs 1939-09 당대 프랑스 배수 잔디 지반(Plate-forme en herbe)·부분 콘크리트 주기장 상태 간 시점 혼동 확인",
+  "method": "SHD(S1) 및 Anciens Aérodromes(S3) 1939-09 당대 비행장 도면 대조로 1940년 이후 독일 토트 기관 확장분을 완전히 배제한 1939-09 제원 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/france/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-263_verified.md"
+}

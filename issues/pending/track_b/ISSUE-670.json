@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-670",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_12-population",
+  "topic": "1940 제5회 국세조사·1944/1945/1947 인구조사 원표(내각통계국 공식 간행본) 직접 열람·대조",
+  "detail": "1940 내지 73,114,308명·외지 포함 105,226,101명, 연령 5세 계급별·도부현별·산업별 정밀 원표 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 총무성 통계국(e-Stat)·NDL 원표 직접 대조 후 세부 통계 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/12-population.md",
+  "canonical_md_path": "content/track_b_countries/japan/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-670_verified.md"
+}

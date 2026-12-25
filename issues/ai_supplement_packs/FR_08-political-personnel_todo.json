@@ -1,0 +1,478 @@
+{
+  "doc_id": "FR_08-political-personnel",
+  "seq": 30,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/08-political-personnel.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_08-political-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "062729b4fb5698f0"
+    },
+    {
+      "title": "FR_08-political-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "15c06ce6319cf64e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-214",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-214: Part 1 수록 제3공화국 말기 수뇌부(10개 항목 11명) 및 비시 프랑스·부역 정치인(10개 항목 14명) 총 20개 항목(25명)의 정확한 임명·해임일, 1940-07-10 국민의회 속기록, 리옴 재판 기록, 고등법원(시리즈 3 W) 판결문 및 주요 학술서(Weber, Jackson, Paxton, Marrus, Klarsfeld, Azéma, Rousso) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-215",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-215: Part 1 수록 프랑스 정치 인물 20개 항목(25명)의 공식 아카이브 사진 식별자(ECPAD, Archives nationales, BnF, Assemblée nationale, Mémorial de la Shoah, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-216",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-216: 1940-07-10 비시 국민의회 기권(17 vs 20명)·불참자 세부 명단, 1942-07 벨 디브 검거(13,152명) 및 프랑스 전체 유대인 추방(75,721~77,000명) 상세 표, STO 강제노동 이송 인원(60~65만 vs 85~90만), 및 1998년 모리스 파퐁 보르도 중죄법원 판결문(1,560~1,690명) 1차 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-217",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-217: Part 2 수록 자유프랑스·CFLN·GPRF 핵심 지도자(8개 항목 11명: 드 골·카생·에부에·플레방·망데스 프랑스·필리프·디텔름·팔레프스키·드브레·파로디·드 망통) 및 본토 레지스탕스 CNR·정당 지도자·전환 대조(8개 항목 12명: 물랭·브로솔레트·비도·토레즈·뒤클로·마예르·오리올·다스티에·블로슈·블로크·캬바이예스·미테랑)의 정확한 보직·명령서 발효일 및 주요 저작(Lacouture, Jackson, Crémieux-Brilhac, Cordier, Wieviorka, Rousso, Péan, Archives nationales 3 W·F 1a) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-218",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-218: Part 2 수록 프랑스 정치·저항 지도자 16개 항목(23명)의 공식 아카이브 초상화·사진 식별자(ECPAD, Fondation Charles de Gaulle, Ordre de la Libération, Archives nationales, CHRD Lyon, BnF, IWM 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-219",
+      "doc_id": "FR_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-219: 1945~1949년 프랑스 고등법원(Haute Cour de Justice) 전체 심사·불기소·사형 선고(18건)·실집행(3건) 최종 통계표, 1940년 여름 PCF *뤼마니테* 복간 교섭 1차 문서 및 전시 공산당 희생자 실측치, 및 1944-04-21 여성참정권 명령·1944-08-09 공화국 합법성 복원 명령 원문 아카이브 식별자 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Hollow Years: France in the 1930s / France: The Dark Years 1940–1944 (블룸·달라디에·레노·보네·망델·도트리·모네)",
+      "author": "Eugen Weber / Julian Jackson",
+      "date": "1994 / 2001",
+      "url_or_id": "W. W. Norton / Oxford Univ. Press",
+      "locator": "인민전선 140억 프랑·뮌헨 협정·1940-06-16 영불국가연합·보르도 각료회의 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Hollow Years: France in the 1930s / France: The Dark Years 1940–1944 (블룸·달라디에·레노·보네·망델·도트리·모네)",
+        "작성 주체": "Eugen Weber / Julian Jackson",
+        "작성일": "1994 / 2001",
+        "URL 또는 식별자": "W. W. Norton / Oxford Univ. Press",
+        "페이지·표·문서번호": "인민전선 140억 프랑·뮌헨 협정·1940-06-16 영불국가연합·보르도 각료회의 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Collapse of the Third Republic / La République foudroyée (르브룅·에리오·잔느네·장 제이·마실리아호·1940-07-10 비시 표결)",
+      "author": "William L. Shirer / Jean-Baptiste Duroselle / Jean-Pierre Azéma",
+      "date": "1969~1990",
+      "url_or_id": "Simon & Schuster / Imprimerie nationale / Seuil",
+      "locator": "1940-07-10 표결 569 vs 80·기권 17~20명 명단·1942 리옴 재판 중단 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Collapse of the Third Republic / La République foudroyée (르브룅·에리오·잔느네·장 제이·마실리아호·1940-07-10 비시 표결)",
+        "작성 주체": "William L. Shirer / Jean-Baptiste Duroselle / Jean-Pierre Azéma",
+        "작성일": "1969~1990",
+        "URL 또는 식별자": "Simon & Schuster / Imprimerie nationale / Seuil",
+        "페이지·표·문서번호": "1940-07-10 표결 569 vs 80·기권 17~20명 명단·1942 리옴 재판 중단 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944 / Vichy France and the Jews (페탱·라발·다르랑·부스케·발라·다르키에·알리베르·퓌슈·도리오·데아)",
+      "author": "Robert O. Paxton / Michael R. Marrus",
+      "date": "1972 / 1981",
+      "url_or_id": "Columbia Univ. Press / Basic Books",
+      "locator": "몽투아르 회담·1940-10-03 제1차 반유대인 법령·부스케-오버그 협정·파리 의정서 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944 / Vichy France and the Jews (페탱·라발·다르랑·부스케·발라·다르키에·알리베르·퓌슈·도리오·데아)",
+        "작성 주체": "Robert O. Paxton / Michael R. Marrus",
+        "작성일": "1972 / 1981",
+        "URL 또는 식별자": "Columbia Univ. Press / Basic Books",
+        "페이지·표·문서번호": "몽투아르 회담·1940-10-03 제1차 반유대인 법령·부스케-오버그 협정·파리 의정서 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "La France des années noires (Vol. 1~2) / Le Procès Pétain · Le Procès Laval · L'Épuration (고등법원 재판·망델/장 제이/앙리오 암살·브라지야크)",
+      "author": "Jean-Pierre Azéma & François Bédarida (편) / Henry Rousso / Fred Kupferman",
+      "date": "1987~2000",
+      "url_or_id": "Éditions du Seuil / Balland / Perrin",
+      "locator": "1945-08 페탱·1945-10 라발·1945-02 브라지야크·1946 플랑댕·1949 부스케 판결 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "La France des années noires (Vol. 1~2) / Le Procès Pétain · Le Procès Laval · L'Épuration (고등법원 재판·망델/장 제이/앙리오 암살·브라지야크)",
+        "작성 주체": "Jean-Pierre Azéma & François Bédarida (편) / Henry Rousso / Fred Kupferman",
+        "작성일": "1987~2000",
+        "URL 또는 식별자": "Éditions du Seuil / Balland / Perrin",
+        "페이지·표·문서번호": "1945-08 페탱·1945-10 라발·1945-02 브라지야크·1946 플랑댕·1949 부스케 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Vichy–Auschwitz / Le Mémorial de la déportation des Juifs de France / Le Procès Papon (벨 디브 13,152명·프랑스 유대인 75,721명·파퐁 보르도 1,560~1,690명)",
+      "author": "Serge Klarsfeld / Éric Conan / Henry Rousso",
+      "date": "1978~1998",
+      "url_or_id": "Fayard / FFDJF / Gallimard",
+      "locator": "벨 디브 1942-07-16~17 경찰 동원 규모·추방 총수 75,721~76,000명·1998-04-02 파퐁 판결문 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Vichy–Auschwitz / Le Mémorial de la déportation des Juifs de France / Le Procès Papon (벨 디브 13,152명·프랑스 유대인 75,721명·파퐁 보르도 1,560~1,690명)",
+        "작성 주체": "Serge Klarsfeld / Éric Conan / Henry Rousso",
+        "작성일": "1978~1998",
+        "URL 또는 식별자": "Fayard / FFDJF / Gallimard",
+        "페이지·표·문서번호": "벨 디브 1942-07-16~17 경찰 동원 규모·추방 총수 75,721~76,000명·1998-04-02 파퐁 판결문 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Archives nationales (시리즈 3 W: 프랑스 고등법원 재판 기록, F7 경찰, AJ 38 유대인문제총국 CGQJ) 및 Assemblée nationale 공식 속기록",
+      "author": "Archives nationales / Assemblée nationale",
+      "date": "1936~1998",
+      "url_or_id": "프랑스 국립문서보관소 소장 원사료 (P1-S1~S5 간접 인용)",
+      "locator": "1940-07-10 비시 국민의회 속기록, 1942 리옴 재판 기록 및 3 W 고등법원 사건번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Archives nationales (시리즈 3 W: 프랑스 고등법원 재판 기록, F7 경찰, AJ 38 유대인문제총국 CGQJ) 및 Assemblée nationale 공식 속기록",
+        "작성 주체": "Archives nationales / Assemblée nationale",
+        "작성일": "1936~1998",
+        "URL 또는 식별자": "프랑스 국립문서보관소 소장 원사료 (P1-S1~S5 간접 인용)",
+        "페이지·표·문서번호": "1940-07-10 비시 국민의회 속기록, 1942 리옴 재판 기록 및 3 W 고등법원 사건번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Memoirs (장 모네 회고록) / Raoul Dautry 전기 및 1939~1940 영·불 전시경제·군수위원회 기록",
+      "author": "Jean Monnet / Rémi Baudouï",
+      "date": "1976 / 1992",
+      "url_or_id": "Doubleday / Balland",
+      "locator": "1939~40 영불조정위 미국 발주액·도트리 군수부 중수 작전 결재 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Memoirs (장 모네 회고록) / Raoul Dautry 전기 및 1939~1940 영·불 전시경제·군수위원회 기록",
+        "작성 주체": "Jean Monnet / Rémi Baudouï",
+        "작성일": "1976 / 1992",
+        "URL 또는 식별자": "Doubleday / Balland",
+        "페이지·표·문서번호": "1939~40 영불조정위 미국 발주액·도트리 군수부 중수 작전 결재 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "De Gaulle (Vol. 1: Le Rebelle / Vol. 2: Le Politique) / A Certain Idea of France: The Life of Charles de Gaulle (드 골·카생·에부에·플레방·팔레프스키·드브레)",
+      "author": "Jean Lacouture / Julian Jackson",
+      "date": "1984 / 2018",
+      "url_or_id": "Éditions du Seuil / Harvard Univ. Press",
+      "locator": "1940-06-18 호소·08-07 처칠-드 골 협정·08-26 차드 합류·1944-08 AMGOT 저지 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "De Gaulle (Vol. 1: Le Rebelle / Vol. 2: Le Politique) / A Certain Idea of France: The Life of Charles de Gaulle (드 골·카생·에부에·플레방·팔레프스키·드브레)",
+        "작성 주체": "Jean Lacouture / Julian Jackson",
+        "작성일": "1984 / 2018",
+        "URL 또는 식별자": "Éditions du Seuil / Harvard Univ. Press",
+        "페이지·표·문서번호": "1940-06-18 호소·08-07 처칠-드 골 협정·08-26 차드 합류·1944-08 AMGOT 저지 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "La France libre: De l'appel du 18 juin à la Libération / Le Gouvernement provisoire de la République française (CFLN·GPRF·망데스 프랑스·필리프·디텔름·파로디·드 망통)",
+      "author": "Jean-Louis Crémieux-Brilhac / Jean-Pierre Rioux / Éric Roussel",
+      "date": "1996~2004",
+      "url_or_id": "Gallimard / Seuil / Perrin",
+      "locator": "1944-04-21 여성참정권 명령·1944-08-09 공화국 합법성 복원 명령·1945-04 망데스 프랑스 사임 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "La France libre: De l'appel du 18 juin à la Libération / Le Gouvernement provisoire de la République française (CFLN·GPRF·망데스 프랑스·필리프·디텔름·파로디·드 망통)",
+        "작성 주체": "Jean-Louis Crémieux-Brilhac / Jean-Pierre Rioux / Éric Roussel",
+        "작성일": "1996~2004",
+        "URL 또는 식별자": "Gallimard / Seuil / Perrin",
+        "페이지·표·문서번호": "1944-04-21 여성참정권 명령·1944-08-09 공화국 합법성 복원 명령·1945-04 망데스 프랑스 사임 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Jean Moulin: L'Inconnu du Panthéon (Vol. 1~3) / Pierre Brossolette 전기 (물랭·브로솔레트·칼뤼르 체포 검증)",
+      "author": "Daniel Cordier / Guillaume Piketty",
+      "date": "1989~1998",
+      "url_or_id": "Jean-Claude Lattès / Odile Jacob",
+      "locator": "1940-06-17 샤르트르 사건·1943-05-27 CNR 창립총회·1943-06-21 칼뤼르 체포 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Jean Moulin: L'Inconnu du Panthéon (Vol. 1~3) / Pierre Brossolette 전기 (물랭·브로솔레트·칼뤼르 체포 검증)",
+        "작성 주체": "Daniel Cordier / Guillaume Piketty",
+        "작성일": "1989~1998",
+        "URL 또는 식별자": "Jean-Claude Lattès / Odile Jacob",
+        "페이지·표·문서번호": "1940-06-17 샤르트르 사건·1943-05-27 CNR 창립총회·1943-06-21 칼뤼르 체포 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Histoire de la Résistance 1940–1945 / Les Orphelins de la République (비도·CNR 헌장·마예르·오리올·다스티에·블로크·캬바이예스)",
+      "author": "Olivier Wieviorka / Laurent Douzou",
+      "date": "2001~2013",
+      "url_or_id": "Perrin / Éditions du Seuil",
+      "locator": "1944-03-15 CNR 헌장 전문·마르크 블로크 1944-06-16 총살·캬바이예스 1944-02-17 총살 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Histoire de la Résistance 1940–1945 / Les Orphelins de la République (비도·CNR 헌장·마예르·오리올·다스티에·블로크·캬바이예스)",
+        "작성 주체": "Olivier Wieviorka / Laurent Douzou",
+        "작성일": "2001~2013",
+        "URL 또는 식별자": "Perrin / Éditions du Seuil",
+        "페이지·표·문서번호": "1944-03-15 CNR 헌장 전문·마르크 블로크 1944-06-16 총살·캬바이예스 1944-02-17 총살 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "L'Épuration en France / The Vichy Syndrome / Le Procès de la Haute Cour (1945~49 고등법원 108건 통계·드 망통 숙청 법령)",
+      "author": "Henry Rousso / Peter Novick / Marc-Olivier Baruch",
+      "date": "1968~2000",
+      "url_or_id": "Harvard Univ. Press / Columbia Univ. Press / Fayard",
+      "locator": "고등법원 108건 기소·18건 사형 선고·3건 실집행 세부 통계 및 1995-07-16 시라크 연설 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "L'Épuration en France / The Vichy Syndrome / Le Procès de la Haute Cour (1945~49 고등법원 108건 통계·드 망통 숙청 법령)",
+        "작성 주체": "Henry Rousso / Peter Novick / Marc-Olivier Baruch",
+        "작성일": "1968~2000",
+        "URL 또는 식별자": "Harvard Univ. Press / Columbia Univ. Press / Fayard",
+        "페이지·표·문서번호": "고등법원 108건 기소·18건 사형 선고·3건 실집행 세부 통계 및 1995-07-16 시라크 연설 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Une jeunesse française: François Mitterrand 1934–1947 / Histoire du Parti communiste français (미테랑 비시·프랑시스크·부스케 논란 및 PCF 토레즈·뒤클로 1940년 노선)",
+      "author": "Pierre Péan / Stéphane Courtois & Marc Lazar",
+      "date": "1994 / 1995",
+      "url_or_id": "Fayard / PUF",
+      "locator": "미테랑 프랑시스크 2202호·RNPG 창설 시점·1940-06 뒤클로 뤼마니테 복간 교섭 문서 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Une jeunesse française: François Mitterrand 1934–1947 / Histoire du Parti communiste français (미테랑 비시·프랑시스크·부스케 논란 및 PCF 토레즈·뒤클로 1940년 노선)",
+        "작성 주체": "Pierre Péan / Stéphane Courtois & Marc Lazar",
+        "작성일": "1994 / 1995",
+        "URL 또는 식별자": "Fayard / PUF",
+        "페이지·표·문서번호": "미테랑 프랑시스크 2202호·RNPG 창설 시점·1940-06 뒤클로 뤼마니테 복간 교섭 문서 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Archives nationales (시리즈 3 W 고등법원, F 1a 임시정부·CFLN, 72 AJ 제2차 세계대전사 위원회) 및 Musée de l'Ordre de la Libération 공식 전기",
+      "author": "Archives nationales / Ordre de la Libération",
+      "date": "1940~1949",
+      "url_or_id": "프랑스 국립 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+      "locator": "고등법원 개별 사건번호, 브라자빌 회의 의정서 및 해방동지 훈장 수훈 공적조서 원문 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1ZRfSI7_AbwVCuj1hxauy_VkFDWp3tHVxMFBb6DgQfhg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Archives nationales (시리즈 3 W 고등법원, F 1a 임시정부·CFLN, 72 AJ 제2차 세계대전사 위원회) 및 Musée de l'Ordre de la Libération 공식 전기",
+        "작성 주체": "Archives nationales / Ordre de la Libération",
+        "작성일": "1940~1949",
+        "URL 또는 식별자": "프랑스 국립 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "고등법원 개별 사건번호, 브라자빌 회의 의정서 및 해방동지 훈장 수훈 공적조서 원문 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-213",
+      "doc_id": "FR_08-political-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YnvLNZx9Ww3xrmkEDmLlpWStG7dVqtBabZZrGwR542g/edit"
+      }
+    }
+  ]
+}

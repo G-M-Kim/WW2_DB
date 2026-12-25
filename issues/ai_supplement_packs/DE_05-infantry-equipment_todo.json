@@ -1,0 +1,830 @@
+{
+  "doc_id": "DE_05-infantry-equipment",
+  "seq": 5,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "91d78dfc08c7a058"
+    },
+    {
+      "title": "DE_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "e63397170460b82f"
+    },
+    {
+      "title": "DE_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "71f74f8337463093"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-052",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-052: Part 1 개인 소화기군(P08, P38, Kar 98k, G 41, G 43/K 43, FG 42, MP 38/40, StG 44, VG 1-5, MP 3008) 세부 공장별·연도별 생산량 및 말기 추정치의 1차 사료(BA-MA RH 8 Wa Prüf 2 월별 인수 원장, Law·Weaver·Handrich 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-053",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-053: Part 1 수록 개인 소화기 15개 기종/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-054",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-054: 점령지 제식 편입 소화기(폴란드 P 35(p), 벨기에 P 640(b), 체코 P 27(t)·G 24(t), 이탈리아 MAB 38)의 정확한 독일군용 생산 수량 및 동맹국 공여 내역 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-055",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-055: Part 2 기관총·박격포·보병포·무반동포·견인 PaK·Panzerfaust·Panzerschreck(MG 34/42, sGrW 34, 12cm GrW 42, PaK 36~43, Panzerfaust, RPzB 54 등) 세부 생산·차량탑재 분리 통계의 1차 사료(BA-MA RH 8 Wa Prüf 2/4 월별 인수 원장, Myrvang·Hogg·Fleischer 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-056",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-056: Part 2 수록 보병 지원화기 및 대전차화기 19개 기종/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-057",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-057: MG 34·sGrW 34·PaK 36/38/40·Panzerfaust(핀란드 약 25,000발 등)·Panzerschreck의 추축 동맹국·중립국 공여·수출 정확한 대수 및 1945년 베를린 전투 Panzerfaust 전차 격파 통계 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-052",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-053",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-054",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-055",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-056",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-057",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-058",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-059",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-060",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-051 [해결 2026-12-16]: DE_05-infantry-equipment 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_05 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-052~060에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-058",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-058: Part 3 수류탄·지뢰·화염방사기·개인장구·야전통신·시제품(M24/M39, S-Mine, Tellermine, FmW 41, Stahlhelm, FF 33, StG 45(M), Krummlauf, ZG 1229, Fliegerfaust) 세부 생산·납품 수량의 1차 사료(BA-MA RH 8 Wa Prüf 2/5 월별 원장, Fleischer·Handrich·Wictor 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-059",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-059: Part 3 수록 수류탄·지뢰·화염방사기·장구·노획화기·시제품 23개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-060",
+      "doc_id": "DE_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-060: 독일 보병 무기·장비(DE_05) 전체 생산 종합 결산표 및 1941~1942년 동부전선 동상 손실 통계의 1차 군수·위생 원장 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Small Arms of the World (Rev. Ed.) / German Small Arms of World War II",
+      "author": "W. H. B. Smith & Edward C. Ezell / Ian V. Hogg & John Weeks",
+      "date": "1973~2000 (개정판 포함)",
+      "url_or_id": "Stackpole Books / Greenhill Books / Arms and Armour Press",
+      "locator": "독일 제식 권총·소총·기관단총·돌격소총 제원표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Small Arms of the World (Rev. Ed.) / German Small Arms of World War II",
+        "작성 주체": "W. H. B. Smith & Edward C. Ezell / Ian V. Hogg & John Weeks",
+        "작성일": "1973~2000 (개정판 포함)",
+        "URL 또는 식별자": "Stackpole Books / Greenhill Books / Arms and Armour Press",
+        "페이지·표·문서번호": "독일 제식 권총·소총·기관단총·돌격소총 제원표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Backbone of the Wehrmacht: The German K98k Rifle, 1934–1945 & Handbuch der deutschen Waffen",
+      "author": "Richard D. Law / Dieter Handrich / Fritz Hahn",
+      "date": "1986~2008",
+      "url_or_id": "Collector Grade Publications / Motorbuch Verlag",
+      "locator": "Kar 98k·G 33/40·독일 병기국 월별 생산 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Backbone of the Wehrmacht: The German K98k Rifle, 1934–1945 & Handbuch der deutschen Waffen",
+        "작성 주체": "Richard D. Law / Dieter Handrich / Fritz Hahn",
+        "작성일": "1986~2008",
+        "URL 또는 식별자": "Collector Grade Publications / Motorbuch Verlag",
+        "페이지·표·문서번호": "Kar 98k·G 33/40·독일 병기국 월별 생산 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Hitler's Garands: German Self-Loading Rifles of World War II & Death from Above: The German FG 42 Paratroop Rifle",
+      "author": "W. Darrin Weaver / Thomas B. Dugelby & R. Blake Stevens",
+      "date": "2001~2007",
+      "url_or_id": "Collector Grade Publications",
+      "locator": "G 41(W)/(M)·G 43/K 43·FG 42 세부 생산·결함 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Hitler's Garands: German Self-Loading Rifles of World War II & Death from Above: The German FG 42 Paratroop Rifle",
+        "작성 주체": "W. Darrin Weaver / Thomas B. Dugelby & R. Blake Stevens",
+        "작성일": "2001~2007",
+        "URL 또는 식별자": "Collector Grade Publications",
+        "페이지·표·문서번호": "G 41(W)/(M)·G 43/K 43·FG 42 세부 생산·결함 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Sturmgewehr! From Firepower to Striking Power & The MP 40 Submachine Gun",
+      "author": "Hans-Dieter Handrich / Mike Ingram / Frank Iannamico",
+      "date": "2004~2014",
+      "url_or_id": "Collector Grade Publications / Osprey / Chipotle Publishing",
+      "locator": "MKb 42·MP 43/44/StG 44·MP 38/40 생산표 및 중간탄 교리 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Sturmgewehr! From Firepower to Striking Power & The MP 40 Submachine Gun",
+        "작성 주체": "Hans-Dieter Handrich / Mike Ingram / Frank Iannamico",
+        "작성일": "2004~2014",
+        "URL 또는 식별자": "Collector Grade Publications / Osprey / Chipotle Publishing",
+        "페이지·표·문서번호": "MKb 42·MP 43/44/StG 44·MP 38/40 생산표 및 중간탄 교리 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2) 보병화기 월별 인수 원장(BA-MA RH 8) 및 미 육군 병기국·연합국 전후 독일 소화기 기술평가 보고서",
+      "author": "Heereswaffenamt / US Army Ordnance (2차 문헌 간접 인용)",
+      "date": "1935~1946",
+      "url_or_id": "BA-MA 소장 원사료 (P1-S2·S3·S4 간접 인용)",
+      "locator": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2) 보병화기 월별 인수 원장(BA-MA RH 8) 및 미 육군 병기국·연합국 전후 독일 소화기 기술평가 보고서",
+        "작성 주체": "Heereswaffenamt / US Army Ordnance (2차 문헌 간접 인용)",
+        "작성일": "1935~1946",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (P1-S2·S3·S4 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Axis Pistols & Desperate Measures: The Last-Ditch Weapons of the Nazi Volkssturm",
+      "author": "Jan C. Still / W. Darrin Weaver",
+      "date": "1986~2005",
+      "url_or_id": "Still's Books / Collector Grade Publications",
+      "locator": "P08·P38·점령지 권총(P 35(p)·P 640(b)·P 27(t))·VG 1-5·MP 3008 수량 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Axis Pistols & Desperate Measures: The Last-Ditch Weapons of the Nazi Volkssturm",
+        "작성 주체": "Jan C. Still / W. Darrin Weaver",
+        "작성일": "1986~2005",
+        "URL 또는 식별자": "Still's Books / Collector Grade Publications",
+        "페이지·표·문서번호": "P08·P38·점령지 권총(P 35(p)·P 640(b)·P 27(t))·VG 1-5·MP 3008 수량 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Devil's Paintbrush: Sir Hiram Maxim's Gun / MG 34–MG 42: German Universal Machineguns",
+      "author": "Folke Myrvang / Chris McNab",
+      "date": "2002~2012",
+      "url_or_id": "Collector Grade Publications / Osprey",
+      "locator": "MG 34·MG 42 생산표·Lafette 삼각대·연사속도 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Devil's Paintbrush: Sir Hiram Maxim's Gun / MG 34–MG 42: German Universal Machineguns",
+        "작성 주체": "Folke Myrvang / Chris McNab",
+        "작성일": "2002~2012",
+        "URL 또는 식별자": "Collector Grade Publications / Osprey",
+        "페이지·표·문서번호": "MG 34·MG 42 생산표·Lafette 삼각대·연사속도 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Small Arms of the World (Rev. Ed.) / German Machine Guns & Infantry Squad Tactics 연구",
+      "author": "Edward C. Ezell / Ian V. Hogg / Bruce Quarrie 등",
+      "date": "1978~2000",
+      "url_or_id": "Stackpole / Greenhill / Osprey",
+      "locator": "MG 13·MG 34·MG 42·ZB 26/30 제원 및 분대 화력 교리 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Small Arms of the World (Rev. Ed.) / German Machine Guns & Infantry Squad Tactics 연구",
+        "작성 주체": "Edward C. Ezell / Ian V. Hogg / Bruce Quarrie 등",
+        "작성일": "1978~2000",
+        "URL 또는 식별자": "Stackpole / Greenhill / Osprey",
+        "페이지·표·문서번호": "MG 13·MG 34·MG 42·ZB 26/30 제원 및 분대 화력 교리 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "German Artillery of World War Two (Rev. Ed.) — 박격포·보병포·무반동포·견인 대전차포 부문",
+      "author": "Ian V. Hogg",
+      "date": "1975~1997 (개정판 포함)",
+      "url_or_id": "Arms and Armour Press / Greenhill Books",
+      "locator": "5cm/8cm/12cm 박격포·leIG 18·sIG 33·LG 40/42·PaK 36~43 제원·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "German Artillery of World War Two (Rev. Ed.) — 박격포·보병포·무반동포·견인 대전차포 부문",
+        "작성 주체": "Ian V. Hogg",
+        "작성일": "1975~1997 (개정판 포함)",
+        "URL 또는 식별자": "Arms and Armour Press / Greenhill Books",
+        "페이지·표·문서번호": "5cm/8cm/12cm 박격포·leIG 18·sIG 33·LG 40/42·PaK 36~43 제원·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "German Anti-Tank Weapons 1939–1945 / Panzerfaust & Panzerschreck 전문 연구서",
+      "author": "Wolfgang Fleischer / Gordon L. Rottman / Fritz Hahn",
+      "date": "1998~2014",
+      "url_or_id": "Schiffer / Osprey / Motorbuch Verlag",
+      "locator": "PzB 39·sPzB 41·PaK 40/43·Panzerfaust·RPzB 54·Puppchen 생산표·관통력 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "German Anti-Tank Weapons 1939–1945 / Panzerfaust & Panzerschreck 전문 연구서",
+        "작성 주체": "Wolfgang Fleischer / Gordon L. Rottman / Fritz Hahn",
+        "작성일": "1998~2014",
+        "URL 또는 식별자": "Schiffer / Osprey / Motorbuch Verlag",
+        "페이지·표·문서번호": "PzB 39·sPzB 41·PaK 40/43·Panzerfaust·RPzB 54·Puppchen 생산표·관통력 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2 / Wa Prüf 4) 기관총·박격포·대전차포·Panzerfaust 월별 인수 원장(BA-MA RH 8)",
+      "author": "Heereswaffenamt (BA-MA 소장 원사료)",
+      "date": "1935~1945",
+      "url_or_id": "BA-MA 소장 원사료 (P2-S1·S3·S4 간접 인용)",
+      "locator": "개별 파일번호 및 월별 생산·탄약 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2 / Wa Prüf 4) 기관총·박격포·대전차포·Panzerfaust 월별 인수 원장(BA-MA RH 8)",
+        "작성 주체": "Heereswaffenamt (BA-MA 소장 원사료)",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (P2-S1·S3·S4 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 월별 생산·탄약 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Handbook on German Military Forces (TM-E 30-451) & 독일 보병사단 편제·화력 운용 연구",
+      "author": "US War Department / Steven Zaloga / Robert M. Citino 등",
+      "date": "1945~2010",
+      "url_or_id": "US Government Printing Office / Osprey",
+      "locator": "보병연대 중화기 편제·1945년 시가전 Panzerfaust 손실 비중 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Handbook on German Military Forces (TM-E 30-451) & 독일 보병사단 편제·화력 운용 연구",
+        "작성 주체": "US War Department / Steven Zaloga / Robert M. Citino 등",
+        "작성일": "1945~2010",
+        "URL 또는 식별자": "US Government Printing Office / Osprey",
+        "페이지·표·문서번호": "보병연대 중화기 편제·1945년 시가전 Panzerfaust 손실 비중 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "German Hand Grenades & Mines of World War II / German Explosives & Booby Traps 전문 연구서",
+      "author": "Wolfgang Fleischer / Gordon L. Rottman / Ian V. Hogg",
+      "date": "1995~2015",
+      "url_or_id": "Schiffer / Osprey / Greenhill",
+      "locator": "M24·M39·HHL 3·S-Mine·Tellermine·Glasmine·Topfmine 생산·제원표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "German Hand Grenades & Mines of World War II / German Explosives & Booby Traps 전문 연구서",
+        "작성 주체": "Wolfgang Fleischer / Gordon L. Rottman / Ian V. Hogg",
+        "작성일": "1995~2015",
+        "URL 또는 식별자": "Schiffer / Osprey / Greenhill",
+        "페이지·표·문서번호": "M24·M39·HHL 3·S-Mine·Tellermine·Glasmine·Topfmine 생산·제원표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Flamethrowers of the German Army 1914–1945 (FmW 35·41·46·AbwehrfmW 42)",
+      "author": "Thomas Wictor / Fred Koch",
+      "date": "2001~2010",
+      "url_or_id": "Schiffer Military History",
+      "locator": "FmW 35/41/46 생산 수량·Strahlpatrone 개량 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Flamethrowers of the German Army 1914–1945 (FmW 35·41·46·AbwehrfmW 42)",
+        "작성 주체": "Thomas Wictor / Fred Koch",
+        "작성일": "2001~2010",
+        "URL 또는 식별자": "Schiffer Military History",
+        "페이지·표·문서번호": "FmW 35/41/46 생산 수량·Strahlpatrone 개량 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Uniforms and Traditions of the German Army 1933–1945 (Vol. 1~3) & German Combat Equipments 1939–45 / Stahlhelm 연구",
+      "author": "John R. Angolia & Adolf Schlicht / Gordon L. Rottman / Floyd R. Tubbs",
+      "date": "1984~2003",
+      "url_or_id": "R. James Bender / Osprey / Schiffer",
+      "locator": "M35/40/42 철모·Zeltbahn·Winteranzug·위장복·GM 30/38 제원 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Uniforms and Traditions of the German Army 1933–1945 (Vol. 1~3) & German Combat Equipments 1939–45 / Stahlhelm 연구",
+        "작성 주체": "John R. Angolia & Adolf Schlicht / Gordon L. Rottman / Floyd R. Tubbs",
+        "작성일": "1984~2003",
+        "URL 또는 식별자": "R. James Bender / Osprey / Schiffer",
+        "페이지·표·문서번호": "M35/40/42 철모·Zeltbahn·Winteranzug·위장복·GM 30/38 제원 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Handbook on German Military Forces (TM-E 30-451) — 개인장구·통신·광학·노획화기 부문",
+      "author": "US War Department",
+      "date": "1945-03",
+      "url_or_id": "US Government Printing Office (2차 간접 인용)",
+      "locator": "Feldfu·Torn.Fu·FF 33·노획화기 제식명 원문 페이지 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Handbook on German Military Forces (TM-E 30-451) — 개인장구·통신·광학·노획화기 부문",
+        "작성 주체": "US War Department",
+        "작성일": "1945-03",
+        "URL 또는 식별자": "US Government Printing Office (2차 간접 인용)",
+        "페이지·표·문서번호": "Feldfu·Torn.Fu·FF 33·노획화기 제식명 원문 페이지 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Sturmgewehr! (StG 45(M)·Krummlauf·Vampir 부문) & Desperate Measures / German Secret Infantry Weapons",
+      "author": "Hans-Dieter Handrich / W. Darrin Weaver / Fritz Hahn",
+      "date": "1986~2005",
+      "url_or_id": "Collector Grade Publications / Motorbuch Verlag",
+      "locator": "StG 45(M)·MG 45·Krummlauf·ZG 1229·Fliegerfaust·PF 250 시제 수량 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Sturmgewehr! (StG 45(M)·Krummlauf·Vampir 부문) & Desperate Measures / German Secret Infantry Weapons",
+        "작성 주체": "Hans-Dieter Handrich / W. Darrin Weaver / Fritz Hahn",
+        "작성일": "1986~2005",
+        "URL 또는 식별자": "Collector Grade Publications / Motorbuch Verlag",
+        "페이지·표·문서번호": "StG 45(M)·MG 45·Krummlauf·ZG 1229·Fliegerfaust·PF 250 시제 수량 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2/5) 수류탄·지뢰·화염방사기·통신장비 월별 인수 원장(BA-MA RH 8)",
+      "author": "Heereswaffenamt (BA-MA 소장 원사료)",
+      "date": "1935~1945",
+      "url_or_id": "BA-MA 소장 원사료 (P3-S1·S2·S5 간접 인용)",
+      "locator": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 2/5) 수류탄·지뢰·화염방사기·통신장비 월별 인수 원장(BA-MA RH 8)",
+        "작성 주체": "Heereswaffenamt (BA-MA 소장 원사료)",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (P3-S1·S2·S5 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Operation Barbarossa and Germany's Defeat in the East (1941년 동계 피복 붕괴 및 군수 분석)",
+      "author": "David Stahel / Martin van Creveld",
+      "date": "1977~2009",
+      "url_or_id": "Cambridge University Press",
+      "locator": "1941~42년 동부전선 동상·비전투 손실 및 보급 붕괴 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Operation Barbarossa and Germany's Defeat in the East (1941년 동계 피복 붕괴 및 군수 분석)",
+        "작성 주체": "David Stahel / Martin van Creveld",
+        "작성일": "1977~2009",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "1941~42년 동부전선 동상·비전투 손실 및 보급 붕괴 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-051",
+      "doc_id": "DE_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/10kQDDCfB5pFsRxA4AXBSlWVivy5dxv2RmEAp4jeq9Xk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-051",
+      "doc_id": "DE_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1AbMeDZBVIy6YaLxkbDPYgFVymn_zHme6qVJmnTLPmxM/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-051",
+      "doc_id": "DE_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1szqyO0xI8X9XipazFknnAPPAZGj9z-QYiSGYxSXcSfE/edit"
+      }
+    }
+  ]
+}

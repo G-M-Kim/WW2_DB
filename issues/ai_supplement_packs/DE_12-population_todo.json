@@ -1,0 +1,282 @@
+{
+  "doc_id": "DE_12-population",
+  "seq": 12,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/12-population.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_12-population",
+      "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "6808725107b0b05c"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-108",
+      "doc_id": "DE_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-108: 독일 제국통계청 1933-06-16(Bd. 451) 및 1939-05-17 인구조사 공식 보고서(Statistik des Deutschen Reichs, Bd. 552) 원문 직접 열람을 통한 구제국·대독일·연령 코호트별(1915~19년 출생 급감 포함) 정밀 수치 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-109",
+      "doc_id": "DE_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-109: Rüdiger Overmans(1999) 원문 표(총징집 1,820만·군사 사망 531.8만 명 전역별/출신지별 세부 내역) 및 USSBS(1945) Appendix 노동력 시계열 표(1939-05~1944-09 본국 남·여 대 외국인 노동력) 원문 직접 열람·교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-110",
+      "doc_id": "DE_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-110: Mark Spoerer(2001) 강제노동자 유형별(민간인 840만·전쟁포로 460만·KZ 수감자 170만 → 중복 조정 순누적 1,350만 명) 산출 근거 및 국적별 세부 분포 원문 표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-111",
+      "doc_id": "DE_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-111: 독일 연방통계청 1958년 보고서 대 1974년 연방기록관 보고서·Ingo Haar(2006)·2010년 드레스덴 역사위원회 최종 보고서 원문 대조를 통한 민간인·추방·공습 사망자 세부 범주 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Volkszählung: Die Bevölkerung des Deutschen Reichs nach den Ergebnissen der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 552) & Statistisches Jahrbuch",
+      "author": "독일 제국통계청 (Statistisches Reichsamt)",
+      "date": "1940~1943",
+      "url_or_id": "Statistik des Deutschen Reichs Bd. 552 / 1933 Bd. 451",
+      "locator": "1933-06-16 및 1939-05-17 구제국·대독일·오스트리아·주데텐란트·유대인 보충조사표 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Volkszählung: Die Bevölkerung des Deutschen Reichs nach den Ergebnissen der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 552) & Statistisches Jahrbuch",
+        "작성 주체": "독일 제국통계청 (Statistisches Reichsamt)",
+        "작성일": "1940~1943",
+        "URL 또는 식별자": "Statistik des Deutschen Reichs Bd. 552 / 1933 Bd. 451",
+        "페이지·표·문서번호": "1933-06-16 및 1939-05-17 구제국·대독일·오스트리아·주데텐란트·유대인 보충조사표 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Deutsche militärische Verluste im Zweiten Weltkrieg (제2차 세계대전 독일 군사 손실)",
+      "author": "Rüdiger Overmans",
+      "date": "1999 (제3판 2004)",
+      "url_or_id": "R. Oldenbourg Verlag (Beiträge zur Militärgeschichte, Bd. 46)",
+      "locator": "WASt 표본 조사 기반 총징집 1,820만 명, 군사 사망자 531.8만 명 전역별·연도별 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Deutsche militärische Verluste im Zweiten Weltkrieg (제2차 세계대전 독일 군사 손실)",
+        "작성 주체": "Rüdiger Overmans",
+        "작성일": "1999 (제3판 2004)",
+        "URL 또는 식별자": "R. Oldenbourg Verlag (Beiträge zur Militärgeschichte, Bd. 46)",
+        "페이지·표·문서번호": "WASt 표본 조사 기반 총징집 1,820만 명, 군사 사망자 531.8만 명 전역별·연도별 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Das Heer 1933–1945 (전 3권) & Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사)",
+      "author": "Burkhart Müller-Hillebrand / MGFA (편)",
+      "date": "1954~1969 / 1979~2008",
+      "url_or_id": "E.S. Mittler / DVA",
+      "locator": "연도별 국방군 상시 병력·징집 코호트(1차대전 출생 급감 영향) 및 보충 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Das Heer 1933–1945 (전 3권) & Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사)",
+        "작성 주체": "Burkhart Müller-Hillebrand / MGFA (편)",
+        "작성일": "1954~1969 / 1979~2008",
+        "URL 또는 식별자": "E.S. Mittler / DVA",
+        "페이지·표·문서번호": "연도별 국방군 상시 병력·징집 코호트(1차대전 출생 급감 영향) 및 보충 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Wages of Destruction & War and Economy in the Third Reich",
+      "author": "Adam Tooze / Richard J. Overy",
+      "date": "2006 / 1994",
+      "url_or_id": "Allen Lane / Oxford Univ. Press",
+      "locator": "1939~1944년 본국 남성·여성 취업자 대 외국인 노동력 추이 표 및 독일 여성 동원 재평가 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Wages of Destruction & War and Economy in the Third Reich",
+        "작성 주체": "Adam Tooze / Richard J. Overy",
+        "작성일": "2006 / 1994",
+        "URL 또는 식별자": "Allen Lane / Oxford Univ. Press",
+        "페이지·표·문서번호": "1939~1944년 본국 남성·여성 취업자 대 외국인 노동력 추이 표 및 독일 여성 동원 재평가 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Zwangsarbeit unter dem Hakenkreuz & Hitler's Foreign Workers: Enforced Foreign Labor in Germany under the Third Reich",
+      "author": "Mark Spoerer / Ulrich Herbert",
+      "date": "2001 / 1997",
+      "url_or_id": "DVA / Cambridge Univ. Press",
+      "locator": "외국인 민간 강제노동자(840만)·전쟁포로(460만)·KZ 수감자(170만) 누적 1,350만 명 및 사망자 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Zwangsarbeit unter dem Hakenkreuz & Hitler's Foreign Workers: Enforced Foreign Labor in Germany under the Third Reich",
+        "작성 주체": "Mark Spoerer / Ulrich Herbert",
+        "작성일": "2001 / 1997",
+        "URL 또는 식별자": "DVA / Cambridge Univ. Press",
+        "페이지·표·문서번호": "외국인 민간 강제노동자(840만)·전쟁포로(460만)·KZ 수감자(170만) 누적 1,350만 명 및 사망자 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The United States Strategic Bombing Survey (USSBS): The Effects of Strategic Bombing on the German War Economy",
+      "author": "USSBS (미국 전략폭격조사단)",
+      "date": "1945-10",
+      "url_or_id": "US Government Printing Office",
+      "locator": "1939-05~1944-09 대독일 노동력(독일인 남/여·외국인·국방군) 공식 시계열 표(Appendix Table) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The United States Strategic Bombing Survey (USSBS): The Effects of Strategic Bombing on the German War Economy",
+        "작성 주체": "USSBS (미국 전략폭격조사단)",
+        "작성일": "1945-10",
+        "URL 또는 식별자": "US Government Printing Office",
+        "페이지·표·문서번호": "1939-05~1944-09 대독일 노동력(독일인 남/여·외국인·국방군) 공식 시계열 표(Appendix Table) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Die deutschen Vertreibungsverluste (1958) / 독일 연방기록관(1974) / Ingo Haar (2006) / 드레스덴 역사위원회 최종 보고서 (2010)",
+      "author": "독일 연방통계청 / Bundesarchiv / Ingo Haar / Rolf-Dieter Müller 외",
+      "date": "1958 / 1974 / 2006 / 2010",
+      "url_or_id": "Statistisches Bundesamt / Historische Kommission Dresden",
+      "locator": "동부 피난·추방 사망자(200만 vs 50만~60만) 및 공습 사망자(드레스덴 약 2.5만) 재검증 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Die deutschen Vertreibungsverluste (1958) / 독일 연방기록관(1974) / Ingo Haar (2006) / 드레스덴 역사위원회 최종 보고서 (2010)",
+        "작성 주체": "독일 연방통계청 / Bundesarchiv / Ingo Haar / Rolf-Dieter Müller 외",
+        "작성일": "1958 / 1974 / 2006 / 2010",
+        "URL 또는 식별자": "Statistisches Bundesamt / Historische Kommission Dresden",
+        "페이지·표·문서번호": "동부 피난·추방 사망자(200만 vs 50만~60만) 및 공습 사망자(드레스덴 약 2.5만) 재검증 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Gedenkbuch – Opfer der Verfolgung der Juden unter der nationalsozialistischen Gewaltherrschaft & 1946년 10월 29일 연합국 4대 점령구역 인구조사",
+      "author": "Bundesarchiv / Allied Control Council",
+      "date": "1986~2006(온라인 상시) / 1947",
+      "url_or_id": "Bundesarchiv / Statistisches Bundesamt",
+      "locator": "독일·오스트리아 유대인 홀로코스트 희생자(~23만 명) 및 1946-10-29 전후 4대 점령구역 인구조사 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_12-population",
+        "drive_url": "https://docs.google.com/document/d/1-is9zoOjjVRIayR1kPD9uK9grC9lhnpEkqYLvYQxSVI/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Gedenkbuch – Opfer der Verfolgung der Juden unter der nationalsozialistischen Gewaltherrschaft & 1946년 10월 29일 연합국 4대 점령구역 인구조사",
+        "작성 주체": "Bundesarchiv / Allied Control Council",
+        "작성일": "1986~2006(온라인 상시) / 1947",
+        "URL 또는 식별자": "Bundesarchiv / Statistisches Bundesamt",
+        "페이지·표·문서번호": "독일·오스트리아 유대인 홀로코스트 희생자(~23만 명) 및 1946-10-29 전후 4대 점령구역 인구조사 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

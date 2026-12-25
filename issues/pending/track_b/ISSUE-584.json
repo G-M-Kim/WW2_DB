@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-584",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_02-other-armored-vehicles_part1",
+  "topic": "'93식 장갑자동차' 육·해군 명칭 혼선 및 91식 소모·치요다·해군 93식·95식 소키·수입 장갑차 생산/도입량 편차 대조",
+  "detail": "91식 소모(수백 vs ~1,000대), 치요다(소수 vs ~200대), 해군 93식(5~10 vs 수십 대), 95식 소키(121~135대), 오스틴(~10~12대)·비커스-크로슬리 M25(10~수십 대) 편차 및 서구 문헌의 스미다 91식/해군 93식 명칭 혼용",
+  "method": "민간/군용 6륜 트럭 차대 파생형·비무장 견인차·만철 발주분 포함 기준 차이, 종전 시 생산 원장 소각 및 영미권 전후 문헌의 연식 표기 혼선 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/japan/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-584_verified.md"
+}

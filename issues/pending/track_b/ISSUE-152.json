@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-152",
+  "registered_date": "2026-12-17",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_01-tanks_part1",
+  "topic": "FR_01-tanks 검증 항목",
+  "detail": "- [ISSUE-152] 프랑스 국방역사처(SHD Vincennes, P1-S6) 및 Vauvillier(P1-S1)·Danjou(P1-S2) 원문 직접 열람을 통한 R35/R40, H35/H39(37mm SA 38 탑재 정확 수량), SOMUA S35(427 vs 440대), AMC 35(47 vs 57대)의 월별 인수 장부 및 1940-05-10 정확한 실배치 수량 1차 대조 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "france/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/france/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-152_verified.md"
+}

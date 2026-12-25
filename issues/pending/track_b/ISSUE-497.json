@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-497",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part3",
+  "topic": "Part 3 명예훈장 영웅·소수집단 선구자·특수부대/OSS 9개 항목(14명) 1차 사료 원문 대조",
+  "detail": "오디 머피·존 바실론·데스몬드 도스·이노우에·무네모리·데이비스 주니어·도리스 밀러·베이커·존 폭스·아이라 헤이스·체스터 네즈(나바호단)·다비·윈터스·도너번의 훈장 표창장·재심 기록·부대 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Medal of Honor Archive(P3-S4), 1997 Shaw University 보고서·2000 제442연대 재심 보고서·AFHRA Study(P3-S6), OSS 사료(P3-S7) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-497_verified.md"
+}

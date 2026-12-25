@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-815",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_12-population",
+  "topic": "1938 유대인 조사·CDEC 홀로코스트(본토 vs 로도스), 포이베(3,000~5,000+)·이스트리아 엑소더스·식민지 귀환 통계 대조",
+  "detail": "1938-08-22 유대인 특별 인구조사(Demorazza) 및 CDEC Il libro della memoria 2002년 개정판의 이탈리아 본토(7,500~7,800명)·로도스/코스(1,600~1,800명) 홀로코스트 확정 명부(S7), 1945~1956년 이스트리아–달마티아 엑소더스(25만~35만)·포이베 사망자(3,000~5,000명+) 및 리비아·AOI 식민지 귀환민 공식 통계(S8·S9) 및 참고 문헌 ISBN 확인",
+  "method": "CDEC·Pupo/Spazzali·Labanca·Del Boca 원표 및 출판 메타데이터 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/12-population.md",
+  "canonical_md_path": "content/track_b_countries/italy/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-815_verified.md"
+}

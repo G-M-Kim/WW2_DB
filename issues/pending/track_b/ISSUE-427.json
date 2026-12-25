@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-427",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part3",
+  "topic": "미 WPB 순수 전차 총생산(88,410 vs 85,760대) 경계 및 영국(25,600~27,700대)·소련(선적 ~7,164 vs 실도착 ~6,196~6,500대) 랜드리스 최종 수치 대조",
+  "detail": "순수 제식 전차 합산 85,760대(+LVT(A) 2,400·선행형·1945-10 M26 잔량 = ~88,800대) vs WPB 공식 88,410대 경계 차이; 영국 현금구매분 합산 여부 및 소련 북극해 호송 손실(~700~900대) 편차",
+  "method": "미 전쟁부 1946년 랜드리스 공식 요약(P3-S7, Section III Ordnance) 및 CMH Pub 10-10(P3-S5) 원문 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-427_verified.md"
+}

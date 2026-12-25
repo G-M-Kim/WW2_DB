@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-251",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_15-resources",
+  "topic": "1940~1944년 로렌 철광석·조강 생산량(87개 주 vs 모젤 포함 90개 주) 및 독일 반출 알루미늄·철광석 비중 대조",
+  "detail": "1943년 87개 주 행정통계(철광석 1,688만t·조강 513만t) vs 모젤 합산 90개 주 복원(철광석 2,700~2,800만t·조강 680~700만t); 1941~44 알루미늄 대독 반출 비중 50~60%(원괴 직접인도) vs 70~80%(알루미나·현지 독일발주 가공 포함)",
+  "method": "1940-07 모젤 주 독일 관세권 사실상 합병에 따른 비시 SNS(87주) 대 독일 제국통계청 집계 단층 및 가공 반제품 포함 범위 차이. BA-MA·Archives nationales 1차 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/france/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-251_verified.md"
+}

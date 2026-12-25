@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-771",
+  "registered_date": "2026-12-24",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part2",
+  "topic": "Decima MAS·어뢰·기뢰·CB급 초소형잠수정 1차 사료 및 생산·전과 통계 대조",
+  "detail": "SLC 'Maiale' 총 제작 수량(휴전 전 50~60기 vs RSI 포함 75~80기+), MTM·MTSM 최종 제작 대장, Whitehead/SI 450 mm 항공어뢰의 독일 루프트바페 F5W 정확한 인도 수량, 1940~1943년 이탈리아 단독(약 54,000~55,000발) vs 독·이 합동(70,000발+) 기뢰 부설 통계, CB급 1942-06 흑해 소련 잠수함 S-32 vs ShCh-203 격침 귀속 대조",
+  "method": "USMM 공식 전사(Vol. XIV I mezzi d'assalto), BA-MA RL 3/RM 7, UK TNA ADM 199 및 Bagnasco·Campbell·O'Hara 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-771_verified.md"
+}

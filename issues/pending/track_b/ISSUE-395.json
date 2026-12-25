@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-395",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_17-industrial-centers-end",
+  "topic": "1940~41 블리츠 및 1944~45 V-1/V-2 공습의 공장별 생산 중단 일수 및 순 군수 손실률 검증",
+  "detail": "코번트리·울스턴·브리스톨·클라이드뱅크·리버풀·런던·플리머스·셰필드 국지적 중파·완파 피해 vs 국가 전체 연간 군수 산출 손실률 5% 미만 추정(S2·S8) 간 주거·항만 피해와 순 군수 산출 손실 집계 기준 차이",
+  "method": "O'Brien Civil Defence(S8) 및 TNA Kew(HO 192 / AVIA 10 / SUPP 14) 원문 피해 보고서 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-395_verified.md"
+}

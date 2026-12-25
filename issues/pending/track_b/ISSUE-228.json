@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-228",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_10-speech-videos",
+  "topic": "S1~S6 핵심 연설 전집 및 프랑스 전시 라디오·뉴스릴 연구서 원문 페이지·방송 시각 대조",
+  "detail": "Crémieux-Brilhac·de Gaulle(Discours et Messages)·Paxton·Eck·Bertin-Maghit·Lindeperg·Taylor 문헌을 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "각 저작 원문 직접 열람으로 정확한 방송 시각·녹음 길이·인용 페이지 교차검증 후 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/france/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-228_verified.md"
+}

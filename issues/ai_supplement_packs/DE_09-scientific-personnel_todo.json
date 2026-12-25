@@ -1,0 +1,519 @@
+{
+  "doc_id": "DE_09-scientific-personnel",
+  "seq": 9,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "e408883ec9741fcf"
+    },
+    {
+      "title": "DE_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "1ed221b0bf966e40"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-089",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-089: Part 1 수록 독일 국내 잔류 물리학자(11명) 및 나치 박해 망명 과학자(9명)의 정확한 임용·해직·망명 일자, 영국 팜홀 도청록 원문(UK TNA WO 208/5019), 2002년 공개 닐스 보어 미발송 서한 원문 및 1933년 해직 학자 정밀 통계 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-090",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-090: Part 1 수록 독일·오스트리아계 과학자 20명의 공식 Bundesarchiv(BArch Bild) 또는 NARA·노벨재단 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-091",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-091: 1942-06-04 슈페어 회의 참석자 발언 기록 원문 및 클라우스 푹스의 소련 핵기밀 전달 시점·내용 관련 영국 MI5·소련 원사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-092",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-092: Part 2 수록 로켓·항공·추진·무기·컴퓨터 공학자(13명) 및 전략화학·전시의학 연구자·의학범죄자(9명) 총 22명의 정확한 보직·입당·재판 일자, 뉘른베르크 의사재판 판결문 원문(NMT Case 1, US GPO Vol. I~II) 및 미 OSI 아르투어 루돌프 조사 보고서 원문 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-093",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-093: Part 2 수록 독일 공학자·화학자·의학자 22명의 공식 Bundesarchiv(BArch Bild), NARA, USHMM, NASA 및 Deutsches Museum 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-094",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-094: 미국 페이퍼클립 작전(JIOA, NARA RG 330) 및 소련 오소아비아힘 작전(1946-10-22 MVD 보고서)의 1차 원사료 인원 통계 및 부문별 배분표 직접 열람·교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-095",
+      "doc_id": "DE_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-095: DE_09-scientific-personnel_part1 상단 메타데이터 블록의 '연결 파트 목록' 및 '문서 상태'를 Part 2 완결(Completed) 상태에 맞춰 후속 링크 동기화 검토 필요 (기존 Part 1 본문 보존 원칙에 따라 별도 유지하며 Master Control에서 통합 매핑 관리)"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "German National Socialism and the Quest for Nuclear Power, 1939–1949 & Nazi Science: Myth, Truth, and the German Atomic Bomb",
+      "author": "Mark Walker",
+      "date": "1989 / 1995",
+      "url_or_id": "Cambridge Univ. Press / Plenum Press",
+      "locator": "하이젠베르크·바이츠제커·보테·디브너·게를라흐 우라늄 프로젝트 및 1942-06 슈페어 회의 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "German National Socialism and the Quest for Nuclear Power, 1939–1949 & Nazi Science: Myth, Truth, and the German Atomic Bomb",
+        "작성 주체": "Mark Walker",
+        "작성일": "1989 / 1995",
+        "URL 또는 식별자": "Cambridge Univ. Press / Plenum Press",
+        "페이지·표·문서번호": "하이젠베르크·바이츠제커·보테·디브너·게를라흐 우라늄 프로젝트 및 1942-06 슈페어 회의 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Operation Epsilon: The Farm Hall Transcripts & Hitler's Uranium Club: The Secret Recordings at Farm Hall",
+      "author": "Charles Frank (서문) / Jeremy Bernstein (주해)",
+      "date": "1993 / 1996",
+      "url_or_id": "IOP Publishing / Springer (UK TNA WO 208/5019 기반)",
+      "locator": "1945-08-06~14 히로시마 원폭 직후 하이젠베르크·한·바이츠제커·폰 라우에 도청록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Operation Epsilon: The Farm Hall Transcripts & Hitler's Uranium Club: The Secret Recordings at Farm Hall",
+        "작성 주체": "Charles Frank (서문) / Jeremy Bernstein (주해)",
+        "작성일": "1993 / 1996",
+        "URL 또는 식별자": "IOP Publishing / Springer (UK TNA WO 208/5019 기반)",
+        "페이지·표·문서번호": "1945-08-06~14 히로시마 원폭 직후 하이젠베르크·한·바이츠제커·폰 라우에 도청록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Making of the Atomic Bomb & Lise Meitner: A Life in Physics",
+      "author": "Richard Rhodes / Ruth Lewin Sime",
+      "date": "1986 / 1996",
+      "url_or_id": "Simon & Schuster / Univ. of California Press",
+      "locator": "한·슈트라스만·마이트너·프리슈 핵분열, 프리슈-파이얼스 비망록, 아인슈타인 서한·베테·프랑크 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Making of the Atomic Bomb & Lise Meitner: A Life in Physics",
+        "작성 주체": "Richard Rhodes / Ruth Lewin Sime",
+        "작성일": "1986 / 1996",
+        "URL 또는 식별자": "Simon & Schuster / Univ. of California Press",
+        "페이지·표·문서번호": "한·슈트라스만·마이트너·프리슈 핵분열, 프리슈-파이얼스 비망록, 아인슈타인 서한·베테·프랑크 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Hitler's Gift: The True Story of the Scientists Expelled by the Nazi Regime",
+      "author": "Jean Medawar & David Pyke",
+      "date": "2000",
+      "url_or_id": "Arcade Publishing",
+      "locator": "1933년 직업공무원제 재건법 해직·망명 독일 과학자 규모 및 영·미 학계 기여 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Hitler's Gift: The True Story of the Scientists Expelled by the Nazi Regime",
+        "작성 주체": "Jean Medawar & David Pyke",
+        "작성일": "2000",
+        "URL 또는 식별자": "Arcade Publishing",
+        "페이지·표·문서번호": "1933년 직업공무원제 재건법 해직·망명 독일 과학자 규모 및 영·미 학계 기여 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Scientists under Hitler: Politics and the Physics Community in the Third Reich & Serving the Reich",
+      "author": "Alan D. Beyerchen / Philip Ball",
+      "date": "1977 / 2013",
+      "url_or_id": "Yale Univ. Press / Bodley Head",
+      "locator": "레나르트·슈타르크 '독일 물리학', 플랑크·폰 라우에·하이젠베르크 정치적 대응 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Scientists under Hitler: Politics and the Physics Community in the Third Reich & Serving the Reich",
+        "작성 주체": "Alan D. Beyerchen / Philip Ball",
+        "작성일": "1977 / 2013",
+        "URL 또는 식별자": "Yale Univ. Press / Bodley Head",
+        "페이지·표·문서번호": "레나르트·슈타르크 '독일 물리학', 플랑크·폰 라우에·하이젠베르크 정치적 대응 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Heisenberg's War: The Secret History of the German Bomb (비판적 대조 대상) & 닐스 보어 아카이브 1941 코펜하겐 회동 미발송 서한(2002 공개)",
+      "author": "Thomas Powers / Niels Bohr Archive (Copenhagen)",
+      "date": "1993 / 2002",
+      "url_or_id": "Knopf / Niels Bohr Archive",
+      "locator": "하이젠베르크 태업설(Powers) 대 2002년 공개 보어 미발송 서한 반박 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Heisenberg's War: The Secret History of the German Bomb (비판적 대조 대상) & 닐스 보어 아카이브 1941 코펜하겐 회동 미발송 서한(2002 공개)",
+        "작성 주체": "Thomas Powers / Niels Bohr Archive (Copenhagen)",
+        "작성일": "1993 / 2002",
+        "URL 또는 식별자": "Knopf / Niels Bohr Archive",
+        "페이지·표·문서번호": "하이젠베르크 태업설(Powers) 대 2002년 공개 보어 미발송 서한 반박 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Klaus Fuchs: The Man Who Stole the Atom Bomb / Fritz Haber 전기 (Master Mind)",
+      "author": "Norman Moss / Daniel Charles",
+      "date": "1987 / 2005",
+      "url_or_id": "St. Martin's Press / Ecco",
+      "locator": "푹스 소련 첩보 전달 내역 및 1933년 하버 축출·1935년 추도식 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Klaus Fuchs: The Man Who Stole the Atom Bomb / Fritz Haber 전기 (Master Mind)",
+        "작성 주체": "Norman Moss / Daniel Charles",
+        "작성일": "1987 / 2005",
+        "URL 또는 식별자": "St. Martin's Press / Ecco",
+        "페이지·표·문서번호": "푹스 소련 첩보 전달 내역 및 1933년 하버 축출·1935년 추도식 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era & Von Braun: Dreamer of Space, Engineer of War",
+      "author": "Michael J. Neufeld",
+      "date": "1995 / 2007",
+      "url_or_id": "Free Press / Alfred A. Knopf",
+      "locator": "폰 브라운·도른베르거·루돌프 페네뮌데 및 미텔베르크 강제노동 관여 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era & Von Braun: Dreamer of Space, Engineer of War",
+        "작성 주체": "Michael J. Neufeld",
+        "작성일": "1995 / 2007",
+        "URL 또는 식별자": "Free Press / Alfred A. Knopf",
+        "페이지·표·문서번호": "폰 브라운·도른베르거·루돌프 페네뮌데 및 미텔베르크 강제노동 관여 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Produktion des Todes: Das KZ Mittelbau-Dora (죽음의 생산: 미텔바우-도라 강제수용소)",
+      "author": "Jens-Christian Wagner",
+      "date": "2001",
+      "url_or_id": "Wallstein Verlag",
+      "locator": "미텔바우-도라 수용소 V-2 지하공장 투입 인원 및 사망자 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Produktion des Todes: Das KZ Mittelbau-Dora (죽음의 생산: 미텔바우-도라 강제수용소)",
+        "작성 주체": "Jens-Christian Wagner",
+        "작성일": "2001",
+        "URL 또는 식별자": "Wallstein Verlag",
+        "페이지·표·문서번호": "미텔바우-도라 수용소 V-2 지하공장 투입 인원 및 사망자 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Science, Technology, and Reparations: Exploitation and Plunder in Postwar Germany & Operation Paperclip",
+      "author": "John Gimbel / Annie Jacobsen",
+      "date": "1990 / 2014",
+      "url_or_id": "Stanford Univ. Press / Little, Brown and Company",
+      "locator": "페이퍼클립 작전(JIOA) 영입 규모·전력 세탁 및 아르투어 루돌프 미 OSI 조사 기록 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Science, Technology, and Reparations: Exploitation and Plunder in Postwar Germany & Operation Paperclip",
+        "작성 주체": "John Gimbel / Annie Jacobsen",
+        "작성일": "1990 / 2014",
+        "URL 또는 식별자": "Stanford Univ. Press / Little, Brown and Company",
+        "페이지·표·문서번호": "페이퍼클립 작전(JIOA) 영입 규모·전력 세탁 및 아르투어 루돌프 미 OSI 조사 기록 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Stalins V-2: Der Technologietransfer der deutschen Fernlenkwaffentechnik in die UdSSR / Auschwitz, die NS-Medizin und ihre Opfer",
+      "author": "Matthias Uhl / Ernst Klee",
+      "date": "2001 / 1997",
+      "url_or_id": "Bernard & Graefe / S. Fischer Verlag",
+      "locator": "오소아비아힘 작전 소련 강제이송 규모 및 멩겔레·라셔·나치 의학계 인체실험 기록 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Stalins V-2: Der Technologietransfer der deutschen Fernlenkwaffentechnik in die UdSSR / Auschwitz, die NS-Medizin und ihre Opfer",
+        "작성 주체": "Matthias Uhl / Ernst Klee",
+        "작성일": "2001 / 1997",
+        "URL 또는 식별자": "Bernard & Graefe / S. Fischer Verlag",
+        "페이지·표·문서번호": "오소아비아힘 작전 소련 강제이송 규모 및 멩겔레·라셔·나치 의학계 인체실험 기록 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Karl Brandt: The Nazi Doctor — Medicine and Power in the Third Reich & Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 1, The Medical Case)",
+      "author": "Ulf Schmidt / US Government Printing Office (NMT)",
+      "date": "2007 / 1949~1950",
+      "url_or_id": "Hambledon Continuum / NMT Green Series Vol. I~II",
+      "locator": "카를 브란트 T4·의사재판 판결문·뉘른베르크 강령 및 다하우 저체온증 실험 NEJM(Berger 1990) 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Karl Brandt: The Nazi Doctor — Medicine and Power in the Third Reich & Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 1, The Medical Case)",
+        "작성 주체": "Ulf Schmidt / US Government Printing Office (NMT)",
+        "작성일": "2007 / 1949~1950",
+        "URL 또는 식별자": "Hambledon Continuum / NMT Green Series Vol. I~II",
+        "페이지·표·문서번호": "카를 브란트 T4·의사재판 판결문·뉘른베르크 강령 및 다하우 저체온증 실험 NEJM(Berger 1990) 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Porsche: Vom Konstruktionsbüro zur Weltmarke & Das Volkswagenwerk und seine Arbeiter im Dritten Reich",
+      "author": "Wolfram Pyta 외 / Hans Mommsen & Manfred Grieger",
+      "date": "2017 / 1996",
+      "url_or_id": "Siedler Verlag / Econ Verlag",
+      "locator": "포르셰 전차위원회 활동·SS 계급 및 폭스바겐 공장 강제노동자 동원·사망 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Porsche: Vom Konstruktionsbüro zur Weltmarke & Das Volkswagenwerk und seine Arbeiter im Dritten Reich",
+        "작성 주체": "Wolfram Pyta 외 / Hans Mommsen & Manfred Grieger",
+        "작성일": "2017 / 1996",
+        "URL 또는 식별자": "Siedler Verlag / Econ Verlag",
+        "페이지·표·문서번호": "포르셰 전차위원회 활동·SS 계급 및 폭스바겐 공장 강제노동자 동원·사망 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The First Computers: History and Architectures & How to Make Zuse's Z3 a Universal Computer (IEEE Annals)",
+      "author": "Raúl Rojas & Ulf Hashagen (편) / Raúl Rojas",
+      "date": "2000 / 1998",
+      "url_or_id": "MIT Press / IEEE Annals of the History of Computing",
+      "locator": "콘라트 추제 Z1~Z4 설계 제원 및 Z3 튜링 완전성 수학적 증명 논문 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The First Computers: History and Architectures & How to Make Zuse's Z3 a Universal Computer (IEEE Annals)",
+        "작성 주체": "Raúl Rojas & Ulf Hashagen (편) / Raúl Rojas",
+        "작성일": "2000 / 1998",
+        "URL 또는 식별자": "MIT Press / IEEE Annals of the History of Computing",
+        "페이지·표·문서번호": "콘라트 추제 Z1~Z4 설계 제원 및 Z3 튜링 완전성 수학적 증명 논문 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Industry and Ideology: IG Farben in the Nazi Era & Der totale Rausch(비판적 대조 대상) / Pervitin 군사의학 연구",
+      "author": "Peter Hayes / Norman Ohler / Peter Steinkamp",
+      "date": "1987 / 2015 / 2006",
+      "url_or_id": "Cambridge Univ. Press / Kiepenheuer & Witsch / 학술논문",
+      "locator": "보슈·베르기우스·피셔·슈라더·도마크 IG 파르벤 연구 및 랑케의 페르비틴 보급·과장 논쟁 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1lTwvXa0YeLkb-G7sFYSlZuI--GCwWZiI77Oc1Ig1uuE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Industry and Ideology: IG Farben in the Nazi Era & Der totale Rausch(비판적 대조 대상) / Pervitin 군사의학 연구",
+        "작성 주체": "Peter Hayes / Norman Ohler / Peter Steinkamp",
+        "작성일": "1987 / 2015 / 2006",
+        "URL 또는 식별자": "Cambridge Univ. Press / Kiepenheuer & Witsch / 학술논문",
+        "페이지·표·문서번호": "보슈·베르기우스·피셔·슈라더·도마크 IG 파르벤 연구 및 랑케의 페르비틴 보급·과장 논쟁 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-088",
+      "doc_id": "DE_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1qMOEEH-kwwcSRIAClDWSXIgrERCfNKOCthNjvUOXHvE/edit"
+      }
+    }
+  ]
+}

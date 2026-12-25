@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-892",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_04-aircraft_part2",
+  "topic": "SU_04-aircraft_part2 수록 지상공격기 3개·전술/중/장거리 폭격기 7개 기종군 공식 사진 식별자 조회",
+  "detail": "본 Part 2 수록 지상공격기 3개 기종군(Il-2/Il-2m3 · Il-10 · Su-2) 및 전술·중·장거리 폭격기 7개 기종군(SB-2 · Ar-2 · Pe-2/Pe-3 · Tu-2 · DB-3/Il-4 · Yer-2 · TB-3/Pe-8)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·모니노 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·모니노·SA-kuva·Bundesarchiv·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-892_verified.md"
+}

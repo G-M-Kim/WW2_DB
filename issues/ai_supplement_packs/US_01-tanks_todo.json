@@ -1,0 +1,905 @@
+{
+  "doc_id": "US_01-tanks",
+  "seq": 67,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "US_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "8221acb46e4fc482"
+    },
+    {
+      "title": "US_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "5bc0219db093a7be"
+    },
+    {
+      "title": "US_01-tanks_part3",
+      "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "7accc794c205a8f1"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-418",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-418] R. P. Hunnicutt 《Stuart》(P1-S1)·《Sherman》(P1-S2) 및 미 육군 병기국 공식사(CMH Pub 10-9/10-10, NARA RG 156 — P1-S6) 원문 직접 열람을 통한 M3/M5 스튜어트, M3 리/그랜트, M4 셔먼 10개 세부 형식별·제조공장별(Detroit·Fisher·Pressed Steel·ALCO·Lima 등) 월별 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-419",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "linked_sources": [
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-419] 미 육군 작전연구단 보고서 ORO-T-117(P1-S8) 및 NARA RG 407 유럽전구(ETO) 기갑위원회 보고서 원문 대조를 통한 초기 건식 셔먼 vs 후기 습식탄약고(W) 셔먼의 피탄 화재율·승무원 사상률·75mm/76mm 교전 거리별 격파 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-420",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-420] Part 1 수록 13개 경전차·수륙양용전차·초기/주력 중형전차 기종군의 미국 국립문서보관소(NARA Signal Corps — RG 111 SC 시리즈) 및 USMC/Patton Museum 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-422",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S3",
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-422] R. P. Hunnicutt 《Pershing》(P2-S1)·《Sherman》(P2-S3) 및 NARA RG 156 병기국 월간 인수표(P2-S7) 원문 직접 열람을 통한 M26 퍼싱(1,436 vs 2,202대), M36/B1/B2(1,298 vs 1,413대 및 B2 724대), M40(311 vs 418대) 월별 공장 인수 수치 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-423",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "linked_sources": [
+        "P2-S2",
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-423] Christopher R. Gabel(P2-S2) 및 NARA RG 407 구축전차사령부 전후 평가 보고서 원문 대조를 통한 M10·M18 헬캣·M36 잭슨의 유럽전구(ETO) 최종 격파-손실 교환비(M18 ~2.3~2.4:1 실측 근거) 및 1945-04-21 T26E4-1 슈퍼 퍼싱 데사우 교전 상대 독일 부대(P2-S6) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-424",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-424] Part 2 수록 16개 중전차·구축전차·자주포·특수 셔먼 기종군의 미국 국립문서보관소(NARA Signal Corps RG 111 SC 시리즈)·USMC Archives·Patton Museum 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-426",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [
+        "P3-S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-426] R. P. Hunnicutt 《Firepower》(P3-S1)·《Pershing》(P3-S1) 및 NARA RG 156 애버딘 시험장(Aberdeen Proving Ground) 시험 보고서 원문 직접 열람을 통한 M6/M6A2E1, T14, M7, T20~T25E1, T26E5, T28/T95, T29/T30/T32/T34, T92/T93 시제품별 정확한 완성 일자·시리얼 번호·장갑 실측치 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-427",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [
+        "P3-S7",
+        "P3-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-427] 미 전쟁부 1946년 랜드리스 공식 요약(P3-S7, Section III Ordnance) 및 CMH Pub 10-10(P3-S5) 원문 통계표 직접 대조를 통한 WPB 공식 전차 총생산치(88,410대)의 세부 항목별 구성 내역과 영국(현금구매 vs 랜드리스)·소련(선적 vs 실도착)·자유프랑스·중국별 최종 인수 대수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-428",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-428] Part 3 수록 10개 시제품·설계 기획안 기종군(M6·T14·M7·T23·T25E1·T26E5·T28/T95·T29/T30·T32/T34·T92/T93)의 NARA RG 156 / Aberdeen Proving Ground / Patton Museum 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-418",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-429] US_01-tanks Part 1~3 전 구간 통합 정본의 향후 GitHub(united-states/01-tanks.md) 백업 시 Part 1~3 상호 링크·총생산 합계 및 Part 1~2 잔여 분할 이슈(ISSUE-421, ISSUE-425) 최종 해결 확인(본 Part 3 완결로 ISSUE-421·ISSUE-425는 해결 처리, 개별 원문·사진 ID 대조는 ISSUE-418~420, 422~424, 426~428에서 계속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-419",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-429] US_01-tanks Part 1~3 전 구간 통합 정본의 향후 GitHub(united-states/01-tanks.md) 백업 시 Part 1~3 상호 링크·총생산 합계 및 Part 1~2 잔여 분할 이슈(ISSUE-421, ISSUE-425) 최종 해결 확인(본 Part 3 완결로 ISSUE-421·ISSUE-425는 해결 처리, 개별 원문·사진 ID 대조는 ISSUE-418~420, 422~424, 426~428에서 계속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-420",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-429] US_01-tanks Part 1~3 전 구간 통합 정본의 향후 GitHub(united-states/01-tanks.md) 백업 시 Part 1~3 상호 링크·총생산 합계 및 Part 1~2 잔여 분할 이슈(ISSUE-421, ISSUE-425) 최종 해결 확인(본 Part 3 완결로 ISSUE-421·ISSUE-425는 해결 처리, 개별 원문·사진 ID 대조는 ISSUE-418~420, 422~424, 426~428에서 계속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-429",
+      "doc_id": "US_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-429] US_01-tanks Part 1~3 전 구간 통합 정본의 향후 GitHub(united-states/01-tanks.md) 백업 시 Part 1~3 상호 링크·총생산 합계 및 Part 1~2 잔여 분할 이슈(ISSUE-421, ISSUE-425) 최종 해결 확인(본 Part 3 완결로 ISSUE-421·ISSUE-425는 해결 처리, 개별 원문·사진 ID 대조는 ISSUE-418~420, 422~424, 426~428에서 계속 추적)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Stuart: A History of the American Light Tank (Vol. 1)",
+      "author": "R. P. Hunnicutt",
+      "date": "1992",
+      "url_or_id": "Presidio Press / Echo Point, ISBN 978-0-89141-462-9 (M1/M2·M3/M5 스튜어트·M22·M24·LVT(A) 공장별 생산·제원 정본)",
+      "locator": "원문 세부 제원표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Stuart: A History of the American Light Tank (Vol. 1)",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1992",
+        "URL 또는 식별자": "Presidio Press / Echo Point, ISBN 978-0-89141-462-9 (M1/M2·M3/M5 스튜어트·M22·M24·LVT(A) 공장별 생산·제원 정본)",
+        "페이지·표·문서번호": "원문 세부 제원표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Sherman: A History of the American Medium Tank",
+      "author": "R. P. Hunnicutt",
+      "date": "1978 (개정 1994)",
+      "url_or_id": "Presidio Press / Taurus Enterprises, ISBN 978-0-89141-080-5 (M2/M3 Lee·Grant·M4 전 계열 49,234대 형식/공장별 생산·장갑·무장 정본)",
+      "locator": "원문 p.525 생산 총괄표·세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Sherman: A History of the American Medium Tank",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1978 (개정 1994)",
+        "URL 또는 식별자": "Presidio Press / Taurus Enterprises, ISBN 978-0-89141-080-5 (M2/M3 Lee·Grant·M4 전 계열 49,234대 형식/공장별 생산·장갑·무장 정본)",
+        "페이지·표·문서번호": "원문 p.525 생산 총괄표·세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7",
+      "locator": "원문 세부 페이지·표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 세부 페이지·표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Armored Thunderbolt: The U.S. Army Sherman in World War II (및 Armored Champion, 2015)",
+      "author": "Steven J. Zaloga",
+      "date": "2008 / 2015",
+      "url_or_id": "Stackpole Books, ISBN 978-0-8117-0424-3 (셔먼 화력·습식탄약고·화재율·승무원 생존성·독일 전차 비교 실증)",
+      "locator": "원문 세부 통계표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Armored Thunderbolt: The U.S. Army Sherman in World War II (및 Armored Champion, 2015)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2008 / 2015",
+        "URL 또는 식별자": "Stackpole Books, ISBN 978-0-8117-0424-3 (셔먼 화력·습식탄약고·화재율·승무원 생존성·독일 전차 비교 실증)",
+        "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "M3 & M5 Stuart Light Tank 1940–45 & M24 Chaffee Light Tank 1943–85 (New Vanguard)",
+      "author": "Steven J. Zaloga",
+      "date": "1999 / 2003",
+      "url_or_id": "Osprey Publishing (스튜어트·채피 전구별 실전 운용·영국/소련 랜드리스)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "M3 & M5 Stuart Light Tank 1940–45 & M24 Chaffee Light Tank 1943–85 (New Vanguard)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "1999 / 2003",
+        "URL 또는 식별자": "Osprey Publishing (스튜어트·채피 전구별 실전 운용·영국/소련 랜드리스)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+      "author": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+      "date": "1955 / 1960",
+      "url_or_id": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 병기국 월별 인수·랜드리스 선적 원자료)",
+      "locator": "공식사 부록표·NARA 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+        "작성 주체": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+        "작성일": "1955 / 1960",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 병기국 월별 인수·랜드리스 선적 원자료)",
+        "페이지·표·문서번호": "공식사 부록표·NARA 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "US Marine Corps Tank Battles in the Pacific & Amtracs: US Amphibious Assault Vehicles",
+      "author": "Oscar E. Gilbert / Steven J. Zaloga",
+      "date": "2001 / 1999",
+      "url_or_id": "Casemate / Osprey (M2A4 과달카날·M4A2/A3 해병대·LVT(A)-1/-4 상륙전차 제원·작전)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "US Marine Corps Tank Battles in the Pacific & Amtracs: US Amphibious Assault Vehicles",
+        "작성 주체": "Oscar E. Gilbert / Steven J. Zaloga",
+        "작성일": "2001 / 1999",
+        "URL 또는 식별자": "Casemate / Osprey (M2A4 과달카날·M4A2/A3 해병대·LVT(A)-1/-4 상륙전차 제원·작전)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Survey of Allied Tank Casualties in World War II (ORO-T-117) & Armored Force Board Reports (ETO 1944–45)",
+      "author": "Operations Research Office (Johns Hopkins Univ. / U.S. Army)",
+      "date": "1951 (1944~45 원자료 집계)",
+      "url_or_id": "ORO Technical Memorandum ORO-T-117 / NARA RG 407 (셔먼 피탄·화재율·습식탄약고·승무원 사상률 실증 통계)",
+      "locator": "원문 보고서 표·수치 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Survey of Allied Tank Casualties in World War II (ORO-T-117) & Armored Force Board Reports (ETO 1944–45)",
+        "작성 주체": "Operations Research Office (Johns Hopkins Univ. / U.S. Army)",
+        "작성일": "1951 (1944~45 원자료 집계)",
+        "URL 또는 식별자": "ORO Technical Memorandum ORO-T-117 / NARA RG 407 (셔먼 피탄·화재율·습식탄약고·승무원 사상률 실증 통계)",
+        "페이지·표·문서번호": "원문 보고서 표·수치 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Pershing: A History of the Medium Tank T20 Series",
+      "author": "R. P. Hunnicutt",
+      "date": "1971 (개정 1996)",
+      "url_or_id": "Feist Publications / Presidio Press, ISBN 978-1-112-95450-4 (T26E3/M26 퍼싱·T26E4-1 슈퍼 퍼싱 생산·제원·Zebra Mission 정본)",
+      "locator": "원문 세부 제원표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Pershing: A History of the Medium Tank T20 Series",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1971 (개정 1996)",
+        "URL 또는 식별자": "Feist Publications / Presidio Press, ISBN 978-1-112-95450-4 (T26E3/M26 퍼싱·T26E4-1 슈퍼 퍼싱 생산·제원·Zebra Mission 정본)",
+        "페이지·표·문서번호": "원문 세부 제원표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Seek, Strike, and Destroy: U.S. Army Tank Destroyer Doctrine in World War II (Leavenworth Papers No. 12) & US Tank and Tank Destroyer Battalions in the ETO 1944–45",
+      "author": "Christopher R. Gabel / Steven J. Zaloga",
+      "date": "1985 / 2005",
+      "url_or_id": "Combat Studies Institute (CGSC) / Osprey (M10·M18·M36 구축전차 교리·교환비·전과 통계)",
+      "locator": "원문 보고서 표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Seek, Strike, and Destroy: U.S. Army Tank Destroyer Doctrine in World War II (Leavenworth Papers No. 12) & US Tank and Tank Destroyer Battalions in the ETO 1944–45",
+        "작성 주체": "Christopher R. Gabel / Steven J. Zaloga",
+        "작성일": "1985 / 2005",
+        "URL 또는 식별자": "Combat Studies Institute (CGSC) / Osprey (M10·M18·M36 구축전차 교리·교환비·전과 통계)",
+        "페이지·표·문서번호": "원문 보고서 표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Sherman: A History of the American Medium Tank (Part IV–VI: Tank Destroyers, SP Artillery & Special Purpose Vehicles) & Stuart (Vol. 1: M8/M19/M37)",
+      "author": "R. P. Hunnicutt",
+      "date": "1978 / 1992",
+      "url_or_id": "Presidio Press (M10/M36·M7/M12/M40/M43·M31/M32·DD/Dozer/Calliope/화염방사전차 생산·제원 정본)",
+      "locator": "원문 부록 생산표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Sherman: A History of the American Medium Tank (Part IV–VI: Tank Destroyers, SP Artillery & Special Purpose Vehicles) & Stuart (Vol. 1: M8/M19/M37)",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1978 / 1992",
+        "URL 또는 식별자": "Presidio Press (M10/M36·M7/M12/M40/M43·M31/M32·DD/Dozer/Calliope/화염방사전차 생산·제원 정본)",
+        "페이지·표·문서번호": "원문 부록 생산표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "British and American Tanks of World War Two (및 Standard Catalog of U.S. Military Vehicles)",
+      "author": "Peter Chamberlain & Chris Ellis / David Doyle",
+      "date": "1969 / 2003",
+      "url_or_id": "Cassell / Krause Publications",
+      "locator": "원문 세부 페이지·표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "British and American Tanks of World War Two (및 Standard Catalog of U.S. Military Vehicles)",
+        "작성 주체": "Peter Chamberlain & Chris Ellis / David Doyle",
+        "작성일": "1969 / 2003",
+        "URL 또는 식별자": "Cassell / Krause Publications",
+        "페이지·표·문서번호": "원문 세부 페이지·표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "M10 and M36 Tank Destroyers 1942–53 & M18 Hellcat Tank Destroyer 1943–97 (New Vanguard)",
+      "author": "Steven J. Zaloga",
+      "date": "2002 / 2004",
+      "url_or_id": "Osprey Publishing (M10/M18/M36 전술 운용·M36B1/B2 개조·유럽 전과 통계)",
+      "locator": "원문 세부 페이지·통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "M10 and M36 Tank Destroyers 1942–53 & M18 Hellcat Tank Destroyer 1943–97 (New Vanguard)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2002 / 2004",
+        "URL 또는 식별자": "Osprey Publishing (M10/M18/M36 전술 운용·M36B1/B2 개조·유럽 전과 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지·통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "M26/M46 Pershing Tank 1943–53 (및 Spearhead / Another River, Another Town — Zebra Mission 1차 증언 검증)",
+      "author": "Steven J. Zaloga / Adam Makos",
+      "date": "2000 / 2019",
+      "url_or_id": "Osprey / Ballantine (쾰른 판터 교전·루마겐 교량·T26E4-1 슈퍼 퍼싱 데사우 실전 검증)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "M26/M46 Pershing Tank 1943–53 (및 Spearhead / Another River, Another Town — Zebra Mission 1차 증언 검증)",
+        "작성 주체": "Steven J. Zaloga / Adam Makos",
+        "작성일": "2000 / 2019",
+        "URL 또는 식별자": "Osprey / Ballantine (쾰른 판터 교전·루마겐 교량·T26E4-1 슈퍼 퍼싱 데사우 실전 검증)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "U.S. Self-Propelled Artillery of World War II & M4 Sherman Specialized Variants / NARA RG 156 Ordnance Records",
+      "author": "Steven J. Zaloga / U.S. Army Ordnance Dept. (NARA)",
+      "date": "1942 ~ 1945 / 2010s",
+      "url_or_id": "NARA RG 156 / Osprey (M7·M8·M12·M40·Sherman DD·T34 Calliope·Culin Cutter 원자료)",
+      "locator": "아카이브 문서번호·원문 표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "U.S. Self-Propelled Artillery of World War II & M4 Sherman Specialized Variants / NARA RG 156 Ordnance Records",
+        "작성 주체": "Steven J. Zaloga / U.S. Army Ordnance Dept. (NARA)",
+        "작성일": "1942 ~ 1945 / 2010s",
+        "URL 또는 식별자": "NARA RG 156 / Osprey (M7·M8·M12·M40·Sherman DD·T34 Calliope·Culin Cutter 원자료)",
+        "페이지·표·문서번호": "아카이브 문서번호·원문 표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "US Flamethrower Tanks of World War II (New Vanguard) & Okinawa: The Last Battle (U.S. Army Green Book)",
+      "author": "Steven J. Zaloga / Roy E. Appleman et al. (CMH)",
+      "date": "2013 / 1948",
+      "url_or_id": "Osprey / U.S. Army CMH Pub 5-11 (POA-CWS-H1/H5·M4A3R3 제713전차대대·해병대 이오지마/오키나와 화염전차 작전)",
+      "locator": "공식사·원문 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "US Flamethrower Tanks of World War II (New Vanguard) & Okinawa: The Last Battle (U.S. Army Green Book)",
+        "작성 주체": "Steven J. Zaloga / Roy E. Appleman et al. (CMH)",
+        "작성일": "2013 / 1948",
+        "URL 또는 식별자": "Osprey / U.S. Army CMH Pub 5-11 (POA-CWS-H1/H5·M4A3R3 제713전차대대·해병대 이오지마/오키나와 화염전차 작전)",
+        "페이지·표·문서번호": "공식사·원문 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Firepower: A History of the American Heavy Tank & Pershing: A History of the Medium Tank T20 Series",
+      "author": "R. P. Hunnicutt",
+      "date": "1988 / 1971",
+      "url_or_id": "Presidio Press, ISBN 978-0-89141-304-2 / 978-1-112-95450-4 (M6·T14·T20~T25·T26E5·T28/T95·T29·T30·T32·T34·T92/T93 제원·제작수량 정본)",
+      "locator": "원문 세부 제원표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Firepower: A History of the American Heavy Tank & Pershing: A History of the Medium Tank T20 Series",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1988 / 1971",
+        "URL 또는 식별자": "Presidio Press, ISBN 978-0-89141-304-2 / 978-1-112-95450-4 (M6·T14·T20~T25·T26E5·T28/T95·T29·T30·T32·T34·T92/T93 제원·제작수량 정본)",
+        "페이지·표·문서번호": "원문 세부 제원표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Sherman: A History of the American Medium Tank & Stuart: A History of the American Light Tank (Vol. 1)",
+      "author": "R. P. Hunnicutt",
+      "date": "1978 / 1992",
+      "url_or_id": "Presidio Press (M7 Medium·T49/T67/T70·총생산 집계·LVT(A)/구난전차 통계 정본)",
+      "locator": "원문 부록 총괄표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Sherman: A History of the American Medium Tank & Stuart: A History of the American Light Tank (Vol. 1)",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "1978 / 1992",
+        "URL 또는 식별자": "Presidio Press (M7 Medium·T49/T67/T70·총생산 집계·LVT(A)/구난전차 통계 정본)",
+        "페이지·표·문서번호": "원문 부록 총괄표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "British and American Tanks of World War Two (및 U.S. Experimental & Prototype Tanks)",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7",
+      "locator": "원문 시제품 항목·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "British and American Tanks of World War Two (및 U.S. Experimental & Prototype Tanks)",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 시제품 항목·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Armored Thunderbolt (2008) & Armored Champion: The Top Tanks of World War II (2015) & M26/M46 Pershing Tank 1943–53",
+      "author": "Steven J. Zaloga",
+      "date": "2000 / 2008 / 2015",
+      "url_or_id": "Stackpole Books / Osprey (AGF vs 병기국 T20~T26 지연 갈등·4대국 전차 종합 비교)",
+      "locator": "원문 세부 페이지·비교표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Armored Thunderbolt (2008) & Armored Champion: The Top Tanks of World War II (2015) & M26/M46 Pershing Tank 1943–53",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2000 / 2008 / 2015",
+        "URL 또는 식별자": "Stackpole Books / Osprey (AGF vs 병기국 T20~T26 지연 갈등·4대국 전차 종합 비교)",
+        "페이지·표·문서번호": "원문 세부 페이지·비교표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "The Ordnance Department: Procurement and Supply (CMH Pub 10-10) & Statistical Review of World War II / WPB Production Summary",
+      "author": "Harry C. Thomson & Lida Mayo (U.S. Army CMH) / War Production Board (NARA)",
+      "date": "1960 / 1946",
+      "url_or_id": "U.S. Army Center of Military History / NARA RG 156 · RG 179 (88,410대 전차 생산·랜드리스 선적 공식 집계)",
+      "locator": "공식사 부록 통계표·문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply (CMH Pub 10-10) & Statistical Review of World War II / WPB Production Summary",
+        "작성 주체": "Harry C. Thomson & Lida Mayo (U.S. Army CMH) / War Production Board (NARA)",
+        "작성일": "1960 / 1946",
+        "URL 또는 식별자": "U.S. Army Center of Military History / NARA RG 156 · RG 179 (88,410대 전차 생산·랜드리스 선적 공식 집계)",
+        "페이지·표·문서번호": "공식사 부록 통계표·문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Arsenal of Democracy: FDR, Detroit, and an Epic Quest to Arm an America at War (A. J. Baime, 2014) & Why the Allies Won (Richard Overy, 1995)",
+      "author": "A. J. Baime / Richard Overy",
+      "date": "2014 / 1995",
+      "url_or_id": "Houghton Mifflin / Jonathan Cape (미·독·소·영 기갑 산업생산·표준화·정비성 비교)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Arsenal of Democracy: FDR, Detroit, and an Epic Quest to Arm an America at War (A. J. Baime, 2014) & Why the Allies Won (Richard Overy, 1995)",
+        "작성 주체": "A. J. Baime / Richard Overy",
+        "작성일": "2014 / 1995",
+        "URL 또는 식별자": "Houghton Mifflin / Jonathan Cape (미·독·소·영 기갑 산업생산·표준화·정비성 비교)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Quantities of Lend-Lease Shipments: A Summary of Important Items Furnished Foreign Governments by the War Department (1946)",
+      "author": "U.S. War Department (NARA)",
+      "date": "1946-07",
+      "url_or_id": "War Department Official Summary (1941-03 ~ 1945-09 영국·소련·자유프랑스·중국별 전차 선적 공식 보고서)",
+      "locator": "원문 섹션 III Ordnance 표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Quantities of Lend-Lease Shipments: A Summary of Important Items Furnished Foreign Governments by the War Department (1946)",
+        "작성 주체": "U.S. War Department (NARA)",
+        "작성일": "1946-07",
+        "URL 또는 식별자": "War Department Official Summary (1941-03 ~ 1945-09 영국·소련·자유프랑스·중국별 전차 선적 공식 보고서)",
+        "페이지·표·문서번호": "원문 섹션 III Ordnance 표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Red Army Shermans / Lend-Lease Tanks in Soviet Service & Commanding the Red Army's Sherman Tanks (Dmitriy Loza 회고록)",
+      "author": "Dmitriy Loza (James Gebhardt 역) / Claude Gillono",
+      "date": "1996 / 2010s",
+      "url_or_id": "University of Nebraska Press (소련군 M4A2 '엠차' 실도착·근위기계화군단 운용 평가)",
+      "locator": "원문 세부 페이지·부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Red Army Shermans / Lend-Lease Tanks in Soviet Service & Commanding the Red Army's Sherman Tanks (Dmitriy Loza 회고록)",
+        "작성 주체": "Dmitriy Loza (James Gebhardt 역) / Claude Gillono",
+        "작성일": "1996 / 2010s",
+        "URL 또는 식별자": "University of Nebraska Press (소련군 M4A2 '엠차' 실도착·근위기계화군단 운용 평가)",
+        "페이지·표·문서번호": "원문 세부 페이지·부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-421",
+      "doc_id": "US_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/1_fA-Dj7NOE0yggrTPMLXPSWmx3tda5l8WVExQkemyPk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-425",
+      "doc_id": "US_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-421",
+      "doc_id": "US_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/19iP58-gtJjfL1sxGbsEKTYFiQJzpLzjid9ndMbFMjME/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-421",
+      "doc_id": "US_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-425",
+      "doc_id": "US_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/1-2IEQCazsHT-LjTiKOsNHgz_TT8Z6VUCV8sS8Plbuso/edit"
+      }
+    }
+  ]
+}

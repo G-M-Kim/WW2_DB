@@ -1,0 +1,714 @@
+{
+  "doc_id": "FR_04-aircraft",
+  "seq": 26,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "b74d689bb14c132c"
+    },
+    {
+      "title": "FR_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "a22eec4915c6b7a8"
+    },
+    {
+      "title": "FR_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "7210a0b4d3c6f40d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-176",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-176: Part 1 프랑스 자국산·미국 구매 주간·중·야간전투기군(D.500~510, MS.406, Curtiss H-75A, Bloch MB.151/152/155, D.520, C.714, VG-33, Potez 630/631) 및 FAFL 공여 전투기군(Spitfire, P-40, P-39, P-47D, Yak-1/9/3)의 세부 형별 생산·인수 대수와 1940-05-10 실전 가동률에 대한 1차 사료(SHD Vincennes 공군문서·Cuny & Danel·Pelletier·NARA 랜드리스 원표) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-177",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-177: Part 1 수록 프랑스 전투기·중전투기·FAFL 공여 전투기 17개 항목의 공식 아카이브 사진 식별자(ECPAD, SHD, IWM, NARA 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-178",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-178: 1940년 5~6월 프랑스 공방전 프랑스 전투기 격추 전과(공식 주장 vs 루프트바페 실제 손실 대조), 비시 공군(시리아·다카르·횃불 작전) 교전 손실, 및 FAFL 에이스(피에르 클로스터만 33승 vs 확정 11~19승 논쟁 포함)·노르망디-니에멘 연대(273승·42명 전사) 통계 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-180",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-180: Part 2 프랑스 자국산·미국 구매 폭격기·지상공격기·정찰기(LeO 451, Amiot 143/351/354, Bloch MB.200/210/174/175, Farman F.222/NC.223, Martin 167F, DB-7, Breguet 691/693/695, Potez 633/637/63.11 등)의 세부 형별 생산·인수·1940-05-10 가동률 및 손실 대수에 대한 1차 사료(SHD Vincennes 공군성 원장·Cuny & Danel·Cornwell) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-181",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-181: Part 2 수록 폭격기·지상공격기·정찰/육군협동기 19개 기종군 항목의 공식 아카이브 사진 식별자(ECPAD, SHD, IWM, NARA 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-182",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-182: 자유프랑스·해방군 폭격·정찰부대(No. 342 Lorraine Boston/B-25, No. 346 Guyenne·No. 347 Tunisie Halifax, 1er CATAC B-26 Marauder 6개 비행대, GR II/33 F-5 Lightning)의 정확한 총 인수 대수·소티 수·투하 폭탄 톤수·전투/사고 손실 통계에 대한 RAF Bomber Command·NARA Lend-Lease·SHD 1차 기록 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-183",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-183: Part 3 해군항공대 기종군(D.373/376, Loire 210/130, LN.401/411, V-156F, Latécoère 298/523/611, Breguet 521, LeO H-257bis/470, Potez 141, FAFL Catalina·Sunderland·SBD-5) 및 수송·훈련기군(MB.220, D.338, Potez 650, C.445, MS.230/315, NA-57/64, C-47)의 세부 생산·인수·손실 대수에 대한 1차 사료(ARDHAN·SHD Marine·William Green·NARA) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-184",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-184: Part 3 수록 해군항공대·수송/훈련기 19개 기종군 및 시제품 10개 항목의 공식 아카이브 사진 식별자(ECPAD, SHD Marine/Air, IWM, NARA, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-185",
+      "doc_id": "FR_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-185: 1940-07 ~ 1944-08 독일 점령기 프랑스 항공공장 강제생산(Ju 52, Fi 156, Fw 189, Si 204, Bf 108, Do 24, D.520, C.445 및 항공엔진 10,000+기)의 연도별·공장별 납품 통계 및 1939~1945 프랑스 항공전력 전체 생산·손실·공여 결산 수치에 대한 1차 사료(Chadeau·SHD·BA-MA RL 3) 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "L'Aviation de Chasse Française 1918–1940 (Docavia n° 2)",
+      "author": "Jean Cuny & Raymond Danel",
+      "date": "1973",
+      "url_or_id": "Éditions Larivière (Paris)",
+      "locator": "기종별(D.500~520, MS.406, H-75A, MB.151~155, Potez 630/631) 생산·제원표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "L'Aviation de Chasse Française 1918–1940 (Docavia n° 2)",
+        "작성 주체": "Jean Cuny & Raymond Danel",
+        "작성일": "1973",
+        "URL 또는 식별자": "Éditions Larivière (Paris)",
+        "페이지·표·문서번호": "기종별(D.500~520, MS.406, H-75A, MB.151~155, Potez 630/631) 생산·제원표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "French Fighters of World War II in Action / Les Avions & Projets de l'Armée de l'Air",
+      "author": "Alain Pelletier",
+      "date": "2002~2008",
+      "url_or_id": "Squadron/Signal Publications / Histoire & Collections",
+      "locator": "1939~1945 자국산·비시·FAFL 전투기 생산·인수·운용표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "French Fighters of World War II in Action / Les Avions & Projets de l'Armée de l'Air",
+        "작성 주체": "Alain Pelletier",
+        "작성일": "2002~2008",
+        "URL 또는 식별자": "Squadron/Signal Publications / Histoire & Collections",
+        "페이지·표·문서번호": "1939~1945 자국산·비시·FAFL 전투기 생산·인수·운용표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Warplanes of the Second World War: Fighters, Vol. 1 (France 부문)",
+      "author": "William Green",
+      "date": "1960~1961",
+      "url_or_id": "Macdonald & Co. (London)",
+      "locator": "프랑스 단발·쌍발 전투기 기술 제원 및 시제기 대조 원문 페이지 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Warplanes of the Second World War: Fighters, Vol. 1 (France 부문)",
+        "작성 주체": "William Green",
+        "작성일": "1960~1961",
+        "URL 또는 식별자": "Macdonald & Co. (London)",
+        "페이지·표·문서번호": "프랑스 단발·쌍발 전투기 기술 제원 및 시제기 대조 원문 페이지 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "L'Aviation de Vichy au Combat (Vol. 1: Les campagnes oubliées / Vol. 2: La campagne de Syrie)",
+      "author": "Christian-Jacques Ehrengardt & Christopher F. Shores",
+      "date": "1985~1987",
+      "url_or_id": "Éditions Charles-Lavauzelle",
+      "locator": "비시 공군 D.520·H-75A·MB.152 배치·시리아·횃불 작전 교전 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "L'Aviation de Vichy au Combat (Vol. 1: Les campagnes oubliées / Vol. 2: La campagne de Syrie)",
+        "작성 주체": "Christian-Jacques Ehrengardt & Christopher F. Shores",
+        "작성일": "1985~1987",
+        "URL 또는 식별자": "Éditions Charles-Lavauzelle",
+        "페이지·표·문서번호": "비시 공군 D.520·H-75A·MB.152 배치·시리아·횃불 작전 교전 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Battle of France Then and Now / Blitzkrieg-Legende (1940 항공전 가동률·손실·격추 교차 대조)",
+      "author": "Peter D. Cornwell / Karl-Heinz Frieser",
+      "date": "1995~2007",
+      "url_or_id": "After the Battle / R. Oldenbourg Verlag",
+      "locator": "1940-05-10 프랑스 공군 가동률 및 루프트바페 실손실 대조표 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Battle of France Then and Now / Blitzkrieg-Legende (1940 항공전 가동률·손실·격추 교차 대조)",
+        "작성 주체": "Peter D. Cornwell / Karl-Heinz Frieser",
+        "작성일": "1995~2007",
+        "URL 또는 식별자": "After the Battle / R. Oldenbourg Verlag",
+        "페이지·표·문서번호": "1940-05-10 프랑스 공군 가동률 및 루프트바페 실손실 대조표 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "프랑스 공군성(Ministère de l'Air) 월별 인수 원장 및 GC 작전일지 (SHD Vincennes 소장)",
+      "author": "Service Historique de la Défense (구 SHAA)",
+      "date": "1938~1945",
+      "url_or_id": "SHD Vincennes 항공 아카이브 (P1-S1·S2·S4·S5 간접 인용)",
+      "locator": "개별 카르통(Carton) 문서번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "프랑스 공군성(Ministère de l'Air) 월별 인수 원장 및 GC 작전일지 (SHD Vincennes 소장)",
+        "작성 주체": "Service Historique de la Défense (구 SHAA)",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "SHD Vincennes 항공 아카이브 (P1-S1·S2·S4·S5 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통(Carton) 문서번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Normandie-Niémen 공식 전사 및 미국 랜드리스(USAAF) 프랑스 공군 전투기 인도 통계",
+      "author": "Yves Courrière / François Broche / US War Department Lend-Lease Records",
+      "date": "1945~2005",
+      "url_or_id": "Fayard / NARA Lend-Lease 기록 (P1-S2 간접 인용)",
+      "locator": "P-47D 446기·P-39·P-40·Spitfire·Yak-3 세부 인도·손실표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Normandie-Niémen 공식 전사 및 미국 랜드리스(USAAF) 프랑스 공군 전투기 인도 통계",
+        "작성 주체": "Yves Courrière / François Broche / US War Department Lend-Lease Records",
+        "작성일": "1945~2005",
+        "URL 또는 식별자": "Fayard / NARA Lend-Lease 기록 (P1-S2 간접 인용)",
+        "페이지·표·문서번호": "P-47D 446기·P-39·P-40·Spitfire·Yak-3 세부 인도·손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Les Avions de Bombardement Français 1918–1940 / LeO 45, Amiot 143·351/354 연구총서 (Docavia 시리즈)",
+      "author": "Jean Cuny & Raymond Danel",
+      "date": "1974~1986",
+      "url_or_id": "Éditions Larivière (Paris)",
+      "locator": "LeO 451·Amiot 143/351·Bloch MB.200/210·Farman 222·Breguet 693 생산·제원표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Les Avions de Bombardement Français 1918–1940 / LeO 45, Amiot 143·351/354 연구총서 (Docavia 시리즈)",
+        "작성 주체": "Jean Cuny & Raymond Danel",
+        "작성일": "1974~1986",
+        "URL 또는 식별자": "Éditions Larivière (Paris)",
+        "페이지·표·문서번호": "LeO 451·Amiot 143/351·Bloch MB.200/210·Farman 222·Breguet 693 생산·제원표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "French Bombers of World War II in Action / Les Avions d'Assaut et de Bombardement de l'Armée de l'Air",
+      "author": "Alain Pelletier / Christian-Jacques Ehrengardt",
+      "date": "2002~2008",
+      "url_or_id": "Squadron/Signal Publications / Histoire & Collections",
+      "locator": "자국산·미국 구매(Martin 167F·DB-7)·FAFL 공여(Boston·B-26·Halifax) 운용·손실표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "French Bombers of World War II in Action / Les Avions d'Assaut et de Bombardement de l'Armée de l'Air",
+        "작성 주체": "Alain Pelletier / Christian-Jacques Ehrengardt",
+        "작성일": "2002~2008",
+        "URL 또는 식별자": "Squadron/Signal Publications / Histoire & Collections",
+        "페이지·표·문서번호": "자국산·미국 구매(Martin 167F·DB-7)·FAFL 공여(Boston·B-26·Halifax) 운용·손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Warplanes of the Second World War: Bombers and Reconnaissance Aircraft, Vol. 7~8 (France 부문)",
+      "author": "William Green",
+      "date": "1967",
+      "url_or_id": "Macdonald & Co. (London)",
+      "locator": "프랑스 폭격·정찰·육군협동기 기술 제원 및 Potez 63.11·MB.174 세부 대조 원문 페이지 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Warplanes of the Second World War: Bombers and Reconnaissance Aircraft, Vol. 7~8 (France 부문)",
+        "작성 주체": "William Green",
+        "작성일": "1967",
+        "URL 또는 식별자": "Macdonald & Co. (London)",
+        "페이지·표·문서번호": "프랑스 폭격·정찰·육군협동기 기술 제원 및 Potez 63.11·MB.174 세부 대조 원문 페이지 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The Battle of France Then and Now / Les Grandes Batailles Aériennes de 1940",
+      "author": "Peter D. Cornwell / Patrick Facon",
+      "date": "1995~2007",
+      "url_or_id": "After the Battle / SHAA",
+      "locator": "1940-05-10 폭격·정찰기 가동률, 스당·통에른 출격 손실 및 Potez 63.11 손실 대조표 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The Battle of France Then and Now / Les Grandes Batailles Aériennes de 1940",
+        "작성 주체": "Peter D. Cornwell / Patrick Facon",
+        "작성일": "1995~2007",
+        "URL 또는 식별자": "After the Battle / SHAA",
+        "페이지·표·문서번호": "1940-05-10 폭격·정찰기 가동률, 스당·통에른 출격 손실 및 Potez 63.11 손실 대조표 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "L'Aviation de Vichy au Combat (Vol. 1~2) / L'Armée de l'Air dans la tourmente",
+      "author": "Christian-Jacques Ehrengardt & Christopher F. Shores / Patrick Facon",
+      "date": "1985~1997",
+      "url_or_id": "Éditions Charles-Lavauzelle / Economica",
+      "locator": "BCR 교리 실패, 비시 공군 LeO 451·Martin 167F·DB-7 시리아·지브롤터·횃불 작전 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "L'Aviation de Vichy au Combat (Vol. 1~2) / L'Armée de l'Air dans la tourmente",
+        "작성 주체": "Christian-Jacques Ehrengardt & Christopher F. Shores / Patrick Facon",
+        "작성일": "1985~1997",
+        "URL 또는 식별자": "Éditions Charles-Lavauzelle / Economica",
+        "페이지·표·문서번호": "BCR 교리 실패, 비시 공군 LeO 451·Martin 167F·DB-7 시리아·지브롤터·횃불 작전 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "프랑스 공군성(Ministère de l'Air) 월별 폭격·정찰기 인수 원장 및 GB/GBA/GR 작전일지 (SHD Vincennes 소장)",
+      "author": "Service Historique de la Défense (구 SHAA)",
+      "date": "1938~1945",
+      "url_or_id": "SHD Vincennes 항공 아카이브 (P2-S1·S4·S5 간접 인용)",
+      "locator": "개별 카르통(Carton) 문서번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "프랑스 공군성(Ministère de l'Air) 월별 폭격·정찰기 인수 원장 및 GB/GBA/GR 작전일지 (SHD Vincennes 소장)",
+        "작성 주체": "Service Historique de la Défense (구 SHAA)",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "SHD Vincennes 항공 아카이브 (P2-S1·S4·S5 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통(Carton) 문서번호 및 월별 인수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Les Groupes Lourds Français (No. 346 Guyenne / No. 347 Tunisie) · 1er CATAC(B-26 Marauder) 전사 및 RAF/USAAF 랜드리스 인도 통계",
+      "author": "SHD Vincennes / RAF Bomber Command Records / US War Department Lend-Lease Records",
+      "date": "1944~2004",
+      "url_or_id": "SHD / UK TNA AIR 27 / NARA Lend-Lease 기록 (P2-S2 간접 인용)",
+      "locator": "B-26 약 250~270기·Halifax 2,900+소티·Boston·F-5 세부 인도·소티·손실표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Les Groupes Lourds Français (No. 346 Guyenne / No. 347 Tunisie) · 1er CATAC(B-26 Marauder) 전사 및 RAF/USAAF 랜드리스 인도 통계",
+        "작성 주체": "SHD Vincennes / RAF Bomber Command Records / US War Department Lend-Lease Records",
+        "작성일": "1944~2004",
+        "URL 또는 식별자": "SHD / UK TNA AIR 27 / NARA Lend-Lease 기록 (P2-S2 간접 인용)",
+        "페이지·표·문서번호": "B-26 약 250~270기·Halifax 2,900+소티·Boston·F-5 세부 인도·소티·손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "L'Aéronautique Navale Française en 1939–1940 / Les Avions de l'Aéronavale (LN.401, V-156F, Laté 298, Loire 130, Breguet 521)",
+      "author": "Lucien Morareau / Robert Feuilloy",
+      "date": "1998~2005",
+      "url_or_id": "ARDHAN (Association pour la Recherche de Documentation sur l'Histoire de l'Aéronautique Navale)",
+      "locator": "해군항공대 기종별 생산·배치·1940-05 베를랑쿠르·오르니 손실표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "L'Aéronautique Navale Française en 1939–1940 / Les Avions de l'Aéronavale (LN.401, V-156F, Laté 298, Loire 130, Breguet 521)",
+        "작성 주체": "Lucien Morareau / Robert Feuilloy",
+        "작성일": "1998~2005",
+        "URL 또는 식별자": "ARDHAN (Association pour la Recherche de Documentation sur l'Histoire de l'Aéronautique Navale)",
+        "페이지·표·문서번호": "해군항공대 기종별 생산·배치·1940-05 베를랑쿠르·오르니 손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Warplanes of the Second World War: Floatplanes & Flying Boats, Vol. 5~6 (France 부문)",
+      "author": "William Green",
+      "date": "1962",
+      "url_or_id": "Macdonald & Co. (London)",
+      "locator": "Latécoère 298/523/611·Loire 130/210·Breguet 521·LeO H-257/470·Potez 141 제원 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Warplanes of the Second World War: Floatplanes & Flying Boats, Vol. 5~6 (France 부문)",
+        "작성 주체": "William Green",
+        "작성일": "1962",
+        "URL 또는 식별자": "Macdonald & Co. (London)",
+        "페이지·표·문서번호": "Latécoère 298/523/611·Loire 130/210·Breguet 521·LeO H-257/470·Potez 141 제원 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "French Air Force & Aéronavale 1940–1945 (FAFL/FNFL 공여 수송기·해군초계기·SBD-5·대서양 포켓전)",
+      "author": "Alain Pelletier / Christian-Jacques Ehrengardt",
+      "date": "2002~2008",
+      "url_or_id": "Histoire & Collections / Squadron/Signal",
+      "locator": "C-47·Catalina·Sunderland·SBD-5·Wellington 및 GT 수송비행대 인수·작전표 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "French Air Force & Aéronavale 1940–1945 (FAFL/FNFL 공여 수송기·해군초계기·SBD-5·대서양 포켓전)",
+        "작성 주체": "Alain Pelletier / Christian-Jacques Ehrengardt",
+        "작성일": "2002~2008",
+        "URL 또는 식별자": "Histoire & Collections / Squadron/Signal",
+        "페이지·표·문서번호": "C-47·Catalina·Sunderland·SBD-5·Wellington 및 GT 수송비행대 인수·작전표 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "The Battle of France Then and Now / L'Armée de l'Air dans la tourmente 1939–1940",
+      "author": "Peter D. Cornwell / Patrick Facon",
+      "date": "1997~2007",
+      "url_or_id": "After the Battle / Economica",
+      "locator": "1939-09·1940-05-10 보유/가동률 및 6주간 전투·비전투 손실 종합 대조표 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "The Battle of France Then and Now / L'Armée de l'Air dans la tourmente 1939–1940",
+        "작성 주체": "Peter D. Cornwell / Patrick Facon",
+        "작성일": "1997~2007",
+        "URL 또는 식별자": "After the Battle / Economica",
+        "페이지·표·문서번호": "1939-09·1940-05-10 보유/가동률 및 6주간 전투·비전투 손실 종합 대조표 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "L'Industrie Aéronautique Française 1936–1945 (Plan V 생산 통계 및 독일 점령기 Unteraufträge 강제생산 연구)",
+      "author": "Emmanuel Chadeau / Claude d'Abzac-Epezy",
+      "date": "1987~1998",
+      "url_or_id": "Fayard / CNRS / SHAA",
+      "locator": "1939~40 본토 월별 생산량 및 1940~44 점령기 독일 납품(Ju 52·Fi 156·Fw 189·Si 204 등) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "L'Industrie Aéronautique Française 1936–1945 (Plan V 생산 통계 및 독일 점령기 Unteraufträge 강제생산 연구)",
+        "작성 주체": "Emmanuel Chadeau / Claude d'Abzac-Epezy",
+        "작성일": "1987~1998",
+        "URL 또는 식별자": "Fayard / CNRS / SHAA",
+        "페이지·표·문서번호": "1939~40 본토 월별 생산량 및 1940~44 점령기 독일 납품(Ju 52·Fi 156·Fw 189·Si 204 등) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Les Avions & Projets de l'Armée de l'Air (1940 시제품·기획안: MB.157·D.551·VG-39·SE.100·MB.162·VB 10)",
+      "author": "Jean Cuny / Alain Pelletier / Philippe Ricco",
+      "date": "1985~2008",
+      "url_or_id": "Éditions Larivière / Histoire & Collections",
+      "locator": "시제품 비행 일자·실측 속도(MB.157 710km/h 등)·독일 노획(MB.162 KG 200) 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Les Avions & Projets de l'Armée de l'Air (1940 시제품·기획안: MB.157·D.551·VG-39·SE.100·MB.162·VB 10)",
+        "작성 주체": "Jean Cuny / Alain Pelletier / Philippe Ricco",
+        "작성일": "1985~2008",
+        "URL 또는 식별자": "Éditions Larivière / Histoire & Collections",
+        "페이지·표·문서번호": "시제품 비행 일자·실측 속도(MB.157 710km/h 등)·독일 노획(MB.162 KG 200) 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "SHD Vincennes 해군항공대(Marine)·공군(Air) 아카이브 및 미국 랜드리스(NARA)·영국 AIR 기록",
+      "author": "SHD Vincennes / NARA / UK TNA",
+      "date": "1939~1945",
+      "url_or_id": "SHD Vincennes · NARA · TNA 소장 원사료 (P3-S1·S3·S5 간접 인용)",
+      "locator": "개별 카르통(Carton)·문서번호 및 연합국 총 공여 대수 원장 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JvNt06sUjOnJauirKlKyzeXDvx7e0BngteqcjsDjerU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "SHD Vincennes 해군항공대(Marine)·공군(Air) 아카이브 및 미국 랜드리스(NARA)·영국 AIR 기록",
+        "작성 주체": "SHD Vincennes / NARA / UK TNA",
+        "작성일": "1939~1945",
+        "URL 또는 식별자": "SHD Vincennes · NARA · TNA 소장 원사료 (P3-S1·S3·S5 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통(Carton)·문서번호 및 연합국 총 공여 대수 원장 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-179",
+      "doc_id": "FR_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1fEvGCzrb66Sdoomf6NaHiwrBoXcL3138tb0dMgJsY3A/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-179",
+      "doc_id": "FR_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1WHf6OGzm7lWVV9NAgLfUdpQonnWdw9hZnVbd2KIubGc/edit"
+      }
+    }
+  ]
+}

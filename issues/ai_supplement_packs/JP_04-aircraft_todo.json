@@ -1,0 +1,1062 @@
+{
+  "doc_id": "JP_04-aircraft",
+  "seq": 92,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "38da98087d88e057"
+    },
+    {
+      "title": "JP_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "1e95f10eea582b19"
+    },
+    {
+      "title": "JP_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "0e20167289887e76"
+    },
+    {
+      "title": "JP_04-aircraft_part4",
+      "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "c0f8f3ecd69af952"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-602",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "linked_sources": [
+        "P1-S5",
+        "P1-S6",
+        "P1-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-602 (원문검증필요):** 방위연구소 전사총서 『陸軍航空兵器の開発・生産・補給』(제87권)·『海軍航空概史』(제95권)(P1-S5), 미 전략폭격조사단 항공산업 보고서 USSBS Report No. 15(P1-S6, NARA RG 243), 미 육해군 합동기술항공정보센터 TAIC Manual No. 1(P1-S4, NARA RG 342) 원문 직접 대조를 통해 육·해군 전투기 17개 기종군 제원 및 공장별 생산 실적의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-603",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-603 (검증 대기):** Part 1 수록 육군 전투기 9개 기종군 및 해군 전투기 8개 기종군(총 17개 항목)의 NARA(RG 342/18/80)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-604",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-604 (수치 불일치):** 제로센(A6M) 총생산량(10,094 vs 10,449 vs 10,939대 — A6M2-N·연습전 산입 기준), Ki-61/Ki-100 전환 기체(275대) 중복 집계 경계, Ki-84 최고속력(일본 공식 631 vs TAIC 687km/h), N1K1-J/N1K2-J(1,422~1,435대) 및 J2M(476 vs 621대) 말기 완공 경계, Ki-27(3,368~3,386대) 생산량의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-606",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S6",
+        "P2-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-606 (원문검증필요):** 방위연구소 전사총서 『陸軍航空兵器の開発・生産・補給』(제87권)·『海軍航空概史』(제95권)(P2-S5), 미 전략폭격조사단 항공산업 보고서 USSBS Report No. 15(P2-S6, NARA RG 243), TAIC Manual No. 1(P2-S4, NARA RG 342) 원문 직접 대조를 통해 육·해군 폭격/공격기 16개 기종군 제원 및 공장별 생산 실적의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-607",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-607 (검증 대기):** Part 2 수록 육군 폭격·습격기 7개 기종군 및 해군 함상·육상 폭격/뇌격/공격기 9개 기종군(총 16개 항목)의 NARA(RG 342/18/80)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-608",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-608 (수치 불일치):** 1식 육공 G4M(2,435 vs 2,446대, G6M1 산입 기준), 4식 중폭 Ki-67(698 vs 767대, Ki-109·특공형 포함 경계), 99식 함폭 D3A(1,486 vs 1,495대 및 인도양 명중률 60~88%), 은하 P1Y(1,002 vs 1,102대), Ki-48(1,977 vs 1,997대)·Ki-51(2,385 vs 2,389대) 총생산량의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-609",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S6",
+        "P3-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-609 (원문검증필요):** 방위연구소 전사총서 『陸軍航空兵器の開発・生産・補給』(제87권)·『海軍航空概史』(제95권)(P3-S5), USSBS Aircraft Division Report No. 15(P3-S6, NARA RG 243), TAIC Manual No. 1(P3-S4, NARA RG 342) 원문 직접 대조를 통해 정찰·수상·비행정·수송·훈련기 20개 기종군 제원 및 조종사 훈련시간 통계를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-610",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-610 (검증 대기):** Part 3 수록 정찰·연락·대잠기 6개, 수상기·대형 비행정 7개, 수송기·글라이더·훈련기 7개 기종군(총 20개 항목)의 NARA(RG 342/18/80)·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-611",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-611 (수치 불일치):** K5Y 아카톰보(5,591 vs 5,770대), E13A 영식 수전(1,418 vs 1,423대), Ki-57/MC-20(507 vs 515대) 및 L2D(487 vs 507대), Ku-8 글라이더(619 vs 700대), A6M2-K/5-K(515~517대)의 총생산량 이중 계상 방지 및 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-612",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "linked_sources": [
+        "P4-S5",
+        "P4-S6",
+        "P4-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-612 (원문검증필요):** 방위연구소 전사총서 제87·95권(P4-S5), USSBS Aircraft Division Report No. 15(P4-S6, NARA RG 243), TAIC 전후 평가 보고서(P4-S4, NARA RG 342) 원문 직접 대조를 통해 제트/로켓/특공기·첨단 시제품 제원 및 1939~1945년 연도별 항공기/엔진 생산 원표의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-613",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-613 (검증 대기):** Part 4 수록 제트·로켓·특공기/유도병기 6개, 첨단 프로펠러 시제품/기획안 7개, 수입·노획 항공기 3개 군(총 16개 항목)의 NARA(RG 342/18/80)·NASM·NHHC·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-614",
+      "doc_id": "JP_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-614 (수치 불일치):** 일본 전시 항공기 총생산량(1941~45 USSBS 69,888 vs 개전~종전 ~65,800 vs 1939~45 79,123대), 오카(755 vs 852기)·키카(18~25기)·슈스이(7~10기), 피아트 BR.20(82 vs 85대), Ki-83 최고속력(704 vs 762km/h) 및 카미카제 격침·손상 함정 통계(34~47척 격침)의 1차 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Japanese Aircraft of the Pacific War",
+      "author": "René J. Francillon (Putnam / Naval Institute Press)",
+      "date": "1970 / 1979 (Rev.)",
+      "url_or_id": "ISBN 978-0-370-30251-5",
+      "locator": "전권 (일본 항공산업·육/해군 명명법·전투기 전 기종 제원·생산량 정본)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Japanese Aircraft of the Pacific War",
+        "작성 주체": "René J. Francillon (Putnam / Naval Institute Press)",
+        "작성일": "1970 / 1979 (Rev.)",
+        "URL 또는 식별자": "ISBN 978-0-370-30251-5",
+        "페이지·표·문서번호": "전권 (일본 항공산업·육/해군 명명법·전투기 전 기종 제원·생산량 정본)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Warplanes of the Second World War, Vol. 3: Fighters (Japan) & Famous Fighters of the Second World War",
+      "author": "William Green (Macdonald / Doubleday)",
+      "date": "1961 / 1967",
+      "url_or_id": "ISBN 978-0-356-01447-0",
+      "locator": "Ki-10~Ki-102, A5M~N1K2-J, J2M, J1N1 세부 형식별 제원 및 생산 실적",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Warplanes of the Second World War, Vol. 3: Fighters (Japan) & Famous Fighters of the Second World War",
+        "작성 주체": "William Green (Macdonald / Doubleday)",
+        "작성일": "1961 / 1967",
+        "URL 또는 식별자": "ISBN 978-0-356-01447-0",
+        "페이지·표·문서번호": "Ki-10~Ki-102, A5M~N1K2-J, J2M, J1N1 세부 형식별 제원 및 생산 실적",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941 & Imperial Japanese Army/Navy Fighters",
+      "author": "Mark R. Peattie (Naval Institute Press) / Osprey Aircraft of the Aces Series",
+      "date": "2001 / 2004~2015",
+      "url_or_id": "ISBN 978-1-55750-432-6",
+      "locator": "해군항공대 경량·장거리 교리 형성·제로센/자전개/하야테/히엔 실전 교전 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941 & Imperial Japanese Army/Navy Fighters",
+        "작성 주체": "Mark R. Peattie (Naval Institute Press) / Osprey Aircraft of the Aces Series",
+        "작성일": "2001 / 2004~2015",
+        "URL 또는 식별자": "ISBN 978-1-55750-432-6",
+        "페이지·표·문서번호": "해군항공대 경량·장거리 교리 형성·제로센/자전개/하야테/히엔 실전 교전 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1) & Allied Code Names for Japanese Aircraft",
+      "author": "미 육·해군 합동기술항공정보센터 (TAIC)",
+      "date": "1944~1946",
+      "url_or_id": "NARA RG 342 / TAIC Manual No. 1",
+      "locator": "아쿠탄 제로(A6M2)·Ki-84(687km/h 시험)·Ki-61·J2M·N1K2-J 전후 실측 평가 및 연합군 보고명",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1) & Allied Code Names for Japanese Aircraft",
+        "작성 주체": "미 육·해군 합동기술항공정보센터 (TAIC)",
+        "작성일": "1944~1946",
+        "URL 또는 식별자": "NARA RG 342 / TAIC Manual No. 1",
+        "페이지·표·문서번호": "아쿠탄 제로(A6M2)·Ki-84(687km/h 시험)·Ki-61·J2M·N1K2-J 전후 실측 평가 및 연합군 보고명",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1975 / 1976",
+      "url_or_id": "아사구모 신문사 전사총서 제87권·제95권",
+      "locator": "육·해군 전투기 연도별/공장별 생산 실적·엔진 병목(하-40/45·호마레) 원자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1975 / 1976",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제87권·제95권",
+        "페이지·표·문서번호": "육·해군 전투기 연도별/공장별 생산 실적·엔진 병목(하-40/45·호마레) 원자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1947",
+      "url_or_id": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+      "locator": "일본 항공기·엔진 총생산량(1944 정점 28,180기)·가동률 저하·조종사 훈련 붕괴 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+        "페이지·표·문서번호": "일본 항공기·엔진 총생산량(1944 정점 28,180기)·가동률 저하·조종사 훈련 붕괴 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Japanese Army Air Force Fighter Units and Their Aces / Japanese Naval Aces and Fighter Units in WWII",
+      "author": "Ikuhiko Hata, Yasuho Izawa & Christopher Shores (Grub Street)",
+      "date": "1989 / 2002 / 2012",
+      "url_or_id": "ISBN 978-1-902304-89-2 / 978-1-906502-84-3",
+      "locator": "제343항공대·제244전대·제64전대 등 주요 전투기 부대 운용 및 손실·교환비 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Japanese Army Air Force Fighter Units and Their Aces / Japanese Naval Aces and Fighter Units in WWII",
+        "작성 주체": "Ikuhiko Hata, Yasuho Izawa & Christopher Shores (Grub Street)",
+        "작성일": "1989 / 2002 / 2012",
+        "URL 또는 식별자": "ISBN 978-1-902304-89-2 / 978-1-906502-84-3",
+        "페이지·표·문서번호": "제343항공대·제244전대·제64전대 등 주요 전투기 부대 운용 및 손실·교환비 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+      "author": "NARA / NHHC / IWM / NIDS(JACAR)",
+      "date": "1935~1945",
+      "url_or_id": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+      "locator": "육군 9개·해군 8개 전투기 기종군 공식 아카이브 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+        "작성 주체": "NARA / NHHC / IWM / NIDS(JACAR)",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "육군 9개·해군 8개 전투기 기종군 공식 아카이브 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Japanese Aircraft of the Pacific War",
+      "author": "René J. Francillon (Putnam / Naval Institute Press)",
+      "date": "1970 / 1979 (Rev.)",
+      "url_or_id": "ISBN 978-0-370-30251-5",
+      "locator": "전권 (육·해군 폭격기·급강하폭격기·뇌격기·공격기 전 기종 제원·생산량 정본)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Japanese Aircraft of the Pacific War",
+        "작성 주체": "René J. Francillon (Putnam / Naval Institute Press)",
+        "작성일": "1970 / 1979 (Rev.)",
+        "URL 또는 식별자": "ISBN 978-0-370-30251-5",
+        "페이지·표·문서번호": "전권 (육·해군 폭격기·급강하폭격기·뇌격기·공격기 전 기종 제원·생산량 정본)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Warplanes of the Second World War & Famous Bombers of the Second World War",
+      "author": "William Green (Macdonald / Doubleday)",
+      "date": "1960 / 1967",
+      "url_or_id": "ISBN 978-0-356-01447-0",
+      "locator": "Ki-21·Ki-48·Ki-49·Ki-51·Ki-67·D3A·D4Y·B5N·B6N·G3M·G4M·P1Y 세부 형식 제원",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Warplanes of the Second World War & Famous Bombers of the Second World War",
+        "작성 주체": "William Green (Macdonald / Doubleday)",
+        "작성일": "1960 / 1967",
+        "URL 또는 식별자": "ISBN 978-0-356-01447-0",
+        "페이지·표·문서번호": "Ki-21·Ki-48·Ki-49·Ki-51·Ki-67·D3A·D4Y·B5N·B6N·G3M·G4M·P1Y 세부 형식 제원",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+      "author": "Mark R. Peattie (Naval Institute Press)",
+      "date": "2001",
+      "url_or_id": "ISBN 978-1-55750-432-6",
+      "locator": "91식 항공어뢰·96식/1식 육공 대함교리·진주만/말레이/인도양 정밀타격 및 솔로몬 손실 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+        "작성 주체": "Mark R. Peattie (Naval Institute Press)",
+        "작성일": "2001",
+        "URL 또는 식별자": "ISBN 978-1-55750-432-6",
+        "페이지·표·문서번호": "91식 항공어뢰·96식/1식 육공 대함교리·진주만/말레이/인도양 정밀타격 및 솔로몬 손실 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1)",
+      "author": "미 육·해군 합동기술항공정보센터 (TAIC)",
+      "date": "1944~1946",
+      "url_or_id": "NARA RG 342 / TAIC Manual No. 1",
+      "locator": "Ki-67·G4M·D4Y·B6N·P1Y·G8N1 전후 실측 평가 및 연합군 코드네임 기준",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1)",
+        "작성 주체": "미 육·해군 합동기술항공정보센터 (TAIC)",
+        "작성일": "1944~1946",
+        "URL 또는 식별자": "NARA RG 342 / TAIC Manual No. 1",
+        "페이지·표·문서번호": "Ki-67·G4M·D4Y·B6N·P1Y·G8N1 전후 실측 평가 및 연합군 코드네임 기준",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1975 / 1976",
+      "url_or_id": "아사구모 신문사 전사총서 제87권·제95권",
+      "locator": "폭격기·공격기 공장별 생산 실적, 4발 중폭(G8N·Ki-91) 중단 경위 및 특공 전환 기록",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1975 / 1976",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제87권·제95권",
+        "페이지·표·문서번호": "폭격기·공격기 공장별 생산 실적, 4발 중폭(G8N·Ki-91) 중단 경위 및 특공 전환 기록",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1947",
+      "url_or_id": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+      "locator": "폭격기 생산량·방탄/자봉탱크 결여 피해·마리아나/오키나와 소모 및 B-29 전략폭격 비교",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+        "페이지·표·문서번호": "폭격기 생산량·방탄/자봉탱크 결여 피해·마리아나/오키나와 소모 및 B-29 전략폭격 비교",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Mitsubishi Type 1 Rikko 'Betty' Units / Aichi 99 Kanbaku 'Val' Units / Nakajima B5N 'Kate' Units (Osprey Combat Aircraft)",
+      "author": "Osamu Tagaya / Peter C. Smith (Osprey Publishing)",
+      "date": "2001~2011",
+      "url_or_id": "ISBN 978-1-84176-082-7 / 978-1-84176-912-7",
+      "locator": "G3M·G4M 말레이 해전·솔로몬 손실, D3A 인도양 명중률, B5N 진주만~산타크루즈 전과 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Mitsubishi Type 1 Rikko 'Betty' Units / Aichi 99 Kanbaku 'Val' Units / Nakajima B5N 'Kate' Units (Osprey Combat Aircraft)",
+        "작성 주체": "Osamu Tagaya / Peter C. Smith (Osprey Publishing)",
+        "작성일": "2001~2011",
+        "URL 또는 식별자": "ISBN 978-1-84176-082-7 / 978-1-84176-912-7",
+        "페이지·표·문서번호": "G3M·G4M 말레이 해전·솔로몬 손실, D3A 인도양 명중률, B5N 진주만~산타크루즈 전과 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+      "author": "NARA / NHHC / IWM / NIDS(JACAR)",
+      "date": "1937~1945",
+      "url_or_id": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+      "locator": "육군 7개·해군 9개 폭격/공격기 기종군 공식 아카이브 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+        "작성 주체": "NARA / NHHC / IWM / NIDS(JACAR)",
+        "작성일": "1937~1945",
+        "URL 또는 식별자": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "육군 7개·해군 9개 폭격/공격기 기종군 공식 아카이브 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Japanese Aircraft of the Pacific War",
+      "author": "René J. Francillon (Putnam / Naval Institute Press)",
+      "date": "1970 / 1979 (Rev.)",
+      "url_or_id": "ISBN 978-0-370-30251-5",
+      "locator": "전권 (정찰기·수상기·비행정·수송기·글라이더·훈련기 전 기종 제원·생산량 정본)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Japanese Aircraft of the Pacific War",
+        "작성 주체": "René J. Francillon (Putnam / Naval Institute Press)",
+        "작성일": "1970 / 1979 (Rev.)",
+        "URL 또는 식별자": "ISBN 978-0-370-30251-5",
+        "페이지·표·문서번호": "전권 (정찰기·수상기·비행정·수송기·글라이더·훈련기 전 기종 제원·생산량 정본)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Warplanes of the Second World War, Vol. 5–6: Flying Boats & Floatplanes",
+      "author": "William Green (Macdonald / Doubleday)",
+      "date": "1962",
+      "url_or_id": "ISBN 978-0-356-01449-4",
+      "locator": "E7K·E8N·E13A·E14Y·E15K·E16A·F1M·H6K·H8K 세부 형식 제원 및 개발사",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Warplanes of the Second World War, Vol. 5–6: Flying Boats & Floatplanes",
+        "작성 주체": "William Green (Macdonald / Doubleday)",
+        "작성일": "1962",
+        "URL 또는 식별자": "ISBN 978-0-356-01449-4",
+        "페이지·표·문서번호": "E7K·E8N·E13A·E14Y·E15K·E16A·F1M·H6K·H8K 세부 형식 제원 및 개발사",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+      "author": "Mark R. Peattie (Naval Institute Press)",
+      "date": "2001",
+      "url_or_id": "ISBN 978-1-55750-432-6",
+      "locator": "함대 수상기 색적 교리·미드웨이 토네 4호기 색적 한계·조종사 양성 체계 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+        "작성 주체": "Mark R. Peattie (Naval Institute Press)",
+        "작성일": "2001",
+        "URL 또는 식별자": "ISBN 978-1-55750-432-6",
+        "페이지·표·문서번호": "함대 수상기 색적 교리·미드웨이 토네 4호기 색적 한계·조종사 양성 체계 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1)",
+      "author": "미 육·해군 합동기술항공정보센터 (TAIC)",
+      "date": "1944~1946",
+      "url_or_id": "NARA RG 342 / TAIC Manual No. 1",
+      "locator": "Ki-46·C6N1·H8K2·E13A·L2D·Q1W1 전후 실측 평가 및 연합군 보고명 기준",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1)",
+        "작성 주체": "미 육·해군 합동기술항공정보센터 (TAIC)",
+        "작성일": "1944~1946",
+        "URL 또는 식별자": "NARA RG 342 / TAIC Manual No. 1",
+        "페이지·표·문서번호": "Ki-46·C6N1·H8K2·E13A·L2D·Q1W1 전후 실측 평가 및 연합군 보고명 기준",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1975 / 1976",
+      "url_or_id": "아사구모 신문사 전사총서 제87권·제95권",
+      "locator": "정찰기·수상기·수송기·글라이더·훈련기 생산 실적 및 말기 연료 고갈·훈련 붕괴 기록",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1975 / 1976",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제87권·제95권",
+        "페이지·표·문서번호": "정찰기·수상기·수송기·글라이더·훈련기 생산 실적 및 말기 연료 고갈·훈련 붕괴 기록",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1947",
+      "url_or_id": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+      "locator": "수송기·훈련기 생산 비중, 조종사 훈련시간 추락(30~50시간), K5Y 특공 투입 및 미군 비교",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Air Campaigns of the Pacific War",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+        "페이지·표·문서번호": "수송기·훈련기 생산 비중, 조종사 훈련시간 추락(30~50시간), K5Y 특공 투입 및 미군 비교",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Japanese Naval Air Force Camouflage and Markings / Kawanishi H8K Emily & Mitsubishi Ki-46 Dinah Monographs",
+      "author": "Osamu Tagaya / Donald Thorpe / Bunrindo Famous Airplanes of the World",
+      "date": "1977~2008",
+      "url_or_id": "문림당(文林堂) 세계의 걸작기 시리즈",
+      "locator": "Ki-46·C6N·E13A·F1M·H8K·L2D 세부 운용 부대 및 파생형 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Japanese Naval Air Force Camouflage and Markings / Kawanishi H8K Emily & Mitsubishi Ki-46 Dinah Monographs",
+        "작성 주체": "Osamu Tagaya / Donald Thorpe / Bunrindo Famous Airplanes of the World",
+        "작성일": "1977~2008",
+        "URL 또는 식별자": "문림당(文林堂) 세계의 걸작기 시리즈",
+        "페이지·표·문서번호": "Ki-46·C6N·E13A·F1M·H8K·L2D 세부 운용 부대 및 파생형 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+      "author": "NARA / NHHC / IWM / NIDS(JACAR)",
+      "date": "1934~1945",
+      "url_or_id": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+      "locator": "정찰기 6·수상기/비행정 7·수송기/글라이더/훈련기 7개 기종군 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "미·영·일 항공 아카이브 사진 카탈로그 (NARA RG 342·18·80 / NHHC / IWM / JACAR)",
+        "작성 주체": "NARA / NHHC / IWM / NIDS(JACAR)",
+        "작성일": "1934~1945",
+        "URL 또는 식별자": "NARA RG 342·18·80 / NHHC / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "정찰기 6·수상기/비행정 7·수송기/글라이더/훈련기 7개 기종군 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "Japanese Aircraft of the Pacific War",
+      "author": "René J. Francillon (Putnam / Naval Institute Press)",
+      "date": "1970 / 1979 (Rev.)",
+      "url_or_id": "ISBN 978-0-370-30251-5",
+      "locator": "전권 (제트/로켓/특공기·시제품·수입/노획기 제원 및 Appendix 연도별·제작사별 총생산 결산표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "Japanese Aircraft of the Pacific War",
+        "작성 주체": "René J. Francillon (Putnam / Naval Institute Press)",
+        "작성일": "1970 / 1979 (Rev.)",
+        "URL 또는 식별자": "ISBN 978-0-370-30251-5",
+        "페이지·표·문서번호": "전권 (제트/로켓/특공기·시제품·수입/노획기 제원 및 Appendix 연도별·제작사별 총생산 결산표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "Japanese Secret Projects: Experimental Aircraft of the IJA and IJN 1939–1945",
+      "author": "Edwin M. Dyer III (Midland Publishing)",
+      "date": "2009",
+      "url_or_id": "ISBN 978-1-85780-317-4",
+      "locator": "키카·슈스이·카류·바이카·신덴·Ki-83·Ki-87·Ki-94·Ki-64·G8N·G10N 시제/기획안 상세",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "Japanese Secret Projects: Experimental Aircraft of the IJA and IJN 1939–1945",
+        "작성 주체": "Edwin M. Dyer III (Midland Publishing)",
+        "작성일": "2009",
+        "URL 또는 식별자": "ISBN 978-1-85780-317-4",
+        "페이지·표·문서번호": "키카·슈스이·카류·바이카·신덴·Ki-83·Ki-87·Ki-94·Ki-64·G8N·G10N 시제/기획안 상세",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "Warplanes of the Second World War & Jet Planes of the Third Reich / Japanese Jet & Rocket Aircraft",
+      "author": "William Green / Robert Mikesh (Monogram Aviation)",
+      "date": "1961 / 1979",
+      "url_or_id": "ISBN 0-914144-17-0",
+      "locator": "Kikka(키카)·Shusui(슈스이)·Shinden(신덴)·Reppu(렛푸) 1차 공학 복원 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "Warplanes of the Second World War & Jet Planes of the Third Reich / Japanese Jet & Rocket Aircraft",
+        "작성 주체": "William Green / Robert Mikesh (Monogram Aviation)",
+        "작성일": "1961 / 1979",
+        "URL 또는 식별자": "ISBN 0-914144-17-0",
+        "페이지·표·문서번호": "Kikka(키카)·Shusui(슈스이)·Shinden(신덴)·Reppu(렛푸) 1차 공학 복원 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1) & US Postwar Evaluation Reports",
+      "author": "미 육·해군 합동기술항공정보센터 (TAIC)",
+      "date": "1944~1946",
+      "url_or_id": "NARA RG 342 / TAIC Reports",
+      "locator": "Ki-83(762km/h 시험)·J7W1 신덴·A7M2·Kikka·Ohka 전후 접수 실측 보고서",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "Technical Air Intelligence Center (TAIC) Summary Manuals (TAIC No. 1) & US Postwar Evaluation Reports",
+        "작성 주체": "미 육·해군 합동기술항공정보센터 (TAIC)",
+        "작성일": "1944~1946",
+        "URL 또는 식별자": "NARA RG 342 / TAIC Reports",
+        "페이지·표·문서번호": "Ki-83(762km/h 시험)·J7W1 신덴·A7M2·Kikka·Ohka 전후 접수 실측 보고서",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1975 / 1976",
+      "url_or_id": "아사구모 신문사 전사총서 제87권·제95권",
+      "locator": "제트/로켓/특공기 개발사, 수입·노획기 시험, 1944-12 도난카이 지진 피해 및 말기 잔존기 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍航空兵器の開発・生産・補給 및 海軍航空概史 (전사총서 육군항공병기·해군항공개사)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1975 / 1976",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제87권·제95권",
+        "페이지·표·문서번호": "제트/로켓/특공기 개발사, 수입·노획기 시험, 1944-12 도난카이 지진 피해 및 말기 잔존기 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Summary Report (Pacific War)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+      "locator": "1939~1945 연도별 항공기(1941~45: 69,888대)·엔진(116,607기) 공식 생산표, B-29 공습·소산 붕괴 및 5대국 비교",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "The Japanese Aircraft Industry (USSBS Aircraft Division Report No. 15) & Summary Report (Pacific War)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Aircraft Division Report No. 15",
+        "페이지·표·문서번호": "1939~1945 연도별 항공기(1941~45: 69,888대)·엔진(116,607기) 공식 생산표, B-29 공습·소산 붕괴 및 5대국 비교",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "The Kamikaze Attack Corps & Japanese Naval/Army Special Attack Statistics",
+      "author": "Rikihei Inoguchi, Tadashi Nakajima & Roger Pineau / USSBS",
+      "date": "1958 / 1946",
+      "url_or_id": "Naval Institute Press / USSBS Naval Analysis",
+      "locator": "오카 11형 실전 전과(에이블 1척 격침) 및 카미카제 전체 출격·명중·격침 통계 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "The Kamikaze Attack Corps & Japanese Naval/Army Special Attack Statistics",
+        "작성 주체": "Rikihei Inoguchi, Tadashi Nakajima & Roger Pineau / USSBS",
+        "작성일": "1958 / 1946",
+        "URL 또는 식별자": "Naval Institute Press / USSBS Naval Analysis",
+        "페이지·표·문서번호": "오카 11형 실전 전과(에이블 1척 격침) 및 카미카제 전체 출격·명중·격침 통계 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S8",
+      "title": "미·영·일 항공 아카이브 사진 카탈로그 및 스미소니언 NASM 소장 기록",
+      "author": "NARA (RG 342·18·80) / NASM / NHHC / IWM / JACAR",
+      "date": "1938~1945",
+      "url_or_id": "NARA / NASM / NHHC / IWM / JACAR Catalog",
+      "locator": "제트/로켓/특공기 6·첨단 시제품 7·수입/노획기 3개 군 공식 아카이브 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1rkrtSOy4gXA2zHghwZGdY7qfnPukDksMtxV50OmDgwI/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S8",
+        "문서명 / 저작물": "미·영·일 항공 아카이브 사진 카탈로그 및 스미소니언 NASM 소장 기록",
+        "작성 주체": "NARA (RG 342·18·80) / NASM / NHHC / IWM / JACAR",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "NARA / NASM / NHHC / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "제트/로켓/특공기 6·첨단 시제품 7·수입/노획기 3개 군 공식 아카이브 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-605",
+      "doc_id": "JP_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1EU-tNMPsDDKGuEBhdSLxlrYobcmajss8DpLVgYqGzrY/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-605",
+      "doc_id": "JP_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1Q3lXiwAW9xv9SwgHxFSkQoxRS0iZvIsInF4TW9FrVPc/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-605",
+      "doc_id": "JP_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1H37qKWMpqYnCUsTIy_xC-OvyHWZNLhj8sc1ryODblcI/edit"
+      }
+    }
+  ]
+}

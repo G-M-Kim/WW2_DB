@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-461",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part3",
+  "topic": "AAF 공식전사 Vol. VII(P3-S7)·NHHC(P3-S6)·BuAer(NARA RG 72) 기준 '더 험프' 공수·C-54 횡단·U보트 격침·R-4 최초 구조 검증",
+  "detail": "'더 험프' C-46 공수 톤수(65만 톤) 및 손실 기수(~400+기), C-54 대서양 횡단 79,600회 중 3기 손실 통계, PBY(40척+)·TBM(30척+) 대서양 U보트 격침 실적 및 Sikorsky R-4 1944-04-25 버마 최초 전투수색구조 세부 기록 대조 필요",
+  "method": "Craven & Cate Vol. VII, NHHC 연대기 및 NARA RG 72 BuAer 원장 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-461_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-471",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_05-infantry-equipment_part2",
+  "topic": "War Dept. 교범(FM)·CWS 전사(P2-S4)·Rottman/Zaloga(P2-S6) 기준 바주카 관통력·57mm APDS/HE 보급·무반동총·랜드리스 대조",
+  "detail": "M6A1/M6A3 바주카 수직(76~102mm) vs 경사장갑 실측 관통력, M1 57mm 영국제 APDS·HE 탄약 도입 시차, M18 57mm(2,000+)/M20 75mm(1,000+) 1945년 유럽·오키나와 초기 배치량 및 대영(57mm 4,242문)·대소(바주카 3,000+·57mm 400문) 랜드리스 수치 대조 필요",
+  "method": "War Department FM 23 시리즈 교범, CWS 공식전사 및 NARA RG 156 원장 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-states/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-471_verified.md"
+}

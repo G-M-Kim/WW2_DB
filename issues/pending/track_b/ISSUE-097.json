@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-097",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_10-speech-videos",
+  "topic": "연설문 전집(S1~S3) 및 나치 선전·영화 학술서(S4~S5) 원문 대조",
+  "detail": "Domarus, Heiber, Smith/Peterson, Welch, Loiperdinger 서지 메타데이터 확인·2차 인용 상태로 기록(정확한 인용 페이지·발언 원문·녹음 시간 대조 대기)",
+  "method": "해당 연설집·학술서 및 IMT PS-1919 원문 직접 열람 후 페이지·열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/germany/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-097_verified.md"
+}

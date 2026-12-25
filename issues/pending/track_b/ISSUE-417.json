@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-417",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_22-air-doctrine",
+  "topic": "해안사령부 U-Boot 격침 정밀 척수 및 노르망디 2nd TAF 호커 타이푼 로켓 전차 격파 수(조종사 보고 vs ORS 현장조사) 대조",
+  "detail": "해안사령부 전시 누적 U-Boot 단독·공동 격침 약 200척+ 정밀 구분 및 1944년 노르망디 모르탱·팔레즈에서 호커 타이푼 로켓 근접지원(Cabrank)의 조종사 격파 보고 vs 작전연구단(ORS) 현장 실사 간 과대 보고 괴리 검증 필요",
+  "method": "Christina Goulter(S7)·Ian Gooderson(S8) 및 TNA AIR 15 / AIR 37 ORS 보고서 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-417_verified.md"
+}

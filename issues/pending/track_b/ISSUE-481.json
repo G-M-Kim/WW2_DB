@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-481",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part2",
+  "topic": "Part 2 글로벌 기동·상륙·공병·군수·용접조선 8개군 1차 사료 원문 대조",
+  "detail": "Willys MB/Ford GPW Jeep, GMC CCKW/Studebaker US6, DUKW(CTIS), Marston Mat(PSP), Bailey Bridge(M2), Caterpillar D7/D8 & Seabees, UNREP/ABSD, 리버티선 블록 용접조선 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Ordnance/Engineers/Transportation Green Books(P2-S1), Lane Ships for Victory 및 Carter Beans, Bullets, and Black Oil(P2-S8) 원문 표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-481_verified.md"
+}

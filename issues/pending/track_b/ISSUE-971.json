@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-971",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_19-naval-bases-start",
+  "topic": "SU-NAV-15(하천 소함대)·SU-NAV-16(신설 발트/극지망) null 정량 보강 및 개별 건선거 치수·잠수함 척수·탈린 철수 손실 대조",
+  "detail": "SU-NAV-15(핀스크·다뉴브·아무르 하천 기지 대양 루브릭 적용 불가 및 제원 미확보 → null); SU-NAV-16(벤츠필스·로크사·딕손·프로비데니야 1941-06 준공 실태 미확보 → null); 1941-06-22 잠수함 총척수(전투 편제 212척 vs 발트 노획/시운전 포함 218척); 1941-08 탈린 철수 손실(구소련 ~50척/<1만 명 vs 현대 ~62척/1.2~1.5만 명+); 크론시타트·세바스토폴·블라디보스토크·로스탸 개별 건선거 길이·최대 입거 톤수·유류 저장량",
+  "method": "TsVMA(러시아 중앙해군문서보관소) 1941-06 군항·해군공창 시설 실측 대장 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-971_verified.md"
+}

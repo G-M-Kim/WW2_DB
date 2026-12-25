@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-674",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_13-historical-place-names",
+  "topic": "참모본부 육지측량부·해군 수로부 원문 지도·해도 및 미 AMS 태평양 지도 46개 지명 정밀 대조",
+  "detail": "수록 46개 지명의 당시 정밀 좌표·행정경계 및 개명 공고 일자에 대한 일본 국토지리원·미 의회도서관 AMS 원문 지도 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문 지도·해도 직접 대조 후 세부 좌표·식별자 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/japan/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-674_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-959",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_15-resources",
+  "topic": "합성고무·크롬·텅스텐 연도별 국내 생산량·국가비축고 실물 잔고·랜드리스 알루미늄/항공유/총수송량 톤수 단위 불일치",
+  "detail": "랜드리스 고옥탄 항공유 점유율(냉전기 15~20% vs 현대 40~57%, 배합원료 귀속 기준); 알루미늄 랜드리스(미국 단독 25.6만 vs 미·영·캐나다 합산 30.1~32.8만 톤, 숏톤/미터톤 혼용); 합성고무 1942~45 연도별 정확한 생산량 및 천연고무(10.3만 vs 합성 포함 12.3만 톤); 텅스텐 국내 정광(2~4천 톤) vs 금속 환산 및 중국 신장 전시 바터분; 1941.6.22 국가비축국(Госрезерв) 품목별 실물 잔고; 랜드리스 총수송량(선적 1,750만 vs 도착 1,650만 숏톤)",
+  "method": "RGAE Fond 4372(고스플란)·국가비축국·НКВТ 원장 및 미국 NARA RG 169(FEA 보고서) 미터톤 통일 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-959_verified.md"
+}

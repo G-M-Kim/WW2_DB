@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-277",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_21-naval-doctrine",
+  "topic": "1943~1945 미국 조선소 재건 프랑스 해군 현대화 개장 명세 및 드라군 작전 투입 척수 1차 대조",
+  "detail": "Richelieu·경순양함·Le Fantasque급 미국 개장(40mm 보포스·20mm 오리콘·SA/SG 레이더·ASDIC), Cannon급 호위구축함 6척·호위항모 Dixmude 인수, 1944-08 드라군 작전 34척+ 투입을 2차 문헌(S3·S4·S8) 기준으로 수록",
+  "method": "SHD Marine 및 미 해군 랜드리스 개장 기록 원문 대조로 정확한 개장 완료일·함정 목록 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-277_verified.md"
+}

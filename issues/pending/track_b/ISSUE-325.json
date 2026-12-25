@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-325",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part2",
+  "topic": "AORG 대전차 교전보고서(PIAT·6파운더/17파운더 APDS 전차 격파 점유율 및 분산 시험) 원문 대조",
+  "detail": "노르망디~독일 전선 PIAT(독일 전차 격파 약 7%·관통력 75 vs 100mm 신관 개량)·6파운더 APDS·17파운더 APDS 장거리 분산 문제를 2차 문헌(P2-S5·P2-S6·P2-S8) 기준으로 수록",
+  "method": "영국 육군 작전연구단(AORG, TNA Kew WO 291) 노르망디·북서유럽 원문 시험·교전 보고서 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-325_verified.md"
+}

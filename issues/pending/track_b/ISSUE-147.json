@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-147",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_21-naval-doctrine",
+  "topic": "Z계획(1939-01) 건조 목표 대 실제 완공 척수 및 1943-01 레더 사임·되니츠 취임 회의록 원문 검증",
+  "detail": "Z계획 목표(H급 6·항모 4·U-Boot 249척 등) 대비 실제 완공 비교 및 1943-01-30 레더-히틀러 해군 회의록·라코니아 명령(1942-09) IMT 판결 해석 대조 미완료",
+  "method": "Lagevorträge des Oberbefehlshabers der Kriegsmarine 및 BA-MA RM 7(S3)·Salewski(S2) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-147_verified.md"
+}

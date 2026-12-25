@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-601",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part4",
+  "topic": "다이하쓰·마루레·마루유 생산량, JANAC vs 방위연구소/USSBS 함정·상선 손실 집계 및 항공모함·접수 U보트 산입 기준 대조",
+  "detail": "다이하쓰(3,200 vs 6,000척+)·마루레(2,000 vs 3,000척+)·마루유(38 vs 40척+), JANAC(전투함 686척/196.5만t·상선 2,346척/861만 GRT) vs USSBS/일본 통계(880~890만 GRT), 해군 항모 25 vs 육군/특설 포함 30척, 독일 접수 U보트(이-501~506) 산입 여부 편차",
+  "method": "500GRT vs 100GRT 집계 하한, 특설함·소형정·대파착저함 포함 기준, 1930~45 vs 1941~45 기준 연도 및 종전 시 미완성 반제품 산입 기준 차이 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-601_verified.md"
+}

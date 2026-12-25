@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-089",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_09-scientific-personnel_part1",
+  "topic": "Part 1 수록 국내 잔류 물리학자(11명)·망명 과학자(9명) 1차 사료 원문 대조",
+  "detail": "임용·해직·망명 일자, 영국 팜홀 도청록 원문(UK TNA WO 208/5019), 2002년 공개 닐스 보어 미발송 서한 원문 및 1933년 해직 학자 정밀 통계 직접 열람 대기",
+  "method": "UK TNA WO 208/5019, 닐스 보어 아카이브 및 Mark Walker·Ruth Lewin Sime 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-089_verified.md"
+}

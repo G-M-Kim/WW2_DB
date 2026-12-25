@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-276",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_21-naval-doctrine",
+  "topic": "1942-11-27 툴롱 자침 척수(77척 vs 90척+)·1940 덩케르크 프랑스 해군 수송 인원 및 주요 해전 1차 보고서 대조",
+  "detail": "툴롱 자침 표준 집계 77척(약 22.5~23.5만 톤, S2·S4·S7) vs 보조정 포함 90척+; 덩케르크 프랑스군 총 철수 11~12.3만 명 vs 프랑스 선박 직접 수송 4.8~5만 명; 제노바·코창·카사블랑카 해전 세부 포탄·손실 대조 필요",
+  "method": "정규 전투함 대 보조정·기준/만재 배수량 기준 및 탑승 국적 대 수송 선박 국적 구분 차이. SHD Marine 1차 작전보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-276_verified.md"
+}

@@ -1,0 +1,269 @@
+{
+  "doc_id": "FR_19-naval-bases-start",
+  "seq": 41,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/19-naval-bases-start.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_19-naval-bases-start",
+      "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "5030a9afb5b54a58"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-266",
+      "doc_id": "FR_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-266] SHD Marine Vincennes 원문 문서군(Série BB/TT, S1) 및 Prézelin/Boureille(S5) 대조를 통한 1939-09 브레스트·툴롱·비제르트·셰르부르·로리앙·생나제르·다카르별 건선거 정확한 길이·폭·수심(m), 지하 중유 저장 용량(톤) 및 해안포대 구경·문수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-267",
+      "doc_id": "FR_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-267] WW2_Archive_RUBRIC_FACILITIES 4.2절 예시표의 '툴롱(5~6점란)' 표기와 1939-09 실측 제원 기반 8점 판정 간의 기준표 정합성 검토(추후 RUBRIC v1.1 개정 시 툴롱 예시 위치를 7~8점란으로 보정할지 여부 검토 필요)."
+    },
+    {
+      "issue_id": "ISSUE-268",
+      "doc_id": "FR_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-268] 1939-09 시점 null 처리된 메르스엘케비르 신축 군항(1939년 9월 당시 방파제 진척률·임시 유류/방어 설비 유무) 및 남태평양·도서 소규모 경비 정박지군(누메아·파페에테·아작시오·생피에르)의 1차 사료(S1·S7) 확인 후 점수 확정 또는 null 유지 최종 판정 필요."
+    },
+    {
+      "issue_id": "ISSUE-269",
+      "doc_id": "FR_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-269] 1939-09-03 개전 당일 브레스트(Force de Raid)·툴롱(지중해 함대)·비제르트·다카르·사이공·베이루트별 정확한 주둔 함정 목록(Ordre de bataille naval 1939-09-03) 및 해외 기지(디에고-수아레스·사이공·지부티·포르드프랑스) 중유 비축량 1차 사료(S1·S2·S4·S7) 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "État-Major de la Marine — Liste de la Flotte & Organisation des Ports militaires et Arsenaux (1939-09) 자료군",
+      "author": "Service historique de la Marine / Service historique de la Défense (SHD, Vincennes)",
+      "date": "1939 ~ 1940",
+      "url_or_id": "SHD Marine Vincennes Série BB / TT (1939–1940 해군기지·건선거·방어 문서군)",
+      "locator": "원문 아카이브 상자·문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "État-Major de la Marine — Liste de la Flotte & Organisation des Ports militaires et Arsenaux (1939-09) 자료군",
+        "작성 주체": "Service historique de la Marine / Service historique de la Défense (SHD, Vincennes)",
+        "작성일": "1939 ~ 1940",
+        "URL 또는 식별자": "SHD Marine Vincennes Série BB / TT (1939–1940 해군기지·건선거·방어 문서군)",
+        "페이지·표·문서번호": "원문 아카이브 상자·문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "La Marine française dans la Seconde Guerre mondiale (및 La Marine française en 1939–1940)",
+      "author": "Henri Le Masson / Philippe Masson",
+      "date": "1969 ~ 1991",
+      "url_or_id": "Tallandier / Charles-Lavauzelle",
+      "locator": "원문 세부 페이지·함대/기지 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "La Marine française dans la Seconde Guerre mondiale (및 La Marine française en 1939–1940)",
+        "작성 주체": "Henri Le Masson / Philippe Masson",
+        "작성일": "1969 ~ 1991",
+        "URL 또는 식별자": "Tallandier / Charles-Lavauzelle",
+        "페이지·표·문서번호": "원문 세부 페이지·함대/기지 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "French Battleships 1922–1956 / French Cruisers 1922–1956 / French Destroyers & Submarines 시리즈",
+      "author": "John Jordan & Robert Dumas / Jean Moulin",
+      "date": "2009 ~ 2015",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press",
+      "locator": "원문 기지·건조 공창·건선거 제원 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "French Battleships 1922–1956 / French Cruisers 1922–1956 / French Destroyers & Submarines 시리즈",
+        "작성 주체": "John Jordan & Robert Dumas / Jean Moulin",
+        "작성일": "2009 ~ 2015",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press",
+        "페이지·표·문서번호": "원문 기지·건조 공창·건선거 제원 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The French Navy in World War II",
+      "author": "Paul Auphan & Jacques Mordal",
+      "date": "1959",
+      "url_or_id": "United States Naval Institute (USNI)",
+      "locator": "원문 세부 페이지·4대 해군관구 편성표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The French Navy in World War II",
+        "작성 주체": "Paul Auphan & Jacques Mordal",
+        "작성일": "1959",
+        "URL 또는 식별자": "United States Naval Institute (USNI)",
+        "페이지·표·문서번호": "원문 세부 페이지·4대 해군관구 편성표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Les Ports militaires français (Brest, Toulon, Cherbourg, Lorient, Bizerte) — Infrastructure, formes de radoub et défenses côtières (1939–1945)",
+      "author": "Bernard Prézelin / Patrick Boureille / SHD 연구총서",
+      "date": "1990 ~ 2015",
+      "url_or_id": "Marines Éditions / Revue historique des armées",
+      "locator": "원문 건선거 실측표·해안포대 편성표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Les Ports militaires français (Brest, Toulon, Cherbourg, Lorient, Bizerte) — Infrastructure, formes de radoub et défenses côtières (1939–1945)",
+        "작성 주체": "Bernard Prézelin / Patrick Boureille / SHD 연구총서",
+        "작성일": "1990 ~ 2015",
+        "URL 또는 식별자": "Marines Éditions / Revue historique des armées",
+        "페이지·표·문서번호": "원문 건선거 실측표·해안포대 편성표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Les Bases sous-marines allemandes de l'Atlantique (1940–1945) 및 1939-09 프랑스 대서양 항만 원형 비교 연구",
+      "author": "Lars Hellwinkel / Rémy Desquesnes",
+      "date": "2009 ~ 2014",
+      "url_or_id": "Éditions Ouest-France / Ch. Links Verlag",
+      "locator": "원문 1939 기존 시설 vs 1941~43 독일 증축 구분표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Les Bases sous-marines allemandes de l'Atlantique (1940–1945) 및 1939-09 프랑스 대서양 항만 원형 비교 연구",
+        "작성 주체": "Lars Hellwinkel / Rémy Desquesnes",
+        "작성일": "2009 ~ 2014",
+        "URL 또는 식별자": "Éditions Ouest-France / Ch. Links Verlag",
+        "페이지·표·문서번호": "원문 1939 기존 시설 vs 1941~43 독일 증축 구분표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "La Marine française en Afrique du Nord et dans l'Empire (Bizerte, Mers-el-Kébir, Dakar, Diégo-Suarez, Saïgon, 1939–1942)",
+      "author": "Hervé Coutau-Bégarie & Claude Huan",
+      "date": "1989 ~ 1994",
+      "url_or_id": "Economica (Darlan / Mers-el-Kébir / Dakar 연구총서)",
+      "locator": "원문 세부 페이지·해외 군항 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/11XWU7kAqNbfqgsjdZbdOT1AQfwLlLJOfLpVLj4-BtmM/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "La Marine française en Afrique du Nord et dans l'Empire (Bizerte, Mers-el-Kébir, Dakar, Diégo-Suarez, Saïgon, 1939–1942)",
+        "작성 주체": "Hervé Coutau-Bégarie & Claude Huan",
+        "작성일": "1989 ~ 1994",
+        "URL 또는 식별자": "Economica (Darlan / Mers-el-Kébir / Dakar 연구총서)",
+        "페이지·표·문서번호": "원문 세부 페이지·해외 군항 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

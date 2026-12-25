@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-879",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part1",
+  "topic": "SU_03-naval-vessels_part1 수록 전함 4척·순양함 13척 총 17척 공식 아카이브 사진 식별자 조회",
+  "detail": "본 Part 1 수록 전함 2개 함급(강구트급 3척 · 아르한겔스크) 및 순양함 6개 함급(체르보나 우크라이나·크라스니 크림·크라스니 카프카스·아브로라·코민테른·키로프급 2척·막심 고리키급 4척·페트로파블롭스크·무르만스크) 총 17척의 공식 아카이브 사진 식별자(RGAVMF·TsVMM·IWM·NARA·Bundesarchiv) 원문 카탈로그 조회",
+  "method": "RGAVMF·TsVMM·IWM·NARA·Bundesarchiv 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-879_verified.md"
+}

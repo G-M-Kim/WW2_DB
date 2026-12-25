@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-841",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_19-naval-bases-start",
+  "topic": "1940-06-10 왕립해군 4대 관구·6대 자치/해외 사령부별 개전 전투서열(전함 2~6·잠수함 113~117척) 대조",
+  "detail": "1940-06-10 개전 당일 왕립해군 4대 해군관구(라스페치아·나폴리·타란토·베네치아) 및 6대 자치/해외 사령부(시칠리아·사르데냐·리비아·에게해·AOI·알바니아)별 주둔 함정 전투서열(전함 즉시 작전 2 vs 취역 4 vs 개장 포함 6척, 중순 7·경순 12·구축 59·어뢰정 67~69·잠수함 113 vs 115 vs 117척 배속) 원표 대조",
+  "method": "USMM 공식 전사 Vol. I(S1)·Bragadin/O'Hara(S2) 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-841_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-032",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "잠수함군(Phase 2-3: U-Boot Type II~XXIII) 총 취역·출격·손실 척수 및 연합국 상선 격침 GRT 차이",
+  "detail": "총 취역 약 1,150~1,162척(전전 포함 1,170척대 문헌 존재), 출격 약 863척, 손실 약 757~785척(레겐보겐 자침 약 215~220척 분류 차이); 연합국 상선 격침 약 2,600~2,882척(1,350만~1,470만 GRT); Type XXI 118~120척·Type XXIII 61척(격침 4~5척)",
+  "method": "노획·외국 발주 징발함(UD/UF/UIT) 합산 여부, 종전 자침·공습 손실 분류 및 단독/합동 격침 배분 기준 차이. BA-MA BdU 작전일지, Gröner Vol. 3, Rössler, Niestlé 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-032_verified.md"
+}

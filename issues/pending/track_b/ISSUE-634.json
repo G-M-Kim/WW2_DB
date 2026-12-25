@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-634",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part3",
+  "topic": "다이하쓰 상륙정·송근유 정제량·인조석유 1944년 정점·군용 트럭 총생산 및 U-234 산화우라늄 원장 대조",
+  "detail": "다이하쓰 계열(3,200~3,500척 vs 목제 포함 5,000~6,000척+), 송근유(조유 7~7.5만 kL vs 정제 항공유 3,000~12,000배럴), 인조석유(11~11.8만 kL vs 저온건류·셰일오일 합산 경계), 군용 트럭(16.5만 vs 민수 포함 20~24만 대) 및 U-234 산화우라늄 560kg 용도/원장 편차",
+  "method": "목제 급조형 및 해군 발주분 합산 기준, 공습 파괴 정제 설비 가동률, 셰일오일·타르유 포함 경계 및 미 오크리지 인수 원장 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-634_verified.md"
+}

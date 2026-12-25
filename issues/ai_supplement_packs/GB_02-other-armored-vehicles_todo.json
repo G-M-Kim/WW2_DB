@@ -1,0 +1,541 @@
+{
+  "doc_id": "GB_02-other-armored-vehicles",
+  "seq": 46,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/02-other-armored-vehicles.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_02-other-armored-vehicles_part1",
+      "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "a8a12db8198a2f98"
+    },
+    {
+      "title": "GB_02-other-armored-vehicles_part2",
+      "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "4fa74b650dbeb1af"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-293",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S3",
+        "P1-S7",
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-293] 영국 TNA Kew(WO 194 / SUPP 14, P1-S6)·Postan(P1-S3)·영연방 공장 대장(P1-S7·P1-S8) 원문 대조를 통한 Humber Armoured Car(4,800 vs 5,400대), Humber Scout Car(4,102 vs 4,298대), Morris LRC(2,200대), 인도 ACV-IP(4,655대) 정확한 전시 인도 대수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-294",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-294] Part 1 수록 15개 장륜 정찰차·전투 장갑차 기종군의 Imperial War Museums(IWM)·Bovington·LAC(캐나다)·AWM(호주) 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-295",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S5",
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-295] 1944~1945년 서부전선 Daimler Armoured Car의 리틀존(Littlejohn) 어댑터 실전 장착 비율 및 남아공 Marmon-Herrington Mk II/III 사막 현지 노획포(20mm 브레다·3.7cm PaK·25mm) 개조 수량에 대한 1차 부대 사료(P1-S4·P1-S5·P1-S8) 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-296",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "linked_sources": [
+        "P2-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-296] 영국 TNA Kew(WO 194 / SUPP 14)·Postan(P2-S3)·미국 전쟁부 랜드리스 보고서(1946, P2-S3) 원문 대조를 통한 Universal Carrier 국가별 정확한 생산량(총 ~113,000대), Loyd Carrier(26,000대), 미국 공여 Half-Track(M5/M9/M14) 및 LVT Buffalo(500~650대) 최종 수령 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-297",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-297] Part 2 수록 17개 항목(Universal/Loyd/Windsor Carrier·C15TA·AEC Dorchester·Deacon·Portee·Staghound·Greyhound·White Scout Car·Half-Track·LVT Buffalo·시제품·본토 장갑열차)의 Imperial War Museums(IWM)·NARA·LAC·Bovington 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-298",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S6",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-298] 1942~1943년 튀니지 전역 AEC Deacon(175대)의 제76대전차연대 실전 교전 기록, 1944~1945년 제79기갑사단 LVT Buffalo의 스헬데·발헤런·라인강 도하 투입 정확 대수, 및 1940년 영국 본토 장갑열차(12~13개 편성) 중 폴란드군 운용 편성 명세에 대한 1차 부대 사료(P2-S5·P2-S6·P2-S8) 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "British and American Tanks of World War Two (및 Armoured Cars of World War Two)",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+      "locator": "원문 장륜 정찰차·장갑차 제원표·생산량 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "British and American Tanks of World War Two (및 Armoured Cars of World War Two)",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 장륜 정찰차·장갑차 제원표·생산량 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / British Armoured Cars 1914–1945",
+      "author": "David Fletcher (The Tank Museum, Bovington)",
+      "date": "1989 ~ 2001",
+      "url_or_id": "HMSO / Osprey Publishing",
+      "locator": "원문 Dingo·Humber·Daimler·AEC 개발·생산 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / British Armoured Cars 1914–1945",
+        "작성 주체": "David Fletcher (The Tank Museum, Bovington)",
+        "작성일": "1989 ~ 2001",
+        "URL 또는 식별자": "HMSO / Osprey Publishing",
+        "페이지·표·문서번호": "원문 Dingo·Humber·Daimler·AEC 개발·생산 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "British War Production (History of the Second World War, UK Civil Series)",
+      "author": "M. M. Postan",
+      "date": "1952",
+      "url_or_id": "HMSO (영국 공식 전시경제 정사)",
+      "locator": "원문 장갑차·정찰차 연도별 생산 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series)",
+        "작성 주체": "M. M. Postan",
+        "작성일": "1952",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제 정사)",
+        "페이지·표·문서번호": "원문 장갑차·정찰차 연도별 생산 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "British Armoured Cars in the Second World War / Reconnaissance Corps 1941–1945 (북아프리카·유럽 실전 기록)",
+      "author": "George Forty / David Fletcher / Richard Doherty",
+      "date": "1995 ~ 2012",
+      "url_or_id": "Ian Allan / Osprey / Pen & Sword",
+      "locator": "원문 기갑차연대·정찰연대 편제 및 전투 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "British Armoured Cars in the Second World War / Reconnaissance Corps 1941–1945 (북아프리카·유럽 실전 기록)",
+        "작성 주체": "George Forty / David Fletcher / Richard Doherty",
+        "작성일": "1995 ~ 2012",
+        "URL 또는 식별자": "Ian Allan / Osprey / Pen & Sword",
+        "페이지·표·문서번호": "원문 기갑차연대·정찰연대 편제 및 전투 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Humber, Daimler & AEC Armoured Cars (Osprey New Vanguard / Vanguard 시리즈)",
+      "author": "Bryan Perrett / David Fletcher / Henry Hoppe",
+      "date": "1980 ~ 2015",
+      "url_or_id": "Osprey Publishing / Tankograd",
+      "locator": "원문 변형별 생산량·리틀존 어댑터·무장 제원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Humber, Daimler & AEC Armoured Cars (Osprey New Vanguard / Vanguard 시리즈)",
+        "작성 주체": "Bryan Perrett / David Fletcher / Henry Hoppe",
+        "작성일": "1980 ~ 2015",
+        "URL 또는 식별자": "Osprey Publishing / Tankograd",
+        "페이지·표·문서번호": "원문 변형별 생산량·리틀존 어댑터·무장 제원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "War Office Armoured Car Data Sheets & Ministry of Supply Wheeled AFV Production Returns (1939–1945)",
+      "author": "War Office / Ministry of Supply (TNA Kew WO 194 / SUPP 14)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew (WO 194) 및 Imperial War Museums (IWM) 사진 아카이브",
+      "locator": "아카이브 상자·문서번호 및 IWM 사진 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "War Office Armoured Car Data Sheets & Ministry of Supply Wheeled AFV Production Returns (1939–1945)",
+        "작성 주체": "War Office / Ministry of Supply (TNA Kew WO 194 / SUPP 14)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew (WO 194) 및 Imperial War Museums (IWM) 사진 아카이브",
+        "페이지·표·문서번호": "아카이브 상자·문서번호 및 IWM 사진 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Canadian Armoured Cars in World War II (Lynx, Otter, Fox) & Library and Archives Canada (LAC) 자료군",
+      "author": "Roger V. Lucy / Bill Gregg / LAC",
+      "date": "1990 ~ 2008",
+      "url_or_id": "Service Publications / LAC Ottawa",
+      "locator": "원문 캐나다 Ford/GM 공장 생산 대장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Canadian Armoured Cars in World War II (Lynx, Otter, Fox) & Library and Archives Canada (LAC) 자료군",
+        "작성 주체": "Roger V. Lucy / Bill Gregg / LAC",
+        "작성일": "1990 ~ 2008",
+        "URL 또는 식별자": "Service Publications / LAC Ottawa",
+        "페이지·표·문서번호": "원문 캐나다 Ford/GM 공장 생산 대장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "South African Armoured Cars (Marmon-Herrington SARC) / Indian Pattern Carriers (ACV-IP) / Australian Armoured Cars (Rover · Aus Dingo)",
+      "author": "William Marshall / Michael Cecil (AWM) / George Forty",
+      "date": "1985 ~ 2014",
+      "url_or_id": "Osprey / Australian War Memorial / South African Military History Journal",
+      "locator": "원문 남아공·인도·호주 생산 통계 및 사진 ID 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "South African Armoured Cars (Marmon-Herrington SARC) / Indian Pattern Carriers (ACV-IP) / Australian Armoured Cars (Rover · Aus Dingo)",
+        "작성 주체": "William Marshall / Michael Cecil (AWM) / George Forty",
+        "작성일": "1985 ~ 2014",
+        "URL 또는 식별자": "Osprey / Australian War Memorial / South African Military History Journal",
+        "페이지·표·문서번호": "원문 남아공·인도·호주 생산 통계 및 사진 ID 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "British and American Tanks of World War Two (및 Armoured Fighting Vehicles of World War Two — Carriers, Half-Tracks, Armoured Cars)",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+      "locator": "원문 Carrier·ACV·Deacon·Staghound·Half-Track·시제품 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "British and American Tanks of World War Two (및 Armoured Fighting Vehicles of World War Two — Carriers, Half-Tracks, Armoured Cars)",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Arms and Armour Press, ISBN 978-0-304-35529-7",
+        "페이지·표·문서번호": "원문 Carrier·ACV·Deacon·Staghound·Half-Track·시제품 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Universal Carrier 1936–48 (Osprey NVG 110)",
+      "author": "David Fletcher (The Tank Museum, Bovington)",
+      "date": "1989 ~ 2005",
+      "url_or_id": "HMSO / Osprey Publishing (ISBN 1-84176-813-8)",
+      "locator": "원문 Carrier·Loyd·Dorchester·Deacon·장갑열차 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Great Tank Scandal (Part 1) & The Universal Tank (Part 2) / Universal Carrier 1936–48 (Osprey NVG 110)",
+        "작성 주체": "David Fletcher (The Tank Museum, Bovington)",
+        "작성일": "1989 ~ 2005",
+        "URL 또는 식별자": "HMSO / Osprey Publishing (ISBN 1-84176-813-8)",
+        "페이지·표·문서번호": "원문 Carrier·Loyd·Dorchester·Deacon·장갑열차 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "British War Production (History of the Second World War, UK Civil Series) & Lend-Lease Shipments: World War II",
+      "author": "M. M. Postan / U.S. War Department",
+      "date": "1946 / 1952",
+      "url_or_id": "HMSO / U.S. War Department Statistical Report (1946-12-31)",
+      "locator": "원문 Carrier 총생산 및 미국 랜드리스 반궤도·정찰차·LVT 인도표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series) & Lend-Lease Shipments: World War II",
+        "작성 주체": "M. M. Postan / U.S. War Department",
+        "작성일": "1946 / 1952",
+        "URL 또는 식별자": "HMSO / U.S. War Department Statistical Report (1946-12-31)",
+        "페이지·표·문서번호": "원문 Carrier 총생산 및 미국 랜드리스 반궤도·정찰차·LVT 인도표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Bren Gun Carrier / Universal Carrier & Loyd Carrier in Action (Wasp 화염방사·6pdr 견인·영연방 생산 분석)",
+      "author": "Nigel Watson / David Fletcher / Roger V. Lucy",
+      "date": "1995 ~ 2012",
+      "url_or_id": "Osprey / Service Publications / Squadron Signal",
+      "locator": "원문 국가별 Universal Carrier 생산 분포·Wasp 수량 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Bren Gun Carrier / Universal Carrier & Loyd Carrier in Action (Wasp 화염방사·6pdr 견인·영연방 생산 분석)",
+        "작성 주체": "Nigel Watson / David Fletcher / Roger V. Lucy",
+        "작성일": "1995 ~ 2012",
+        "URL 또는 식별자": "Osprey / Service Publications / Squadron Signal",
+        "페이지·표·문서번호": "원문 국가별 Universal Carrier 생산 분포·Wasp 수량 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "British Armoured Command Vehicles & Self-Propelled Anti-Tank Guns (AEC Dorchester · Deacon · Portee · Armoured Trains)",
+      "author": "David Fletcher / Bryan Perrett / Paul Malmassari (Armoured Trains)",
+      "date": "1985 ~ 2016",
+      "url_or_id": "Osprey / Seaforth Publishing / Pen & Sword",
+      "locator": "원문 Dorchester·Deacon·본토 장갑열차 편성표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "British Armoured Command Vehicles & Self-Propelled Anti-Tank Guns (AEC Dorchester · Deacon · Portee · Armoured Trains)",
+        "작성 주체": "David Fletcher / Bryan Perrett / Paul Malmassari (Armoured Trains)",
+        "작성일": "1985 ~ 2016",
+        "URL 또는 식별자": "Osprey / Seaforth Publishing / Pen & Sword",
+        "페이지·표·문서번호": "원문 Dorchester·Deacon·본토 장갑열차 편성표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Staghound Armored Car 1942–62 (NVG 159) / M3 Infantry Half-Track 1940–73 / Amtracs: US Amphibious Assault Vehicles (LVT Buffalo)",
+      "author": "Steven J. Zaloga (Osprey New Vanguard 시리즈)",
+      "date": "1994 ~ 2009",
+      "url_or_id": "Osprey Publishing (NVG 11, 30, 159 등)",
+      "locator": "원문 Staghound 3,844대·M5/M9/M14·LVT 영국 공여 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Staghound Armored Car 1942–62 (NVG 159) / M3 Infantry Half-Track 1940–73 / Amtracs: US Amphibious Assault Vehicles (LVT Buffalo)",
+        "작성 주체": "Steven J. Zaloga (Osprey New Vanguard 시리즈)",
+        "작성일": "1994 ~ 2009",
+        "URL 또는 식별자": "Osprey Publishing (NVG 11, 30, 159 등)",
+        "페이지·표·문서번호": "원문 Staghound 3,844대·M5/M9/M14·LVT 영국 공여 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Canadian Military Vehicles of World War II (C15TA · Windsor Carrier · CMP 기반 기갑차량) & LAC 자료군",
+      "author": "William Gregg / Roger V. Lucy / Library and Archives Canada",
+      "date": "1981 ~ 2008",
+      "url_or_id": "Service Publications / Canadian War Museum / LAC Ottawa",
+      "locator": "원문 캐나다 GM·Ford 공장 생산 대장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Canadian Military Vehicles of World War II (C15TA · Windsor Carrier · CMP 기반 기갑차량) & LAC 자료군",
+        "작성 주체": "William Gregg / Roger V. Lucy / Library and Archives Canada",
+        "작성일": "1981 ~ 2008",
+        "URL 또는 식별자": "Service Publications / Canadian War Museum / LAC Ottawa",
+        "페이지·표·문서번호": "원문 캐나다 GM·Ford 공장 생산 대장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "War Office AFV Data Sheets (TNA Kew WO 194 / SUPP 14) & Imperial War Museums (IWM) / NARA / AWM Photographic Archives",
+      "author": "War Office / IWM / NARA / AWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew WO 194 · IWM Collections · NARA RG 111 · AWM",
+      "locator": "아카이브 원문 대장 및 개별 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/1Go5Fj7O_J4GyZxwJAtazRZgvakp-nTropFrLis1qC7s/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "War Office AFV Data Sheets (TNA Kew WO 194 / SUPP 14) & Imperial War Museums (IWM) / NARA / AWM Photographic Archives",
+        "작성 주체": "War Office / IWM / NARA / AWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew WO 194 · IWM Collections · NARA RG 111 · AWM",
+        "페이지·표·문서번호": "아카이브 원문 대장 및 개별 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-292",
+      "doc_id": "GB_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rLltyZSmKKh8EjZ_z9r4r5-IehBFDimoEejUeRWuCkk/edit"
+      }
+    }
+  ]
+}

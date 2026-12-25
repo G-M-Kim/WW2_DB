@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-696",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_18-air-bases-start",
+  "topic": "만주·한반도·중국 전선·하이난 1941-12 항공기지 편제·상시 주둔 기수 및 활주로 제원 대조",
+  "detail": "만주(신징·하얼빈·봉천 제2비행집단 200~350기+), 한반도(평양·수원·원산), 중국(난징·한커우·광둥 제1비행집단 160~220기), 하이난(싼야·하이커우)의 1941-12 기준 정확한 기지별 수용 능력·활주로 제원 1차 사료 대조 필요",
+  "method": "관동군·조선군·지나파견군 항공 사료(JACAR·전사총서) 원문 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-696_verified.md"
+}

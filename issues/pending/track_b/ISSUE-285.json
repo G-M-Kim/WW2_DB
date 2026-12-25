@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-285",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part1",
+  "topic": "북아프리카 순항전차 전투 대 고장 손실 비율 및 1944~45 서부전선 Cromwell·Challenger·Comet 부대별 배치·손실 1차 대조",
+  "detail": "1940~42년 A9/A10/A13/Crusader의 전투 손실 대 기계적 고장·유기 손실 비율 및 1944~45년 제7·11·근위기갑사단·자유폴란드·체코 부대별 Cromwell/Challenger/Comet 배치·손실 통계를 2차 인용 기준으로 수록",
+  "method": "War Office Tank Tables(TNA Kew WO 194, P1-S7) 및 Fletcher(P1-S2·P1-S5·P1-S6) 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-285_verified.md"
+}

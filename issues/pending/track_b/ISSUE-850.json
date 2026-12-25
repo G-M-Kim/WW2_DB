@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-850",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_21-naval-doctrine",
+  "topic": "영국 블레츨리 파크 C-38m 암호 해독 최초 시점(1941-03 vs 06) 및 국산 Gufo 레이더 탑재 함정 목록 대조",
+  "detail": "영국 블레츨리 파크의 이탈리아 해군 하겔린 C-38m 암호 해독 최초 시점(1941년 3월 vs 6월, Hinsley S8·Santoni S5)과 마타판 곶·두이스부르크 선단 참사에서의 직접 기여도, 이탈리아 국산 EC-3 ter Gufo 레이더의 1942~1943년 실전 탑재 함정 정확 목록(S4) 원사료 대조",
+  "method": "Hinsley(S8)·Santoni(S5)·Brescia(S4) 1차 사료 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-850_verified.md"
+}

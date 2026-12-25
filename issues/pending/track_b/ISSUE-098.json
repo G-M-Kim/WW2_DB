@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-098",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_10-speech-videos",
+  "topic": "1943-02-18 스포츠궁전 총력전 연설 청중 구성 및 방송·뉴스릴 음향 편집 범위",
+  "detail": "나치 보도 '시민·전선 대표 약 14,000명 자발 결의' vs 현대 연구 'RMVP 사전 선별 당원·관료 동원 및 방송/뉴스릴 환호·박수 증폭 편집'",
+  "method": "DRA 소장 라디오 생방송 원반 대 Die Deutsche Wochenschau 발췌본 음향 직접 대조 및 Moltmann·Heiber 원문 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/germany/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-098_verified.md"
+}

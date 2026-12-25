@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-686",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_16-industrial-centers-start",
+  "topic": "상공성 《공업통계표》(1940~1941) 및 USSBS 도시/산업 보고서 4대 공업지대 고용·점유율 원표 대조",
+  "detail": "1941-12 시점 게이힌·한신·주쿄·기타큐슈 4대 공업지대의 정확한 직접 고용 인원 및 업종별 전국 점유율(%) 원표 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 상공성 공장통계표 및 USSBS NARA RG 243 원표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-686_verified.md"
+}
