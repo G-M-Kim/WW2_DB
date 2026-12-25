@@ -1,12 +1,24 @@
-// WW2_Archive Static Wiki — Korean + Native + Historical<->Modern Place Synonym Search
+// WW2_Archive Static Wiki — Country/Category Directory, Rendered Spec Tables,
+// and Korean + Native + Historical<->Modern Place Synonym Search
 
 const INDEX_CANDIDATES = [
   "./data/wiki_search_index.json",
   "../../dist_data/wiki_search_index.json",
 ];
 
+const COUNTRIES = [
+  { slug: "germany", code: "DE", name: "독일" },
+  { slug: "france", code: "FR", name: "프랑스" },
+  { slug: "united-kingdom", code: "GB", name: "영국" },
+  { slug: "united-states", code: "US", name: "미국" },
+  { slug: "japan", code: "JP", name: "일본" },
+  { slug: "italy", code: "IT", name: "이탈리아" },
+  { slug: "soviet-union", code: "SU", name: "소련" },
+];
+
 let WIKI_DATA = null;
-let ALIAS_MAP = new Map(); // normalized alias -> Set of sibling aliases
+let ACTIVE_COUNTRY_TAB = "germany";
+let ACTIVE_DOC_ID = null;
 
 function normalizeQuery(str) {
   return (str || "").toLowerCase().replace(/\s+/g, " ").trim();
@@ -20,18 +32,122 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
-function buildSynonymIndex(placeAliases) {
-  ALIAS_MAP = new Map();
-  for (const entry of placeAliases || []) {
-    const group = (entry.aliases || []).map((a) => normalizeQuery(a)).filter(Boolean);
-    for (const term of group) {
-      if (!ALIAS_MAP.has(term)) ALIAS_MAP.set(term, new Set());
-      const set = ALIAS_MAP.get(term);
-      for (const sibling of group) {
-        set.add(sibling);
-      }
+function renderInlineMarkdown(text) {
+  let out = escapeHtml(text || "");
+  out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  out = out.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  out = out.replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "<em>$1</em>");
+  out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
+  return out;
+}
+
+function splitMdTableCells(line) {
+  let inner = line.trim();
+  if (inner.startsWith("|")) inner = inner.slice(1);
+  if (inner.endsWith("|") && !inner.endsWith("\\|")) inner = inner.slice(0, -1);
+  // Split on unescaped pipe
+  const cells = [];
+  let cur = "";
+  for (let i = 0; i < inner.length; i++) {
+    if (inner[i] === "\\" && inner[i + 1] === "|") {
+      cur += "|";
+      i++;
+    } else if (inner[i] === "|") {
+      cells.push(cur.trim());
+      cur = "";
+    } else {
+      cur += inner[i];
     }
   }
+  cells.push(cur.trim());
+  return cells;
+}
+
+export function renderMarkdownToHtml(rawMd) {
+  // Strip YAML frontmatter block
+  let md = (rawMd || "").replace(/\r\n/g, "\n");
+  if (md.startsWith("---\n")) {
+    const endIdx = md.indexOf("\n---\n", 4);
+    if (endIdx !== -1) {
+      md = md.slice(endIdx + 5);
+    }
+  }
+
+  const lines = md.split("\n");
+  const htmlParts = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      i++;
+      continue;
+    }
+
+    // HTML anchor tag <a id="..."></a>
+    const mAnchor = trimmed.match(/^<a id="([a-zA-Z0-9_\-가-힣]+)"><\/a>$/);
+    if (mAnchor) {
+      htmlParts.push(`<a id="${escapeHtml(mAnchor[1])}"></a>`);
+      i++;
+      continue;
+    }
+
+    // Horizontal rule
+    if (/^---+$/.test(trimmed)) {
+      htmlParts.push("<hr />");
+      i++;
+      continue;
+    }
+
+    // Headings
+    const mHead = trimmed.match(/^(#{1,4})\s+(.+)$/);
+    if (mHead) {
+      const lvl = mHead[1].length;
+      htmlParts.push(`<h${lvl}>${renderInlineMarkdown(mHead[2])}</h${lvl}>`);
+      i++;
+      continue;
+    }
+
+    // Markdown table block
+    if (trimmed.startsWith("|") && trimmed.endsWith("|")) {
+      const tblLines = [];
+      while (i < lines.length && lines[i].trim().startsWith("|") && lines[i].trim().endsWith("|")) {
+        tblLines.push(lines[i].trim());
+        i++;
+      }
+      if (tblLines.length >= 2 && /^\|[\s:\-\|]+\|$/.test(tblLines[1])) {
+        const headerCells = splitMdTableCells(tblLines[0]);
+        const bodyRows = tblLines.slice(2).map(splitMdTableCells);
+        const thead = `<thead><tr>${headerCells.map((c) => `<th>${renderInlineMarkdown(c)}</th>`).join("")}</tr></thead>`;
+        const tbody = `<tbody>${bodyRows
+          .map((r) => `<tr>${r.map((c) => `<td>${renderInlineMarkdown(c)}</td>`).join("")}</tr>`)
+          .join("")}</tbody>`;
+        htmlParts.push(`<div class="table-scroll"><table class="wiki-table">${thead}${tbody}</table></div>`);
+        continue;
+      }
+      htmlParts.push(`<p>${renderInlineMarkdown(tblLines.join(" "))}</p>`);
+      continue;
+    }
+
+    // Unordered list block
+    if (/^[-*]\s+/.test(trimmed)) {
+      const items = [];
+      while (i < lines.length && /^[-*]\s+/.test(lines[i].trim())) {
+        items.push(`<li>${renderInlineMarkdown(lines[i].trim().replace(/^[-*]\s+/, ""))}</li>`);
+        i++;
+      }
+      htmlParts.push(`<ul>${items.join("")}</ul>`);
+      continue;
+    }
+
+    // Regular paragraph
+    htmlParts.push(`<p>${renderInlineMarkdown(trimmed)}</p>`);
+    i++;
+  }
+
+  return htmlParts.join("\n");
 }
 
 export function expandQueryWithPlaceSynonyms(rawQuery) {
@@ -76,11 +192,9 @@ async function loadWikiIndex() {
       if (resp.ok) {
         return await resp.json();
       }
-    } catch (_) {
-      // try next candidate
-    }
+    } catch (_) {}
   }
-  throw new Error("wiki_search_index.json을 찾을 수 없습니다. build_wiki.py 또는 파이프라인을 실행하세요.");
+  throw new Error("wiki_search_index.json을 찾을 수 없습니다.");
 }
 
 function populateCategories(docs) {
@@ -100,16 +214,68 @@ function populateCategories(docs) {
   }
 }
 
+function renderCountryDirectory() {
+  if (!WIKI_DATA) return;
+  const tabsEl = document.getElementById("countryTabs");
+  const gridEl = document.getElementById("categoryGrid");
+
+  tabsEl.innerHTML = COUNTRIES.map(
+    (c) => `
+    <button
+      type="button"
+      class="country-tab ${c.slug === ACTIVE_COUNTRY_TAB ? "active" : ""}"
+      data-country="${c.slug}"
+    >${c.name} (${c.code})</button>`
+  ).join("");
+
+  const docs = WIKI_DATA.documents
+    .filter((d) => d.country_slug === ACTIVE_COUNTRY_TAB)
+    .sort((a, b) => a.category_no.localeCompare(b.category_no));
+
+  gridEl.innerHTML = docs
+    .map(
+      (d) => `
+      <button
+        type="button"
+        class="cat-chip ${d.doc_id === ACTIVE_DOC_ID ? "active" : ""}"
+        data-doc-id="${escapeHtml(d.doc_id)}"
+      >
+        <span class="cat-no">${escapeHtml(d.category_no)}</span>
+        <span>${escapeHtml(d.category_name)}</span>
+      </button>`
+    )
+    .join("");
+
+  tabsEl.querySelectorAll(".country-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      ACTIVE_COUNTRY_TAB = btn.getAttribute("data-country");
+      renderCountryDirectory();
+    });
+  });
+
+  const docById = new Map(WIKI_DATA.documents.map((d) => [d.doc_id, d]));
+  gridEl.querySelectorAll(".cat-chip").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = docById.get(btn.getAttribute("data-doc-id"));
+      if (target) renderDocumentDetail(target);
+    });
+  });
+}
+
 function renderStats(filteredDocs, filteredEntities, matchedAliases) {
   const bar = document.getElementById("statsBar");
   const st = WIKI_DATA.stats || {};
   bar.textContent =
-    `전체 ${st.total_docs || 0}개 정본 문서 · ${st.total_entities || 0}개 엔티티 · ` +
+    `전체 ${st.total_docs || 0}개 정본 문서 · ${(st.total_entities || 0).toLocaleString()}개 엔티티 · ` +
     `${st.total_place_aliases || 0}개 당시↔현대 지명 동의어 | ` +
-    `검색 결과: 문서 ${filteredDocs.length}건 · 엔티티 ${filteredEntities.length}건 · 지명 ${matchedAliases.length}건`;
+    `현재 검색: 문서 ${filteredDocs.length}건 · 엔티티 ${filteredEntities.length}건 · 지명 ${matchedAliases.length}건`;
 }
 
 function renderDocumentDetail(doc) {
+  ACTIVE_DOC_ID = doc.doc_id;
+  ACTIVE_COUNTRY_TAB = doc.country_slug;
+  renderCountryDirectory();
+
   const pane = document.getElementById("detailPane");
   const suppsHtml = (doc.supplements || [])
     .map(
@@ -117,15 +283,10 @@ function renderDocumentDetail(doc) {
       <div class="supplement-box">
         <strong>[검증 완료 보완 사료] ${escapeHtml(s.issue_id)} — ${escapeHtml(s.title)}</strong>
         <div class="card-meta">검증일: ${escapeHtml(s.verified_at || "기록")} · 파일: ${escapeHtml(s.supplement_file)}</div>
-        <div class="md-preview">${escapeHtml(s.body_markdown)}</div>
+        <div class="md-rendered">${renderMarkdownToHtml(s.body_markdown)}</div>
       </div>`
     )
     .join("");
-
-  const headingsHtml = (doc.headings || [])
-    .slice(0, 20)
-    .map((h) => `<span class="badge">${escapeHtml(h)}</span>`)
-    .join(" ");
 
   const refsHtml = (doc.cross_refs || [])
     .map((r) => `<span class="badge badge-ok">${escapeHtml(r)}</span>`)
@@ -142,14 +303,10 @@ function renderDocumentDetail(doc) {
     </div>
     <p class="card-meta">정본 경로: <code>content/track_b_countries/${escapeHtml(doc.github_path)}</code></p>
     ${suppsHtml}
-    <h3>요약 발췌</h3>
-    <p>${escapeHtml(doc.excerpt)}</p>
-    ${headingsHtml ? `<h3>주요 목차</h3><div>${headingsHtml}</div>` : ""}
-    ${refsHtml ? `<h3>교차참조 문서</h3><div>${refsHtml}</div>` : ""}
-    <div id="rawMdContainer" style="margin-top:1rem;"></div>
+    ${refsHtml ? `<div style="margin-bottom:0.75rem;">${refsHtml}</div>` : ""}
+    <div id="renderedMdContainer" class="md-rendered"><p class="card-meta">정본 문서 로딩 중...</p></div>
   `;
 
-  // Attempt to load full canonical Markdown if served alongside wiki
   const mdCandidates = [
     `./content/track_b_countries/${doc.github_path}`,
     `../../content/track_b_countries/${doc.github_path}`,
@@ -160,13 +317,17 @@ function renderDocumentDetail(doc) {
         const res = await fetch(u);
         if (res.ok) {
           const text = await res.text();
-          const holder = document.getElementById("rawMdContainer");
+          const holder = document.getElementById("renderedMdContainer");
           if (holder) {
-            holder.innerHTML = `<h3>정본 Markdown 원문</h3><div class="md-preview">${escapeHtml(text.slice(0, 25000))}</div>`;
+            holder.innerHTML = renderMarkdownToHtml(text);
           }
           return;
         }
       } catch (_) {}
+    }
+    const holder = document.getElementById("renderedMdContainer");
+    if (holder) {
+      holder.innerHTML = `<p>${escapeHtml(doc.excerpt)}</p>`;
     }
   })();
 }
@@ -186,7 +347,7 @@ function renderResults() {
       .slice(0, 4)
       .map((a) => `${a.historical_primary} ↔ ${a.modern_primary}`)
       .join(" · ");
-    synBanner.textContent = `지명 동의어 자동 확장 적용 (${matchedAliases.length}건): ${sample}`;
+    synBanner.textContent = `당시↔현대 지명 동의어 자동 확장 적용 (${matchedAliases.length}건): ${sample}`;
     synBanner.classList.remove("hidden");
   } else {
     synBanner.classList.add("hidden");
@@ -221,7 +382,6 @@ function renderResults() {
 
   renderStats(filteredDocs, filteredEntities, matchedAliases);
 
-  // 1. Render matched place aliases
   const aliasBox = document.getElementById("aliasResults");
   if (matchedAliases.length > 0 && (etype === "all" || etype === "historical_place")) {
     aliasBox.classList.remove("hidden");
@@ -245,7 +405,6 @@ function renderResults() {
     aliasBox.innerHTML = "";
   }
 
-  // 2. Render entities
   const entBox = document.getElementById("entityResults");
   if (filteredEntities.length > 0 && etype !== "docs") {
     entBox.innerHTML =
@@ -258,7 +417,8 @@ function renderResults() {
             `<span class="badge">${escapeHtml(e.entity_type)}</span>`,
           ];
           if (e.deployment_status) {
-            const cls = e.deployment_status === "제식" ? "badge-ok" : e.deployment_status === "시제품" ? "badge-warn" : "badge-plan";
+            const cls =
+              e.deployment_status === "제식" ? "badge-ok" : e.deployment_status === "시제품" ? "badge-warn" : "badge-plan";
             badges.push(`<span class="badge ${cls}">${escapeHtml(e.deployment_status)}</span>`);
           }
           if (e.scale_score !== null && e.scale_score !== undefined) {
@@ -267,13 +427,21 @@ function renderResults() {
           if (e.needs_human_review) {
             badges.push(`<span class="badge badge-warn">사람 검토 필요</span>`);
           }
+          const thumbHtml = e.image_url
+            ? `<img class="entity-thumb" src="${escapeHtml(e.image_url)}" alt="${escapeHtml(e.name)}" loading="lazy" />`
+            : "";
           return `
             <div class="card" data-doc-id="${escapeHtml(e.doc_id)}">
-              <div class="card-header">
-                <span class="card-title">${escapeHtml(e.name)}</span>
-                <span class="card-meta">${escapeHtml(e.native_name || "")}</span>
+              <div class="card-entity-row">
+                ${thumbHtml}
+                <div style="flex:1;min-width:0;">
+                  <div class="card-header">
+                    <span class="card-title">${escapeHtml(e.name)}</span>
+                    <span class="card-meta">${escapeHtml(e.native_name || "")}</span>
+                  </div>
+                  <div>${badges.join("")}</div>
+                </div>
               </div>
-              <div>${badges.join("")}</div>
             </div>`;
         })
         .join("");
@@ -281,13 +449,12 @@ function renderResults() {
     entBox.innerHTML = "";
   }
 
-  // 3. Render documents
   const docBox = document.getElementById("docResults");
   if (etype === "all" || etype === "docs") {
     docBox.innerHTML =
       `<h3 class="group-title">정본 문서 (${filteredDocs.length}건)</h3>` +
       filteredDocs
-        .slice(0, 50)
+        .slice(0, 40)
         .map(
           (d) => `
         <div class="card" data-doc-id="${escapeHtml(d.doc_id)}">
@@ -307,7 +474,6 @@ function renderResults() {
     docBox.innerHTML = "";
   }
 
-  // Wire click listeners
   const docById = new Map(WIKI_DATA.documents.map((d) => [d.doc_id, d]));
   document.querySelectorAll(".card[data-doc-id]").forEach((el) => {
     el.addEventListener("click", () => {
@@ -320,12 +486,23 @@ function renderResults() {
 async function init() {
   try {
     WIKI_DATA = await loadWikiIndex();
-    buildSynonymIndex(WIKI_DATA.place_aliases || []);
     populateCategories(WIKI_DATA.documents || []);
+    renderCountryDirectory();
     renderResults();
 
+    // Pre-open Germany 01-tanks by default so spec table is immediately inspectable
+    const defaultDoc = WIKI_DATA.documents.find((d) => d.doc_id === "DE_01-tanks") || WIKI_DATA.documents[0];
+    if (defaultDoc) renderDocumentDetail(defaultDoc);
+
     document.getElementById("searchInput").addEventListener("input", renderResults);
-    document.getElementById("countryFilter").addEventListener("change", renderResults);
+    document.getElementById("countryFilter").addEventListener("change", () => {
+      const c = document.getElementById("countryFilter").value;
+      if (c) {
+        ACTIVE_COUNTRY_TAB = c;
+        renderCountryDirectory();
+      }
+      renderResults();
+    });
     document.getElementById("categoryFilter").addEventListener("change", renderResults);
     document.getElementById("entityTypeFilter").addEventListener("change", renderResults);
     document.getElementById("clearBtn").addEventListener("click", () => {

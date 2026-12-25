@@ -14,11 +14,14 @@ import html
 import json
 import os
 import re
+import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Callable, Dict, List, Optional
 
 import yaml
 
@@ -50,8 +53,13 @@ def strip_html(raw: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(no_tags)).strip()
 
 
-def query_wikimedia(search_term: str, limit: int = 5, thumb_width: int = 1200) -> List[Dict[str, str]]:
-    """Query Wikimedia Commons File namespace for bitmap historical photographs."""
+def query_wikimedia(
+    search_term: str,
+    limit: int = 5,
+    thumb_width: int = 1200,
+    retries: int = 3,
+) -> List[Dict[str, str]]:
+    """Query Wikimedia Commons File namespace for bitmap historical photographs with 429/503 backoff."""
     params = {
         "action": "query",
         "format": "json",
@@ -65,8 +73,25 @@ def query_wikimedia(search_term: str, limit: int = 5, thumb_width: int = 1200) -
     }
     url = API_ENDPOINT + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": DEFAULT_USER_AGENT})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+
+    data: Dict[str, Any] = {}
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                wait = float(retry_after) if (retry_after and retry_after.isdigit()) else (1.5 * (2 ** attempt))
+                time.sleep(min(wait, 15.0))
+                continue
+            raise
+        except Exception:
+            if attempt < retries - 1:
+                time.sleep(1.0 * (attempt + 1))
+                continue
+            raise
 
     pages = data.get("query", {}).get("pages", {}).values()
     candidates: List[Dict[str, str]] = []
@@ -131,7 +156,6 @@ def write_media_yaml(
     verified_existing = load_verified_media_yaml(yp)
 
     merged: Dict[str, Dict[str, Any]] = {}
-    # Start with generated entries, then enforce verified lock (never overwrite or delete!)
     for key, rec in entries.items():
         if key in verified_existing:
             merged[key] = verified_existing[key]
@@ -164,47 +188,113 @@ def write_media_yaml(
 def fetch_photos_for_manifest(
     entries: Dict[str, Dict[str, Any]],
     verified_keys: set[str],
-    delay: float = 0.6,
+    delay: float = 0.15,
     max_fetch: int = 0,
+    workers: int = 4,
+    skip_auto_fetched: bool = True,
+    checkpoint_every: int = 250,
+    on_checkpoint: Optional[Callable[[Dict[str, Dict[str, Any]], Dict[str, int]], None]] = None,
 ) -> Dict[str, int]:
-    """Optionally enrich non-verified entries via Wikimedia Commons API (--fetch-photos)."""
-    stats = {"auto_fetched": 0, "kept_verified": 0, "pending_fetch": 0, "errors": 0}
-    fetched_attempts = 0
+    """Enrich non-verified entries via Wikimedia Commons API with polite concurrency & query caching."""
+    stats = {"auto_fetched": 0, "kept_verified": 0, "kept_auto_fetched": 0, "pending_fetch": 0, "errors": 0}
+    query_cache: Dict[str, List[Dict[str, str]]] = {}
+    cache_lock = threading.Lock()
+    rate_lock = threading.Lock()
+    last_req_ts = [0.0]
 
+    def polite_query(kw: str) -> List[Dict[str, str]]:
+        norm_kw = kw.strip().lower()
+        with cache_lock:
+            if norm_kw in query_cache:
+                return query_cache[norm_kw]
+        with rate_lock:
+            now = time.monotonic()
+            wait = delay - (now - last_req_ts[0])
+            if wait > 0:
+                time.sleep(wait)
+            last_req_ts[0] = time.monotonic()
+        res = query_wikimedia(kw, limit=5)
+        with cache_lock:
+            query_cache[norm_kw] = res
+        return res
+
+    work_keys: List[str] = []
     for key, rec in entries.items():
-        if key in verified_keys or str(rec.get("status", "")).lower() == "verified":
+        st = str(rec.get("status", "")).lower()
+        if key in verified_keys or st == "verified":
             stats["kept_verified"] += 1
             continue
-        if max_fetch > 0 and fetched_attempts >= max_fetch:
-            stats["pending_fetch"] += 1
+        if skip_auto_fetched and st == "auto_fetched" and rec.get("image_url"):
+            stats["kept_auto_fetched"] += 1
             continue
+        work_keys.append(key)
 
+    if max_fetch > 0:
+        work_keys = work_keys[:max_fetch]
+
+    def process_one(key: str) -> tuple[str, Optional[Dict[str, str]], int]:
+        rec = entries[key]
         keywords = rec.get("search_keywords") or []
-        candidates: List[Dict[str, str]] = []
+        errs = 0
         for kw in keywords[:2]:
+            if not kw or len(kw.strip()) < 2:
+                continue
             try:
-                found = query_wikimedia(kw, limit=5)
-                fetched_attempts += 1
-                for item in found:
-                    if not any(c["image_url"] == item["image_url"] for c in candidates):
-                        candidates.append(item)
-                time.sleep(delay)
-                if candidates:
-                    break
+                found = polite_query(kw)
+                if found:
+                    return key, found[0], errs
             except Exception:
-                stats["errors"] += 1
+                errs += 1
+        return key, None, errs
 
-        if candidates:
-            top = candidates[0]
-            rec["status"] = "auto_fetched"
-            rec["image_url"] = top["image_url"]
-            rec["source_page_url"] = top["source_page_url"]
-            rec["wikimedia_archive_id"] = top["archive_id"]
-            rec["credit"] = top["credit"]
-            rec["license"] = top["license"]
-            stats["auto_fetched"] += 1
-        else:
-            rec["status"] = "pending_fetch"
-            stats["pending_fetch"] += 1
+    done_count = 0
+    total_work = len(work_keys)
+    max_w = max(1, min(workers, 8))
+
+    if max_w == 1:
+        for key in work_keys:
+            k, top, errs = process_one(key)
+            stats["errors"] += errs
+            rec = entries[k]
+            if top:
+                rec["status"] = "auto_fetched"
+                rec["image_url"] = top["image_url"]
+                rec["source_page_url"] = top["source_page_url"]
+                rec["wikimedia_archive_id"] = top["archive_id"]
+                rec["credit"] = top["credit"]
+                rec["license"] = top["license"]
+                stats["auto_fetched"] += 1
+            else:
+                rec["status"] = "pending_fetch"
+                stats["pending_fetch"] += 1
+            done_count += 1
+            if on_checkpoint and checkpoint_every > 0 and done_count % checkpoint_every == 0:
+                on_checkpoint(entries, dict(stats))
+    else:
+        with ThreadPoolExecutor(max_workers=max_w) as ex:
+            futures = [ex.submit(process_one, k) for k in work_keys]
+            for fut in as_completed(futures):
+                k, top, errs = fut.result()
+                stats["errors"] += errs
+                rec = entries[k]
+                if top:
+                    rec["status"] = "auto_fetched"
+                    rec["image_url"] = top["image_url"]
+                    rec["source_page_url"] = top["source_page_url"]
+                    rec["wikimedia_archive_id"] = top["archive_id"]
+                    rec["credit"] = top["credit"]
+                    rec["license"] = top["license"]
+                    stats["auto_fetched"] += 1
+                else:
+                    rec["status"] = "pending_fetch"
+                    stats["pending_fetch"] += 1
+                done_count += 1
+                if on_checkpoint and checkpoint_every > 0 and done_count % checkpoint_every == 0:
+                    print(
+                        f"  [Photo Fetch Progress] {done_count}/{total_work} | "
+                        f"auto_fetched={stats['auto_fetched']} | pending={stats['pending_fetch']} | errors={stats['errors']}",
+                        flush=True,
+                    )
+                    on_checkpoint(entries, dict(stats))
 
     return stats
