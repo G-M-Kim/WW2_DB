@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-833",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_17-industrial-centers-end",
+  "topic": "1940~1945 연합군 전략폭격(MAAF·RAF) 이탈리아 주요 공업도시별 투하 톤수·파괴율 원표 대조",
+  "detail": "1940~1945년 연합군 전략폭격(MAAF·RAF)의 이탈리아 주요 공업도시별(밀라노·토리노·제노바·나폴리·테르니·리보르노·볼로냐·포르토 마르게라·레조 에밀리아) 투하 폭탄 톤수 및 공장별 직접 파괴율 공식 원표 대조",
+  "method": "Gioannini & Massobrio·Baldoli & Knapp·연합군 폭격조사 원문(S5) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/italy/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-833_verified.md"
+}

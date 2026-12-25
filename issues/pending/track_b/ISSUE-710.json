@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-710",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_22-air-doctrine",
+  "topic": "1940-05 《항공작전강요》 및 1920~1941 《육해군 항공협정/중앙협정》 1차 원문 조항 대조",
+  "detail": "방위연구소 《전사총서》(陸軍航空の軍備と運用·海軍航空概史) 및 JACAR 원문으로 1940-05 《항공작전강요》의 항공격멸전 조항과 《육해군 항공협정/중앙협정》의 공역·지휘 분담 규정 1차 대조 필요",
+  "method": "방위연구소 사료실·JACAR 원문 직접 열람 후 조항·페이지 확정 및 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-710_verified.md"
+}

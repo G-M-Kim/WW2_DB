@@ -1,0 +1,664 @@
+{
+  "doc_id": "FR_03-naval-vessels",
+  "seq": 25,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/03-naval-vessels.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_03-naval-vessels_part1",
+      "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "604756ae23400a41"
+    },
+    {
+      "title": "FR_03-naval-vessels_part2",
+      "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "edb1da1953865503"
+    },
+    {
+      "title": "FR_03-naval-vessels_part3",
+      "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "f9cb072d9dc13625"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-164",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S1",
+        "P1-S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-164] SHD Marine(P1-S6) 및 Jordan & Dumas(P1-S1)·Jordan & Moulin(P1-S2) 원문 직접 열람을 통한 13개 프랑스 대형 수상함급의 세부 장갑·배수량·1943년 미국 공창(뉴욕·필라델피아) 대개장 대공화기/레이더 정확한 제원 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-165",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-165] Part 1 수록 13개 대형 수상함급 항목의 공식 아카이브 사진 식별자(프랑스 ECPAD·SHD Marine, 미국 NARA, 영국 IWM 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-166",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-166] 1940-07-03 메르스엘케비르 전투(Bretagne 977명 전사 및 전체 1,297명)와 1941-01-17 코창 해전(Lamotte-Picquet)의 1차 전투상보(SHD Marine) 세부 교전 수치 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-168",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-168] Jordan & Moulin 《French Destroyers 1922–1956》(P2-S1, ISBN 978-1-84832-198-4) 및 SHD Marine(P2-S6) 원문 직접 열람을 통한 Contre-torpilleurs 32척·Bourrasque/L'Adroit/Le Hardi급의 함명별 취역·침몰·자침 일자 및 1943년 미국 개장 세부 대공/레이더 명세 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-169",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "linked_sources": [
+        "P2-S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-169] 프랑스 잠수함 1939-09 취역 77척 및 전시 손실(50 vs 59척)·Rubis 기뢰 격침 톤수(약 21,000 GRT, 14~15 vs 22척)와 Surcouf 실종 경위에 대한 SHD Marine·Claude Huan(P2-S2) 원문 통계 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-170",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-170] Part 2 수록 13개 수상 함급 + 6개 잠수함 계열(총 19개 항목)의 공식 아카이브 사진 식별자(프랑스 ECPAD·SHD Marine, 미국 NARA, 영국 IWM 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-172",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-172] SHD Marine(P3-S5) 및 Auphan & Mordal/Masson(P3-S4) 원문 직접 열람을 통한 1942-11-27 툴롱 자침 함정 전체 명단(77 vs 80여 척, 보조함 경계 및 독일/이탈리아 인양 후 재침몰 함정 포함)과 1942-11 토치 작전 손실 세부 수치 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-173",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "linked_sources": [
+        "P3-S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-173] 미 육군 공식전사 Marcel Vigneras 《Rearming the French》(CMH Pub 11-6, P3-S1) 및 NARA RG 19 BuShips 기록 원문 열람을 통한 Cannon급(전시 6척 vs 전후 8척), PC-461(30~32척), YMS(30~31척), 영국 대여 Hunt/River/Flower/U·V급의 정확한 함명별 인도·반환 일자 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-174",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "linked_sources": [
+        "P3-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-174] 미완성 Le Hardi급 4척에 대한 독일군 나포 후 ZF 개장 번호 배정 내역 및 Alsace급(40,000~45,000t·380mm 9/12문 구상안)·Saint-Louis급·Joffre급 공정률(약 28%)의 Jordan/Dumas/Moulin(P3-S3) 원문 페이지 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-175",
+      "doc_id": "FR_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-175] Part 3 수록 7개 공여 함정군 항목의 공식 아카이브 사진 식별자(프랑스 ECPAD·SHD Marine, 미국 NARA, 영국 IWM 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "French Battleships 1922–1956 (및 Robert Dumas, Les cuirassés Dunkerque et Strasbourg / Le cuirassé Richelieu)",
+      "author": "John Jordan & Robert Dumas",
+      "date": "2009",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press, ISBN 978-1-84832-034-5",
+      "locator": "원문 함급별 제원표·메르스엘케비르/다카르/개장 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "French Battleships 1922–1956 (및 Robert Dumas, Les cuirassés Dunkerque et Strasbourg / Le cuirassé Richelieu)",
+        "작성 주체": "John Jordan & Robert Dumas",
+        "작성일": "2009",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press, ISBN 978-1-84832-034-5",
+        "페이지·표·문서번호": "원문 함급별 제원표·메르스엘케비르/다카르/개장 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "French Cruisers 1922–1956",
+      "author": "John Jordan & Jean Moulin",
+      "date": "2013",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press, ISBN 978-1-84832-133-5",
+      "locator": "원문 중·경순양함 제원·미국 개장 및 코창 해전 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "French Cruisers 1922–1956",
+        "작성 주체": "John Jordan & Jean Moulin",
+        "작성일": "2013",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press, ISBN 978-1-84832-133-5",
+        "페이지·표·문서번호": "원문 중·경순양함 제원·미국 개장 및 코창 해전 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+      "author": "Roger Chesneau (ed.) / Henri Le Masson",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "pp. 255–279 원문 세부 제원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+        "작성 주체": "Roger Chesneau (ed.) / Henri Le Masson",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "pp. 255–279 원문 세부 제원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Les porte-avions français (및 John Jordan, French Aircraft Carriers)",
+      "author": "Jean Moulin / Lucien Morareau",
+      "date": "1998 ~ 2006",
+      "url_or_id": "Marines Éditions (Béarn·Commandant Teste·Joffre급 원자료)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Les porte-avions français (및 John Jordan, French Aircraft Carriers)",
+        "작성 주체": "Jean Moulin / Lucien Morareau",
+        "작성일": "1998 ~ 2006",
+        "URL 또는 식별자": "Marines Éditions (Béarn·Commandant Teste·Joffre급 원자료)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The French Navy in World War II (및 Philippe Masson, La Marine française et la guerre 1939–1945, 1991)",
+      "author": "Paul Auphan & Jacques Mordal / Philippe Masson",
+      "date": "1959 / 1991",
+      "url_or_id": "Naval Institute Press / Tallandier",
+      "locator": "원문 메르스엘케비르·툴롱 자침·자유프랑스 작전 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The French Navy in World War II (및 Philippe Masson, La Marine française et la guerre 1939–1945, 1991)",
+        "작성 주체": "Paul Auphan & Jacques Mordal / Philippe Masson",
+        "작성일": "1959 / 1991",
+        "URL 또는 식별자": "Naval Institute Press / Tallandier",
+        "페이지·표·문서번호": "원문 메르스엘케비르·툴롱 자침·자유프랑스 작전 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Archives du Service historique de la Défense — Département Marine (SHD Vincennes) 및 US Navy Brooklyn/Philadelphia Navy Yard 1943 개장 기록",
+      "author": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "SHD Marine TT 시리즈 / NARA RG 19",
+      "locator": "원문 문서번호·1943 개장 무장 명세 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Archives du Service historique de la Défense — Département Marine (SHD Vincennes) 및 US Navy Brooklyn/Philadelphia Navy Yard 1943 개장 기록",
+        "작성 주체": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "SHD Marine TT 시리즈 / NARA RG 19",
+        "페이지·표·문서번호": "원문 문서번호·1943 개장 무장 명세 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "French Destroyers: Torpilleurs d'Escadre and Contre-Torpilleurs, 1922–1956",
+      "author": "John Jordan & Jean Moulin",
+      "date": "2015",
+      "url_or_id": "Seaforth Publishing (ISBN 978-1-84832-198-4) / Naval Institute Press (ISBN 978-1-61251-868-8)",
+      "locator": "240 pp. — 함급별 제원·시운전·툴롱 자침·미국 개장 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "French Destroyers: Torpilleurs d'Escadre and Contre-Torpilleurs, 1922–1956",
+        "작성 주체": "John Jordan & Jean Moulin",
+        "작성일": "2015",
+        "URL 또는 식별자": "Seaforth Publishing (ISBN 978-1-84832-198-4) / Naval Institute Press (ISBN 978-1-61251-868-8)",
+        "페이지·표·문서번호": "240 pp. — 함급별 제원·시운전·툴롱 자침·미국 개장 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "French Submarines of World War II 통계 및 Les sous-marins français 1918–1945 (및 Claude Huan, Les sous-marins français)",
+      "author": "Claude Huan / Henri Le Masson",
+      "date": "1990 ~ 2002",
+      "url_or_id": "Marines Éditions (1939-09 77척 편제 및 전시 손실 집계)",
+      "locator": "원문 함급별 세부 목록·손실 원인 분류표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "French Submarines of World War II 통계 및 Les sous-marins français 1918–1945 (및 Claude Huan, Les sous-marins français)",
+        "작성 주체": "Claude Huan / Henri Le Masson",
+        "작성일": "1990 ~ 2002",
+        "URL 또는 식별자": "Marines Éditions (1939-09 77척 편제 및 전시 손실 집계)",
+        "페이지·표·문서번호": "원문 함급별 세부 목록·손실 원인 분류표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+      "author": "Roger Chesneau (ed.) / Henri Le Masson",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "pp. 265–279 구축함·어뢰정·슬루프·잠수함 원문 제원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+        "작성 주체": "Roger Chesneau (ed.) / Henri Le Masson",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "pp. 265–279 구축함·어뢰정·슬루프·잠수함 원문 제원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Les avisos coloniaux type Bougainville 및 Les avisos-dragueurs type Élan / Chamois",
+      "author": "Jean Moulin / Pierre Hervieux 등 (Marines Éditions)",
+      "date": "1998 ~ 2005",
+      "url_or_id": "Marines Éditions (식민지 아비소·소해슬루프 원자료)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Les avisos coloniaux type Bougainville 및 Les avisos-dragueurs type Élan / Chamois",
+        "작성 주체": "Jean Moulin / Pierre Hervieux 등 (Marines Éditions)",
+        "작성일": "1998 ~ 2005",
+        "URL 또는 식별자": "Marines Éditions (식민지 아비소·소해슬루프 원자료)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The French Navy in World War II (및 La Marine française et la guerre 1939–1945)",
+      "author": "Paul Auphan & Jacques Mordal / Philippe Masson",
+      "date": "1959 / 1991",
+      "url_or_id": "Naval Institute Press / Tallandier (Surcouf 실종·Rubis·Casabianca·가봉 해전)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The French Navy in World War II (및 La Marine française et la guerre 1939–1945)",
+        "작성 주체": "Paul Auphan & Jacques Mordal / Philippe Masson",
+        "작성일": "1959 / 1991",
+        "URL 또는 식별자": "Naval Institute Press / Tallandier (Surcouf 실종·Rubis·Casabianca·가봉 해전)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Archives SHD Marine (Vincennes) 및 US Navy Boston/Norfolk Navy Yard 1943 개장 기록",
+      "author": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "SHD Marine TT 시리즈 / NARA RG 19 (Le Fantasque급 4척 개장)",
+      "locator": "원문 문서번호·세부 무장 변경 명세 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Archives SHD Marine (Vincennes) 및 US Navy Boston/Norfolk Navy Yard 1943 개장 기록",
+        "작성 주체": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "SHD Marine TT 시리즈 / NARA RG 19 (Le Fantasque급 4척 개장)",
+        "페이지·표·문서번호": "원문 문서번호·세부 무장 변경 명세 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Rearming the French (US Army in World War II — Special Studies, Naval Lend-Lease 절) 및 Les escorteurs français",
+      "author": "Marcel Vigneras (US Army CMH) / Jean Moulin",
+      "date": "1957 / 2005",
+      "url_or_id": "CMH Pub 11-6 / Marines Éditions",
+      "locator": "Cannon급 6척·PC/YMS 랜드리스 부록 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Rearming the French (US Army in World War II — Special Studies, Naval Lend-Lease 절) 및 Les escorteurs français",
+        "작성 주체": "Marcel Vigneras (US Army CMH) / Jean Moulin",
+        "작성일": "1957 / 2005",
+        "URL 또는 식별자": "CMH Pub 11-6 / Marines Éditions",
+        "페이지·표·문서번호": "Cannon급 6척·PC/YMS 랜드리스 부록 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+      "author": "Roger Chesneau (ed.) / Henri Le Masson",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "pp. 255–279 미완성·기획안·FNFL 공여함 원문 제원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (France 편, Henri Le Masson 집필)",
+        "작성 주체": "Roger Chesneau (ed.) / Henri Le Masson",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "pp. 255–279 미완성·기획안·FNFL 공여함 원문 제원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "French Battleships 1922–1956 · French Cruisers 1922–1956 · French Destroyers 1922–1956 (3부작)",
+      "author": "John Jordan, Robert Dumas, Jean Moulin",
+      "date": "2009 ~ 2015",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press",
+      "locator": "Clemenceau/Gascogne/Alsace/De Grasse/툴롱 자침 명세 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "French Battleships 1922–1956 · French Cruisers 1922–1956 · French Destroyers 1922–1956 (3부작)",
+        "작성 주체": "John Jordan, Robert Dumas, Jean Moulin",
+        "작성일": "2009 ~ 2015",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press",
+        "페이지·표·문서번호": "Clemenceau/Gascogne/Alsace/De Grasse/툴롱 자침 명세 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "The French Navy in World War II (및 La Marine française et la guerre 1939–1945)",
+      "author": "Paul Auphan & Jacques Mordal / Philippe Masson",
+      "date": "1959 / 1991",
+      "url_or_id": "Naval Institute Press / Tallandier",
+      "locator": "메르스엘케비르·토치·툴롱 자침 및 FNFL(Aconit·La Combattante) 원문 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "The French Navy in World War II (및 La Marine française et la guerre 1939–1945)",
+        "작성 주체": "Paul Auphan & Jacques Mordal / Philippe Masson",
+        "작성일": "1959 / 1991",
+        "URL 또는 식별자": "Naval Institute Press / Tallandier",
+        "페이지·표·문서번호": "메르스엘케비르·토치·툴롱 자침 및 FNFL(Aconit·La Combattante) 원문 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Archives SHD Marine (Vincennes) 및 US Navy BuShips Lend-Lease Transfer Records (NARA RG 19)",
+      "author": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+      "date": "1940 ~ 1945",
+      "url_or_id": "SHD Marine TT 시리즈 / NARA RG 19",
+      "locator": "원문 문서번호·인도일 및 툴롱 자침 상세 목록 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Archives SHD Marine (Vincennes) 및 US Navy BuShips Lend-Lease Transfer Records (NARA RG 19)",
+        "작성 주체": "프랑스 국방역사처 해군부(SHD Marine) / 미 해군성(BuShips)",
+        "작성일": "1940 ~ 1945",
+        "URL 또는 식별자": "SHD Marine TT 시리즈 / NARA RG 19",
+        "페이지·표·문서번호": "원문 문서번호·인도일 및 툴롱 자침 상세 목록 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "FR_03-naval-vessels",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/1THeOMFsyRRIB3_4dFYaQC4foHPdue5kIIwvjfq7_8WA/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 대조 필요",
+      "snippet": "시도했으나 전쟁 말기 자재 부족·공습으로 완공 실패 (세부 함번 원문 대조 필요) [P3-S2, P3-S3] |\n| Mogador급 잔여 4척 & Phénix급"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-167",
+      "doc_id": "FR_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1NJM6PylgiTP5DKoboHoVN1KVUS5X4jF92TT3XHUvuok/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-171",
+      "doc_id": "FR_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1z3vhxbr_kULj7XfU0u8x5gPzYvpt10OsYiP6rbpDRos/edit"
+      }
+    }
+  ]
+}

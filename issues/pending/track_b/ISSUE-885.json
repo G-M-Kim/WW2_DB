@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-885",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part3",
+  "topic": "SU_03-naval-vessels_part3 수록 잠수함 9개 함급군·프로젝트 훌라·미완성 기공 선대 공식 사진 식별자 조회",
+  "detail": "본 Part 3 수록 잠수함 9개 함급군(D급·L급·Shch급·P급·M급·S급·K급·구형/발트 편입함·영국 V급), 프로젝트 훌라 인도 함정(콜드베이 훈련 사진), 미완성 '대양함대' 기공 선대(Pr.23·Pr.69·Pr.68)의 공식 아카이브 사진 식별자(RGAVMF·TsVMM·NARA·IWM·Bundesarchiv) 원문 카탈로그 조회",
+  "method": "RGAVMF·TsVMM·NARA·IWM·Bundesarchiv 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-885_verified.md"
+}

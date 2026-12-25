@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-026",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_02-other-armored-vehicles",
+  "topic": "독일 비전차 기갑장비(DE_02) 전체 생산량 합산 및 연합군 비교 통계 교차검증",
+  "detail": "독일 정규 비전차 장갑전투·지원차량 약 30,000~31,500대(Goliath 제외) vs 미국 M2/M3 하프트랙 4~5만 대·M8/M20 1.2만 대·영국 Universal Carrier 11만 대 비교 통계 원표 대조 미완료",
+  "method": "독일 군수부(BA-MA) 및 연합국 전후 공식 생산 통계 원표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/germany/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-026_verified.md"
+}

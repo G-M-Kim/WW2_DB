@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-759",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part1",
+  "topic": "Carcano·Beretta MAB 38·M1934/35·일본 수출 Type I 및 Armaguerra Mod. 39 전시 생산 대수 편차 대조",
+  "detail": "Carcano 모델별(M1891·M91/24·M38 7.35mm·M91/38·M91/41) 신규 제조 vs 개조 분리 대수; Beretta MAB 38/38A/38-42/38-44 휴전 전후 정확 생산량(10~15만 vs 20~30만+); Beretta M1934/M1935 전시 단독 출고량; 일본 수출 Type I Carcano(6만 vs 12만 정) 및 Armaguerra Mod. 39(100~200 vs 500정) 대조",
+  "method": "USSME·베레타 공장 아카이브 및 조병창별 시리얼 납품 대장 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-759_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-219",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_08-political-personnel_part2",
+  "topic": "1945~49 고등법원 판결 통계(108건·사형 18건·실집행 3건), 1940 PCF 복간 교섭/희생자, 1944 여성참정권·합법성 복원 명령 원문 대조",
+  "detail": "고등법원 심사 105~112건(표준 108건)·대면 사형 7~8건·실집행 3명(라발·다르낭·브리농) 집계 기준, 1940-06~07 PCF 뤼마니테 복간 교섭 1차 문서 및 공산당 희생자(7.5만 신화 vs 2~3만 추산), 1944-04-21 여성참정권·08-09 합법성 복원 명령 아카이브 원문 대조 필요",
+  "method": "Archives nationales 3 W·F 1a, 모스크바 코민테른/독일 외무부 아카이브 및 Journal officiel 1944 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-219_verified.md"
+}

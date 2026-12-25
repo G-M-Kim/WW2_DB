@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-426",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part3",
+  "topic": "Hunnicutt 《Firepower》·《Pershing》 및 NARA RG 156 애버딘 시험 보고서 원문 대조(미국 시제품 10개 기종군 세부 제원)",
+  "detail": "M6/M6A2E1(40대)·T14(2대)·M7(7대)·T20~T23(255대)·T25/E1(42대)·T26E5(27대)·T28/T95(2대)·T29/T30(14대)·T32/T34(6대)·T92/T93(7대)의 완성 일자·시리얼 번호·장갑 실측치 2차 인용 수록",
+  "method": "Hunnicutt(P3-S1) 원문 제원표 및 NARA RG 156 애버딘 시험장(APG) 보고서 직접 열람 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-426_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-578",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_01-tanks_part2",
+  "topic": "89식 갑/을 비중·97식 개조분·3식 치누/치누 개·특2/3식 내화정 생산량 및 47mm 관통력·루손 손실 대조",
+  "detail": "89식 총 404대 내 갑220/을184 vs 갑113/을291, 97식 신포탑 신규 930대+구포탑 개조 약 300대 합산 기준, 3식 치누 144 vs 166대, 치누 개 실차 여부, 특2식 카미 180~184대·특3식 카치 12 vs 19대, 47mm 관통력(55~70mm) 편차",
+  "method": "전환기 개장차·구포탑 개조물량·종전 직전 미완성 차체·해군 발주/출하 기준 차이 및 시험 강판 경도·입사각 차이; 루손 산마누엘·무뇨스 제2전차사단 손실 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/japan/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-578_verified.md"
+}

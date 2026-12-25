@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-243",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_13-historical-place-names",
+  "topic": "1940~1944 알자스(CdZ Elsass)·로트링겐(CdZ Lothringen) 독일 민정청 강제 개명 공고 원문 대조",
+  "detail": "Strasbourg→Straßburg, Thionville→Diedenhofen, Saverne→Zabern, Sélestat→Schlettstadt, Château-Salins→Salzburg 등 주요 도시 독일어 강제 개명 수록했으나 모젤 200여 개 마을 전체 개명 목록 및 공고일 원문 미대조",
+  "method": "1940~1944 Verordnungsblatt des Chefs der Zivilverwaltung im Elsass / in Lothringen 1차 관보 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/france/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-243_verified.md"
+}

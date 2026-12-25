@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-930",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_08-political-personnel_part1",
+  "topic": "SU_08-political-personnel_part1 핵심 학술서·RGASPI GKO 결의집(Fond 644)·스탈린 크렘린 방문자 일지 원문 대조",
+  "detail": "P1-S1(Kotkin), P1-S2(Khlevniuk), P1-S3(Montefiore), P1-S4(Service), P1-S5(Roberts), P1-S6(Gorlizki/Khlevniuk), P1-S7(Barber/Harrison), P1-S8(Watson), P1-S9(Knight), P1-S10(Taubman), P1-S11(Snyder/Cienciala), P1-S12(RGASPI Fond 644 GKO 9,971건), P1-S13(Chernobaev 스탈린 방문자 일지), P1-S14~S15(Polian·Zemskov GARF 통계) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브(RGASPI·GARF·AP RF) 및 인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-930_verified.md"
+}

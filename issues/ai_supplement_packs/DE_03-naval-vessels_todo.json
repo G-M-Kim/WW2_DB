@@ -1,0 +1,660 @@
+{
+  "doc_id": "DE_03-naval-vessels",
+  "seq": 3,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/03-naval-vessels.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_03-naval-vessels",
+      "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "13bd62ea00edae49"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-027",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-027: 대형 수상전투함군(Phase 2-1: Bismarck·Scharnhorst·Deutschland·Hipper·경순양함) 기준/만재 배수량·항속거리·시기별 대공화기 증설 내역의 1차 사료(BA-MA RM 20 제원 원장 및 Gröner Vol. 1·Koop & Schmolke 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-028",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-028: Phase 2-1 수록 대형 수상전투함 8개 함급 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-029",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-029: 중·소형 수상함정 및 위장 보조순양함군(Phase 2-2: 구축함 1934~1936B, 어뢰정 1923~1939, S-Boot, M/R-Boot, HSK 1~9) 세부 취역 척수·보조순양함 격침 GRT의 1차 사료(Gröner Vol. 2, Whitley, BA-MA 원장) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-030",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-030: Phase 2-2 수록 중·소형 수상함·보조순양함 14개 함급/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-032",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-032: 잠수함군(Phase 2-3: U-Boot Type II~XXIII 및 시제함) 총 취역·출격·손실 척수, 연합국 상선 격침 GRT, Type XXI/XXIII 말기 출고 수량의 1차 사료(BA-MA BdU 작전일지, Gröner Vol. 3, Rössler, Niestlé 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-033",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-033: Phase 2-3 수록 잠수함 및 소형 특공잠수정 17개 함급/계열 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-034",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-034: 소형 특공잠수정(K-Verband: Neger·Marder·Biber·Molch·Seehund)의 정확한 생산 대수·승무원 손실률 및 연합군 확인 격침 전과의 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-035",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-035: 노획·접수 함정(ZH1·ZG3·TA 14~49·UD/UIT 계열) 실제 취역·전투 가동 척수 및 미완성 함정(Graf Zeppelin·Seydlitz·H-39) 공정률·소련 1947년 표적함 보고서의 1차 사료(Gröner Vol. 1·4~8, Breyer, BA-MA 원장) 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-036",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-036: Phase 2-4 수록 노획·접수 함정 및 미완성 건조 중단 함정 12개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-037",
+      "doc_id": "DE_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ ] ISSUE-037: 독일 해군(Kriegsmarine) 전 함종 총 취역·총 손실 및 미·영 연합국 해군 건조량 비교 종합표의 1차 원표 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 1: Panzerschiffe, Linienschiffe, Schlachtschiffe, Flugzeugträger, Kreuzer, Kanonenboote)",
+      "author": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+      "date": "1982~1990 (영문판: German Warships 1815–1945, Vol. 1)",
+      "url_or_id": "Bernard & Graefe / Naval Institute Press",
+      "locator": "세부 함급 배수량·무장표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 1: Panzerschiffe, Linienschiffe, Schlachtschiffe, Flugzeugträger, Kreuzer, Kanonenboote)",
+        "작성 주체": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+        "작성일": "1982~1990 (영문판: German Warships 1815–1945, Vol. 1)",
+        "URL 또는 식별자": "Bernard & Graefe / Naval Institute Press",
+        "페이지·표·문서번호": "세부 함급 배수량·무장표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Battleships of the Bismarck Class / Battleships of the Scharnhorst Class / Pocket Battleships of the Deutschland Class / Heavy Cruisers of the Admiral Hipper Class (시리즈)",
+      "author": "Gerhard Koop & Klaus-Peter Schmolke",
+      "date": "1990~2001 (독·영문판)",
+      "url_or_id": "Bernard & Graefe / Greenhill Books",
+      "locator": "장갑 단면·기관 출력·항속 표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Battleships of the Bismarck Class / Battleships of the Scharnhorst Class / Pocket Battleships of the Deutschland Class / Heavy Cruisers of the Admiral Hipper Class (시리즈)",
+        "작성 주체": "Gerhard Koop & Klaus-Peter Schmolke",
+        "작성일": "1990~2001 (독·영문판)",
+        "URL 또는 식별자": "Bernard & Graefe / Greenhill Books",
+        "페이지·표·문서번호": "장갑 단면·기관 출력·항속 표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The German Navy in World War Two / Kriegsmarine 작전사 종합 (대형 수상함·노르웨이·대서양 통상파괴)",
+      "author": "Jak P. Mallmann Showell / Vincent P. O'Hara 등",
+      "date": "1979~2011",
+      "url_or_id": "Arms and Armour Press / Naval Institute Press",
+      "locator": "작전별 손실·격침 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The German Navy in World War Two / Kriegsmarine 작전사 종합 (대형 수상함·노르웨이·대서양 통상파괴)",
+        "작성 주체": "Jak P. Mallmann Showell / Vincent P. O'Hara 등",
+        "작성일": "1979~2011",
+        "URL 또는 식별자": "Arms and Armour Press / Naval Institute Press",
+        "페이지·표·문서번호": "작전별 손실·격침 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "독일 해군최고사령부(OKM) 및 해군전쟁지도부(SKL) 작전일지(KTB)·함정 제원 원장 (BA-MA RM 7 / RM 20 소장 원사료)",
+      "author": "Oberkommando der Marine (OKM)",
+      "date": "1933~1945",
+      "url_or_id": "BA-MA 소장 원사료 (S1·S2·S6 간접 인용)",
+      "locator": "개별 파일번호 및 제원 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "독일 해군최고사령부(OKM) 및 해군전쟁지도부(SKL) 작전일지(KTB)·함정 제원 원장 (BA-MA RM 7 / RM 20 소장 원사료)",
+        "작성 주체": "Oberkommando der Marine (OKM)",
+        "작성일": "1933~1945",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (S1·S2·S6 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 제원 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (Germany 부문)",
+      "author": "Roger Chesneau (편집)",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press",
+      "locator": "독일 함급별 표준·만재 배수량 표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (Germany 부문)",
+        "작성 주체": "Roger Chesneau (편집)",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press",
+        "페이지·표·문서번호": "독일 함급별 표준·만재 배수량 표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 2: Torpedoboote, Zerstörer, Schnellboote, Minensuchboote, Minenräumboote)",
+      "author": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+      "date": "1983~1999",
+      "url_or_id": "Bernard & Graefe",
+      "locator": "구축함·어뢰정·S-Boot·M/R-Boot 세부 건조표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 2: Torpedoboote, Zerstörer, Schnellboote, Minensuchboote, Minenräumboote)",
+        "작성 주체": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+        "작성일": "1983~1999",
+        "URL 또는 식별자": "Bernard & Graefe",
+        "페이지·표·문서번호": "구축함·어뢰정·S-Boot·M/R-Boot 세부 건조표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "German Destroyers of World War Two (Rev. Ed.)",
+      "author": "M. J. Whitley",
+      "date": "1991 (초판 1983)",
+      "url_or_id": "Arms and Armour Press / Naval Institute Press",
+      "locator": "1934~1936B·1939형 제원·나르비크 손실표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "German Destroyers of World War Two (Rev. Ed.)",
+        "작성 주체": "M. J. Whitley",
+        "작성일": "1991 (초판 1983)",
+        "URL 또는 식별자": "Arms and Armour Press / Naval Institute Press",
+        "페이지·표·문서번호": "1934~1936B·1939형 제원·나르비크 손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "E-Boats and Coastal Craft: A History of the German Schnellboote in World War II / Schnellboote 연구서",
+      "author": "Gordon Williamson / Gerhard Hümmelchen / Lawrence Paterson",
+      "date": "1996~2015",
+      "url_or_id": "Osprey / Naval Institute Press / Chatham",
+      "locator": "S-Boot 계열별 취역 척수·격침 집계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "E-Boats and Coastal Craft: A History of the German Schnellboote in World War II / Schnellboote 연구서",
+        "작성 주체": "Gordon Williamson / Gerhard Hümmelchen / Lawrence Paterson",
+        "작성일": "1996~2015",
+        "URL 또는 식별자": "Osprey / Naval Institute Press / Chatham",
+        "페이지·표·문서번호": "S-Boot 계열별 취역 척수·격침 집계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "독일 소해정(M-Boot)·기뢰돌파선(Sperrbrecher)·연안보조정(KFK·MFP) 편제 및 건조 통계 (S5·S6 및 전문 문헌 간접 인용)",
+      "author": "Erich Gröner / Peter Arndt / Hans-Jürgen Abert 등",
+      "date": "1980~2005",
+      "url_or_id": "S5·S6 간접 인용",
+      "locator": "함종별 정확한 취역·손실 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "독일 소해정(M-Boot)·기뢰돌파선(Sperrbrecher)·연안보조정(KFK·MFP) 편제 및 건조 통계 (S5·S6 및 전문 문헌 간접 인용)",
+        "작성 주체": "Erich Gröner / Peter Arndt / Hans-Jürgen Abert 등",
+        "작성일": "1980~2005",
+        "URL 또는 식별자": "S5·S6 간접 인용",
+        "페이지·표·문서번호": "함종별 정확한 취역·손실 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Hilfskreuzer: German Commerce Raiders 1939–1945 (HSK 1~9 작전 기록 및 격침 통계)",
+      "author": "August Karl Muggenthaler / Paul Schmalenbach / Richard Garrett",
+      "date": "1977~1995",
+      "url_or_id": "Prentice-Hall / Naval Institute Press",
+      "locator": "보조순양함별 상선 격침·나포 척수 및 GRT 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Hilfskreuzer: German Commerce Raiders 1939–1945 (HSK 1~9 작전 기록 및 격침 통계)",
+        "작성 주체": "August Karl Muggenthaler / Paul Schmalenbach / Richard Garrett",
+        "작성일": "1977~1995",
+        "URL 또는 식별자": "Prentice-Hall / Naval Institute Press",
+        "페이지·표·문서번호": "보조순양함별 상선 격침·나포 척수 및 GRT 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 3: U-Boote, Hilfskreuzer, Minenschiffe, Netzleger, Sperrbrecher)",
+      "author": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+      "date": "1985~1991",
+      "url_or_id": "Bernard & Graefe",
+      "locator": "U-Boot Type I~XXIII 및 특공잠수정 제원·취역표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 3: U-Boote, Hilfskreuzer, Minenschiffe, Netzleger, Sperrbrecher)",
+        "작성 주체": "Erich Gröner (개정: Dieter Jung & Martin Maass)",
+        "작성일": "1985~1991",
+        "URL 또는 식별자": "Bernard & Graefe",
+        "페이지·표·문서번호": "U-Boot Type I~XXIII 및 특공잠수정 제원·취역표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The U-Boat: The Evolution and Technical History of German Submarines (독어 원판: Geschichte des deutschen U-Bootbaus)",
+      "author": "Eberhard Rössler",
+      "date": "1975~2001 (개정판 포함)",
+      "url_or_id": "Arms and Armour Press / Naval Institute Press",
+      "locator": "Type VII·IX·XVII·XXI·XXIII 설계·잠항심도·블록공법 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The U-Boat: The Evolution and Technical History of German Submarines (독어 원판: Geschichte des deutschen U-Bootbaus)",
+        "작성 주체": "Eberhard Rössler",
+        "작성일": "1975~2001 (개정판 포함)",
+        "URL 또는 식별자": "Arms and Armour Press / Naval Institute Press",
+        "페이지·표·문서번호": "Type VII·IX·XVII·XXI·XXIII 설계·잠항심도·블록공법 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Hitler's U-Boat War (Vol. 1: The Hunters 1939–1942 / Vol. 2: The Hunted 1942–1945)",
+      "author": "Clay Blair",
+      "date": "1996~1998",
+      "url_or_id": "Random House",
+      "locator": "연도별·함급별 격침 GRT, 검은 5월 손실 및 Type XIV 전멸 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Hitler's U-Boat War (Vol. 1: The Hunters 1939–1942 / Vol. 2: The Hunted 1942–1945)",
+        "작성 주체": "Clay Blair",
+        "작성일": "1996~1998",
+        "URL 또는 식별자": "Random House",
+        "페이지·표·문서번호": "연도별·함급별 격침 GRT, 검은 5월 손실 및 Type XIV 전멸 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "German U-Boat Losses during World War II: Details of Destruction (Rev. Ed.)",
+      "author": "Axel Niestlé",
+      "date": "1998~2014 (개정판 포함)",
+      "url_or_id": "Naval Institute Press / Frontline Books",
+      "locator": "총 취역·출격·손실 척수 및 레겐보겐 자침 집계 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "German U-Boat Losses during World War II: Details of Destruction (Rev. Ed.)",
+        "작성 주체": "Axel Niestlé",
+        "작성일": "1998~2014 (개정판 포함)",
+        "URL 또는 식별자": "Naval Institute Press / Frontline Books",
+        "페이지·표·문서번호": "총 취역·출격·손실 척수 및 레겐보겐 자침 집계 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Weapons of Desperation: German Frogmen and Midget Submarines of World War II / Marine-Kleinkampfmittel",
+      "author": "Lawrence Paterson / Harald Fock",
+      "date": "1982~2006",
+      "url_or_id": "Naval Institute Press / Koehler",
+      "locator": "K-Verband(Neger·Marder·Biber·Molch·Seehund) 생산·전과·손실 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Weapons of Desperation: German Frogmen and Midget Submarines of World War II / Marine-Kleinkampfmittel",
+        "작성 주체": "Lawrence Paterson / Harald Fock",
+        "작성일": "1982~2006",
+        "URL 또는 식별자": "Naval Institute Press / Koehler",
+        "페이지·표·문서번호": "K-Verband(Neger·Marder·Biber·Molch·Seehund) 생산·전과·손실 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "Battleships and Battle Cruisers 1905–1970 / Graf Zeppelin & Plan Z (Schlachtschiffe und Schlachtkreuzer / Der Z-Plan)",
+      "author": "Siegfried Breyer",
+      "date": "1973~1996",
+      "url_or_id": "Macdonald and Jane's / Podzun-Pallas / Naval Institute Press",
+      "locator": "Graf Zeppelin 공정·H-39~44·O/P급 제원 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "Battleships and Battle Cruisers 1905–1970 / Graf Zeppelin & Plan Z (Schlachtschiffe und Schlachtkreuzer / Der Z-Plan)",
+        "작성 주체": "Siegfried Breyer",
+        "작성일": "1973~1996",
+        "URL 또는 식별자": "Macdonald and Jane's / Podzun-Pallas / Naval Institute Press",
+        "페이지·표·문서번호": "Graf Zeppelin 공정·H-39~44·O/P급 제원 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S17",
+      "title": "The German Aircraft Carrier Graf Zeppelin / Plan Z: The Battle for Naval Supremacy",
+      "author": "Ulrich H.-J. Israel / Richard Worth / Lawrence Paterson 등",
+      "date": "1994~2008",
+      "url_or_id": "Bernard & Graefe / Naval Institute Press",
+      "locator": "항모 건조 중단·소련 인양 실험·Z계획 일정 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S17",
+        "문서명 / 저작물": "The German Aircraft Carrier Graf Zeppelin / Plan Z: The Battle for Naval Supremacy",
+        "작성 주체": "Ulrich H.-J. Israel / Richard Worth / Lawrence Paterson 등",
+        "작성일": "1994~2008",
+        "URL 또는 식별자": "Bernard & Graefe / Naval Institute Press",
+        "페이지·표·문서번호": "항모 건조 중단·소련 인양 실험·Z계획 일정 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S18",
+      "title": "제2차 세계대전 주요 참전국(독일 vs 미·영) 해군 함정 건조·손실 종합 비교 통계 (OKM·BA-MA 및 연합국 공식 전사 2차 인용)",
+      "author": "Stephen Roskill / Samuel Eliot Morison / Erich Gröner 종합",
+      "date": "1954~1999",
+      "url_or_id": "S1·S5·S6·S11 간접 인용",
+      "locator": "함종별 총취역·총손실 비교 원표 직접 열람 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S18",
+        "문서명 / 저작물": "제2차 세계대전 주요 참전국(독일 vs 미·영) 해군 함정 건조·손실 종합 비교 통계 (OKM·BA-MA 및 연합국 공식 전사 2차 인용)",
+        "작성 주체": "Stephen Roskill / Samuel Eliot Morison / Erich Gröner 종합",
+        "작성일": "1954~1999",
+        "URL 또는 식별자": "S1·S5·S6·S11 간접 인용",
+        "페이지·표·문서번호": "함종별 총취역·총손실 비교 원표 직접 열람 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S19",
+      "title": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 4~8 보조함·노획함 부문) 및 지중해·에게해 TA 어뢰정·노획 잠수함 연구",
+      "author": "Erich Gröner / Dieter Jung / Pierre Hervieux 등",
+      "date": "1986~2001",
+      "url_or_id": "Bernard & Graefe / Warship 시리즈",
+      "locator": "ZH1·ZG3·TA 14~49·UD/UIT 노획함 편입·손실표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      },
+      "raw_columns": {
+        "ID": "S19",
+        "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Vol. 4~8 보조함·노획함 부문) 및 지중해·에게해 TA 어뢰정·노획 잠수함 연구",
+        "작성 주체": "Erich Gröner / Dieter Jung / Pierre Hervieux 등",
+        "작성일": "1986~2001",
+        "URL 또는 식별자": "Bernard & Graefe / Warship 시리즈",
+        "페이지·표·문서번호": "ZH1·ZG3·TA 14~49·UD/UIT 노획함 편입·손실표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-031",
+      "doc_id": "DE_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_03-naval-vessels",
+        "drive_url": "https://docs.google.com/document/d/1L_KaWI7t9x2D9abpT1VSKg6HE5Up8LJsAlelqpvv9MU/edit"
+      }
+    }
+  ]
+}

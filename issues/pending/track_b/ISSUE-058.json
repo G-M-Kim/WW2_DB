@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-058",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_05-infantry-equipment_part3",
+  "topic": "Part 3 수류탄·지뢰·화염방사기·시제품(M24/M39, Tellermine, Krummlauf, ZG 1229, Fliegerfaust) 세부 생산·납품량 차이",
+  "detail": "M24/M43 약 7,500만~8,500만 발, M39 약 8,400만~8,500만 발, Tellermine 약 1,000만~1,100만 발, Schü-Mine 42 약 1,000만~2,000만+발, FmW 41 약 64,284기, Krummlauf 수백~수천 기 추정, ZG 1229 약 310기, Fliegerfaust 약 80~100기 선행",
+  "method": "하청 분산 생산 소모품의 말기 기록 유실, 연습용·폐기물 포함 기준 및 1945년 봄 시제품 발주량 대 실제 수령량 격차. BA-MA RH 8 Wa Prüf 2/5 월별 원장 및 Fleischer·Handrich·Wictor 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/germany/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-058_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-278",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_22-air-doctrine",
+  "topic": "SHD Vincennes 공군 교범(1936~37, S1) 조항 및 1939~40 뷜맹-조르주-테튀 지휘권 분담 훈령 원문 대조",
+  "detail": "1936~37 《Instruction provisoire sur l'emploi tactique des grandes unités aériennes》 핵심 원칙과 ZOA·육군협동항공군(테튀) 이원화 지휘 구조를 메타데이터·2차 학술 인용(S2·S4) 기준으로 수록",
+  "method": "SHD Vincennes Série B/2B 공군 교범 및 작전지침 원문 직접 열람으로 조항·문서번호 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-278_verified.md"
+}

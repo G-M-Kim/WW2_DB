@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-348",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_07-combat-personnel_part3",
+  "topic": "1945 패디 메인 VC 하향 공문·업햄 VC&Bar 관보·카시노 폭격 요청·잭 처칠 장궁 기록 원문 대조",
+  "detail": "1945년 패디 메인 VC 상신 및 DSO 4차 하향 공문(WO 373), 1941·1942년 찰스 업햄 VC & Bar 영국 관보(London Gazette) 공적조서, 1944-02 프라이버그 몬테 카시노 폭격 요청 전문 및 1940-05 잭 처칠 레피네트 장궁 실전 기록 원문 미대조",
+  "method": "TNA Kew(WO 373·WO 218), London Gazette 원문 및 영국/뉴질랜드/코만도 공식 작전일지 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-348_verified.md"
+}

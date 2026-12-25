@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-035",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "노획·접수 함정(TA·UIT) 실제 가동 척수 및 미완성 함정(Graf Zeppelin·H-39) 공정률·침몰 경위 검증",
+  "detail": "TA 14~49 계열 30여 척 이상 편입 vs 실전 투입 20~30여 척; UIT 20여 척 접수 vs 극동 실전 운용 4척(UIT 22~25); Graf Zeppelin 1943-01 공정률 85% vs 90~95% 추정 및 1947-08 소련 표적함 시험 보고서 대조",
+  "method": "이탈리아 조선소 미완성·공습 파괴 선체 포함 기준 및 선체·기관 공정 vs 함재기 통합 공정 분리 평가 차이. Gröner Vol. 1·4~8, Breyer 및 BA-MA·소련 해군 보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-035_verified.md"
+}

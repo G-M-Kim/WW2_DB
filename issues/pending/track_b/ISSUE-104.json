@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-104",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_11-military-industry_part2",
+  "topic": "Part 2 수록 항공·조선·화학/전기/광학/볼베어링·지하복합체 19개 항목 연도별 생산·강제노동 통계 원문 대조",
+  "detail": "1944년 항공기 생산(약 39,807~40,593대 신조 vs 수리 재생 포함), IG 파르벤 아우슈비츠-모노비츠 사망자(약 2.5만~3만 명), 지멘스·하인켈·메서슈미트 강제노동 및 USSBS 폭격 보고서(P2-S5) 원문 미열람(메타데이터 확인/2차 인용 기록)",
+  "method": "USSBS(Aircraft/Oil/Ball Bearing), Budraß, Hayes, Wagner, Feldenkirchen 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/germany/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-104_verified.md"
+}

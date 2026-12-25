@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-315",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part2",
+  "topic": "영국·영연방 수령 Liberator 총량 중 대서양 VLR 대잠 개조 수량 및 미국 공여 폭격·초계기 국별 배정 통계 1차 대조",
+  "detail": "영국·영연방 수령 Liberator 총 ~2,000~2,100대+ 중 해안사령부 VLR/GR 대잠형(약 300~400대+) 정확 수량 및 Boston/Baltimore/Mitchell/Marauder/Hudson/Ventura의 RAF·RCAF·RAAF·SAAF·RNZAF 최종 배정 수량을 2차 문헌(P2-S6·P2-S7) 기준으로 수록",
+  "method": "U.S. War Dept 랜드리스 최종 보고서(1946) 및 TNA Kew AIR 15 해안사령부 편성 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-315_verified.md"
+}

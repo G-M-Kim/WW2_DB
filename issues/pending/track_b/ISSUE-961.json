@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-961",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_16-industrial-centers-start",
+  "topic": "SU_16-industrial-centers-start 소련 공업지리·전시경제 핵심 학술서(Barber/Harrison·Samuelson·Mukhin·Reid·Kotkin·Gregory) 원문 대조",
+  "detail": "S1~S3(Barber/Harrison·1990 소련 전시경제 통계집), S4(Voznesenskii·Kravchenko), S5(Samuelson·Svirin), S6(Novikov·Shirokorad), S7(Mukhin·Hardesty), S8(Reid·Dzeniskevich), S9(Rohwer·Kuzin), S10(Kotkin·Komkov), S11(Mukhin·Fersman), S12(Zaloga·Michulec), S13(Sobolev), S14(Gregory/Lazarev), S15(Yergin/Goralski) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·공식 통계집 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-961_verified.md"
+}

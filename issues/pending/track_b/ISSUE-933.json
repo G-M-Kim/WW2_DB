@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-933",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_08-political-personnel_part2",
+  "topic": "SU_08-political-personnel_part2 전시 외교·군수·방첩·파르티잔·코민테른 학술서 및 고위직 원장(Ivkin) 원문 대조",
+  "detail": "P2-S1(Khlevniuk/Gorlizki), P2-S2(Roberts/Overy), P2-S3(Phillips), P2-S4(Gorodetsky 마이스키 일기), P2-S5(Vaksberg/Conquest), P2-S6(Barber/Harrison), P2-S7(Slepyan), P2-S8(Glantz/Rubtsov), P2-S9(Birstein 스메르시), P2-S10(Sudoplatov), P2-S11(Banac 디미트로프 일기), P2-S12(Porter 콜론타이), P2-S13(Holloway), P2-S14(Krivosheev), P2-S15(Ivkin 고위직 원장) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브(RGASPI·GARF·FSB·SVR·AVP RF) 및 인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-933_verified.md"
+}

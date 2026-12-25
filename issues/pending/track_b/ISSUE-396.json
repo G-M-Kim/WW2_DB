@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-396",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_17-industrial-centers-end",
+  "topic": "1939-09 null에서 1945-08 5점으로 전환된 19번(독립 신설 내륙 ROF·브로턴·코샴 지하공장군) 정점 고용 및 폐쇄/전환 일정 대조",
+  "detail": "영국 40여 개 ROF 정점 고용 약 30만+명(Agency/Shadow 공장 포함 시 35~40만+명 편차); 스윈턴·리슬리·비숍턴·브리지워터·파자컬리·브로턴·코샴 지하공장의 1943 정점 대비 1945-08 잔존 인력 및 폐쇄 일정 원문 미대조",
+  "method": "Hornby Factories and Plant(S3) 부록표 및 TNA SUPP 14 ROF 운영 기록 1차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-396_verified.md"
+}

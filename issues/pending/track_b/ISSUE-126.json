@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-126",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_16-industrial-centers-start",
+  "topic": "1939-09 시점 null 처리 거점(슈테틴-푈리츠·린츠·페네뮌데) 개전 당시 정량 수치 검증",
+  "detail": "푈리츠 합성석유(1940 가동), 린츠 괴링 제철소(1941 첫 고로), 페네뮌데 연구소(1939-09 초기 시험 단계)의 개전 시점 미가동 및 기존 공업 단독 통계 미확정으로 RUBRIC null 원칙 적용",
+  "method": "BA-MA 및 제국통계 1차 사료로 1939-09 당시 상주 인원·기존 공장 가동량 확인 후 점수 확정 또는 null 유지 최종 판정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-126_verified.md"
+}

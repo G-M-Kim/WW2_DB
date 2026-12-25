@@ -1,0 +1,502 @@
+{
+  "doc_id": "GB_11-military-industry",
+  "seq": 55,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "362585cec9544ee4"
+    },
+    {
+      "title": "GB_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "8e01a0253bcdbff8"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-368",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-368] 영국 공식 정사(Postan P1-S1, Hornby P1-S2) 및 TNA Kew(AVIA 15 · ADM 116, P1-S7) 원문 대조를 통한 1939~1945년 본토 항공기 정확 월별 인수량(123,819 vs 131,549기), 호커 시들리 그룹 정확 기종별 합계(40,089기), 포드 맨체스터 멀린(30,428대) 및 배로 조선소 잠수함 정확 건조 척수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-369",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-369] 1940-09 사우샘프턴 슈퍼마린 피폭 후 분산 작업장(35~40개소) 목록 및 1941~43년 코셤 스프링 쿼리·드레이클로 지하 섀도 공장 실제 엔진 출고량·공사비 원문 보고서(TNA Kew AVIA 15 / SUPP 14) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-370",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-370] 1943-03 스태퍼드 크립스 MAP 장관의 쇼트 브라더스(Short Brothers) 국유화 및 1944-04 파워 제츠(Power Jets) 국유화 관련 의회 의사록(Hansard)·보상 협정 원문과, 1941년 클라이드뱅크·벨파스트 대공습 직후 조선소별 복구 소요일수 1차 보고서(TNA Kew ADM 1) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-371",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-371] 영국 공식 전시 통계 요약(CSO Statistical Digest, P2-S1)·Hornby(P2-S2)·TNA Kew(SUPP 14, P2-S7) 원문 대조를 통한 본토 전차 정확 합계(24,803 vs 27,896대), 복스홀 베드퍼드 트럭(~25만 대), 국영 ROF 42~44개소 정확 명단·여성 고용 비율(60~70%) 및 전시 조강 생산 연도별 실적(1,210만~1,320만 톤) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-372",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-372] 1940-11 BSA 스몰 히스 피폭 직후 67개소 분산 공장 목록(P2-S4), ICI 아디어·빌링엄·위드네스(Tube Alloys 화학공정) 전시 출고 실적(P2-S5), 그리고 BTM 레치워스 공장 튜링-웰치먼 봄브 211대 제작 계약서 원문(TNA Kew HW 25 / SUPP 14) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-373",
+      "doc_id": "GB_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "linked_sources": [
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-373] 캐나다 군수부 정사(Kennedy P2-S6)·호주 공식 전사(Mellor P2-S6)·인도 현대사(Raghavan P2-S6) 원문 대조를 통한 캐나다 CMP 트럭(41만 vs 전체 군용차량 81.5만 대)·존 잉글리스 브렌(18.6만 정), 호주 리스고 SMLE(41만 정)·CAC 항공기(3,500기), 인도 타타나가르 장갑차(4,655대)·이샤포르 SMLE(60만 정) 1차 통계 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "British War Production & British War Economy (History of the Second World War: UK Civil Series 공식 정사)",
+      "author": "M. M. Postan / W. K. Hancock & M. M. Gowing",
+      "date": "1949 / 1952",
+      "url_or_id": "HMSO (영국 공식 전시 생산·경제 정사)",
+      "locator": "원문 연도별 항공기 131,549기·섀도 팩토리·여성 노동력·조선 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "British War Production & British War Economy (History of the Second World War: UK Civil Series 공식 정사)",
+        "작성 주체": "M. M. Postan / W. K. Hancock & M. M. Gowing",
+        "작성일": "1949 / 1952",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 생산·경제 정사)",
+        "페이지·표·문서번호": "원문 연도별 항공기 131,549기·섀도 팩토리·여성 노동력·조선 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Factories and Plant & Administration of War Production (UK Civil Series 공식 정사)",
+      "author": "William Hornby / J. D. Scott & Richard Hughes",
+      "date": "1955 / 1958",
+      "url_or_id": "HMSO (영국 공식 전시 공장·행정 정사)",
+      "locator": "원문 MAP·MOS·해군본부 거버넌스·쇼트 국유화·지하공장 건설비 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Factories and Plant & Administration of War Production (UK Civil Series 공식 정사)",
+        "작성 주체": "William Hornby / J. D. Scott & Richard Hughes",
+        "작성일": "1955 / 1958",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 공장·행정 정사)",
+        "페이지·표·문서번호": "원문 MAP·MOS·해군본부 거버넌스·쇼트 국유화·지하공장 건설비 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Britain's War Machine: Weapons, Resources, and Experts in the Second World War & The Air War 1939–1945",
+      "author": "David Edgerton / Richard Overy",
+      "date": "1980 / 2011",
+      "url_or_id": "Allen Lane / Europa",
+      "locator": "원문 영국 항공생산 대독 추월(1940)·호커 시들리 4만 기·롤스로이스 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Britain's War Machine: Weapons, Resources, and Experts in the Second World War & The Air War 1939–1945",
+        "작성 주체": "David Edgerton / Richard Overy",
+        "작성일": "1980 / 2011",
+        "URL 또는 식별자": "Allen Lane / Europa",
+        "페이지·표·문서번호": "원문 영국 항공생산 대독 추월(1940)·호커 시들리 4만 기·롤스로이스 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Secret Underground Cities (코셤·드레이클로 지하공장) / Spitfire: The History / Rolls-Royce and the Merlin / Shadow Factories",
+      "author": "Nick McCamley / Eric Morgan & Edward Shacklady / Peter Pugh / Sebastian Ritchie",
+      "date": "1997 ~ 2000",
+      "url_or_id": "Pen & Sword / Key Publishing / Icon Books / Frank Cass",
+      "locator": "원문 코셤 스프링 쿼리·드레이클로·캐슬 브롬위치 11,989기·포드 30,428대 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Secret Underground Cities (코셤·드레이클로 지하공장) / Spitfire: The History / Rolls-Royce and the Merlin / Shadow Factories",
+        "작성 주체": "Nick McCamley / Eric Morgan & Edward Shacklady / Peter Pugh / Sebastian Ritchie",
+        "작성일": "1997 ~ 2000",
+        "URL 또는 식별자": "Pen & Sword / Key Publishing / Icon Books / Frank Cass",
+        "페이지·표·문서번호": "원문 코셤 스프링 쿼리·드레이클로·캐슬 브롬위치 11,989기·포드 30,428대 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Vickers: Against the Odds / Shipbuilders to the World (Harland & Wolff) / John Brown & Co. / British Warship Design",
+      "author": "Harold Evans / Michael Moss & John Hume / Ian Johnston / D. K. Brown",
+      "date": "1978 ~ 2000",
+      "url_or_id": "Hodder & Stoughton / Blackstaff / Chatham",
+      "locator": "원문 비커스 배로 잠수함·할랜드 앤드 울프 140척/전차 500대·클라이드뱅크 대공습 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Vickers: Against the Odds / Shipbuilders to the World (Harland & Wolff) / John Brown & Co. / British Warship Design",
+        "작성 주체": "Harold Evans / Michael Moss & John Hume / Ian Johnston / D. K. Brown",
+        "작성일": "1978 ~ 2000",
+        "URL 또는 식별자": "Hodder & Stoughton / Blackstaff / Chatham",
+        "페이지·표·문서번호": "원문 비커스 배로 잠수함·할랜드 앤드 울프 140척/전차 500대·클라이드뱅크 대공습 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The War at Sea 1939–1945 (Vols. I–III) & The Royal Dockyards during the Second World War",
+      "author": "S. W. Roskill / Philip MacDougall",
+      "date": "1954 ~ 1989",
+      "url_or_id": "HMSO / Shire / Naval Institute Press",
+      "locator": "원문 왕립조선창(포츠머스·데번포트·채텀·로사이스·몰타) 수리 실적·호위함 건조 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vols. I–III) & The Royal Dockyards during the Second World War",
+        "작성 주체": "S. W. Roskill / Philip MacDougall",
+        "작성일": "1954 ~ 1989",
+        "URL 또는 식별자": "HMSO / Shire / Naval Institute Press",
+        "페이지·표·문서번호": "원문 왕립조선창(포츠머스·데번포트·채텀·로사이스·몰타) 수리 실적·호위함 건조 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The National Archives (TNA Kew AVIA 15 MAP / SUPP 14 MOS / ADM 1·116 Admiralty / BT 87) & IWM / RAF Museum Archives",
+      "author": "MAP / MOS / Admiralty / IWM",
+      "date": "1936 ~ 1945",
+      "url_or_id": "TNA Kew AVIA 15 · SUPP 14 · ADM 116 · IWM",
+      "locator": "원문 기업별 월간 납품 장부·섀도 팩토리 계약서·공습 피해 보고서 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The National Archives (TNA Kew AVIA 15 MAP / SUPP 14 MOS / ADM 1·116 Admiralty / BT 87) & IWM / RAF Museum Archives",
+        "작성 주체": "MAP / MOS / Admiralty / IWM",
+        "작성일": "1936 ~ 1945",
+        "URL 또는 식별자": "TNA Kew AVIA 15 · SUPP 14 · ADM 116 · IWM",
+        "페이지·표·문서번호": "원문 기업별 월간 납품 장부·섀도 팩토리 계약서·공습 피해 보고서 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "British War Production & Statistical Digest of the War (History of the Second World War: UK Civil Series 공식 정사)",
+      "author": "M. M. Postan / Central Statistical Office (CSO)",
+      "date": "1951 / 1952",
+      "url_or_id": "HMSO (영국 공식 전시 통계·생산 정사)",
+      "locator": "원문 본토 전차 24,800~27,896대·차량·조강 7,500만 톤·영연방 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "British War Production & Statistical Digest of the War (History of the Second World War: UK Civil Series 공식 정사)",
+        "작성 주체": "M. M. Postan / Central Statistical Office (CSO)",
+        "작성일": "1951 / 1952",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 통계·생산 정사)",
+        "페이지·표·문서번호": "원문 본토 전차 24,800~27,896대·차량·조강 7,500만 톤·영연방 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Factories and Plant / Labour in the Munitions Industries & Britain's War Machine",
+      "author": "William Hornby / P. Inman / David Edgerton",
+      "date": "1957 / 1958 / 2011",
+      "url_or_id": "HMSO / Allen Lane",
+      "locator": "원문 ROF 40~44개소 고용 30만~35만 명·여성 비율·셰필드 특수강·ICI 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Factories and Plant / Labour in the Munitions Industries & Britain's War Machine",
+        "작성 주체": "William Hornby / P. Inman / David Edgerton",
+        "작성일": "1957 / 1958 / 2011",
+        "URL 또는 식별자": "HMSO / Allen Lane",
+        "페이지·표·문서번호": "원문 ROF 40~44개소 고용 30만~35만 명·여성 비율·셰필드 특수강·ICI 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Great Tank Scandal / Universal Tank / Vauxhall & Bedford at War / British Armoured Cars",
+      "author": "David Fletcher / Kenneth Ullyett / George Forty",
+      "date": "1989 ~ 1998",
+      "url_or_id": "HMSO (Bovington Tank Museum) / Ian Allan",
+      "locator": "원문 너필드·복스홀 처칠 5,640대·베드퍼드 25만 대·레일랜드/BRCW·다임러 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Great Tank Scandal / Universal Tank / Vauxhall & Bedford at War / British Armoured Cars",
+        "작성 주체": "David Fletcher / Kenneth Ullyett / George Forty",
+        "작성일": "1989 ~ 1998",
+        "URL 또는 식별자": "HMSO (Bovington Tank Museum) / Ian Allan",
+        "페이지·표·문서번호": "원문 너필드·복스홀 처칠 5,640대·베드퍼드 25만 대·레일랜드/BRCW·다임러 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The Royal Ordnance Factories / BSA: The Complete Story / The Sten Machine Carbine",
+      "author": "Ian Hay / Ryton / Peter Laidler",
+      "date": "1949 ~ 2000",
+      "url_or_id": "HMSO / Crowood / Collector Grade",
+      "locator": "원문 ROF 초리·브리젠드 고용, BSA 스몰 히스 피폭·67개소 분산, 스텐 375만~400만 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The Royal Ordnance Factories / BSA: The Complete Story / The Sten Machine Carbine",
+        "작성 주체": "Ian Hay / Ryton / Peter Laidler",
+        "작성일": "1949 ~ 2000",
+        "URL 또는 식별자": "HMSO / Crowood / Collector Grade",
+        "페이지·표·문서번호": "원문 ROF 초리·브리젠드 고용, BSA 스몰 히스 피폭·67개소 분산, 스텐 375만~400만 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Imperial Chemical Industries: A History (Vol. II, 1926–1952) / GEC / BTM & The Bombe",
+      "author": "W. J. Reader / Robert Jones & Oliver Marriott / John Keen",
+      "date": "1975 ~ 2003",
+      "url_or_id": "Oxford Univ. Press / Weidenfeld / Bletchley Park Trust",
+      "locator": "원문 ICI 아디어·빌링엄·Tube Alloys, GEC 마그네트론·BTM 레치워스 봄브 211대 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Imperial Chemical Industries: A History (Vol. II, 1926–1952) / GEC / BTM & The Bombe",
+        "작성 주체": "W. J. Reader / Robert Jones & Oliver Marriott / John Keen",
+        "작성일": "1975 ~ 2003",
+        "URL 또는 식별자": "Oxford Univ. Press / Weidenfeld / Bletchley Park Trust",
+        "페이지·표·문서번호": "원문 ICI 아디어·빌링엄·Tube Alloys, GEC 마그네트론·BTM 레치워스 봄브 211대 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "History of the Department of Munitions and Supply (Canada) / The Role of Science and Industry (Australia) / India's War (TISCO · Ishapore)",
+      "author": "J. de N. Kennedy / D. P. Mellor / Srinath Raghavan",
+      "date": "1950 / 1958 / 2016",
+      "url_or_id": "King's Printer Ottawa / AWM Canberra / Allen Lane",
+      "locator": "원문 캐나다 CMP 트럭 41만~50만 대·존 잉글리스·호주 CAC/리스고·인도 TISCO/이샤포르 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "History of the Department of Munitions and Supply (Canada) / The Role of Science and Industry (Australia) / India's War (TISCO · Ishapore)",
+        "작성 주체": "J. de N. Kennedy / D. P. Mellor / Srinath Raghavan",
+        "작성일": "1950 / 1958 / 2016",
+        "URL 또는 식별자": "King's Printer Ottawa / AWM Canberra / Allen Lane",
+        "페이지·표·문서번호": "원문 캐나다 CMP 트럭 41만~50만 대·존 잉글리스·호주 CAC/리스고·인도 TISCO/이샤포르 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The National Archives (TNA Kew SUPP 14 MOS / LAB 8 / BT 87) & Library and Archives Canada / AWM / National Archives of India",
+      "author": "MOS / Ministry of Labour / Commonwealth Archives",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew SUPP 14 · LAB 8 · LAC · AWM",
+      "locator": "원문 ROF 월별 출고·민간 계약서·영연방 군수공급 장부 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The National Archives (TNA Kew SUPP 14 MOS / LAB 8 / BT 87) & Library and Archives Canada / AWM / National Archives of India",
+        "작성 주체": "MOS / Ministry of Labour / Commonwealth Archives",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew SUPP 14 · LAB 8 · LAC · AWM",
+        "페이지·표·문서번호": "원문 ROF 월별 출고·민간 계약서·영연방 군수공급 장부 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-367",
+      "doc_id": "GB_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1TPImm6Tu2iClhk0eBDOgf3IbKY4deLmtubJ4ujPaFds/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-367",
+      "doc_id": "GB_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1ILpgC3y39cY2pxtt5EXeqPcWDxncfN2_4Z5Uz0jNwIc/edit"
+      }
+    }
+  ]
+}

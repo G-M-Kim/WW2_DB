@@ -1,0 +1,849 @@
+{
+  "doc_id": "JP_01-tanks",
+  "seq": 89,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "560178aa6fb7bcdc"
+    },
+    {
+      "title": "JP_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "3616657c7614d0c7"
+    },
+    {
+      "title": "JP_01-tanks_part3",
+      "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "1efda592844d8add"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-572",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S1",
+        "P1-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-572 (원문검증필요):** 방위연구소 전사총서 『陸軍軍戦備』(P1-S4), 아시아역사자료센터(JACAR) 육군병기행정본부 연도별 생산표, 미 육군 TM-E 30-480(P1-S1), 하라 토미오 『日本の戦車』(P1-S5) 원문 직접 대조를 통해 경장갑차·경전차의 공장별·연도별 생산량 및 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-573",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-573 (검증 대기):** Part 1 수록 경장갑차 5개 기종군 및 경전차 7개 기종군의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-574",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-574 (수치 불일치):** 95식 하고(2,300 vs 2,375대), 94식(823 vs 843대), 97식 테케(557 vs 593~616대), 2식 케토(29 vs 34대)의 화학·관측 파생형 및 수출분 집계 기준 교차검증과 노몬한·슬림강·사이판·슈무슈섬 전투 기갑 손실 세부 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-576",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S7",
+        "P2-S1",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-576 (원문검증필요):** 방위연구소 전사총서 『陸軍軍戦備』(P2-S4), 미 육군 병기국 아베딘 성능시험장 노획 전차 보고서(P2-S7, NARA RG 156), TM-E 30-480(P2-S1), 하라 토미오 『日本の戦車』(P2-S5) 원문 직접 대조를 통해 중형전차·수륙양용전차의 연도별 생산표·47mm/75mm 관통 사표의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-577",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-577 (검증 대기):** Part 2 수록 제식 중형전차 6개 기종군, 시제 중형전차 4개 기종군, 해군 수륙양용전차·육군 SR 시제전차 4개 기종군(총 14개 항목)의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-578",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-578 (수치 불일치):** 89식 갑/을 비중(220:184 vs 113:291), 97식 신포탑 신규·개조 합산 기준, 3식 치누(144 vs 166대)·3식 치누 개 실차 완성 여부, 특2식 카미(180~184대)·특3식 카치(12 vs 19대) 생산량 및 루손 산마누엘/무뇨스 전투 미·일 전차 손실 1차 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-579",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "linked_sources": [
+        "P3-S4",
+        "P3-S7",
+        "P3-S1",
+        "P3-S5",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-579 (원문검증필요):** 방위연구소 전사총서 『陸軍軍戦備』(P3-S4), 미국 전략폭격조사단 보고서 No. 53(P3-S7, NARA RG 243), TM-E 30-480(P3-S1), 하라 토미오 『日本の戦車』(P3-S5), 미쓰비시 오이 차 원문 도면(P3-S8) 직접 대조를 통해 연도별 생산표·자주포/중전차 제원의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-580",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-580 (검증 대기):** Part 3 수록 제식 자주포·포전차 6개 기종군, 시제 자주포·구축전차 4개 기종군, 중전차·초중전차 3개 기종군(총 13개 항목) 및 노획전차군의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-581",
+      "doc_id": "JP_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-581 (수치 불일치):** 호니 I/II(합산 80 vs 124대)·호니 III(31 vs 41대)·호로(12 vs 25대)·호리 착공 여부·4식 분진포차 수량, 일본 전시 전체 전차·자주포 총생산량(표준 6,400~6,515대 vs 광의 ~7,400대)의 탱켓·해군 내화정·개조차 산입 기준 및 노획 M3 스튜어트 실전 투입 대수 1차 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미국 육군성 (US War Department)",
+      "date": "1944-09-15 (1945 개정)",
+      "url_or_id": "NARA / US Army TM-E 30-480",
+      "locator": "Ch. IX (Tanks, Tankettes and Armored Cars)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미국 육군성 (US War Department)",
+        "작성일": "1944-09-15 (1945 개정)",
+        "URL 또는 식별자": "NARA / US Army TM-E 30-480",
+        "페이지·표·문서번호": "Ch. IX (Tanks, Tankettes and Armored Cars)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Japanese Tanks 1939–45 (New Vanguard 137)",
+      "author": "Steven J. Zaloga (Osprey Publishing)",
+      "date": "2007",
+      "url_or_id": "ISBN 978-1-84603-091-8",
+      "locator": "전권 (경장갑차·경전차 개발사·생산량·전술 평가)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 (New Vanguard 137)",
+        "작성 주체": "Steven J. Zaloga (Osprey Publishing)",
+        "작성일": "2007",
+        "URL 또는 식별자": "ISBN 978-1-84603-091-8",
+        "페이지·표·문서번호": "전권 (경장갑차·경전차 개발사·생산량·전술 평가)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Japanese Armor Vol. 1 & Vol. 2",
+      "author": "Andrzej Tomczyk (AJ Press)",
+      "date": "2002",
+      "url_or_id": "ISBN 83-7237-097-4 / 83-7237-111-3",
+      "locator": "Vol. 1~2 (92식·94식·95식·97식·98식·2식·4식 제원표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Japanese Armor Vol. 1 & Vol. 2",
+        "작성 주체": "Andrzej Tomczyk (AJ Press)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 83-7237-097-4 / 83-7237-111-3",
+        "페이지·표·문서번호": "Vol. 1~2 (92식·94식·95식·97식·98식·2식·4식 제원표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1979",
+      "url_or_id": "아사구모 신문사 전사총서 제99권",
+      "locator": "육군 강재 배당 및 연도별 전차 생산 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제99권",
+        "페이지·표·문서번호": "육군 강재 배당 및 연도별 전차 생산 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "日本の戦車 (일본의 전차)",
+      "author": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+      "date": "1961 (1978 개정)",
+      "url_or_id": "出版協同社 (출판협동사)",
+      "locator": "공랭 디젤·하라식 현가장치·명명법 및 각 기종 개발 경위",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "日本の戦車 (일본의 전차)",
+        "작성 주체": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+        "작성일": "1961 (1978 개정)",
+        "URL 또는 식별자": "出版協同社 (출판협동사)",
+        "페이지·표·문서번호": "공랭 디젤·하라식 현가장치·명명법 및 각 기종 개발 경위",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+      "author": "Leland Ness (HarperCollins)",
+      "date": "2002",
+      "url_or_id": "ISBN 0-00-711228-9",
+      "locator": "Japan Section (pp. 135-145, 생산 집계표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+        "작성 주체": "Leland Ness (HarperCollins)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 0-00-711228-9",
+        "페이지·표·문서번호": "Japan Section (pp. 135-145, 생산 집계표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Nomonhan: Japan Against Russia, 1939",
+      "author": "Alvin D. Coox (Stanford University Press)",
+      "date": "1985",
+      "url_or_id": "ISBN 978-0-8047-1835-6",
+      "locator": "제1전차단(안오카 지대) 전투 경과 및 손실 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Nomonhan: Japan Against Russia, 1939",
+        "작성 주체": "Alvin D. Coox (Stanford University Press)",
+        "작성일": "1985",
+        "URL 또는 식별자": "ISBN 978-0-8047-1835-6",
+        "페이지·표·문서번호": "제1전차단(안오카 지대) 전투 경과 및 손실 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "일본 육군병기행정본부 전차 관련 공문서군 및 미·영 전후 노획 사진 카탈로그",
+      "author": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+      "date": "1931~1945",
+      "url_or_id": "JACAR / NARA RG 111·127 / IWM Catalog",
+      "locator": "탱켓·경전차 연도별 생산표 및 기종별 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "일본 육군병기행정본부 전차 관련 공문서군 및 미·영 전후 노획 사진 카탈로그",
+        "작성 주체": "NIDS(JACAR) / NARA (RG 111, RG 127) / IWM",
+        "작성일": "1931~1945",
+        "URL 또는 식별자": "JACAR / NARA RG 111·127 / IWM Catalog",
+        "페이지·표·문서번호": "탱켓·경전차 연도별 생산표 및 기종별 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미국 육군성 (US War Department)",
+      "date": "1944-09-15 (1945 개정)",
+      "url_or_id": "NARA / US Army TM-E 30-480",
+      "locator": "Ch. IX (Medium Tanks & Amphibious Tanks)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미국 육군성 (US War Department)",
+        "작성일": "1944-09-15 (1945 개정)",
+        "URL 또는 식별자": "NARA / US Army TM-E 30-480",
+        "페이지·표·문서번호": "Ch. IX (Medium Tanks & Amphibious Tanks)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Japanese Tanks 1939–45 (New Vanguard 137)",
+      "author": "Steven J. Zaloga (Osprey Publishing)",
+      "date": "2007",
+      "url_or_id": "ISBN 978-1-84603-091-8",
+      "locator": "전권 (중형전차 89식~5식·특2/3/4식 내화정·전투사)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 (New Vanguard 137)",
+        "작성 주체": "Steven J. Zaloga (Osprey Publishing)",
+        "작성일": "2007",
+        "URL 또는 식별자": "ISBN 978-1-84603-091-8",
+        "페이지·표·문서번호": "전권 (중형전차 89식~5식·특2/3/4식 내화정·전투사)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Japanese Armor Vol. 2, Vol. 3 & Vol. 4",
+      "author": "Andrzej Tomczyk (AJ Press)",
+      "date": "2002~2005",
+      "url_or_id": "ISBN 83-7237-111-3 / 83-7237-128-8 / 83-7237-167-9",
+      "locator": "Vol. 2~4 (89식·97식 치하/개·1식·3식·4식·5식·내화정 상세 제원)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Japanese Armor Vol. 2, Vol. 3 & Vol. 4",
+        "작성 주체": "Andrzej Tomczyk (AJ Press)",
+        "작성일": "2002~2005",
+        "URL 또는 식별자": "ISBN 83-7237-111-3 / 83-7237-128-8 / 83-7237-167-9",
+        "페이지·표·문서번호": "Vol. 2~4 (89식·97식 치하/개·1식·3식·4식·5식·내화정 상세 제원)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1979",
+      "url_or_id": "아사구모 신문사 전사총서 제99권",
+      "locator": "1식·3식·4식 중형전차 생산 계획·강재 배당 및 본토결전 배치",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제99권",
+        "페이지·표·문서번호": "1식·3식·4식 중형전차 생산 계획·강재 배당 및 본토결전 배치",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "日本の戦車 (일본의 전차)",
+      "author": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+      "date": "1961 (1978 개정)",
+      "url_or_id": "出版協同社 (출판협동사)",
+      "locator": "89식 디젤화·97식/신포탑·치토/치리·해군 내화정 개발 경위",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "日本の戦車 (일본의 전차)",
+        "작성 주체": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+        "작성일": "1961 (1978 개정)",
+        "URL 또는 식별자": "出版協同社 (출판협동사)",
+        "페이지·표·문서번호": "89식 디젤화·97식/신포탑·치토/치리·해군 내화정 개발 경위",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+      "author": "Leland Ness (HarperCollins)",
+      "date": "2002",
+      "url_or_id": "ISBN 0-00-711228-9",
+      "locator": "Japan Section (pp. 135-145, 중형·수륙양용전차 생산표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+        "작성 주체": "Leland Ness (HarperCollins)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 0-00-711228-9",
+        "페이지·표·문서번호": "Japan Section (pp. 135-145, 중형·수륙양용전차 생산표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "US Army Ordnance Technical Intelligence Reports (Captured Japanese Armor & 47mm AT Tests)",
+      "author": "미국 육군 병기국 (US Army Ordnance Department)",
+      "date": "1944~1946",
+      "url_or_id": "NARA RG 156 / Aberdeen Proving Ground Reports",
+      "locator": "97식 신포탑 치하 47mm 관통 시험 및 아베딘 노획 5식 치리 조사",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "US Army Ordnance Technical Intelligence Reports (Captured Japanese Armor & 47mm AT Tests)",
+        "작성 주체": "미국 육군 병기국 (US Army Ordnance Department)",
+        "작성일": "1944~1946",
+        "URL 또는 식별자": "NARA RG 156 / Aberdeen Proving Ground Reports",
+        "페이지·표·문서번호": "97식 신포탑 치하 47mm 관통 시험 및 아베딘 노획 5식 치리 조사",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Nomonhan: Japan Against Russia, 1939",
+      "author": "Alvin D. Coox (Stanford University Press)",
+      "date": "1985",
+      "url_or_id": "ISBN 978-0-8047-1835-6",
+      "locator": "제1전차단 89식·97식 치하 전투 및 손실 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Nomonhan: Japan Against Russia, 1939",
+        "작성 주체": "Alvin D. Coox (Stanford University Press)",
+        "작성일": "1985",
+        "URL 또는 식별자": "ISBN 978-0-8047-1835-6",
+        "페이지·표·문서번호": "제1전차단 89식·97식 치하 전투 및 손실 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Triumph in the Philippines (US Army in WWII) & Saipan: The Beginning of the End (USMC)",
+      "author": "Robert Ross Smith / Carl W. Hoffman",
+      "date": "1963 / 1950",
+      "url_or_id": "US Army CMH Pub 5-10-1 / USMC Historical Monograph",
+      "locator": "루손 산마누엘·무뇨스 제2전차사단 교전 및 사이판 해안 카미 역상륙 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Triumph in the Philippines (US Army in WWII) & Saipan: The Beginning of the End (USMC)",
+        "작성 주체": "Robert Ross Smith / Carl W. Hoffman",
+        "작성일": "1963 / 1950",
+        "URL 또는 식별자": "US Army CMH Pub 5-10-1 / USMC Historical Monograph",
+        "페이지·표·문서번호": "루손 산마누엘·무뇨스 제2전차사단 교전 및 사이판 해안 카미 역상륙 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미국 육군성 (US War Department)",
+      "date": "1944-09-15 (1945 개정)",
+      "url_or_id": "NARA / US Army TM-E 30-480",
+      "locator": "Ch. IX (Self-Propelled Guns & Captured Tanks)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미국 육군성 (US War Department)",
+        "작성일": "1944-09-15 (1945 개정)",
+        "URL 또는 식별자": "NARA / US Army TM-E 30-480",
+        "페이지·표·문서번호": "Ch. IX (Self-Propelled Guns & Captured Tanks)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Japanese Tanks 1939–45 (New Vanguard 137)",
+      "author": "Steven J. Zaloga (Osprey Publishing)",
+      "date": "2007",
+      "url_or_id": "ISBN 978-1-84603-091-8",
+      "locator": "전권 (자주포 호니/호이/호로/나토/호리·중전차·연도별 생산표·총평)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 (New Vanguard 137)",
+        "작성 주체": "Steven J. Zaloga (Osprey Publishing)",
+        "작성일": "2007",
+        "URL 또는 식별자": "ISBN 978-1-84603-091-8",
+        "페이지·표·문서번호": "전권 (자주포 호니/호이/호로/나토/호리·중전차·연도별 생산표·총평)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Japanese Armor Vol. 3, Vol. 4 & Vol. 5",
+      "author": "Andrzej Tomczyk (AJ Press)",
+      "date": "2003~2007",
+      "url_or_id": "ISBN 83-7237-128-8 / 83-7237-167-9 / 978-83-7237-179-9",
+      "locator": "Vol. 3~5 (포전차·자주포·95식 중전차·노획전차 상세 제원)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Japanese Armor Vol. 3, Vol. 4 & Vol. 5",
+        "작성 주체": "Andrzej Tomczyk (AJ Press)",
+        "작성일": "2003~2007",
+        "URL 또는 식별자": "ISBN 83-7237-128-8 / 83-7237-167-9 / 978-83-7237-179-9",
+        "페이지·표·문서번호": "Vol. 3~5 (포전차·자주포·95식 중전차·노획전차 상세 제원)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1979",
+      "url_or_id": "아사구모 신문사 전사총서 제99권",
+      "locator": "1931~1945 연도별 전차·자주포 생산량 및 육군 강재 배당 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "戦史叢書 陸軍軍戦備 (전사총서 육군군전비)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1979",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제99권",
+        "페이지·표·문서번호": "1931~1945 연도별 전차·자주포 생산량 및 육군 강재 배당 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "日本の戦車 (일본의 전차)",
+      "author": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+      "date": "1961 (1978 개정)",
+      "url_or_id": "出版協同社 (출판협동사)",
+      "locator": "91식/95식 중전차·호니/호이/호로/나토/호리·오이 초중전차 개발사",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "日本の戦車 (일본의 전차)",
+        "작성 주체": "하라 토미오(原乙未生) · 다케우치 아키라(竹内昭)",
+        "작성일": "1961 (1978 개정)",
+        "URL 또는 식별자": "出版協同社 (출판협동사)",
+        "페이지·표·문서번호": "91식/95식 중전차·호니/호이/호로/나토/호리·오이 초중전차 개발사",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+      "author": "Leland Ness (HarperCollins)",
+      "date": "2002",
+      "url_or_id": "ISBN 0-00-711228-9",
+      "locator": "Japan Section (pp. 135-145, 5대국 비교 및 기종별 생산 집계)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Jane's World War II Tanks and Fighting Vehicles: The Complete Guide",
+        "작성 주체": "Leland Ness (HarperCollins)",
+        "작성일": "2002",
+        "URL 또는 식별자": "ISBN 0-00-711228-9",
+        "페이지·표·문서번호": "Japan Section (pp. 135-145, 5대국 비교 및 기종별 생산 집계)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946-12",
+      "url_or_id": "NARA RG 243 / USSBS Pacific War Report 53",
+      "locator": "일본 전시 철강·병기·전차 생산 추이 및 1942년 이후 감산 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946-12",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Pacific War Report 53",
+        "페이지·표·문서번호": "일본 전시 철강·병기·전차 생산 추이 및 1942년 이후 감산 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "미쓰비시 중공업 도쿄기기 제작소 '오이(オイ) 차' 원문 설계도면·주행일지 공개 자료 (무라타 시게오 유품 / FineMolds 공개)",
+      "author": "미쓰비시 중공업 설계주임 무라타 시게오(村田重夫) / 다키자와 아키라 해설",
+      "date": "1941~1943 (2014~2015 공개)",
+      "url_or_id": "아머 모델링(Armour Modelling) · 파인몰즈 공개 아카이브",
+      "locator": "150톤급(구칭 120톤형) 오이 차 1943-08 사가미 주행시험 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "미쓰비시 중공업 도쿄기기 제작소 '오이(オイ) 차' 원문 설계도면·주행일지 공개 자료 (무라타 시게오 유품 / FineMolds 공개)",
+        "작성 주체": "미쓰비시 중공업 설계주임 무라타 시게오(村田重夫) / 다키자와 아키라 해설",
+        "작성일": "1941~1943 (2014~2015 공개)",
+        "URL 또는 식별자": "아머 모델링(Armour Modelling) · 파인몰즈 공개 아카이브",
+        "페이지·표·문서번호": "150톤급(구칭 120톤형) 오이 차 1943-08 사가미 주행시험 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Triumph in the Philippines (US Army in WWII)",
+      "author": "Robert Ross Smith (US Army CMH)",
+      "date": "1963",
+      "url_or_id": "US Army CMH Pub 5-10-1",
+      "locator": "루손 제2전차사단 호니 I·호로·노획 M3 스튜어트 교전 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_01-tanks_part3",
+        "drive_url": "https://docs.google.com/document/d/11OZboX1voNgSA-TJ_zNsowj_rV6WVOMg242HC_iaI80/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Triumph in the Philippines (US Army in WWII)",
+        "작성 주체": "Robert Ross Smith (US Army CMH)",
+        "작성일": "1963",
+        "URL 또는 식별자": "US Army CMH Pub 5-10-1",
+        "페이지·표·문서번호": "루손 제2전차사단 호니 I·호로·노획 M3 스튜어트 교전 기록",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-575",
+      "doc_id": "JP_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/18jrep5bXjyRoZUPQ7WXahj2olAEAVm-JVrC2SLhIevw/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-575",
+      "doc_id": "JP_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "JP_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1eQCIkay6qRrUym7d3_HVQEa9kwLttkoMMMzWadGtY5g/edit"
+      }
+    }
+  ]
+}

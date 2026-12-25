@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-968",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_18-air-bases-start",
+  "topic": "SU-AIR-15(254개 신규 공사 비행장)·SU-AIR-16(내륙 예비망) null 정량 보강 및 1941-06-22 개전 첫날 손실·배치 기체 수 대조",
+  "detail": "SU-AIR-15(1941-06-22 기준 190~254개 신규 비행장 중 실제 완공·이착륙 가능 개소 수 19~40 vs 60+ 괴리 → null); SU-AIR-16(내륙 군관구 순수 군용 활주로·수용 정원 미확보 → null); 1941-06-22 개전 첫날 손실(소련 공식 ~1,200기 vs 독일 루프트바페 1,811기 주장); 서부 5개 군관구 배치 기체 수(작전 가용 7,133~7,700 vs 총보유 9,200~9,900기+)",
+  "method": "TsAMO RF Fond 35(소련 공군본부 1941-06 비행장대장) 및 GARF Fond 9401(ГУАС НКВД 공정 보고서) 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-968_verified.md"
+}

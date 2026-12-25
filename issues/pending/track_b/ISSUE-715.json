@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-715",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_01-tanks_part1",
+  "topic": "IT_01-tanks_part1 핵심 1차·공식 전사(USSME) 및 학술서 원문 세부 페이지·ISBN 대조",
+  "detail": "P1-S1(Pignato & Cappellano USSME Vol. 1~2), P1-S2(Cappellano & Battistelli Osprey NV 191), P1-S3(Riccio), P1-S8(USSME 동부전선 전사), P1-S9(Ceva & Curami USSME) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USSME 공식 전사·피아트-안살도 출고 대장 원문 직접 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/italy/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-715_verified.md"
+}

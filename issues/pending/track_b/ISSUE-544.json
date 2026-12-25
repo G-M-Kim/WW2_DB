@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-544",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_16-industrial-centers-start",
+  "topic": "1939 제조업 센서스 및 WPB 지역별 계약 원표(본토 18개 공업단지 고용·부가가치) 대조",
+  "detail": "디트로이트(45~55만)·피츠버그(40~50만)·뉴욕-필라델피아(55~65만/전체 120만+)·시카고-게리(45~55만)·남부 캘리포니아(18~22만) 등 18개 거점 1941-12 시점 상시 고용 인력(지표 B)을 메타데이터 확인 상태로 수록",
+  "method": "16th Census Manufactures 1939(Vol. I–III, S1) 및 WPB Geographic Distribution of War Supply Contracts(S2) 원문 표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-544_verified.md"
+}

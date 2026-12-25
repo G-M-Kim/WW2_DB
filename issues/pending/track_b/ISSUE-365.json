@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-365",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_10-speech-videos",
+  "topic": "1942 노먼 셸리 대역 음반 및 1940-06-04 알바 리델 BBC 뉴스 낭독 원문 대조",
+  "detail": "1942년 배우 노먼 셸리의 영국문화원(British Council) 미국 수출용 처칠 대역 녹음 관련 BBC WAC(Caversham) 서신 및 1940-06-04 밤 9시 BBC 아나운서 알바 리델(Alvar Lidell) 낭독 스크립트 원문 미대조",
+  "method": "BBC Written Archives Centre(S7) 및 Langworth·Toye(S2) 인용 1차 기록 원문 직접 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-365_verified.md"
+}

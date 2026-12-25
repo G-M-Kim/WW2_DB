@@ -1,0 +1,714 @@
+{
+  "doc_id": "FR_07-combat-personnel",
+  "seq": 29,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "51e9e63b03af90b6"
+    },
+    {
+      "title": "FR_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "b4b37b5b824d980d"
+    },
+    {
+      "title": "FR_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "96ae8940179bf59b"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-204",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-204: Part 1 수록 제3공화국 본토 육군(10개 항목 11명) 및 자유프랑스·재건 해방군·비시 대조(10개 항목 11명) 총 20개 항목(22명)의 정확한 보직 취임·해임일, 리옴/고등법원 판결문 원문 및 주요 저작(May, Horne, Jackson, Frieser, Muracciole, Paxton, Notin, Miot, SHD 인사기록) 페이지 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-205",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-205: Part 1 수록 프랑스 육군 지휘관·전차 영웅 20개 항목(22명)의 공식 아카이브 사진 식별자(ECPAD, SHD Vincennes, Musée de l'Ordre de la Libération, IWM, NARA 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-206",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-206: 1940-05-16 스톤 전투 피에르 비요트 'Eure'호 전과와 독일 제8전차연대 KTB 손실 대조, 1940-06 알프스군 사상자, 1944년 이탈리아 마로키나테(Marocchinate) 프랑스 군법회의 대 이탈리아 피해 통계 및 1944년 가을 제1군 '백인화(Blanchiment)' 1차 명령서 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-207",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-207: Part 2 수록 프랑스 해군 제독·지휘관 11개 항목(13명: 다르랑·장술·라보르드·아브리알·고드프루아·뮈즐리에·오부아노·다르장리외·르모니에·레르미니에·루슬로·르바쇠르·키페르) 및 공군 수뇌부·항공 에이스 10개 항목(12명: 뷔유맹·발랭·클로스테르망·알베르·드모제·마랭 라 메슬레·르 글로앙·무쇼트·드 라 푸아프·앙드리외·르페브르·마리도르)의 정확한 보직·수훈·전사일, 1946~47 고등법원 판결문 및 주요 문헌(Auphan & Mordal, Paxton, Jordan & Dumas, Shores & Williams, Ehrengardt, Courrière, SHD Marine/Air) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-208",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-208: Part 2 수록 프랑스 해군·공군 지휘관 및 에이스 21개 항목(25명)의 공식 아카이브 사진 식별자(ECPAD, SHD Marine/Air, Musée de l'Ordre de la Libération, IWM, NARA, Musée Normandie-Niémen 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-209",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-209: 피에르 클로스테르망 공인 33기 대 RAF Combat Reports 원문 교차검증, 1940-07-03 메르스엘케비르 장술 제독 암호 전문 원문 대조, 1942-11-27 툴롱 자침 정확한 함정 목록(73~90여 척 편차) 및 노르망디-니에멘 273기 전과 대 독일 루프트바페 손실 기록(BA-MA) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-210",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-210: Part 3 수록 본토 레지스탕스·BCRA/SOE 전투 지휘관 12개 항목(15명: 롤-탕기·파비앙·갱구앵·모렐·로망-프티·위에·프레르·뢰베르·프르네·샤방-델마스·파시·레미·마누시앙·브누아·보렐·레비·오브리악 부부) 및 대독 부역 군사조직 대조 4개 항목(5명: 다르낭·퓌오·페네·투비에·바송피에르)의 정확한 보직·체포·판결일 및 주요 문헌(Wieviorka, Kedward, Paxton, Rousso, Foot, SHD GR 16 P, Archives nationales 3 W, UK TNA HS 9) 원문 페이지 직접 열람 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-211",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-211: Part 3 수록 본토 레지스탕스·BCRA/SOE 및 부역 군사조직 인물 16개 항목(20명)의 공식 아카이브 사진 식별자(ECPAD, SHD, Musée de la Libération de Paris, Musée de la Résistance nationale, Ordre de la Libération, Archives nationales, IWM, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-212",
+      "doc_id": "FR_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-212: 1944년 FFI 무장 병력 시계열 집계(10만 vs 30~40만), 1944-07 베르코르 고원 희생자(600~840명) 세부 내역, 밀리스·LVF·SS 샤를마뉴 중복 제거 순인원, 해방기 숙청(Épuration) IHTP 전국 통계(약 9,000~10,500명) 및 1945-04-29 앙리 페네 기사철십자훈장 BA-MA 원부 등재 여부 1차 사료 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Strange Victory: Hitler's Conquest of France / To Lose a Battle: France 1940 (가믈랭·베이강·조르주·비요트·욍치제·코라프 지휘 체계 분석)",
+      "author": "Ernest R. May / Alistair Horne",
+      "date": "1969 / 2000",
+      "url_or_id": "Hill and Wang / Macmillan",
+      "locator": "뱅센-라 페르테 이중 지휘·1940-05-19 해임·05-21 비요트 사고 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Strange Victory: Hitler's Conquest of France / To Lose a Battle: France 1940 (가믈랭·베이강·조르주·비요트·욍치제·코라프 지휘 체계 분석)",
+        "작성 주체": "Ernest R. May / Alistair Horne",
+        "작성일": "1969 / 2000",
+        "URL 또는 식별자": "Hill and Wang / Macmillan",
+        "페이지·표·문서번호": "뱅센-라 페르테 이중 지휘·1940-05-19 해임·05-21 비요트 사고 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Fall of France: The Nazi Invasion of 1940 / The Blitzkrieg Legend (프리우 아뉘전·올리 알프스군·피에르 비요트 스톤 전투·코라프 재평가)",
+      "author": "Julian Jackson / Karl-Heinz Frieser",
+      "date": "2003 / 2005",
+      "url_or_id": "Oxford University Press / Naval Institute Press",
+      "locator": "스톤 전투 'Eure'호 대 독일 제8전차연대 KTB 대조·알프스군 병력 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Fall of France: The Nazi Invasion of 1940 / The Blitzkrieg Legend (프리우 아뉘전·올리 알프스군·피에르 비요트 스톤 전투·코라프 재평가)",
+        "작성 주체": "Julian Jackson / Karl-Heinz Frieser",
+        "작성일": "2003 / 2005",
+        "URL 또는 식별자": "Oxford University Press / Naval Institute Press",
+        "페이지·표·문서번호": "스톤 전투 'Eure'호 대 독일 제8전차연대 KTB 대조·알프스군 병력 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Histoire de la France libre / La France libre: De l'appel du 18 juin à la Libération (르클레르·쾨니히·카트루·브로세·아밀라크바리·들레스트랭·지로)",
+      "author": "Jean-François Muracciole / Jean-Louis Crémieux-Brilhac",
+      "date": "1996 / 2009",
+      "url_or_id": "Gallimard / Tallandier",
+      "locator": "쿠프라·비르 하케임 3,700명·1943-06-09 들레스트랭 체포·브로세 전사 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Histoire de la France libre / La France libre: De l'appel du 18 juin à la Libération (르클레르·쾨니히·카트루·브로세·아밀라크바리·들레스트랭·지로)",
+        "작성 주체": "Jean-François Muracciole / Jean-Louis Crémieux-Brilhac",
+        "작성일": "1996 / 2009",
+        "URL 또는 식별자": "Gallimard / Tallandier",
+        "페이지·표·문서번호": "쿠프라·비르 하케임 3,700명·1943-06-09 들레스트랭 체포·브로세 전사 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Dictionnaire des Compagnons de la Libération / Musée de l'Ordre de la Libération 공식 전기 데이터베이스",
+      "author": "Vladimir Trouplin / Ordre de la Libération",
+      "date": "2010~지속",
+      "url_or_id": "Elytis / ordredelaliberation.fr",
+      "locator": "해방동지 훈장 수훈자(르클레르·쾨니히·브로세·가르베·아밀라크바리·들레스트랭 등) 공식 인사기록 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Dictionnaire des Compagnons de la Libération / Musée de l'Ordre de la Libération 공식 전기 데이터베이스",
+        "작성 주체": "Vladimir Trouplin / Ordre de la Libération",
+        "작성일": "2010~지속",
+        "URL 또는 식별자": "Elytis / ordredelaliberation.fr",
+        "페이지·표·문서번호": "해방동지 훈장 수훈자(르클레르·쾨니히·브로세·가르베·아밀라크바리·들레스트랭 등) 공식 인사기록 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944 / L'Armée de Vichy (베이강·욍치제·당츠·지로 비시/북아프리카 군부 동향)",
+      "author": "Robert O. Paxton",
+      "date": "1966 / 1972",
+      "url_or_id": "Columbia University Press / Princeton Univ. Press",
+      "locator": "리옴 재판·1940-10 반유대인 법령 욍치제 부서·시리아 전역 당츠 병력 및 1945 재판 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944 / L'Armée de Vichy (베이강·욍치제·당츠·지로 비시/북아프리카 군부 동향)",
+        "작성 주체": "Robert O. Paxton",
+        "작성일": "1966 / 1972",
+        "URL 또는 식별자": "Columbia University Press / Princeton Univ. Press",
+        "페이지·표·문서번호": "리옴 재판·1940-10 반유대인 법령 욍치제 부서·시리아 전역 당츠 병력 및 1945 재판 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "La Campagne d'Italie (CEF·죈·마로키나테) / La Première Armée française & Le Blanchiment des troupes coloniales (드 라트르·베투아르·백인화)",
+      "author": "Jean-Christophe Notin / Claire Miot / Julie Le Gac",
+      "date": "2002~2021",
+      "url_or_id": "Perrin / Éditions du Seuil / CNRS Éditions",
+      "locator": "CEF 11만 2천 명·마로키나테 군법회의 대 이탈리아 피해 집계·1944년 백인화 1.5~2만 명 통계 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "La Campagne d'Italie (CEF·죈·마로키나테) / La Première Armée française & Le Blanchiment des troupes coloniales (드 라트르·베투아르·백인화)",
+        "작성 주체": "Jean-Christophe Notin / Claire Miot / Julie Le Gac",
+        "작성일": "2002~2021",
+        "URL 또는 식별자": "Perrin / Éditions du Seuil / CNRS Éditions",
+        "페이지·표·문서번호": "CEF 11만 2천 명·마로키나테 군법회의 대 이탈리아 피해 집계·1944년 백인화 1.5~2만 명 통계 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "SHD Vincennes 육군 개인 인사기록(Dossiers personnels des officiers généraux) · 전투일지(JMO) 및 1946~51년 프랑스 의회 패전조사위원회 보고서",
+      "author": "Service Historique de la Défense (SHD) / Assemblée nationale",
+      "date": "1939~1951",
+      "url_or_id": "SHD Vincennes · Archives nationales (P1-S1~S6 간접 인용)",
+      "locator": "장성별 정확한 보직 취임·해임일, 코라프 조사 기록 및 1945~48년 고등법원 판결문 원문 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "SHD Vincennes 육군 개인 인사기록(Dossiers personnels des officiers généraux) · 전투일지(JMO) 및 1946~51년 프랑스 의회 패전조사위원회 보고서",
+        "작성 주체": "Service Historique de la Défense (SHD) / Assemblée nationale",
+        "작성일": "1939~1951",
+        "URL 또는 식별자": "SHD Vincennes · Archives nationales (P1-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "장성별 정확한 보직 취임·해임일, 코라프 조사 기록 및 1945~48년 고등법원 판결문 원문 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The French Navy in World War II / Parades and Politics at Vichy (다르랑·장술·라보르드·아브리알·고드프루아 비시 해군사)",
+      "author": "Paul Auphan & Jacques Mordal / Robert O. Paxton",
+      "date": "1959 / 1966",
+      "url_or_id": "Naval Institute Press / Princeton Univ. Press",
+      "locator": "메르스엘케비르 장술 전문 보고 누락·툴롱 77척 자침·1946~47 고등법원 판결 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The French Navy in World War II / Parades and Politics at Vichy (다르랑·장술·라보르드·아브리알·고드프루아 비시 해군사)",
+        "작성 주체": "Paul Auphan & Jacques Mordal / Robert O. Paxton",
+        "작성일": "1959 / 1966",
+        "URL 또는 식별자": "Naval Institute Press / Princeton Univ. Press",
+        "페이지·표·문서번호": "메르스엘케비르 장술 전문 보고 누락·툴롱 77척 자침·1946~47 고등법원 판결 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "French Battleships 1922–1956 / Mers-el-Kébir 1940 / Casabianca (장술·라보르드·고드프루아·르모니에·레르미니에·루슬로·르바쇠르)",
+      "author": "John Jordan & Robert Dumas / Philippe Lasterle / Jean L'Herminier",
+      "date": "1949~2015",
+      "url_or_id": "Seaforth Publishing / France-Empire / Tallandier",
+      "locator": "메르스엘케비르 1,297명 전사·Casabianca 코르시카 7회 침투·Rubis/Aconit 격침 전과 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "French Battleships 1922–1956 / Mers-el-Kébir 1940 / Casabianca (장술·라보르드·고드프루아·르모니에·레르미니에·루슬로·르바쇠르)",
+        "작성 주체": "John Jordan & Robert Dumas / Philippe Lasterle / Jean L'Herminier",
+        "작성일": "1949~2015",
+        "URL 또는 식별자": "Seaforth Publishing / France-Empire / Tallandier",
+        "페이지·표·문서번호": "메르스엘케비르 1,297명 전사·Casabianca 코르시카 7회 침투·Rubis/Aconit 격침 전과 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Historique des Forces Navales Françaises Libres (FNFL) / Histoire de la France libre (뮈즐리에·오부아노·다르장리외·키페르·발랭·무쇼트·마리도르)",
+      "author": "Émile Chaline & Pierre Santarelli / Jean-François Muracciole",
+      "date": "1990~2009",
+      "url_or_id": "SHM(해군역사국) / Tallandier",
+      "locator": "생피에르-미클롱(1941-12-24)·1er BFMC 소드 해변 177명·무쇼트/마리도르 공적조서 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Historique des Forces Navales Françaises Libres (FNFL) / Histoire de la France libre (뮈즐리에·오부아노·다르장리외·키페르·발랭·무쇼트·마리도르)",
+        "작성 주체": "Émile Chaline & Pierre Santarelli / Jean-François Muracciole",
+        "작성일": "1990~2009",
+        "URL 또는 식별자": "SHM(해군역사국) / Tallandier",
+        "페이지·표·문서번호": "생피에르-미클롱(1941-12-24)·1er BFMC 소드 해변 177명·무쇼트/마리도르 공적조서 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Aces High / French Aces of World War 2 / Le Grand Cirque (클로스테르망·알베르·드모제·마랭 라 메슬레·르 글로앙·무쇼트·마리도르 격추 검증)",
+      "author": "Christopher Shores & Clive Williams / Barry Ketley / Pierre Clostermann",
+      "date": "1948~1999",
+      "url_or_id": "Grub Street / Osprey / Flammarion",
+      "locator": "클로스테르망 33기 vs 현대 재검증·마랭 라 메슬레 16기·르 글로앙 18기(3개국기) 원문 표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Aces High / French Aces of World War 2 / Le Grand Cirque (클로스테르망·알베르·드모제·마랭 라 메슬레·르 글로앙·무쇼트·마리도르 격추 검증)",
+        "작성 주체": "Christopher Shores & Clive Williams / Barry Ketley / Pierre Clostermann",
+        "작성일": "1948~1999",
+        "URL 또는 식별자": "Grub Street / Osprey / Flammarion",
+        "페이지·표·문서번호": "클로스테르망 33기 vs 현대 재검증·마랭 라 메슬레 16기·르 글로앙 18기(3개국기) 원문 표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Les As français de 1939–1940 / L'Armée de l'Air dans la tourmente (뷔유맹·발랭·1940 공군 격추 규정·시리아 비시 공군 교전)",
+      "author": "Christian-Jacques Ehrengardt / Patrick Facon",
+      "date": "1997~2005",
+      "url_or_id": "Aéro-Éditions / Economica",
+      "locator": "1938-08 뷔유맹 방독 보고서·프랑스 공군 공동격추 1기 인정 규정·1940-06 북아프리카 대피 기수 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Les As français de 1939–1940 / L'Armée de l'Air dans la tourmente (뷔유맹·발랭·1940 공군 격추 규정·시리아 비시 공군 교전)",
+        "작성 주체": "Christian-Jacques Ehrengardt / Patrick Facon",
+        "작성일": "1997~2005",
+        "URL 또는 식별자": "Aéro-Éditions / Economica",
+        "페이지·표·문서번호": "1938-08 뷔유맹 방독 보고서·프랑스 공군 공동격추 1기 인정 규정·1940-06 북아프리카 대피 기수 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Normandie-Niémen: Un temps pour la guerre / Normandie-Niemen (마르셀 알베르·롤랑 드 라 푸아프·자크 앙드리외·마르셀 르페브르)",
+      "author": "Yves Courrière / John D. Clarke / Christian-Jacques Ehrengardt",
+      "date": "1979~2015",
+      "url_or_id": "Presses de la Cité / Osprey",
+      "locator": "노르망디-니에멘 273기 공인 전과 대 루프트바페 손실 대조·소련 영웅 4인 수훈일 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Normandie-Niémen: Un temps pour la guerre / Normandie-Niemen (마르셀 알베르·롤랑 드 라 푸아프·자크 앙드리외·마르셀 르페브르)",
+        "작성 주체": "Yves Courrière / John D. Clarke / Christian-Jacques Ehrengardt",
+        "작성일": "1979~2015",
+        "URL 또는 식별자": "Presses de la Cité / Osprey",
+        "페이지·표·문서번호": "노르망디-니에멘 273기 공인 전과 대 루프트바페 손실 대조·소련 영웅 4인 수훈일 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "SHD Vincennes 해군(Marine)·공군(Air) 개인 인사기록·작전일지, Musée de l'Ordre de la Libération 공식 전기 및 UK TNA ADM/AIR 소장 원사료",
+      "author": "SHD / Ordre de la Libération / UK TNA",
+      "date": "1939~1947",
+      "url_or_id": "각국 국립·기관 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+      "locator": "개별 장교 보직일, 1940-07-03 메르스엘케비르 영·불 교신 전문 및 RAF 전투보고서(Combat Reports) 원문 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "SHD Vincennes 해군(Marine)·공군(Air) 개인 인사기록·작전일지, Musée de l'Ordre de la Libération 공식 전기 및 UK TNA ADM/AIR 소장 원사료",
+        "작성 주체": "SHD / Ordre de la Libération / UK TNA",
+        "작성일": "1939~1947",
+        "URL 또는 식별자": "각국 국립·기관 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "개별 장교 보직일, 1940-07-03 메르스엘케비르 영·불 교신 전문 및 RAF 전투보고서(Combat Reports) 원문 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Histoire de la Résistance 1940–1945 / Fighters in the Shadows (FFI·FTP·AS·ORA·BCRA·파리 해방·글리에르·베르코르·마누시앙·오브리악)",
+      "author": "Olivier Wieviorka / Robert Gildea",
+      "date": "2013 / 2015",
+      "url_or_id": "Perrin / Harvard Univ. Press",
+      "locator": "FFI 1944년 병력 추산·1941-08-21 바르베스 저격·베르코르/글리에르 희생자·파리 항복 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Histoire de la Résistance 1940–1945 / Fighters in the Shadows (FFI·FTP·AS·ORA·BCRA·파리 해방·글리에르·베르코르·마누시앙·오브리악)",
+        "작성 주체": "Olivier Wieviorka / Robert Gildea",
+        "작성일": "2013 / 2015",
+        "URL 또는 식별자": "Perrin / Harvard Univ. Press",
+        "페이지·표·문서번호": "FFI 1944년 병력 추산·1941-08-21 바르베스 저격·베르코르/글리에르 희생자·파리 항복 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "In Search of the Maquis: Rural Resistance in Southern France 1942–1944 / Le Vercors (갱구앵·모렐·로망-프티·프랑수아 위에)",
+      "author": "H. R. Kedward / Gilles Vergnon",
+      "date": "1993 / 2002",
+      "url_or_id": "Oxford University Press / Éditions de l'Atelier",
+      "locator": "리무쟁 몽 가르강·1943-11-11 오요나 열병식·1944-07 베르코르 독일군 투입 병력 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "In Search of the Maquis: Rural Resistance in Southern France 1942–1944 / Le Vercors (갱구앵·모렐·로망-프티·프랑수아 위에)",
+        "작성 주체": "H. R. Kedward / Gilles Vergnon",
+        "작성일": "1993 / 2002",
+        "URL 또는 식별자": "Oxford University Press / Éditions de l'Atelier",
+        "페이지·표·문서번호": "리무쟁 몽 가르강·1943-11-11 오요나 열병식·1944-07 베르코르 독일군 투입 병력 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Vichy France: Old Guard and New Order / The Vichy Syndrome / La Milice · SS Charlemagne 연구 (다르낭·퓌오·페네·투비에·바송피에르·ORA)",
+      "author": "Robert O. Paxton / Henry Rousso / Pierre Giolitto / Robert Forbes",
+      "date": "1972~2006",
+      "url_or_id": "Columbia Univ. Press / Harvard Univ. Press / Perrin / Stackpole",
+      "locator": "밀리스 2.5~3만 명·SS 샤를마뉴 7,300명/베를린 300명·1994 투비에 판결 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order / The Vichy Syndrome / La Milice · SS Charlemagne 연구 (다르낭·퓌오·페네·투비에·바송피에르·ORA)",
+        "작성 주체": "Robert O. Paxton / Henry Rousso / Pierre Giolitto / Robert Forbes",
+        "작성일": "1972~2006",
+        "URL 또는 식별자": "Columbia Univ. Press / Harvard Univ. Press / Perrin / Stackpole",
+        "페이지·표·문서번호": "밀리스 2.5~3만 명·SS 샤를마뉴 7,300명/베를린 300명·1994 투비에 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "La France des années noires (Vol. 1~2) / L'Épuration en France 1944–1949 (롤-탕기·파비앙·마누시앙·오브리악 검증·해방기 숙청 통계)",
+      "author": "Jean-Pierre Azéma & François Bédarida (편) / Peter Novick / Henry Rousso",
+      "date": "1968~2000",
+      "url_or_id": "Éditions du Seuil / Columbia Univ. Press",
+      "locator": "1944~45년 비사법적·사법적 숙청 처형자 약 9,000~10,500명 집계 및 마누시앙 Affiche Rouge 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "La France des années noires (Vol. 1~2) / L'Épuration en France 1944–1949 (롤-탕기·파비앙·마누시앙·오브리악 검증·해방기 숙청 통계)",
+        "작성 주체": "Jean-Pierre Azéma & François Bédarida (편) / Peter Novick / Henry Rousso",
+        "작성일": "1968~2000",
+        "URL 또는 식별자": "Éditions du Seuil / Columbia Univ. Press",
+        "페이지·표·문서번호": "1944~45년 비사법적·사법적 숙청 처형자 약 9,000~10,500명 집계 및 마누시앙 Affiche Rouge 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "SOE in France: An Account of the Work of the British Special Operations Executive in France 1940–1944 (로베르 브누아·앙드레 보렐·Prosper망)",
+      "author": "M. R. D. Foot",
+      "date": "1966 (2004 개정)",
+      "url_or_id": "HMSO / Frank Cass (영국 정부 공식사)",
+      "locator": "브누아 Chestnut/Clergyman망·보렐 1942-09 침투 및 1944-07-06 나츠바일러 처형 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "SOE in France: An Account of the Work of the British Special Operations Executive in France 1940–1944 (로베르 브누아·앙드레 보렐·Prosper망)",
+        "작성 주체": "M. R. D. Foot",
+        "작성일": "1966 (2004 개정)",
+        "URL 또는 식별자": "HMSO / Frank Cass (영국 정부 공식사)",
+        "페이지·표·문서번호": "브누아 Chestnut/Clergyman망·보렐 1942-09 침투 및 1944-07-06 나츠바일러 처형 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Dictionnaire des Compagnons de la Libération / Musée de l'Ordre de la Libération 공식 전기 (개인 1,038명·5개 코뮌·18개 부대)",
+      "author": "Vladimir Trouplin / Ordre de la Libération",
+      "date": "2010~지속",
+      "url_or_id": "Elytis / ordredelaliberation.fr",
+      "locator": "롤-탕기·갱구앵·모렐·로망-프티·샤방-델마스·파시·레미·레비 수훈 기록 및 전체 1,038명 통계 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Dictionnaire des Compagnons de la Libération / Musée de l'Ordre de la Libération 공식 전기 (개인 1,038명·5개 코뮌·18개 부대)",
+        "작성 주체": "Vladimir Trouplin / Ordre de la Libération",
+        "작성일": "2010~지속",
+        "URL 또는 식별자": "Elytis / ordredelaliberation.fr",
+        "페이지·표·문서번호": "롤-탕기·갱구앵·모렐·로망-프티·샤방-델마스·파시·레미·레비 수훈 기록 및 전체 1,038명 통계 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "SHD Vincennes 레지스탕스 개인기록(GR 16 P), Archives nationales 고등법원 숙청 재판 기록(3 W) 및 UK TNA HS 6/HS 9 소장 원사료",
+      "author": "SHD / Archives nationales / UK TNA",
+      "date": "1940~1994",
+      "url_or_id": "각국 국립 아카이브 소장 원사료 (P3-S1~S6 간접 인용)",
+      "locator": "다르낭·투비에·바송피에르 재판 판결문, 페네 기사철십자훈장 BA-MA 등록 여부 및 FFI 공식 병력 집계표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1snFs6IHcC68XPkJm-qdilxHVxsi1bf3kqBLRo6w_ZsQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "SHD Vincennes 레지스탕스 개인기록(GR 16 P), Archives nationales 고등법원 숙청 재판 기록(3 W) 및 UK TNA HS 6/HS 9 소장 원사료",
+        "작성 주체": "SHD / Archives nationales / UK TNA",
+        "작성일": "1940~1994",
+        "URL 또는 식별자": "각국 국립 아카이브 소장 원사료 (P3-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "다르낭·투비에·바송피에르 재판 판결문, 페네 기사철십자훈장 BA-MA 등록 여부 및 FFI 공식 병력 집계표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-203",
+      "doc_id": "FR_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1S4g9PllnARvV_C2BREnGcKzBQQQh-wgK4JM9bA4RXg4/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-203",
+      "doc_id": "FR_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1QIxfXGUjIHbIZ8Y6WlnpsiydnZ6RlUQcPwU17T_l1OA/edit"
+      }
+    }
+  ]
+}

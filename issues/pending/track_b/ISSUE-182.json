@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-182",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_04-aircraft_part2",
+  "topic": "자유프랑스·해방군 폭격·정찰부대(B-26·Halifax·Boston·F-5) 총 공여 대수·소티·투하량·손실 1차 대조",
+  "detail": "1er CATAC B-26 Marauder(약 250~270+기·4,800+소티·10,000t+), RAF 배속 Halifax No. 346·347(약 80~100+기 순환·2,900+소티·8,000~9,000t·손실 40~46기), No. 342 Lorraine Boston/B-25 및 GR II/33 F-5 Lightning 세부 통계의 순환 보충·OTU·중단 소티 집계 차이",
+  "method": "RAF Bomber Command(UK TNA AIR 27)·NARA Lend-Lease 원장·SHD Vincennes 부대 전사 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/france/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-182_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-588",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_02-other-armored-vehicles_part2",
+  "topic": "1식 호키/호하·98식 소다·100식 테레·리키/Ho-K 생산량, 장갑열차 편성 수 및 비전차 기갑 총생산 산입 기준 대조",
+  "detail": "1식 호키(~200대)·호하(100~300대), 100식 테레(100~150대), 98식 소다(수십~수백 대), Ho-K(소수 vs ~40대), 94식(1편성)·임시 장갑열차(10~15개 편성), 일본 비전차 기갑 총계(협의 1,500~2,500 vs 광의 3,000대+) 편차",
+  "method": "1945년 종전 시 육군병기행정본부 생산 원장 소각에 따른 미완성 차체 공백, 비장갑 궤도견인차·방탄트럭·트럭 탑재 20mm 대공차 산입 기준 차이 및 임시 장갑열차 수시 재편성 편차 1차 사료 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/japan/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-588_verified.md"
+}

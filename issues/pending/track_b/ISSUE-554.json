@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-554",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_18-air-bases-start",
+  "topic": "1941-12-07 오아후 4대 기지 피격 대수 및 1941-12-08 필리핀 클라크 필드 B-17 손실 대수 편차",
+  "detail": "오아후 육·해군 보유 394~402기 중 완파 169~188·파손 159기(합동조사위) vs 육군 단독 완파 77·파손 128기; 클라크 필드 B-17 19기(전체 35기 중 델몬테 16기 대피) 중 17~18기 완파/사용불가 vs 35기 전량 괴멸 과장 서술 및 오파나 SCR-270 기록",
+  "method": "1946 미 합동조사위 보고서(S4) 및 Craven & Cate Vol. 1(S2) 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-554_verified.md"
+}

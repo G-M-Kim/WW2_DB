@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-726",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_02-other-armored-vehicles_part1",
+  "topic": "AB 41/43·Lince·AS 42/43·AB 41 Ferroviaria·Lancia 1Z/1ZM 생산·개조 수량 및 휴전 전후 경계 편차",
+  "detail": "AB 41 550~624대 vs 660~667대(AB 40 개수·독일 완성분 약 37~43대 포함 여부); AB 43 1944년 79대+1945년 23대=102대 WaA 월별 대조; Autoblinda Lince 129대 vs 250~263대; AS 42 계열 120~140대 내 Sahariana vs Metropolitana 분리 수량; TL 37 기반 Fiat-SPA AS 43(약 100대 발주 중 소수 완성) 정확 출고 대수; AB 41 Ferroviaria 개조 대수(약 20~30대); Lancia 1Z(35)+1ZM(110~120)=145~155대 및 Fiat-Terni Tripoli(1940년 리비아 잔존 약 8대) 1차 출고/배치 대장 대조",
+  "method": "USSME 공식 전사, 피아트-SPA·안살도·란차 출고 대장 및 독일 병기국(WaA) 1943~45년 인수표 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/italy/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-726_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-487",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part3",
+  "topic": "히로시마·나가사키 사망자/위력·맨해튼 비용/인력·페니실린·GR-S·TDR-1/JB-2 통계 편차",
+  "detail": "히로시마 12.5~20kt vs 15kt(사망 9~14만)·나가사키 21kt(사망 6~8만), 맨해튼 $18.89억 vs $22억(동시 13만 vs 누적 50~60만), 페니실린 1945년 6.8조 단위, GR-S 롱톤 82~83만 vs 숏톤 92만, TDR-1 189 vs 195기·JB-2 1,385 vs 1,391기",
+  "method": "집계 시점(1945년 말 vs 전후 누적·AEC 이관), 롱톤/숏톤 단위 혼용, 시제·미인수 기체 포함 기준 차이를 1차 원문 통계표(P3-S1~S8) 직접 대조해 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-487_verified.md"
+}

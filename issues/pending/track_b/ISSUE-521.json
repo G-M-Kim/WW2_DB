@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-521",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_11-military-industry_part1",
+  "topic": "Part 1 항공기·항공엔진 주력사 8개 군 기업별·공장별 전시 납품 대수 1차 사료 원문 대조",
+  "detail": "NAA 42,683기, Douglas 29,385기, Lockheed 19,278기, Convair B-24 18,482기, Boeing B-17/B-29, P&W R-1830 173,618기·R-2800 125,334기, Packard V-1650 55,523기 및 전시 총 군용기(295,959~303,713기)를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "USAAF Statistical Digest 1945(P1-S4) 및 CPA WPB 공식사(P1-S1) 원문 표 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-states/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-521_verified.md"
+}

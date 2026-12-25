@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-923",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part2",
+  "topic": "SU_07-combat-personnel_part2 핵심 학술서·야전군/전차군 사령관 회고록 및 러시아 국방부 인명사전(Командармы) 원문 대조",
+  "detail": "P2-S1(Glantz/House), P2-S2(Erickson), P2-S3(Shukman), P2-S4~S6(추이코프·카투코프·로트미스트로프 회고록), P2-S7~S8(Zamulin·Zetterling/Töppel 프로호롭카 연구), P2-S9~S12(Krivosheev·Stahel·Glantz·Zaloga), P2-S13~S15(Andreyev·Slepyan·러시아 국방부 Командармы 인명사전) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브(TsAMO RF·BA-MA) 및 인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-923_verified.md"
+}

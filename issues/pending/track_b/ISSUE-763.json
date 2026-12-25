@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-763",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part2",
+  "topic": "IT_05-infantry-equipment_part2 수록 전 보병 지원화기 공식 아카이브 사진 식별자 조회",
+  "detail": "Breda Mod. 30, Fiat-Revelli Mod. 1914, Fiat-Revelli Mod. 1914/35, Breda Mod. 37, Breda Mod. 38, Schwarzlose Mod. 07/12, Brixia Mod. 35 45mm, Mortaio da 81 Mod. 35, Cannone da 47/32 Mod. 35/39, Solothurn S-18/1000, Cannone da 65/17 Mod. 13, Breda 20/65 Mod. 35 등의 USSME·Istituto Luce·Bundesarchiv·IWM 사진 식별자 미확인 상태",
+  "method": "공식 아카이브 카탈로그(USSME, Istituto Luce, Bundesarchiv, IWM) 원문 조회를 통한 정확한 사진 식별자 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-763_verified.md"
+}

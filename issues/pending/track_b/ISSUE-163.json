@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-163",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_02-other-armored-vehicles",
+  "topic": "독일군 노획 프랑스 비전차 기갑차량(Renault UE·Lorraine 37L·Panhard 178) 노획 및 자주포 개조 수량 원문 대조",
+  "detail": "Renault UE 노획 약 3,000대(2,800~3,500대 편차, 3.7cm PaK 자주포 약 700대), Lorraine 37L 기반 Marder I 170대·15cm sFH 13/1 94 vs 102대, Panhard 178 철도장갑차 43대 통계를 2차 인용 상태로 수록",
+  "method": "Spielberger(S7) 및 BA-MA 노획병기·베커 공창 개조 장부 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/france/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-163_verified.md"
+}

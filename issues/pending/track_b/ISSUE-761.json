@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-761",
+  "registered_date": "2026-12-24",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_05-infantry-equipment_part2",
+  "topic": "IT_05-infantry-equipment_part2 핵심 1차·공식 전사(USSME)·TM-E 30-420 및 지원화기 전문서 원문 세부 페이지·ISBN 대조",
+  "detail": "P2-S3(Riccio Italian Small Arms), P2-S5(Pignato & Cappellano 기관총), P2-S7(Cappellano & Pignato 박격포), P2-S8(Cappellano Le artiglierie del Regio Esercito), P2-S10(Ceva & Curami 군수생산 통계), P2-S11(미 육군성 TM-E 30-420 1943년판) 등 2차 인용·메타데이터 확인 상태",
+  "method": "외부 아카이브·USSME 공식 간행물·미 육군성 기술교범 및 전문서 원문 직접 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/italy/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-761_verified.md"
+}

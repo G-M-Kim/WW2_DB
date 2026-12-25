@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-914",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part2",
+  "topic": "카츄샤(1만 vs 1.1만대)·V-2 디젤(10만 vs 11.5만+)·항공엔진·PTAB(1,460만 발) 쿠르스크 실전과·PUAZO-3 출고량 대조",
+  "detail": "카츄샤 발사차량(10,000 vs 11,000대)·로켓(1,200만 발+), V-2 디젤(10만 vs 11.5만+기), 항공엔진(VK-105 9.1만~10만+ · AM-38 4.3만+ · ASh-82 7만+기), PTAB(1,460만 발) 및 쿠르스크 항공 대전차 실제 완파 전과, PUAZO-3 정확 전시 출고량 원표 대조",
+  "method": "NKV·NKTP·NKAP·NKBP 공장 출고 원장 및 독일 기갑 손실 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-914_verified.md"
+}

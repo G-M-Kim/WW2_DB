@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-169",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part2",
+  "topic": "프랑스 잠수함 1939-09 취역 77척·전시 손실(50 vs 59척), Rubis 전과 및 Surcouf 실종 원인 1차 대조",
+  "detail": "Redoutable급 31척 건조(전전 사고 2척 제외 1939-09 현역 29척) 포함 전시 손실 50 vs 59척 편차, Rubis(22 vs 28회 출격, 격침 14~15 vs 22척, ~21,000 GRT), Surcouf(1942-02-18 실종 — Thompson Lykes 충돌설 vs 오폭설) 편차 확인",
+  "method": "SHD Marine·Claude Huan(P2-S2)·Auphan & Mordal/Masson(P2-S5) 원문 통계 및 사고조사기록 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-169_verified.md"
+}

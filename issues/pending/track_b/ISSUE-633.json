@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-633",
+  "registered_date": "2026-12-21",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_06-essential-technology_part3",
+  "topic": "공병/상륙/수송·대용연료/의료/방재·야나기 작전 17개 항목군 아카이브 사진·도면 식별자 미확인",
+  "detail": "Part 3 수록 공병/상륙/수송 6, 대용연료/의료/생명유지/방재 5 및 야나기 작전 잠수함 6개 항차/군(총 17개 항목)의 NARA(RG 38/80/111/112/127/165/243/331/457)·NHHC·JACAR 공식 사진·도면 카탈로그 ID 미기재",
+  "method": "열람 상태 날조 금지 원칙 준수로 임의 기재 배제; NARA·NHHC·JACAR 디지털 아카이브 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/japan/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-633_verified.md"
+}

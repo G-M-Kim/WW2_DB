@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-340",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_07-combat-personnel_part1",
+  "topic": "Part 1 수록 14인 보직 일자·컴패스/싱가포르/굿우드 통계 1차 정사 원문 대조",
+  "detail": "14인 보직 정확한 임면 일자, 컴패스 작전 포로(13만 vs 13만 3,298명), 싱가포르 항복(섬 당일 8만~8.5만 vs 전역 전체 13만~13.87만명) 및 굿우드 작전 전차 완파·손상 분리 통계를 2차 인용 상태로 수록",
+  "method": "HMSO 영국 공식 정사(P1-S1·P1-S2) 및 TNA Kew(CAB 79·WO 205) 원문 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-340_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-974",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_20-army-doctrine",
+  "topic": "대숙청 장교 숙청 통계·마르스 작전 최종 사상자·전차군/포병돌파사단 정원 변천 및 전훈집 발행 권수 대조",
+  "detail": "1937~38 대숙청 장교 통계(서방 추산 3.5~4만 체포/처형 vs RGVA 집계 제적 ~3.4~3.6만 중 체포 ~0.95~1.1만·복직 ~1.1~1.2만); 1942-11 마르스 작전 위상 및 최종 사상자(소련 공식 조공 축소 vs 글란츠 21.5만~33.5만 명·전차 ~1,600대); 1941-05-15 선제타격 초안 해석 논쟁; 1943~45 전차군/포병돌파사단 시기별 표준 정원 및 전훈집 발행 권수 교차검증",
+  "method": "TsAMO RF·RGVA 1차 원장 및 공식 사상자·편제 통계표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-974_verified.md"
+}

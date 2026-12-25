@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-538",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_14-territory",
+  "topic": "1945년 전후 6대 미군정 관할 구역(독일·오스트리아·일본·오키나와·한반도 38선 이남) 경계·면적 원문 확인",
+  "detail": "독일 미 점령지(OMGUS 107,459 km²·브레멘 월경지 포함), 오스트리아(16,300 km²), 일본 SCAP(369,700 km²), 류큐·오가사와라(2,374 km²; 1953·1968·1972 반환), 한반도 38선 이남(USAMGIK 93,600 km²) 경계·면적을 메타데이터 확인 상태로 수록",
+  "method": "FRUS Potsdam 1945 / Germany / Far East 공식 외교문서집(S4) 원문 표·지도 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-states/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-538_verified.md"
+}

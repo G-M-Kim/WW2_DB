@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-965",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_17-industrial-centers-end",
+  "topic": "SU-IND-15·16 1945-05 null 정량 보강 및 SU-IND-01~14 1945-05 잔존 생산능력(%)·고용·독일/만주 배상 반출액 대조",
+  "detail": "SU-IND-15(몰로톱스크·노릴스크·보르쿠타 1945-05 순수 조업 vs NKVD 굴라그 인원 20%+ 괴리 → null); SU-IND-16(리가·탈린·리보프 1945-05 확정 공업 센서스 미집계 → null); SU-IND-03(돈바스 석탄 40% vs 철강 15~25% vs 드네프로게스 0%); SU-IND-09(중부 볼가 평균 3~3.5배 vs 쿠이비셰프 단독 5배+); 독일 SBZ·만주 배상 설비 평가액(소련 신고 vs 미국 폴리 조사단) 대조",
+  "method": "RGAE Fond 4372·1562 1945년 지역별 공업 결산 원장 및 GARF ЧГК 피해 집계 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-965_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-313",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part2",
+  "topic": "Blenheim 변형별 생산·Lancaster/Halifax 전시 완성량·폭격기사령부 전사자 및 해안사령부 U-Boot 격침 수 1차 대조",
+  "detail": "Blenheim 영국 본토 4,422대(Mk IV 1,930 vs 3,307 오기 혼재, 캐나다 Bolingbroke 626 합산 ~5,048대), Lancaster 7,377·Halifax 6,176~6,178대 중 1945-08 이전 완성량, 폭격기사령부 전사자(작전 47,268 vs 훈련 포함 55,573명) 및 해안사령부 U-Boot 격침(200척+) 편차 확인",
+  "method": "개조분 이중 집계, 1945-08 종전 이후 계약 완공분, 훈련 사망자 합산 범위 차이. TNA Kew AIR 14/15/AVIA 10·Webster & Frankland(P2-S2)·Middlebrook(P2-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-313_verified.md"
+}

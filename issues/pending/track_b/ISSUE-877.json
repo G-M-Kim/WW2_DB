@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-877",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part1",
+  "topic": "RGAVMF·Berezhnoy/Platonov 1차 함정 원장, UK TNA ADM 199 대여 원표 및 참고 문헌 P1-S1~S12 대조",
+  "detail": "러시아 국립해군문서보관소(RGAVMF)·Berezhnoy(P1-S4)·Platonov(P1-S5) 1차 함정 출고·피격 원장 및 UK TNA ADM 199 대여 원표(P1-S9) 원문 대조 및 참고 문헌 P1-S1~P1-S12 세부 페이지·ISBN 확인",
+  "method": "RGAVMF·UK TNA ADM 199·Rohwer·Platonov·Berezhnoy 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-877_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-235",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_11-military-industry_part2",
+  "topic": "Part 2 국유화 항공 SNCA·민간 항공/엔진(6)·해군공창/조선소(3)·전자/광학/알루미늄/화학/화약(5) 14개 군수기업군 연도별 생산·고용·수탈 원문 대조",
+  "detail": "SNCA 6대 공단·히스파노-수이자·그놈-에-론·블로슈·브레게·포테즈·모란-솔니에·아미오·라테코에르·라티에·메시에·DCAN 4대 공창·페노에·ACL·CSF·OPL·SOM·페시네·위진·생고뱅·쿨만·국영 화약공사를 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "Archives nationales(F 12·AJ 40·3 W), SHD Vincennes(Air/Marine) 및 Chadeau·Abzac-Epezy·Jordan/Dumas·Blanchard·Milward·Joly 원문 페이지 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/france/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-235_verified.md"
+}

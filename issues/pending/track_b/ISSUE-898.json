@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-898",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_04-aircraft_part4",
+  "topic": "SU_04-aircraft_part4 수록 미·영 랜드리스 11개 기종군 및 시제품 9개 기종군 공식 사진 식별자 조회",
+  "detail": "본 Part 4 수록 미·영 랜드리스 소련군 도장 기체 11개 기종군(P-39, P-63, P-40, P-47, 허리케인, 스핏파이어 Vb/IX, A-20, B-25, C-47, PBN-1/PBY-6A, 햄든/B-29 억류기) 및 시제품 9개 기종군(BI-1, MiG-13, Su-5, Yak-3RD, I-185, I-225, Su-6/8, TIS, Il-6/Tu-4, A-40)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·NARA·IWM·모니노 박물관) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·NARA·IWM·모니노 박물관 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-898_verified.md"
+}

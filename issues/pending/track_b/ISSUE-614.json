@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-614",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_04-aircraft_part4",
+  "topic": "일본 전시 항공기 총생산량, 오카·키카·슈스이 제작량, 피아트 BR.20, Ki-83 최고속력 및 카미카제 전과 대조",
+  "detail": "전시 항공기 총생산(1941~45 USSBS 69,888 vs 개전~종전 ~65,800 vs 1939~45 79,123대), 오카(755 vs 852기)·키카(18~25기)·슈스이(7~10기), BR.20(82 vs 85대), Ki-83 최고속력(일본 704 vs 전후 미군 시험 762km/h), 카미카제 격침(34~47척)·손상(288~368척) 편차",
+  "method": "집계 시작 시점(1939 vs 1941-01 vs 1941-12), 해외/특공기/글라이더/미인도기 산입 기준, 전시 저옥탄 vs 전후 고옥탄 시험 조건 및 통상 공습/특공 피해 경계 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/japan/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-614_verified.md"
+}

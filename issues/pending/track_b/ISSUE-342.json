@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-342",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_07-combat-personnel_part1",
+  "topic": "1940-05 고트 철수 명령·1942-02 싱가포르 항복 문서·1944-05~07 몽고메리 캉/굿우드 명령서 원문 대조",
+  "detail": "고트 자작의 5월 25일 북부 전환 명령, 퍼시벌 싱가포르 항복 문건 및 몽고메리 D-Day 이전 캉 작전명령서·굿우드 지시 원문(사후 합리화 논쟁 핵심) 미대조",
+  "method": "TNA Kew WO 197(BEF), WO 106/203(말라야), WO 205(제21집단군) 1차 작전명령 원문 직접 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-342_verified.md"
+}

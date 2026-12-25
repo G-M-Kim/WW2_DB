@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-545",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_16-industrial-centers-start",
+  "topic": "1941년 지구별 조강 생산 점유율(피츠버그·시카고·버밍엄) 및 걸프 연안 정유 비중 원표 확인",
+  "detail": "피츠버그-영스타운(미국 조강 35~40%, 2,800~3,200만 쇼트톤), 시카고-게리(18~20%, 1,500~1,600만 쇼트톤), 버밍엄(4~5%), 걸프 연안 정유(30~35%+) 수치를 메타데이터 확인 상태로 수록",
+  "method": "AISI 1941년 통계 및 U.S. Bureau of Mines Minerals Yearbook 1941–1942(S1) 원문 표 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-545_verified.md"
+}

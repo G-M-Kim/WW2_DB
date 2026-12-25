@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-842",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_19-naval-bases-start",
+  "topic": "1940 타란토 군항 어뢰방어망·대공포대 배치 및 주요 군항별 중유 저장 용량(160만~166만 MT) 원표 대조",
+  "detail": "1940년 6월~11월 타란토 군항(마르 그란데/마르 피콜로)의 어뢰방어망 실제 설치 연장(4,200m vs 계획 12,800m)·조색기구·대공포대 배치 원표 및 각 주요 군항별 지하/지상 중유 저장 용량(총 비축 ~160만~166만 MT 세부 배분) 원사료 대조",
+  "method": "USMM·Santoni·Mattesini·Lowry & Wellham(S4·S5) 1차 사료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-842_verified.md"
+}

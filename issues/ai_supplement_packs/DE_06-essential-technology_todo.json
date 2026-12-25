@@ -1,0 +1,447 @@
+{
+  "doc_id": "DE_06-essential-technology",
+  "seq": 6,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "57a8de8e0692b4bf"
+    },
+    {
+      "title": "DE_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "20a7fdb61ca81129"
+    },
+    {
+      "title": "DE_06-essential-technology_part3",
+      "drive_url": "https://docs.google.com/document/d/14hegdSQhTa5K0a2h54v6tGZst_woqiEw-rlh_JOvYRw/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "b8fc932766b7cfbc"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-062",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-062: Part 1 암호기·레이더·전자전 체계(Enigma 총생산, Lorenz SZ 40/42, Freya, Würzburg/Riese, FuG 220 SN-2, FuG 200 Hohentwiel, FuG 240 Berlin) 세부 생산량 및 제원의 1차 사료(BA-MA 통신·전자전 원장, CIOS/BIOS 보고서, Hinsley·Price·Trenkle 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-063",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-063: Part 1 수록 암호·통신·항법·레이더·전자전 11개 체계 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-064",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-064: Enigma의 추축 동맹국·중립국(이탈리아·스페인·일본 등) 공여 형식·수량 및 1944-07-13 Ju 88 G-1 우드브리지 오착륙 기체 탑재 장비(SN-2·Flensburg) 세부 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-065",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-065: Part 2 전략미사일·유도무기·어뢰·제트엔진·야시장비(V-1/V-2, Fritz X, Hs 293, G7es Zaunkönig, Jumo 004, BMW 003, FG 1250, ZG 1229) 세부 생산·발사·격침 및 미텔바우-도라 강제노동 희생자 통계의 1차 사료(BA-MA 원장, USSBS Crossbow 보고서, Neufeld·Kay·Rössler 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-066",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-066: Part 2 수록 미사일·유도무기·수중병기·추진·광학·적외선 장비 15개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-067",
+      "doc_id": "DE_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-067: 독일 V-2 총개발·생산비와 미국 맨해튼 프로젝트 비용 비교 추산 근거 및 1945년 봄 FG 1250·ZG 1229 야간 실전 교전 1차 전투일지 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "British Intelligence in the Second World War (Vol. 1~5) & Codebreakers: The Inside Story of Bletchley Park",
+      "author": "F. H. Hinsley 외 / F. H. Hinsley & Alan Stripp (편집)",
+      "date": "1979~1993",
+      "url_or_id": "HMSO / Oxford University Press",
+      "locator": "Enigma M3/M4(Shark Blackout)·Lorenz SZ 40/42(Tunny)·Ultra 파급 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "British Intelligence in the Second World War (Vol. 1~5) & Codebreakers: The Inside Story of Bletchley Park",
+        "작성 주체": "F. H. Hinsley 외 / F. H. Hinsley & Alan Stripp (편집)",
+        "작성일": "1979~1993",
+        "URL 또는 식별자": "HMSO / Oxford University Press",
+        "페이지·표·문서번호": "Enigma M3/M4(Shark Blackout)·Lorenz SZ 40/42(Tunny)·Ultra 파급 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Seizing the Enigma / Colossus: The Secrets of Bletchley Park's Codebreaking Computers",
+      "author": "David Kahn / B. Jack Copeland",
+      "date": "1991 / 2006",
+      "url_or_id": "Houghton Mifflin / Oxford University Press",
+      "locator": "U-110·U-559 노획, Lorenz 12휠 구조, Enigma 생산 규모 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Seizing the Enigma / Colossus: The Secrets of Bletchley Park's Codebreaking Computers",
+        "작성 주체": "David Kahn / B. Jack Copeland",
+        "작성일": "1991 / 2006",
+        "URL 또는 식별자": "Houghton Mifflin / Oxford University Press",
+        "페이지·표·문서번호": "U-110·U-559 노획, Lorenz 12휠 구조, Enigma 생산 규모 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Instruments of Darkness: The History of Electronic Warfare, 1939–1945 & Most Secret War",
+      "author": "Alfred Price / R. V. Jones",
+      "date": "1967~2005 (개정판 포함)",
+      "url_or_id": "Hamish Hamilton / Greenhill Books",
+      "locator": "Knickebein·X/Y-Gerät, Freya·Würzburg, Bruneval 습격, Window·Naxos·Flensburg 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Instruments of Darkness: The History of Electronic Warfare, 1939–1945 & Most Secret War",
+        "작성 주체": "Alfred Price / R. V. Jones",
+        "작성일": "1967~2005 (개정판 포함)",
+        "URL 또는 식별자": "Hamish Hamilton / Greenhill Books",
+        "페이지·표·문서번호": "Knickebein·X/Y-Gerät, Freya·Würzburg, Bruneval 습격, Window·Naxos·Flensburg 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Radar Development to 1945 & German Radar Equipment of World War II (Funkmessgeräte)",
+      "author": "Russell Burns (편집) / Fritz Trenkle / Gerhard Hepcke",
+      "date": "1979~1988",
+      "url_or_id": "IEE / Motorbuch Verlag",
+      "locator": "Freya·Würzburg-Riese·Mammut·Seetakt·SN-2·Hohentwiel 제원·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Radar Development to 1945 & German Radar Equipment of World War II (Funkmessgeräte)",
+        "작성 주체": "Russell Burns (편집) / Fritz Trenkle / Gerhard Hepcke",
+        "작성일": "1979~1988",
+        "URL 또는 식별자": "IEE / Motorbuch Verlag",
+        "페이지·표·문서번호": "Freya·Würzburg-Riese·Mammut·Seetakt·SN-2·Hohentwiel 제원·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "독일 국방군 최고사령부(OKW)·공군·해군 통신·전자전 사료(BA-MA RL 2/RM 7) 및 미·영 전후 독일 전자기술 조사 보고서(CIOS / BIOS / FIAT)",
+      "author": "OKW / 연합국 기술조사단 (2차 문헌 간접 인용)",
+      "date": "1939~1946",
+      "url_or_id": "BA-MA 및 UK TNA/NARA (P1-S1·S3·S4 간접 인용)",
+      "locator": "개별 CIOS/BIOS 보고서 번호 및 생산 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "독일 국방군 최고사령부(OKW)·공군·해군 통신·전자전 사료(BA-MA RL 2/RM 7) 및 미·영 전후 독일 전자기술 조사 보고서(CIOS / BIOS / FIAT)",
+        "작성 주체": "OKW / 연합국 기술조사단 (2차 문헌 간접 인용)",
+        "작성일": "1939~1946",
+        "URL 또는 식별자": "BA-MA 및 UK TNA/NARA (P1-S1·S3·S4 간접 인용)",
+        "페이지·표·문서번호": "개별 CIOS/BIOS 보고서 번호 및 생산 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Luftwaffe Night Fighter Combat Claims & Confound and Destroy: 100 Group and the Bomber Support Campaign",
+      "author": "Martin Streetly / Gebhard Aders / Alfred Price",
+      "date": "1978~1998",
+      "url_or_id": "Jane's / Macdonald and Jane's",
+      "locator": "1944-07-13 Ju 88 G-1 우드브리지 오착륙, SN-2/Flensburg 무력화 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Luftwaffe Night Fighter Combat Claims & Confound and Destroy: 100 Group and the Bomber Support Campaign",
+        "작성 주체": "Martin Streetly / Gebhard Aders / Alfred Price",
+        "작성일": "1978~1998",
+        "URL 또는 식별자": "Jane's / Macdonald and Jane's",
+        "페이지·표·문서번호": "1944-07-13 Ju 88 G-1 우드브리지 오착륙, SN-2/Flensburg 무력화 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era & V-1 / V-2 전문 연구서",
+      "author": "Michael J. Neufeld / Steven J. Zaloga / Tracy Dungan",
+      "date": "1995~2005",
+      "url_or_id": "Free Press / Harvard Univ. Press / Osprey",
+      "locator": "V-1·V-2 생산·발사·인명 피해 및 미텔바우-도라 강제노동 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era & V-1 / V-2 전문 연구서",
+        "작성 주체": "Michael J. Neufeld / Steven J. Zaloga / Tracy Dungan",
+        "작성일": "1995~2005",
+        "URL 또는 식별자": "Free Press / Harvard Univ. Press / Osprey",
+        "페이지·표·문서번호": "V-1·V-2 생산·발사·인명 피해 및 미텔바우-도라 강제노동 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "German Guided Missiles of the Second World War (Fritz X·Hs 293·V-1/V-2)",
+      "author": "Rowland F. Pocock / Roger Ford / Robert Forsyth",
+      "date": "1967~2004",
+      "url_or_id": "Ian Allan / Osprey / Classic Publications",
+      "locator": "Fritz X Roma 격침·Hs 293 HMS Egret 격침 및 생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "German Guided Missiles of the Second World War (Fritz X·Hs 293·V-1/V-2)",
+        "작성 주체": "Rowland F. Pocock / Roger Ford / Robert Forsyth",
+        "작성일": "1967~2004",
+        "URL 또는 식별자": "Ian Allan / Osprey / Classic Publications",
+        "페이지·표·문서번호": "Fritz X Roma 격침·Hs 293 HMS Egret 격침 및 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "German U-Boat Torpedoes & Mines / The U-Boat (어뢰 위기·G7es Zaunkönig·감응기뢰·Schnorchel 부문)",
+      "author": "Eberhard Rössler / Clay Blair / Jak P. Mallmann Showell",
+      "date": "1975~2001",
+      "url_or_id": "Naval Institute Press / Random House",
+      "locator": "Torpedokrise, G7es 발사·격침 통계, Foxer 교란, 수압기뢰·스노클 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "German U-Boat Torpedoes & Mines / The U-Boat (어뢰 위기·G7es Zaunkönig·감응기뢰·Schnorchel 부문)",
+        "작성 주체": "Eberhard Rössler / Clay Blair / Jak P. Mallmann Showell",
+        "작성일": "1975~2001",
+        "URL 또는 식별자": "Naval Institute Press / Random House",
+        "페이지·표·문서번호": "Torpedokrise, G7es 발사·격침 통계, Foxer 교란, 수압기뢰·스노클 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "German Jet Engine and Gas Turbine Development 1930–1945 (Jumo 004·BMW 003·Walter 509) & Ejection Seats 연구",
+      "author": "Antony L. Kay / Wolfgang Wagner / J. Richard Smith",
+      "date": "1995~2002",
+      "url_or_id": "Airlife / Schiffer / Classic Publications",
+      "locator": "Jumo 004B·BMW 003 생산량·엔진 수명·사출좌석 탈출 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "German Jet Engine and Gas Turbine Development 1930–1945 (Jumo 004·BMW 003·Walter 509) & Ejection Seats 연구",
+        "작성 주체": "Antony L. Kay / Wolfgang Wagner / J. Richard Smith",
+        "작성일": "1995~2002",
+        "URL 또는 식별자": "Airlife / Schiffer / Classic Publications",
+        "페이지·표·문서번호": "Jumo 004B·BMW 003 생산량·엔진 수명·사출좌석 탈출 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "German Military Optics & Infrared Night Vision (Zeiss TZF/Lofte 7, Kommandogerät 40, FG 1250, ZG 1229 Vampir)",
+      "author": "Hans Seeger / Thomas L. Jentz & Hilary L. Doyle / Ian V. Hogg",
+      "date": "1995~2008",
+      "url_or_id": "Schiffer / Panzer Tracts / Greenhill",
+      "locator": "FG 1250·ZG 1229 납품 수량·Kommandogerät 40·Zeiss T-코팅 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "German Military Optics & Infrared Night Vision (Zeiss TZF/Lofte 7, Kommandogerät 40, FG 1250, ZG 1229 Vampir)",
+        "작성 주체": "Hans Seeger / Thomas L. Jentz & Hilary L. Doyle / Ian V. Hogg",
+        "작성일": "1995~2008",
+        "URL 또는 식별자": "Schiffer / Panzer Tracts / Greenhill",
+        "페이지·표·문서번호": "FG 1250·ZG 1229 납품 수량·Kommandogerät 40·Zeiss T-코팅 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Wages of Destruction & 미 전략폭격조사단(USSBS) V-Weapons (Crossbow) Campaign Report",
+      "author": "Adam Tooze / USSBS",
+      "date": "1945 / 2006",
+      "url_or_id": "USSBS / Allen Lane (2차 간접 인용)",
+      "locator": "V-2 개발비 대비 폭약 효율·연합국 Crossbow 대응 비용 비교 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Wages of Destruction & 미 전략폭격조사단(USSBS) V-Weapons (Crossbow) Campaign Report",
+        "작성 주체": "Adam Tooze / USSBS",
+        "작성일": "1945 / 2006",
+        "URL 또는 식별자": "USSBS / Allen Lane (2차 간접 인용)",
+        "페이지·표·문서번호": "V-2 개발비 대비 폭약 효율·연합국 Crossbow 대응 비용 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-061",
+      "doc_id": "DE_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1ahpHVto1ZaE9MJ9KL-Z1LRxo4doY9MG7mHe5Gu-BfVI/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-061",
+      "doc_id": "DE_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1vrfU7ZgsPXnkWTYsPMzKUGO-HDmIy7CstX0fFldgrYA/edit"
+      }
+    }
+  ]
+}

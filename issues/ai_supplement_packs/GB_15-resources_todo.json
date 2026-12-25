@@ -1,0 +1,341 @@
+{
+  "doc_id": "GB_15-resources",
+  "seq": 59,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/15-resources.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "6a7084602c3ae2a6"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-386",
+      "doc_id": "GB_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S3",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-386] CSO Statistical Digest of the War(S1)·Hurstfield(S3)·Howlett(S8) 원문 통계표 직접 열람을 통한 1938~1945년 영국 본토 6대 전략자원(석유·석탄/철광석/조강·고무·알루미늄·크롬·텅스텐) 연도별 정확한 롱톤 수치·표 번호 1차 대조 및 열람 상태 갱신 필요."
+    },
+    {
+      "issue_id": "ISSUE-387",
+      "doc_id": "GB_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "linked_sources": [
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-387] Payton-Smith(S4) 원문 대조를 통한 1939~1945년 영국 본토 석유 수입의 공급지별(미국·베네수엘라/퀴라소·아루바·트리니다드·이란·이라크) 연도별 세부 비중, 100옥탄 항공유 수급 통계 및 1941~43년 유조선 위기 시 월별 최저 비축량 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-388",
+      "doc_id": "GB_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-388] 1942년 동남아 상실 이후 실론 천연고무 극한 채취('Slaughter Tapping')·아프리카 야생고무 수매·미국 GR-S 합성고무 연도별 인도량(1943~45) 및 영국령 기아나·골드코스트 보크사이트 → 캐나다 Alcan 제련 배분 비율(S3·S5) 원문 통계 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-389",
+      "doc_id": "GB_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "linked_sources": [
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-389] Medlicott The Economic Blockade(S7) 및 영국 국립문서보관소(TNA Kew: FO 837 / BT 28 / SUPP 14) 원문 대조를 통한 UKCC(영국상업공사)의 터키 크롬·이베리아(포르투갈 파나스케이라·스페인) 텅스텐 선매전쟁 연도별 매입량·비용 및 본토 실반입량 분리 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Statistical Digest of the War (History of the Second World War, UK Civil Series)",
+      "author": "Central Statistical Office (CSO)",
+      "date": "1951",
+      "url_or_id": "HMSO (London), 원자료 통계집 (석탄·철강·석유·비철금속·고무·수입 선복 표)",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Statistical Digest of the War (History of the Second World War, UK Civil Series)",
+        "작성 주체": "Central Statistical Office (CSO)",
+        "작성일": "1951",
+        "URL 또는 식별자": "HMSO (London), 원자료 통계집 (석탄·철강·석유·비철금속·고무·수입 선복 표)",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "British War Economy (History of the Second World War, UK Civil Series)",
+      "author": "W. K. Hancock & M. M. Gowing",
+      "date": "1949",
+      "url_or_id": "HMSO (London)",
+      "locator": "원문 세부 페이지·장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "British War Economy (History of the Second World War, UK Civil Series)",
+        "작성 주체": "W. K. Hancock & M. M. Gowing",
+        "작성일": "1949",
+        "URL 또는 식별자": "HMSO (London)",
+        "페이지·표·문서번호": "원문 세부 페이지·장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Control of Raw Materials (History of the Second World War, UK Civil Series)",
+      "author": "J. Hurstfield",
+      "date": "1953",
+      "url_or_id": "HMSO & Longmans, Green and Co. (London)",
+      "locator": "원문 세부 부록표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Control of Raw Materials (History of the Second World War, UK Civil Series)",
+        "작성 주체": "J. Hurstfield",
+        "작성일": "1953",
+        "URL 또는 식별자": "HMSO & Longmans, Green and Co. (London)",
+        "페이지·표·문서번호": "원문 세부 부록표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Oil: A Study of War-time Policy and Administration (History of the Second World War, UK Civil Series)",
+      "author": "D. J. Payton-Smith",
+      "date": "1971",
+      "url_or_id": "HMSO (London), ISBN 0-11-630074-4",
+      "locator": "원문 세부 통계표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Oil: A Study of War-time Policy and Administration (History of the Second World War, UK Civil Series)",
+        "작성 주체": "D. J. Payton-Smith",
+        "작성일": "1971",
+        "URL 또는 식별자": "HMSO (London), ISBN 0-11-630074-4",
+        "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "British War Production (History of the Second World War, UK Civil Series)",
+      "author": "M. M. Postan",
+      "date": "1952",
+      "url_or_id": "HMSO (London)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series)",
+        "작성 주체": "M. M. Postan",
+        "작성일": "1952",
+        "URL 또는 식별자": "HMSO (London)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Coal (History of the Second World War, UK Civil Series)",
+      "author": "W. H. B. Court",
+      "date": "1951",
+      "url_or_id": "HMSO (London)",
+      "locator": "원문 세부 페이지·표 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Coal (History of the Second World War, UK Civil Series)",
+        "작성 주체": "W. H. B. Court",
+        "작성일": "1951",
+        "URL 또는 식별자": "HMSO (London)",
+        "페이지·표·문서번호": "원문 세부 페이지·표 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The Economic Blockade (Vol. I & II, History of the Second World War, UK Civil Series)",
+      "author": "W. N. Medlicott",
+      "date": "1952 / 1959",
+      "url_or_id": "HMSO & Longmans (London — 터키 크롬·이베리아 텅스텐 UKCC 선매전쟁 수록)",
+      "locator": "원문 세부 페이지·장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The Economic Blockade (Vol. I & II, History of the Second World War, UK Civil Series)",
+        "작성 주체": "W. N. Medlicott",
+        "작성일": "1952 / 1959",
+        "URL 또는 식별자": "HMSO & Longmans (London — 터키 크롬·이베리아 텅스텐 UKCC 선매전쟁 수록)",
+        "페이지·표·문서번호": "원문 세부 페이지·장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Fighting with Figures: A Statistical Digest of the Second World War",
+      "author": "Peter Howlett / Central Statistical Office (CSO)",
+      "date": "1995",
+      "url_or_id": "HMSO (London), ISBN 0-11-620704-3 (S1 개정 복각·해설)",
+      "locator": "원문 세부 표 번호·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Fighting with Figures: A Statistical Digest of the Second World War",
+        "작성 주체": "Peter Howlett / Central Statistical Office (CSO)",
+        "작성일": "1995",
+        "URL 또는 식별자": "HMSO (London), ISBN 0-11-620704-3 (S1 개정 복각·해설)",
+        "페이지·표·문서번호": "원문 세부 표 번호·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Britain's War Machine: Weapons, Resources and Experts in the Second World War",
+      "author": "David Edgerton",
+      "date": "2011",
+      "url_or_id": "Allen Lane / Penguin Books, ISBN 978-0-7139-9806-1",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Britain's War Machine: Weapons, Resources and Experts in the Second World War",
+        "작성 주체": "David Edgerton",
+        "작성일": "2011",
+        "URL 또는 식별자": "Allen Lane / Penguin Books, ISBN 978-0-7139-9806-1",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 2: United Kingdom, Stephen Broadberry & Peter Howlett) & War, Economy and Society 1939–1945 (Alan S. Milward, 1977)",
+      "author": "Mark Harrison (ed.) / Alan S. Milward",
+      "date": "1998 / 1977",
+      "url_or_id": "Cambridge University Press, ISBN 978-0-521-62046-8 / Univ. of California Press",
+      "locator": "원문 세부 표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1ZGbQwLo7Fv9z4vrFyweKRBmnEe6oVYjPson1HkobvCA/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 2: United Kingdom, Stephen Broadberry & Peter Howlett) & War, Economy and Society 1939–1945 (Alan S. Milward, 1977)",
+        "작성 주체": "Mark Harrison (ed.) / Alan S. Milward",
+        "작성일": "1998 / 1977",
+        "URL 또는 식별자": "Cambridge University Press, ISBN 978-0-521-62046-8 / Univ. of California Press",
+        "페이지·표·문서번호": "원문 세부 표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

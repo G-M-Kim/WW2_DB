@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-957",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_14-territory",
+  "topic": "GARF Fond R-7523(소련 최고소비에트 영토 편입 법령) 및 AVP RF(1939~1945 국경 조약·부속 지도 원장) 실물 대조",
+  "detail": "GARF Fond R-7523(1939.11 서우크라이나/서벨라루스·1940.8 발트/몰다비아·1944.10 투바·1946.2 남사할린/쿠릴·1946.4 쾨니히스베르크 주 편입 법령) 및 AVP RF(1939 독소 비밀의정서 지도·1945 자카르파탸/폴란드/중-소 조약 원장) 1차 사료 미열람 상태",
+  "method": "GARF·AVP RF 오프라인/직접 열람 후 1차 법령 공보 번호 및 조약 부속 지도 식별자 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-957_verified.md"
+}

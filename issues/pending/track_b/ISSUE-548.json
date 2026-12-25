@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-548",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_17-industrial-centers-end",
+  "topic": "WPB 최종 보고서 및 1947 제조업 센서스 원표(21개 본토 공업단지 설비 확장률·가동률·고용) 대조",
+  "detail": "1941 대비 본토 물리적 설비 +40~50%+(250억$ 투입) 및 21개 가동 공업단지(01~18, 19-A/B/C)별 설비 확장률(115~350%)·1945-08 실질 가동률(40~100%)을 메타데이터 확인 상태로 수록",
+  "method": "WPB Final Report(Krug, 1945-10, S1) 및 Census of Manufactures: 1947(S2) 원문 표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-states/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-548_verified.md"
+}

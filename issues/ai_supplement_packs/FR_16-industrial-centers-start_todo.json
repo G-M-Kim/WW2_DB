@@ -1,0 +1,318 @@
+{
+  "doc_id": "FR_16-industrial-centers-start",
+  "seq": 38,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/16-industrial-centers-start.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_16-industrial-centers-start",
+      "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "cceb1fff81d1870e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-254",
+      "doc_id": "FR_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-254] 1936년 3월 8일 프랑스 국세조사 산업별·주별 고용 통계(SGF, S1) 및 국방최고회의 산업동원계획(CSDN, S9) 원문 직접 열람을 통한 본토 18개 공업단지별 군수·중공업 직접 고용 인력 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-255",
+      "doc_id": "FR_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-255] Frankenstein(S2)·Crémieux-Brilhac(S3)·Margairaz(S4)·Chadeau(S6) 원문 통계표 대조를 통한 1939-09 시점 파리 수도권·노르-파드칼레·로렌·센 하류·알프스 권역별 전국 전략품목 생산 비중(%) 정밀 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-256",
+      "doc_id": "FR_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-256] 1939-09 시점 null 처리된 해외 식민지 공업·제련 거점군(북아프리카·인도차이나·뉴칼레도니아 도니암보) 및 개전 시점 미가동 본토 분산 신설 거점(이수아르 SCAL·리모주 항공엔진 분산공장)의 1939년 9월 당시 실제 상주 인원·공사 진척률·산출량에 대한 1차 아카이브(SHD/CAOM) 확인 후 점수 확정 또는 null 유지 최종 판정 필요."
+    },
+    {
+      "issue_id": "ISSUE-257",
+      "doc_id": "FR_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S8",
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-257] 1939년 9월 총동원(약 500만 명 소집) 및 알자스-모젤 국경 지대 주민 소개에 따른 1939년 9~10월 로렌 제철소·알자스 공장·파리 군수공장의 월간 조업 중단률과 '특수배치자(Affectés spéciaux)' 복귀 이후 가동률 회복 추이에 대한 1차 사료(S3·S8·S9) 원문 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Annuaire statistique de la France (1938, 1939) 및 Recensement général de la population du 8 mars 1936 (Population active par département et industrie)",
+      "author": "Statistique générale de la France (SGF, 프랑스 일반통계국)",
+      "date": "1936 ~ 1939",
+      "url_or_id": "프랑스 공식 통계연감 및 1936년 국세조사 산업별·주별 고용 통계",
+      "locator": "원문 권·표 번호·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Annuaire statistique de la France (1938, 1939) 및 Recensement général de la population du 8 mars 1936 (Population active par département et industrie)",
+        "작성 주체": "Statistique générale de la France (SGF, 프랑스 일반통계국)",
+        "작성일": "1936 ~ 1939",
+        "URL 또는 식별자": "프랑스 공식 통계연감 및 1936년 국세조사 산업별·주별 고용 통계",
+        "페이지·표·문서번호": "원문 권·표 번호·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Le Prix du réarmement français (1935–1939)",
+      "author": "Robert Frankenstein (Robert Frank)",
+      "date": "1982",
+      "url_or_id": "Publications de la Sorbonne, ISBN 2-85944-050-X",
+      "locator": "원문 세부 페이지·통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Le Prix du réarmement français (1935–1939)",
+        "작성 주체": "Robert Frankenstein (Robert Frank)",
+        "작성일": "1982",
+        "URL 또는 식별자": "Publications de la Sorbonne, ISBN 2-85944-050-X",
+        "페이지·표·문서번호": "원문 세부 페이지·통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Les Français de l'an 40, Tome II: Ouvriers et soldats",
+      "author": "Jean-Louis Crémieux-Brilhac",
+      "date": "1990",
+      "url_or_id": "Gallimard, ISBN 2-07-071896-4",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Les Français de l'an 40, Tome II: Ouvriers et soldats",
+        "작성 주체": "Jean-Louis Crémieux-Brilhac",
+        "작성일": "1990",
+        "URL 또는 식별자": "Gallimard, ISBN 2-07-071896-4",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "L'État, les finances et l'économie: Histoire d'une conversion 1932–1952",
+      "author": "Michel Margairaz",
+      "date": "1991",
+      "url_or_id": "Comité pour l'histoire économique et financière de la France (CHEFF)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "L'État, les finances et l'économie: Histoire d'une conversion 1932–1952",
+        "작성 주체": "Michel Margairaz",
+        "작성일": "1991",
+        "URL 또는 식별자": "Comité pour l'histoire économique et financière de la France (CHEFF)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The New Order and the French Economy",
+      "author": "Alan S. Milward",
+      "date": "1970",
+      "url_or_id": "Oxford University Press, ISBN 0-19-821483-9",
+      "locator": "원문 세부 페이지·표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The New Order and the French Economy",
+        "작성 주체": "Alan S. Milward",
+        "작성일": "1970",
+        "URL 또는 식별자": "Oxford University Press, ISBN 0-19-821483-9",
+        "페이지·표·문서번호": "원문 세부 페이지·표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "L'Industrie aéronautique en France 1900–1950: De Blériot à Dassault",
+      "author": "Emmanuel Chadeau",
+      "date": "1987",
+      "url_or_id": "Fayard, ISBN 2-213-02001-9",
+      "locator": "원문 세부 페이지·공장별 생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "L'Industrie aéronautique en France 1900–1950: De Blériot à Dassault",
+        "작성 주체": "Emmanuel Chadeau",
+        "작성일": "1987",
+        "URL 또는 식별자": "Fayard, ISBN 2-213-02001-9",
+        "페이지·표·문서번호": "원문 세부 페이지·공장별 생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Histoire économique de la France entre les deux guerres (Tomes II–III)",
+      "author": "Alfred Sauvy",
+      "date": "1967 ~ 1972 (재간 1984)",
+      "url_or_id": "Fayard / Economica",
+      "locator": "원문 권·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Histoire économique de la France entre les deux guerres (Tomes II–III)",
+        "작성 주체": "Alfred Sauvy",
+        "작성일": "1967 ~ 1972 (재간 1984)",
+        "URL 또는 식별자": "Fayard / Economica",
+        "페이지·표·문서번호": "원문 권·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Facing the Second World War: Strategy, Politics, and Economics in Britain and France 1938–1940",
+      "author": "Talbot Imlay",
+      "date": "2003",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-926122-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Facing the Second World War: Strategy, Politics, and Economics in Britain and France 1938–1940",
+        "작성 주체": "Talbot Imlay",
+        "작성일": "2003",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-926122-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Plan de mobilisation industrielle (1938–1939) 및 군수부·해군부 공창 통계 자료군",
+      "author": "Conseil supérieur de la Défense nationale (CSDN) / Ministère de l'Armement (SHD Vincennes 소장)",
+      "date": "1938 ~ 1940",
+      "url_or_id": "Service historique de la Défense (SHD, Vincennes) 군수·동원 문서군",
+      "locator": "아카이브 상자·문서번호 원문 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19yX3VRv0YqOMIGnYOEt-1w89--pbaFTrzKYkJmHNg5U/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Plan de mobilisation industrielle (1938–1939) 및 군수부·해군부 공창 통계 자료군",
+        "작성 주체": "Conseil supérieur de la Défense nationale (CSDN) / Ministère de l'Armement (SHD Vincennes 소장)",
+        "작성일": "1938 ~ 1940",
+        "URL 또는 식별자": "Service historique de la Défense (SHD, Vincennes) 군수·동원 문서군",
+        "페이지·표·문서번호": "아카이브 상자·문서번호 원문 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

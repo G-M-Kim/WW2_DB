@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-515",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_09-scientific-personnel_part2",
+  "topic": "모이어 페니실린 단독 특허·ENIAC 특허 무효 및 진공관 수·찰스 드루 1950 사망·페이퍼클립 총수 교차검증",
+  "detail": "모이어 옥수수 침지액 단독 특허 영미 분쟁, ENIAC 17,468 vs 18,000~19,000관 및 1973 Honeywell v. Sperry Rand 무효 판결, 찰스 드루 1950 알라맨스 병원 응급치료 1차 기록(백인병원 거부설 반증), 페이퍼클립 이식 독일 과학자 초기 500~700명 vs 1945~59 누적 1,600명(가족 포함 3,000+)",
+  "method": "영미 페니실린 특허 공보, 1973 연방법원 판결문(P2-S4), NLM 드루 전기 기록(P2-S6), JIOA 페이퍼클립 공식 통계(P2-S8) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-515_verified.md"
+}

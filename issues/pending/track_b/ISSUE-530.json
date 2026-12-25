@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-530",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_12-population",
+  "topic": "CRS RL32492 및 육군부 AGO 1953 보고서 군종별 사상자·포로 사망률 원표 대조",
+  "detail": "정규군 누적 16,112,566명, 총사망 405,399명(전투 291,557 + 비전투 113,842), 부상 670,846명, 해안경비대 1,917명 합산/분리 기준, USAAF 약 8.8만 사망 및 유럽(1.1%) vs 태평양(33~40%) 미군 포로 사망률 수치를 메타데이터 확인 상태로 수록",
+  "method": "CRS Report RL32492 및 War Department AGO 1953 공식 보고서(S5) 원문 표 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-states/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-530_verified.md"
+}

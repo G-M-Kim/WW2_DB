@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-888",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_04-aircraft_part1",
+  "topic": "1941-06-22 첫날 VVS 손실(1,200 vs 1,811기), I-16·La-5/7·Yak-9/3 생산량 및 전시 총출고량(12.5만 vs 15.7만) 대조",
+  "detail": "1941-06-22 바르바로사 개전 첫날 소련 공군 손실(1,200 vs 1,489~1,811기), I-16(8,644 vs 10,292기), La-5 계열(9,920 vs 10,002기), La-7(5,753 vs 5,905기), Yak-9(14,579 vs 16,769기), Yak-3(4,111 vs 4,848기) 및 소련 전시 전체 출고량(12.5만 vs 15.7만 기) 공장별 원표 대조",
+  "method": "TsAMO(Krivosheev)·NKAP 공장 출고 원장(Kotelnikov·Gordon·Maslov)·독일 루프트바페 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-888_verified.md"
+}

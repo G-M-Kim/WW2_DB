@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-549",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_17-industrial-centers-end",
+  "topic": "DPC 최종 보고서 및 전쟁자산청(WAA) 처분 원표(닷지-시카고·윌로우 런·제네바·폰타나·GR-S) 대조",
+  "detail": "포드 윌로우 런(1945-06-28 종료), 크라이슬러 닷지-시카고(1.7억$), 유타 제네바 제철소(2억$·연 130만t), 카이저 폰타나 제철소, 걸프 GR-S 공장군 투자액 및 전후 WAA 민간 매각률을 메타데이터 확인 상태로 수록",
+  "method": "RFC/DPC Final Reports(S2) 및 WAA 처분 보고서 원문 표 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/united-states/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-549_verified.md"
+}

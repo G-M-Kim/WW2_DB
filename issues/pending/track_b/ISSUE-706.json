@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-706",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_21-naval-doctrine",
+  "topic": "1928~1940 《해전요무령》 및 1936 《제국국방방침·용병강령》 1차 원문 조항 대조",
+  "detail": "《해전요무령》(1928·1934·1940 개정판) 및 《제국국방방침·용병강령》(1936 개정판) 원문에서 점감요격작전 단계별 소모 비율 목표(30%)와 항공 선제타격 조항의 정확한 원문 대조 필요",
+  "method": "방위연구소 사료실·JACAR 원문 직접 열람 후 조항·페이지 확정 및 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-706_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-346",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_07-combat-personnel_part3",
+  "topic": "디에프·SAS·아른험·벌링 공식 정사 및 1차 아카이브 통계 원문 대조",
+  "detail": "디에프 기습 사상·포로표(캐나다 3,367명·전체 3,623명), SAS 북아프리카 추축국 항공기 실파괴 검증치(250~370기·메인 90~130기), 아른험 제1공수사단·폴란드여단 분리 손실표 및 벌링 공식 격추수(31 vs 31.33기)를 2차 인용 상태로 수록",
+  "method": "영국(HMSO)·캐나다(Stacey)·호주(Long)·뉴질랜드 공식 정사 및 TNA Kew(DEFE 2·WO 218) 원문 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-346_verified.md"
+}

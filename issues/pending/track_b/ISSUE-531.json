@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-531",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_12-population",
+  "topic": "미 상선단 사망자·제2차 흑인 대이주·필리핀 연방 희생자·총사망 집계 범위 교차검증",
+  "detail": "미 상선단 사망 초기 5,662~6,000명 vs 현대 보정 8,400~9,521명(3.9%), 미국 총사망 405,399 vs 418,500명, 1940~45년 제2차 흑인 대이주 순이동 70만~100만 명, 당시 자치령 필리핀 연방 희생자 50만~100만 명",
+  "method": "MARAD/해안경비대 상선단 기록(S6), National WWII Museum, Census 1940/1950 인구이동 원표 직접 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-states/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-531_verified.md"
+}

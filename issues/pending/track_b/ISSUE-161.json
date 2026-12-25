@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-161",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_02-other-armored-vehicles",
+  "topic": "1943~45년 미국 랜드리스 대프랑스 비전차 기갑차량(M8·M20·M3 Scout·Half-Track·M7 Priest) 세부 인도량 원문 대조",
+  "detail": "Half-Track 계열 약 2,300~2,800대+, M8 약 680~689대, M20 약 200~208대, M3 Scout Car 약 1,000~1,500대+, M7 Priest 약 180~210대 편차(1945-05 종전 시점 유럽 배치분 대 1945-08 랜드리스 종료 누적 선적분 차이) 확인",
+  "method": "미 육군 공식전사 Marcel Vigneras(CMH Pub 11-6, S5) 부록 표 및 Gaujac(S5) 원문 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/france/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-161_verified.md"
+}

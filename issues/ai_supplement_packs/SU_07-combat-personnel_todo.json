@@ -1,0 +1,2095 @@
+{
+  "doc_id": "SU_07-combat-personnel",
+  "seq": 139,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "1cc660d5819973dc"
+    },
+    {
+      "title": "SU_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "00f773fe1dfe0807"
+    },
+    {
+      "title": "SU_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "2a13f9dbea2f14c6"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-920",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12",
+        "P1-S13",
+        "P1-S14",
+        "P1-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-920] (원문검증필요) P1-S1~S15 수록 2차 인용 학술서·원수 회고록(검열판 대 무삭제판)·러시아 국방부 12권 전사 및 TsAMO RF 스타프카 지령집(Fond 132a)의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-921",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-921] (수치불일치) 1942년 르제프 마스 작전 손실(215,674명 vs 약 335,000명), 제2차 하르코프 공세 포로·손실(170,958명 vs 독일 주장 24만 포로), 베를린 젤로 고지 단일 구간 손실 분리 및 우라누스 작전 입안 경위 1차 TsAMO 작전일지 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-922",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-922] (아카이브검증필요) Part 1 수록 스타프카·총참모부·전선군 사령관 18명 전원의 RGAKFD(러시아 국립 기록영화·사진 아카이브)·TsAMO RF·TASS·NARA 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    },
+    {
+      "issue_id": "ISSUE-923",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12",
+        "P2-S13",
+        "P2-S14",
+        "P2-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-923] (원문검증필요) P2-S1~S15 수록 2차 인용 학술서·야전군/전차군 사령관 회고록(추이코프·카투코프·로트미스트로프)·자물린/퇴펠 쿠르스크 연구·안드레예프/슬레피안 연구 및 러시아 국방부 야전군 사령관 인명사전(Командармы)의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-924",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-924] (수치불일치) 프로호롭카 제5근위전차군 대 제2SS기갑군단 실손실, 1941 비알리스토크-민스크 서부전선군 손실, ROA 실제 편제 병력, 우크라이나 파르티잔 철도 파괴 실전과, 베를린 제국의사당 최초 적기 게양 경위 TsAMO RF 및 Bundesarchiv-Militärarchiv(BA-MA) 1차 보고서 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-925",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-925] (아카이브검증필요) Part 2 수록 야전군·전차군·병과 총사령관·초기 비극/배신·파르티잔 지휘관 20명 전원의 RGAKFD·TsAMO RF·Bundesarchiv 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    },
+    {
+      "issue_id": "ISSUE-926",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S2",
+        "P3-S3",
+        "P3-S4",
+        "P3-S5",
+        "P3-S6",
+        "P3-S7",
+        "P3-S8",
+        "P3-S9",
+        "P3-S10",
+        "P3-S11",
+        "P3-S12",
+        "P3-S13",
+        "P3-S14",
+        "P3-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-926] (원문검증필요) P3-S1~S15 수록 2차 인용 학술서·해/공군 지휘관 회고록(쿠즈네초프·골롭코·포크리시킨)·비코프 TsAMO 에이스 연구·소련 영웅 인명사전(Shkadov)의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-927",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-927] (수치불일치) 빌헬름 구스틀로프 희생자 수(5,348 vs 9,343명), K-21 대 티르피츠 미명중 교차 사료, 콜로바노프 KV-1 격파 대수 대 독일 제8기갑사단 1차 일보, 레치칼로프·리트뱌크 TsAMO 비행일지 격추 수, 탈린 철수 인명 손실 1차 아카이브(TsVMA·TsAMO·BA-MA) 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-928",
+      "doc_id": "SU_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-928] (아카이브검증필요) Part 3 수록 해·공군 지휘관 10명 및 일선 전투 영웅 15개 항목(16명) 전원의 RGAKFD·TsAMO RF·TsVMA(중앙해군아카이브)·NARA 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1995 / 2015",
+      "url_or_id": "University Press of Kansas",
+      "locator": "독소전쟁 전역별 지휘관 배치·작전술 진화·전선군 편제 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "독소전쟁 전역별 지휘관 배치·작전술 진화·전선군 편제 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Road to Stalingrad / The Road to Berlin (2 Vols.)",
+      "author": "John Erickson",
+      "date": "1975 / 1983",
+      "url_or_id": "Weidenfeld & Nicolson / Yale Univ. Press",
+      "locator": "1941~1945 스타프카 회의·지휘관 경질·전선군 작전 경과 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Road to Stalingrad / The Road to Berlin (2 Vols.)",
+        "작성 주체": "John Erickson",
+        "작성일": "1975 / 1983",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Yale Univ. Press",
+        "페이지·표·문서번호": "1941~1945 스타프카 회의·지휘관 경질·전선군 작전 경과 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Stalin's Generals",
+      "author": "Harold Shukman (ed.)",
+      "date": "1993",
+      "url_or_id": "Weidenfeld & Nicolson / Grove Press",
+      "locator": "주코프·바실렙스키·샤포시니코프·안토노프·로코솝스키·코네프 등 전기 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Stalin's Generals",
+        "작성 주체": "Harold Shukman (ed.)",
+        "작성일": "1993",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Grove Press",
+        "페이지·표·문서번호": "주코프·바실렙스키·샤포시니코프·안토노프·로코솝스키·코네프 등 전기 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Stalin and His Generals: Soviet Military Memoirs of World War II",
+      "author": "Seweryn Bialer (ed.)",
+      "date": "1969",
+      "url_or_id": "Pegasus / Westview Press",
+      "locator": "소련 원수·장성 회고록 교차 분석 및 스탈린-군부 관계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Stalin and His Generals: Soviet Military Memoirs of World War II",
+        "작성 주체": "Seweryn Bialer (ed.)",
+        "작성일": "1969",
+        "URL 또는 식별자": "Pegasus / Westview Press",
+        "페이지·표·문서번호": "소련 원수·장성 회고록 교차 분석 및 스탈린-군부 관계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Stalin's General: The Life of Georgy Zhukov",
+      "author": "Geoffrey Roberts",
+      "date": "2012",
+      "url_or_id": "Random House / Icon Books",
+      "locator": "주코프 생애·할힌골·베를린·전리품 사건 아카이브 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Stalin's General: The Life of Georgy Zhukov",
+        "작성 주체": "Geoffrey Roberts",
+        "작성일": "2012",
+        "URL 또는 식별자": "Random House / Icon Books",
+        "페이지·표·문서번호": "주코프 생애·할힌골·베를린·전리품 사건 아카이브 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Воспоминания и размышления (Reminiscences and Reflections)",
+      "author": "Georgy K. Zhukov (Г. К. Жуков)",
+      "date": "1969 (증보 무삭제판 1990 이후)",
+      "url_or_id": "APN / Novosti / Olma-Press",
+      "locator": "주코프 공식 회고록 (검열본·무삭제판 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Воспоминания и размышления (Reminiscences and Reflections)",
+        "작성 주체": "Georgy K. Zhukov (Г. К. Жуков)",
+        "작성일": "1969 (증보 무삭제판 1990 이후)",
+        "URL 또는 식별자": "APN / Novosti / Olma-Press",
+        "페이지·표·문서번호": "주코프 공식 회고록 (검열본·무삭제판 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Дело всей жизни (A Lifelong Cause)",
+      "author": "Aleksandr M. Vasilevsky (А. М. Василевский)",
+      "date": "1973",
+      "url_or_id": "Politizdat",
+      "locator": "총참모부 운영·스탈린그라드·동프로이센·만주 전역 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Дело всей жизни (A Lifelong Cause)",
+        "작성 주체": "Aleksandr M. Vasilevsky (А. М. Василевский)",
+        "작성일": "1973",
+        "URL 또는 식별자": "Politizdat",
+        "페이지·표·문서번호": "총참모부 운영·스탈린그라드·동프로이센·만주 전역 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Солдатский долг (A Soldier's Duty)",
+      "author": "Konstantin K. Rokossovsky (К. К. Рокоссовский)",
+      "date": "1968 (무삭제판 1997)",
+      "url_or_id": "Voenizdat",
+      "locator": "대숙청 투옥·모스크바·스탈린그라드·바그라티온 이중 주공 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Солдатский долг (A Soldier's Duty)",
+        "작성 주체": "Konstantin K. Rokossovsky (К. К. Рокоссовский)",
+        "작성일": "1968 (무삭제판 1997)",
+        "URL 또는 식별자": "Voenizdat",
+        "페이지·표·문서번호": "대숙청 투옥·모스크바·스탈린그라드·바그라티온 이중 주공 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Записки командующего фронтом 1943–1945 / Сорок пятый",
+      "author": "Ivan S. Konev (И. С. Конев)",
+      "date": "1969 / 1972",
+      "url_or_id": "Nauka / Voenizdat",
+      "locator": "제2·제1우크라이나 전선군 작전 및 베를린·프라하 공세 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Записки командующего фронтом 1943–1945 / Сорок пятый",
+        "작성 주체": "Ivan S. Konev (И. С. Конев)",
+        "작성일": "1969 / 1972",
+        "URL 또는 식별자": "Nauka / Voenizdat",
+        "페이지·표·문서번호": "제2·제1우크라이나 전선군 작전 및 베를린·프라하 공세 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Zhukov's Greatest Defeat: The Red Army's Epic Disaster in Operation Mars, 1942",
+      "author": "David M. Glantz",
+      "date": "1999",
+      "url_or_id": "University Press of Kansas",
+      "locator": "1942.11~12 르제프 마스 작전 주코프·코네프·푸르카예프 지휘 및 손실 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Zhukov's Greatest Defeat: The Red Army's Epic Disaster in Operation Mars, 1942",
+        "작성 주체": "David M. Glantz",
+        "작성일": "1999",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "1942.11~12 르제프 마스 작전 주코프·코네프·푸르카예프 지휘 및 손실 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "August Storm: The Soviet 1945 Strategic Offensive in Manchuria",
+      "author": "David M. Glantz",
+      "date": "1983",
+      "url_or_id": "Leavenworth Papers No. 7, US Army CGSC",
+      "locator": "1945.8 만주 전역 바실렙스키·말리놉스키·메레츠코프·푸르카예프 지휘 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "August Storm: The Soviet 1945 Strategic Offensive in Manchuria",
+        "작성 주체": "David M. Glantz",
+        "작성일": "1983",
+        "URL 또는 식별자": "Leavenworth Papers No. 7, US Army CGSC",
+        "페이지·표·문서번호": "1945.8 만주 전역 바실렙스키·말리놉스키·메레츠코프·푸르카예프 지휘 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+      "author": "G. F. Krivosheev (ed.)",
+      "date": "1993 / 1997",
+      "url_or_id": "Voenizdat / Greenhill Books",
+      "locator": "하르코프·마스·베를린 등 주요 전역 소련군 공식 손실 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+        "작성 주체": "G. F. Krivosheev (ed.)",
+        "작성일": "1993 / 1997",
+        "URL 또는 식별자": "Voenizdat / Greenhill Books",
+        "페이지·표·문서번호": "하르코프·마스·베를린 등 주요 전역 소련군 공식 손실 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S13",
+      "title": "Мозг армии (Brain of the Army, 3 Vols.)",
+      "author": "Boris M. Shaposhnikov (Б. М. Шапошников)",
+      "date": "1927~1929",
+      "url_or_id": "Voennyi Vestnik / Gosizdat",
+      "locator": "소련 총참모부 이론·동원·지휘 체계 원전 (서지 메타데이터 확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S13",
+        "문서명 / 저작물": "Мозг армии (Brain of the Army, 3 Vols.)",
+        "작성 주체": "Boris M. Shaposhnikov (Б. М. Шапошников)",
+        "작성일": "1927~1929",
+        "URL 또는 식별자": "Voennyi Vestnik / Gosizdat",
+        "페이지·표·문서번호": "소련 총참모부 이론·동원·지휘 체계 원전 (서지 메타데이터 확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S14",
+      "title": "Великая Отечественная война 1941–1945 годов (12권) 및 Командующие фронтами 인명사전",
+      "author": "러시아 국방부 군사사연구소 (ИВИ МО РФ) / TsAMO RF",
+      "date": "2005 / 2011~2015",
+      "url_or_id": "Kuchkovo Pole / TsAMO RF (Подольск)",
+      "locator": "전선군 사령관 18명 공식 보직 일자·진급일·훈장 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S14",
+        "문서명 / 저작물": "Великая Отечественная война 1941–1945 годов (12권) 및 Командующие фронтами 인명사전",
+        "작성 주체": "러시아 국방부 군사사연구소 (ИВИ МО РФ) / TsAMO RF",
+        "작성일": "2005 / 2011~2015",
+        "URL 또는 식별자": "Kuchkovo Pole / TsAMO RF (Подольск)",
+        "페이지·표·문서번호": "전선군 사령관 18명 공식 보직 일자·진급일·훈장 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S15",
+      "title": "Русский архив: Великая Отечественная. Т. 16(5): Ставка ВГК. Документы и материалы (1941–1945)",
+      "author": "러시아 국립군사아카이브·TsAMO RF 편찬",
+      "date": "1996~1999",
+      "url_or_id": "Terra (Москва), TsAMO RF Fond 132a",
+      "locator": "스타프카 지령 원문·일원지휘제(1942-10-09)·전선군 경질 명령 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S15",
+        "문서명 / 저작물": "Русский архив: Великая Отечественная. Т. 16(5): Ставка ВГК. Документы и материалы (1941–1945)",
+        "작성 주체": "러시아 국립군사아카이브·TsAMO RF 편찬",
+        "작성일": "1996~1999",
+        "URL 또는 식별자": "Terra (Москва), TsAMO RF Fond 132a",
+        "페이지·표·문서번호": "스타프카 지령 원문·일원지휘제(1942-10-09)·전선군 경질 명령 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 소장 2차대전 소련군 지휘관 초상화 컬렉션",
+      "author": "RGAKFD (Красногорск) / TASS / TsAMO RF",
+      "date": "1939~1945",
+      "url_or_id": "RGAKFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "수록 지휘관 18명 공식 초상화 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 소장 2차대전 소련군 지휘관 초상화 컬렉션",
+        "작성 주체": "RGAKFD (Красногорск) / TASS / TsAMO RF",
+        "작성일": "1939~1945",
+        "URL 또는 식별자": "RGAKFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "수록 지휘관 18명 공식 초상화 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1995 / 2015",
+      "url_or_id": "University Press of Kansas",
+      "locator": "근위전차군 편제·스탈린그라드·쿠르스크·바그라티온·베를린 야전군 지휘 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "근위전차군 편제·스탈린그라드·쿠르스크·바그라티온·베를린 야전군 지휘 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Road to Stalingrad / The Road to Berlin (2 Vols.)",
+      "author": "John Erickson",
+      "date": "1975 / 1983",
+      "url_or_id": "Weidenfeld & Nicolson / Yale Univ. Press",
+      "locator": "파블로프 처형·키르포노스 전사·추이코프/베르자린/쿠즈네초프 베를린전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Road to Stalingrad / The Road to Berlin (2 Vols.)",
+        "작성 주체": "John Erickson",
+        "작성일": "1975 / 1983",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Yale Univ. Press",
+        "페이지·표·문서번호": "파블로프 처형·키르포노스 전사·추이코프/베르자린/쿠즈네초프 베를린전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Stalin's Generals",
+      "author": "Harold Shukman (ed.)",
+      "date": "1993",
+      "url_or_id": "Weidenfeld & Nicolson / Grove Press",
+      "locator": "추이코프·카투코프·리발코·로트미스트로프·바토프·보로노프 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Stalin's Generals",
+        "작성 주체": "Harold Shukman (ed.)",
+        "작성일": "1993",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Grove Press",
+        "페이지·표·문서번호": "추이코프·카투코프·리발코·로트미스트로프·바토프·보로노프 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Начало пути / Сражение века / Конец третьего рейха (추이코프 3부작 회고록)",
+      "author": "Vasily I. Chuikov (В. И. Чуйков)",
+      "date": "1959~1975",
+      "url_or_id": "Voenizdat / Sovetskaya Rossiya",
+      "locator": "제62군/제8근위군 스탈린그라드 포옹 전술·돌격조·베를린 항복 교섭 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Начало пути / Сражение века / Конец третьего рейха (추이코프 3부작 회고록)",
+        "작성 주체": "Vasily I. Chuikov (В. И. Чуйков)",
+        "작성일": "1959~1975",
+        "URL 또는 식별자": "Voenizdat / Sovetskaya Rossiya",
+        "페이지·표·문서번호": "제62군/제8근위군 스탈린그라드 포옹 전술·돌격조·베를린 항복 교섭 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "На острие главного удара (At the Tip of the Main Thrust)",
+      "author": "Mikhail Ye. Katukov (М. Е. Катуков)",
+      "date": "1974",
+      "url_or_id": "Voenizdat",
+      "locator": "제4전차여단 므첸스크 매복전·제1근위전차군 쿠르스크/베를린 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "На острие главного удара (At the Tip of the Main Thrust)",
+        "작성 주체": "Mikhail Ye. Katukov (М. Е. Катуков)",
+        "작성일": "1974",
+        "URL 또는 식별자": "Voenizdat",
+        "페이지·표·문서번호": "제4전차여단 므첸스크 매복전·제1근위전차군 쿠르스크/베를린 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Стальная гвардия (Steel Guard) / Танки на войне",
+      "author": "Pavel A. Rotmistrov (П. А. Ротмистров)",
+      "date": "1970 / 1984",
+      "url_or_id": "Voenizdat",
+      "locator": "제5근위전차군 프로호롭카·코르순·바그라티온 공식 회고 (전과 과장 검증 대상)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Стальная гвардия (Steel Guard) / Танки на войне",
+        "작성 주체": "Pavel A. Rotmistrov (П. А. Ротмистров)",
+        "작성일": "1970 / 1984",
+        "URL 또는 식별자": "Voenizdat",
+        "페이지·표·문서번호": "제5근위전차군 프로호롭카·코르순·바그라티온 공식 회고 (전과 과장 검증 대상)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Demolishing the Myth: The Tank Battle at Prokhorovka, July 1943",
+      "author": "Valeriy Zamulin",
+      "date": "2011",
+      "url_or_id": "Helion & Company",
+      "locator": "TsAMO RF 1차 문서 기반 프로호롭카 제5근위전차군 실손실 및 말렌코프 위원회 조사 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Demolishing the Myth: The Tank Battle at Prokhorovka, July 1943",
+        "작성 주체": "Valeriy Zamulin",
+        "작성일": "2011",
+        "URL 또는 식별자": "Helion & Company",
+        "페이지·표·문서번호": "TsAMO RF 1차 문서 기반 프로호롭카 제5근위전차군 실손실 및 말렌코프 위원회 조사 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Kursk 1943: A Statistical Analysis / Kursk 1943: The Greatest Battle of the Second World War",
+      "author": "Niklas Zetterling, Anders Frankson / Roman Töppel",
+      "date": "2000 / 2018",
+      "url_or_id": "Frank Cass / Helion & Company",
+      "locator": "독일 제2SS기갑군단 1차 일보 기준 프로호롭카 실제 완파·손상 전차 대수 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Kursk 1943: A Statistical Analysis / Kursk 1943: The Greatest Battle of the Second World War",
+        "작성 주체": "Niklas Zetterling, Anders Frankson / Roman Töppel",
+        "작성일": "2000 / 2018",
+        "URL 또는 식별자": "Frank Cass / Helion & Company",
+        "페이지·표·문서번호": "독일 제2SS기갑군단 1차 일보 기준 프로호롭카 실제 완파·손상 전차 대수 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+      "author": "G. F. Krivosheev (ed.)",
+      "date": "1993 / 1997",
+      "url_or_id": "Voenizdat / Greenhill Books",
+      "locator": "1941 서부·남서전선군 손실, 1942 볼호프 제2충격군 손실 공식 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+        "작성 주체": "G. F. Krivosheev (ed.)",
+        "작성일": "1993 / 1997",
+        "URL 또는 식별자": "Voenizdat / Greenhill Books",
+        "페이지·표·문서번호": "1941 서부·남서전선군 손실, 1942 볼호프 제2충격군 손실 공식 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Operation Barbarossa: Hitler's Invasion of Russia 1941",
+      "author": "David Stahel",
+      "date": "2009 / 2012",
+      "url_or_id": "Cambridge University Press",
+      "locator": "1941 비알리스토크-민스크(파블로프) 및 키예프(키르포노스) 포위전 1차 사료 교차 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Operation Barbarossa: Hitler's Invasion of Russia 1941",
+        "작성 주체": "David Stahel",
+        "작성일": "2009 / 2012",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "1941 비알리스토크-민스크(파블로프) 및 키예프(키르포노스) 포위전 1차 사료 교차 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "August Storm: The Soviet 1945 Strategic Offensive in Manchuria",
+      "author": "David M. Glantz",
+      "date": "1983",
+      "url_or_id": "Leavenworth Papers No. 7, US Army CGSC",
+      "locator": "1945.8 크랍첸코 제6근위전차군 다싱안링 횡단 및 플리예프 소련-몽골 KMG 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "August Storm: The Soviet 1945 Strategic Offensive in Manchuria",
+        "작성 주체": "David M. Glantz",
+        "작성일": "1983",
+        "URL 또는 식별자": "Leavenworth Papers No. 7, US Army CGSC",
+        "페이지·표·문서번호": "1945.8 크랍첸코 제6근위전차군 다싱안링 횡단 및 플리예프 소련-몽골 KMG 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "Soviet Tanks and Combat Vehicles of World War Two / Colossus Reborn",
+      "author": "Steven J. Zaloga, James Grandsen / David M. Glantz",
+      "date": "1984 / 2005",
+      "url_or_id": "Arms and Armour Press / Univ. Press of Kansas",
+      "locator": "페도렌코 기갑군 재편·6대 근위전차군 편제·랜드리스 기갑 통합 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "Soviet Tanks and Combat Vehicles of World War Two / Colossus Reborn",
+        "작성 주체": "Steven J. Zaloga, James Grandsen / David M. Glantz",
+        "작성일": "1984 / 2005",
+        "URL 또는 식별자": "Arms and Armour Press / Univ. Press of Kansas",
+        "페이지·표·문서번호": "페도렌코 기갑군 재편·6대 근위전차군 편제·랜드리스 기갑 통합 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S13",
+      "title": "Vlasov and the Russian Liberation Movement: Soviet Reality and Émigré Theories",
+      "author": "Catherine Andreyev",
+      "date": "1987",
+      "url_or_id": "Cambridge University Press",
+      "locator": "블라소프 제2충격군 포로화·스몰렌스크/프라하 선언·ROA 실체 및 1946 처형 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S13",
+        "문서명 / 저작물": "Vlasov and the Russian Liberation Movement: Soviet Reality and Émigré Theories",
+        "작성 주체": "Catherine Andreyev",
+        "작성일": "1987",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "블라소프 제2충격군 포로화·스몰렌스크/프라하 선언·ROA 실체 및 1946 처형 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S14",
+      "title": "Stalin's Guerrillas: Soviet Partisans in World War II",
+      "author": "Kenneth Slepyan",
+      "date": "2006",
+      "url_or_id": "University Press of Kansas",
+      "locator": "코프파크·표도로프·베르시고라 유격전·레일 전쟁·UPA/AK 관계 아카이브 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S14",
+        "문서명 / 저작물": "Stalin's Guerrillas: Soviet Partisans in World War II",
+        "작성 주체": "Kenneth Slepyan",
+        "작성일": "2006",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "코프파크·표도로프·베르시고라 유격전·레일 전쟁·UPA/AK 관계 아카이브 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S15",
+      "title": "Великая Отечественная. Командармы: Военный биографический словарь (야전군 사령관 인명사전)",
+      "author": "러시아 국방부 군사사연구소 (ИВИ МО РФ) / TsAMO RF",
+      "date": "2005",
+      "url_or_id": "Kuchkovo Pole (Москва)",
+      "locator": "Part 2 수록 20명 공식 보직 일자·진급일·사망/복권 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S15",
+        "문서명 / 저작물": "Великая Отечественная. Командармы: Военный биографический словарь (야전군 사령관 인명사전)",
+        "작성 주체": "러시아 국방부 군사사연구소 (ИВИ МО РФ) / TsAMO RF",
+        "작성일": "2005",
+        "URL 또는 식별자": "Kuchkovo Pole (Москва)",
+        "페이지·표·문서번호": "Part 2 수록 20명 공식 보직 일자·진급일·사망/복권 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 및 Bundesarchiv 소장 초상화 컬렉션",
+      "author": "RGAKFD / TsAMO RF / Bundesarchiv",
+      "date": "1938~1945",
+      "url_or_id": "RGAKFD·BArch 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 2 수록 지휘관 20명 공식 초상화 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 및 Bundesarchiv 소장 초상화 컬렉션",
+        "작성 주체": "RGAKFD / TsAMO RF / Bundesarchiv",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "RGAKFD·BArch 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 2 수록 지휘관 20명 공식 초상화 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1995 / 2015",
+      "url_or_id": "University Press of Kansas",
+      "locator": "소련 공군·해군·방공군 협동 및 스탈린그라드·베를린 일선 전투 서술 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "When Titans Clashed: How the Red Army Stopped Hitler (Rev. ed.)",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "소련 공군·해군·방공군 협동 및 스탈린그라드·베를린 일선 전투 서술 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "The Soviet Navy at War 1941–1945 / Stalin's Ocean-Going Fleet",
+      "author": "Jürgen Rohwer, Mikhail S. Monakov / Rolf-Dieter Müller",
+      "date": "2001 / 2012",
+      "url_or_id": "Frank Cass / Naval Institute Press",
+      "locator": "쿠즈네초프·골롭코·트리부츠·옥탸브르스키·유마셰프 및 발트·북방·흑해·태평양함대 작전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "The Soviet Navy at War 1941–1945 / Stalin's Ocean-Going Fleet",
+        "작성 주체": "Jürgen Rohwer, Mikhail S. Monakov / Rolf-Dieter Müller",
+        "작성일": "2001 / 2012",
+        "URL 또는 식별자": "Frank Cass / Naval Institute Press",
+        "페이지·표·문서번호": "쿠즈네초프·골롭코·트리부츠·옥탸브르스키·유마셰프 및 발트·북방·흑해·태평양함대 작전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Накануне / Курсом к победе (전야 / 승리를 향한 항로)",
+      "author": "Nikolai G. Kuznetsov (Н. Г. Кузнецов)",
+      "date": "1966 / 1975",
+      "url_or_id": "Voenizdat",
+      "locator": "1941-06-21 제1호 전투준비태세 발령 경위 및 전후 해군 명예재판 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Накануне / Курсом к победе (전야 / 승리를 향한 항로)",
+        "작성 주체": "Nikolai G. Kuznetsov (Н. Г. Кузнецов)",
+        "작성일": "1966 / 1975",
+        "URL 또는 식별자": "Voenizdat",
+        "페이지·표·문서번호": "1941-06-21 제1호 전투준비태세 발령 경위 및 전후 해군 명예재판 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Вместе с флотом (함대와 함께)",
+      "author": "Arseny G. Golovko (А. Г. Головко)",
+      "date": "1960",
+      "url_or_id": "Voenizdat",
+      "locator": "북방함대 북극해 선단 호위·페차모-키르케네스 합동 상륙전 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Вместе с флотом (함대와 함께)",
+        "작성 주체": "Arseny G. Golovko (А. Г. Головко)",
+        "작성일": "1960",
+        "URL 또는 식별자": "Voenizdat",
+        "페이지·표·문서번호": "북방함대 북극해 선단 호위·페차모-키르케네스 합동 상륙전 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Red Phoenix Rising: The Soviet Air Force in World War II",
+      "author": "Von Hardesty, Ilya Grinberg",
+      "date": "2012",
+      "url_or_id": "University Press of Kansas",
+      "locator": "노비코프·골로바노프·루덴코·크라솝스키·베르시닌 공군 개편 및 쿠반·쿠르스크 제공권 전환 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Red Phoenix Rising: The Soviet Air Force in World War II",
+        "작성 주체": "Von Hardesty, Ilya Grinberg",
+        "작성일": "2012",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "노비코프·골로바노프·루덴코·크라솝스키·베르시닌 공군 개편 및 쿠반·쿠르스크 제공권 전환 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Все асы Сталина 1936–1953 (All of Stalin's Aces) / Soviet Aces of World War 2",
+      "author": "Mikhail Bykov (М. Ю. Быков) / Hugh Morgan",
+      "date": "1998 / 2014",
+      "url_or_id": "Yauza-Press / Osprey Publishing",
+      "locator": "TsAMO RF 1차 비행일지 기반 코제둡·포크리시킨·레치칼로프·리트뱌크 격추 수 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Все асы Сталина 1936–1953 (All of Stalin's Aces) / Soviet Aces of World War 2",
+        "작성 주체": "Mikhail Bykov (М. Ю. Быков) / Hugh Morgan",
+        "작성일": "1998 / 2014",
+        "URL 또는 식별자": "Yauza-Press / Osprey Publishing",
+        "페이지·표·문서번호": "TsAMO RF 1차 비행일지 기반 코제둡·포크리시킨·레치칼로프·리트뱌크 격추 수 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Познать себя в бою (전투 속에서 자신을 알라) / Небо войны",
+      "author": "Aleksandr I. Pokryshkin (А. И. Покрышкин)",
+      "date": "1970 / 1986",
+      "url_or_id": "DOSAAF / Voenizdat",
+      "locator": "쿠반 계단 공중전 교리 정립·상부 갈등 및 제16근위연대 작전 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Познать себя в бою (전투 속에서 자신을 알라) / Небо войны",
+        "작성 주체": "Aleksandr I. Pokryshkin (А. И. Покрышкин)",
+        "작성일": "1970 / 1986",
+        "URL 또는 식별자": "DOSAAF / Voenizdat",
+        "페이지·표·문서번호": "쿠반 계단 공중전 교리 정립·상부 갈등 및 제16근위연대 작전 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Red Army Tank Commanders / T-34 in Action / Советские танковые асы",
+      "author": "Richard N. Armstrong / Mikhail Baryatinsky",
+      "date": "1994 / 2007",
+      "url_or_id": "Schiffer / Eksmo",
+      "locator": "라브리넨코 52대 격파 기록 및 콜로바노프 보이스코비치 KV-1 매복전 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Red Army Tank Commanders / T-34 in Action / Советские танковые асы",
+        "작성 주체": "Richard N. Armstrong / Mikhail Baryatinsky",
+        "작성일": "1994 / 2007",
+        "URL 또는 식별자": "Schiffer / Eksmo",
+        "페이지·표·문서번호": "라브리넨코 52대 격파 기록 및 콜로바노프 보이스코비치 KV-1 매복전 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Notes of a Russian Sniper / Out of Nowhere: A History of the Military Sniper",
+      "author": "Vasily Zaitsev / Martin Pegler",
+      "date": "2004 / 2010",
+      "url_or_id": "Osprey / Frontline Books",
+      "locator": "자이체프·노모코노프·파블리첸코 저격 기록 및 '쾨니히 소령 결투' 사료 비판 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Notes of a Russian Sniper / Out of Nowhere: A History of the Military Sniper",
+        "작성 주체": "Vasily Zaitsev / Martin Pegler",
+        "작성일": "2004 / 2010",
+        "URL 또는 식별자": "Osprey / Frontline Books",
+        "페이지·표·문서번호": "자이체프·노모코노프·파블리첸코 저격 기록 및 '쾨니히 소령 결투' 사료 비판 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "Tirpitz: Hunting the Beast / K-21 vs Tirpitz 아카이브 대조 연구",
+      "author": "John Sweetman / Miroslav Morozov",
+      "date": "2000 / 2005",
+      "url_or_id": "Sutton Publishing / Russian Naval Archives",
+      "locator": "1942-07-05 K-21(루닌) 어뢰 발사 및 독일 티르피츠 항해일지(KTB) 미명중 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "Tirpitz: Hunting the Beast / K-21 vs Tirpitz 아카이브 대조 연구",
+        "작성 주체": "John Sweetman / Miroslav Morozov",
+        "작성일": "2000 / 2005",
+        "URL 또는 식별자": "Sutton Publishing / Russian Naval Archives",
+        "페이지·표·문서번호": "1942-07-05 K-21(루닌) 어뢰 발사 및 독일 티르피츠 항해일지(KTB) 미명중 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S11",
+      "title": "The Sinking of the Wilhelm Gustloff / Death in the Baltic",
+      "author": "Cathryn J. Prince / Heinz Schön",
+      "date": "2002 / 2013",
+      "url_or_id": "Naval Institute Press / Motorbuch",
+      "locator": "1945.1~2 마리네스코 S-13 구스틀로프·슈토이벤 격침 경과·희생자 추산 및 전쟁법 논쟁 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S11",
+        "문서명 / 저작물": "The Sinking of the Wilhelm Gustloff / Death in the Baltic",
+        "작성 주체": "Cathryn J. Prince / Heinz Schön",
+        "작성일": "2002 / 2013",
+        "URL 또는 식별자": "Naval Institute Press / Motorbuch",
+        "페이지·표·문서번호": "1945.1~2 마리네스코 S-13 구스틀로프·슈토이벤 격침 경과·희생자 추산 및 전쟁법 논쟁 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S12",
+      "title": "Lady Death: The Memoirs of Stalin's Sniper / The Unwomanly Face of War",
+      "author": "Lyudmila Pavlichenko / Svetlana Alexievich",
+      "date": "2018 / 1985(2017)",
+      "url_or_id": "Greenhill Books / Random House",
+      "locator": "파블리첸코 오데사·세바스토폴·1942 방미 회고 및 소련 여성 전투원 동원 실상 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S12",
+        "문서명 / 저작물": "Lady Death: The Memoirs of Stalin's Sniper / The Unwomanly Face of War",
+        "작성 주체": "Lyudmila Pavlichenko / Svetlana Alexievich",
+        "작성일": "2018 / 1985(2017)",
+        "URL 또는 식별자": "Greenhill Books / Random House",
+        "페이지·표·문서번호": "파블리첸코 오데사·세바스토폴·1942 방미 회고 및 소련 여성 전투원 동원 실상 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S13",
+      "title": "Night Witches / A Dance with Death: Soviet Airwomen in World War II",
+      "author": "Bruce Myles / Anne Noggle / Reina Pennington",
+      "date": "1981 / 1994 / 2001",
+      "url_or_id": "Academy Chicago / Texas A&M Univ. Press / Univ. Press of Kansas",
+      "locator": "라스코바 제122항공집단(제586·587·588연대) 창설 및 리트뱌크 격추·유해 발굴 연구 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S13",
+        "문서명 / 저작물": "Night Witches / A Dance with Death: Soviet Airwomen in World War II",
+        "작성 주체": "Bruce Myles / Anne Noggle / Reina Pennington",
+        "작성일": "1981 / 1994 / 2001",
+        "URL 또는 식별자": "Academy Chicago / Texas A&M Univ. Press / Univ. Press of Kansas",
+        "페이지·표·문서번호": "라스코바 제122항공집단(제586·587·588연대) 창설 및 리트뱌크 격추·유해 발굴 연구 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S14",
+      "title": "Stalingrad / Ivan's War: Life and Death in the Red Army, 1939–1945",
+      "author": "Antony Beevor / Catherine Merridale",
+      "date": "1998 / 2005",
+      "url_or_id": "Viking / Metropolitan Books",
+      "locator": "파블로프의 집(아파나시예프 중위 병기)·마트로소프 전사일 윤색·소련 일선 병사 신화 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S14",
+        "문서명 / 저작물": "Stalingrad / Ivan's War: Life and Death in the Red Army, 1939–1945",
+        "작성 주체": "Antony Beevor / Catherine Merridale",
+        "작성일": "1998 / 2005",
+        "URL 또는 식별자": "Viking / Metropolitan Books",
+        "페이지·표·문서번호": "파블로프의 집(아파나시예프 중위 병기)·마트로소프 전사일 윤색·소련 일선 병사 신화 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S15",
+      "title": "Герои Советского Союза: Краткий биографический словарь (소련 영웅 인명사전 2권) 및 TsAMO/TsVMA 원장",
+      "author": "I. N. Shkadov (ed.) / 러시아 국방부",
+      "date": "1987~1988",
+      "url_or_id": "Voenizdat / TsAMO RF / TsVMA",
+      "locator": "Part 3 수록 25개 항목 공식 생몰년·보직·서훈·복권 일자 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S15",
+        "문서명 / 저작물": "Герои Советского Союза: Краткий биографический словарь (소련 영웅 인명사전 2권) 및 TsAMO/TsVMA 원장",
+        "작성 주체": "I. N. Shkadov (ed.) / 러시아 국방부",
+        "작성일": "1987~1988",
+        "URL 또는 식별자": "Voenizdat / TsAMO RF / TsVMA",
+        "페이지·표·문서번호": "Part 3 수록 25개 항목 공식 생몰년·보직·서훈·복권 일자 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · TsVMA · NARA 소장 초상화 컬렉션",
+      "author": "RGAKFD / TsAMO RF / TsVMA / NARA",
+      "date": "1938~1945",
+      "url_or_id": "RGAKFD·TsVMA·NARA 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 3 수록 25개 항목(26명) 공식 초상화 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · TsVMA · NARA 소장 초상화 컬렉션",
+        "작성 주체": "RGAKFD / TsAMO RF / TsVMA / NARA",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "RGAKFD·TsVMA·NARA 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 3 수록 25개 항목(26명) 공식 초상화 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "식별자: 미확인 (RGAKFD / TsAMO RF / TASS 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "식별자: 미확인 (RGAKFD / TsAMO RF / TASS 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-922)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S12], [P"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S2], [P2-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S11], [P"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / 우크라이나 국립사료관 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S14], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / 우크라이나 국립사료관 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S14], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-925)\n\n- 출처 식별: [P2-S14], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S4], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S5], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S5], [P3-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S5], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S5], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S5], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S6]\n\n## 3.2 알렉산드르"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S5], [P3-S6], [P3"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S6], [P3-S7]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S8]\n\n## 3.5 지노비 그"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S8]\n\n## 3.6 바실리 그"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S9]\n\n## 3.7 류드밀라"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S9], [P3-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S11]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / TsVMA 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S2], [P3-S10]\n\n##"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S6], [P3-S12], [P"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S12], [P3-S13]\n\n#"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S14], [P3-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S14], [P"
+    },
+    {
+      "doc_id": "SU_07-combat-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1mUiJJThKrGnofG9CtrMbDurPl4jootVvY1PGk5wHTIk/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "식별자: 미확인 (RGAKFD / TsAMO RF / TASS 아카이브 대조 필요 — ISSUE-928)\n\n- 출처 식별: [P3-S1], [P3-S15]\n\n#"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-919",
+      "doc_id": "SU_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/15nWYvshGm0hNO_g39hGqpkJxbFjqDUe5QAdO_Gio3CU/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-919",
+      "doc_id": "SU_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1HmFJUtTvBctq0Vannhm7WXHsiKlEyxaQzLsyN1ZC6p4/edit"
+      }
+    }
+  ]
+}

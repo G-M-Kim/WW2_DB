@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-496",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part3",
+  "topic": "Part 3 항공 지휘관 7개 항목(9명) 및 공중전 에이스 7개 항목(10명) 1차 사료 원문 대조",
+  "detail": "스파츠·둘리틀·르메이·케니·슈놀트·이커·케사다·티비츠·스위니 및 에이스 봉·맥과이어·맥캠벨·가브레스키·존슨·프레디·메이어·포스·보잉턴·예거의 보직·격추·출격 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "Craven & Cate USAAF 공식전사(P3-S1), USAF Historical Study No. 85 및 Olynyk 원표(P3-S2) 원문 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-496_verified.md"
+}

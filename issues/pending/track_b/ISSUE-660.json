@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-660",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_10-speech-videos",
+  "topic": "수록 16개 항목 공식 아카이브 카탈로그 ID(NHK·『일본뉴스』·NFAJ·궁내청·NARA RG 111/242/331) 조회·기입",
+  "detail": "『일본뉴스』 제19·90·177·179·232·256호 호별 관리번호, NHK 아카이브스 ID, 궁내청 옥음 원반 5장 제원 및 NARA RG 111/242/331 릴 번호 미기재",
+  "method": "미확인 식별자 창작 금지 원칙 준수; 각 아카이브 공식 카탈로그 직접 조회 후 고유 ID 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/japan/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-660_verified.md"
+}

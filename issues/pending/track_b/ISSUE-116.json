@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-116",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_14-territory",
+  "topic": "제국통계연감(S1)·관보(S2)·조약문(S9~S10) 원문 호수·쪽수 및 세부 면적 1차 대조",
+  "detail": "Statistisches Jahrbuch(1938~1942), RGBl.(1938~1941), 베를린 선언·포츠담 협정(FRUS) 메타데이터 확인 및 MGFA·Mazower·Weinberg·Evans(S5~S8) 2차 인용 상태로 기록; 1937 Altreich(470,545 vs 470,714 km²) 및 1939 개전 대독일국(583,370 vs 633,786 km²) 수치 편차 확인",
+  "method": "1차 통계연감·관보·조약집 원문 직접 열람으로 호수·쪽수·내수면 포함 기준 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/germany/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-116_verified.md"
+}

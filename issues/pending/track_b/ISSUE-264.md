@@ -1,0 +1,53 @@
+---
+issue_id: "ISSUE-264"
+track: "B"
+status: "open"
+raw_status: "미해결"
+issue_type: "원문검증필요"
+registered_date: "2026-12-19"
+related_doc: "FR_18-air-bases-start"
+github_path: "france/18-air-bases-start.md"
+canonical_md_path: "content/track_b_countries/france/18-air-bases-start.md"
+supplement_target_path: "content/supplements/track_b/ISSUE-264_verified.md"
+source_sheet: "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22"
+---
+
+# [ISSUE-264] SHD Marine(S7)·ARDHAN(S6) 1939-09 해군항공기지(BAN 베르·랑베옥-풀미크·이에르·생라파엘·카루바 등) 수용 정원·설비 제원 대조
+
+## 1. 기본 정보
+- **이슈 ID:** `ISSUE-264`
+- **상태:** `open` (미해결)
+- **유형:** 원문검증필요
+- **등록일:** 2026-12-19
+- **원본 문서 경로:** `content/track_b_countries/france/18-air-bases-start.md`
+- **관련 문서/파트:** `FR_18-air-bases-start`
+- **동기화 출처 시트:** `WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22`
+
+## 2. 기존 서술 · 출처별 수치 및 불일치 사유
+주요 4대 BAN 권역(베르 6점, 랑베옥-풀미크·이에르/생라파엘·카루바 각 5점)의 수용 기체 수(30~70기)·경사로·격납고 제원을 2차 인용 상태로 수록
+
+## 3. 원인 분석 및 권장 검증 방법
+SHD Marine Vincennes Série TT/BB 원문 및 ARDHAN 편찬사 통계표 직접 대조(보조 BAN 우르탱·케르케빌·아르주 포함 검토) 필요
+
+## 4. 사후 딥리서치 투입용 프롬프트 템플릿
+```text
+[WW2_Archive 사후 보완조사 요청 — ISSUE-264]
+1. 대상 정본 문서: FR_18-air-bases-start (france/18-air-bases-start.md)
+2. 검증 주제: SHD Marine(S7)·ARDHAN(S6) 1939-09 해군항공기지(BAN 베르·랑베옥-풀미크·이에르·생라파엘·카루바 등) 수용 정원·설비 제원 대조
+3. 미해결/불일치 쟁점:
+주요 4대 BAN 권역(베르 6점, 랑베옥-풀미크·이에르/생라파엘·카루바 각 5점)의 수용 기체 수(30~70기)·경사로·격납고 제원을 2차 인용 상태로 수록
+4. 권장 검증 방법 및 1차 사료:
+SHD Marine Vincennes Série TT/BB 원문 및 ARDHAN 편찬사 통계표 직접 대조(보조 BAN 우르탱·케르케빌·아르주 포함 검토) 필요
+
+[출력 요구사항]
+- 확인된 1차 사료(문서번호·권/호·페이지·URL·ISBN·열람상태)와 수치 교차검증 결과를 정리하라.
+- 임의 추정·날조를 금지하며, 오프라인 비공개 사료 등으로 확인 불가한 항목은 명시적으로 보류 표기하라.
+- 완료본은 원본을 덮어쓰지 말고 `content/supplements/track_b/ISSUE-264_verified.md`에 아래 Frontmatter와 함께 저장하고, 본 티켓을 `issues/resolved/track_b/`로 이동하라:
+  ---
+  issue_id: "ISSUE-264"
+  target_doc: "FR_18-air-bases-start"
+  github_path: "france/18-air-bases-start.md"
+  verified_at: "YYYY-MM-DD"
+  sources: []
+  ---
+```

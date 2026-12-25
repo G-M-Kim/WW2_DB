@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-438",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_02-other-armored-vehicles_part3",
+  "topic": "제2차 세계대전 미 육군 공병단·해군 시비즈 장갑 불도저(Armored D7/D8·HD-7/HD-10) 장갑 키트 총생산·실배치 수량 확인",
+  "detail": "일반 군용 불도저 수만 대 중 방탄 장갑 키트(LeTourneau·공병대 제작)를 장착해 실전 운용한 장갑 불도저의 통합 총수가 육군·해군 분산 기록으로 미확정",
+  "method": "NARA RG 77 미 육군 공병단(Corps of Engineers) 및 NHHC 미 해군 시비즈(Seabees) 병참 원자료 조회를 통한 장갑 키트 총생산·전구별 배치 수량 1차 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-states/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-438_verified.md"
+}

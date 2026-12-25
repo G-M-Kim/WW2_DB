@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-648",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_08-political-personnel_part1",
+  "topic": "Part 1 핵심 사학사·외교 사료 논쟁(쇼와 천황 책임론·14개 항목 통첩 지연·스즈키 '묵살' 원문·히로타 6:5 사형 판결·전시 내각 수 집계) 교차검증",
+  "detail": "쇼와 천황 입헌군주론 vs 능동적 지도자론, 1941-12-07 14개 항목 전달 지연(약 55분 후), 1945-07-28 '묵살' 기자회견 원문, 히로타 6:5 판결문, 1936~45 내각 수(11 vs 12 vs 13) 기준 편차",
+  "method": "전후 자기변호 사료(《독백록》 등)와 당대 1차 외교·재판 원문 간 괴리; MAGIC·IMTFE·궁내청 1차 사료 직접 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-648_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-822",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_14-territory",
+  "topic": "1941~43 발칸·프랑스 점령지 및 1943~45 본토 3분할(OZAV·OZAK·RSI·남부 왕국) 면적 대조",
+  "detail": "1941~1943년 이탈리아 발칸·프랑스 점령지(류블랴나 주 4,545 km²·달마티아 총독부 5,300 km²·몬테네그로 13,800 km²·대알바니아 확장분 ~13,000 km²·그리스 점령구 ~8만~9만 km²·프랑스 동남부 8개 주+코르시카 ~4만~4.5만 km²) 및 1943-09~1945-04 본토 3분할(독일 OZAV ~17,270 / OZAK 본토부 ~15,600 / RSI·남부 왕국 시기별 변동 면적) 원사료 면적 대조",
+  "method": "Rodogno(S5)·Klinkhammer(S7)·USSME 1차 지도·통계 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/italy/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-822_verified.md"
+}

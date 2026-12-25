@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-042",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part2",
+  "topic": "Part 2 폭격기·급강하폭격기·지상공격기군 세부 형별 생산·개조(Umbau) 수량 차이",
+  "detail": "He 111 약 6,508~7,300대, Ju 88 전체 15,000~15,183대 중 폭격기형(A/S) 약 9,122대(개조 분리 차이), Ju 87 약 6,000~6,500대(G형 208~228대), Hs 123 약 250~265대(구문헌 1,000대 오류), Hs 129 B 약 865~878대, He 177 약 1,146~1,169대",
+  "method": "전전 민간·초기형 및 수출분·재생기(Reparatur) 합산 기준, Ju 88 A의 야간전투기·정찰기·Mistel 개조(Umbau) 분리, Ju 87 D→G 현장 개조 및 말기 미인수 기체 포함 기준 차이. BA-MA RL 3 RLM 인수 원장, USSBS, Green·Nowarra 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-042_verified.md"
+}

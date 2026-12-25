@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-918",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part3",
+  "topic": "SU_06-essential-technology_part3 수록 인프라·병참·화학·의학·시제품 체계군 공식 사진 식별자 조회",
+  "detail": "본 Part 3 수록 인프라·병참·화학·의학·시제품 체계군(1941 공장소개 철도이송, 랜드리스 스튜드베이커 US6/ALCO 기관차, 드네프르/비스툴라 수중교량 및 N2P/TMP 부교, 레베데프 SK-B 공장, ShM-1 방독면/ARS-6, 유딘 구연산 수혈·예르몰예바 크루스토진·위생열차, 쿠르차토프 제2연구소, BI-1, 글루시코 RD-1, 률카 TR-1, 텔레탱크 TT-26)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·상트페테르부르크 군사의학/공병박물관·모니노 공군박물관·쿠빈카 전차박물관·NARA) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·군사의학/공병/모니노/쿠빈카 박물관·NARA 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-918_verified.md"
+}

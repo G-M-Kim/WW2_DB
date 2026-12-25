@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-248",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_14-territory",
+  "topic": "1940~1943년 프랑스 본토 6~7대 분할 구역(점령지·자유지대·북부/동부 금지구역·알자스-모젤·이탈리아 1/2단계) 세부 면적·경계 대조",
+  "detail": "1940-06 독일 점령지 약 55~60%(30.4만~33만 km²) vs 비시 자유지대 약 40~45%(22만~24.5만 km²) 편차; 13개 분할 데파르트망별 세부 면적 및 이탈리아 2단계(4.5만~5만 km²) 경계 미대조",
+  "method": "알자스-모젤(14,522 km²)·북부 금지구역(12,414 km²)의 파리 MBF 점령지 합산 여부 및 휴전 분할선 세부 코뮌 경계 차이. SHD·Archives nationales 1차 군사지도 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/france/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-248_verified.md"
+}

@@ -1,0 +1,807 @@
+{
+  "doc_id": "GB_04-aircraft",
+  "seq": 48,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "02acb3b8dd45a561"
+    },
+    {
+      "title": "GB_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "457a3ae9c560e6af"
+    },
+    {
+      "title": "GB_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "04cb284ca2b8a6e3"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-310",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "linked_sources": [
+        "P1-S8",
+        "P1-S2",
+        "P1-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-310] 영국 국립문서보관소(TNA Kew AVIA 10, P1-S8)·Postan(P1-S2)·Morgan & Shacklady(P1-S5) 원문 대조를 통한 Spitfire 1945-08 이전 정확 완성량(전체 20,351대 중), Mosquito 전시 6,710대 중 변형별(NF/FB/B/PR) 정확 분포, 및 미국 랜드리스 RAF 전투기(P-40·P-51·P-47) 현금구매/랜드리스 구분 1차 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-311",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-311] Part 1 수록 15개 전투기 기종군의 Imperial War Museums(IWM CH/HU 시리즈)·RAF Museum·AWM(호주 Boomerang/Kittyhawk)·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-312",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-312] 1944년 V-1 비행폭탄 기종별 정확한 요격 격추 수(Tempest V ~638발 · Mosquito ~428발 · Spitfire XIV ~300발 · Meteor 13~14발) 및 1944~1945년 Tempest V·Spitfire XIV의 독일 Me 262 제트전투기 격추 교차검증(P1-S6·P1-S7) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-313",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "linked_sources": [
+        "P2-S8",
+        "P2-S2",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-313] 영국 TNA Kew(AIR 14 / AIR 15 / AVIA 10, P2-S8)·Webster & Frankland(P2-S2)·Middlebrook(P2-S5) 원문 대조를 통한 Blenheim 변형별(Mk I/IV/V/Bolingbroke) 정확 생산량, Lancaster/Halifax 1945-08 이전 완성량, 폭격기사령부 전사자(작전 47,268 vs 총 55,573명) 및 해안사령부 U-Boot 정확 격침 수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-314",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-314] Part 2 수록 21개 폭격기·해안사령부 초계기·육군협동기 기종군의 Imperial War Museums(IWM CH/HU 시리즈)·RAF Museum·AWM(호주 Beaufort/Sunderland)·LAC·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-315",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "linked_sources": [
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-315] 미국 랜드리스 보고서(1946, P2-S7) 및 해안사령부 기록(TNA Kew AIR 15) 원문 대조를 통한 영국·영연방 수령 Liberator 총량(약 2,000~2,100대+) 중 대서양 VLR 대잠 개조형 정확 배치 수량, Boston/Baltimore/Mitchell/Marauder/Hudson/Ventura 국별 최종 배정 통계 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-316",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "linked_sources": [
+        "P3-S8",
+        "P3-S2",
+        "P3-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-316] 영국 TNA Kew(AVIA 10 / AIR 22, P3-S8)·Postan(P3-S2)·Sturtivant(P3-S3) 원문 대조를 통한 영국 본토 순수 전시 생산량(131,549대 — 글라이더 포함 여부), Seafire/Sea Hurricane 신조·개조 중복 제거 수치, 미국 공여 총량(26,000 vs 29,000대) 및 RAF·영연방·FAA 중복 제거 총 전사자 1차 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-317",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-317] Part 3 수록 함대항공대·수송/글라이더/훈련기·시제품 24개 항목의 Imperial War Museums(IWM)·Fleet Air Arm Museum·RAF Museum·AWM·LAC·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-318",
+      "doc_id": "GB_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "linked_sources": [
+        "P3-S3",
+        "P3-S5",
+        "P3-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-318] 1940-11 타란토 공습(Swordfish)·1944-04 텅스텐 작전(Barracuda)·1945-01 팔렘방 메리디안 작전(Corsair/Hellcat/Avenger/Firefly) 및 1944-06 페가수스 교량 강습(Horsa)·BCATP 131,553명 양성 통계(P3-S3·P3-S5·P3-S6) 원문 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Aircraft of the Royal Air Force Since 1918 & The British Fighter Since 1912",
+      "author": "Owen Thetford / Francis K. Mason",
+      "date": "1957 ~ 1995 (개정판)",
+      "url_or_id": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-852-6",
+      "locator": "원문 기종별 제원·생산량·변형표 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Aircraft of the Royal Air Force Since 1918 & The British Fighter Since 1912",
+        "작성 주체": "Owen Thetford / Francis K. Mason",
+        "작성일": "1957 ~ 1995 (개정판)",
+        "URL 또는 식별자": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-852-6",
+        "페이지·표·문서번호": "원문 기종별 제원·생산량·변형표 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "British War Production (History of the Second World War, UK Civil Series) & The Royal Air Force 1939–1945 (Vols. I–III)",
+      "author": "M. M. Postan / Denis Richards & Hilary St. George Saunders",
+      "date": "1952 ~ 1954",
+      "url_or_id": "HMSO (영국 공식 전시경제·왕립공군 정사)",
+      "locator": "원문 영국 항공기 연도별 생산·미국 인도 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "British War Production (History of the Second World War, UK Civil Series) & The Royal Air Force 1939–1945 (Vols. I–III)",
+        "작성 주체": "M. M. Postan / Denis Richards & Hilary St. George Saunders",
+        "작성일": "1952 ~ 1954",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·왕립공군 정사)",
+        "페이지·표·문서번호": "원문 영국 항공기 연도별 생산·미국 인도 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Hawker Hurricane: Inside and Out / The Hawker Hurricane (14,533대 생산 및 Battle of Britain 통계)",
+      "author": "Francis K. Mason / Philip Birtles / Melvyn Hiscock",
+      "date": "1987 ~ 2005",
+      "url_or_id": "Crécy Publishing / Osprey / Airlife",
+      "locator": "원문 영국·캐나다 생산량 및 소련 랜드리스(2,952대) 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Hawker Hurricane: Inside and Out / The Hawker Hurricane (14,533대 생산 및 Battle of Britain 통계)",
+        "작성 주체": "Francis K. Mason / Philip Birtles / Melvyn Hiscock",
+        "작성일": "1987 ~ 2005",
+        "URL 또는 식별자": "Crécy Publishing / Osprey / Airlife",
+        "페이지·표·문서번호": "원문 영국·캐나다 생산량 및 소련 랜드리스(2,952대) 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Narrow Margin: The Battle of Britain and the Rise of Air Power / Fighting with Radar (Blenheim IF · Beaufighter · Defiant 야간방공 검증)",
+      "author": "Derek Wood & Derek Dempster / Alfred Price / Jerry Scutts",
+      "date": "1961 ~ 2004",
+      "url_or_id": "Pen & Sword / Osprey / Jane's",
+      "locator": "원문 1940-07-22 최초 AI 레이더 격추·본토항공전 기종별 격추 비율 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Narrow Margin: The Battle of Britain and the Rise of Air Power / Fighting with Radar (Blenheim IF · Beaufighter · Defiant 야간방공 검증)",
+        "작성 주체": "Derek Wood & Derek Dempster / Alfred Price / Jerry Scutts",
+        "작성일": "1961 ~ 2004",
+        "URL 또는 식별자": "Pen & Sword / Osprey / Jane's",
+        "페이지·표·문서번호": "원문 1940-07-22 최초 AI 레이더 격추·본토항공전 기종별 격추 비율 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Spitfire: The History (20,351대 전 계열 완벽 계보) & de Havilland Mosquito (7,781대 전 변형)",
+      "author": "Eric B. Morgan & Edward Shacklady / C. Martin Sharp & Michael J. F. Bowyer",
+      "date": "1987 / 1995 (개정)",
+      "url_or_id": "Key Publishing (ISBN 0-946219-48-6) / Crécy Publishing",
+      "locator": "원문 Spitfire·Mosquito 변형별 생산·배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Spitfire: The History (20,351대 전 계열 완벽 계보) & de Havilland Mosquito (7,781대 전 변형)",
+        "작성 주체": "Eric B. Morgan & Edward Shacklady / C. Martin Sharp & Michael J. F. Bowyer",
+        "작성일": "1987 / 1995 (개정)",
+        "URL 또는 식별자": "Key Publishing (ISBN 0-946219-48-6) / Crécy Publishing",
+        "페이지·표·문서번호": "원문 Spitfire·Mosquito 변형별 생산·배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Hawker Typhoon and Tempest: A Technical History / Tempest vs V-1 & Me 262 (2nd TAF 서부전선 실전 검증)",
+      "author": "Chris Thomas / Christopher Shores / Francis K. Mason",
+      "date": "1990 ~ 2010",
+      "url_or_id": "Osprey Publishing / Crécy / Grub Street",
+      "locator": "원문 Typhoon 3,317대·Tempest V-1(638발+)·Me 262 격추 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Hawker Typhoon and Tempest: A Technical History / Tempest vs V-1 & Me 262 (2nd TAF 서부전선 실전 검증)",
+        "작성 주체": "Chris Thomas / Christopher Shores / Francis K. Mason",
+        "작성일": "1990 ~ 2010",
+        "URL 또는 식별자": "Osprey Publishing / Crécy / Grub Street",
+        "페이지·표·문서번호": "원문 Typhoon 3,317대·Tempest V-1(638발+)·Me 262 격추 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Gloster Meteor / Lend-Lease Aircraft in World War II (RAF 수령 P-40 · P-51 · P-47 · Airacobra 통계)",
+      "author": "Edward Shacklady / Arthur Pearcy / U.S. War Dept Statistical Report",
+      "date": "1946 / 1996",
+      "url_or_id": "Macdonald / Motorbooks / Airlife",
+      "locator": "원문 Meteor 전시 완성 230대 및 미국 랜드리스 RAF 인도표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Gloster Meteor / Lend-Lease Aircraft in World War II (RAF 수령 P-40 · P-51 · P-47 · Airacobra 통계)",
+        "작성 주체": "Edward Shacklady / Arthur Pearcy / U.S. War Dept Statistical Report",
+        "작성일": "1946 / 1996",
+        "URL 또는 식별자": "Macdonald / Motorbooks / Airlife",
+        "페이지·표·문서번호": "원문 Meteor 전시 완성 230대 및 미국 랜드리스 RAF 인도표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Air Ministry Aircraft Production Returns (TNA Kew AIR 19 / AVIA 10) & IWM / RAF Museum / AWM Photographic Archives",
+      "author": "Air Ministry / MAP / IWM / AWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew AVIA 10 · IWM Collections (CH / HU 시리즈) · AWM (Boomerang)",
+      "locator": "아카이브 원문 대장 및 개별 기종 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Air Ministry Aircraft Production Returns (TNA Kew AIR 19 / AVIA 10) & IWM / RAF Museum / AWM Photographic Archives",
+        "작성 주체": "Air Ministry / MAP / IWM / AWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew AVIA 10 · IWM Collections (CH / HU 시리즈) · AWM (Boomerang)",
+        "페이지·표·문서번호": "아카이브 원문 대장 및 개별 기종 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Aircraft of the Royal Air Force Since 1918 & The British Bomber Since 1914",
+      "author": "Owen Thetford / Francis K. Mason",
+      "date": "1957 ~ 1995 (개정판)",
+      "url_or_id": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-861-5",
+      "locator": "원문 경·중·4발 폭격기 및 초계·협동기 제원·생산량 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Aircraft of the Royal Air Force Since 1918 & The British Bomber Since 1914",
+        "작성 주체": "Owen Thetford / Francis K. Mason",
+        "작성일": "1957 ~ 1995 (개정판)",
+        "URL 또는 식별자": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-861-5",
+        "페이지·표·문서번호": "원문 경·중·4발 폭격기 및 초계·협동기 제원·생산량 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Royal Air Force 1939–1945 (Vols. I–III) & The Strategic Air Offensive Against Germany 1939–1945 (Vols. I–IV, 영국 공식 전략폭격 정사)",
+      "author": "Denis Richards & Hilary Saunders / Sir Charles Webster & Noble Frankland",
+      "date": "1953 ~ 1961",
+      "url_or_id": "HMSO (영국 공식 공군·전략폭격 정사)",
+      "locator": "원문 폭격기사령부 기종별 출격·투하톤수·손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Royal Air Force 1939–1945 (Vols. I–III) & The Strategic Air Offensive Against Germany 1939–1945 (Vols. I–IV, 영국 공식 전략폭격 정사)",
+        "작성 주체": "Denis Richards & Hilary Saunders / Sir Charles Webster & Noble Frankland",
+        "작성일": "1953 ~ 1961",
+        "URL 또는 식별자": "HMSO (영국 공식 공군·전략폭격 정사)",
+        "페이지·표·문서번호": "원문 폭격기사령부 기종별 출격·투하톤수·손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "British War Production (UK Civil Series) / The Vickers Wellington / Bristol Blenheim / Fairey Battle",
+      "author": "M. M. Postan / Chaz Bowyer / Ian Huntley",
+      "date": "1952 ~ 1990",
+      "url_or_id": "HMSO / Ian Allan / Crécy Publishing",
+      "locator": "원문 Battle·Blenheim·Hampden·Whitley·Wellington 생산·손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "British War Production (UK Civil Series) / The Vickers Wellington / Bristol Blenheim / Fairey Battle",
+        "작성 주체": "M. M. Postan / Chaz Bowyer / Ian Huntley",
+        "작성일": "1952 ~ 1990",
+        "URL 또는 식별자": "HMSO / Ian Allan / Crécy Publishing",
+        "페이지·표·문서번호": "원문 Battle·Blenheim·Hampden·Whitley·Wellington 생산·손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Avro Lancaster: The Definitive Record / Handley Page Halifax / Short Stirling / de Havilland Mosquito B & PR",
+      "author": "Harry Holmes / Ken Merrick / Michael J. F. Bowyer / Martin Bowman",
+      "date": "1988 ~ 2010",
+      "url_or_id": "Airlife / Classic Publications / Crécy",
+      "locator": "원문 Lancaster 7,377대·Halifax 6,176대·Stirling·Mosquito B/PR 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Avro Lancaster: The Definitive Record / Handley Page Halifax / Short Stirling / de Havilland Mosquito B & PR",
+        "작성 주체": "Harry Holmes / Ken Merrick / Michael J. F. Bowyer / Martin Bowman",
+        "작성일": "1988 ~ 2010",
+        "URL 또는 식별자": "Airlife / Classic Publications / Crécy",
+        "페이지·표·문서번호": "원문 Lancaster 7,377대·Halifax 6,176대·Stirling·Mosquito B/PR 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Bomber Command War Diaries: An Operational Reference Book 1939–1945",
+      "author": "Martin Middlebrook & Chris Everitt",
+      "date": "1985 (개정 2014)",
+      "url_or_id": "Pen & Sword Aviation, ISBN 978-1-4738-3488-0",
+      "locator": "원문 폭격기사령부 총 출격·폭탄 톤수·55,573명 전사 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Bomber Command War Diaries: An Operational Reference Book 1939–1945",
+        "작성 주체": "Martin Middlebrook & Chris Everitt",
+        "작성일": "1985 (개정 2014)",
+        "URL 또는 식별자": "Pen & Sword Aviation, ISBN 978-1-4738-3488-0",
+        "페이지·표·문서번호": "원문 폭격기사령부 총 출격·폭탄 톤수·55,573명 전사 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Coastal Command 1939–1945 / The Battle of the Atlantic / Short Sunderland & Liberator VLR in RAF Service",
+      "author": "Andrew Hendrie / Chaz Bowyer / John Campbell / Alfred Price",
+      "date": "1980 ~ 2008",
+      "url_or_id": "Pen & Sword / Osprey / Airlife",
+      "locator": "원문 해안사령부 U-Boot 격침(200척+)·Sunderland·Liberator VLR·Beaufort 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Coastal Command 1939–1945 / The Battle of the Atlantic / Short Sunderland & Liberator VLR in RAF Service",
+        "작성 주체": "Andrew Hendrie / Chaz Bowyer / John Campbell / Alfred Price",
+        "작성일": "1980 ~ 2008",
+        "URL 또는 식별자": "Pen & Sword / Osprey / Airlife",
+        "페이지·표·문서번호": "원문 해안사령부 U-Boot 격침(200척+)·Sunderland·Liberator VLR·Beaufort 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Lend-Lease Aircraft in World War II (RAF 수령 Boston · Maryland · Baltimore · Mitchell · Marauder · Fortress · Liberator · Catalina · Hudson · Ventura)",
+      "author": "Arthur Pearcy / U.S. War Department Statistical Report",
+      "date": "1946 / 1996",
+      "url_or_id": "Motorbooks / Airlife / U.S. War Dept",
+      "locator": "원문 미국 구매·랜드리스 폭격·초계기 국별 인도표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Lend-Lease Aircraft in World War II (RAF 수령 Boston · Maryland · Baltimore · Mitchell · Marauder · Fortress · Liberator · Catalina · Hudson · Ventura)",
+        "작성 주체": "Arthur Pearcy / U.S. War Department Statistical Report",
+        "작성일": "1946 / 1996",
+        "URL 또는 식별자": "Motorbooks / Airlife / U.S. War Dept",
+        "페이지·표·문서번호": "원문 미국 구매·랜드리스 폭격·초계기 국별 인도표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Air Ministry Bomber & Coastal Command Operational Returns (TNA Kew AIR 14 / AIR 15 / AVIA 10) & IWM / RAF Museum / AWM Photographic Archives",
+      "author": "Air Ministry / IWM / AWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew AIR 14·15·AVIA 10 · IWM Collections (CH / HU 시리즈)",
+      "locator": "아카이브 원문 통계 및 개별 기종 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Air Ministry Bomber & Coastal Command Operational Returns (TNA Kew AIR 14 / AIR 15 / AVIA 10) & IWM / RAF Museum / AWM Photographic Archives",
+        "작성 주체": "Air Ministry / IWM / AWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew AIR 14·15·AVIA 10 · IWM Collections (CH / HU 시리즈)",
+        "페이지·표·문서번호": "아카이브 원문 통계 및 개별 기종 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Aircraft of the Royal Air Force Since 1918 & British Naval Aircraft Since 1912",
+      "author": "Owen Thetford",
+      "date": "1958 ~ 1995 (개정판)",
+      "url_or_id": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-861-5",
+      "locator": "원문 FAA 함재기·수송/훈련기·시제품 제원·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Aircraft of the Royal Air Force Since 1918 & British Naval Aircraft Since 1912",
+        "작성 주체": "Owen Thetford",
+        "작성일": "1958 ~ 1995 (개정판)",
+        "URL 또는 식별자": "Putnam Aeronautical Books, ISBN 0-85177-865-8 / 0-85177-861-5",
+        "페이지·표·문서번호": "원문 FAA 함재기·수송/훈련기·시제품 제원·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "British War Production (UK Civil Series) & The Royal Air Force 1939–1945 (Vols. I–III)",
+      "author": "M. M. Postan / Denis Richards & Hilary Saunders",
+      "date": "1952 ~ 1954",
+      "url_or_id": "HMSO (영국 공식 전시경제·왕립공군 정사)",
+      "locator": "원문 영국 본토 총생산 131,549대 및 사령부별 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "British War Production (UK Civil Series) & The Royal Air Force 1939–1945 (Vols. I–III)",
+        "작성 주체": "M. M. Postan / Denis Richards & Hilary Saunders",
+        "작성일": "1952 ~ 1954",
+        "URL 또는 식별자": "HMSO (영국 공식 전시경제·왕립공군 정사)",
+        "페이지·표·문서번호": "원문 영국 본토 총생산 131,549대 및 사령부별 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Fleet Air Arm Aircraft 1939 to 1945 / The British Pacific Fleet (Swordfish · Barracuda · Seafire · Firefly · Corsair · Hellcat · Avenger)",
+      "author": "Ray Sturtivant & Mick Burrow / David Hobbs",
+      "date": "1995 / 2011",
+      "url_or_id": "Air-Britain (Historians) Ltd / Seaforth Publishing",
+      "locator": "원문 FAA 영국·미국 함재기 수령·손실·BPF 작전 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Fleet Air Arm Aircraft 1939 to 1945 / The British Pacific Fleet (Swordfish · Barracuda · Seafire · Firefly · Corsair · Hellcat · Avenger)",
+        "작성 주체": "Ray Sturtivant & Mick Burrow / David Hobbs",
+        "작성일": "1995 / 2011",
+        "URL 또는 식별자": "Air-Britain (Historians) Ltd / Seaforth Publishing",
+        "페이지·표·문서번호": "원문 FAA 영국·미국 함재기 수령·손실·BPF 작전 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Lend-Lease Aircraft in World War II & U.S. War Department Statistical Report (영국·영연방 미국제 항공기 총 인도 통계)",
+      "author": "Arthur Pearcy / U.S. War Dept",
+      "date": "1946 / 1996",
+      "url_or_id": "Airlife / Motorbooks / U.S. War Dept",
+      "locator": "원문 Corsair 2,012·Hellcat 1,182·Wildcat 1,082·Avenger 958·Dakota 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Lend-Lease Aircraft in World War II & U.S. War Department Statistical Report (영국·영연방 미국제 항공기 총 인도 통계)",
+        "작성 주체": "Arthur Pearcy / U.S. War Dept",
+        "작성일": "1946 / 1996",
+        "URL 또는 식별자": "Airlife / Motorbooks / U.S. War Dept",
+        "페이지·표·문서번호": "원문 Corsair 2,012·Hellcat 1,182·Wildcat 1,082·Avenger 958·Dakota 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Airborne Forces / The British Airborne Forces in World War II (Horsa 3,799대 · Hamilcar 344~412대 공수글라이더 작전)",
+      "author": "Terence Otway / James E. Mrazek / Keith Flint",
+      "date": "1951 ~ 2006",
+      "url_or_id": "Imperial War Museum / Pen & Sword / Osprey",
+      "locator": "원문 Horsa·Hamilcar 생산량 및 노르망디·아른험 투입 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Airborne Forces / The British Airborne Forces in World War II (Horsa 3,799대 · Hamilcar 344~412대 공수글라이더 작전)",
+        "작성 주체": "Terence Otway / James E. Mrazek / Keith Flint",
+        "작성일": "1951 ~ 2006",
+        "URL 또는 식별자": "Imperial War Museum / Pen & Sword / Osprey",
+        "페이지·표·문서번호": "원문 Horsa·Hamilcar 생산량 및 노르망디·아른험 투입 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The British Commonwealth Air Training Plan (BCATP 131,553명 양성 및 Tiger Moth · Harvard · Oxford · Anson · Wirraway)",
+      "author": "F. J. Hatch (RCAF Official History) / Spencer Dunmore",
+      "date": "1983 / 1994",
+      "url_or_id": "Canadian Dept. of National Defence / McClelland & Stewart",
+      "locator": "원문 BCATP 캐나다·호주·뉴질랜드 훈련기 생산·양성 인원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The British Commonwealth Air Training Plan (BCATP 131,553명 양성 및 Tiger Moth · Harvard · Oxford · Anson · Wirraway)",
+        "작성 주체": "F. J. Hatch (RCAF Official History) / Spencer Dunmore",
+        "작성일": "1983 / 1994",
+        "URL 또는 식별자": "Canadian Dept. of National Defence / McClelland & Stewart",
+        "페이지·표·문서번호": "원문 BCATP 캐나다·호주·뉴질랜드 훈련기 생산·양성 인원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "British Secret Projects: Fighters & Bombers 1935–1950 (Vampire · Hornet · Lincoln · Spiteful · Welkin · Windsor · E.28/39 · M.20)",
+      "author": "Tony Buttler",
+      "date": "2004",
+      "url_or_id": "Midland Publishing, ISBN 1-85780-179-2",
+      "locator": "원문 시제품·취소안 초비행일·완성 기수·취소 경위 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "British Secret Projects: Fighters & Bombers 1935–1950 (Vampire · Hornet · Lincoln · Spiteful · Welkin · Windsor · E.28/39 · M.20)",
+        "작성 주체": "Tony Buttler",
+        "작성일": "2004",
+        "URL 또는 식별자": "Midland Publishing, ISBN 1-85780-179-2",
+        "페이지·표·문서번호": "원문 시제품·취소안 초비행일·완성 기수·취소 경위 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Ministry of Aircraft Production Statistical Digest (TNA Kew AVIA 10 / AIR 22) & IWM / Fleet Air Arm Museum Photographic Archives",
+      "author": "MAP / Air Ministry / IWM / FAA Museum",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew AVIA 10 · IWM Collections (A / CH / HU 시리즈)",
+      "locator": "원문 월별 생산 대장·RAF/FAA 전사자 집계 및 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1LuUJn-A-AmU7Jw-aK04bd8XVNIwkvEmdr7CMWGwoBZ8/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Ministry of Aircraft Production Statistical Digest (TNA Kew AVIA 10 / AIR 22) & IWM / Fleet Air Arm Museum Photographic Archives",
+        "작성 주체": "MAP / Air Ministry / IWM / FAA Museum",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew AVIA 10 · IWM Collections (A / CH / HU 시리즈)",
+        "페이지·표·문서번호": "원문 월별 생산 대장·RAF/FAA 전사자 집계 및 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-309",
+      "doc_id": "GB_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1-xcRy1sVK_7JVvK2hzPHK0gIOnYdA1CYUBG-i9WffW0/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-309",
+      "doc_id": "GB_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1J_2e4Z9T-ODutxP4BKJ4ro-YlM9u1MSflgds7adsxCU/edit"
+      }
+    }
+  ]
+}

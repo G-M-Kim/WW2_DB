@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-852",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_22-air-doctrine",
+  "topic": "1938 공군 작전규범, 두에 《제공권》 1927 개정판 및 메코치 강습항공론 논쟁 원문 대조",
+  "detail": "이탈리아 공군 전사편찬국(USAM, S1·S2) 원문에서 1938년 공식 공군 작전규범, 줄리오 두에 《제공권》 1927년 개정판 핵심 조항 및 아메데오 메코치의 강습항공론(Aviazione d'Assalto) 공식 논쟁 문건 원문 대조",
+  "method": "USAM 공식 사료(S1)·Botti & Ilari·Rochat(S2) 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-852_verified.md"
+}

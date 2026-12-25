@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-351",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_08-political-personnel_part1",
+  "topic": "Part 1 수록 12인(국왕·전시 총리 4인·전시내각 핵심 8인) 공식 초상화 아카이브 식별자 미확인",
+  "detail": "조지 6세·체임벌린·처칠·애틀리·이든·핼리팩스·베빈·비버브룩·모리슨·존 앤더슨·킹즐리 우드·스태퍼드 크립스 12인의 IWM·NPG·Royal Collection Trust 공식 초상화 사진 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. 각 기관 디지털 카탈로그 직접 조회 후 초상화 아카이브 식별자 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-351_verified.md"
+}

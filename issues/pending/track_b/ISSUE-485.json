@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-485",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part3",
+  "topic": "Part 3 전시 의학·방역·합성소재·고폭약 7개군 1차 사료 원문 대조",
+  "detail": "페니실린 심부발효, 건조혈장·Cohn 알부민, DDT·Atabrine·설파제, GR-S 합성고무, 100옥탄 FCC 항공유, DuPont Nylon, Holston RDX/Comp B/Torpex의 연도별 생산·임상·사망률 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Medical Dept. Green Books(P3-S6), OSRD 공식사(P3-S5), WPB·PAW 통계 원표(P3-S7) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-485_verified.md"
+}

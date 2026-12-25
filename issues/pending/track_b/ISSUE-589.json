@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-589",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part1",
+  "topic": "방위연구소 전사총서 『海軍軍戦備』·ONI 41-42·USSBS 해군분석부·JACAR 함정본부 원문 대조",
+  "detail": "전함 6개 함급/계획군·항공모함 12개 함급/계획군 제원 및 마루1~마루전 군비보충계획 통계를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "방위연구소 전사총서 제31·88권(P1-S5)·ONI 41-42(P1-S6)·USSBS 해군분석부(P1-S8)·JACAR 함정본부 원문 도면(P1-S9) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-589_verified.md"
+}

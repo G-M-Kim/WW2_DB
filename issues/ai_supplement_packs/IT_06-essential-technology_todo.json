@@ -1,0 +1,690 @@
+{
+  "doc_id": "IT_06-essential-technology",
+  "seq": 116,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "IT_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/1fkK6J_QBiFmKToCP2p3j6rFh6WPZTctG2KLwsCadA_I/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "37d6ec71cf4eb5fc"
+    },
+    {
+      "title": "IT_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "b2b5af1bc91f9219"
+    },
+    {
+      "title": "IT_06-essential-technology_part3",
+      "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit",
+      "doc_last_modified": "2026-12-24",
+      "sha256": "96bf0155a7f6e90a"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-768",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1fkK6J_QBiFmKToCP2p3j6rFh6WPZTctG2KLwsCadA_I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-768] EC-3 Gufo의 사통 연동(Blind Firing) 시제기 실전 여부:** 휴전 직전 San Giorgio 사통컴퓨터와 직접 연동 시험이 있었는지 사료 발굴 요구."
+    },
+    {
+      "issue_id": "ISSUE-769",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1fkK6J_QBiFmKToCP2p3j6rFh6WPZTctG2KLwsCadA_I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-769] 독일 Seetakt/De.Te. 구축함 개조 탑재 상세 사양:** 구축함 Legionario 및 전함 등에 설치된 독일제 마스트 개조 도면의 USMM 사료 원본 추적 필요."
+    },
+    {
+      "issue_id": "ISSUE-770",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1fkK6J_QBiFmKToCP2p3j6rFh6WPZTctG2KLwsCadA_I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-770] P.600 소나의 Gabbiano급 코르벳 탑재 실적 편차:** 독일제 S-Gerät와의 혼용 비율 및 선단 호위 실전 교전 일지 정밀 분석 과제 잔존."
+    },
+    {
+      "issue_id": "ISSUE-771",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-771:** Part 2 수록 Decima MAS·수중병기·항공추진·광학 체계(SLC 'Maiale'·MTM·MTSM 최종 제작 대장, Whitehead/SI 450 mm 항공어뢰의 독일 루프트바페 F5W 정확한 인도 수량, 1940~1943년 이탈리아 단독 vs 독·이 합동 기뢰 부설 통계, CB급 초소형잠수정 1942-06 흑해 소련 잠수함 *S-32* vs *ShCh-203* 격침 귀속)의 1차 사료(USMM 공식 전사 *I mezzi d'assalto*, BA-MA RL 3/RM 7, UK TNA ADM 199, Bagnasco·Campbell·O'Hara 원문 페이지) 직접 열람 및 수치 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-772",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-772:** Alfa Romeo RA.1000 (DB 601A) 및 Fiat RA.1050 (DB 605A)의 1943-09-08 휴전 이전 왕국 공군 인도분 vs 1943~1945년 북부 RSI/독일 통제 하 생산분, 그리고 독일 완제품 직수입 엔진 수량의 정확한 분리 대장(USAM·Fiat/Alfa Romeo 공장 원장) 및 1942-08-12 페데스탈 A.R.P. 무인폭탄기 구이도니아(DSSE) 공식 작전 보고서 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-773",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-773:** Part 2 수록 특수 수중·해상 병기, 어뢰·기뢰, A.R.P., 항공엔진 및 정밀광학 16개 체계 항목의 공식 아카이브 사진 식별자(USMM, USAM, AUSSME, Archivio Storico Istituto Luce, Museo Tecnico Navale La Spezia, Archivio Officine Galileo, Centro Storico Fiat, IWM, Bundesarchiv) 원문 카탈로그 조회 및 기입 필요."
+    },
+    {
+      "issue_id": "ISSUE-774",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-774:** Part 3 수록 자급자족(Autarchia) 화학·소재·성형작약탄·화학전 통계(ANIC 바리·리보르노 연도별 실제 출하량, SAIGS 페라라 합성고무 1942~1943년 생산 톤수, 75/18·100/17·47/32용 EP/EPS 성형작약탄 생산·보급 대장, 1935~1939년 에티오피아 C-500-T 독가스 투하량 기간별 분리 원표)의 1차 사료(AUSSME, Archivio Storico ENI/Pirelli, Del Boca·Rochat·Zamagni·Cappellano 원문 페이지) 직접 열람 및 수치 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-775",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-775:** 이탈리아 해군 병원선(Navi Ospedale) 전 함정별(12~14척) 1940~1943년 항차·후송 환자 최종 집계 및 침몰 경위(*Po*·*California*·*Arno*·*Sicilia* 등), 그리고 그리스·동부전선 동상(*congelamento*) 및 북아프리카 말라리아·이질 비전투 손실 공식 통계의 USMM·AUSSME·Croce Rossa Italiana 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-776",
+      "doc_id": "IT_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-776:** Part 3 수록 자급자족 화학·소재·화학전, 사막 공병·물류·전시의학 및 시제품(Campini C.C.2, P.108A, P.111, AR.4 등) 16개 체계 항목의 공식 아카이브 사진 식별자(AUSSME, USMM, USAM, Archivio Storico Istituto Luce, ENI·Pirelli·Croce Rossa Italiana 아카이브, Museo Vigna di Valle, IWM, Bundesarchiv) 원문 카탈로그 조회 및 기입 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P2-S1",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale — Vol. XIV: I mezzi d'assalto (이탈리아 해군 역사국 공식 전사: 특수돌격병기편)",
+      "author": "Ufficio Storico della Marina Militare (USMM) / Carlo De Risio",
+      "date": "1964 (개정판 포함)",
+      "url_or_id": "USMM (Roma) 공식 간행물 (오프라인 인쇄본)",
+      "locator": "Decima MAS 조직, SLC·MTM·MTSM·CA/CB·SSB 제작 대장 및 알렉산드리아·수다만·지브롤터·몰타·흑해 작전 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale — Vol. XIV: I mezzi d'assalto (이탈리아 해군 역사국 공식 전사: 특수돌격병기편)",
+        "작성 주체": "Ufficio Storico della Marina Militare (USMM) / Carlo De Risio",
+        "작성일": "1964 (개정판 포함)",
+        "URL 또는 식별자": "USMM (Roma) 공식 간행물 (오프라인 인쇄본)",
+        "페이지·표·문서번호": "Decima MAS 조직, SLC·MTM·MTSM·CA/CB·SSB 제작 대장 및 알렉산드리아·수다만·지브롤터·몰타·흑해 작전 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Sea Devils (원제: Decima Flottiglia MAS) & The Black Prince and the Sea Devils: The Story of Valerio Borghese and the Elite Units of the Decima MAS",
+      "author": "Junio Valerio Borghese / Jack Greene & Alessandro Massignani",
+      "date": "1952 / 2004",
+      "url_or_id": "Andrew Melrose / Da Capo Press (ISBN 0-306-81311-4)",
+      "locator": "1941-12-19 알렉산드리아 기습(Scirè·SLC 3조), 1941-03-26 수다만 MTM 기습, Olterra 지브롤터 비밀기지, ARO·Gamma 장비 운용 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Sea Devils (원제: Decima Flottiglia MAS) & The Black Prince and the Sea Devils: The Story of Valerio Borghese and the Elite Units of the Decima MAS",
+        "작성 주체": "Junio Valerio Borghese / Jack Greene & Alessandro Massignani",
+        "작성일": "1952 / 2004",
+        "URL 또는 식별자": "Andrew Melrose / Da Capo Press (ISBN 0-306-81311-4)",
+        "페이지·표·문서번호": "1941-12-19 알렉산드리아 기습(Scirè·SLC 3조), 1941-03-26 수다만 MTM 기습, Olterra 지브롤터 비밀기지, ARO·Gamma 장비 운용 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "I mezzi d'assalto italiani 1940–1945 & Le armi delle navi italiane nella Seconda Guerra Mondiale",
+      "author": "Erminio Bagnasco & Marco Spertini / Erminio Bagnasco",
+      "date": "1978 / 1991",
+      "url_or_id": "Ermanno Albertelli Editore (Parma)",
+      "locator": "SLC·MTM·MTSM·CA/CB·SSB 제원·생산 대수, Whitehead·SI 어뢰 및 P.200 기뢰, Officine Galileo·San Giorgio 사통장치 제원표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "I mezzi d'assalto italiani 1940–1945 & Le armi delle navi italiane nella Seconda Guerra Mondiale",
+        "작성 주체": "Erminio Bagnasco & Marco Spertini / Erminio Bagnasco",
+        "작성일": "1978 / 1991",
+        "URL 또는 식별자": "Ermanno Albertelli Editore (Parma)",
+        "페이지·표·문서번호": "SLC·MTM·MTSM·CA/CB·SSB 제원·생산 대수, Whitehead·SI 어뢰 및 P.200 기뢰, Officine Galileo·San Giorgio 사통장치 제원표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Struggle for the Middle Sea: The Great Navies at War in the Mediterranean Theater, 1940–1945 & The Naval War in the Mediterranean 1940–1943",
+      "author": "Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+      "date": "1998 / 2009",
+      "url_or_id": "Chatham Publishing / Naval Institute Press (ISBN 978-1-59114-648-3)",
+      "locator": "1941-12-19 알렉산드리아·트리폴리 기뢰원(Neptune·Kandahar) 타격, 1942-08-29 Eridge 격파, 이탈리아 주포 탄착 분산 원인 분석 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Struggle for the Middle Sea: The Great Navies at War in the Mediterranean Theater, 1940–1945 & The Naval War in the Mediterranean 1940–1943",
+        "작성 주체": "Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+        "작성일": "1998 / 2009",
+        "URL 또는 식별자": "Chatham Publishing / Naval Institute Press (ISBN 978-1-59114-648-3)",
+        "페이지·표·문서번호": "1941-12-19 알렉산드리아·트리폴리 기뢰원(Neptune·Kandahar) 타격, 1942-08-29 Eridge 격파, 이탈리아 주포 탄착 분산 원인 분석 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Naval Weapons of World War Two",
+      "author": "John Campbell",
+      "date": "1985",
+      "url_or_id": "Naval Institute Press / Conway Maritime Press (ISBN 0-87021-459-4)",
+      "locator": "이탈리아 450 mm·533.4 mm 어뢰(Whitehead·SI), P.200 기뢰, 381 mm/203 mm 함포 탄착 분산·장약 공차 및 DT 사통장치 비교 제원 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Naval Weapons of World War Two",
+        "작성 주체": "John Campbell",
+        "작성일": "1985",
+        "URL 또는 식별자": "Naval Institute Press / Conway Maritime Press (ISBN 0-87021-459-4)",
+        "페이지·표·문서번호": "이탈리아 450 mm·533.4 mm 어뢰(Whitehead·SI), P.200 기뢰, 381 mm/203 mm 함포 탄착 분산·장약 공차 및 DT 사통장치 비교 제원 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Littorio Class: Italy's Last and Largest Battleships 1937–1948",
+      "author": "Erminio Bagnasco & Augusto de Toro",
+      "date": "2011",
+      "url_or_id": "Seaforth Publishing (ISBN 978-1-84832-105-2)",
+      "locator": "Officine Galileo·San Giorgio 7.2 m 스테레오 거리측정기, RM.1/RM.2 중앙사통장치, 90 mm/50 안정화 대공포 사통 체계 상세 제원 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Littorio Class: Italy's Last and Largest Battleships 1937–1948",
+        "작성 주체": "Erminio Bagnasco & Augusto de Toro",
+        "작성일": "2011",
+        "URL 또는 식별자": "Seaforth Publishing (ISBN 978-1-84832-105-2)",
+        "페이지·표·문서번호": "Officine Galileo·San Giorgio 7.2 m 스테레오 거리측정기, RM.1/RM.2 중앙사통장치, 90 mm/50 안정화 대공포 사통 체계 상세 제원 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Italian Torpedoes & Luftwaffe Aerial Torpedo Acquisition (F5W) 관련 해군·항공 병기사료 (USMM·BA-MA RL 3 간접 인용)",
+      "author": "Eberhard Rössler / Erminio Bagnasco / Marco Mattioli",
+      "date": "1980s~2014",
+      "url_or_id": "Bernard & Graefe / Albertelli / Osprey",
+      "locator": "Whitehead 피우메·Silurificio Italiano 450 mm 항공어뢰의 독일 루프트바페 F5W 도입 수량 및 북극·지중해 실전 기록 1차 원장 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Italian Torpedoes & Luftwaffe Aerial Torpedo Acquisition (F5W) 관련 해군·항공 병기사료 (USMM·BA-MA RL 3 간접 인용)",
+        "작성 주체": "Eberhard Rössler / Erminio Bagnasco / Marco Mattioli",
+        "작성일": "1980s~2014",
+        "URL 또는 식별자": "Bernard & Graefe / Albertelli / Osprey",
+        "페이지·표·문서번호": "Whitehead 피우메·Silurificio Italiano 450 mm 항공어뢰의 독일 루프트바페 F5W 도입 수량 및 북극·지중해 실전 기록 1차 원장 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Italian Civil and Military Aircraft, 1930–1945 & Courage Alone: The Italian Air Force 1940–1943",
+      "author": "Jonathan W. Thompson / Chris Dunning",
+      "date": "1963 / 1998",
+      "url_or_id": "Aero Publishers / Hikoki Publications (ISBN 1-902109-02-3)",
+      "locator": "Alfa Romeo RA.1000(DB 601A)·Fiat RA.1050(DB 605A) 면허생산 전환, 1942-08-12 페데스탈 A.R.P.(SM.79 무인폭탄기) 실전 투입, Motobomba FFF·Jozza·San Giorgio 조준기 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Italian Civil and Military Aircraft, 1930–1945 & Courage Alone: The Italian Air Force 1940–1943",
+        "작성 주체": "Jonathan W. Thompson / Chris Dunning",
+        "작성일": "1963 / 1998",
+        "URL 또는 식별자": "Aero Publishers / Hikoki Publications (ISBN 1-902109-02-3)",
+        "페이지·표·문서번호": "Alfa Romeo RA.1000(DB 601A)·Fiat RA.1050(DB 605A) 면허생산 전환, 1942-08-12 페데스탈 A.R.P.(SM.79 무인폭탄기) 실전 투입, Motobomba FFF·Jozza·San Giorgio 조준기 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & La meccanizzazione dell'Esercito fino al 1943",
+      "author": "MacGregor Knox / Lucio Ceva & Andrea Curami",
+      "date": "1989 / 2000",
+      "url_or_id": "Cambridge University Press / AUSSME (Roma)",
+      "locator": "이탈리아 항공엔진·공작기계·품질관리(QC) 산업 병목 및 육군 Semovente 75/18·90/53 Officine Galileo 광학 조준경 실전 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & La meccanizzazione dell'Esercito fino al 1943",
+        "작성 주체": "MacGregor Knox / Lucio Ceva & Andrea Curami",
+        "작성일": "1989 / 2000",
+        "URL 또는 식별자": "Cambridge University Press / AUSSME (Roma)",
+        "페이지·표·문서번호": "이탈리아 항공엔진·공작기계·품질관리(QC) 산업 병목 및 육군 Semovente 75/18·90/53 Officine Galileo 광학 조준경 실전 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Dimensione Cielo (Bombardieri · Sperimentali) 및 USAM 구이도니아 실험센터(DSSE) 공식 기록",
+      "author": "Emilio Brotzu 외 / Ufficio Storico Aeronautica Militare (USAM)",
+      "date": "1972~1990s",
+      "url_or_id": "Edizioni Bizzarri / USAM (Roma)",
+      "locator": "A.R.P. 무선조종 SM.79(페르디난도 라파엘리·마리오 비간티), Ambrosini AR.4 시제기, Motobomba FFF 시험 보고서 오프라인 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Dimensione Cielo (Bombardieri · Sperimentali) 및 USAM 구이도니아 실험센터(DSSE) 공식 기록",
+        "작성 주체": "Emilio Brotzu 외 / Ufficio Storico Aeronautica Militare (USAM)",
+        "작성일": "1972~1990s",
+        "URL 또는 식별자": "Edizioni Bizzarri / USAM (Roma)",
+        "페이지·표·문서번호": "A.R.P. 무선조종 SM.79(페르디난도 라파엘리·마리오 비간티), Ambrosini AR.4 시제기, Motobomba FFF 시험 보고서 오프라인 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "L'economia italiana nel periodo fascista & Le industrie italiane nella Seconda Guerra Mondiale (이탈리아 자급자족·전시 공업사 연구)",
+      "author": "Vera Zamagni / Fortunato Minniti / Valerio Castronovo",
+      "date": "1976~2000",
+      "url_or_id": "Il Mulino / Laterza",
+      "locator": "ANIC 바리·리보르노 수소화 플랜트 연산 통계, SNIA Viscosa Lanital·Rayon, SAIGS 페라라 합성고무, 알루미늄·T4 자급률 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "L'economia italiana nel periodo fascista & Le industrie italiane nella Seconda Guerra Mondiale (이탈리아 자급자족·전시 공업사 연구)",
+        "작성 주체": "Vera Zamagni / Fortunato Minniti / Valerio Castronovo",
+        "작성일": "1976~2000",
+        "URL 또는 식별자": "Il Mulino / Laterza",
+        "페이지·표·문서번호": "ANIC 바리·리보르노 수소화 플랜트 연산 통계, SNIA Viscosa Lanital·Rayon, SAIGS 페라라 합성고무, 알루미늄·T4 자급률 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Scienza, tecnologia e guerra in Italia (1935–1945) & La grande illusione: L'autarchia fascista",
+      "author": "Roberto Maiocchi / Lucio Ceva & Andrea Curami",
+      "date": "1989~2003",
+      "url_or_id": "FrancoAngeli / Carocci / AUSSME",
+      "locator": "Autarchia 소재 공학 한계, Campini C.C.2 평가, 마르코니 '죽음의 광선' 신화 검증, 줄리오 나타 합성고무 연구 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Scienza, tecnologia e guerra in Italia (1935–1945) & La grande illusione: L'autarchia fascista",
+        "작성 주체": "Roberto Maiocchi / Lucio Ceva & Andrea Curami",
+        "작성일": "1989~2003",
+        "URL 또는 식별자": "FrancoAngeli / Carocci / AUSSME",
+        "페이지·표·문서번호": "Autarchia 소재 공학 한계, Campini C.C.2 평가, 마르코니 '죽음의 광선' 신화 검증, 줄리오 나타 합성고무 연구 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "I gas di Mussolini: Il fascismo e la guerra d'Etiopia (무솔리니의 독가스)",
+      "author": "Angelo Del Boca (편집, Giorgio Rochat·Ferdinando Pedriali 등 공저)",
+      "date": "1996 (개정판 2007)",
+      "url_or_id": "Editori Riuniti (Roma)",
+      "locator": "1935~1939 에티오피아 C-500-T 이페리트·포스겐·아르신 투하 톤수 및 무솔리니·바돌리오·그라치아니 전보 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "I gas di Mussolini: Il fascismo e la guerra d'Etiopia (무솔리니의 독가스)",
+        "작성 주체": "Angelo Del Boca (편집, Giorgio Rochat·Ferdinando Pedriali 등 공저)",
+        "작성일": "1996 (개정판 2007)",
+        "URL 또는 식별자": "Editori Riuniti (Roma)",
+        "페이지·표·문서번호": "1935~1939 에티오피아 C-500-T 이페리트·포스겐·아르신 투하 톤수 및 무솔리니·바돌리오·그라치아니 전보 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Le guerre italiane 1935–1943: Dall'impero d'Etiopia alla disfatta",
+      "author": "Giorgio Rochat",
+      "date": "2005",
+      "url_or_id": "Einaudi (Torino; ISBN 88-06-16118-0)",
+      "locator": "에티오피아 화학전 실전 통계, 1940~1943 WW2 본전 화학무기 비사용(상호 억지) 배경 및 이탈리아군 동계·사막 손실 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Le guerre italiane 1935–1943: Dall'impero d'Etiopia alla disfatta",
+        "작성 주체": "Giorgio Rochat",
+        "작성일": "2005",
+        "URL 또는 식별자": "Einaudi (Torino; ISBN 88-06-16118-0)",
+        "페이지·표·문서번호": "에티오피아 화학전 실전 통계, 1940~1943 WW2 본전 화학무기 비사용(상호 억지) 배경 및 이탈리아군 동계·사막 손실 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & Iron Hulls, Iron Hearts",
+      "author": "MacGregor Knox / Ian W. Walker",
+      "date": "2000 / 2003",
+      "url_or_id": "Cambridge University Press / Crowood Press",
+      "locator": "이탈리아군 Lanital 피복·Tanica 연료캔 취약성, EP/EPS 성형작약탄 보급 한계, 북아프리카 물류·의무·공병 실전 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Hitler's Italian Allies: Royal Armed Forces, Fascist Regime, and the War of 1940–1943 & Iron Hulls, Iron Hearts",
+        "작성 주체": "MacGregor Knox / Ian W. Walker",
+        "작성일": "2000 / 2003",
+        "URL 또는 식별자": "Cambridge University Press / Crowood Press",
+        "페이지·표·문서번호": "이탈리아군 Lanital 피복·Tanica 연료캔 취약성, EP/EPS 성형작약탄 보급 한계, 북아프리카 물류·의무·공병 실전 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale & Italian Medium Tanks / Semoventi 1939–45",
+      "author": "Filippo Cappellano / Pier Paolo Battistelli",
+      "date": "1998~2012",
+      "url_or_id": "Albertelli / Osprey Publishing",
+      "locator": "75/18·100/17·47/32용 EP/EPS 성형작약탄 관통력(70~120 mm) 및 초기 신관 결함, 사하라 특수차량·태양나침반·공병 지뢰전 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Le artiglierie del Regio Esercito nella Seconda Guerra Mondiale & Italian Medium Tanks / Semoventi 1939–45",
+        "작성 주체": "Filippo Cappellano / Pier Paolo Battistelli",
+        "작성일": "1998~2012",
+        "URL 또는 식별자": "Albertelli / Osprey Publishing",
+        "페이지·표·문서번호": "75/18·100/17·47/32용 EP/EPS 성형작약탄 관통력(70~120 mm) 및 초기 신관 결함, 사하라 특수차량·태양나침반·공병 지뢰전 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (Navi Ospedale 및 기술·특수전 편) & I radar italiani",
+      "author": "Ufficio Storico della Marina Militare (USMM) / Enrico Cernuschi / Piero Baroni",
+      "date": "1960s~2010s",
+      "url_or_id": "USMM (Roma) / Storia Militare",
+      "locator": "병원선(Po·Arno·Aquileia·Gradisca 등) 척수·후송 환자 통계·침몰 일지, EC-4·Veltro·Lince 시제 레이더, 마르코니 극초단파 실험 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (Navi Ospedale 및 기술·특수전 편) & I radar italiani",
+        "작성 주체": "Ufficio Storico della Marina Militare (USMM) / Enrico Cernuschi / Piero Baroni",
+        "작성일": "1960s~2010s",
+        "URL 또는 식별자": "USMM (Roma) / Storia Militare",
+        "페이지·표·문서번호": "병원선(Po·Arno·Aquileia·Gradisca 등) 척수·후송 환자 통계·침몰 일지, EC-4·Veltro·Lince 시제 레이더, 마르코니 극초단파 실험 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "La Sanità Militare Italiana nella Seconda Guerra Mondiale (이탈리아 군의무사 공식·학술 연구)",
+      "author": "AUSSME (이탈리아 육군 역사국) / Croce Rossa Italiana",
+      "date": "1970s~2000s",
+      "url_or_id": "AUSSME (Roma) / CRI",
+      "locator": "Chinino di Stato·Atebrina 항말라리아 방역, 그리스·동부전선 동상(congelamento) 손실, 북아프리카 이질·간염 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "La Sanità Militare Italiana nella Seconda Guerra Mondiale (이탈리아 군의무사 공식·학술 연구)",
+        "작성 주체": "AUSSME (이탈리아 육군 역사국) / Croce Rossa Italiana",
+        "작성일": "1970s~2000s",
+        "URL 또는 식별자": "AUSSME (Roma) / CRI",
+        "페이지·표·문서번호": "Chinino di Stato·Atebrina 항말라리아 방역, 그리스·동부전선 동상(congelamento) 손실, 북아프리카 이질·간염 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S9",
+      "title": "Italian Civil and Military Aircraft, 1930–1945 & Dimensione Cielo (Sperimentali)",
+      "author": "Jonathan W. Thompson / Emilio Brotzu 외",
+      "date": "1963 / 1970s",
+      "url_or_id": "Aero Publishers / Edizioni Bizzarri",
+      "locator": "Campini Caproni C.C.2 (N.1) 1940-08-27·1941-11-30 비행 제원, Piaggio P.108A(MM.24318)·P.111, Ambrosini AR.4 시제기 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S9",
+        "문서명 / 저작물": "Italian Civil and Military Aircraft, 1930–1945 & Dimensione Cielo (Sperimentali)",
+        "작성 주체": "Jonathan W. Thompson / Emilio Brotzu 외",
+        "작성일": "1963 / 1970s",
+        "URL 또는 식별자": "Aero Publishers / Edizioni Bizzarri",
+        "페이지·표·문서번호": "Campini Caproni C.C.2 (N.1) 1940-08-27·1941-11-30 비행 제원, Piaggio P.108A(MM.24318)·P.111, Ambrosini AR.4 시제기 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S10",
+      "title": "Enrico Fermi, Physicist / From the Discovery of the Neutron to the Nuclear Age (및 Edoardo Amaldi 아카이브 연구)",
+      "author": "Emilio Segrè / Edoardo Amaldi / Giovanni Battimelli",
+      "date": "1970 / 1984 / 2000s",
+      "url_or_id": "University of Chicago Press / Physics Reports / Sapienza Roma",
+      "locator": "1934 파니스페르나 느린 중성자 발견, 1938 인종법 이후 페르미·세그레 망명, 1941 아말디 팀 핵분열 군사화 자발 회피 및 전후 CERN 설립 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1RsCC8o3XvtiolNLlFhrtmK_gaIoJHOjzGVgF8TSEbDE/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S10",
+        "문서명 / 저작물": "Enrico Fermi, Physicist / From the Discovery of the Neutron to the Nuclear Age (및 Edoardo Amaldi 아카이브 연구)",
+        "작성 주체": "Emilio Segrè / Edoardo Amaldi / Giovanni Battimelli",
+        "작성일": "1970 / 1984 / 2000s",
+        "URL 또는 식별자": "University of Chicago Press / Physics Reports / Sapienza Roma",
+        "페이지·표·문서번호": "1934 파니스페르나 느린 중성자 발견, 1938 인종법 이후 페르미·세그레 망명, 1941 아말디 팀 핵분열 군사화 자발 회피 및 전후 CERN 설립 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-767",
+      "doc_id": "IT_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1fkK6J_QBiFmKToCP2p3j6rFh6WPZTctG2KLwsCadA_I/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-767",
+      "doc_id": "IT_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1MDh8eBiqBiGtDHmLp41FqhaYL6Eu7oZtBiSY5my391c/edit"
+      }
+    }
+  ]
+}

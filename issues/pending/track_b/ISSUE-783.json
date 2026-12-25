@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-783",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part2",
+  "topic": "IT_07 Part 2 수록 해군 제독·Decima MAS·잠수함 에이스 18개 항목(27명+) 공식 아카이브 사진 식별자 조회",
+  "detail": "Part 2 인물표 수록 카바냐리·캄피오니·이아키노·베르가미니·다 자라·보르게세·테세이·두란드 데 라 페네·가차나 프리아로자·페차 디 코사토·토다로·그로시 등 18개 항목(27명+) 공식 아카이브 사진 식별자 미기입 상태",
+  "method": "USMM·Archivio Storico Istituto Luce·Museo Tecnico Navale La Spezia·IWM·Bundesarchiv·NARA 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-783_verified.md"
+}

@@ -1,0 +1,510 @@
+{
+  "doc_id": "FR_01-tanks",
+  "seq": 23,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_01-tanks_part1",
+      "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "e850e173a01d7808"
+    },
+    {
+      "title": "FR_01-tanks_part2",
+      "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "84327e1b6fb81d78"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-152",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S1",
+        "P1-S2",
+        "S35"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-152] 프랑스 국방역사처(SHD Vincennes, P1-S6) 및 Vauvillier(P1-S1)·Danjou(P1-S2) 원문 직접 열람을 통한 R35/R40, H35/H39(37mm SA 38 탑재 정확 수량), SOMUA S35(427 vs 440대), AMC 35(47 vs 57대)의 월별 인수 장부 및 1940-05-10 정확한 실배치 수량 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-153",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-153] Part 1 수록 13개 프랑스 경전차·기병/중형전차 항목의 공식 아카이브 사진 식별자(프랑스 ECPAD 및 독일 Bundesarchiv BArch Bild 노획전차 카탈로그 ID) 원문 카탈로그 조회 후 보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-154",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "linked_sources": [
+        "S35",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-154] 1940년 휴전 이후 독일군이 노획한 프랑스 전차(R35 약 800~843대, H35/39 약 550~600대, SOMUA S35 약 297대, FCM 36 37대)의 독일군 부대별 배치 및 자주포(Marder I 등) 개조 정확 수량에 대한 Spielberger(P1-S7)·BA-MA 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-156",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "linked_sources": [
+        "P2-S6",
+        "P2-S1",
+        "P2-S2",
+        "S40"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-156] 프랑스 국방역사처(SHD Vincennes, P2-S6) 및 Vauvillier(P2-S1)·Danjou(P2-S2) 원문 직접 열람을 통한 Char B1/B1 bis(제1~4 DCR 일자별 실배치 수량) 및 시제품(B1 ter 3대·SOMUA S40·Char G1·ARL 40 V39·FCM F1)의 제작 진척도·공식 문서번호 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-157",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "linked_sources": [
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-157] 미 육군 공식전사 Marcel Vigneras 《Rearming the French》(CMH Pub 11-6, P2-S5) 부록 통계표 원문 직접 열람을 통한 1943~45년 대프랑스 랜드리스 전차·구축전차(M4A2/M4A4/M4A3(76), M3/M5A1, M10, M8 HMC)의 형식별·연도별 정확한 인도 수량 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-158",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-158] Part 2 수록 15개 항목(중전차·초중전차 3개, 자유프랑스 공여·재노획 5개, 시제품·기획안 7개)의 공식 아카이브 사진 식별자(프랑스 ECPAD, 미국 NARA, 영국 IWM, 독일 Bundesarchiv 카탈로그 ID) 원문 조회 후 보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-159",
+      "doc_id": "FR_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-159] 1940-05-16 스톤 전투('Eure' 호 13대 격파) 및 1944-09 동페르 전투(제2기갑사단 대 독일 제112기갑여단)의 양측 1차 전투상보 대조를 통한 완파 대 수리 가능 손상 차량 수량 정밀 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940, Histoire & Collections)",
+      "author": "François Vauvillier",
+      "date": "2014",
+      "url_or_id": "Histoire & Collections, ISBN 978-2-35250-322-4",
+      "locator": "원문 기종별 제원·1940-05-10 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940, Histoire & Collections)",
+        "작성 주체": "François Vauvillier",
+        "작성일": "2014",
+        "URL 또는 식별자": "Histoire & Collections, ISBN 978-2-35250-322-4",
+        "페이지·표·문서번호": "원문 기종별 제원·1940-05-10 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Trackstory 시리즈 (No. 1 SOMUA S35, No. 4 Renault R35/R40, No. 6 Hotchkiss H35/H39, No. 7 FCM 36, No. 9 AMR/AMC)",
+      "author": "Pascal Danjou",
+      "date": "2003 ~ 2009",
+      "url_or_id": "Éditions du Barbotin (프랑스 육군사기록원 SHD Vincennes 원자료 기반)",
+      "locator": "권별 세부 생산·배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Trackstory 시리즈 (No. 1 SOMUA S35, No. 4 Renault R35/R40, No. 6 Hotchkiss H35/H39, No. 7 FCM 36, No. 9 AMR/AMC)",
+        "작성 주체": "Pascal Danjou",
+        "작성일": "2003 ~ 2009",
+        "URL 또는 식별자": "Éditions du Barbotin (프랑스 육군사기록원 SHD Vincennes 원자료 기반)",
+        "페이지·표·문서번호": "권별 세부 생산·배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "French Tanks of World War II (1): Infantry and Battle Tanks & (2): Cavalry Tanks and AFVs",
+      "author": "Steven J. Zaloga",
+      "date": "2014",
+      "url_or_id": "Osprey Publishing (New Vanguard 209 & 213), ISBN 978-1-78200-389-2 / 978-1-78200-392-2",
+      "locator": "원문 세부 페이지·생산량 표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "French Tanks of World War II (1): Infantry and Battle Tanks & (2): Cavalry Tanks and AFVs",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2014",
+        "URL 또는 식별자": "Osprey Publishing (New Vanguard 209 & 213), ISBN 978-1-78200-389-2 / 978-1-78200-392-2",
+        "페이지·표·문서번호": "원문 세부 페이지·생산량 표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Strange Victory: Hitler's Conquest of France (및 Robert A. Doughty, The Breaking Point: Sedan and the Fall of France, 1940)",
+      "author": "Ernest R. May / Robert A. Doughty",
+      "date": "2000 / 1990",
+      "url_or_id": "Hill and Wang / Archon Books",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Strange Victory: Hitler's Conquest of France (및 Robert A. Doughty, The Breaking Point: Sedan and the Fall of France, 1940)",
+        "작성 주체": "Ernest R. May / Robert A. Doughty",
+        "작성일": "2000 / 1990",
+        "URL 또는 식별자": "Hill and Wang / Archon Books",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+      "author": "Karl-Heinz Frieser (MGFA)",
+      "date": "1995 (영역 2005)",
+      "url_or_id": "Naval Institute Press, ISBN 978-1-59114-294-2 (1940-05-10 양측 전차 수량·아뉘/스당 교전 비교)",
+      "locator": "원문 세부 페이지·비교표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+        "작성 주체": "Karl-Heinz Frieser (MGFA)",
+        "작성일": "1995 (영역 2005)",
+        "URL 또는 식별자": "Naval Institute Press, ISBN 978-1-59114-294-2 (1940-05-10 양측 전차 수량·아뉘/스당 교전 비교)",
+        "페이지·표·문서번호": "원문 세부 페이지·비교표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940-05-10 프랑스 육군 기갑부대 전투서열·인수 장부",
+      "author": "프랑스 국방역사처 (SHD)",
+      "date": "1939 ~ 1940",
+      "url_or_id": "SHD Vincennes GR 7 N / GR 34 N 시리즈",
+      "locator": "원문 문서번호·개별 생산 장부 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940-05-10 프랑스 육군 기갑부대 전투서열·인수 장부",
+        "작성 주체": "프랑스 국방역사처 (SHD)",
+        "작성일": "1939 ~ 1940",
+        "URL 또는 식별자": "SHD Vincennes GR 7 N / GR 34 N 시리즈",
+        "페이지·표·문서번호": "원문 문서번호·개별 생산 장부 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Beutepanzer: Captured Enemy Tanks in Wehrmacht Service (및 Walter J. Spielberger, Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht)",
+      "author": "Walter J. Spielberger",
+      "date": "1989 (재간)",
+      "url_or_id": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (독일군 노획 프랑스 전차 제식명·개조 수량)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Beutepanzer: Captured Enemy Tanks in Wehrmacht Service (및 Walter J. Spielberger, Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989 (재간)",
+        "URL 또는 식별자": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (독일군 노획 프랑스 전차 제식명·개조 수량)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+      "author": "François Vauvillier",
+      "date": "2014",
+      "url_or_id": "Histoire & Collections, ISBN 978-2-35250-322-4",
+      "locator": "원문 Char B1·2C·시제품/기획안 항목 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Encyclopedia of French Tanks and Armoured Fighting Vehicles 1914–1940 (및 François Vauvillier, Tous les blindés de l'armée française 1914–1940)",
+        "작성 주체": "François Vauvillier",
+        "작성일": "2014",
+        "URL 또는 식별자": "Histoire & Collections, ISBN 978-2-35250-322-4",
+        "페이지·표·문서번호": "원문 Char B1·2C·시제품/기획안 항목 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Trackstory 시리즈 (No. 3 Char B1 bis, No. 13 Char 2C) 및 Guerre, Blindés & Matériel (GBM) 연재 논문군",
+      "author": "Pascal Danjou / Stéphane Ferrard",
+      "date": "2005 ~ 2012",
+      "url_or_id": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+      "locator": "권별 세부 생산량·시제품(B1 ter·G1·S40·FCM F1) 제원 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Trackstory 시리즈 (No. 3 Char B1 bis, No. 13 Char 2C) 및 Guerre, Blindés & Matériel (GBM) 연재 논문군",
+        "작성 주체": "Pascal Danjou / Stéphane Ferrard",
+        "작성일": "2005 ~ 2012",
+        "URL 또는 식별자": "Éditions du Barbotin / Histoire & Collections (SHD Vincennes 원자료 기반)",
+        "페이지·표·문서번호": "권별 세부 생산량·시제품(B1 ter·G1·S40·FCM F1) 제원 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "French Tanks of World War II (1): Infantry and Battle Tanks & (2): Cavalry Tanks and AFVs (및 Osprey Vanguard: The Free French Army 1940–45)",
+      "author": "Steven J. Zaloga / Ian Sumner",
+      "date": "2014 / 1998",
+      "url_or_id": "Osprey Publishing (New Vanguard 209 & 213 / Men-at-Arms 315 & 318)",
+      "locator": "원문 세부 페이지·공여 수량 표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "French Tanks of World War II (1): Infantry and Battle Tanks & (2): Cavalry Tanks and AFVs (및 Osprey Vanguard: The Free French Army 1940–45)",
+        "작성 주체": "Steven J. Zaloga / Ian Sumner",
+        "작성일": "2014 / 1998",
+        "URL 또는 식별자": "Osprey Publishing (New Vanguard 209 & 213 / Men-at-Arms 315 & 318)",
+        "페이지·표·문서번호": "원문 세부 페이지·공여 수량 표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+      "author": "Karl-Heinz Frieser (MGFA)",
+      "date": "1995 (영역 2005)",
+      "url_or_id": "Naval Institute Press, ISBN 978-1-59114-294-2 (스톤 전투·B1 bis 교전 및 전술 한계 분석)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Blitzkrieg-Legende: Der Westfeldzug 1940 (영역판 The Blitzkrieg Legend, 2005)",
+        "작성 주체": "Karl-Heinz Frieser (MGFA)",
+        "작성일": "1995 (영역 2005)",
+        "URL 또는 식별자": "Naval Institute Press, ISBN 978-1-59114-294-2 (스톤 전투·B1 bis 교전 및 전술 한계 분석)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "L'Armée française de la Libération 1943–1945 (및 Marcel Vigneras, Rearming the French, US Army in World War II — Special Studies)",
+      "author": "Marcel Vigneras (Center of Military History, US Army) / Paul Gaujac",
+      "date": "1957 / 1984~1990",
+      "url_or_id": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+      "locator": "랜드리스 프랑스 공여 M4·M5·M10·M8 통계표 원문 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "L'Armée française de la Libération 1943–1945 (및 Marcel Vigneras, Rearming the French, US Army in World War II — Special Studies)",
+        "작성 주체": "Marcel Vigneras (Center of Military History, US Army) / Paul Gaujac",
+        "작성일": "1957 / 1984~1990",
+        "URL 또는 식별자": "US Army Green Book Series (CMH Pub 11-6) / Histoire & Collections",
+        "페이지·표·문서번호": "랜드리스 프랑스 공여 M4·M5·M10·M8 통계표 원문 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 DCR 전투일지 및 1943~45 제1군·제2기갑사단(2e DB) 장비 편제표",
+      "author": "프랑스 국방역사처 (SHD)",
+      "date": "1940 ~ 1945",
+      "url_or_id": "SHD Vincennes GR 11 P / GR 34 N 시리즈",
+      "locator": "원문 문서번호·개별 부대 인수 장부 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Archives du Service historique de la Défense (SHD, Vincennes) — 1940 DCR 전투일지 및 1943~45 제1군·제2기갑사단(2e DB) 장비 편제표",
+        "작성 주체": "프랑스 국방역사처 (SHD)",
+        "작성일": "1940 ~ 1945",
+        "URL 또는 식별자": "SHD Vincennes GR 11 P / GR 34 N 시리즈",
+        "페이지·표·문서번호": "원문 문서번호·개별 부대 인수 장부 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+      "author": "Walter J. Spielberger",
+      "date": "1989 (재간)",
+      "url_or_id": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (Char B1 bis 161대 노획 및 Flammwagen B2·10.5cm 자주포 개조 통계)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_01-tanks_part2",
+        "drive_url": "https://docs.google.com/document/d/1LaUa2tj3EkX9TpQC9TjFQHIxy1t63cIdm5ZfN4Jnmwo/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (독일군 노획 기갑차량 총람)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989 (재간)",
+        "URL 또는 식별자": "Motorbuch Verlag, ISBN 978-3-613-01255-4 (Char B1 bis 161대 노획 및 Flammwagen B2·10.5cm 자주포 개조 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-155",
+      "doc_id": "FR_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_01-tanks_part1",
+        "drive_url": "https://docs.google.com/document/d/17bn0IbUAmjYskS4hfinQduV6wmGm3-xqXKVTK2gC0Ko/edit"
+      }
+    }
+  ]
+}

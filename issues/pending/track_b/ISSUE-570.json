@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-570",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_22-air-doctrine",
+  "topic": "USSBS 유럽 보고서 폭격 명중률·슈바인푸르트 2차 손실률(60 vs 77기)·둘리틀 지령 및 석유 캠페인 효과 검증",
+  "detail": "1943~44년 투하 폭탄 1,000피트 이내 명중률(~20% 미만), 슈바인푸르트 2차(1943-10-14) 출격 291기 중 귀환 불능 60기(20.6%) vs 불시착·폐기 17기 포함 77기(26.5%), 1944-01 둘리틀 호위기 소탕 지령 및 석유 캠페인 월별 감소율·CBO 기여도 논쟁(USSBS vs 갤브레이스/투즈)",
+  "method": "USSBS 유럽 요약 보고서(1945-09-30, S4) 및 제8항공군 작전 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-states/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-570_verified.md"
+}

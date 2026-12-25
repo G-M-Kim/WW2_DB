@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-380",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_13-historical-place-names",
+  "topic": "1940 도로 표지판 철거령 관보 및 GHQ/톤턴 방어선 콘크리트 토치카 총 건설 수량 대조",
+  "detail": "1940-05-31 도로 표지판 철거령(Removal of Direction Signs Order) 관보·1943~44 복구 명령 원문 미대조 및 본토 방어선 토치카 총 건설 수량(개괄 문헌 1.8만~2만 vs Defence of Britain Project 28,000기) 집계 차이",
+  "method": "TNA Kew(HO·WO 199, S5·S7) 및 Defence of Britain Project 1차 현장조사 보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-380_verified.md"
+}

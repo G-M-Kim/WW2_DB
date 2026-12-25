@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-121",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_15-resources",
+  "topic": "1943년 독일 총 액체연료 가용량 및 1944년 '석유 캠페인' 월별 항공유 생산 급락치 대조",
+  "detail": "1943년 총 액체연료 가용량 약 1,000만~1,130만 톤 편차(벤졸·타르유·윤활유·점령지 현지 소비 포함 여부); 1944년 5~9월 항공휘발유 월별 생산 추이 및 슈페어 석유 위기 각서(1944-06-30·08-30) 세부 수치 대조 필요",
+  "method": "USSBS Oil Division 보고서, Karlsch & Stokes(S7), Boelcke(S9) 원문 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/germany/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-121_verified.md"
+}

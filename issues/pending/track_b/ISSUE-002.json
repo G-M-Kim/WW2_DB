@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-002",
+  "registered_date": "2026-12-15",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "경전차군(Phase 2-1) 아카이브 사진 식별자 미확인",
+  "detail": "Phase 2-1 수록 14개 경전차 항목의 Bundesarchiv(BArch Bild) 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. Bundesarchiv 디지털 아카이브 원문 카탈로그 조회 후 보완 필요 | [2026-12-20 1차 보완조사] Bundesarchiv Digitales Bildarchiv(S25, Bild 101I·Bild 183) 조회 대상·URL 정본 반영 완료. 날조 방지 원칙상 미검증 Bild ID 임의 기재 배제; 실제 카탈로그 직접 검색·14개 항목 기입은 사람/오프라인 검토 필요",
+  "raw_status": "보류(사람/오프라인 검토 필요)",
+  "status": "hold",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-002_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-460",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part3",
+  "topic": "USAAF Statistical Digest(P3-S5)·Swanborough(P3-S1)·Francillon(P3-S2)·Legg(P3-S3) 해군 함상공격기·비행정·수송·훈련기 생산량 원문 대조",
+  "detail": "SBD(5,936 vs 해군 단독 4,983)·SB2C(7,140 vs 6,240)·TBF/TBM(9,839)·PBY(북미 3,305 vs 소련 GST 포함 4,051)·C-47(10,174 vs 민간/면허 포함 16,000+)·C-54(전시 1,080~1,163 vs 1,170)·CG-4A(13,909)·PT-17(8,584 vs 예비부품 환산 10,626) 수치를 2차 인용·메타데이터 상태로 수록",
+  "method": "USAAF Statistical Digest(1945-12) 및 Swanborough·Francillon·Legg 원문 생산표 직접 열람으로 공장별·군종별 인수 수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-460_verified.md"
+}

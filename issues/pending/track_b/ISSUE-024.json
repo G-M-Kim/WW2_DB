@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-024",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_02-other-armored-vehicles",
+  "topic": "장갑 화력반궤도·특수 장갑차·장갑열차·노획 개조(Phase 2-3) 세부 생산·편입량 차이",
+  "detail": "sWS 825대 중 장갑형 100~200+대 추정, Sd.Kfz. 7/1(750~800)·7/2(1,000+) 장갑캡 분리 집계 부재, Panzerwerfer 42 약 296~300대(+탄약차 289대), Borgward IV 1,181대, Goliath 7,564대, AB 41/43·Baukommando Becker 개조 수량 차이",
+  "method": "공장 혼류 생산 및 야전 장갑키트 후착, 탄약차·개조형 중복 계상 기준 차이. Panzer Tracts No. 12·14·19·22 및 BA-MA 원장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/germany/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-024_verified.md"
+}

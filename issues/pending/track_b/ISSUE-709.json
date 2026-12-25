@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-709",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_21-naval-doctrine",
+  "topic": "1942-07 제3함대 개편·1943-11 해상호위총사령부 전력 및 USNTMJ 손상통제/전탐 보고서 대조",
+  "detail": "USNTMJ 일본 해군 기술 보고서(손상통제·전탐·대잠 음탐기) 및 《전사총서》 원문으로 1942-07 제3함대 윤형진 개편·1943-11-15 해상호위총사령부 창설 시점 가용 해방함·항공기 정밀 원표 및 마리아나 해전 항공기 손실(395~400기 vs 기지항공 포함 480~600기+) 대조 필요",
+  "method": "USNTMJ(NARA/NHHC) 및 방위연구소 《전사총서》 원문 직접 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-709_verified.md"
+}

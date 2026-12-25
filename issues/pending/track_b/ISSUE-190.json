@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-190",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_05-infantry-equipment_part2",
+  "topic": "프랑스 자국산 보병 지원화기군 1940-05-10 사단별 배치량·생산량·장갑 관통력 1차 대조",
+  "detail": "FM 24/29(휴전 전 생산 187,000~200,000정·일선 100,000+정), Hotchkiss Mle 1914(보유 30,000~33,000+정), MAC 31 Reibel(30,000~40,000+정), Brandt 50/60/81mm 박격포, 25mm SA 34/37(4,500~6,000문), 47mm SA 37(배치 1,070~1,280문·완성 1,268~1,300문), 25mm CA 대공포(600~1,000문) 수치를 2차 인용·메타데이터 기준으로 수록",
+  "method": "SHD Vincennes/Châtellerault 병기국 현황표·Ferrard·Huon 원문 직접 열람으로 페이지·표번호 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/france/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-190_verified.md"
+}

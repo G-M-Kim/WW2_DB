@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_20-army-doctrine",
+  "seq": 152,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "4c07e5239d788ba6"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-973",
+      "doc_id": "SU_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-973] (원문검증필요) S1~S16 수록 2차 인용 학술서(Glantz·House·Svechin·Triandafillov·Isserson·Bellamy·Stahel·Citino·Zaloga)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-974",
+      "doc_id": "SU_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-974] (수치불일치) 1937~38 대숙청 장교 제적/체포/처형/복직 정확 통계, 1942-11 마르스 작전 최종 사상자(21.5만 vs 33.5만 명)·전차 손실, 1943~45년 전차군·포병돌파사단 시기별 표준 정원 변천 및 1941~45년 소련군 전훈집 발행 권수 1차 원장 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-975",
+      "doc_id": "SU_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-975] (아카이브검증필요) TsAMO RF(Fond 48a 등) 소장 ПУ-36·БУП-42·ПУ-43/44 야전교범 원문, 1941-05-15 총참모부 전략 초안, 포병공세 지령 제03호(1942-01-10)·명령 제306호·제325호 원문 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Soviet Military Doctrine: Continuity, Formulation, and Dissemination / The Roots of Blitzkrieg",
+      "author": "Harriet Fast Scott, William F. Scott / James S. Corum",
+      "date": "1988 / 1992",
+      "url_or_id": "Westview / Univ. Press of Kansas",
+      "locator": "스베친(『전략』)·트리안다필로프·투하쳅스키 작전술 정립, PU-29/36 교범 및 1937~38 대숙청 영향 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Soviet Military Doctrine: Continuity, Formulation, and Dissemination / The Roots of Blitzkrieg",
+        "작성 주체": "Harriet Fast Scott, William F. Scott / James S. Corum",
+        "작성일": "1988 / 1992",
+        "URL 또는 식별자": "Westview / Univ. Press of Kansas",
+        "페이지·표·문서번호": "스베친(『전략』)·트리안다필로프·투하쳅스키 작전술 정립, PU-29/36 교범 및 1937~38 대숙청 영향 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Soviet Military Operational Art: In Pursuit of Deep Battle",
+      "author": "David M. Glantz",
+      "date": "1991",
+      "url_or_id": "Frank Cass",
+      "locator": "작전술(Operational Art)·종심전투(Deep Battle)·종심작전(Deep Operation) 이론 체계화 및 1941~1945 교리 진화 표준 연구서 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Soviet Military Operational Art: In Pursuit of Deep Battle",
+        "작성 주체": "David M. Glantz",
+        "작성일": "1991",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "작전술(Operational Art)·종심전투(Deep Battle)·종심작전(Deep Operation) 이론 체계화 및 1941~1945 교리 진화 표준 연구서 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Strategy (Стратегия, 1926 영문 완역판)",
+      "author": "Aleksandr A. Svechin (ed. Kent D. Lee)",
+      "date": "1992 (원저 1926)",
+      "url_or_id": "East View Publications",
+      "locator": "작전술 용어 창시 및 '섬멸 전략 vs 소모 전략(Измор)' 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Strategy (Стратегия, 1926 영문 완역판)",
+        "작성 주체": "Aleksandr A. Svechin (ed. Kent D. Lee)",
+        "작성일": "1992 (원저 1926)",
+        "URL 또는 식별자": "East View Publications",
+        "페이지·표·문서번호": "작전술 용어 창시 및 '섬멸 전략 vs 소모 전략(Измор)' 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Nature of the Operations of Modern Armies (Характер операций современных армий)",
+      "author": "Vladimir K. Triandafillov (ed. Jacob W. Kipp)",
+      "date": "1994 (원저 1929)",
+      "url_or_id": "Frank Cass",
+      "locator": "돌격군(Ударная армия)·연속 작전(Successive Operations) 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Nature of the Operations of Modern Armies (Характер операций современных армий)",
+        "작성 주체": "Vladimir K. Triandafillov (ed. Jacob W. Kipp)",
+        "작성일": "1994 (원저 1929)",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "돌격군(Ударная армия)·연속 작전(Successive Operations) 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Evolution of Operational Art (Эволюция оперативного искусства / Основы глубокой операции)",
+      "author": "Georgii S. Isserson (trans. Bruce W. Menning)",
+      "date": "2013 (원저 1936/37)",
+      "url_or_id": "Combat Studies Institute Press",
+      "locator": "PU-36 핵심 초안자 이세르손의 종심작전 돌파제대·기동제대 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Evolution of Operational Art (Эволюция оперативного искусства / Основы глубокой операции)",
+        "작성 주체": "Georgii S. Isserson (trans. Bruce W. Menning)",
+        "작성일": "2013 (원저 1936/37)",
+        "URL 또는 식별자": "Combat Studies Institute Press",
+        "페이지·표·문서번호": "PU-36 핵심 초안자 이세르손의 종심작전 돌파제대·기동제대 이론 원전 대조 대상 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Colossus Reborn: The Red Army at War, 1941–1943",
+      "author": "David M. Glantz",
+      "date": "2005",
+      "url_or_id": "University Press of Kansas",
+      "locator": "1941년 29개 기계화군단 미완성 실태, 정치위원 이원 지휘 폐지(1942-10-09), 명령 제270호·227호·306호·325호 및 1941~42 실패 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Colossus Reborn: The Red Army at War, 1941–1943",
+        "작성 주체": "David M. Glantz",
+        "작성일": "2005",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "1941년 29개 기계화군단 미완성 실태, 정치위원 이원 지휘 폐지(1942-10-09), 명령 제270호·227호·306호·325호 및 1941~42 실패 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1995 / 2015",
+      "url_or_id": "University Press of Kansas",
+      "locator": "스타브카–총참모부 지휘체계, 근위 부대, 전차군(1943.1 표준화), 우라누스·쿠르스크·바그라티온·비스와-오데르 교리 적용 종합 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "When Titans Clashed: How the Red Army Stopped Hitler",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "스타브카–총참모부 지휘체계, 근위 부대, 전차군(1943.1 표준화), 우라누스·쿠르스크·바그라티온·비스와-오데르 교리 적용 종합 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Soviet Conduct of Tactical Maneuver: Spearhead of the Offensive / Red Army Handbook",
+      "author": "David M. Glantz / Steven J. Zaloga, Leland S. Ness",
+      "date": "1991 / 1998",
+      "url_or_id": "Frank Cass / Sutton",
+      "locator": "PU-43/44 야전교범, 포병공세 3단계, 전차군·기계화군단·돌파포병사단 편제표 및 제병협동 전술 매뉴얼 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Soviet Conduct of Tactical Maneuver: Spearhead of the Offensive / Red Army Handbook",
+        "작성 주체": "David M. Glantz / Steven J. Zaloga, Leland S. Ness",
+        "작성일": "1991 / 1998",
+        "URL 또는 식별자": "Frank Cass / Sutton",
+        "페이지·표·문서번호": "PU-43/44 야전교범, 포병공세 3단계, 전차군·기계화군단·돌파포병사단 편제표 및 제병협동 전술 매뉴얼 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Absolute War: Soviet Russia in the Second World War / Stalin's Generals",
+      "author": "Chris Bellamy / Harold Shukman (ed.)",
+      "date": "2007 / 1993",
+      "url_or_id": "Knopf / Grove Press",
+      "locator": "스탈린–주코프–바실렙스키–안토노프 스타브카 지휘 관계 변화 및 명령 제227호 실전 운용 평가 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Absolute War: Soviet Russia in the Second World War / Stalin's Generals",
+        "작성 주체": "Chris Bellamy / Harold Shukman (ed.)",
+        "작성일": "2007 / 1993",
+        "URL 또는 식별자": "Knopf / Grove Press",
+        "페이지·표·문서번호": "스탈린–주코프–바실렙스키–안토노프 스타브카 지휘 관계 변화 및 명령 제227호 실전 운용 평가 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Red God of War: Soviet Artillery and Rocket Forces",
+      "author": "Chris Bellamy",
+      "date": "1986",
+      "url_or_id": "Brassey's",
+      "locator": "1942-01-10 포병공세 지령 제03호, 돌파포병사단/군단, 1944~45 정면 km당 200~300문 화력 집중 교리 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Red God of War: Soviet Artillery and Rocket Forces",
+        "작성 주체": "Chris Bellamy",
+        "작성일": "1986",
+        "URL 또는 식별자": "Brassey's",
+        "페이지·표·문서번호": "1942-01-10 포병공세 지령 제03호, 돌파포병사단/군단, 1944~45 정면 km당 200~300문 화력 집중 교리 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Soviet Military Deception in the Second World War / Zhukov's Greatest Defeat (Operation Mars)",
+      "author": "David M. Glantz",
+      "date": "1989 / 1999",
+      "url_or_id": "Frank Cass / Univ. Press of Kansas",
+      "locator": "마스키롭카(전략·작전 기만) 교리 성공 사례(스탈린그라드·바그라티온) 및 1942-11 마르스 작전(르제프) 실패 상세 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Soviet Military Deception in the Second World War / Zhukov's Greatest Defeat (Operation Mars)",
+        "작성 주체": "David M. Glantz",
+        "작성일": "1989 / 1999",
+        "URL 또는 식별자": "Frank Cass / Univ. Press of Kansas",
+        "페이지·표·문서번호": "마스키롭카(전략·작전 기만) 교리 성공 사례(스탈린그라드·바그라티온) 및 1942-11 마르스 작전(르제프) 실패 상세 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The Battle of Kursk",
+      "author": "David M. Glantz, Jonathan M. House",
+      "date": "1999",
+      "url_or_id": "University Press of Kansas",
+      "locator": "쿠르스크 150~300 km 6~8겹 대종심 방어, 대전차 방어거점(ПТОП), 지뢰 매설 및 전략 예비대(스텝 전선군) 반공세 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The Battle of Kursk",
+        "작성 주체": "David M. Glantz, Jonathan M. House",
+        "작성일": "1999",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "쿠르스크 150~300 km 6~8겹 대종심 방어, 대전차 방어거점(ПТОП), 지뢰 매설 및 전략 예비대(스텝 전선군) 반공세 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Stalingrad: The Fateful Siege / Berlin: The Downfall 1945",
+      "author": "Antony Beevor",
+      "date": "1998 / 2002",
+      "url_or_id": "Viking",
+      "locator": "추이코프 제62군 시가전 '돌격조(Штурмовая группа)' 전술 창안 및 1945 베를린 시가전 발전 적용 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Stalingrad: The Fateful Siege / Berlin: The Downfall 1945",
+        "작성 주체": "Antony Beevor",
+        "작성일": "1998 / 2002",
+        "URL 또는 식별자": "Viking",
+        "페이지·표·문서번호": "추이코프 제62군 시가전 '돌격조(Штурмовая группа)' 전술 창안 및 1945 베를린 시가전 발전 적용 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "The Soviet Strategic Offensive in Manchuria, 1945: 'August Storm'",
+      "author": "David M. Glantz",
+      "date": "2003",
+      "url_or_id": "Frank Cass",
+      "locator": "1945-08 만주 전략공세(157만 명·5,500대, 제6근위전차군 대흥안령 돌파·11일 100만 km² 제압) 종심작전 완결 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "The Soviet Strategic Offensive in Manchuria, 1945: 'August Storm'",
+        "작성 주체": "David M. Glantz",
+        "작성일": "2003",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "1945-08 만주 전략공세(157만 명·5,500대, 제6근위전차군 대흥안령 돌파·11일 100만 km² 제압) 종심작전 완결 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Operation Barbarossa and Germany's Defeat in the East / Red Army Casualties & Tactics",
+      "author": "David Stahel / R. M. Citino",
+      "date": "2009 / 2012",
+      "url_or_id": "Cambridge Univ. Press / Univ. Press of Kansas",
+      "locator": "1941년 소련군 축차 반격 실패·전술 경직성 및 독일 Auftragstaktik vs 소련 중앙집권 작전술 비교 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Operation Barbarossa and Germany's Defeat in the East / Red Army Casualties & Tactics",
+        "작성 주체": "David Stahel / R. M. Citino",
+        "작성일": "2009 / 2012",
+        "URL 또는 식별자": "Cambridge Univ. Press / Univ. Press of Kansas",
+        "페이지·표·문서번호": "1941년 소련군 축차 반격 실패·전술 경직성 및 독일 Auftragstaktik vs 소련 중앙집권 작전술 비교 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 총참모부 전훈집 Сборник материалов по изучению опыта войны & ПУ-36/43/44 원문)",
+      "author": "TsAMO RF / Voenizdat",
+      "date": "1936~1945",
+      "url_or_id": "TsAMO RF Fond 48a · Voenizdat (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "ПУ-36·БУП-42·ПУ-43/44 원문 조항, 지령 제03호·명령 제306호·제325호 및 총참모부 전시 전훈집 원문 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1xlmmOl_bFjHTQV_9IcWjdt4KB83BEE3yWE3gw-7799g/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국방부 중앙문서보관소 (ЦАМО РФ / TsAMO RF — 총참모부 전훈집 Сборник материалов по изучению опыта войны & ПУ-36/43/44 원문)",
+        "작성 주체": "TsAMO RF / Voenizdat",
+        "작성일": "1936~1945",
+        "URL 또는 식별자": "TsAMO RF Fond 48a · Voenizdat (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "ПУ-36·БУП-42·ПУ-43/44 원문 조항, 지령 제03호·명령 제306호·제325호 및 총참모부 전시 전훈집 원문 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

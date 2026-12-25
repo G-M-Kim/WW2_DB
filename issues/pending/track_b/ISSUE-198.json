@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-198",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_06-essential-technology_part1",
+  "topic": "CSF M16 마그네트론 대영 기여도 논쟁, PC Bruno 해독 건수 분리 및 마지노선 건설 총비용(50억~90억 프랑) 대조",
+  "detail": "CSF M16 산화물 음극의 영국 공동 마그네트론 기여도 평가(프랑스 Blanchard vs 일부 영국 문헌 차이), PC Bruno 해독 8,000~8,400건 중 블레츨리 파크 합동분 분리 기준, 마지노선 총비용 50억(1차 본공사) vs 70억~90억 프랑(연장·무장·인플레이션 합산) 편차",
+  "method": "공동 구조 vs 산화물 음극 기여 비중 해석, 텔레타이프 키 공유 집계 범위, 1930년 마지노법 예산 대 1936~40년 절하 명목 지출 회계 범위 차이. UK TNA AVIA/HW·SHD 재정 원장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/france/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-198_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-003",
+  "registered_date": "2026-12-15",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "Pz.Kpfw. II 추축 동맹국 소수 공여 내역 확인",
+  "detail": "루마니아·불가리아·슬로바키아 등에 대한 Pz.Kpfw. II 소수 훈련·인도 내역의 1차 사료 교차검증 미완료",
+  "method": "동맹국 인도 장부 및 2차 전문문헌(Panzer Tracts No. 2 시리즈) 원문 대조 필요 | [2026-12-20 1차 보완조사] 추축 동맹국 대량 정규 공여 주축(35(t)·38(t)·III/IV)과 Pz.Kpfw. II 소수 훈련·보충 인도 구분을 정본 표에 보강 완료. 슬로바키아·불가리아·루마니아 세부 인도 대수·일자는 BA-MA OKW/OKH 인도 장부 및 Panzer Tracts No. 2 원문 오프라인 대조 필요",
+  "raw_status": "보류(사람/오프라인 검토 필요)",
+  "status": "hold",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-003_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-143",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_20-army-doctrine",
+  "topic": "독일 육군 전투효율 원천 논쟁(1차 집단 대 이념·군법 통제) 및 전시 군법회의 사형 집행 건수(1.5만~2만 명) 검증",
+  "detail": "Van Creveld(S7)의 비이념적 임무형 지휘·군관구 결속론 대 Bartov(S9)·MGFA(S3)의 나치 이념 세뇌·군법회의 사형 집행(약 15,000~20,000명) 통제론 간 시기별·해석적 차이 확인",
+  "method": "MGFA(S3) 및 Bartov(S9)·Messerschmidt 독일 군사법원 1차 판결 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-143_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-454",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part1",
+  "topic": "BuAer 전과 보고서(NARA RG 72)·랜드리스 기록(NARA RG 18/342) 기준 F6F/F4U/P-51 공중전 교환비 보정 및 대소 P-39/P-63 실수령 대조",
+  "detail": "BuAer 공식 F6F 5,156~5,223기(19:1)·F4U 2,140기(11.3:1)·USAAF P-51 유럽 4,950기 격추 주장치와 현대 일본/독일 손실 대조 보정치(60~75% 수준) 차이, 및 P-39(4,924~4,952 선적 vs 4,719~4,773 실수령)·P-63(2,421 vs 2,397~2,400) ALSIB 손실 편차 존재",
+  "method": "NARA RG 72 BuAer 최종 전과 보고서 및 NARA RG 18/342 대소 랜드리스 인수 원장 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-454_verified.md"
+}

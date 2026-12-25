@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-901",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_05-infantry-equipment_part1",
+  "topic": "모신나강(1,080~1,180만 vs 1,740만+)·AVS-36(3.4만 vs 6.58만)·SVT-40·PPSh-41·PPS-43(100만 vs 200만)·저격형 생산량 대조",
+  "detail": "모신나강 전시(1,080~1,180만) vs 누적(1,740만+), AVS-36(34,000 vs 65,800정), SVT-38/40(160만 vs 175만 정), PPSh-41(전시 500~540만 vs 총 600만 정), PPS-42/43(전시 ~100만 vs 총 ~200만 정), 저격소총(33만 vs 42.8만 정) 조병창별 연도 출고 원표 대조",
+  "method": "툴라·이젭스크·제367공장 NKV 출고 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-901_verified.md"
+}

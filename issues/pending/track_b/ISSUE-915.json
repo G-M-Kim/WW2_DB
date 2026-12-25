@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-915",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part2",
+  "topic": "SU_06-essential-technology_part2 수록 공학·추진·탄약·광학 12개 체계군 공식 사진 식별자 조회",
+  "detail": "본 Part 2 수록 핵심 공학·추진·탄약·광학 12개 체계군(BM-13/8/31 카츄샤, V-2 알루미늄 디젤, 파톤 자동 잠호용접기 ADS-1000, 우랄마시 10,000톤 프레스 및 8S 경사·주조장갑, 크리스티 현가/광폭궤도, VK-105PF2·AM-38F·ASh-82FN, 델타목재 주익 스파, PTAB-2.5-1.5 자탄 및 카세트, ShVAK/VYa-23/NS-37/UB, TSh-16 전차조준경, PUAZO-3 대공사통장치)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카 전차박물관·모니노 공군박물관·파톤연구소·포병박물관) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·쿠빈카·모니노·파톤연구소·포병/툴라/크라스노고르스크/방공군박물관 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-915_verified.md"
+}

@@ -1,0 +1,526 @@
+{
+  "doc_id": "JP_11-military-industry",
+  "seq": 99,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "531278b6e1f4fa48"
+    },
+    {
+      "title": "JP_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "64ef41acdda5590e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-664",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-664: Part 1 수록 11개 기업군(미쓰비시·나카지마·가와사키·가와니시·아이치·히타치·도시바·NEC·이스즈·토요타·닛산·고베제강·JSW·일본광학)의 정확한 연도별 생산 대수·종업원 수 및 1차 사료 원문(USSBS NARA RG 243, Cohen 원서, 지주회사정리위원회 1951 백서, 각 사 사사) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-665",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-665: Part 1 수록 주요 군수기업(미쓰비시 나고야/나가사키·나카지마·히타치·토요타 등)의 조선인 징용공·중국인·연합군 포로 강제노무 동원 인원 및 사상자 원표(1946년 일본 외무성 보고서·국무총리실 조사 기록) 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-666",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-666: Part 1 핵심 산업 통계 편차(나카지마 엔진 36,400 vs 46,000기, 일본 전시 트럭 연도별 생산 원표, 1944-12 도난카이 지진 대 B-29 폭격의 미쓰비시 나고야 생산 손실 분리 산정) 1차 통계 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-667",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-667: Part 2 수록 11개 기업군(민간 조선 5축·해군 4대 공창·육군 조병창·전시표준선·일본제철·스미토모금속·일본경금속·미쓰이/미쓰비시광업·일본화약·만업/만철·닛치쓰/리켄)의 세부 연도별 생산량 및 1차 사료 원문(USSBS NARA RG 243, Cohen 원서, HCLC 1951 백서, 구레/오사카 공창사, 각 사 사사) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-668",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-668: Part 2 수록 탄광·조선소·공창(미쓰이 미이케·미쓰비시 하시마/다카시마·후루카와·히타치조선·인천/평양 조병창·오쿠노시마 독가스 공장)의 조선인·중국인·연합군 포로 강제노무 및 피해 세부 통계 원표(1946 일본 외무성 보고서·진상규명위 보고서) 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-669",
+      "doc_id": "JP_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-669: Part 2 핵심 통계 편차(전시 상선 330만 vs 415만 G/T, 조강 본토 765만 vs 제국 전체 900~960만 톤, 석탄액화 vs 푸순 셰일오일 연도별 원표, 1945-08-07 토요카와 해군공창 공습 사망자 및 소련 만주 설비 반출 폴리 보고서 원표) 1차 아카이브 교차 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Japan's Economy in War and Reconstruction (일본의 전시경제와 재건)",
+      "author": "Jerome B. Cohen",
+      "date": "1949",
+      "url_or_id": "University of Minnesota Press",
+      "locator": "일본 전시 항공기·엔진·트럭·전자 생산 통계, 군수성(1943) 기능 한계, 재벌 자본 비중 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Japan's Economy in War and Reconstruction (일본의 전시경제와 재건)",
+        "작성 주체": "Jerome B. Cohen",
+        "작성일": "1949",
+        "URL 또는 식별자": "University of Minnesota Press",
+        "페이지·표·문서번호": "일본 전시 항공기·엔진·트럭·전자 생산 통계, 군수성(1943) 기능 한계, 재벌 자본 비중 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Summary Report (Pacific War) & Japanese Aircraft Industry / Motor Vehicle Industry Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "미쓰비시·나카지마·가와사키·아이치 공장별 생산 실적, B-29 정밀폭격 피해 및 지하 분산 실패 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Summary Report (Pacific War) & Japanese Aircraft Industry / Motor Vehicle Industry Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "미쓰비시·나카지마·가와사키·아이치 공장별 생산 실적, B-29 정밀폭격 피해 및 지하 분산 실패 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "戦時日本経済の研究 / 日本財閥とその解体 (일본 재벌과 그 해체)",
+      "author": "모리타 다케오 / 지주회사정리위원회 (HCLC)",
+      "date": "1951 / 1980년대",
+      "url_or_id": "持株会社整理委員会 / 岩波書店",
+      "locator": "4대 재벌(미쓰비시·미쓰이·스미토모·야스다) 납입자본 점유율(24.5%) 및 미쓰비시·나카지마·히타치·도시바·일본광학 해체 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "戦時日本経済の研究 / 日本財閥とその解体 (일본 재벌과 그 해체)",
+        "작성 주체": "모리타 다케오 / 지주회사정리위원회 (HCLC)",
+        "작성일": "1951 / 1980년대",
+        "URL 또는 식별자": "持株会社整理委員会 / 岩波書店",
+        "페이지·표·문서번호": "4대 재벌(미쓰비시·미쓰이·스미토모·야스다) 납입자본 점유율(24.5%) 및 미쓰비시·나카지마·히타치·도시바·일본광학 해체 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "MITI and the Japanese Miracle (1925–1975) & 戦史叢書 (육·해군 군수동원 편)",
+      "author": "Chalmers Johnson / 일본 방위청 전사실",
+      "date": "1982 / 1969~1975",
+      "url_or_id": "Stanford Univ. Press / 朝雲新聞社",
+      "locator": "국가총동원법·통제회·군수회사법(1943)·제1군수공창(나카지마 국영화) 및 육·해군 자재 쟁탈전 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "MITI and the Japanese Miracle (1925–1975) & 戦史叢書 (육·해군 군수동원 편)",
+        "작성 주체": "Chalmers Johnson / 일본 방위청 전사실",
+        "작성일": "1982 / 1969~1975",
+        "URL 또는 식별자": "Stanford Univ. Press / 朝雲新聞社",
+        "페이지·표·문서번호": "국가총동원법·통제회·군수회사법(1943)·제1군수공창(나카지마 국영화) 및 육·해군 자재 쟁탈전 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Automobile Industry of Japan / トヨタ自動車社史 · 日産自動車社史 · いすゞ社史",
+      "author": "Michael Cusumano / 각 사 사사편찬위",
+      "date": "1985 / 1960~1980년대",
+      "url_or_id": "Harvard Univ. Press / 각 사 사사",
+      "locator": "1936년 자동차제조사업법 및 토요타·닛산·이스즈 전시 트럭·장갑차(호하·스키) 생산 대수 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Automobile Industry of Japan / トヨタ自動車社史 · 日産自動車社史 · いすゞ社史",
+        "작성 주체": "Michael Cusumano / 각 사 사사편찬위",
+        "작성일": "1985 / 1960~1980년대",
+        "URL 또는 식별자": "Harvard Univ. Press / 각 사 사사",
+        "페이지·표·문서번호": "1936년 자동차제조사업법 및 토요타·닛산·이스즈 전시 트럭·장갑차(호하·스키) 생산 대수 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Japanese Aircraft of the Pacific War & 中島飛行機史 · 三菱重工業社史",
+      "author": "René J. Francillon / 미쓰비시·후지중공업 사사",
+      "date": "1979 / 1956~1980년대",
+      "url_or_id": "Putnam / 각 사 사사",
+      "locator": "제작사별(미쓰비시·나카지마·가와사키·가와니시·아이치·다치카와) 전시 총 기체·엔진 생산 대수 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Japanese Aircraft of the Pacific War & 中島飛行機史 · 三菱重工業社史",
+        "작성 주체": "René J. Francillon / 미쓰비시·후지중공업 사사",
+        "작성일": "1979 / 1956~1980년대",
+        "URL 또는 식별자": "Putnam / 각 사 사사",
+        "페이지·표·문서번호": "제작사별(미쓰비시·나카지마·가와사키·가와니시·아이치·다치카와) 전시 총 기체·엔진 생산 대수 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Secret Weapons and World War II: Japan in the Shadow of Big Science & USNTMJ Electronics Reports",
+      "author": "Walter E. Grunden / 미 해군 기술사절단(USNTMJ)",
+      "date": "2005 / 1946",
+      "url_or_id": "Univ. Press of Kansas / NARA RG 38",
+      "locator": "도시바·NEC·JRC 진공관·전탐 생산력 한계 및 일본광학(니콘) 15m 측거의·광학 정밀도 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Secret Weapons and World War II: Japan in the Shadow of Big Science & USNTMJ Electronics Reports",
+        "작성 주체": "Walter E. Grunden / 미 해군 기술사절단(USNTMJ)",
+        "작성일": "2005 / 1946",
+        "URL 또는 식별자": "Univ. Press of Kansas / NARA RG 38",
+        "페이지·표·문서번호": "도시바·NEC·JRC 진공관·전탐 생산력 한계 및 일본광학(니콘) 15m 측거의·광학 정밀도 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "強制連行・強制労働調査報告書 (미쓰비시 중공업 나가사키·나고야 조선인·연합군 포로 노역 사료)",
+      "author": "일본 외무성 1946 보고서 / 한국 국무총리실 진상규명위 등",
+      "date": "1946 / 2000년대",
+      "url_or_id": "정부·학술 보고서",
+      "locator": "미쓰비시 중공업·나카지마·히타치 등 군수공장 조선인 징용·중국인·포로 강제노동 인원 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "強制連行・強制労働調査報告書 (미쓰비시 중공업 나가사키·나고야 조선인·연합군 포로 노역 사료)",
+        "작성 주체": "일본 외무성 1946 보고서 / 한국 국무총리실 진상규명위 등",
+        "작성일": "1946 / 2000년대",
+        "URL 또는 식별자": "정부·학술 보고서",
+        "페이지·표·문서번호": "미쓰비시 중공업·나카지마·히타치 등 군수공장 조선인 징용·중국인·포로 강제노동 인원 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Japan's Economy in War and Reconstruction",
+      "author": "Jerome B. Cohen",
+      "date": "1949",
+      "url_or_id": "University of Minnesota Press",
+      "locator": "일본제철 조강 765만 톤, 알루미늄 11~14만 톤, 인조석유 10~20만 kl, 1944 상선 건조 170만 톤 대 격침량 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Japan's Economy in War and Reconstruction",
+        "작성 주체": "Jerome B. Cohen",
+        "작성일": "1949",
+        "URL 또는 식별자": "University of Minnesota Press",
+        "페이지·표·문서번호": "일본제철 조강 765만 톤, 알루미늄 11~14만 톤, 인조석유 10~20만 kl, 1944 상선 건조 170만 톤 대 격침량 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Effects of Strategic Bombing on Japan's War Economy & Japanese Merchant Shipbuilding / Naval Ordnance Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "구레·요코스카·오사카·토요카와 공창 폭격 피해, 전시표준선 품질 문제, 대미 생산비율 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Effects of Strategic Bombing on Japan's War Economy & Japanese Merchant Shipbuilding / Naval Ordnance Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "구레·요코스카·오사카·토요카와 공창 폭격 피해, 전시표준선 품질 문제, 대미 생산비율 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "日本財閥とその解体 (일본 재벌과 그 해체) & Embracing Defeat",
+      "author": "지주회사정리위원회(HCLC) / John W. Dower",
+      "date": "1951 / 1999",
+      "url_or_id": "持株会社整理委員会 / W. W. Norton",
+      "locator": "4대 재벌(미쓰비시 8.3%·미쓰이 7.6%·스미토모 5.2%·야스다 3.4%) 납입자본 점유율 및 전후 분할·케이레쓰 전환 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "日本財閥とその解体 (일본 재벌과 그 해체) & Embracing Defeat",
+        "작성 주체": "지주회사정리위원회(HCLC) / John W. Dower",
+        "작성일": "1951 / 1999",
+        "URL 또는 식별자": "持株会社整理委員会 / W. W. Norton",
+        "페이지·표·문서번호": "4대 재벌(미쓰비시 8.3%·미쓰이 7.6%·스미토모 5.2%·야스다 3.4%) 납입자본 점유율 및 전후 분할·케이레쓰 전환 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 満洲重工業開発史",
+      "author": "Louise Young / 하라 아키라(原朗) 등",
+      "date": "1998 / 1970~1990년대",
+      "url_or_id": "Univ. of California Press / 東京大学出版会",
+      "locator": "아이카와 요시스케 만업(쇼와제강소·만주비행기)·만철(푸순 셰일오일) 대륙 생산 및 1945 소련 설비 반출 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 満洲重工業開発史",
+        "작성 주체": "Louise Young / 하라 아키라(原朗) 등",
+        "작성일": "1998 / 1970~1990년대",
+        "URL 또는 식별자": "Univ. of California Press / 東京大学出版会",
+        "페이지·표·문서번호": "아이카와 요시스케 만업(쇼와제강소·만주비행기)·만철(푸순 셰일오일) 대륙 생산 및 1945 소련 설비 반출 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "戦時日本経済史 / 日本製鉄株式会社史 · 住友金属工業社史 · 三井鉱山社史",
+      "author": "나카무라 다카후사 / 각 사 사사편찬위",
+      "date": "1959~1990년대",
+      "url_or_id": "岩波書店 / 각 사 사사",
+      "locator": "야와타·겸이포·청진 제철소, 스미토모금속 ESD·프로펠러 점유율, 미쓰이/미쓰비시 석탄 생산 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "戦時日本経済史 / 日本製鉄株式会社史 · 住友金属工業社史 · 三井鉱山社史",
+        "작성 주체": "나카무라 다카후사 / 각 사 사사편찬위",
+        "작성일": "1959~1990년대",
+        "URL 또는 식별자": "岩波書店 / 각 사 사사",
+        "페이지·표·문서번호": "야와타·겸이포·청진 제철소, 스미토모금속 ESD·프로펠러 점유율, 미쓰이/미쓰비시 석탄 생산 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "朝鮮窒素肥料(日窒)コンツェルン研究 & 흥남 질소비료·수풍댐 전시 공업 사료",
+      "author": "강재언 / 오시타니·김인호 등",
+      "date": "1980~2000년대",
+      "url_or_id": "岩波書店 / 한국·일본 학술 출판",
+      "locator": "노구치 시타가우 닛치쓰 흥남 콤비나트·수풍댐(70만 kW) 전력·화학 생산 및 패전 시 해외 자산 85% 상실 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "朝鮮窒素肥料(日窒)コンツェルン研究 & 흥남 질소비료·수풍댐 전시 공업 사료",
+        "작성 주체": "강재언 / 오시타니·김인호 등",
+        "작성일": "1980~2000년대",
+        "URL 또는 식별자": "岩波書店 / 한국·일본 학술 출판",
+        "페이지·표·문서번호": "노구치 시타가우 닛치쓰 흥남 콤비나트·수풍댐(70만 kW) 전력·화학 생산 및 패전 시 해외 자산 85% 상실 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "呉海軍工廠造船部沿革誌 · 大阪砲兵工廠史 · 오쿠노시마 독가스 공장 사료",
+      "author": "일본 해군/육군 사료집 · 요시미 요시아키",
+      "date": "1950~2000년대",
+      "url_or_id": "朝雲新聞社 / 岩波書店",
+      "locator": "구레 공창 10만 인원, 토요카와 공창 1945-08-07 공습 사상자, 도쿄 제2조병창 다다노우미(오쿠노시마) 독가스 생산량 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "呉海軍工廠造船部沿革誌 · 大阪砲兵工廠史 · 오쿠노시마 독가스 공장 사료",
+        "작성 주체": "일본 해군/육군 사료집 · 요시미 요시아키",
+        "작성일": "1950~2000년대",
+        "URL 또는 식별자": "朝雲新聞社 / 岩波書店",
+        "페이지·표·문서번호": "구레 공창 10만 인원, 토요카와 공창 1945-08-07 공습 사상자, 도쿄 제2조병창 다다노우미(오쿠노시마) 독가스 생산량 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "일본 외무성 1946년 '화인 노무자 취로 사정 조사보고서' & 일제강점기 강제동원 진상규명 보고서",
+      "author": "일본 외무성 / 대한민국 국무총리실 진상규명위",
+      "date": "1946 / 2005~2015",
+      "url_or_id": "정부·아카이브 공식 보고서",
+      "locator": "미쓰이 미이케·미쓰비시 하시마(군함도)·후루카와·히타치조선 등 탄광·조선소 조선인/중국인/포로 강제노동 인원·사망자 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1kNciUW_JLtKz1Z_m2ijWN6WEPxC1ujU0pLoc5wM8474/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "일본 외무성 1946년 '화인 노무자 취로 사정 조사보고서' & 일제강점기 강제동원 진상규명 보고서",
+        "작성 주체": "일본 외무성 / 대한민국 국무총리실 진상규명위",
+        "작성일": "1946 / 2005~2015",
+        "URL 또는 식별자": "정부·아카이브 공식 보고서",
+        "페이지·표·문서번호": "미쓰이 미이케·미쓰비시 하시마(군함도)·후루카와·히타치조선 등 탄광·조선소 조선인/중국인/포로 강제노동 인원·사망자 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-663",
+      "doc_id": "JP_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/13dePVpmaRFiXlucwpZROn5J_7UcpJfKVX76KQcMiY5g/edit"
+      }
+    }
+  ]
+}

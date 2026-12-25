@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-573",
+  "registered_date": "2026-12-21",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_01-tanks_part1",
+  "topic": "경장갑차 5개 기종군 및 경전차 7개 기종군 아카이브 사진 식별자 미확인",
+  "detail": "Part 1 수록 12개 기종군의 NARA(RG 111/127)·IWM·JACAR 공식 사진 카탈로그 ID 미기재",
+  "method": "열람 상태 날조 금지 원칙 준수로 임의 기재 배제; NARA·IWM·JACAR 디지털 아카이브 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/japan/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-573_verified.md"
+}

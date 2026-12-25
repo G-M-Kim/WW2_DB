@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-180",
+  "registered_date": "2026-12-18",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_04-aircraft_part2",
+  "topic": "프랑스 자국산·미국 구매 폭격기·지상공격기·정찰기 세부 생산·인수·가동률·손실 1차 대조",
+  "detail": "LeO 451(총 561대·5-10 가동 50~60기 미만), Amiot 351/354(80~86대), Bloch MB.200/210/174/175, Martin 167F(휴전 전 인도 115~140대), DB-7(64~116대), Breguet 691~695(350~360대·손실 47~119기), Potez 63.11(865~925대·손실 220+기) 수치를 2차 인용·메타데이터 기준으로 수록",
+  "method": "SHD Vincennes 공군성 인수 원장·Cuny & Danel(Docavia)·Cornwell 원문 직접 열람으로 페이지·표번호·손실 기준 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/france/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-180_verified.md"
+}

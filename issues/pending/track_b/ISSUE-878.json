@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-878",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part1",
+  "topic": "1941-06-22 4대 함대 보유 수량(순양함 7~10·구축함 54~59·잠수함 212~218)·마라트 피격·180mm 포신 수명 대조",
+  "detail": "1941-06-22 바르바로사 개전 당일 4대 함대별 함정 재적 수량(순양함 7 vs 9 vs 10척, 구축함 54 vs 59척, 잠수함 212 vs 218척), 1941-09-23 마라트 피격 폭탄 수(1발 vs 2발) 및 180mm B-1-P 포신 수명(초기 55~70 vs 개량 320발) 원표 대조",
+  "method": "RGAVMF·Berezhnoy·Platonov·독일 StG 2 작전일지 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-878_verified.md"
+}

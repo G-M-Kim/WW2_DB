@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-719",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_01-tanks_part2",
+  "topic": "M13/40~M15/42 순수 전차 생산 대수·P26/40 휴전 전후 완성 및 토치카 비율·로마 방어전 투입 수량·주포 관통력 편차",
+  "detail": "M13/40(710 vs 799대)·M14/41(695 vs 752대)·M15/42(82~90 vs 112~120대) 순수 전차와 파생·독일 통제 생산분 구분; P26/40 휴전 전 1~5대 vs 21대 및 총 101~103대 중 가동형(약 60대) vs 무동력 토치카(약 40대) 정확 비율; Carro Comando M42 45대 vs 81대; 1943.9 로마 방어전 아리에테 II 사단 투입 M15/42 대수; 47/32·47/40·75/34 주포 0°/30° 공식 사표 관통력 대조",
+  "method": "USSME 공식 전사, 안살도 공장 납품 대장, 독일 병기국(WaA) 1943~45년 인수표 및 로마 방어전 전투상보 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/italy/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-719_verified.md"
+}

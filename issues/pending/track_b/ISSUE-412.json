@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-412",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_21-naval-doctrine",
+  "topic": "1943년 5월('Black May') U-Boot 격침 수(41 vs 43척), 블래킷 대형선단 OR 보고서 및 WATU/토버모리 훈련 통계 대조",
+  "detail": "1943년 5월 U-Boot 격침 약 41척(대서양 주전구) vs 43척(지중해·사고 포함 전체) 편차; 패트릭 블래킷의 60~100척 대형 호송선단 피격률 감소 수학 보고서 및 WATU(~5,000명)/토버모리(~1,000척+) 수치 원문 미대조",
+  "method": "Marc Milner(S5)·Llewellyn-Jones(S8) 및 TNA ADM 219(DNOR 작전연구단) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-412_verified.md"
+}

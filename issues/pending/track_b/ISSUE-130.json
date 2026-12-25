@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-130",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_17-industrial-centers-end",
+  "topic": "1945년 봄 통합 상실레지아(블레히하머·모노비츠 포함) 및 푈리츠 소련 전리품 여단 설비 해체·폴란드 인수 가동률 검증",
+  "detail": "상실레지아 탄광·제철소 본체 물리적 온존 vs 합성유·화학 설비 전량 해체 반출 및 푈리츠 90%+ 파괴·해체의 세부 설비별 비율 미대조",
+  "method": "MGFA Bd. 5/2(S7) 및 폴란드·소련 전후 산업 인수 1차 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/germany/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-130_verified.md"
+}

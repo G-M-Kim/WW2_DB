@@ -1,0 +1,1142 @@
+{
+  "meta": {
+    "doc_id": "US_16-industrial-centers-start",
+    "seq": 82,
+    "track": "B",
+    "country_code": "US",
+    "country_slug": "united-states",
+    "category_no": "16",
+    "category_name": "개전 시점 주요 공업단지와 규모(1~10)",
+    "github_path": "united-states/16-industrial-centers-start.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-20",
+    "sha256": "b016618ef3549a09",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 5,
+    "unverified_source_count": 5,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-544",
+      "ISSUE-545",
+      "ISSUE-546",
+      "ISSUE-547"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "US_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit",
+        "doc_last_modified": "2026-12-20",
+        "sha256": "b016618ef3549a09"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:46Z"
+  },
+  "title": "US_16-industrial-centers-start: 미국 개전 시점(1941-12) 주요 공업단지와 규모(1~10)",
+  "anchors": [
+    {
+      "anchor_id": "tb-us-16-1-기준-시점-1941-12-정의-및-rubric-정량-평가-적용-원칙",
+      "level": "2",
+      "heading": "1. 기준 시점(1941-12) 정의 및 RUBRIC 정량 평가 적용 원칙"
+    },
+    {
+      "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+      "level": "2",
+      "heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)"
+    },
+    {
+      "anchor_id": "tb-us-16-3-핵심-권역별-1941년-12월-개전-시점-상세-분석-필수-7대-요소-정밀-기술",
+      "level": "2",
+      "heading": "3. 핵심 권역별 1941년 12월 개전 시점 상세 분석 (필수 7대 요소 정밀 기술)"
+    },
+    {
+      "anchor_id": "tb-us-16-3-1-북동부-중서부-제조업-벨트-manufacturing-belt-4대-b9bc11",
+      "level": "3",
+      "heading": "3.1 북동부-중서부 '제조업 벨트(Manufacturing Belt)' 4대 초거대 중추 (9~10점, 4개 거점)"
+    },
+    {
+      "anchor_id": "tb-us-16-3-2-대형-전략-공업단지-7-8점-6개-거점-및-서부-남부-신흥-중견-거-6c160f",
+      "level": "3",
+      "heading": "3.2 대형 전략 공업단지 (7~8점, 6개 거점) 및 서부·남부 신흥 중견 거점 (4~6점, 8개 거점)"
+    },
+    {
+      "anchor_id": "tb-us-16-4-제2차-세계대전-4대국-개전-시점-공업단지-구조-종합-비교-미-독-영-프",
+      "level": "2",
+      "heading": "4. 제2차 세계대전 4대국 개전 시점 공업단지 구조 종합 비교 (미 · 독 · 영 · 프)"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-us-16-1-기준-시점-1941-12-정의-및-rubric-정량-평가-적용-원칙\"></a>\n## 1. 기준 시점(1941-12) 정의 및 RUBRIC 정량 평가 적용 원칙\n\n본 정본은 WW2_Archive_RUBRIC_FACILITIES에 따라 1941년 12월 진주만 공습 및 미국의 공식 참전 시점에 미국 본토 48개 주에서 가동 중이던 주요 공업단지의 물리적 위치(당시 행정구역 지명 및 현대 지명 병기), 핵심 기능, 규모, 생산 능력, 운영 시기, 절대 전략 규모 점수(1~10 정수 또는 null), 그리고 산정 근거와 출처를 정량 기록한다 (출처: S1, S2).\n\n- 1941-12 개전 시점의 특수성('예비 동원 18개월' 반영 및 후기 DPC 성과 소급 금지): 유럽 열강(독·영·프)이 1939년 9월을 개전 기준선으로 삼는 것과 달리, 미국은 1940년 5월 프랑스 함락 이후 18개월간 평시 재무장(양양함대법·선발징병법)과 1941년 3월 랜드리스(무기대여법)를 선제 가동한 상태에서 1941년 12월 참전했다. 따라서 1941년 12월 시점에 이미 미국 조강은 연 8,284만 쇼트톤(1939년 대비 +57%), 군용기는 연 19,433기(1939년 대비 3.3배), 디트로이트 전차공창·남부 캘리포니아 항공 벨트·카이저 리치먼드 1~2조선소는 이미 가동 중이었다 (출처: S1, S2, S3). 반면 1941년 12월 당시 아직 착공 전이거나 건물 골조·설비 반입 단계여서 실질 완제품 산출이 0이었던 포드 윌로우 런(첫 B-24 1942-05), 크라이슬러 닷지-시카고(1942 착공), 맨해튼 프로젝트 오크리지·핸포드·로스앨러모스(1942~43 착공), 내륙 대형 폭격기 DPC 공장군(포트워스·털사·오마하·마리에타), DPC 51개 GR-S 합성고무 공장 대부분은 1943~45년 정점 성과를 소급 적용하지 않고 RUBRIC 1.2절의 null 원칙에 따라 19번 항목에 엄격히 분리한다.\n\n- 절대 전략 규모(Absolute Strategic Scale) 7개국 단일 잣대 교정: 모든 점수는 ① 국가 전체 전략 품목 생산 비중(지표 A: 20%+ = 9~10점, 10~20% = 7~8점, 5~10% = 5~6점, 1~5% = 3~4점, 1% 미만 = 1~2점), ② 공업지대 상시 직접 고용 인력(지표 B: 30만+ = 9~10점, 10~30만 = 7~8점, 4~10만 = 5~6점, 1~4만 = 3~4점, 1만 미만 = 1~2점), ③ 전략적 대체 불가능성(지표 C)을 결합하되, RUBRIC 2.2절 명시 기준(독일 루르 10점, 디트로이트 군수 복합체 9~10점, 독일 대베를린·영국 미들랜드·프랑스 파리 8점)과의 글로벌 일관성을 엄격히 유지한다 (출처: S1, S2). 1941년 미국은 단일 국가로 전 세계 제조업 생산의 약 35~40%+, 조강 8,284만 쇼트톤(독일권의 2.6배·영국의 6배), 원유 14억 배럴(세계 63%)을 보유했으므로, 북동부-중서부 '제조업 벨트(Manufacturing Belt)'에 세계 최상위급 10점(2개)·9점(2개)·8점(3개) 초거대 공업 중추가 집중 분포하는 압도적 비대칭 구조를 보인다.\n\n<a id=\"tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a\"></a>\n## 2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)\n\n| 순번 | 공업단지명 (권역 구분) | 당시 행정구역 / 현대 지명 | 핵심 기능 및 대표 기업 | 1941-12 규모 · 생산 능력 요약 | 운영 시기 | 규모 점수 | RUBRIC 산정 근거 요약 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 01 | 디트로이트-동남 미시간 군수·자동차·기갑 복합체 (중서부 북동) | Wayne·Oakland·Macomb·Genesee Counties, MI (Detroit·Dearborn·Warren·Flint·Pontiac·Lansing) / 메트로 디트로이트·플린트, 미국 | 자동차→전차·항공엔진·군용트럭 전환 총본산 (GM, Ford River Rouge, Chrysler Detroit Tank Arsenal, Packard, Hudson, Briggs) | 미국 자동차 60%+, 디트로이트 전차공창(1941-04 초도 M3 출고)·패커드 멀린(1941-08 가동)·GMC 트럭 양산, 제조·군수 직접 고용 약 45만~55만 명 (출처: S1, S2, S4) | 1900년대 ~ 1945-08 | 10 | RUBRIC 2.2절 명시 9~10점 대표 사례; 지표 A(차량·기갑 20%+ 압도)·B(45만+)·C(대체 불가 대량양산 심장) 만점 (출처: S2, S4) |\n| 02 | 피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트 (북동부 내륙) | Allegheny·Beaver·Westmoreland PA, Mahoning/Trumbull OH, Northern Panhandle WV / 피츠버그-영스타운-윌링, 미국 | 미국 최대 제철·장갑판·코크스탄·중전기·철도장비 (U.S. Steel Homestead/Edgar Thomson, Jones & Laughlin, Republic Steel, Westinghouse, Dravo) | 미국 조강 약 35~40%(연 2,800만~3,200만 쇼트톤 — 독일 대독일권 전체와 맞먹음!), 애팔래치아 역청탄 중추, 중공업 고용 약 40만~50만 명 (출처: S1, S2) | 1870년대 ~ 1945-08 | 10 | 지표 A(미국 조강 35%+, 세계 1위 단일 제철권)·B(40만+)·C(함정·전차 강재 대체 불가) → 루르(10)를 능가하는 10점 (출처: S1, S2) |\n| 03 | 뉴욕-북부 뉴저지-필라델피아(델라웨어 밸리) 동부 연안 복합 벨트 (대서양 연안) | NYC(Brooklyn·Queens)·Long Island NY, Newark·Kearny·Paterson·Camden NJ, Philadelphia·Chester PA, Wilmington DE / 뉴욕-필라델피아 광역권 | 해군공창·대형조선·항공기/엔진·레이더/전자·화학·정유 (Brooklyn/Philadelphia Navy Yards, NY Ship, Federal, Sun, Grumman, Republic, Wright, Western Electric, RCA, Sperry, DuPont) | 미국 최대 제조·항만·금융 복합권; 미국 전자/통신·화학·동부 조선 핵심, 군수·중공업 직접 고용 약 55만~65만 명(전체 제조 고용 120만+) (출처: S1, S2, S5) | 19세기 중반 ~ 1945-08 | 9 | 지표 A(전자·조선·화학·항공엔진 20%+ 분산 집적)·B(55만+)·C(대서양 병참·군함·레이더 중추) 충족 → 9점 (출처: S1, S2) |\n| 04 | 시카고-게리-밀워키(미시간호 서남안) 제철·기계·철도·전자 벨트 (중서부 중핵) | Cook·Lake IL, Lake County IN(Gary·East Chicago), Milwaukee County WI / 시카고랜드-게리-밀워키, 미국 | 미국 2위 제철·전차(철도사)·통신/레이더·중기계·육가공 (U.S. Steel Gary, Inland, Pullman-Standard, Pressed Steel Car, Western Electric Hawthorne, IH, Allis-Chalmers) | 미국 조강 약 18~20%(연 1,500만~1,600만 쇼트톤 — 독일 루르 전체와 동급!), 미국 최대 철도 결절점, 제조·중공업 고용 약 45만~55만 명 (출처: S1, S2) | 1880년대 ~ 1945-08 | 9 | 지표 A(조강 ~20%·철도/중기계/통신 핵심)·B(45만+)·C(내륙 대륙 병참·제철 양대 축) 충족 → 9점 (출처: S1, S2) |\n| 05 | 남부 캘리포니아(로스앤젤레스-샌디에이고) 항공·정유·조선 단지 (서부 연안) | Los Angeles County(Santa Monica·Burbank·Inglewood·Long Beach·El Segundo) & San Diego County, CA / 그레이터 LA-샌디에이고, 미국 | 미국 최대 항공기 집적지·정유·상선/군함 조선 (Douglas, Lockheed & Vega, North American, Consolidated, Vultee, Northrop, Calship, 캘리포니아 정유) | 1941-12 시점 미국 군용기 생산의 약 40~45% 집중(1940~41 영·미 발주로 급팽창), 항공·정유·조선 직접 고용 약 18만~22만 명 (출처: S1, S3, S4) | 1920년대(1940 대팽창) ~ 1945-08 | 8 | 지표 A(항공기 40%+ 압도)·B(1941-12 기준 ~20만 명, 1943~44년 10점급 폭증 직전) 반영 → 개전 8점 (출처: S3, S4) |\n| 06 | 클리블랜드-애크런-톨레도(이리호 남안·북부 오하이오) 제철·타이어·공작기계 벨트 (중서부) | Cuyahoga(Cleveland)·Summit(Akron)·Lucas(Toledo)·Lorain Counties, OH / 노스이스트 오하이오-톨레도, 미국 | 공작기계·특수강·타이어/고무·디젤엔진·지프·반궤도차 (Republic Steel, Goodyear, Firestone, Goodrich, Warner & Swasey, GM Cleveland Diesel, White, Willys-Overland) | 미국 타이어·고무제품 약 60%+(애크런 독점), 공작기계·베어링·군용차량 핵심, 중공업·고무 직접 고용 약 25만~32만 명 (출처: S1, S2, S4) | 19세기 후반 ~ 1945-08 | 8 | 지표 A(타이어 60%+·공작기계/제철 10~15%)·B(25~32만 명)·C(고무·공작기계 대체 불가) 충족 → 8점 (출처: S1, S2) |\n| 07 | 코네티컷 밸리-보스턴(남부 뉴잉글랜드) 항공엔진·소화기·잠수함·조선 벨트 (북동부) | Hartford·Fairfield·New Haven·New London CT, Hampden MA(Springfield), Suffolk/Norfolk MA(Boston·Quincy) / 남부 뉴잉글랜드, 미국 | 항공엔진·함재기·국영/민간 소화기·잠수함·대형군함·레이더 (Pratt & Whitney, Vought-Sikorsky, Springfield Arsenal, Winchester, Colt, Electric Boat, Bethlehem Fore River, Boston Navy Yard, GE Lynn, Raytheon) | 미국 공랭 항공엔진·제식소총(M1)·기관총·잠수함·정밀계기·초기 마그네트론 중추, 군수·정밀 직접 고용 약 25만~30만 명 (출처: S1, S2, S5) | 19세기 초(스프링필드 1794) ~ 1945-08 | 8 | 지표 A(항공엔진·소화기·잠수함 25~40%+ 집중)·B(25~30만 명)·C(정밀·핵심 동력 대체 불가) 충족 → 8점 (출처: S1, S2) |\n| 08 | 볼티모어-햄프턴 로즈(체서피크만) 대형조선·항공·제철 벨트 (중부 대서양) | Baltimore·Sparrows Point MD, Newport News·Norfolk·Portsmouth VA / 볼티모어-햄프턴 로즈, 미국 | 대형 정규항모·전함·리버티선·해안 제철·중폭격기 (Bethlehem Sparrows Point/Fairfield, Glenn L. Martin, Newport News Shipbuilding, Norfolk Navy Yard, Westinghouse) | 미 해군 대형항모(에식스급 착수)·전함·상선 조선 최대 거점 + 마틴 중폭격기(B-26) + 동부 최대 제철소, 직접 고용 약 18만~22만 명 (출처: S1, S2, S5) | 1880년대 ~ 1945-08 | 7 | 지표 A(대형 군함·항모 건조 25%+·동부 제철)·B(18~22만 명)·C(항모 건조 대체 불가) 충족 → 7점 (출처: S2, S5) |\n| 09 | 텍사스-루이지애나 걸프 연안(휴스턴-보몬트-포트아서-배턴루지) 정유·화학·상륙정 벨트 (남부) | Harris·Jefferson Counties TX(Houston·Baytown·Beaumont·Port Arthur), East Baton Rouge·Orleans LA / 걸프 코스트, 미국 | 원유정제·100옥탄 항공유·해수 마그네슘·석유화학·상륙정 (Standard Oil NJ/Humble, Texaco, Gulf, Shell, Dow Freeport, Higgins Industries New Orleans) | 미국 원유 정제 약 30~35%+ 및 100옥탄 항공유·마그네슘 핵심, 1941-12 히긴스 LCVP 확장 개시, 석유·화학·조선 고용 약 10만~15만 명 (출처: S1, S3) | 1901(스핀들톱) ~ 1945-08 | 7 | 지표 A(정유·100옥탄 30%+ 압도)·B(10~15만 명)·C(연합국 항공유·석유화학 생명선) 충족 → 7점 (출처: S1, S3) |\n| 10 | 버펄로-로체스터-스케넥터디(업스테이트 뉴욕) 항공·전기·광학·포신 벨트 (북동부) | Erie·Niagara(Buffalo)·Monroe(Rochester)·Schenectady·Albany Counties, NY / 업스테이트 뉴욕, 미국 | 전투기·중전기/터빈·광학·야포 포신·기관차/전차·제철 (Curtiss-Wright Buffalo, Bell, Bethlehem Lackawanna, GE Schenectady, Eastman Kodak, Bausch & Lomb, Watervliet Arsenal, ALCO) | P-40·P-39 전투기 양산, GE 함정터빈·터보과급기, 미국 광학필름 독점, 육군 포신(워터블리트)·ALCO M3 전차, 고용 약 18만~22만 명 (출처: S1, S2, S4) | 19세기 후반 ~ 1945-08 | 7 | 지표 A(전투기·광학·터빈·포신 15~30%)·B(18~22만 명)·C 충족 → 다핵 회랑 구조 반영 7점 (출처: S1, S2) |\n| 11 | 샌프란시스코 베이 에어리어(오클랜드-리치먼드-메어아일랜드) 조선·정유·상륙장비 단지 (서부) | San Francisco·Alameda·Contra Costa·Solano·Santa Clara Counties, CA / 베이 에어리어, 미국 | 해군공창·카이저 전시 조선(1941-04 착공·10월 첫 진수)·정유·상륙장갑차 (Mare Island Navy Yard, Bethlehem SF, Kaiser Richmond 1~2, Standard Oil, FMC San Jose) | 1941-12 시점 메어아일랜드·베슬리헴·카이저 초기 리버티선 가동 개시(후기 747척 폭증 직전), 조선·정유·기계 고용 약 8만~12만 명 (출처: S1, S5) | 1854(메어아일랜드) / 1941 카이저 착공 ~ 1945-08 | 6 | 1943~44년 8점급으로 폭증하나, 1941-12 개전 시점 실제 고용(8~12만)·가동 규모 기준 6점 (출처: S1, S5) |\n| 12 | 시애틀-퓨젯사운드-포틀랜드(태평양 북서부) 중폭격기·조선·수력 알루미늄 벨트 (북서부) | King·Kitsap WA(Seattle·Bremerton), Multnomah OR(Portland), Clark WA(Vancouver) / 시애틀-포틀랜드, 미국 | 4발 중폭격기·해군공창·상선 조선·컬럼비아강 수력 알루미늄 제련 (Boeing Plant 2, Puget Sound Navy Yard, Oregon Shipbuilding, Alcoa Vancouver, Reynolds Longview) | 보잉 B-17 주력 양산, 태평양 함대 대형 수리공창(퓨젯사운드), 1940~41 그랜드쿨리/본빌 연계 알루미늄 제련 개시, 고용 약 7만~10만 명 (출처: S1, S3, S5) | 1891(브레머턴) / 1916(보잉) ~ 1945-08 | 6 | 지표 A(중폭격기 B-17·수력 알루미늄 핵심 10% 내외)·B(7~10만 명) → 개전 시점 6점 (1944년 8점 도약) (출처: S1, S3) |\n| 13 | 인디애나폴리스-데이턴-신시내티(중서부 내륙) 항공엔진·공작기계·부품 벨트 (중서부) | Marion IN(Indianapolis), St. Joseph IN(South Bend), Montgomery OH(Dayton), Hamilton OH(Cincinnati) / 인디애나-남서 오하이오 | 액랭/성형 항공엔진·공작기계·자동차/트럭·항공부품 (GM Allison, Wright Lockland[1941-06 가동], Cincinnati Milling Machine, Studebaker, Bendix, GM Inland) | 미국 액랭 항공엔진(앨리슨 V-1710) 독점 및 미국 최대 공작기계(신시내티)·라이트 엔진 신공장 가동, 고용 약 10만~14만 명 (출처: S1, S2, S4) | 19세기 후반 ~ 1945-08 | 6 | 지표 A(공작기계·액랭엔진 핵심, 총산업 5~10%)·B(10~14만 명) → 다핵 내륙 클러스터 6점 (출처: S1, S4) |\n| 14 | 세인트루이스-위치토-캔자스시티(중부 평원) 탄약·훈련기·화학·철도 거점 (중부) | St. Louis City/County MO, Madison IL(Alton), Sedgwick KS(Wichita), Jackson MO / 중부 평원, 미국 | 소구경 탄약·훈련기/경항공기·화학·철도차량 (Western Cartridge/Olin, Curtiss St. Louis, Stearman/Boeing Wichita, Beechcraft, Cessna, Monsanto) | 미국 훈련기(PT-17 등)·소구경 탄약 핵심; 캔자스시티·위치토 대형 폭격기(B-25/B-29) 공장은 1941-12 시점 건설 초기, 고용 약 6만~9만 명 (출처: S1, S2, S4) | 19세기 후반 ~ 1945-08 | 5 | 1941-12 기준 탄약·훈련기·화학 중견 거점(고용 6~9만 명, 지표 A 5~7%) → 5점 (1944년 7점 도약) (출처: S1, S4) |\n| 15 | 버밍엄(앨라배마)-테네시 밸리(TVA) 남부 제철·수력·알루미늄 지대 (남부 내륙) | Jefferson County AL(Birmingham), Blount/Knox/Hamilton TN(Alcoa·Chattanooga), Colbert AL(Muscle Shoals) / 앨라배마-동부 테네시 | 남부 유일 통합 제철(철광석·석탄 인접)·TVA 수력·알루미늄·질산/폭약 (TCI/U.S. Steel, Alcoa Tennessee, TVA 전력망, Muscle Shoals) | 미국 조강 약 4~5%(남부 최대), 알코아 최대 알루미늄 압연·제련 거점, 1941-12 기준 직접 고용 약 6만~9만 명 (출처: S1, S2) | 1870년대 / 1933(TVA) ~ 1945-08 | 5 | 지표 A(조강 4~5%·알루미늄·수력 15%+)·B(6~9만 명) 충족; 오크리지·마리에타 미착공 반영 5점 (출처: S1, S2) |\n| 16 | 메사비 철산-덜루스-트윈시티(상부 중서부) 철광석·정밀·부품 지대 (북부) | St. Louis County MN(Mesabi·Duluth), Hennepin/Ramsey MN(Minneapolis–St. Paul) / 미네소타, 미국 | 미국 최대 철광석 채굴·오대호 적출항·해군 함포 포가·항공계기 (Oliver Iron Mining/U.S. Steel, Northern Pump, Minneapolis-Honeywell, Ford Twin Cities) | 미국 철광석 80~85%(1941년 9,241만 롱톤 중 대부분) 채굴·출하 및 해군 5인치 포가·자동조종장치, 직접 고용 약 5만~8만 명 (출처: S1, S2) | 1890년대 ~ 1945-08 | 5 | 원광 채굴(지표 A 철광석 80%+)의 전략적 대체 불가성(지표 C)은 최상이나 제조 가공 고용(5~8만) 반영 5점 (출처: S1, S2) |\n| 17 | 메인(배스)-포츠머스(뉴햄프셔) 북부 뉴잉글랜드 군함·잠수함 공창 지대 (북동부) | Sagadahoc County ME(Bath), Rockingham NH / York ME(Portsmouth Navy Yard) / 메인-뉴햄프셔, 미국 | 주력 구축함·함대잠수함 전문 건조 (Bath Iron Works, Portsmouth Navy Yard) | 미국 최신 플레처급 구축함 및 가토급 함대잠수함 설계·양산 전문 거점, 1941-12 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5) | 1800(포츠머스) / 1884(배스) ~ 1945-08 | 4 | 지표 A(구축함·잠수함 전문 15~25%, 전체 산업 1~3%)·B(2.5~3.5만 명) 충족 → 4점 (출처: S1, S5) |\n| 18 | 산악 서부(유타·콜로라도·애리조나·몬태나) 비철금속·몰리브덴·제철 지대 (서부 내륙) | Lake/Pueblo CO(Climax·Pueblo), Salt Lake UT(Bingham), Silver Bow MT(Butte), Gila/Greenlee AZ / 로키 산악지대, 미국 | 구리·몰리브덴·텅스텐 채굴/제련·서부 내륙 제철·볼더 댐 수력 (Climax Molybdenum, Kennecott, Anaconda, Phelps Dodge, CF&I Pueblo) | 세계 몰리브덴 85~90%·미국 구리 80%+ 채굴/제련 및 서부 유일 기존 제철소(푸에블로), 광업·제련 고용 약 3만~4.5만 명 (출처: S1, S2) | 1880년대 ~ 1945-08 | 4 | 지표 A(구리·몰리브덴 압도적이나 제조업 비중 1~3%)·B(3~4.5만 명) 기준 4점 (출처: S1, S2) |\n| 19 | [전시 신설 예정] 1941-12 시점 미착공·건설 초기 초거대 DPC·맨해튼 프로젝트 거점군 | Ypsilanti MI(Willow Run), Chicago IL(Dodge-Chicago), Oak Ridge TN, Hanford WA, Los Alamos NM, Fort Worth TX, Tulsa/OKC OK, Omaha NE, Marietta GA, Geneva UT, 51개 GR-S 공장 | B-24/B-29 내륙 폭격기·핵무기(우라늄/플루토늄)·GR-S 합성고무·서부 제철·카이저 밴쿠버 | 1941-12 시점 미착공(맨해튼·닷지시카고·마리에타·GR-S) 또는 건물·설비 반입 단계(윌로우 런·포트워스·털사·오마하 — 1942년 상반기 이후 초도 출고) (출처: S2, S3, S4) | 1942~1943 이후 가동 ~ 1945-08 | null | RUBRIC 1.2절 원칙: 1941-12 개전 시점 실질 완제품 산출 0 또는 미착공 → 후기 성과 소급 금지, US_17에서 정량 평가 (출처: S2, S4) |\n| 20 | [본토 외 분리] 미국 준주·해외령(하와이·알래스카·필리핀·푸에르토리코·파나마) 거점군 | Territory of Hawaii(Pearl Harbor), Philippines(Cavite·Manila), Alaska, Puerto Rico, Panama Canal Zone | 해군 전진 수리공창·제당/농업·1차 광업(필리핀 크롬·금, 알래스카 광업) | 중공업 제조단지 부재(진주만·카비테는 1941-12-07~08 공습 피격된 해군 수리공창; 필리핀 마신록 크롬은 직후 상실) (출처: S1, S5) | 1900년대 ~ 1945-08 | null | 본토 48개 주 공업 기준선과 분리 통제; 진주만·카비테·파나마 해군시설은 US_19-naval-bases-start에서 별도 정량 평가 (출처: S1, S5) |\n\n<a id=\"tb-us-16-3-핵심-권역별-1941년-12월-개전-시점-상세-분석-필수-7대-요소-정밀-기술\"></a>\n## 3. 핵심 권역별 1941년 12월 개전 시점 상세 분석 (필수 7대 요소 정밀 기술)\n\n<a id=\"tb-us-16-3-1-북동부-중서부-제조업-벨트-manufacturing-belt-4대-b9bc11\"></a>\n### 3.1 북동부-중서부 '제조업 벨트(Manufacturing Belt)' 4대 초거대 중추 (9~10점, 4개 거점)\n\n1941년 12월 개전 시점 미국 제조업 부가가치의 약 70% 이상, 조강의 약 85% 이상은 보스턴-뉴욕-볼티모어에서 피츠버그-클리블랜드-디트로이트-시카고로 이어지는 전통적 북동부-중서부 '제조업 벨트'에 집중되어 있었다 (출처: S1, S2).\n\n- 디트로이트-동남 미시간 군수 복합체 (10점): 미시간주 웨인·오클랜드·매콤·제네시 카운티(디트로이트·디어본·워런·플린트·폰티악)에 걸친 세계 최대 대량생산 제조 클러스터이다. 포드 리버 루지 단일 공장에만 제철·유리·엔진·조립라인과 8만~10만 명의 노동자가 집적되었고, 1941년 12월 시점에 이미 크라이슬러 디트로이트 전차공창(워런, 1941-04 M3 리 전차 초도 인도), 패커드 멀린 항공엔진 공장(1941-08 첫 V-1650 출고), GM GMC 트럭·기관총·전차 라인이 가동 중이었다. 당시 승용차 생산(1941년 378만 대)을 전면 중단(1942-02)할 경우 즉각 세계 최대 병기창으로 전환 가능한 유휴·전환 잠재력과 45만~55만 명 직접 고용 규모는 RUBRIC 2.2절의 10점 기준을 완벽히 충족한다 (출처: S1, S2, S4).\n\n- 피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트 (10점): 펜실베이니아 서부(피츠버그·홈스테드·브래덕·듀케인·앨리퀴파), 오하이오 동부(영스타운·캔턴), 웨스트버지니아 북부(윌링·위어턴)를 잇는 '세계의 철강 수도'이다. 알레게니·모논가힐라·오하이오 3대 강 수운과 애팔래치아 역청탄, 슈피리어호 철광석이 결합해 1941년 미국 조강(8,284만 쇼트톤)의 약 35~40%(약 2,800만~3,200만 쇼트톤)를 단독 생산했다. 단일 공업벨트의 조강 생산량만으로 나치 독일 대독일권 전체(약 2,820만t)와 맞먹었으며, 웨스팅하우스(중전기·레이더)·ALCO·드라보(조선/기계)를 포함한 중공업 직접 고용 40만~50만 명으로 독일 루르(10점)를 능가하는 세계 최강 10점 중추이다 (출처: S1, S2).\n\n- 뉴욕-북부 뉴저지-필라델피아(델라웨어 밸리) 동부 연안 복합 벨트 (9점): 브루클린·필라델피아 양대 국영 해군공창, 캠던(뉴욕조선소)·커니(페더럴)·체스터(선조선소) 대형 민간 조선소, 롱아일랜드(그러먼·리퍼블릭), 패터슨(라이트 항공엔진), 커니(웨스턴 일렉트릭)·캠던(RCA)·브루클린(스페리), 윌밍턴(듀폰), 프랭크포드·피카티니 조병창이 연쇄 집적된 대서양 연안 최대 복합 공업지대이다. 기초 제철 비중은 피츠버그·시카고보다 낮으나(베슬리헴 본사 제철소 인접), 조선·전자·레이더·항공·화학·항만 물류의 결합 역량과 55만~65만 명+ 군수 직접 고용으로 9점을 부여한다 (출처: S1, S2, S5).\n\n- 시카고-게리-밀워키(미시간호 서남안) 벨트 (9점): 인디애나주 게리(U.S. Steel 세계 최대 제철소)·이스트시카고(인랜드 스틸)·사우스시카고 제철 단지가 미국 조강의 약 18~20%(약 1,500만~1,600만 쇼트톤 — 루르와 동급)를 생산했고, 풀먼-스탠더드·프레스드 스틸 카·일렉트로모티브(GM 디젤)·웨스턴 일렉트릭 호손·인터내셔널 하베스터·밀워키 앨리스-찰머스·A.O. 스미스(폭탄 탄체)가 집결했다. 북미 대륙 횡단 철도의 절대 허브이자 45만~55만 명 직접 고용으로 9점을 기록한다 (출처: S1, S2).\n\n<a id=\"tb-us-16-3-2-대형-전략-공업단지-7-8점-6개-거점-및-서부-남부-신흥-중견-거-6c160f\"></a>\n### 3.2 대형 전략 공업단지 (7~8점, 6개 거점) 및 서부·남부 신흥 중견 거점 (4~6점, 8개 거점)\n\n- 8점급 3대 전략 권역 (남부 캘리포니아 · 북부 오하이오 · 남부 뉴잉글랜드): 남부 캘리포니아(LA-샌디에이고, 8점)는 1939년 소규모 수공업 단지에서 1940~41년 영·불·미 대량 발주로 급팽창해 1941년 12월 시점 이미 더글러스·록히드/베가·노스아메리칸·콘솔리데이티드·벌티가 미국 군용기의 40~45%를 쏟아내는 항공 수도로 도약했다(1941-12 고용 약 18~22만 명 → 1943~44년 10점급 성장 전 단계로 8점 부여) (출처: S3, S4). 북부 오하이오(클리블랜드-애크런-톨레도, 8점)는 애크런 4대 타이어 독점(60%+)과 공작기계·리퍼블릭 스틸·윌리스 지프가 결합했고, 남부 뉴잉글랜드(코네티컷 밸리-보스턴, 8점)는 프랫&휘트니 항공엔진·스프링필드/윈체스터/콜트 소화기·일렉트릭 보트 잠수함·베슬리헴 퀸시 대형군함으로 대체 불가능한 정밀·동력 역량을 보유했다 (출처: S1, S2, S5).\n\n- 7점급 3대 전략 권역 (볼티모어-햄프턴 로즈 · 걸프 연안 · 업스테이트 뉴욕): 볼티모어-햄프턴 로즈(7점)는 뉴포트뉴스·노퍽·베슬리헴 스패로스 포인트/페어필드·마틴 폭격기가 결합한 동부 해군·상선·항공 핵심 축이었고, 텍사스-루이지애나 걸프 연안(7점)은 미국 원유 정제의 30~35%+와 다우 해수 마그네슘·100옥탄 정유로 연합국 에너지 심장을 형성했으며, 업스테이트 뉴욕(7점)은 버펄로 커티스/벨 전투기·로체스터 코닥/바슈롬 광학·스케넥터디 GE 터빈/레이더·워터블리트 포신으로 완결된 군수 회랑을 이루었다 (출처: S1, S2, S3).\n\n- 1941-12 시점 중견 거점(4~6점)과 향후 '선벨트 대변혁'의 예고: 1941년 12월 시점의 샌프란시스코 베이(6점)·시애틀-포틀랜드(6점)·인디애나폴리스-신시내티(6점)·세인트루이스-위치토(5점)·버밍엄-TVA(5점)·메사비-트윈시티(5점)·배스-포츠머스(4점)·산악 서부 비철금속(4점)은 아직 북동부-중서부 대비 규모가 작았으나, 직후 1942~1944년 방위공장공사(DPC)의 170억 달러 연방 설비투자가 서부 해안과 남부·중부 내륙(19번 null 거점군 포함)에 쏟아지면서 1945년 종전 시점(US_17-industrial-centers-end)에는 미국 공업지도가 전례 없는 대격변을 겪게 된다 (출처: S2, S3, S4).\n\n<a id=\"tb-us-16-4-제2차-세계대전-4대국-개전-시점-공업단지-구조-종합-비교-미-독-영-프\"></a>\n## 4. 제2차 세계대전 4대국 개전 시점 공업단지 구조 종합 비교 (미 · 독 · 영 · 프)\n\n| 비교 평가 축 | 미국 (US, 1941-12) | 독일 (DE, 1939-09) | 영국 (GB, 1939-09) | 프랑스 (FR, 1939-09) |\n| --- | --- | --- | --- | --- |\n| RUBRIC 점수 분포 (본토 가동 거점) | 10점 2개 · 9점 2개 · 8점 3개 · 7점 3개 · 6점 3개 · 5점 3개 · 4점 2개 (18개 + null 2) | 10점 1개(루르) · 8점 2개 · 7점 3개 · 6점 3개 · 5점 5개 · 4점 4개 등 (20개) | 10점 0 · 9점 0 · 8점 2개(미들랜드·런던) · 7점 4개 · 6점 3개 등 (18개 + null 2) | 10점 0 · 9점 0 · 8점 1개(파리) · 7점 2개(노르·로렌) · 6점 2개 등 (18개 + null 1) |\n| 개전 시점 절대 생산력 (조강 기준) | 연 8,284만 쇼트톤(7,515만t) — 단일국 세계 ~50% 육박 | 대독일권 연 2,250만~2,370만t (보호령 포함 ~2,550만t) | 본토 연 1,322만 롱톤(영연방 합산 ~1,800만t) | 본토 연 790만~800만t (국경 편중 심각) |\n| 지리적 집적도와 공습 취약성 | 북동부-중서부 70%+ 집중이나 양대양 5,000~8,000km 격리로 본토 폭격 취약성 0% | 루르 1개 벨트에 석탄·제철 65% 과집중 → 서부 국경 인접, 영국 폭격 사정권 | 런던·미들랜드·해안 조선소 전역이 독일 폭격기 사정권(1940 Blitz 직격) | 파리(완성품 65%)·노르/로렌(석탄·철강 70%+)이 북동부 국경에 노출 → 1940-06 즉각 상실 |\n| 개전 후 확장 여력 (유휴 설비·DPC) | 세계 최강 (1941 승용차 378만 대 민수 설비 + 556만 실업자 + DPC 170억$ 신설 여력) | 이미 1939년 완전고용·설비 과부하 상태 → 점령지 약탈과 강제노동에 의존 | 1936 섀도 팩토리·ROF 증설 중이나 토지·노동·달러 외화 한계로 미국 랜드리스 필수 | 1936 분산 이전 미완결 상태에서 1940-06 본토 패배로 확장 기회 상실 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Sixteenth Census of the United States: 1940 (Manufactures 1939, Vol. I–III) & Minerals Yearbook 1941–1942",
+        "author": "U.S. Bureau of the Census / U.S. Bureau of Mines",
+        "date": "1942~1943",
+        "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+        "locator": "1939~41년 미국 33대 공업지역별 제조업 고용·부가가치, 피츠버그/시카고/디트로이트 조강·철광석·정유 원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Sixteenth Census of the United States: 1940 (Manufactures 1939, Vol. I–III) & Minerals Yearbook 1941–1942",
+          "작성 주체": "U.S. Bureau of the Census / U.S. Bureau of Mines",
+          "작성일": "1942~1943",
+          "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+          "페이지·표·문서번호": "1939~41년 미국 33대 공업지역별 제조업 고용·부가가치, 피츠버그/시카고/디트로이트 조강·철광석·정유 원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements & Geographic Distribution of War Supply Contracts",
+        "author": "Civilian Production Administration (CPA) / War Production Board",
+        "date": "1945~1947",
+        "url_or_id": "U.S. Government Printing Office",
+        "locator": "1940-06~1941-12 지역별 군수계약 배정, 디트로이트·피츠버그·뉴욕·시카고·남부 캘리포니아 초기 동원 및 미가동 DPC 시설 목록 원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements & Geographic Distribution of War Supply Contracts",
+          "작성 주체": "Civilian Production Administration (CPA) / War Production Board",
+          "작성일": "1945~1947",
+          "URL 또는 식별자": "U.S. Government Printing Office",
+          "페이지·표·문서번호": "1940-06~1941-12 지역별 군수계약 배정, 디트로이트·피츠버그·뉴욕·시카고·남부 캘리포니아 초기 동원 및 미가동 DPC 시설 목록 원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Freedom's Forge & The American West Transformed: The Impact of the Second World War",
+        "author": "Arthur Herman / Gerald D. Nash",
+        "date": "2012 / 1985",
+        "url_or_id": "Random House / Indiana Univ. Press",
+        "locator": "1941-12 시점 남부 캘리포니아 항공기 40~45% 비중·시애틀/베이 에어리어 초기 확장·걸프 연안 정유/마그네슘 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Freedom's Forge & The American West Transformed: The Impact of the Second World War",
+          "작성 주체": "Arthur Herman / Gerald D. Nash",
+          "작성일": "2012 / 1985",
+          "URL 또는 식별자": "Random House / Indiana Univ. Press",
+          "페이지·표·문서번호": "1941-12 시점 남부 캘리포니아 항공기 40~45% 비중·시애틀/베이 에어리어 초기 확장·걸프 연안 정유/마그네슘 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Buying Aircraft: Matériel Procurement for the Army Air Forces (CMH) & Detroit's Arsenal & The Ordnance Department",
+        "author": "Irving Brinton Holley Jr. / Charles K. Hyde / Harry C. Thomson & Lida Mayo",
+        "date": "1960~2013",
+        "url_or_id": "U.S. Army CMH / Wayne State Univ. Press",
+        "locator": "1941-04 디트로이트 전차공창 초도 출고·1941-08 패커드 멀린·1941-06 라이트 로클랜드·윌로우 런 1942-05 완제품 일정 원문 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Buying Aircraft: Matériel Procurement for the Army Air Forces (CMH) & Detroit's Arsenal & The Ordnance Department",
+          "작성 주체": "Irving Brinton Holley Jr. / Charles K. Hyde / Harry C. Thomson & Lida Mayo",
+          "작성일": "1960~2013",
+          "URL 또는 식별자": "U.S. Army CMH / Wayne State Univ. Press",
+          "페이지·표·문서번호": "1941-04 디트로이트 전차공창 초도 출고·1941-08 패커드 멀린·1941-06 라이트 로클랜드·윌로우 런 1942-05 완제품 일정 원문 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission & U.S. Navy Yards Official Histories",
+        "author": "Frederic C. Lane / U.S. Navy BuShips",
+        "date": "1951 / 1946",
+        "url_or_id": "Johns Hopkins Univ. Press / U.S. GPO",
+        "locator": "1941-12 시점 브루클린·필라델피아·노퍽·메어아일랜드·퓨젯사운드·배스·포츠머스·뉴포트뉴스·카이저 리치먼드 1~2 가동 현황 원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Ships for Victory: A History of Shipbuilding under the U.S. Maritime Commission & U.S. Navy Yards Official Histories",
+          "작성 주체": "Frederic C. Lane / U.S. Navy BuShips",
+          "작성일": "1951 / 1946",
+          "URL 또는 식별자": "Johns Hopkins Univ. Press / U.S. GPO",
+          "페이지·표·문서번호": "1941-12 시점 브루클린·필라델피아·노퍽·메어아일랜드·퓨젯사운드·배스·포츠머스·뉴포트뉴스·카이저 리치먼드 1~2 가동 현황 원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "미국 개전 기준 시점 설정 (1939-09 유럽 개전 vs 1941-12 진주만 참전)",
+        "출처별 수치 / 해석": "WW2_Archive_RUBRIC_FACILITIES 1.1절(표준): 미국은 1941-12 진주만 공습을 공식 개전 시점으로 채택(당시 이미 18개월 예비동원으로 조강 8,284만 쇼트톤·군용기 연 19,433기 달성) vs 1939-09 기준(평시 대공황 말기 조강 5,280만 쇼트톤·군용기 5,856기)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "미국이 1940-05~1941-12 사이 '민주주의의 병기창' 1단계 전환을 선제 수행했으므로, 1939-09와 1941-12 사이 남부 캘리포니아·코네티컷·디트로이트의 가동 규모에 큰 격차가 존재함"
+      },
+      {
+        "항목": "뉴욕-북부 뉴저지-필라델피아 광역권 단일/분리 집계 및 점수 편차",
+        "출처별 수치 / 해석": "미 인구조사국 33대 공업지역(S1): '뉴욕-뉴어크-저지시티'(제조업 고용 약 85만~100만+)와 '필라델피아-캠던'(약 32만~40만)을 별도 2개 권역으로 분리 집계 vs 본 문서(군수·전략 벨트 기준): 델라웨어 밸리~뉴욕만을 단일 동부 연안 복합 벨트(9점)로 통합 분석",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "대도시권 통계 구역(Industrial Area) 단위 분리 집계와 조선·전자·화학·정유가 연속된 동부 대서양 연안 전략 회랑 통합 평가의 공간 획정 기준 차이"
+      },
+      {
+        "항목": "1941년 12월 시점 포드 윌로우 런 · 카이저 리치먼드 가동 여부 판정",
+        "출처별 수치 / 해석": "포드 윌로우 런(S4): 1941-04 착공, 1941-12 시점 공장동 골조 완공 및 부품 부분 제작 착수 상태였으나 완제품 B-24 초도 출고는 1942-05이므로 본 문서에서는 19번 null로 분리 vs 카이저 리치먼드 1~2 조선소(S5): 1941-04 착공 후 1941-08-16 첫 영국 발주 Ocean Vanguard 진수 및 10월 리버티선 진수를 이미 개시했으므로 11번 샌프란시스코 베이(6점)에 초기 가동 반영",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "1941-12-07 시점 실제 완제품 진수·출고 실적 유무에 따른 RUBRIC 1.2절 null 판정 경계 적용"
+      },
+      {
+        "항목": "피츠버그-영스타운 vs 시카고-게리 조강 생산 점유율(1941)",
+        "출처별 수치 / 해석": "미 철강협회(AISI)·광무국(S1): 피츠버그-영스타운-오하이오 밸리(윌링·클리블랜드 일부 포함 여부에 따라 약 35~42%, 연 2,800만~3,400만 쇼트톤) vs 시카고-게리-인디애나 하버 지구(약 18~20%, 연 1,500만~1,650만 쇼트톤)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "클리블랜드-로레인 지구와 베슬리헴(펜실베이니아 동부) 제철소를 피츠버그 광역권에 합산하는지 별도 권역(06·03번)으로 분리하는지에 따른 점유율 차이"
+      },
+      {
+        "항목": "1941년 12월 남부 캘리포니아 항공산업 RUBRIC 점수(8점 vs 9점)",
+        "출처별 수치 / 해석": "생산 비중(지표 A: 미국 군용기 40~45%)만 보면 9~10점 요건을 충족하나, 1941-12 시점 직접 고용 인력(약 18만~22만 명 — 1943~44년 정점 40만+의 절반 수준)과 기초 제철·중공업 부재(카이저 폰타나 제철소 1942-12 가동 전)를 고려해 개전 시점은 8점으로 교정하고 US_17에서 9~10점 격상 예정 (S3, S4)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "단일 전략 품목(항공기) 집중도와 총체적 다품목 중공업·고용 규모(지표 B)를 균형 반영하는 RUBRIC 2.2절 교정 원칙 적용"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-544",
+        "doc_id": "US_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S2"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-544: 1939년 미국 제조업 센서스(16th Census Manufactures Vol. I–III, S1) 및 WPB 지역별 군수계약 원표(S2) 직접 열람으로 본토 18개 주요 공업단지별 1941-12 시점 정확한 상시 고용 인력(지표 B) 및 제조업 부가가치 비중 원표 확정 필요"
+      },
+      {
+        "issue_id": "ISSUE-545",
+        "doc_id": "US_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "linked_sources": [
+          "S1"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-545: 미 철강협회(AISI)·광무국 1941년 원표(S1) 직접 대조로 피츠버그-영스타운(35~40%)·시카고-게리(18~20%)·버밍엄(4~5%) 지구별 정확한 1941년 조강 톤수 및 걸프 연안 정유 처리 비중(30~35%) 정밀 확인 필요"
+      },
+      {
+        "issue_id": "ISSUE-546",
+        "doc_id": "US_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "linked_sources": [
+          "S4",
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-546: 1941-12 시점 기준 남부 캘리포니아(LA-샌디에이고) 항공기 월별 출고량(미국 전체 40~45% 비중), 디트로이트 전차공창(1941-04~12 누적 M3 인도 대수) 및 카이저 리치먼드 1~2조선소 1941년 진수 실적의 1차 사료(Holley S4, Lane S5) 원문 대조 필요"
+      },
+      {
+        "issue_id": "ISSUE-547",
+        "doc_id": "US_16-industrial-centers-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "US_16-industrial-centers-start",
+          "drive_url": "https://docs.google.com/document/d/19LOYEZT6lC4WZsTfxp8Kn1xsx5iNrjzeKVLcne5-D9Q/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-547: 19번 항목(null 분리) 수록 1941-12 시점 미착공·건설 초기 DPC/맨해튼 프로젝트 거점군(윌로우 런·닷지 시카고·오크리지·핸포드·로스앨러모스·포트워스·털사·오마하·마리에타·제네바 제철·51개 GR-S 공장)의 정확한 착공·초도 가동 일자를 후속 US_17-industrial-centers-end와 1:1 대조·연계 검증 필요"
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "facilities_rubric",
+    "items": [
+      {
+        "entity_id": "ent-us-16-001-디트로이트-동남-미시간-군수-자동차-기갑-복합체",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "디트로이트-동남 미시간 군수·자동차·기갑 복합체 (중서부 북동)",
+        "display_name": "디트로이트-동남 미시간 군수·자동차·기갑 복합체",
+        "native_name": "중서부 북동",
+        "location": "Wayne·Oakland·Macomb·Genesee Counties, MI (Detroit·Dearborn·Warren·Flint·Pontiac·Lansing) / 메트로 디트로이트·플린트, 미국",
+        "function": "자동차→전차·항공엔진·군용트럭 전환 총본산 (GM, Ford River Rouge, Chrysler Detroit Tank Arsenal, Packard, Hudson, Briggs)",
+        "capacity": "미국 자동차 60%+, 디트로이트 전차공창(1941-04 초도 M3 출고)·패커드 멀린(1941-08 가동)·GMC 트럭 양산, 제조·군수 직접 고용 약 45만~55만 명 (출처: S1, S2, S4)",
+        "operating_period": "1900년대 ~ 1945-08",
+        "scale_score": 10,
+        "scale_score_raw": "10",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "RUBRIC 2.2절 명시 9~10점 대표 사례; 지표 A(차량·기갑 20%+ 압도)·B(45만+)·C(대체 불가 대량양산 심장) 만점 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "01",
+          "공업단지명 (권역 구분)": "디트로이트-동남 미시간 군수·자동차·기갑 복합체 (중서부 북동)",
+          "당시 행정구역 / 현대 지명": "Wayne·Oakland·Macomb·Genesee Counties, MI (Detroit·Dearborn·Warren·Flint·Pontiac·Lansing) / 메트로 디트로이트·플린트, 미국",
+          "핵심 기능 및 대표 기업": "자동차→전차·항공엔진·군용트럭 전환 총본산 (GM, Ford River Rouge, Chrysler Detroit Tank Arsenal, Packard, Hudson, Briggs)",
+          "1941-12 규모 · 생산 능력 요약": "미국 자동차 60%+, 디트로이트 전차공창(1941-04 초도 M3 출고)·패커드 멀린(1941-08 가동)·GMC 트럭 양산, 제조·군수 직접 고용 약 45만~55만 명 (출처: S1, S2, S4)",
+          "운영 시기": "1900년대 ~ 1945-08",
+          "규모 점수": "10",
+          "RUBRIC 산정 근거 요약": "RUBRIC 2.2절 명시 9~10점 대표 사례; 지표 A(차량·기갑 20%+ 압도)·B(45만+)·C(대체 불가 대량양산 심장) 만점 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-002-피츠버그-영스타운-오하이오-밸리-철강-중공업-벨트",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트 (북동부 내륙)",
+        "display_name": "피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트",
+        "native_name": "북동부 내륙",
+        "location": "Allegheny·Beaver·Westmoreland PA, Mahoning/Trumbull OH, Northern Panhandle WV / 피츠버그-영스타운-윌링, 미국",
+        "function": "미국 최대 제철·장갑판·코크스탄·중전기·철도장비 (U.S. Steel Homestead/Edgar Thomson, Jones & Laughlin, Republic Steel, Westinghouse, Dravo)",
+        "capacity": "미국 조강 약 35~40%(연 2,800만~3,200만 쇼트톤 — 독일 대독일권 전체와 맞먹음!), 애팔래치아 역청탄 중추, 중공업 고용 약 40만~50만 명 (출처: S1, S2)",
+        "operating_period": "1870년대 ~ 1945-08",
+        "scale_score": 10,
+        "scale_score_raw": "10",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(미국 조강 35%+, 세계 1위 단일 제철권)·B(40만+)·C(함정·전차 강재 대체 불가) → 루르(10)를 능가하는 10점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "02",
+          "공업단지명 (권역 구분)": "피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트 (북동부 내륙)",
+          "당시 행정구역 / 현대 지명": "Allegheny·Beaver·Westmoreland PA, Mahoning/Trumbull OH, Northern Panhandle WV / 피츠버그-영스타운-윌링, 미국",
+          "핵심 기능 및 대표 기업": "미국 최대 제철·장갑판·코크스탄·중전기·철도장비 (U.S. Steel Homestead/Edgar Thomson, Jones & Laughlin, Republic Steel, Westinghouse, Dravo)",
+          "1941-12 규모 · 생산 능력 요약": "미국 조강 약 35~40%(연 2,800만~3,200만 쇼트톤 — 독일 대독일권 전체와 맞먹음!), 애팔래치아 역청탄 중추, 중공업 고용 약 40만~50만 명 (출처: S1, S2)",
+          "운영 시기": "1870년대 ~ 1945-08",
+          "규모 점수": "10",
+          "RUBRIC 산정 근거 요약": "지표 A(미국 조강 35%+, 세계 1위 단일 제철권)·B(40만+)·C(함정·전차 강재 대체 불가) → 루르(10)를 능가하는 10점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-003-뉴욕-북부-뉴저지-필라델피아",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "뉴욕-북부 뉴저지-필라델피아(델라웨어 밸리) 동부 연안 복합 벨트 (대서양 연안)",
+        "display_name": "뉴욕-북부 뉴저지-필라델피아",
+        "native_name": "델라웨어 밸리",
+        "location": "NYC(Brooklyn·Queens)·Long Island NY, Newark·Kearny·Paterson·Camden NJ, Philadelphia·Chester PA, Wilmington DE / 뉴욕-필라델피아 광역권",
+        "function": "해군공창·대형조선·항공기/엔진·레이더/전자·화학·정유 (Brooklyn/Philadelphia Navy Yards, NY Ship, Federal, Sun, Grumman, Republic, Wright, Western Electric, RCA, Sperry, DuPont)",
+        "capacity": "미국 최대 제조·항만·금융 복합권; 미국 전자/통신·화학·동부 조선 핵심, 군수·중공업 직접 고용 약 55만~65만 명(전체 제조 고용 120만+) (출처: S1, S2, S5)",
+        "operating_period": "19세기 중반 ~ 1945-08",
+        "scale_score": 9,
+        "scale_score_raw": "9",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(전자·조선·화학·항공엔진 20%+ 분산 집적)·B(55만+)·C(대서양 병참·군함·레이더 중추) 충족 → 9점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "03",
+          "공업단지명 (권역 구분)": "뉴욕-북부 뉴저지-필라델피아(델라웨어 밸리) 동부 연안 복합 벨트 (대서양 연안)",
+          "당시 행정구역 / 현대 지명": "NYC(Brooklyn·Queens)·Long Island NY, Newark·Kearny·Paterson·Camden NJ, Philadelphia·Chester PA, Wilmington DE / 뉴욕-필라델피아 광역권",
+          "핵심 기능 및 대표 기업": "해군공창·대형조선·항공기/엔진·레이더/전자·화학·정유 (Brooklyn/Philadelphia Navy Yards, NY Ship, Federal, Sun, Grumman, Republic, Wright, Western Electric, RCA, Sperry, DuPont)",
+          "1941-12 규모 · 생산 능력 요약": "미국 최대 제조·항만·금융 복합권; 미국 전자/통신·화학·동부 조선 핵심, 군수·중공업 직접 고용 약 55만~65만 명(전체 제조 고용 120만+) (출처: S1, S2, S5)",
+          "운영 시기": "19세기 중반 ~ 1945-08",
+          "규모 점수": "9",
+          "RUBRIC 산정 근거 요약": "지표 A(전자·조선·화학·항공엔진 20%+ 분산 집적)·B(55만+)·C(대서양 병참·군함·레이더 중추) 충족 → 9점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-004-시카고-게리-밀워키",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "시카고-게리-밀워키(미시간호 서남안) 제철·기계·철도·전자 벨트 (중서부 중핵)",
+        "display_name": "시카고-게리-밀워키",
+        "native_name": "미시간호 서남안",
+        "location": "Cook·Lake IL, Lake County IN(Gary·East Chicago), Milwaukee County WI / 시카고랜드-게리-밀워키, 미국",
+        "function": "미국 2위 제철·전차(철도사)·통신/레이더·중기계·육가공 (U.S. Steel Gary, Inland, Pullman-Standard, Pressed Steel Car, Western Electric Hawthorne, IH, Allis-Chalmers)",
+        "capacity": "미국 조강 약 18~20%(연 1,500만~1,600만 쇼트톤 — 독일 루르 전체와 동급!), 미국 최대 철도 결절점, 제조·중공업 고용 약 45만~55만 명 (출처: S1, S2)",
+        "operating_period": "1880년대 ~ 1945-08",
+        "scale_score": 9,
+        "scale_score_raw": "9",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(조강 ~20%·철도/중기계/통신 핵심)·B(45만+)·C(내륙 대륙 병참·제철 양대 축) 충족 → 9점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "04",
+          "공업단지명 (권역 구분)": "시카고-게리-밀워키(미시간호 서남안) 제철·기계·철도·전자 벨트 (중서부 중핵)",
+          "당시 행정구역 / 현대 지명": "Cook·Lake IL, Lake County IN(Gary·East Chicago), Milwaukee County WI / 시카고랜드-게리-밀워키, 미국",
+          "핵심 기능 및 대표 기업": "미국 2위 제철·전차(철도사)·통신/레이더·중기계·육가공 (U.S. Steel Gary, Inland, Pullman-Standard, Pressed Steel Car, Western Electric Hawthorne, IH, Allis-Chalmers)",
+          "1941-12 규모 · 생산 능력 요약": "미국 조강 약 18~20%(연 1,500만~1,600만 쇼트톤 — 독일 루르 전체와 동급!), 미국 최대 철도 결절점, 제조·중공업 고용 약 45만~55만 명 (출처: S1, S2)",
+          "운영 시기": "1880년대 ~ 1945-08",
+          "규모 점수": "9",
+          "RUBRIC 산정 근거 요약": "지표 A(조강 ~20%·철도/중기계/통신 핵심)·B(45만+)·C(내륙 대륙 병참·제철 양대 축) 충족 → 9점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-005-남부-캘리포니아",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "남부 캘리포니아(로스앤젤레스-샌디에이고) 항공·정유·조선 단지 (서부 연안)",
+        "display_name": "남부 캘리포니아",
+        "native_name": "로스앤젤레스-샌디에이고",
+        "location": "Los Angeles County(Santa Monica·Burbank·Inglewood·Long Beach·El Segundo) & San Diego County, CA / 그레이터 LA-샌디에이고, 미국",
+        "function": "미국 최대 항공기 집적지·정유·상선/군함 조선 (Douglas, Lockheed & Vega, North American, Consolidated, Vultee, Northrop, Calship, 캘리포니아 정유)",
+        "capacity": "1941-12 시점 미국 군용기 생산의 약 40~45% 집중(1940~41 영·미 발주로 급팽창), 항공·정유·조선 직접 고용 약 18만~22만 명 (출처: S1, S3, S4)",
+        "operating_period": "1920년대(1940 대팽창) ~ 1945-08",
+        "scale_score": 8,
+        "scale_score_raw": "8",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(항공기 40%+ 압도)·B(1941-12 기준 ~20만 명, 1943~44년 10점급 폭증 직전) 반영 → 개전 8점 (출처: S3, S4)",
+        "raw_columns": {
+          "순번": "05",
+          "공업단지명 (권역 구분)": "남부 캘리포니아(로스앤젤레스-샌디에이고) 항공·정유·조선 단지 (서부 연안)",
+          "당시 행정구역 / 현대 지명": "Los Angeles County(Santa Monica·Burbank·Inglewood·Long Beach·El Segundo) & San Diego County, CA / 그레이터 LA-샌디에이고, 미국",
+          "핵심 기능 및 대표 기업": "미국 최대 항공기 집적지·정유·상선/군함 조선 (Douglas, Lockheed & Vega, North American, Consolidated, Vultee, Northrop, Calship, 캘리포니아 정유)",
+          "1941-12 규모 · 생산 능력 요약": "1941-12 시점 미국 군용기 생산의 약 40~45% 집중(1940~41 영·미 발주로 급팽창), 항공·정유·조선 직접 고용 약 18만~22만 명 (출처: S1, S3, S4)",
+          "운영 시기": "1920년대(1940 대팽창) ~ 1945-08",
+          "규모 점수": "8",
+          "RUBRIC 산정 근거 요약": "지표 A(항공기 40%+ 압도)·B(1941-12 기준 ~20만 명, 1943~44년 10점급 폭증 직전) 반영 → 개전 8점 (출처: S3, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-006-클리블랜드-애크런-톨레도",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "클리블랜드-애크런-톨레도(이리호 남안·북부 오하이오) 제철·타이어·공작기계 벨트 (중서부)",
+        "display_name": "클리블랜드-애크런-톨레도",
+        "native_name": "이리호 남안·북부 오하이오",
+        "location": "Cuyahoga(Cleveland)·Summit(Akron)·Lucas(Toledo)·Lorain Counties, OH / 노스이스트 오하이오-톨레도, 미국",
+        "function": "공작기계·특수강·타이어/고무·디젤엔진·지프·반궤도차 (Republic Steel, Goodyear, Firestone, Goodrich, Warner & Swasey, GM Cleveland Diesel, White, Willys-Overland)",
+        "capacity": "미국 타이어·고무제품 약 60%+(애크런 독점), 공작기계·베어링·군용차량 핵심, 중공업·고무 직접 고용 약 25만~32만 명 (출처: S1, S2, S4)",
+        "operating_period": "19세기 후반 ~ 1945-08",
+        "scale_score": 8,
+        "scale_score_raw": "8",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(타이어 60%+·공작기계/제철 10~15%)·B(25~32만 명)·C(고무·공작기계 대체 불가) 충족 → 8점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "06",
+          "공업단지명 (권역 구분)": "클리블랜드-애크런-톨레도(이리호 남안·북부 오하이오) 제철·타이어·공작기계 벨트 (중서부)",
+          "당시 행정구역 / 현대 지명": "Cuyahoga(Cleveland)·Summit(Akron)·Lucas(Toledo)·Lorain Counties, OH / 노스이스트 오하이오-톨레도, 미국",
+          "핵심 기능 및 대표 기업": "공작기계·특수강·타이어/고무·디젤엔진·지프·반궤도차 (Republic Steel, Goodyear, Firestone, Goodrich, Warner & Swasey, GM Cleveland Diesel, White, Willys-Overland)",
+          "1941-12 규모 · 생산 능력 요약": "미국 타이어·고무제품 약 60%+(애크런 독점), 공작기계·베어링·군용차량 핵심, 중공업·고무 직접 고용 약 25만~32만 명 (출처: S1, S2, S4)",
+          "운영 시기": "19세기 후반 ~ 1945-08",
+          "규모 점수": "8",
+          "RUBRIC 산정 근거 요약": "지표 A(타이어 60%+·공작기계/제철 10~15%)·B(25~32만 명)·C(고무·공작기계 대체 불가) 충족 → 8점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-007-코네티컷-밸리-보스턴",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "코네티컷 밸리-보스턴(남부 뉴잉글랜드) 항공엔진·소화기·잠수함·조선 벨트 (북동부)",
+        "display_name": "코네티컷 밸리-보스턴",
+        "native_name": "남부 뉴잉글랜드",
+        "location": "Hartford·Fairfield·New Haven·New London CT, Hampden MA(Springfield), Suffolk/Norfolk MA(Boston·Quincy) / 남부 뉴잉글랜드, 미국",
+        "function": "항공엔진·함재기·국영/민간 소화기·잠수함·대형군함·레이더 (Pratt & Whitney, Vought-Sikorsky, Springfield Arsenal, Winchester, Colt, Electric Boat, Bethlehem Fore River, Boston Navy Yard, GE Lynn, Raytheon)",
+        "capacity": "미국 공랭 항공엔진·제식소총(M1)·기관총·잠수함·정밀계기·초기 마그네트론 중추, 군수·정밀 직접 고용 약 25만~30만 명 (출처: S1, S2, S5)",
+        "operating_period": "19세기 초(스프링필드 1794) ~ 1945-08",
+        "scale_score": 8,
+        "scale_score_raw": "8",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(항공엔진·소화기·잠수함 25~40%+ 집중)·B(25~30만 명)·C(정밀·핵심 동력 대체 불가) 충족 → 8점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "07",
+          "공업단지명 (권역 구분)": "코네티컷 밸리-보스턴(남부 뉴잉글랜드) 항공엔진·소화기·잠수함·조선 벨트 (북동부)",
+          "당시 행정구역 / 현대 지명": "Hartford·Fairfield·New Haven·New London CT, Hampden MA(Springfield), Suffolk/Norfolk MA(Boston·Quincy) / 남부 뉴잉글랜드, 미국",
+          "핵심 기능 및 대표 기업": "항공엔진·함재기·국영/민간 소화기·잠수함·대형군함·레이더 (Pratt & Whitney, Vought-Sikorsky, Springfield Arsenal, Winchester, Colt, Electric Boat, Bethlehem Fore River, Boston Navy Yard, GE Lynn, Raytheon)",
+          "1941-12 규모 · 생산 능력 요약": "미국 공랭 항공엔진·제식소총(M1)·기관총·잠수함·정밀계기·초기 마그네트론 중추, 군수·정밀 직접 고용 약 25만~30만 명 (출처: S1, S2, S5)",
+          "운영 시기": "19세기 초(스프링필드 1794) ~ 1945-08",
+          "규모 점수": "8",
+          "RUBRIC 산정 근거 요약": "지표 A(항공엔진·소화기·잠수함 25~40%+ 집중)·B(25~30만 명)·C(정밀·핵심 동력 대체 불가) 충족 → 8점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-008-볼티모어-햄프턴-로즈",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "볼티모어-햄프턴 로즈(체서피크만) 대형조선·항공·제철 벨트 (중부 대서양)",
+        "display_name": "볼티모어-햄프턴 로즈",
+        "native_name": "체서피크만",
+        "location": "Baltimore·Sparrows Point MD, Newport News·Norfolk·Portsmouth VA / 볼티모어-햄프턴 로즈, 미국",
+        "function": "대형 정규항모·전함·리버티선·해안 제철·중폭격기 (Bethlehem Sparrows Point/Fairfield, Glenn L. Martin, Newport News Shipbuilding, Norfolk Navy Yard, Westinghouse)",
+        "capacity": "미 해군 대형항모(에식스급 착수)·전함·상선 조선 최대 거점 + 마틴 중폭격기(B-26) + 동부 최대 제철소, 직접 고용 약 18만~22만 명 (출처: S1, S2, S5)",
+        "operating_period": "1880년대 ~ 1945-08",
+        "scale_score": 7,
+        "scale_score_raw": "7",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(대형 군함·항모 건조 25%+·동부 제철)·B(18~22만 명)·C(항모 건조 대체 불가) 충족 → 7점 (출처: S2, S5)",
+        "raw_columns": {
+          "순번": "08",
+          "공업단지명 (권역 구분)": "볼티모어-햄프턴 로즈(체서피크만) 대형조선·항공·제철 벨트 (중부 대서양)",
+          "당시 행정구역 / 현대 지명": "Baltimore·Sparrows Point MD, Newport News·Norfolk·Portsmouth VA / 볼티모어-햄프턴 로즈, 미국",
+          "핵심 기능 및 대표 기업": "대형 정규항모·전함·리버티선·해안 제철·중폭격기 (Bethlehem Sparrows Point/Fairfield, Glenn L. Martin, Newport News Shipbuilding, Norfolk Navy Yard, Westinghouse)",
+          "1941-12 규모 · 생산 능력 요약": "미 해군 대형항모(에식스급 착수)·전함·상선 조선 최대 거점 + 마틴 중폭격기(B-26) + 동부 최대 제철소, 직접 고용 약 18만~22만 명 (출처: S1, S2, S5)",
+          "운영 시기": "1880년대 ~ 1945-08",
+          "규모 점수": "7",
+          "RUBRIC 산정 근거 요약": "지표 A(대형 군함·항모 건조 25%+·동부 제철)·B(18~22만 명)·C(항모 건조 대체 불가) 충족 → 7점 (출처: S2, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-009-텍사스-루이지애나-걸프-연안",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "텍사스-루이지애나 걸프 연안(휴스턴-보몬트-포트아서-배턴루지) 정유·화학·상륙정 벨트 (남부)",
+        "display_name": "텍사스-루이지애나 걸프 연안",
+        "native_name": "휴스턴-보몬트-포트아서-배턴루지",
+        "location": "Harris·Jefferson Counties TX(Houston·Baytown·Beaumont·Port Arthur), East Baton Rouge·Orleans LA / 걸프 코스트, 미국",
+        "function": "원유정제·100옥탄 항공유·해수 마그네슘·석유화학·상륙정 (Standard Oil NJ/Humble, Texaco, Gulf, Shell, Dow Freeport, Higgins Industries New Orleans)",
+        "capacity": "미국 원유 정제 약 30~35%+ 및 100옥탄 항공유·마그네슘 핵심, 1941-12 히긴스 LCVP 확장 개시, 석유·화학·조선 고용 약 10만~15만 명 (출처: S1, S3)",
+        "operating_period": "1901(스핀들톱) ~ 1945-08",
+        "scale_score": 7,
+        "scale_score_raw": "7",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(정유·100옥탄 30%+ 압도)·B(10~15만 명)·C(연합국 항공유·석유화학 생명선) 충족 → 7점 (출처: S1, S3)",
+        "raw_columns": {
+          "순번": "09",
+          "공업단지명 (권역 구분)": "텍사스-루이지애나 걸프 연안(휴스턴-보몬트-포트아서-배턴루지) 정유·화학·상륙정 벨트 (남부)",
+          "당시 행정구역 / 현대 지명": "Harris·Jefferson Counties TX(Houston·Baytown·Beaumont·Port Arthur), East Baton Rouge·Orleans LA / 걸프 코스트, 미국",
+          "핵심 기능 및 대표 기업": "원유정제·100옥탄 항공유·해수 마그네슘·석유화학·상륙정 (Standard Oil NJ/Humble, Texaco, Gulf, Shell, Dow Freeport, Higgins Industries New Orleans)",
+          "1941-12 규모 · 생산 능력 요약": "미국 원유 정제 약 30~35%+ 및 100옥탄 항공유·마그네슘 핵심, 1941-12 히긴스 LCVP 확장 개시, 석유·화학·조선 고용 약 10만~15만 명 (출처: S1, S3)",
+          "운영 시기": "1901(스핀들톱) ~ 1945-08",
+          "규모 점수": "7",
+          "RUBRIC 산정 근거 요약": "지표 A(정유·100옥탄 30%+ 압도)·B(10~15만 명)·C(연합국 항공유·석유화학 생명선) 충족 → 7점 (출처: S1, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-010-버펄로-로체스터-스케넥터디",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "버펄로-로체스터-스케넥터디(업스테이트 뉴욕) 항공·전기·광학·포신 벨트 (북동부)",
+        "display_name": "버펄로-로체스터-스케넥터디",
+        "native_name": "업스테이트 뉴욕",
+        "location": "Erie·Niagara(Buffalo)·Monroe(Rochester)·Schenectady·Albany Counties, NY / 업스테이트 뉴욕, 미국",
+        "function": "전투기·중전기/터빈·광학·야포 포신·기관차/전차·제철 (Curtiss-Wright Buffalo, Bell, Bethlehem Lackawanna, GE Schenectady, Eastman Kodak, Bausch & Lomb, Watervliet Arsenal, ALCO)",
+        "capacity": "P-40·P-39 전투기 양산, GE 함정터빈·터보과급기, 미국 광학필름 독점, 육군 포신(워터블리트)·ALCO M3 전차, 고용 약 18만~22만 명 (출처: S1, S2, S4)",
+        "operating_period": "19세기 후반 ~ 1945-08",
+        "scale_score": 7,
+        "scale_score_raw": "7",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(전투기·광학·터빈·포신 15~30%)·B(18~22만 명)·C 충족 → 다핵 회랑 구조 반영 7점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "10",
+          "공업단지명 (권역 구분)": "버펄로-로체스터-스케넥터디(업스테이트 뉴욕) 항공·전기·광학·포신 벨트 (북동부)",
+          "당시 행정구역 / 현대 지명": "Erie·Niagara(Buffalo)·Monroe(Rochester)·Schenectady·Albany Counties, NY / 업스테이트 뉴욕, 미국",
+          "핵심 기능 및 대표 기업": "전투기·중전기/터빈·광학·야포 포신·기관차/전차·제철 (Curtiss-Wright Buffalo, Bell, Bethlehem Lackawanna, GE Schenectady, Eastman Kodak, Bausch & Lomb, Watervliet Arsenal, ALCO)",
+          "1941-12 규모 · 생산 능력 요약": "P-40·P-39 전투기 양산, GE 함정터빈·터보과급기, 미국 광학필름 독점, 육군 포신(워터블리트)·ALCO M3 전차, 고용 약 18만~22만 명 (출처: S1, S2, S4)",
+          "운영 시기": "19세기 후반 ~ 1945-08",
+          "규모 점수": "7",
+          "RUBRIC 산정 근거 요약": "지표 A(전투기·광학·터빈·포신 15~30%)·B(18~22만 명)·C 충족 → 다핵 회랑 구조 반영 7점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-011-샌프란시스코-베이-에어리어",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "샌프란시스코 베이 에어리어(오클랜드-리치먼드-메어아일랜드) 조선·정유·상륙장비 단지 (서부)",
+        "display_name": "샌프란시스코 베이 에어리어",
+        "native_name": "오클랜드-리치먼드-메어아일랜드",
+        "location": "San Francisco·Alameda·Contra Costa·Solano·Santa Clara Counties, CA / 베이 에어리어, 미국",
+        "function": "해군공창·카이저 전시 조선(1941-04 착공·10월 첫 진수)·정유·상륙장갑차 (Mare Island Navy Yard, Bethlehem SF, Kaiser Richmond 1~2, Standard Oil, FMC San Jose)",
+        "capacity": "1941-12 시점 메어아일랜드·베슬리헴·카이저 초기 리버티선 가동 개시(후기 747척 폭증 직전), 조선·정유·기계 고용 약 8만~12만 명 (출처: S1, S5)",
+        "operating_period": "1854(메어아일랜드) / 1941 카이저 착공 ~ 1945-08",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "1943~44년 8점급으로 폭증하나, 1941-12 개전 시점 실제 고용(8~12만)·가동 규모 기준 6점 (출처: S1, S5)",
+        "raw_columns": {
+          "순번": "11",
+          "공업단지명 (권역 구분)": "샌프란시스코 베이 에어리어(오클랜드-리치먼드-메어아일랜드) 조선·정유·상륙장비 단지 (서부)",
+          "당시 행정구역 / 현대 지명": "San Francisco·Alameda·Contra Costa·Solano·Santa Clara Counties, CA / 베이 에어리어, 미국",
+          "핵심 기능 및 대표 기업": "해군공창·카이저 전시 조선(1941-04 착공·10월 첫 진수)·정유·상륙장갑차 (Mare Island Navy Yard, Bethlehem SF, Kaiser Richmond 1~2, Standard Oil, FMC San Jose)",
+          "1941-12 규모 · 생산 능력 요약": "1941-12 시점 메어아일랜드·베슬리헴·카이저 초기 리버티선 가동 개시(후기 747척 폭증 직전), 조선·정유·기계 고용 약 8만~12만 명 (출처: S1, S5)",
+          "운영 시기": "1854(메어아일랜드) / 1941 카이저 착공 ~ 1945-08",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "1943~44년 8점급으로 폭증하나, 1941-12 개전 시점 실제 고용(8~12만)·가동 규모 기준 6점 (출처: S1, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-012-시애틀-퓨젯사운드-포틀랜드",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "시애틀-퓨젯사운드-포틀랜드(태평양 북서부) 중폭격기·조선·수력 알루미늄 벨트 (북서부)",
+        "display_name": "시애틀-퓨젯사운드-포틀랜드",
+        "native_name": "태평양 북서부",
+        "location": "King·Kitsap WA(Seattle·Bremerton), Multnomah OR(Portland), Clark WA(Vancouver) / 시애틀-포틀랜드, 미국",
+        "function": "4발 중폭격기·해군공창·상선 조선·컬럼비아강 수력 알루미늄 제련 (Boeing Plant 2, Puget Sound Navy Yard, Oregon Shipbuilding, Alcoa Vancouver, Reynolds Longview)",
+        "capacity": "보잉 B-17 주력 양산, 태평양 함대 대형 수리공창(퓨젯사운드), 1940~41 그랜드쿨리/본빌 연계 알루미늄 제련 개시, 고용 약 7만~10만 명 (출처: S1, S3, S5)",
+        "operating_period": "1891(브레머턴) / 1916(보잉) ~ 1945-08",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중폭격기 B-17·수력 알루미늄 핵심 10% 내외)·B(7~10만 명) → 개전 시점 6점 (1944년 8점 도약) (출처: S1, S3)",
+        "raw_columns": {
+          "순번": "12",
+          "공업단지명 (권역 구분)": "시애틀-퓨젯사운드-포틀랜드(태평양 북서부) 중폭격기·조선·수력 알루미늄 벨트 (북서부)",
+          "당시 행정구역 / 현대 지명": "King·Kitsap WA(Seattle·Bremerton), Multnomah OR(Portland), Clark WA(Vancouver) / 시애틀-포틀랜드, 미국",
+          "핵심 기능 및 대표 기업": "4발 중폭격기·해군공창·상선 조선·컬럼비아강 수력 알루미늄 제련 (Boeing Plant 2, Puget Sound Navy Yard, Oregon Shipbuilding, Alcoa Vancouver, Reynolds Longview)",
+          "1941-12 규모 · 생산 능력 요약": "보잉 B-17 주력 양산, 태평양 함대 대형 수리공창(퓨젯사운드), 1940~41 그랜드쿨리/본빌 연계 알루미늄 제련 개시, 고용 약 7만~10만 명 (출처: S1, S3, S5)",
+          "운영 시기": "1891(브레머턴) / 1916(보잉) ~ 1945-08",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "지표 A(중폭격기 B-17·수력 알루미늄 핵심 10% 내외)·B(7~10만 명) → 개전 시점 6점 (1944년 8점 도약) (출처: S1, S3)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-013-인디애나폴리스-데이턴-신시내티",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "인디애나폴리스-데이턴-신시내티(중서부 내륙) 항공엔진·공작기계·부품 벨트 (중서부)",
+        "display_name": "인디애나폴리스-데이턴-신시내티",
+        "native_name": "중서부 내륙",
+        "location": "Marion IN(Indianapolis), St. Joseph IN(South Bend), Montgomery OH(Dayton), Hamilton OH(Cincinnati) / 인디애나-남서 오하이오",
+        "function": "액랭/성형 항공엔진·공작기계·자동차/트럭·항공부품 (GM Allison, Wright Lockland[1941-06 가동], Cincinnati Milling Machine, Studebaker, Bendix, GM Inland)",
+        "capacity": "미국 액랭 항공엔진(앨리슨 V-1710) 독점 및 미국 최대 공작기계(신시내티)·라이트 엔진 신공장 가동, 고용 약 10만~14만 명 (출처: S1, S2, S4)",
+        "operating_period": "19세기 후반 ~ 1945-08",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(공작기계·액랭엔진 핵심, 총산업 5~10%)·B(10~14만 명) → 다핵 내륙 클러스터 6점 (출처: S1, S4)",
+        "raw_columns": {
+          "순번": "13",
+          "공업단지명 (권역 구분)": "인디애나폴리스-데이턴-신시내티(중서부 내륙) 항공엔진·공작기계·부품 벨트 (중서부)",
+          "당시 행정구역 / 현대 지명": "Marion IN(Indianapolis), St. Joseph IN(South Bend), Montgomery OH(Dayton), Hamilton OH(Cincinnati) / 인디애나-남서 오하이오",
+          "핵심 기능 및 대표 기업": "액랭/성형 항공엔진·공작기계·자동차/트럭·항공부품 (GM Allison, Wright Lockland[1941-06 가동], Cincinnati Milling Machine, Studebaker, Bendix, GM Inland)",
+          "1941-12 규모 · 생산 능력 요약": "미국 액랭 항공엔진(앨리슨 V-1710) 독점 및 미국 최대 공작기계(신시내티)·라이트 엔진 신공장 가동, 고용 약 10만~14만 명 (출처: S1, S2, S4)",
+          "운영 시기": "19세기 후반 ~ 1945-08",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "지표 A(공작기계·액랭엔진 핵심, 총산업 5~10%)·B(10~14만 명) → 다핵 내륙 클러스터 6점 (출처: S1, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-014-세인트루이스-위치토-캔자스시티",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "세인트루이스-위치토-캔자스시티(중부 평원) 탄약·훈련기·화학·철도 거점 (중부)",
+        "display_name": "세인트루이스-위치토-캔자스시티",
+        "native_name": "중부 평원",
+        "location": "St. Louis City/County MO, Madison IL(Alton), Sedgwick KS(Wichita), Jackson MO / 중부 평원, 미국",
+        "function": "소구경 탄약·훈련기/경항공기·화학·철도차량 (Western Cartridge/Olin, Curtiss St. Louis, Stearman/Boeing Wichita, Beechcraft, Cessna, Monsanto)",
+        "capacity": "미국 훈련기(PT-17 등)·소구경 탄약 핵심; 캔자스시티·위치토 대형 폭격기(B-25/B-29) 공장은 1941-12 시점 건설 초기, 고용 약 6만~9만 명 (출처: S1, S2, S4)",
+        "operating_period": "19세기 후반 ~ 1945-08",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "1941-12 기준 탄약·훈련기·화학 중견 거점(고용 6~9만 명, 지표 A 5~7%) → 5점 (1944년 7점 도약) (출처: S1, S4)",
+        "raw_columns": {
+          "순번": "14",
+          "공업단지명 (권역 구분)": "세인트루이스-위치토-캔자스시티(중부 평원) 탄약·훈련기·화학·철도 거점 (중부)",
+          "당시 행정구역 / 현대 지명": "St. Louis City/County MO, Madison IL(Alton), Sedgwick KS(Wichita), Jackson MO / 중부 평원, 미국",
+          "핵심 기능 및 대표 기업": "소구경 탄약·훈련기/경항공기·화학·철도차량 (Western Cartridge/Olin, Curtiss St. Louis, Stearman/Boeing Wichita, Beechcraft, Cessna, Monsanto)",
+          "1941-12 규모 · 생산 능력 요약": "미국 훈련기(PT-17 등)·소구경 탄약 핵심; 캔자스시티·위치토 대형 폭격기(B-25/B-29) 공장은 1941-12 시점 건설 초기, 고용 약 6만~9만 명 (출처: S1, S2, S4)",
+          "운영 시기": "19세기 후반 ~ 1945-08",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "1941-12 기준 탄약·훈련기·화학 중견 거점(고용 6~9만 명, 지표 A 5~7%) → 5점 (1944년 7점 도약) (출처: S1, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-015-버밍엄",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "버밍엄(앨라배마)-테네시 밸리(TVA) 남부 제철·수력·알루미늄 지대 (남부 내륙)",
+        "display_name": "버밍엄",
+        "native_name": "앨라배마",
+        "location": "Jefferson County AL(Birmingham), Blount/Knox/Hamilton TN(Alcoa·Chattanooga), Colbert AL(Muscle Shoals) / 앨라배마-동부 테네시",
+        "function": "남부 유일 통합 제철(철광석·석탄 인접)·TVA 수력·알루미늄·질산/폭약 (TCI/U.S. Steel, Alcoa Tennessee, TVA 전력망, Muscle Shoals)",
+        "capacity": "미국 조강 약 4~5%(남부 최대), 알코아 최대 알루미늄 압연·제련 거점, 1941-12 기준 직접 고용 약 6만~9만 명 (출처: S1, S2)",
+        "operating_period": "1870년대 / 1933(TVA) ~ 1945-08",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(조강 4~5%·알루미늄·수력 15%+)·B(6~9만 명) 충족; 오크리지·마리에타 미착공 반영 5점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "15",
+          "공업단지명 (권역 구분)": "버밍엄(앨라배마)-테네시 밸리(TVA) 남부 제철·수력·알루미늄 지대 (남부 내륙)",
+          "당시 행정구역 / 현대 지명": "Jefferson County AL(Birmingham), Blount/Knox/Hamilton TN(Alcoa·Chattanooga), Colbert AL(Muscle Shoals) / 앨라배마-동부 테네시",
+          "핵심 기능 및 대표 기업": "남부 유일 통합 제철(철광석·석탄 인접)·TVA 수력·알루미늄·질산/폭약 (TCI/U.S. Steel, Alcoa Tennessee, TVA 전력망, Muscle Shoals)",
+          "1941-12 규모 · 생산 능력 요약": "미국 조강 약 4~5%(남부 최대), 알코아 최대 알루미늄 압연·제련 거점, 1941-12 기준 직접 고용 약 6만~9만 명 (출처: S1, S2)",
+          "운영 시기": "1870년대 / 1933(TVA) ~ 1945-08",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(조강 4~5%·알루미늄·수력 15%+)·B(6~9만 명) 충족; 오크리지·마리에타 미착공 반영 5점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-016-메사비-철산-덜루스-트윈시티",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "메사비 철산-덜루스-트윈시티(상부 중서부) 철광석·정밀·부품 지대 (북부)",
+        "display_name": "메사비 철산-덜루스-트윈시티",
+        "native_name": "상부 중서부",
+        "location": "St. Louis County MN(Mesabi·Duluth), Hennepin/Ramsey MN(Minneapolis–St. Paul) / 미네소타, 미국",
+        "function": "미국 최대 철광석 채굴·오대호 적출항·해군 함포 포가·항공계기 (Oliver Iron Mining/U.S. Steel, Northern Pump, Minneapolis-Honeywell, Ford Twin Cities)",
+        "capacity": "미국 철광석 80~85%(1941년 9,241만 롱톤 중 대부분) 채굴·출하 및 해군 5인치 포가·자동조종장치, 직접 고용 약 5만~8만 명 (출처: S1, S2)",
+        "operating_period": "1890년대 ~ 1945-08",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "원광 채굴(지표 A 철광석 80%+)의 전략적 대체 불가성(지표 C)은 최상이나 제조 가공 고용(5~8만) 반영 5점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "16",
+          "공업단지명 (권역 구분)": "메사비 철산-덜루스-트윈시티(상부 중서부) 철광석·정밀·부품 지대 (북부)",
+          "당시 행정구역 / 현대 지명": "St. Louis County MN(Mesabi·Duluth), Hennepin/Ramsey MN(Minneapolis–St. Paul) / 미네소타, 미국",
+          "핵심 기능 및 대표 기업": "미국 최대 철광석 채굴·오대호 적출항·해군 함포 포가·항공계기 (Oliver Iron Mining/U.S. Steel, Northern Pump, Minneapolis-Honeywell, Ford Twin Cities)",
+          "1941-12 규모 · 생산 능력 요약": "미국 철광석 80~85%(1941년 9,241만 롱톤 중 대부분) 채굴·출하 및 해군 5인치 포가·자동조종장치, 직접 고용 약 5만~8만 명 (출처: S1, S2)",
+          "운영 시기": "1890년대 ~ 1945-08",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "원광 채굴(지표 A 철광석 80%+)의 전략적 대체 불가성(지표 C)은 최상이나 제조 가공 고용(5~8만) 반영 5점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-017-메인",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "메인(배스)-포츠머스(뉴햄프셔) 북부 뉴잉글랜드 군함·잠수함 공창 지대 (북동부)",
+        "display_name": "메인",
+        "native_name": "배스",
+        "location": "Sagadahoc County ME(Bath), Rockingham NH / York ME(Portsmouth Navy Yard) / 메인-뉴햄프셔, 미국",
+        "function": "주력 구축함·함대잠수함 전문 건조 (Bath Iron Works, Portsmouth Navy Yard)",
+        "capacity": "미국 최신 플레처급 구축함 및 가토급 함대잠수함 설계·양산 전문 거점, 1941-12 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5)",
+        "operating_period": "1800(포츠머스) / 1884(배스) ~ 1945-08",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(구축함·잠수함 전문 15~25%, 전체 산업 1~3%)·B(2.5~3.5만 명) 충족 → 4점 (출처: S1, S5)",
+        "raw_columns": {
+          "순번": "17",
+          "공업단지명 (권역 구분)": "메인(배스)-포츠머스(뉴햄프셔) 북부 뉴잉글랜드 군함·잠수함 공창 지대 (북동부)",
+          "당시 행정구역 / 현대 지명": "Sagadahoc County ME(Bath), Rockingham NH / York ME(Portsmouth Navy Yard) / 메인-뉴햄프셔, 미국",
+          "핵심 기능 및 대표 기업": "주력 구축함·함대잠수함 전문 건조 (Bath Iron Works, Portsmouth Navy Yard)",
+          "1941-12 규모 · 생산 능력 요약": "미국 최신 플레처급 구축함 및 가토급 함대잠수함 설계·양산 전문 거점, 1941-12 직접 고용 약 2.5만~3.5만 명 (출처: S1, S5)",
+          "운영 시기": "1800(포츠머스) / 1884(배스) ~ 1945-08",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(구축함·잠수함 전문 15~25%, 전체 산업 1~3%)·B(2.5~3.5만 명) 충족 → 4점 (출처: S1, S5)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-018-산악-서부",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "산악 서부(유타·콜로라도·애리조나·몬태나) 비철금속·몰리브덴·제철 지대 (서부 내륙)",
+        "display_name": "산악 서부",
+        "native_name": "유타·콜로라도·애리조나·몬태나",
+        "location": "Lake/Pueblo CO(Climax·Pueblo), Salt Lake UT(Bingham), Silver Bow MT(Butte), Gila/Greenlee AZ / 로키 산악지대, 미국",
+        "function": "구리·몰리브덴·텅스텐 채굴/제련·서부 내륙 제철·볼더 댐 수력 (Climax Molybdenum, Kennecott, Anaconda, Phelps Dodge, CF&I Pueblo)",
+        "capacity": "세계 몰리브덴 85~90%·미국 구리 80%+ 채굴/제련 및 서부 유일 기존 제철소(푸에블로), 광업·제련 고용 약 3만~4.5만 명 (출처: S1, S2)",
+        "operating_period": "1880년대 ~ 1945-08",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(구리·몰리브덴 압도적이나 제조업 비중 1~3%)·B(3~4.5만 명) 기준 4점 (출처: S1, S2)",
+        "raw_columns": {
+          "순번": "18",
+          "공업단지명 (권역 구분)": "산악 서부(유타·콜로라도·애리조나·몬태나) 비철금속·몰리브덴·제철 지대 (서부 내륙)",
+          "당시 행정구역 / 현대 지명": "Lake/Pueblo CO(Climax·Pueblo), Salt Lake UT(Bingham), Silver Bow MT(Butte), Gila/Greenlee AZ / 로키 산악지대, 미국",
+          "핵심 기능 및 대표 기업": "구리·몰리브덴·텅스텐 채굴/제련·서부 내륙 제철·볼더 댐 수력 (Climax Molybdenum, Kennecott, Anaconda, Phelps Dodge, CF&I Pueblo)",
+          "1941-12 규모 · 생산 능력 요약": "세계 몰리브덴 85~90%·미국 구리 80%+ 채굴/제련 및 서부 유일 기존 제철소(푸에블로), 광업·제련 고용 약 3만~4.5만 명 (출처: S1, S2)",
+          "운영 시기": "1880년대 ~ 1945-08",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(구리·몰리브덴 압도적이나 제조업 비중 1~3%)·B(3~4.5만 명) 기준 4점 (출처: S1, S2)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-019-전시-신설-예정-1941-12-시점-미-522894",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "[전시 신설 예정] 1941-12 시점 미착공·건설 초기 초거대 DPC·맨해튼 프로젝트 거점군",
+        "display_name": "[전시 신설 예정] 1941-12 시점 미착공·건설 초기 초거대 DPC·맨해튼 프로젝트 거점군",
+        "native_name": "[전시 신설 예정] 1941-12 시점 미착공·건설 초기 초거대 DPC·맨해튼 프로젝트 거점군",
+        "location": "Ypsilanti MI(Willow Run), Chicago IL(Dodge-Chicago), Oak Ridge TN, Hanford WA, Los Alamos NM, Fort Worth TX, Tulsa/OKC OK, Omaha NE, Marietta GA, Geneva UT, 51개 GR-S 공장",
+        "function": "B-24/B-29 내륙 폭격기·핵무기(우라늄/플루토늄)·GR-S 합성고무·서부 제철·카이저 밴쿠버",
+        "capacity": "1941-12 시점 미착공(맨해튼·닷지시카고·마리에타·GR-S) 또는 건물·설비 반입 단계(윌로우 런·포트워스·털사·오마하 — 1942년 상반기 이후 초도 출고) (출처: S2, S3, S4)",
+        "operating_period": "1942~1943 이후 가동 ~ 1945-08",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "RUBRIC 1.2절 원칙: 1941-12 개전 시점 실질 완제품 산출 0 또는 미착공 → 후기 성과 소급 금지, US_17에서 정량 평가 (출처: S2, S4)",
+        "raw_columns": {
+          "순번": "19",
+          "공업단지명 (권역 구분)": "[전시 신설 예정] 1941-12 시점 미착공·건설 초기 초거대 DPC·맨해튼 프로젝트 거점군",
+          "당시 행정구역 / 현대 지명": "Ypsilanti MI(Willow Run), Chicago IL(Dodge-Chicago), Oak Ridge TN, Hanford WA, Los Alamos NM, Fort Worth TX, Tulsa/OKC OK, Omaha NE, Marietta GA, Geneva UT, 51개 GR-S 공장",
+          "핵심 기능 및 대표 기업": "B-24/B-29 내륙 폭격기·핵무기(우라늄/플루토늄)·GR-S 합성고무·서부 제철·카이저 밴쿠버",
+          "1941-12 규모 · 생산 능력 요약": "1941-12 시점 미착공(맨해튼·닷지시카고·마리에타·GR-S) 또는 건물·설비 반입 단계(윌로우 런·포트워스·털사·오마하 — 1942년 상반기 이후 초도 출고) (출처: S2, S3, S4)",
+          "운영 시기": "1942~1943 이후 가동 ~ 1945-08",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "RUBRIC 1.2절 원칙: 1941-12 개전 시점 실질 완제품 산출 0 또는 미착공 → 후기 성과 소급 금지, US_17에서 정량 평가 (출처: S2, S4)"
+        }
+      },
+      {
+        "entity_id": "ent-us-16-020-본토-외-분리-미국-준주-해외령",
+        "entity_type": "facility",
+        "doc_id": "US_16-industrial-centers-start",
+        "country_slug": "united-states",
+        "category_no": "16",
+        "section_heading": "2. 개전 시점(1941-12) 미국 주요 공업단지 규모(1~10 / null) 총괄 요약표 (총 20개 항목)",
+        "anchor_id": "tb-us-16-2-개전-시점-1941-12-미국-주요-공업단지-규모-1-10-null-총-52793a",
+        "name": "[본토 외 분리] 미국 준주·해외령(하와이·알래스카·필리핀·푸에르토리코·파나마) 거점군",
+        "display_name": "[본토 외 분리] 미국 준주·해외령",
+        "native_name": "하와이·알래스카·필리핀·푸에르토리코·파나마",
+        "location": "Territory of Hawaii(Pearl Harbor), Philippines(Cavite·Manila), Alaska, Puerto Rico, Panama Canal Zone",
+        "function": "해군 전진 수리공창·제당/농업·1차 광업(필리핀 크롬·금, 알래스카 광업)",
+        "capacity": "중공업 제조단지 부재(진주만·카비테는 1941-12-07~08 공습 피격된 해군 수리공창; 필리핀 마신록 크롬은 직후 상실) (출처: S1, S5)",
+        "operating_period": "1900년대 ~ 1945-08",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "본토 48개 주 공업 기준선과 분리 통제; 진주만·카비테·파나마 해군시설은 US_19-naval-bases-start에서 별도 정량 평가 (출처: S1, S5)",
+        "raw_columns": {
+          "순번": "20",
+          "공업단지명 (권역 구분)": "[본토 외 분리] 미국 준주·해외령(하와이·알래스카·필리핀·푸에르토리코·파나마) 거점군",
+          "당시 행정구역 / 현대 지명": "Territory of Hawaii(Pearl Harbor), Philippines(Cavite·Manila), Alaska, Puerto Rico, Panama Canal Zone",
+          "핵심 기능 및 대표 기업": "해군 전진 수리공창·제당/농업·1차 광업(필리핀 크롬·금, 알래스카 광업)",
+          "1941-12 규모 · 생산 능력 요약": "중공업 제조단지 부재(진주만·카비테는 1941-12-07~08 공습 피격된 해군 수리공창; 필리핀 마신록 크롬은 직후 상실) (출처: S1, S5)",
+          "운영 시기": "1900년대 ~ 1945-08",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "본토 48개 주 공업 기준선과 분리 통제; 진주만·카비테·파나마 해군시설은 US_19-naval-bases-start에서 별도 정량 평가 (출처: S1, S5)"
+        }
+      }
+    ],
+    "summary": {
+      "total_facilities": 20,
+      "scored_count": 18,
+      "null_score_count": 2,
+      "min_score": 4,
+      "max_score": 10,
+      "scale_score_errors": 0
+    },
+    "industrial_start_vs_end_comparison": {
+      "country_slug": "united-states",
+      "cat16_count": 20,
+      "cat17_count": 22,
+      "matched_pairs_count": 16,
+      "facilities": [
+        {
+          "facility_name": "디트로이트-동남 미시간 군수·자동차·기갑 복합체",
+          "start_entity_id": "ent-us-16-001-디트로이트-동남-미시간-군수-자동차-기갑-복합체",
+          "end_entity_id": "ent-us-17-001-디트로이트-동남-미시간-군수-자동차-기갑-복합체",
+          "start_score": 10,
+          "end_score": 10,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "피츠버그-영스타운-오하이오 밸리 철강·중공업 벨트",
+          "start_entity_id": "ent-us-16-002-피츠버그-영스타운-오하이오-밸리-철강-중공업-벨트",
+          "end_entity_id": "ent-us-17-002-피츠버그-영스타운-오하이오-밸리-철강-중공업-벨트",
+          "start_score": 10,
+          "end_score": 10,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "뉴욕-북부 뉴저지-필라델피아",
+          "start_entity_id": "ent-us-16-003-뉴욕-북부-뉴저지-필라델피아",
+          "end_entity_id": "ent-us-17-003-뉴욕-북부-뉴저지-필라델피아",
+          "start_score": 9,
+          "end_score": 9,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "시카고-게리-밀워키",
+          "start_entity_id": "ent-us-16-004-시카고-게리-밀워키",
+          "end_entity_id": "ent-us-17-004-시카고-게리-밀워키",
+          "start_score": 9,
+          "end_score": 10,
+          "delta": 1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "남부 캘리포니아",
+          "start_entity_id": "ent-us-16-005-남부-캘리포니아",
+          "end_entity_id": "ent-us-17-005-남부-캘리포니아",
+          "start_score": 8,
+          "end_score": 9,
+          "delta": 1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "클리블랜드-애크런-톨레도",
+          "start_entity_id": "ent-us-16-006-클리블랜드-애크런-톨레도",
+          "end_entity_id": "ent-us-17-006-클리블랜드-애크런-톨레도",
+          "start_score": 8,
+          "end_score": 8,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "코네티컷 밸리-보스턴",
+          "start_entity_id": "ent-us-16-007-코네티컷-밸리-보스턴",
+          "end_entity_id": "ent-us-17-007-코네티컷-밸리-보스턴",
+          "start_score": 8,
+          "end_score": 8,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "볼티모어-햄프턴 로즈",
+          "start_entity_id": "ent-us-16-008-볼티모어-햄프턴-로즈",
+          "end_entity_id": "ent-us-17-008-볼티모어-햄프턴-로즈",
+          "start_score": 7,
+          "end_score": 8,
+          "delta": 1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "텍사스-루이지애나 걸프 연안 정유·석유화학·합성고무·상륙정 벨트",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-009-텍사스-루이지애나-걸프-연안-정유-석유-076fc6",
+          "start_score": 7,
+          "end_score": 9,
+          "delta": 2,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "버펄로-로체스터-스케넥터디",
+          "start_entity_id": "ent-us-16-010-버펄로-로체스터-스케넥터디",
+          "end_entity_id": "ent-us-17-010-버펄로-로체스터-스케넥터디",
+          "start_score": 7,
+          "end_score": 7,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "샌프란시스코 베이 에어리어",
+          "start_entity_id": "ent-us-16-011-샌프란시스코-베이-에어리어",
+          "end_entity_id": "ent-us-17-011-샌프란시스코-베이-에어리어",
+          "start_score": 6,
+          "end_score": 8,
+          "delta": 2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "시애틀-퓨젯사운드-포틀랜드",
+          "start_entity_id": "ent-us-16-012-시애틀-퓨젯사운드-포틀랜드",
+          "end_entity_id": "ent-us-17-012-시애틀-퓨젯사운드-포틀랜드",
+          "start_score": 6,
+          "end_score": 8,
+          "delta": 2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "인디애나폴리스-데이턴-신시내티-에번즈빌",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-013-인디애나폴리스-데이턴-신시내티-에번즈빌",
+          "start_score": 6,
+          "end_score": 7,
+          "delta": 1,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "세인트루이스-위치토-캔자스시티-오마하",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-014-세인트루이스-위치토-캔자스시티-오마하",
+          "start_score": 5,
+          "end_score": 7,
+          "delta": 2,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "버밍엄",
+          "start_entity_id": "ent-us-16-015-버밍엄",
+          "end_entity_id": "ent-us-17-015-버밍엄",
+          "start_score": 5,
+          "end_score": 7,
+          "delta": 2,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "메사비 철산-덜루스-트윈시티",
+          "start_entity_id": "ent-us-16-016-메사비-철산-덜루스-트윈시티",
+          "end_entity_id": "ent-us-17-016-메사비-철산-덜루스-트윈시티",
+          "start_score": 5,
+          "end_score": 5,
+          "delta": 0,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "메인",
+          "start_entity_id": "ent-us-16-017-메인",
+          "end_entity_id": "ent-us-17-017-메인",
+          "start_score": 4,
+          "end_score": 5,
+          "delta": 1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "산악 서부",
+          "start_entity_id": "ent-us-16-018-산악-서부",
+          "end_entity_id": "ent-us-17-018-산악-서부",
+          "start_score": 4,
+          "end_score": 5,
+          "delta": 1,
+          "matched_in_cat16": true
+        },
+        {
+          "facility_name": "[전시 신설 1] 텍사스 내륙-오클라호마",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-019-전시-신설-1-텍사스-내륙-오클라호마",
+          "start_score": null,
+          "end_score": 7,
+          "delta": null,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "[전시 신설 2] 맨해튼 프로젝트 3대 비밀 핵산업 복합체",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-020-전시-신설-2-맨해튼-프로젝트-3대-비-bc03aa",
+          "start_score": null,
+          "end_score": 7,
+          "delta": null,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "[전시 신설 3] 중서부·남부 내륙 강변 LST 조선 및 DPC 보크사이트·탄약 신설 벨트",
+          "start_entity_id": null,
+          "end_entity_id": "ent-us-17-021-전시-신설-3-중서부-남부-내륙-강변-8018c5",
+          "start_score": null,
+          "end_score": 5,
+          "delta": null,
+          "matched_in_cat16": false
+        },
+        {
+          "facility_name": "[본토 외 분리] 미국 준주·해외령",
+          "start_entity_id": "ent-us-16-020-본토-외-분리-미국-준주-해외령",
+          "end_entity_id": "ent-us-17-022-본토-외-분리-미국-준주-해외령",
+          "start_score": null,
+          "end_score": null,
+          "delta": null,
+          "matched_in_cat16": true
+        }
+      ]
+    }
+  }
+}

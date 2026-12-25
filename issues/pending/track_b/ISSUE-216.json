@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-216",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_08-political-personnel_part1",
+  "topic": "1940-07-10 비시 표결 기권(17 vs 20명), 벨 디브(13,152명)/전체 유대인 추방(75,721~77,000명), STO(60~65만 vs 85~90만), 파퐁 이송(1,560~1,690명) 1차 대조",
+  "detail": "1940-07-10 비시 국민의회 기권 17명 vs 20명 및 결석자 세부 구성, 1942-07 벨 디브 13,152명(구 12,884명) 및 전체 추방 75,721~77,000명 범위, STO 60~65만 명 대 를레브·포로전환 포함 85~90만 명 차이, 1998년 파퐁 보르도 판결문 이송 인원 1,560~1,690명 편차 검증 필요",
+  "method": "Assemblée nationale 1940-07-10 속기록, Klarsfeld Mémorial 원표, Archives nationales 및 1998 보르도 중죄법원 판결문 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-216_verified.md"
+}

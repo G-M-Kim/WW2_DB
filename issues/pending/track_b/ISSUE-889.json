@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-889",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_04-aircraft_part1",
+  "topic": "SU_04-aircraft_part1 수록 전투기 13개 기종군 공식 아카이브 사진 식별자 조회",
+  "detail": "본 Part 1 수록 전투기 13개 기종군(I-15, I-15bis, I-153, I-16, MiG-1, MiG-3, LaGG-3, La-5/5F/5FN, La-7, Yak-1/1b, Yak-7/7B, Yak-9 전 계열, Yak-3)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·모니노 박물관·SA-kuva·Bundesarchiv·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·모니노·SA-kuva·Bundesarchiv·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-889_verified.md"
+}

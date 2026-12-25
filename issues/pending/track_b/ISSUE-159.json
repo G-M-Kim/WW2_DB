@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-159",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_01-tanks_part2",
+  "topic": "1940-05-16 스톤 전투('Eure' 호 13대) 및 1944-09 동페르 전투(제112기갑여단 손실) 양측 전투상보 대조",
+  "detail": "스톤 전투 빌로트 대위 'Eure' 호 13대 격파(완파 대 수리 가능 손상 구분), 동페르 전투 프랑스·미군 주장 Panther·Pz.IV 59~69대 격파 vs 독일군 완파 약 30~40여 대 + 회수 손상 편차 확인",
+  "method": "프랑스·독일 양측 1차 전투상보(SHD·BA-MA) 및 Frieser(P2-S4)·Zaloga(P2-S3) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/france/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-159_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-700",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_19-naval-bases-start",
+  "topic": "1941-11-20 승격 5대 경비부 및 중국 점령지 군항 건선거·관할 병력 1차 사료 대조",
+  "detail": "오미나토·오사카·진해·마코·뤼순 5대 경비부와 상하이·칭다오 지나방면함대 기지의 1941-12 시점 건선거·부유독 규격, 정박 수용력 및 1941-11-20 경비부 승격 당시 관할 병력 편제 원표 대조 필요",
+  "method": "JACAR 해군성 공문서·《전사총서》 및 진해/뤼순 경비부 사료 원문 열람 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-700_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-065",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_06-essential-technology_part2",
+  "topic": "Part 2 전략미사일·유도무기·어뢰·제트엔진·적외선 장비 세부 생산·발사·수명 통계 차이",
+  "detail": "V-1 생산 30,000+발(발사 22,000~24,000발), V-2 생산 5,200~6,000발(발사 약 3,172발), Fritz X 1,386~1,400발(투하 60~100+발), Hs 293 1,900~2,300발, Jumo 004B 약 6,000기(수명 10~25시간), BMW 003 500~750기, FG 1250 50~60세트·ZG 1229 약 310기",
+  "method": "시험·훈련탄·미인도 재고·분산 공장 말기 출고분 포함 기준 및 벤치 수명 대 야전 수명 차이. BA-MA 원장, USSBS·CIOS/BIOS 보고서 및 Neufeld·Kay·Rössler 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/germany/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-065_verified.md"
+}

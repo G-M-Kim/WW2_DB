@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-323",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part2",
+  "topic": "2·6·17파운더 견인포 대 전차포 분리 수량·Vickers 전시 신조량 및 Bren 7.92mm 분리 1차 대조",
+  "detail": "QF 2·6·17파운더(통합 포신 12,000+/15,000+/15,000+ vs 순수 견인 대전차포 17pdr ~4,000문+ 분리), Vickers .303(1차 대전 재고 대 2차 대전 신조량), Bren(캐나다 Inglis 중국용 7.92mm ~4만 정+ 포함 시 38~40만 vs .303 단독 30~35만 정) 편차 확인",
+  "method": "병기성(Ministry of Supply) 포신 통합 집계 및 자치령 외국 계약분 합산 범위 차이. TNA Kew SUPP 4/WO 185·Postan(P2-S2)·Hogg(P2-S6) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-323_verified.md"
+}

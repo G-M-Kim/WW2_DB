@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-483",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part2",
+  "topic": "노르덴 생산/비용·VT 근접신관 배분·Mk 24 Fido 전과·Jeep/대소트럭·리버티선 취성파괴 통계 편차",
+  "detail": "Norden 72,000 vs 90,000대($11억 vs $15억), VT 신관 1,800만~2,200만 발·효율 3~4배 vs 5~7배, Mk 24 Fido 격침 31~37척, Jeep 639,245 vs 647,925대·대소 트럭 375,000 vs 409,000대, 리버티선 완전절단 침몰 12 vs 19척",
+  "method": "계약/부품/설비 회계 범위, 합동 격침 귀속(BdU 기록), 선적 vs 수령 및 전시 vs 전후 파단 사고 집계 기준 차이를 1차 원문 통계표(P2-S1~S8) 직접 대조해 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-483_verified.md"
+}

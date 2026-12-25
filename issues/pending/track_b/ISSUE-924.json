@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-924",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part2",
+  "topic": "프로호롭카 전차전·1941 민스크 포위전·ROA 실병력·우크라이나 파르티잔 전과·제국의사당 최초 적기 게양 사료 불일치",
+  "detail": "프로호롭카 독일 전차 손실(로트미스트로프 주장 350~400대 vs 제2SS기갑군단 1차 일보 당일 완파 3~5대/피격 43~70여 대, 소련 제5근위전차군 피격 ~334~360대); 1941 민스크 서부전선군 손실(소련 공식 417,790명·전차 4,799대 vs 독일 포로 29~32.4만 명); ROA 실병력(광의 동방부대 수십만 vs 블라소프 직할 2개 사단 ~4.5~5만 명); 우크라이나 파르티잔 열차 탈선 전과(소련 공식 대비 독일 1차 보고 약 1/3~1/5); 1945-04-30 제국의사당 최초 적기 게양 주체·시각 분쟁",
+  "method": "TsAMO RF(제5근위전차군·서부전선군·제3충격군·ЦШПД 일지) 및 BA-MA(제2SS기갑군단·중앙집단군·철도경비대 보고서) 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-924_verified.md"
+}

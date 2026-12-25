@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-446",
+  "registered_date": "2026-12-20",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part2",
+  "topic": "미국 중/경/방공순양함·구축함·호위구축함군(Part 2, 20개 함급군) 아카이브 사진 식별자 미확인",
+  "detail": "Part 2 수록 20개 수상전투함 함급군(Pensacola~Oregon City, Omaha~Fargo, 4연돌~Gearing, Evarts~John C. Butler)의 NHHC(NH/80-G 시리즈)·NARA RG 19/80·IWM 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제; NHHC·NARA·IWM 디지털 아카이브 직접 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-446_verified.md"
+}

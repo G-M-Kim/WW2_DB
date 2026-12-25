@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-094",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_09-scientific-personnel_part2",
+  "topic": "페이퍼클립·오소아비아힘 작전 전후 이송 독일 과학기술자 규모 및 페르비틴·Z3 평가 차이",
+  "detail": "미국 페이퍼클립 약 1,600명(1945~59) vs 소련 오소아비아힘 1946-10-22 단일 야간 약 2,000~2,500명(가족 포함 6,000~7,000명, 현지 기술국 포함 시 수만 명); 1940년 페르비틴 3,500만 정 작전 기여도 및 Z3 튜링 완전성 해석 차이",
+  "method": "JIOA(NARA RG 330) 및 소련 MVD 1946-10-22 보고서 1차 원사료, Steinkamp·Rojas 원문 대조로 집계 기준·해석 정밀 검증",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-094_verified.md"
+}

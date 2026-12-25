@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-539",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_14-territory",
+  "topic": "UN TTPI 결의 21호·1947 필리핀 기지협정 및 1945년 종전 시점 해외 미군기지 총수 집계 편차",
+  "detail": "UN TTPI 육지 1,779~1,854 km² vs 관리 해역 780만 km², 1945년 종전 시점 미 해외 군사기지 약 2,000~2,500개소(광의 30,000 시설 vs 주요 기지 400~500개소), 필리핀 영토 통계 포함/분리(967.5만 vs 937.5만 km²) 편차",
+  "method": "UN 안보리 결의 제21호(S4), 1947 미·필리핀 군사기지협정 원문 및 Vine/Immerwahr(S5) 1차 시설 목록 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-states/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-539_verified.md"
+}

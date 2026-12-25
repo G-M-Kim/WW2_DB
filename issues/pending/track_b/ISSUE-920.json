@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-920",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part1",
+  "topic": "SU_07-combat-personnel_part1 핵심 1차 사료(TsAMO)·공식 전사·원수 회고록 세부 페이지·ISBN 원문 대조",
+  "detail": "P1-S1(Glantz/House), P1-S2(Erickson), P1-S3(Shukman), P1-S4(Bialer), P1-S5(Roberts), P1-S6~S9(주코프·바실렙스키·로코솝스키·코네프 회고록 검열판/무삭제판), P1-S10~S12(Glantz·Krivosheev), P1-S13~S15(Shaposhnikov·러시아 국방부 12권 전사·TsAMO Fond 132a 스타프카 지령집) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브(TsAMO RF)·인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-920_verified.md"
+}

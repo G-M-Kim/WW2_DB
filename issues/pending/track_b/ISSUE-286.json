@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-286",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part2",
+  "topic": "보병전차 소련 랜드리스 선적/도착 편차 및 Bishop·Achilles 최종 생산·개조 수치 1차 대조",
+  "detail": "소련 공여 선적 vs 도착 편차: Valentine(3,782 vs 3,332대), Matilda II(1,084 vs 918대), Churchill(301~344 vs 253대); Bishop(100 vs 149대), Achilles 17pdr 개조(1,000 vs 1,100대), Priest/Ram Kangaroo 현지 개조 수량 편차 확인",
+  "method": "북극해 호송선단 격침 손실·발주 취소분·REME 현지 개조 집계 시점 차이. TNA Kew(WO 194/SUPP 14)·소련 랜드리스 대장·Postan(P2-S3)·Hill(P2-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-286_verified.md"
+}

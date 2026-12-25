@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-619",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part2",
+  "topic": "미 육군성 TM-E 30-480·방위연구소 전사총서 육군군수동원(제10·33권)·USSBS Report No.53·MIS Bulletin 원문 대조",
+  "detail": "경·중기관총 7·척탄통/박격포/보병포 7·대전차화기 6개 기종군 제원 및 관통력 원표를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "미 육군성 TM-E 30-480(P2-S1)·방위연구소 전사총서 『陸軍軍需動員』(P2-S5)·USSBS Report No.53(P2-S6)·MIS Intelligence Bulletin(P2-S4) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-619_verified.md"
+}

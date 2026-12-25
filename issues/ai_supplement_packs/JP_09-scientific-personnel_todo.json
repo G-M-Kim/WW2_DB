@@ -1,0 +1,563 @@
+{
+  "doc_id": "JP_09-scientific-personnel",
+  "seq": 97,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "f5e53d4d560c8bf1"
+    },
+    {
+      "title": "JP_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "4d281d22c6519d25"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-653",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-653: Part 1 수록 전시 과학동원·핵물리·전자/레이더·암호·야금·수학 연구자 15개 항목(22명)의 정확한 생몰년(특히 나카지마 시게루·다나베 가즈오), 보직 일자 및 1차 사료 원문(USNTMJ 보고서, NARA RG 38/77, 《전사총서》, Grunden·야마자키 원서) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-654",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-654: Part 1 수록 일본 학자·연구자 15개 항목(22명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL, JACAR, RIKEN 아카이브, 도쿄대/교토대/도호쿠대·NARA 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-655",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-655: Part 1 핵심 과학사 수치·논쟁(니호·F호 실제 집행 예산 원표, 1945-11 미 점령군 사이클로트론 파괴 대수·명령서 원문, 후고 풍선폭탄 최종 도달 확인 건수, 다나베 가즈오 PURPLE 설계 원문 기록)의 1차 아카이브 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-656",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-656: Part 2 수록 항공·추진·함정·병기 공학자 11항목(19명) 및 전시 의학·731부대 연구자 6항목(9명)의 정확한 생몰년(특히 가와시마 기요시 몰년), 최종 계급 및 1차 사료 원문(USNTMJ 보고서, 호리코시·하라 회고록, 포트 데트릭 펠·힐 보고서 NARA RG 153/331, 하바롭스크·요코하마 공판기록) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-657",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-657: Part 2 수록 일본 공학자·의학자 17개 항목(28명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL, JACAR, 미쓰비시/IHI/도쿄대/교토대·NARA 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-658",
+      "doc_id": "JP_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-658: Part 2 주요 수치·사료 논쟁(731부대 야전 세균전 희생자 추산 원표, 규슈제대 생체해부 요코하마 재판 23명 최종 감형·석방 일자 원표, '헤키소' 페니실린 1944~45년 월별 생산 단위 원표, 네-20 제트엔진 시험 가동 시간 원문)의 1차 아카이브 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Secret Weapons and World War II: Japan in the Shadow of Big Science",
+      "author": "Walter E. Grunden",
+      "date": "2005",
+      "url_or_id": "University Press of Kansas",
+      "locator": "일본 전시 과학동원 거버넌스(기술원·야기 히데쓰구)·니호/F호·레이더·쿠호·후고 풍선폭탄 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Secret Weapons and World War II: Japan in the Shadow of Big Science",
+        "작성 주체": "Walter E. Grunden",
+        "작성일": "2005",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "일본 전시 과학동원 거버넌스(기술원·야기 히데쓰구)·니호/F호·레이더·쿠호·후고 풍선폭탄 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Japan's Secret War: Japan's Race Against Time to Build Its Own Atomic Bomb (개정 3판) & The Atomic Bomb and the Origins of the Cold War / 일본 원폭 연구 실증사",
+      "author": "Robert K. Wilcox / 야마자키 마사카쓰 (山崎正勝) · 다케우치 마사 증언",
+      "date": "1995~2019 / 2011",
+      "url_or_id": "Marlowe & Co. / 岩波書店",
+      "locator": "니호·F호 예산·실험 경과, 흥남 원폭설 비판 검증, 1945-11 사이클로트론 폐기 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Japan's Secret War: Japan's Race Against Time to Build Its Own Atomic Bomb (개정 3판) & The Atomic Bomb and the Origins of the Cold War / 일본 원폭 연구 실증사",
+        "작성 주체": "Robert K. Wilcox / 야마자키 마사카쓰 (山崎正勝) · 다케우치 마사 증언",
+        "작성일": "1995~2019 / 2011",
+        "URL 또는 식별자": "Marlowe & Co. / 岩波書店",
+        "페이지·표·문서번호": "니호·F호 예산·실험 경과, 흥남 원폭설 비판 검증, 1945-11 사이클로트론 폐기 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Science and the Building of a Modern Japan & Building a Modern Japan: Science, Technology, and Medicine in the Meiji Era and Beyond",
+      "author": "Morris Low (저/편)",
+      "date": "2005",
+      "url_or_id": "Palgrave Macmillan",
+      "locator": "RIKEN(오코치 마사토시)·제국대학·야기/오카베/혼다/미시마 전시 동원 구조 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Science and the Building of a Modern Japan & Building a Modern Japan: Science, Technology, and Medicine in the Meiji Era and Beyond",
+        "작성 주체": "Morris Low (저/편)",
+        "작성일": "2005",
+        "URL 또는 식별자": "Palgrave Macmillan",
+        "페이지·표·문서번호": "RIKEN(오코치 마사토시)·제국대학·야기/오카베/혼다/미시마 전시 동원 구조 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "U.S. Naval Technical Mission to Japan (USNTMJ) Reports (전자·레이더·광학·야금·원자물리 편) & Manhattan District Intelligence Reports on Japanese Atomic Energy",
+      "author": "미 해군 기술사절단(USNTMJ) / 미 육군 맨해튼 관구 정보부",
+      "date": "1945-11 ~ 1946-06",
+      "url_or_id": "NARA RG 38 / RG 77 (2차 문헌 경유)",
+      "locator": "니시나·아라카쓰·이토 요지·다나베 가즈오 심문 및 일본 레이더·원폭·마그네트론 기술 평가 원문 번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "U.S. Naval Technical Mission to Japan (USNTMJ) Reports (전자·레이더·광학·야금·원자물리 편) & Manhattan District Intelligence Reports on Japanese Atomic Energy",
+        "작성 주체": "미 해군 기술사절단(USNTMJ) / 미 육군 맨해튼 관구 정보부",
+        "작성일": "1945-11 ~ 1946-06",
+        "URL 또는 식별자": "NARA RG 38 / RG 77 (2차 문헌 경유)",
+        "페이지·표·문서번호": "니시나·아라카쓰·이토 요지·다나베 가즈오 심문 및 일본 레이더·원폭·마그네트론 기술 평가 원문 번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "戦史叢書 (Senshi Sōsho — 육군 군수동원·해군 군전비/전파병기 편) 및 日本の科学技術史",
+      "author": "일본 방위청 방위연수소 전사실 / 일본과학사학회",
+      "date": "1968~1980",
+      "url_or_id": "朝雲新聞社 / 第一法規",
+      "locator": "해군 11·21·22호 전탐 개발(이토·나카지마), 다카야나기 CRT, 노보리토 연구소 후고 사업 원문 권호·페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "戦史叢書 (Senshi Sōsho — 육군 군수동원·해군 군전비/전파병기 편) 및 日本の科学技術史",
+        "작성 주체": "일본 방위청 방위연수소 전사실 / 일본과학사학회",
+        "작성일": "1968~1980",
+        "URL 또는 식별자": "朝雲新聞社 / 第一法規",
+        "페이지·표·문서번호": "해군 11·21·22호 전탐 개발(이토·나카지마), 다카야나기 CRT, 노보리토 연구소 후고 사업 원문 권호·페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Embracing Defeat / Nishina Yoshio 전기 (仁科芳雄) / 朝永振一郎著作集 / 湯川秀樹著作集",
+      "author": "John W. Dower / 다마키 히데히코·에자와 히로시 등",
+      "date": "1999 / 1980~2000년대",
+      "url_or_id": "W. W. Norton / みすず書房 / 岩波書店",
+      "locator": "사가네 료키치 나가사키 편지 전문, 도모나가 해군 마그네트론·QED 연구, RIKEN 사이클로트론 투기 및 일본학술회의 선언 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Embracing Defeat / Nishina Yoshio 전기 (仁科芳雄) / 朝永振一郎著作集 / 湯川秀樹著作集",
+        "작성 주체": "John W. Dower / 다마키 히데히코·에자와 히로시 등",
+        "작성일": "1999 / 1980~2000년대",
+        "URL 또는 식별자": "W. W. Norton / みすず書房 / 岩波書店",
+        "페이지·표·문서번호": "사가네 료키치 나가사키 편지 전문, 도모나가 해군 마그네트론·QED 연구, RIKEN 사이클로트론 투기 및 일본학술회의 선언 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Magic Background of Pearl Harbor & Fu-Go: The Curious History of Japan's Balloon Bomb Attack on America",
+      "author": "U.S. Department of Defense / Ross Coen / Robert C. Mikesh",
+      "date": "1977 / 1973 / 2014",
+      "url_or_id": "GPO / Smithsonian / Univ. of Nebraska Press",
+      "locator": "다나베 가즈오 PURPLE(97식 구문인자기) 해독 경위 및 구사바·아라카와 후고 풍선폭탄 도달률·피해 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Magic Background of Pearl Harbor & Fu-Go: The Curious History of Japan's Balloon Bomb Attack on America",
+        "작성 주체": "U.S. Department of Defense / Ross Coen / Robert C. Mikesh",
+        "작성일": "1977 / 1973 / 2014",
+        "URL 또는 식별자": "GPO / Smithsonian / Univ. of Nebraska Press",
+        "페이지·표·문서번호": "다나베 가즈오 PURPLE(97식 구문인자기) 해독 경위 및 구사바·아라카와 후고 풍선폭탄 도달률·피해 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "住友金属工業社史 (초초두랄루민 ESD) / 東北大学金属材料研究所史 (KS강) / 岡潔・高木貞治 전기",
+      "author": "스미토모금속 / 도호쿠대 금재연 / 다카세 마사히토 등",
+      "date": "1950~2000년대",
+      "url_or_id": "각 기관 사사·학술 출판",
+      "locator": "이가라시 이사무 ESD 합금 특허·성분, 혼다 고타로·미시마 도쿠시치 MK강, 다카기·오카 전시 수학 연구 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "住友金属工業社史 (초초두랄루민 ESD) / 東北大学金属材料研究所史 (KS강) / 岡潔・高木貞治 전기",
+        "작성 주체": "스미토모금속 / 도호쿠대 금재연 / 다카세 마사히토 등",
+        "작성일": "1950~2000년대",
+        "URL 또는 식별자": "각 기관 사사·학술 출판",
+        "페이지·표·문서번호": "이가라시 이사무 ESD 합금 특허·성분, 혼다 고타로·미시마 도쿠시치 MK강, 다카기·오카 전시 수학 연구 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Eagles of Mitsubishi: The Story of the Zero Fighter (원제: 零戦) & Japanese Aircraft of the Pacific War",
+      "author": "호리코시 지로 (堀越二郎) / René J. Francillon",
+      "date": "1970(1981 영문) / 1970(1979 개정)",
+      "url_or_id": "Univ. of Washington Press / Putnam",
+      "locator": "호리코시·고야마·혼조·구보·도이·기쿠하라·다네가시마·나가노·나카가와 항공·엔진 설계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Eagles of Mitsubishi: The Story of the Zero Fighter (원제: 零戦) & Japanese Aircraft of the Pacific War",
+        "작성 주체": "호리코시 지로 (堀越二郎) / René J. Francillon",
+        "작성일": "1970(1981 영문) / 1970(1979 개정)",
+        "URL 또는 식별자": "Univ. of Washington Press / Putnam",
+        "페이지·표·문서번호": "호리코시·고야마·혼조·구보·도이·기쿠하라·다네가시마·나가노·나카가와 항공·엔진 설계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy & Japanese Cruisers of the Pacific War",
+      "author": "David C. Evans & Mark R. Peattie / Eric Lacroix & Linton Wells II",
+      "date": "1997 / 1997",
+      "url_or_id": "Naval Institute Press",
+      "locator": "히라가 유즈루·후지모토 기쿠오·후쿠다 게이지 조선 설계 및 기시모토·아사쿠마 93식 산소어뢰 개발사 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy & Japanese Cruisers of the Pacific War",
+        "작성 주체": "David C. Evans & Mark R. Peattie / Eric Lacroix & Linton Wells II",
+        "작성일": "1997 / 1997",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "히라가 유즈루·후지모토 기쿠오·후쿠다 게이지 조선 설계 및 기시모토·아사쿠마 93식 산소어뢰 개발사 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Japanese Tanks 1939–45 / 機械化兵器回想録 (기계화 병기 회상록) / Military Small Arms of the 20th Century",
+      "author": "Steven J. Zaloga / 하라 도미오 (原乙未生) / Ian V. Hogg",
+      "date": "2007 / 1970s / 2000",
+      "url_or_id": "Osprey / 각 출판사",
+      "locator": "하라 도미오 전차 개발 이력 및 난부 기지로 소화기 설계·양산 연혁 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Japanese Tanks 1939–45 / 機械化兵器回想録 (기계화 병기 회상록) / Military Small Arms of the 20th Century",
+        "작성 주체": "Steven J. Zaloga / 하라 도미오 (原乙未生) / Ian V. Hogg",
+        "작성일": "2007 / 1970s / 2000",
+        "URL 또는 식별자": "Osprey / 각 출판사",
+        "페이지·표·문서번호": "하라 도미오 전차 개발 이력 및 난부 기지로 소화기 설계·양산 연혁 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "U.S. Naval Technical Mission to Japan (USNTMJ) Reports (어뢰 O-01-1 · 제트추진 · 조선 · 항공엔진 · 의학 편)",
+      "author": "미 해군 기술사절단 (USNTMJ)",
+      "date": "1945-11 ~ 1946-06",
+      "url_or_id": "NARA RG 38 (2차 문헌 경유)",
+      "locator": "네-20 제트엔진, 93식 산소어뢰, 야마토급 설계, 일본 전시 의학·페니실린 기술 평가 원문 번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "U.S. Naval Technical Mission to Japan (USNTMJ) Reports (어뢰 O-01-1 · 제트추진 · 조선 · 항공엔진 · 의학 편)",
+        "작성 주체": "미 해군 기술사절단 (USNTMJ)",
+        "작성일": "1945-11 ~ 1946-06",
+        "URL 또는 식별자": "NARA RG 38 (2차 문헌 경유)",
+        "페이지·표·문서번호": "네-20 제트엔진, 93식 산소어뢰, 야마토급 설계, 일본 전시 의학·페니실린 기술 평가 원문 번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up & Unit 731: Testimony",
+      "author": "Sheldon H. Harris / Hal Gold",
+      "date": "1994(2002 개정) / 1996",
+      "url_or_id": "Routledge / Tuttle Publishing",
+      "locator": "이시이 시로·기타노 마사지·요시무라 히사토·나이토 료이치 731부대 인체실험 및 포트 데트릭 면책(샌더스/톰슨/펠/힐 보고서)·미도리주지 연계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up & Unit 731: Testimony",
+        "작성 주체": "Sheldon H. Harris / Hal Gold",
+        "작성일": "1994(2002 개정) / 1996",
+        "URL 또는 식별자": "Routledge / Tuttle Publishing",
+        "페이지·표·문서번호": "이시이 시로·기타노 마사지·요시무라 히사토·나이토 료이치 731부대 인체실험 및 포트 데트릭 면책(샌더스/톰슨/펠/힐 보고서)·미도리주지 연계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Materials on the Trial of Former Servicemen (하바롭스크 공판기록) & 규슈제대 생체해부 사건 요코하마 재판 기록",
+      "author": "소련 외국문출판사 / 미 제8군 요코하마 군사위원회",
+      "date": "1950 / 1948",
+      "url_or_id": "Moscow 1950 / NARA RG 331 (2차 문헌 경유)",
+      "locator": "가와시마 기요시 제4부장 증언, 와카마쓰 제100부대 기록, 이시야마 후쿠지로 규슈제대 생체해부 8명 살해 공판 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Materials on the Trial of Former Servicemen (하바롭스크 공판기록) & 규슈제대 생체해부 사건 요코하마 재판 기록",
+        "작성 주체": "소련 외국문출판사 / 미 제8군 요코하마 군사위원회",
+        "작성일": "1950 / 1948",
+        "URL 또는 식별자": "Moscow 1950 / NARA RG 331 (2차 문헌 경유)",
+        "페이지·표·문서번호": "가와시마 기요시 제4부장 증언, 와카마쓰 제100부대 기록, 이시야마 후쿠지로 규슈제대 생체해부 8명 살해 공판 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Secret Weapons and World War II: Japan in the Shadow of Big Science & 日本のペニシリン (헤키소 개발사)",
+      "author": "Walter E. Grunden / 쓰노다 후사코·이나가키 가쓰히코 등",
+      "date": "2005 / 1980~1990년대",
+      "url_or_id": "Univ. Press of Kansas / 講談社 등",
+      "locator": "우메자와 하마오·이나가키·야부타 '헤키소' 페니실린 1944-11 정제 경위 및 오이시 제트기류·마쓰마에 징벌 소집 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Secret Weapons and World War II: Japan in the Shadow of Big Science & 日本のペニシリン (헤키소 개발사)",
+        "작성 주체": "Walter E. Grunden / 쓰노다 후사코·이나가키 가쓰히코 등",
+        "작성일": "2005 / 1980~1990년대",
+        "URL 또는 식별자": "Univ. Press of Kansas / 講談社 등",
+        "페이지·표·문서번호": "우메자와 하마오·이나가키·야부타 '헤키소' 페니실린 1944-11 정제 경위 및 오이시 제트기류·마쓰마에 징벌 소집 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "戦史叢書 (육·해군 항공기술·군수·의무 편) & 日本陸海軍総合事典",
+      "author": "방위청 방위연수소 전사실 / 하타 이쿠히코",
+      "date": "1968~1980 / 2005(제2판)",
+      "url_or_id": "朝雲新聞社 / 東京大学出版会",
+      "locator": "공학자·군의관 정확한 생몰년·최종 계급·보직 일자 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1XHqae0PdrByTLRgfDmkdqRL9AvLPJ93y-V02XO0aT74/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "戦史叢書 (육·해군 항공기술·군수·의무 편) & 日本陸海軍総合事典",
+        "작성 주체": "방위청 방위연수소 전사실 / 하타 이쿠히코",
+        "작성일": "1968~1980 / 2005(제2판)",
+        "URL 또는 식별자": "朝雲新聞社 / 東京大学出版会",
+        "페이지·표·문서번호": "공학자·군의관 정확한 생몰년·최종 계급·보직 일자 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "JP_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 대조 필요",
+      "snippet": "ACAR 조회 필요) |\n| 나카지마 시게루 (中島 茂, 생몰년 원문 대조 필요) | 해군 기술중좌(추정; 원문 대조 필요) / 해군 기술연구소·요코스카 해군공"
+    },
+    {
+      "doc_id": "JP_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 대조 필요",
+      "snippet": "(中島 茂, 생몰년 원문 대조 필요) | 해군 기술중좌(추정; 원문 대조 필요) / 해군 기술연구소·요코스카 해군공창 전탐 개발 주임 | 1940~1945-0"
+    },
+    {
+      "doc_id": "JP_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 대조 필요",
+      "snippet": "아카이브 조회 필요) |\n| 다나베 가즈오 (田辺 一雄, 생몰년 원문 대조 필요) | 해군 기술관 / 해군 기술연구소 암호기 설계 주임 | 1937~1941 ("
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-652",
+      "doc_id": "JP_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1YAsJCn9lk8QbjTI2Nkv9s3XG_2pYmNLHj6N13CXaets/edit"
+      }
+    }
+  ]
+}

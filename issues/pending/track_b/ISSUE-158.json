@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-158",
+  "registered_date": "2026-12-17",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_01-tanks_part2",
+  "topic": "FR_01-tanks 검증 항목",
+  "detail": "- [ISSUE-158] Part 2 수록 15개 항목(중전차·초중전차 3개, 자유프랑스 공여·재노획 5개, 시제품·기획안 7개)의 공식 아카이브 사진 식별자(프랑스 ECPAD, 미국 NARA, 영국 IWM, 독일 Bundesarchiv 카탈로그 ID) 원문 조회 후 보완 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "france/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/france/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-158_verified.md"
+}

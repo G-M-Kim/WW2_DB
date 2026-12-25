@@ -1,0 +1,282 @@
+{
+  "doc_id": "JP_17-industrial-centers-end",
+  "seq": 105,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/17-industrial-centers-end.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_17-industrial-centers-end",
+      "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "c4e1cb59931b2abd"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-690",
+      "doc_id": "JP_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-690: 미국 전략폭격조사단(USSBS, NARA RG 243) 도시지역·전쟁경제 보고서 원문과 일본 경제안정본부 《태평양전쟁에 의한 우리나라의 피해 종합보고서》(1949) 원표를 직접 열람하여 1945년 7~8월 기준 12개 본토 공업단지별 정밀 물리 잔존율 및 실질 가동률(%) 원표 교차 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-691",
+      "doc_id": "JP_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-691: 히로시마(08-06) 및 나가사키(08-09) 원폭 투하 직후 외곽·비도심 군수공장(히로시마 우지나항·도요공업·미쓰비시 히로시마, 나가사키 미쓰비시 남부 조선소 독)의 건물 구조 잔존율과 8월 15일 시점 실제 조업 정지 경과의 1차 조사 원표(USSBS 원폭 보고서·각 사사) 직접 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-692",
+      "doc_id": "JP_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-692: 1945년 2~8월 일본 군수성·나카지마(아사카와·오야)·미쓰비시(미즈시마·지하 분산)·마쓰시로 대본영 지하호의 실제 공작기계 이전 대수, 지하 완성 면적 및 7~8월 지하 완제품 실제 산출량의 1차 군수성·USSBS 항공기 보고서 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-693",
+      "doc_id": "JP_17-industrial-centers-end",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-693: 1945년 8월 시점 남만주(안산·푸순·봉천)·한반도(흥남·수풍·청진·경성-인천·겸이포)·대만(가오슝) 공업단지의 항복 당일 물리적 잔존율 및 전후 폴리 배상조사단(1946) 만주 설비 철거 목록 원문 직접 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Japan's Economy in War and Reconstruction",
+      "author": "Jerome B. Cohen",
+      "date": "1949",
+      "url_or_id": "University of Minnesota Press",
+      "locator": "1944~45년 일본 본토 업종별 생산 붕괴, 해상 봉쇄 선복 손실, 강제 기업정비(면방직 공출) 및 본토 잔존 설비 통계 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Japan's Economy in War and Reconstruction",
+        "작성 주체": "Jerome B. Cohen",
+        "작성일": "1949",
+        "URL 또는 식별자": "University of Minnesota Press",
+        "페이지·표·문서번호": "1944~45년 일본 본토 업종별 생산 붕괴, 해상 봉쇄 선복 손실, 강제 기업정비(면방직 공출) 및 본토 잔존 설비 통계 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Summary Report (Pacific War), Effects of Strategic Bombing on Japan's War Economy & Urban Area Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "66개 도시 소실률, 기아 작전(Operation Starvation) 봉쇄 효과, 도쿄·오사카·나고야·야와타·구레·히로시마·나가사키 피해 및 가동률 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Summary Report (Pacific War), Effects of Strategic Bombing on Japan's War Economy & Urban Area Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "66개 도시 소실률, 기아 작전(Operation Starvation) 봉쇄 효과, 도쿄·오사카·나고야·야와타·구레·히로시마·나가사키 피해 및 가동률 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "太平洋戦争による我国の被害総合報告書 (태평양전쟁에 의한 우리나라의 피해 종합보고서) & 昭和産業史",
+      "author": "일본 경제안정본부 총재관방 기획과 / 도요케이자이",
+      "date": "1949-04 / 1950",
+      "url_or_id": "일본 국립국회도서관(NDL) / 東洋経済新報社",
+      "locator": "국부 피해율 25.4% 및 업종별(전력·철강·조선·기계·정유·방직) 물리적 설비 잔존율·피해율 공식 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "太平洋戦争による我国の被害総合報告書 (태평양전쟁에 의한 우리나라의 피해 종합보고서) & 昭和産業史",
+        "작성 주체": "일본 경제안정본부 총재관방 기획과 / 도요케이자이",
+        "작성일": "1949-04 / 1950",
+        "URL 또는 식별자": "일본 국립국회도서관(NDL) / 東洋経済新報社",
+        "페이지·표·문서번호": "국부 피해율 25.4% 및 업종별(전력·철강·조선·기계·정유·방직) 물리적 설비 잔존율·피해율 공식 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "USSBS Japanese Aircraft Industry Report & The Strategic Air Operation of Very Heavy Bombardment in the War Against Japan",
+      "author": "미국 전략폭격조사단 / XX·XXI 폭격기사령부",
+      "date": "1946~1947",
+      "url_or_id": "GPO (NARA RG 243)",
+      "locator": "1944-12 도난카이 지진 피해, 나고야·무사시노·오타/고이즈미·미즈시마 항공기 공장 파괴율 및 1945년 지하 터널 분산 실패 분석 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "USSBS Japanese Aircraft Industry Report & The Strategic Air Operation of Very Heavy Bombardment in the War Against Japan",
+        "작성 주체": "미국 전략폭격조사단 / XX·XXI 폭격기사령부",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "GPO (NARA RG 243)",
+        "페이지·표·문서번호": "1944-12 도난카이 지진 피해, 나고야·무사시노·오타/고이즈미·미즈시마 항공기 공장 파괴율 및 1945년 지하 터널 분산 실패 분석 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "USSBS Effects of Atomic Bombs on Hiroshima and Nagasaki & 広島・長崎の原爆災害",
+      "author": "미국 전략폭격조사단 / 히로시마시·나가사키시 원폭재해지편찬위",
+      "date": "1946 / 1979",
+      "url_or_id": "GPO / 岩波書店",
+      "locator": "히로시마(우지나·도요공업 포함)·나가사키(미쓰비시 병기·제강·조선소) 시설별 원폭 파괴율 및 인력·가동 마비 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "USSBS Effects of Atomic Bombs on Hiroshima and Nagasaki & 広島・長崎の原爆災害",
+        "작성 주체": "미국 전략폭격조사단 / 히로시마시·나가사키시 원폭재해지편찬위",
+        "작성일": "1946 / 1979",
+        "URL 또는 식별자": "GPO / 岩波書店",
+        "페이지·표·문서번호": "히로시마(우지나·도요공업 포함)·나가사키(미쓰비시 병기·제강·조선소) 시설별 원폭 파괴율 및 인력·가동 마비 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "戦時日本経済史 & 満洲重工業開発史 · 일제강점기 공업화 연구",
+      "author": "나카무라 다카후사 / 하라 아키라 / 한국·대만 경제사학계",
+      "date": "1970~2000년대",
+      "url_or_id": "岩波書店 / 東京大学出版会",
+      "locator": "남만주(안산·푸순·봉천)·한반도(흥남·수풍·경인)·대만(가오슝)·남방 점령지(팔렘방·발릭파판) 1945-08 시점 잔존율 및 통제 상실 경과 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "戦時日本経済史 & 満洲重工業開発史 · 일제강점기 공업화 연구",
+        "작성 주체": "나카무라 다카후사 / 하라 아키라 / 한국·대만 경제사학계",
+        "작성일": "1970~2000년대",
+        "URL 또는 식별자": "岩波書店 / 東京大学出版会",
+        "페이지·표·문서번호": "남만주(안산·푸순·봉천)·한반도(흥남·수풍·경인)·대만(가오슝)·남방 점령지(팔렘방·발릭파판) 1945-08 시점 잔존율 및 통제 상실 경과 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Report on Japanese Assets in Manchuria to the President of the United States (Pauley Report)",
+      "author": "Edwin W. Pauley (미국 대일 배상조사단)",
+      "date": "1946-07",
+      "url_or_id": "U.S. Department of State / GPO",
+      "locator": "1945-08 소련군 만주 점령 이후 안산·푸순·봉천 공업설비 철거 반출 피해액(직접 8.58억 달러 / 대체비용 약 20억 달러) 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Report on Japanese Assets in Manchuria to the President of the United States (Pauley Report)",
+        "작성 주체": "Edwin W. Pauley (미국 대일 배상조사단)",
+        "작성일": "1946-07",
+        "URL 또는 식별자": "U.S. Department of State / GPO",
+        "페이지·표·문서번호": "1945-08 소련군 만주 점령 이후 안산·푸순·봉천 공업설비 철거 반출 피해액(직접 8.58억 달러 / 대체비용 약 20억 달러) 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "朝鮮総督府·미군정청(USAMGIK) 광공업 실태조사 및 해방 직후 남북한 산업시설 통계",
+      "author": "미군정청 상무부 / 조선은행 조사부",
+      "date": "1946~1948",
+      "url_or_id": "한국사DB / 조선경제연보(1948)",
+      "locator": "1945-08-15 해방 시점 흥남·수풍·청진·겸이포·경성-인천 조병창 등 한반도 공업시설 물리적 온존율(85~95%) 및 38선 남북 편중 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_17-industrial-centers-end",
+        "drive_url": "https://docs.google.com/document/d/1sL_m0pnfThabc4vDD5QIZgUPtk5A3L-MBg45-8oUJ-I/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "朝鮮総督府·미군정청(USAMGIK) 광공업 실태조사 및 해방 직후 남북한 산업시설 통계",
+        "작성 주체": "미군정청 상무부 / 조선은행 조사부",
+        "작성일": "1946~1948",
+        "URL 또는 식별자": "한국사DB / 조선경제연보(1948)",
+        "페이지·표·문서번호": "1945-08-15 해방 시점 흥남·수풍·청진·겸이포·경성-인천 조병창 등 한반도 공업시설 물리적 온존율(85~95%) 및 38선 남북 편중 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

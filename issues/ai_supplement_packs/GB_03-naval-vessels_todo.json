@@ -1,0 +1,808 @@
+{
+  "doc_id": "GB_03-naval-vessels",
+  "seq": 47,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/03-naval-vessels.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_03-naval-vessels_part1",
+      "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "7561910d30ca7072"
+    },
+    {
+      "title": "GB_03-naval-vessels_part2",
+      "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "7033392c6bd229d4"
+    },
+    {
+      "title": "GB_03-naval-vessels_part3",
+      "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "161424fc5ab8970d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-300",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "linked_sources": [
+        "P1-S7",
+        "P1-S3",
+        "P1-S5",
+        "P1-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-300] 영국 국립문서보관소(TNA Kew ADM 186 / ADM 234, P1-S7)·Roskill(P1-S3)·Hobbs(P1-S5·P1-S6) 원문 대조를 통한 CVE 44척(*Pretoria Castle*·캐나다 운용함 포함 기준), *Colossus*급 1945-08 이전 정확 취역 척수(4 vs 6척), 및 1945 BPF 장갑항모별 가미카제 피탄·복구 시간 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-301",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "linked_sources": [
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-301] Part 1 수록 16개 주력함·항공모함 함급군의 Imperial War Museums(IWM, P1-S8) 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-302",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-302] *Queen Elizabeth*급 3척 대개장(1934~41) 및 *King George V*급 5척의 연도별 레이더(Type 279/281/284/273)·대공포(2pdr/40mm/20mm) 증설 세부 내역에 대한 Raven & Roberts(P1-S4)·Brown(P1-S2) 원문 표 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-303",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-303]** 영국 TNA Kew(ADM 186 / ADM 234)·Roskill(P2-S4)·Lenton(P2-S5) 원문 대조를 통한 영국·영연방·연합국 대여함 포함 순양함(29 vs 33척)·구축함(142 vs 153척) 정확한 전시 손실 집계 및 C급 후기형·Battle급 1945-08-15 이전 정확한 취역 척수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-304",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-304]** Part 2 수록 21개 순양함·구축함 함급군의 Imperial War Museums(IWM)·AWM(호주)·LAC(캐나다)·NARA(Town급) 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-305",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-305]** 구형 V/W급 구축함의 WAIR(방공개조) 대 LRE(장거리 대잠호위 개조) 정확한 개조 척수 분포 및 미국 공여 Town급 50척의 영국·캐나다·소련·노르웨이·폴란드별 최종 배정·손실 명세(P2-S5·P2-S7) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-306",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "linked_sources": [
+        "P3-S3",
+        "P3-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-306] 영국 TNA Kew(ADM 186 / ADM 234)·Roskill(P3-S3)·Hague/Lenton(P3-S4) 원문 대조를 통한 Flower급 코르벳(267 vs 294척), Captain급 DE 전손 기준(침몰 7 vs CTL 포함 15척), 잠수함 총 손실(74 vs 77척), 및 왕립해군 최종 인명 피해(50,758명 대 영연방·상선대 합산) 1차 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-307",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-307] Part 3 수록 대잠 호위함·잠수함·연안고속정·소해정·상륙함정·미완성/기획안 25개 항목의 Imperial War Museums(IWM)·LAC(캐나다)·AWM(호주)·NARA 공식 사진 카탈로그 ID 원문 조회 후 아카이브 사진 식별자 칼럼 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-308",
+      "doc_id": "GB_03-naval-vessels",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-308] 1943-09-22 *X-Craft* *Tirpitz* 기습(Operation Source) 및 1945-07-31 *XE3* 싱가포르 *타카오* 폭파(Operation Struggle), 1945-02-09 *HMS Venturer*의 수중 대 수중 *U-864* 격침 작전일지, 그리고 TNA Kew PREM 3 *Project Habakkuk* 원문 기술보고서(P3-S5·P3-S8) 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom / Royal Navy 편)",
+      "author": "Roger Chesneau (Ed.) / N. J. M. Campbell / H. T. Lenton",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "원문 영국 전함·항모·호위항모 제원표 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom / Royal Navy 편)",
+        "작성 주체": "Roger Chesneau (Ed.) / N. J. M. Campbell / H. T. Lenton",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "원문 영국 전함·항모·호위항모 제원표 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Nelson to Vanguard: Warship Design and Development 1923–1945 (및 The Grand Fleet)",
+      "author": "D. K. Brown (RCNC — 왕립해군 조함국 출신 해군사학자)",
+      "date": "2000",
+      "url_or_id": "Chatham Publishing, ISBN 1-86176-136-8",
+      "locator": "원문 장갑비행갑판·KGV·Hood·CVE 조함 분석 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Nelson to Vanguard: Warship Design and Development 1923–1945 (및 The Grand Fleet)",
+        "작성 주체": "D. K. Brown (RCNC — 왕립해군 조함국 출신 해군사학자)",
+        "작성일": "2000",
+        "URL 또는 식별자": "Chatham Publishing, ISBN 1-86176-136-8",
+        "페이지·표·문서번호": "원문 장갑비행갑판·KGV·Hood·CVE 조함 분석 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The War at Sea 1939–1945 (Vols. I–III, History of the Second World War, UK Military Series)",
+      "author": "Stephen W. Roskill",
+      "date": "1954 ~ 1961",
+      "url_or_id": "HMSO (영국 공식 해전 정사)",
+      "locator": "원문 개전 보유·손실·전역별 주력함 배치표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vols. I–III, History of the Second World War, UK Military Series)",
+        "작성 주체": "Stephen W. Roskill",
+        "작성일": "1954 ~ 1961",
+        "URL 또는 식별자": "HMSO (영국 공식 해전 정사)",
+        "페이지·표·문서번호": "원문 개전 보유·손실·전역별 주력함 배치표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "British Battleships of World War Two: The Development and Technical History of the Royal Navy's Battleships and Battlecruisers from 1911 to 1946",
+      "author": "Alan Raven & John Roberts",
+      "date": "1976",
+      "url_or_id": "Arms and Armour Press / Naval Institute Press, ISBN 0-87021-817-4",
+      "locator": "원문 전함·순양전함 대개장·무장·장갑 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "British Battleships of World War Two: The Development and Technical History of the Royal Navy's Battleships and Battlecruisers from 1911 to 1946",
+        "작성 주체": "Alan Raven & John Roberts",
+        "작성일": "1976",
+        "URL 또는 식별자": "Arms and Armour Press / Naval Institute Press, ISBN 0-87021-817-4",
+        "페이지·표·문서번호": "원문 전함·순양전함 대개장·무장·장갑 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "British Carrier Aviation: The Evolution of the Ships and their Aircraft / British Aircraft Carriers: Design, Development and Service Histories",
+      "author": "Norman Friedman / David Hobbs",
+      "date": "1988 / 2013",
+      "url_or_id": "Naval Institute Press / Seaforth Publishing (ISBN 978-1-84832-138-0)",
+      "locator": "원문 Ark Royal·Illustrious·Implacable·Colossus·CVE·MAC선 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "British Carrier Aviation: The Evolution of the Ships and their Aircraft / British Aircraft Carriers: Design, Development and Service Histories",
+        "작성 주체": "Norman Friedman / David Hobbs",
+        "작성일": "1988 / 2013",
+        "URL 또는 식별자": "Naval Institute Press / Seaforth Publishing (ISBN 978-1-84832-138-0)",
+        "페이지·표·문서번호": "원문 Ark Royal·Illustrious·Implacable·Colossus·CVE·MAC선 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The British Pacific Fleet: The Royal Navy's Most Powerful Strike Force (BPF 장갑항모·KGV급 1945 태평양 작전 검증)",
+      "author": "David Hobbs",
+      "date": "2011",
+      "url_or_id": "Seaforth Publishing, ISBN 978-1-84832-048-2",
+      "locator": "원문 1945 오키나와 가미카제 피탄·복구 기록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The British Pacific Fleet: The Royal Navy's Most Powerful Strike Force (BPF 장갑항모·KGV급 1945 태평양 작전 검증)",
+        "작성 주체": "David Hobbs",
+        "작성일": "2011",
+        "URL 또는 식별자": "Seaforth Publishing, ISBN 978-1-84832-048-2",
+        "페이지·표·문서번호": "원문 1945 오키나와 가미카제 피탄·복구 기록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Escort Carriers of the Royal Navy & Merchant Aircraft Carriers (MAC-ships / CAM-ships) / Admiralty Naval Staff Histories",
+      "author": "Kenneth Poolman / David Hobbs / Admiralty (TNA Kew ADM 186 / ADM 234)",
+      "date": "1972 ~ 2003",
+      "url_or_id": "Seaforth / TNA Kew ADM 시리즈",
+      "locator": "원문 CVE 44척·MAC 19척·CAM 35척 편성·손실표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Escort Carriers of the Royal Navy & Merchant Aircraft Carriers (MAC-ships / CAM-ships) / Admiralty Naval Staff Histories",
+        "작성 주체": "Kenneth Poolman / David Hobbs / Admiralty (TNA Kew ADM 186 / ADM 234)",
+        "작성일": "1972 ~ 2003",
+        "URL 또는 식별자": "Seaforth / TNA Kew ADM 시리즈",
+        "페이지·표·문서번호": "원문 CVE 44척·MAC 19척·CAM 35척 편성·손실표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Imperial War Museums (IWM) Photographic Archive — Royal Navy Capital Ships & Aircraft Carriers Collection",
+      "author": "Imperial War Museums (IWM, London)",
+      "date": "1939 ~ 1945",
+      "url_or_id": "IWM Collections (A / FL / GM 시리즈 공식 해군 사진 카탈로그)",
+      "locator": "개별 함정 IWM 사진 카탈로그 ID 원문 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Imperial War Museums (IWM) Photographic Archive — Royal Navy Capital Ships & Aircraft Carriers Collection",
+        "작성 주체": "Imperial War Museums (IWM, London)",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "IWM Collections (A / FL / GM 시리즈 공식 해군 사진 카탈로그)",
+        "페이지·표·문서번호": "개별 함정 IWM 사진 카탈로그 ID 원문 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom — Cruisers & Destroyers 편)",
+      "author": "Roger Chesneau (Ed.) / H. T. Lenton",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "원문 순양함·구축함 함급별 제원·손실표 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom — Cruisers & Destroyers 편)",
+        "작성 주체": "Roger Chesneau (Ed.) / H. T. Lenton",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "원문 순양함·구축함 함급별 제원·손실표 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Nelson to Vanguard: Warship Design and Development 1923–1945 (및 Atlantic Escorts)",
+      "author": "D. K. Brown (RCNC)",
+      "date": "2000",
+      "url_or_id": "Chatham Publishing, ISBN 1-86176-136-8",
+      "locator": "원문 Town·Dido·J/K/N·War Emergency·Hunt급 조함 분석 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Nelson to Vanguard: Warship Design and Development 1923–1945 (및 Atlantic Escorts)",
+        "작성 주체": "D. K. Brown (RCNC)",
+        "작성일": "2000",
+        "URL 또는 식별자": "Chatham Publishing, ISBN 1-86176-136-8",
+        "페이지·표·문서번호": "원문 Town·Dido·J/K/N·War Emergency·Hunt급 조함 분석 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "British Cruisers of World War Two / British Cruisers: Two World Wars and After",
+      "author": "Alan Raven & John Roberts / Norman Friedman",
+      "date": "1980 / 2010",
+      "url_or_id": "Arms and Armour Press / Seaforth Publishing (ISBN 978-1-84832-078-9)",
+      "locator": "원문 County·Leander·Town·Crown Colony·Dido·Abdiel 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "British Cruisers of World War Two / British Cruisers: Two World Wars and After",
+        "작성 주체": "Alan Raven & John Roberts / Norman Friedman",
+        "작성일": "1980 / 2010",
+        "URL 또는 식별자": "Arms and Armour Press / Seaforth Publishing (ISBN 978-1-84832-078-9)",
+        "페이지·표·문서번호": "원문 County·Leander·Town·Crown Colony·Dido·Abdiel 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The War at Sea 1939–1945 (Vols. I–III, UK Official Naval History)",
+      "author": "Stephen W. Roskill",
+      "date": "1954 ~ 1961",
+      "url_or_id": "HMSO (영국 공식 해전 정사)",
+      "locator": "원문 라플라타·마타판·크레타·몰타·바렌츠해·노스케이프 전사 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vols. I–III, UK Official Naval History)",
+        "작성 주체": "Stephen W. Roskill",
+        "작성일": "1954 ~ 1961",
+        "URL 또는 식별자": "HMSO (영국 공식 해전 정사)",
+        "페이지·표·문서번호": "원문 라플라타·마타판·크레타·몰타·바렌츠해·노스케이프 전사 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "British Destroyers & Frigates: The Second World War and After / British and Empire Warships of the Second World War",
+      "author": "Norman Friedman / H. T. Lenton",
+      "date": "1998 / 2006",
+      "url_or_id": "Greenhill Books / Chatham Publishing (ISBN 978-1-86176-267-2)",
+      "locator": "원문 V/W·A~I·Tribal·J~M·O~Z·C·Battle·Hunt·Town급 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "British Destroyers & Frigates: The Second World War and After / British and Empire Warships of the Second World War",
+        "작성 주체": "Norman Friedman / H. T. Lenton",
+        "작성일": "1998 / 2006",
+        "URL 또는 식별자": "Greenhill Books / Chatham Publishing (ISBN 978-1-86176-267-2)",
+        "페이지·표·문서번호": "원문 V/W·A~I·Tribal·J~M·O~Z·C·Battle·Hunt·Town급 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Destroyers of World War Two: An International Encyclopedia / Naval Weapons of World War Two (영국 6인치·5.25인치·4.7인치·4.5인치 포술 제원)",
+      "author": "M. J. Whitley / John Campbell",
+      "date": "1985 / 1988",
+      "url_or_id": "Arms and Armour Press / Naval Institute Press",
+      "locator": "원문 함포·어뢰·전시 긴급건조 구축함 제원 및 하구로 해전 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Destroyers of World War Two: An International Encyclopedia / Naval Weapons of World War Two (영국 6인치·5.25인치·4.7인치·4.5인치 포술 제원)",
+        "작성 주체": "M. J. Whitley / John Campbell",
+        "작성일": "1985 / 1988",
+        "URL 또는 식별자": "Arms and Armour Press / Naval Institute Press",
+        "페이지·표·문서번호": "원문 함포·어뢰·전시 긴급건조 구축함 제원 및 하구로 해전 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Ships of Canada's Naval Forces 1910–2002 / Royal Australian Navy 1939–1945 (영연방 RCN/RAN/RNZN 순양함·구축함 운용)",
+      "author": "Ken Macpherson & Ron Barrie / G. Hermon Gill",
+      "date": "1957 ~ 2002",
+      "url_or_id": "Vanwell Publishing / Australian War Memorial",
+      "locator": "원문 캐나다 Tribal·Town급 및 호주 County·Leander·V/W급 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Ships of Canada's Naval Forces 1910–2002 / Royal Australian Navy 1939–1945 (영연방 RCN/RAN/RNZN 순양함·구축함 운용)",
+        "작성 주체": "Ken Macpherson & Ron Barrie / G. Hermon Gill",
+        "작성일": "1957 ~ 2002",
+        "URL 또는 식별자": "Vanwell Publishing / Australian War Memorial",
+        "페이지·표·문서번호": "원문 캐나다 Tribal·Town급 및 호주 County·Leander·V/W급 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Admiralty Naval Staff Histories (TNA Kew ADM 186 / ADM 234) & Imperial War Museums (IWM) Photographic Archive",
+      "author": "Admiralty / IWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew ADM 시리즈 · IWM Collections (A / FL 시리즈)",
+      "locator": "원문 손실 집계 대장 및 개별 함정 IWM 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Admiralty Naval Staff Histories (TNA Kew ADM 186 / ADM 234) & Imperial War Museums (IWM) Photographic Archive",
+        "작성 주체": "Admiralty / IWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew ADM 시리즈 · IWM Collections (A / FL 시리즈)",
+        "페이지·표·문서번호": "원문 손실 집계 대장 및 개별 함정 IWM 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom — Sloops, Frigates, Corvettes, Submarines, Coastal & Amphibious 편)",
+      "author": "Roger Chesneau (Ed.) / H. T. Lenton",
+      "date": "1980",
+      "url_or_id": "Conway Maritime Press, ISBN 0-85177-146-7",
+      "locator": "원문 대잠호위함·잠수함·연안정·미완성함 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 (United Kingdom — Sloops, Frigates, Corvettes, Submarines, Coastal & Amphibious 편)",
+        "작성 주체": "Roger Chesneau (Ed.) / H. T. Lenton",
+        "작성일": "1980",
+        "URL 또는 식별자": "Conway Maritime Press, ISBN 0-85177-146-7",
+        "페이지·표·문서번호": "원문 대잠호위함·잠수함·연안정·미완성함 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Nelson to Vanguard: Warship Design and Development 1923–1945 & Atlantic Escorts: Ships, Weapons & Tactics in World War II",
+      "author": "D. K. Brown (RCNC)",
+      "date": "2000 / 2007",
+      "url_or_id": "Chatham / Seaforth Publishing (ISBN 978-1-84415-702-0)",
+      "locator": "원문 Flower·River·Loch·Vanguard·Lion·Habakkuk 조함 분석 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Nelson to Vanguard: Warship Design and Development 1923–1945 & Atlantic Escorts: Ships, Weapons & Tactics in World War II",
+        "작성 주체": "D. K. Brown (RCNC)",
+        "작성일": "2000 / 2007",
+        "URL 또는 식별자": "Chatham / Seaforth Publishing (ISBN 978-1-84415-702-0)",
+        "페이지·표·문서번호": "원문 Flower·River·Loch·Vanguard·Lion·Habakkuk 조함 분석 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The War at Sea 1939–1945 (Vols. I–III, History of the Second World War, UK Military Series)",
+      "author": "Stephen W. Roskill",
+      "date": "1954 ~ 1961",
+      "url_or_id": "HMSO (영국 공식 해전 정사)",
+      "locator": "원문 왕립해군 함종별 전시 총 보유·신조·손실 최종 결산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vols. I–III, History of the Second World War, UK Military Series)",
+        "작성 주체": "Stephen W. Roskill",
+        "작성일": "1954 ~ 1961",
+        "URL 또는 식별자": "HMSO (영국 공식 해전 정사)",
+        "페이지·표·문서번호": "원문 왕립해군 함종별 전시 총 보유·신조·손실 최종 결산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "British Destroyers & Frigates / British Sloops & Corvettes / Escort Vessels of the Royal Navy (Black Swan · River · Loch · Captain · Flower · Castle)",
+      "author": "Norman Friedman / Arnold Hague / H. T. Lenton",
+      "date": "1993 ~ 2006",
+      "url_or_id": "World Ship Society / Chatham Publishing",
+      "locator": "원문 U-Boot 격침 기록·Captain급 78척·Flower급 총량 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "British Destroyers & Frigates / British Sloops & Corvettes / Escort Vessels of the Royal Navy (Black Swan · River · Loch · Captain · Flower · Castle)",
+        "작성 주체": "Norman Friedman / Arnold Hague / H. T. Lenton",
+        "작성일": "1993 ~ 2006",
+        "URL 또는 식별자": "World Ship Society / Chatham Publishing",
+        "페이지·표·문서번호": "원문 U-Boot 격침 기록·Captain급 78척·Flower급 총량 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "British Submarines at War 1939–1945 / The British Submarine / Above Us the Waves (S·T·U/V급 및 X-Craft·Chariot 실전 기록)",
+      "author": "Alastair Mars / Paul Kemp / C. E. T. Warren & James Benson",
+      "date": "1953 ~ 2001",
+      "url_or_id": "Cassell / Naval Institute Press / Osprey",
+      "locator": "원문 잠수함 74~76척 손실 명단·Upholder·Venturer·X-Craft 작전 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "British Submarines at War 1939–1945 / The British Submarine / Above Us the Waves (S·T·U/V급 및 X-Craft·Chariot 실전 기록)",
+        "작성 주체": "Alastair Mars / Paul Kemp / C. E. T. Warren & James Benson",
+        "작성일": "1953 ~ 2001",
+        "URL 또는 식별자": "Cassell / Naval Institute Press / Osprey",
+        "페이지·표·문서번호": "원문 잠수함 74~76척 손실 명단·Upholder·Venturer·X-Craft 작전 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Allied Coastal Forces of World War II (Vols. I–II) / Allied Landing Craft of World War Two / British Minesweepers (Fairmile · LST · LCT · Algerine)",
+      "author": "John Lambert & Al Ross / Norman Friedman / Peter Elliott",
+      "date": "1990 ~ 2002",
+      "url_or_id": "Conway Maritime Press / Naval Institute Press",
+      "locator": "원문 MTB/MGB·소해정·LST/LCT 건조·공여 수량 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Allied Coastal Forces of World War II (Vols. I–II) / Allied Landing Craft of World War Two / British Minesweepers (Fairmile · LST · LCT · Algerine)",
+        "작성 주체": "John Lambert & Al Ross / Norman Friedman / Peter Elliott",
+        "작성일": "1990 ~ 2002",
+        "URL 또는 식별자": "Conway Maritime Press / Naval Institute Press",
+        "페이지·표·문서번호": "원문 MTB/MGB·소해정·LST/LCT 건조·공여 수량 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Ships of Canada's Naval Forces 1910–2002 / North Atlantic Run (캐나다 RCN 대서양 호위함·코르벳·프리깃)",
+      "author": "Ken Macpherson & Ron Barrie / Marc Milner",
+      "date": "1985 / 2002",
+      "url_or_id": "Vanwell Publishing / University of Toronto Press",
+      "locator": "원문 캐나다 건조 Flower·River·Castle·Bangor·Algerine 척수 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Ships of Canada's Naval Forces 1910–2002 / North Atlantic Run (캐나다 RCN 대서양 호위함·코르벳·프리깃)",
+        "작성 주체": "Ken Macpherson & Ron Barrie / Marc Milner",
+        "작성일": "1985 / 2002",
+        "URL 또는 식별자": "Vanwell Publishing / University of Toronto Press",
+        "페이지·표·문서번호": "원문 캐나다 건조 Flower·River·Castle·Bangor·Algerine 척수 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Admiralty Naval Staff Histories (TNA Kew ADM 186 / ADM 234 / PREM 3 Habakkuk 파일) & Imperial War Museums (IWM) Photographic Archive",
+      "author": "Admiralty / War Cabinet / IWM",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew ADM·PREM 시리즈 · IWM Collections (A / FL 시리즈)",
+      "locator": "원문 최종 손실 통계 및 개별 함정 IWM 사진 카탈로그 ID 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part3",
+        "drive_url": "https://docs.google.com/document/d/10CsX0VVMLwqxCQV573L1lvBzNkk7MGv7bUFXtWdHYrw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Admiralty Naval Staff Histories (TNA Kew ADM 186 / ADM 234 / PREM 3 Habakkuk 파일) & Imperial War Museums (IWM) Photographic Archive",
+        "작성 주체": "Admiralty / War Cabinet / IWM",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew ADM·PREM 시리즈 · IWM Collections (A / FL 시리즈)",
+        "페이지·표·문서번호": "원문 최종 손실 통계 및 개별 함정 IWM 사진 카탈로그 ID 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-299",
+      "doc_id": "GB_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part1",
+        "drive_url": "https://docs.google.com/document/d/1ujMiUN_GCNFRz0ZYeITWPVDnPigAo9QjeJhsv2eptEg/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-299",
+      "doc_id": "GB_03-naval-vessels",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_03-naval-vessels_part2",
+        "drive_url": "https://docs.google.com/document/d/1heBYBMkOkREzDh1xoSL0w0gT7WtEkzGZ-xf_2cwMw5I/edit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-768",
+  "registered_date": "2026-12-24",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part1",
+  "topic": "이탈리아 암호·SIGINT·레이더·수중음향 1차 사료 및 생산·탑재량 원문 대조",
+  "detail": "C-38m 총생산량 및 1941-06 블레츨리 파크 해독 세부 경위, SIM 블랙 코드 탈취 일자·해독 전문 건수, EC-3/ter Gufo(함정 탑재 12~15척 vs 공장 완성 20~30기+)·EC-3/bis Folaga(25~30기 vs 40~50기) 최종 탑재 대장, SAFAR P.600 고속 항주 유효거리(공칭 2,000~2,500m vs 실전 1,000m 미만) 및 보급률 대조",
+  "method": "USMM 공식 전사, UK TNA HW/ADM 시리즈, RIEC 리보르노 보고서 및 Santoni·Greene/Massignani·O'Hara·Hinsley 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-768_verified.md"
+}

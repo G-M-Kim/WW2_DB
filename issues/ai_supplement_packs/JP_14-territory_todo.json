@@ -1,0 +1,234 @@
+{
+  "doc_id": "JP_14-territory",
+  "seq": 102,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/14-territory.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_14-territory",
+      "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "f6d85491bdffcf6f"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-678",
+      "doc_id": "JP_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-678: 1940년 내각통계국 《일본제국통계연감》 및 국세조사 원표(e-Stat/NDL)를 직접 열람하여 내지(47도부현별, 특히 치시마 열도 세부 도서별 면적)·조선·대만·가라후토·관동주·남양군도 실측 면적의 소수점·단위(방리→km² 환산) 정밀 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-679",
+      "doc_id": "JP_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-679: 1941-11-26 대본영 육·해군 '점령지 군정 실시에 관한 중앙협정' 원문(JACAR) 및 1942년 상반기 중국·동남아 점령지별 실질 통제 면적(약 740만 vs 800만 km²)의 1차 군사지리 원표 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-680",
+      "doc_id": "JP_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-680: 1943 카이로 선언, 1945 얄타 대일 비밀협정, 1945 포츠담 선언 제8항, 1946-01-29 SCAPIN-677 전문 및 1951 샌프란시스코 평화조약 제2·3조(UN Treaty Series Vol. 136) 공식 원문 직접 열람·조항 페이지 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-681",
+      "doc_id": "JP_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-681: 1953 아마미 군도·1968 오가사와라 제도·1972 오키나와 반환 협정 및 전후 잔존 영토 분쟁(북방 4도 5,036 km²·독도 FRUS 1951 러스크 서한·센카쿠 1895 각의 결정)의 1차 외교 문서 원문 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "昭和15年国勢調査報告 · 日本帝国統計年鑑 (제59회)",
+      "author": "일본 내각통계국",
+      "date": "1940~1941",
+      "url_or_id": "국립국회도서관(NDL) 디지털컬렉션 / e-Stat",
+      "locator": "내지(382,545 km²)·조선(220,788)·대만(35,961)·가라후토(36,090)·관동주(3,462)·남양군도(2,149) 실측 면적 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "昭和15年国勢調査報告 · 日本帝国統計年鑑 (제59회)",
+        "작성 주체": "일본 내각통계국",
+        "작성일": "1940~1941",
+        "URL 또는 식별자": "국립국회도서관(NDL) 디지털컬렉션 / e-Stat",
+        "페이지·표·문서번호": "내지(382,545 km²)·조선(220,788)·대만(35,961)·가라후토(36,090)·관동주(3,462)·남양군도(2,149) 실측 면적 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "戦史叢書 (대본영 육·해군부 · 남방군정 · 절대국방권 편) & The Rising Sun",
+      "author": "방위청 방위연수소 전사실 / John Toland",
+      "date": "1966~1980 / 1970",
+      "url_or_id": "朝雲新聞社 / Random House",
+      "locator": "1941-11-26 육·해군 남방 군정 분할 중앙협정 및 1942년 최대 점령 면적·1943-09 절대국방권 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "戦史叢書 (대본영 육·해군부 · 남방군정 · 절대국방권 편) & The Rising Sun",
+        "작성 주체": "방위청 방위연수소 전사실 / John Toland",
+        "작성일": "1966~1980 / 1970",
+        "URL 또는 식별자": "朝雲新聞社 / Random House",
+        "페이지·표·문서번호": "1941-11-26 육·해군 남방 군정 분할 중앙협정 및 1942년 최대 점령 면적·1943-09 절대국방권 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Cairo Declaration (1943) · Yalta Agreement (1945) · Potsdam Declaration (1945) · Treaty of Peace with Japan (San Francisco, 1951)",
+      "author": "연합국 수뇌부 / 미 국무부 (FRUS)",
+      "date": "1943~1951",
+      "url_or_id": "UN Treaty Series Vol. 136 / Avalon Project",
+      "locator": "카이로 선언, 얄타 대일 비밀협정, 포츠담 선언 제8항, 샌프란시스코 조약 제2·3조 공식 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Cairo Declaration (1943) · Yalta Agreement (1945) · Potsdam Declaration (1945) · Treaty of Peace with Japan (San Francisco, 1951)",
+        "작성 주체": "연합국 수뇌부 / 미 국무부 (FRUS)",
+        "작성일": "1943~1951",
+        "URL 또는 식별자": "UN Treaty Series Vol. 136 / Avalon Project",
+        "페이지·표·문서번호": "카이로 선언, 얄타 대일 비밀협정, 포츠담 선언 제8항, 샌프란시스코 조약 제2·3조 공식 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Racing the Enemy: Stalin, Truman, and the Surrender of Japan & The Northern Territories Dispute",
+      "author": "Tsuyoshi Hasegawa (하세가와 쓰요시)",
+      "date": "2005 / 1998",
+      "url_or_id": "Harvard Univ. Press / UC Berkeley",
+      "locator": "1945-08~09 소련군 남사할린·쿠릴(북방 4도 약 5,036 km²) 점령 및 1951 샌프란시스코 조약 치시마 범위 논쟁 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Racing the Enemy: Stalin, Truman, and the Surrender of Japan & The Northern Territories Dispute",
+        "작성 주체": "Tsuyoshi Hasegawa (하세가와 쓰요시)",
+        "작성일": "2005 / 1998",
+        "URL 또는 식별자": "Harvard Univ. Press / UC Berkeley",
+        "페이지·표·문서번호": "1945-08~09 소련군 남사할린·쿠릴(북방 4도 약 5,036 km²) 점령 및 1951 샌프란시스코 조약 치시마 범위 논쟁 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Japan's Total Empire / Embracing Defeat / Kaigun",
+      "author": "Louise Young / John W. Dower / David Evans & Mark Peattie",
+      "date": "1998 / 1999 / 1997",
+      "url_or_id": "UC Press / W. W. Norton / Naval Institute Press",
+      "locator": "만주국(130.3만 km²)·남양군도 위임통치령 군사화·남방 군정 분할 및 1945~72 오키나와 반환사 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Japan's Total Empire / Embracing Defeat / Kaigun",
+        "작성 주체": "Louise Young / John W. Dower / David Evans & Mark Peattie",
+        "작성일": "1998 / 1999 / 1997",
+        "URL 또는 식별자": "UC Press / W. W. Norton / Naval Institute Press",
+        "페이지·표·문서번호": "만주국(130.3만 km²)·남양군도 위임통치령 군사화·남방 군정 분할 및 1945~72 오키나와 반환사 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "SCAPIN-677 (1946-01-29, Governmental and Administrative Separation of Certain Outlying Areas from Japan) & 샌프란시스코 조약 초안·러스크 서한 사료",
+      "author": "연합군 최고사령부(SCAP) / 미 국무부(FRUS 1951 Vol. VI)",
+      "date": "1946-01-29 / 1951",
+      "url_or_id": "NARA RG 331 / FRUS 1951 Vol. VI",
+      "locator": "SCAPIN-677 제3·6항 원문(독도·오키나와·남쿠릴 제외 명시) 및 1951-08-10 러스크 서한·센카쿠 시정권 반환 협정(1971) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1BAGmdfZK1HwtPoGe6EEihTofcZQ3RbP3lkJ0oMqsLP8/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "SCAPIN-677 (1946-01-29, Governmental and Administrative Separation of Certain Outlying Areas from Japan) & 샌프란시스코 조약 초안·러스크 서한 사료",
+        "작성 주체": "연합군 최고사령부(SCAP) / 미 국무부(FRUS 1951 Vol. VI)",
+        "작성일": "1946-01-29 / 1951",
+        "URL 또는 식별자": "NARA RG 331 / FRUS 1951 Vol. VI",
+        "페이지·표·문서번호": "SCAPIN-677 제3·6항 원문(독도·오키나와·남쿠릴 제외 명시) 및 1951-08-10 러스크 서한·센카쿠 시정권 반환 협정(1971) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

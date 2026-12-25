@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-384",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_14-territory",
+  "topic": "1941~1952 아프리카 영국 군정(BMA) 관할 경계 및 1941 영·소 이란 분할선 원문 대조",
+  "detail": "에리트레아·이탈리아령 소말릴란드·리비아(키레나이카·트리폴리타니아) 영국 군정(BMA) 관할 경계 및 1941-08 영·소 이란 공동진주 분할선(남부 영국 구역) 원문 미대조",
+  "method": "영국 아프리카 군정 정사(Rennell of Rodd, S5) 및 TNA Kew(WO 230) 1차 공문서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-384_verified.md"
+}

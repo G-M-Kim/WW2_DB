@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-239",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_12-population",
+  "topic": "1940년 프랑스 전역 정규군 전사자 및 제2차 세계대전 프랑스 전체 인명 손실 부문별 대조",
+  "detail": "1940년 전역 전사자 전통 공식 집계 약 90,000~92,000명 vs SHD 전산화 재검증 58,000~65,000명(확장 최대 85,000명); 전체 직접 전쟁 사망자 약 55만~60만 명 vs 간접 초과사망·출생결손 포함 인구학적 총손실 약 110만~140만 명",
+  "method": "실종자·비전투사·포로수용소 초기 사망자 분리 여부 및 직접 전쟁사망 대 간접 초과사망 집계 범위 차이. SHD 개인별 전사자 데이터베이스 및 INSEE·INED 1차 통계 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/12-population.md",
+  "canonical_md_path": "content/track_b_countries/france/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-239_verified.md"
+}

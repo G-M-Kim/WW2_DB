@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-673",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_12-population",
+  "topic": "1944~1945년 본토 도시 소개(학동 130만·이재민 850~900만) 및 전후 인양(625~629만 귀환·재일 조선인 귀환/잔류) 1차 통계 원표 대조",
+  "detail": "도쿄(-52.5%)·오사카(-41.5%) 인구 급감, 해외 잔류 일본인 660만 중 귀환 625~629만·재일 조선인 130~140만 귀환/60만 잔류 연도별·출발지별 원표 미열람",
+  "method": "GHQ SCAP 통계 및 후생성 인양원호청 1차 통계 원표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/12-population.md",
+  "canonical_md_path": "content/track_b_countries/japan/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-673_verified.md"
+}

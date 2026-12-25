@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-565",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_21-naval-doctrine",
+  "topic": "JANAC 일본 상선 격침 톤수(전시 800만+ vs JANAC 확정 480~530만t) 및 Mark 14 어뢰 3중 결함 시정일 대조",
+  "detail": "전시 미 잠수함장 보고 약 800만~1,000만 톤 vs JANAC(1947) 500 GRT 이상 상선 약 1,113~1,178척(약 480만~530만 톤, 군함 합산 약 530~560만 톤); Mark 14/Mk 6 결함(심도 1942-08·자기 1943-06·접촉 1943-09) 약 20~21개월 지속",
+  "method": "1947년 JANAC 공식 보고서 및 Clay Blair 《Silent Victory》(S3) 원문 표 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-states/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-565_verified.md"
+}

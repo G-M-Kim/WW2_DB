@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-390",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_16-industrial-centers-start",
+  "topic": "Barlow Report(Cmd. 6153)·Board of Trade 1935 센서스·CSO(S1·S6) 본토 18개 공업단지 고용·생산 비중 원문 대조",
+  "detail": "그레이터 런던·웨스트미들랜즈·랭커셔 전체 제조업 고용(S8: 런던 120만+, 랭커셔 50만+) vs 군수·중공업 직접 고용(S2·S3) 편차 40~55%; 1939년 조강(1,322만t)·석탄(2.31억t) 권역별 점유율 2차 인용 상태로 수록",
+  "method": "Barlow Report(Cmd. 6153, S8)·Board of Trade 1935 생산센서스·CSO Statistical Digest(S1·S6) 원문 표 직접 열람 후 열람 상태 및 정밀 비중 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-390_verified.md"
+}

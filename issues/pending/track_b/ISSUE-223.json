@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-223",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_09-scientific-personnel_part1",
+  "topic": "비시 반유대법 해직 과학자 규모, 네엘 함선 소자 적용 척수, 카르미유 1941 SNS 제11번 문항 천공 누락 1차 문서 및 골드슈미트 시카고 기록 대조",
+  "detail": "1940~41년 비시 반유대법 해직 대학 교원 150~200여 명(공교육 전체 1,100~1,300+명) 집계 범위, 1940년 네엘 자기기뢰 소자 적용 함정 척수, 카르미유 1941년 SNS 천공 사보타주 동기·구명 효과 및 1942년 골드슈미트 시카고 플루토늄 분리 기록 검증 필요",
+  "method": "CNRS·Archives nationales·INSEE·SHD Marine 및 시카고 야금연구소 1차 문서 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-223_verified.md"
+}

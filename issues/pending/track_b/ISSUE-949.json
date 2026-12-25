@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-949",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_12-population",
+  "topic": "SU_12-population 소련 인구사·전시 인명손실 핵심 학술서(Polyakov·ADKh·Krivosheev·Ellman·Polian·Arad·Snyder) 원문 대조",
+  "detail": "S1(Polyakov/Zhiromskaya 1937·1939 인구조사), S2(Tolts/Wheatcroft), S3(Andreev/Darskii/Kharkova ADKh 1993), S4(Barber/Harrison), S5(Krivosheev), S6(Ellman/Maksudov·Haynes), S7(Polian), S8(Evdokimov), S9(Arad), S10(Snyder), S11(Zemskov), S12(Davies/Wheatcroft), S13(Harrison), S16(Reid/1959 인구조사) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·학술지 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/12-population.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-949_verified.md"
+}

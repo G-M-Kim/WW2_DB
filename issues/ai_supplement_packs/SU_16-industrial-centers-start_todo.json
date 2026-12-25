@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_16-industrial-centers-start",
+  "seq": 148,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/16-industrial-centers-start.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_16-industrial-centers-start",
+      "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "504177996f34ad57"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-961",
+      "doc_id": "SU_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-961] (원문검증필요) S1~S16 수록 2차 인용 학술서(Barber/Harrison·Voznesenskii·Kravchenko·Samuelson·Svirin·Novikov·Mukhin·Reid·Rohwer·Kotkin·Zaloga·Gregory·Yergin)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-962",
+      "doc_id": "SU_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-962] (수치불일치) SU-IND-15(몰로톱스크·노릴스크·보르쿠타 1941-06 순수 조업 인원 vs NKVD 건설 인력) 및 SU-IND-16(리가·탈린·리보프·비아위스토크 1940~41 루블 환산 생산액)의 정량 사료 확보를 통한 null 해소 여부 검토 및 SU-IND-01~14 개별 공업단지 1941-06 정확한 공장 수·노동자 수 1차 원장 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-963",
+      "doc_id": "SU_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-963] (아카이브검증필요) RGAE Fond 4372(고스플란)·Fond 1562(ЦСУ 1940~1941 지역별 공업 센서스 원장) 및 각 군수인민위원회 1941년 6월 1일 기준 공장 배치·생산능력 보고서 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Soviet Home Front, 1941–1945 / Народное хозяйство СССР в 1940–1945 гг.",
+      "author": "John Barber, Mark Harrison / Госкомстат СССР",
+      "date": "1991 / 1990",
+      "url_or_id": "Longman / Moskva",
+      "locator": "1940~1941-06 권역별 공업 비중(유럽 65~70%·모스크바 20%+·돈바스 55~63%·우랄 20%+) 및 고용 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Народное хозяйство СССР в 1940–1945 гг.",
+        "작성 주체": "John Barber, Mark Harrison / Госкомстат СССР",
+        "작성일": "1991 / 1990",
+        "URL 또는 식별자": "Longman / Moskva",
+        "페이지·표·문서번호": "1940~1941-06 권역별 공업 비중(유럽 65~70%·모스크바 20%+·돈바스 55~63%·우랄 20%+) 및 고용 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+      "author": "Mark Harrison",
+      "date": "1996",
+      "url_or_id": "Cambridge University Press",
+      "locator": "1940~1941 소련 전체 산업 노동자(1,100~1,300만)·전력·철강·군수 생산 거점 비중 계량 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+        "작성 주체": "Mark Harrison",
+        "작성일": "1996",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "1940~1941 소련 전체 산업 노동자(1,100~1,300만)·전력·철강·군수 생산 거점 비중 계량 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Economics of World War II: Six Great Powers in International Comparison",
+      "author": "Mark Harrison (ed.)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "7대 참전국 개전 시점 공업 잠재력·규모 비교 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Economics of World War II: Six Great Powers in International Comparison",
+        "작성 주체": "Mark Harrison (ed.)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "7대 참전국 개전 시점 공업 잠재력·규모 비교 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Экономика СССР в годы Великой Отечественной войны / Военная экономика СССР",
+      "author": "N. A. Voznesenskii / G. S. Kravchenko",
+      "date": "1947 / 1970",
+      "url_or_id": "Gospolitizdat / Voenizdat",
+      "locator": "1941년 하반기 모스크바 498개·우랄 667개·서시베리아 240~300개·중앙아시아 ~300개 공장 소개 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Экономика СССР в годы Великой Отечественной войны / Военная экономика СССР",
+        "작성 주체": "N. A. Voznesenskii / G. S. Kravchenko",
+        "작성일": "1947 / 1970",
+        "URL 또는 식별자": "Gospolitizdat / Voenizdat",
+        "페이지·표·문서번호": "1941년 하반기 모스크바 498개·우랄 667개·서시베리아 240~300개·중앙아시아 ~300개 공장 소개 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Tankograd: The Formation of a Soviet Company Town / Броневой щит Сталина",
+      "author": "Lennart Samuelson / M. N. Svirin",
+      "date": "2011 / 2006",
+      "url_or_id": "Palgrave Macmillan / Yauza",
+      "locator": "레닌그라드 키로프(ЛКЗ)·하르코프 제183/75·스탈린그라드 СТЗ·우랄 ЧТЗ/УЗТМ/УВЗ 1941-06 개전 시점 설비·고용 규모 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Tankograd: The Formation of a Soviet Company Town / Броневой щит Сталина",
+        "작성 주체": "Lennart Samuelson / M. N. Svirin",
+        "작성일": "2011 / 2006",
+        "URL 또는 식별자": "Palgrave Macmillan / Yauza",
+        "페이지·표·문서번호": "레닌그라드 키로프(ЛКЗ)·하르코프 제183/75·스탈린그라드 СТЗ·우랄 ЧТЗ/УЗТМ/УВЗ 1941-06 개전 시점 설비·고용 규모 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Оружие Победы / Энциклопедия отечественной артиллерии",
+      "author": "V. N. Novikov (ed.) / A. B. Shirokorad",
+      "date": "1985 / 2000",
+      "url_or_id": "Mashinostroenie / Harvest",
+      "locator": "모스크바·고리키 제92·스탈린그라드 바리카디·툴라·이제프스크·몰로토프 제172 개전 시점 화포/소화기 거점 현황 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Оружие Победы / Энциклопедия отечественной артиллерии",
+        "작성 주체": "V. N. Novikov (ed.) / A. B. Shirokorad",
+        "작성일": "1985 / 2000",
+        "URL 또는 식별자": "Mashinostroenie / Harvest",
+        "페이지·표·문서번호": "모스크바·고리키 제92·스탈린그라드 바리카디·툴라·이제프스크·몰로토프 제172 개전 시점 화포/소화기 거점 현황 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "История отечественной авиапромышленности / Red Phoenix Rising",
+      "author": "M. Yu. Mukhin / Von Hardesty, Ilya Grinberg",
+      "date": "2006 / 2012",
+      "url_or_id": "ROSSPEN / Univ. Press of Kansas",
+      "locator": "모스크바 제1/22/24/39/84·보로네시 제18·고리키 제21·리빈스크 제26·카잔 제124·사라토프 제292·노보시비르스크 제153·콤소몰스크 제126 1941-06 가동 현황 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "История отечественной авиапромышленности / Red Phoenix Rising",
+        "작성 주체": "M. Yu. Mukhin / Von Hardesty, Ilya Grinberg",
+        "작성일": "2006 / 2012",
+        "URL 또는 식별자": "ROSSPEN / Univ. Press of Kansas",
+        "페이지·표·문서번호": "모스크바 제1/22/24/39/84·보로네시 제18·고리키 제21·리빈스크 제26·카잔 제124·사라토프 제292·노보시비르스크 제153·콤소몰스크 제126 1941-06 가동 현황 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Leningrad: The Epic Siege of World War II, 1941–1944 / Промышленность Ленинграда в 1941 г.",
+      "author": "Anna Reid / A. R. Dzeniskevich",
+      "date": "2011 / 1995",
+      "url_or_id": "Walker & Co. / Nauka",
+      "locator": "1941-06 레닌그라드 공업 노동자(55~65만)·300+ 대형 기업·92개 기업 초기 소개 및 중전차/조선/광학 비중 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Leningrad: The Epic Siege of World War II, 1941–1944 / Промышленность Ленинграда в 1941 г.",
+        "작성 주체": "Anna Reid / A. R. Dzeniskevich",
+        "작성일": "2011 / 1995",
+        "URL 또는 식별자": "Walker & Co. / Nauka",
+        "페이지·표·문서번호": "1941-06 레닌그라드 공업 노동자(55~65만)·300+ 대형 기업·92개 기업 초기 소개 및 중전차/조선/광학 비중 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Stalin's Ocean-going Fleet / Судостроение СССР",
+      "author": "Jürgen Rohwer, Mikhail Monakov / V. P. Kuzin",
+      "date": "2001 / 1996",
+      "url_or_id": "Frank Cass / Sudostroenie",
+      "locator": "레닌그라드(제189/190/194)·니콜라예프(제198/200)·몰로톱스크(제402)·콤소몰스크(제199) 1941-06 건조 능력 비중 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Stalin's Ocean-going Fleet / Судостроение СССР",
+        "작성 주체": "Jürgen Rohwer, Mikhail Monakov / V. P. Kuzin",
+        "작성일": "2001 / 1996",
+        "URL 또는 식별자": "Frank Cass / Sudostroenie",
+        "페이지·표·문서번호": "레닌그라드(제189/190/194)·니콜라예프(제198/200)·몰로톱스크(제402)·콤소몰스크(제199) 1941-06 건조 능력 비중 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Magnetic Mountain / Донбасс и Урал в 1940–1941 гг.",
+      "author": "Stephen Kotkin / G. D. Komkov",
+      "date": "1995 / 1975",
+      "url_or_id": "Univ. of California Press / Nauka",
+      "locator": "돈바스-드네프르(아조프스탈·자포로지스탈·크리보이로크)·스탈린그라드 크라스니 옥탸브리·우랄 ММК·쿠즈바스 КМК 1941-06 제철 역량 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Magnetic Mountain / Донбасс и Урал в 1940–1941 гг.",
+        "작성 주체": "Stephen Kotkin / G. D. Komkov",
+        "작성일": "1995 / 1975",
+        "URL 또는 식별자": "Univ. of California Press / Nauka",
+        "페이지·표·문서번호": "돈바스-드네프르(아조프스탈·자포로지스탈·크리보이로크)·스탈린그라드 크라스니 옥탸브리·우랄 ММК·쿠즈바스 КМК 1941-06 제철 역량 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Советская алюминиевая промышленность / Минерально-сырьевая база СССР",
+      "author": "M. Yu. Mukhin / A. E. Fersman",
+      "date": "2006 / 1945",
+      "url_or_id": "ROSSPEN / Nauka",
+      "locator": "자포로지예·볼호프·우랄 UAZ 알루미늄 제련 비중 및 카자흐 발하시/침켄트/켐피르사이 1941-06 초기 가동 현황 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Советская алюминиевая промышленность / Минерально-сырьевая база СССР",
+        "작성 주체": "M. Yu. Mukhin / A. E. Fersman",
+        "작성일": "2006 / 1945",
+        "URL 또는 식별자": "ROSSPEN / Nauka",
+        "페이지·표·문서번호": "자포로지예·볼호프·우랄 UAZ 알루미늄 제련 비중 및 카자흐 발하시/침켄트/켐피르사이 1941-06 초기 가동 현황 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Soviet Tanks and Combat Vehicles / T-34 Mythical Weapon",
+      "author": "Steven J. Zaloga / Robert Michulec",
+      "date": "1984 / 2006",
+      "url_or_id": "Arms and Armour / Airconnection",
+      "locator": "1941-06 하르코프 제183·제75공장 및 스탈린그라드 СТЗ의 T-34·V-2 디젤엔진 생산 분담 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Soviet Tanks and Combat Vehicles / T-34 Mythical Weapon",
+        "작성 주체": "Steven J. Zaloga / Robert Michulec",
+        "작성일": "1984 / 2006",
+        "URL 또는 식별자": "Arms and Armour / Airconnection",
+        "페이지·표·문서번호": "1941-06 하르코프 제183·제75공장 및 스탈린그라드 СТЗ의 T-34·V-2 디젤엔진 생산 분담 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "История промышленности синтетического каучука СССР",
+      "author": "V. M. Sobolev",
+      "date": "1954",
+      "url_or_id": "Khimiya",
+      "locator": "야로슬라블 SK-1·보로네시 SK-2·예프레모프 SK-3·카잔 SK-4 1941-06 생산 비중 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "История промышленности синтетического каучука СССР",
+        "작성 주체": "V. M. Sobolev",
+        "작성일": "1954",
+        "URL 또는 식별자": "Khimiya",
+        "페이지·표·문서번호": "야로슬라블 SK-1·보로네시 SK-2·예프레모프 SK-3·카잔 SK-4 1941-06 생산 비중 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "The Economics of Forced Labor: The Soviet Gulag (베지먠라그·노릴라그·보르쿠트라그)",
+      "author": "Paul R. Gregory, Valery Lazarev (eds.)",
+      "date": "2003",
+      "url_or_id": "Hoover Institution Press",
+      "locator": "쿠이비셰프 베지먠카 착공(1940.8) 및 몰로톱스크·노릴스크·보르쿠타·콤소몰스크 NKVD 건설 인력 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "The Economics of Forced Labor: The Soviet Gulag (베지먠라그·노릴라그·보르쿠트라그)",
+        "작성 주체": "Paul R. Gregory, Valery Lazarev (eds.)",
+        "작성일": "2003",
+        "URL 또는 식별자": "Hoover Institution Press",
+        "페이지·표·문서번호": "쿠이비셰프 베지먠카 착공(1940.8) 및 몰로톱스크·노릴스크·보르쿠타·콤소몰스크 NKVD 건설 인력 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "The Prize / Oil and War",
+      "author": "Daniel Yergin / Robert Goralski",
+      "date": "1991 / 1987",
+      "url_or_id": "Simon & Schuster / Morrow",
+      "locator": "1941-06 바쿠(71.5%)·그로즈니(10~11%)·마이코프(7%) 카프카스 석유·정유 복합지대 생산 비중 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "The Prize / Oil and War",
+        "작성 주체": "Daniel Yergin / Robert Goralski",
+        "작성일": "1991 / 1987",
+        "URL 또는 식별자": "Simon & Schuster / Morrow",
+        "페이지·표·문서번호": "1941-06 바쿠(71.5%)·그로즈니(10~11%)·마이코프(7%) 카프카스 석유·정유 복합지대 생산 비중 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국립경제아카이브 (РГАЭ / RGAE — 고스플란 Fond 4372 · ЦСУ 1940~41 지역별 공업 센서스 원장)",
+      "author": "RGAE (Москва)",
+      "date": "1940~1941",
+      "url_or_id": "RGAE Fond 4372 · 1562 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "1941년 6월 시점 주(Область)·도시별 공업 고용 인원 및 생산액 1차 원장, 신규 병합지(발트·갈리치아) 및 NKVD 직할지 통계 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Vy2ge_iGCnwT0c3fkH9HR-k6nmXnyg1Jhfaz5yi7vUw/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국립경제아카이브 (РГАЭ / RGAE — 고스플란 Fond 4372 · ЦСУ 1940~41 지역별 공업 센서스 원장)",
+        "작성 주체": "RGAE (Москва)",
+        "작성일": "1940~1941",
+        "URL 또는 식별자": "RGAE Fond 4372 · 1562 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "1941년 6월 시점 주(Область)·도시별 공업 고용 인원 및 생산액 1차 원장, 신규 병합지(발트·갈리치아) 및 NKVD 직할지 통계 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

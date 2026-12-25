@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-598",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part3",
+  "topic": "잠수함 총운용 척수·해방함/어뢰정 완공 경계·코류/카이류/카이텐/신요 생산량 및 상선 격침·카이텐 전과 대조",
+  "detail": "해군 잠수함 174~190 vs 광의 200척+(독일 양도 U보트·육군 마루유 산입 여부), 병형 해방함 53~56척·전체 해방함 166~175척, 어뢰정 240~300척+, 코류(~115)·카이류(215~224)·카이텐(400~420)·신요(~6,197 vs 육군 마루레 합산 8~9,000+), 상선 격침(JANAC 184척/90.7만t) 및 카이텐 격침(2척 vs 당대 과다보고) 편차",
+  "method": "종전 직전 미인도/반제품 판정 기준, 독일 접수 U보트·노획 개조 해방함·육군 선박부대 산입 기준 및 당대 전시 과다보고와 전후 JANAC 교차검증 괴리 1차 사료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-598_verified.md"
+}

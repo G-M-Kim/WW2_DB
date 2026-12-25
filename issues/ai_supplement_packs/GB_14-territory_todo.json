@@ -1,0 +1,269 @@
+{
+  "doc_id": "GB_14-territory",
+  "seq": 58,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/14-territory.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_14-territory",
+      "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "9d333bb1ca29d109"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-382",
+      "doc_id": "GB_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-382] UK Board of Trade 《Statistical Abstract for the British Empire》(S1) 및 Colonial/Dominions Office List(S7) 원문 대조를 통한 1939년 6대 법적 지위별(본토·왕실속령·자치령·인도·직할식민지/보호령·위임령) 정확 면적(평방마일→km² 환산 기준) 및 남극 영유권 주장지 경계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-383",
+      "doc_id": "GB_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-383] 1938-04-25 영국-아일랜드 협정(조약 항구 반환 조항, S3) 및 1940-09-02 영·미 구축함-기지 협정(8개 거점 99년 임대 교환각서, TNA Kew FO 371 / DO 35, S7) 원문 텍스트와 구체적 기지 면적·관할권 조항 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-384",
+      "doc_id": "GB_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-384] 영국 아프리카 군정 공식 정사(Rennell of Rodd, S5) 및 TNA Kew(WO 230) 원문 대조를 통한 1941~1952년 에리트레아·이탈리아령 소말릴란드·리비아(키레나이카·트리폴리타니아) 영국 군정(BMA) 관할 경계와 1941년 영·소 이란 공동진주 분할선(남부 영국 구역) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-385",
+      "doc_id": "GB_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-385] 1944~1945년 유럽자문위원회(EAC) 의정서 및 포츠담 협정 원문(TNA Kew FO 1030, S6·S7) 대조를 통한 독일 영국 점령지(British Zone, 약 97,700km² · 1946년 프로이센 해체 및 주 재편), 오스트리아 영국 점령지(슈타이어마르크·케른텐) 및 1945-09 동남아 SEAC 임시 진주(인도차이나 남부·네덜란드령 동인도) 작전 경계선 원문 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Statesman's Year-Book (1939–1946) & Statistical Abstract for the British Empire (1929–1938 / 1936–1945)",
+      "author": "Macmillan / UK Board of Trade (HMSO)",
+      "date": "1939 ~ 1947",
+      "url_or_id": "HMSO / Macmillan",
+      "locator": "1939년 6대 법적 지위별 영토 면적(본토 24.4만·자치령·인도·식민지·위임령) 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Statesman's Year-Book (1939–1946) & Statistical Abstract for the British Empire (1929–1938 / 1936–1945)",
+        "작성 주체": "Macmillan / UK Board of Trade (HMSO)",
+        "작성일": "1939 ~ 1947",
+        "URL 또는 식별자": "HMSO / Macmillan",
+        "페이지·표·문서번호": "1939년 6대 법적 지위별 영토 면적(본토 24.4만·자치령·인도·식민지·위임령) 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Oxford History of the British Empire (Vol. IV: The Twentieth Century) & The British Empire and the Second World War",
+      "author": "Judith M. Brown & Wm. Roger Louis (Eds.) / Ashley Jackson",
+      "date": "1999 / 2006",
+      "url_or_id": "Oxford Univ. Press / Hambledon Continuum",
+      "locator": "6대 법적 영토 분류·1940 구축함-기지 협정·전시 상실 및 1946~49 해체 과정 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Oxford History of the British Empire (Vol. IV: The Twentieth Century) & The British Empire and the Second World War",
+        "작성 주체": "Judith M. Brown & Wm. Roger Louis (Eds.) / Ashley Jackson",
+        "작성일": "1999 / 2006",
+        "URL 또는 식별자": "Oxford Univ. Press / Hambledon Continuum",
+        "페이지·표·문서번호": "6대 법적 영토 분류·1940 구축함-기지 협정·전시 상실 및 1946~49 해체 과정 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Ireland and the Second World War (1938 조약 항구 반환 및 도니골 회랑) & The Constitutional Structure of the Commonwealth",
+      "author": "Brian Girvin / K. C. Wheare",
+      "date": "1960 / 2006",
+      "url_or_id": "Oxford Univ. Press / Allen Lane",
+      "locator": "1938-04 아일랜드 3대 조약항구 반환 협정 원문·1931 웨스트민스터 헌장 조항 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Ireland and the Second World War (1938 조약 항구 반환 및 도니골 회랑) & The Constitutional Structure of the Commonwealth",
+        "작성 주체": "Brian Girvin / K. C. Wheare",
+        "작성일": "1960 / 2006",
+        "URL 또는 식별자": "Oxford Univ. Press / Allen Lane",
+        "페이지·표·문서번호": "1938-04 아일랜드 3대 조약항구 반환 협정 원문·1931 웨스트민스터 헌장 조항 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Imperialism and Decolonisation / India's Partition & The End of Empire (1945–1949)",
+      "author": "John Darwin / Yasmin Khan",
+      "date": "1988 / 2007",
+      "url_or_id": "Macmillan / Yale Univ. Press",
+      "locator": "1947-08 인도/파키스탄 분단·1948 버마/실론/팔레스타인·1949 뉴펀들랜드/런던선언 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Imperialism and Decolonisation / India's Partition & The End of Empire (1945–1949)",
+        "작성 주체": "John Darwin / Yasmin Khan",
+        "작성일": "1988 / 2007",
+        "URL 또는 식별자": "Macmillan / Yale Univ. Press",
+        "페이지·표·문서번호": "1947-08 인도/파키스탄 분단·1948 버마/실론/팔레스타인·1949 뉴펀들랜드/런던선언 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "History of the Second World War: UK Military Series (Grand Strategy / War Against Japan / British Military Administration of Occupied Territories in Africa 1941–1947)",
+      "author": "J. R. M. Butler / S. Woodburn Kirby / Lord Rennell of Rodd",
+      "date": "1948 ~ 1976",
+      "url_or_id": "HMSO (영국 공식 군사·군정 정사)",
+      "locator": "채널제도 피점령·아이슬란드/페로/이란/마다가스카르 예방점령·아프리카 BMA 군정 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "History of the Second World War: UK Military Series (Grand Strategy / War Against Japan / British Military Administration of Occupied Territories in Africa 1941–1947)",
+        "작성 주체": "J. R. M. Butler / S. Woodburn Kirby / Lord Rennell of Rodd",
+        "작성일": "1948 ~ 1976",
+        "URL 또는 식별자": "HMSO (영국 공식 군사·군정 정사)",
+        "페이지·표·문서번호": "채널제도 피점령·아이슬란드/페로/이란/마다가스카르 예방점령·아프리카 BMA 군정 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Control Commission for Germany (British Element) & Britain and the Occupation of Germany/Austria (1945–1949)",
+      "author": "Anne Deighton / Barbara Marshall / UK Foreign Office",
+      "date": "1990 ~ 2000",
+      "url_or_id": "Macmillan / Oxford Univ. Press",
+      "locator": "1945-05 독일 영국 점령지(97,700km²·2,230만 명)·오스트리아 영국 점령지·트리에스테 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Control Commission for Germany (British Element) & Britain and the Occupation of Germany/Austria (1945–1949)",
+        "작성 주체": "Anne Deighton / Barbara Marshall / UK Foreign Office",
+        "작성일": "1990 ~ 2000",
+        "URL 또는 식별자": "Macmillan / Oxford Univ. Press",
+        "페이지·표·문서번호": "1945-05 독일 영국 점령지(97,700km²·2,230만 명)·오스트리아 영국 점령지·트리에스테 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The National Archives (TNA Kew CO 323 · DO 35 Dominions Office · FO 371 · WO 230 BMA · FO 1030 CCG/BE)",
+      "author": "Colonial Office / Dominions Office / Foreign Office / War Office",
+      "date": "1938 ~ 1949",
+      "url_or_id": "TNA Kew CO 323 · DO 35 · WO 230 · FO 1030",
+      "locator": "원문 조약서(1938 아일랜드·1940 대미 기지)·BMA/CCG 점령지 경계 의정서 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1JmfFANQgZ0LNR_N1E-VfdR_ZnEU56ElGNkbgMtq3lMw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The National Archives (TNA Kew CO 323 · DO 35 Dominions Office · FO 371 · WO 230 BMA · FO 1030 CCG/BE)",
+        "작성 주체": "Colonial Office / Dominions Office / Foreign Office / War Office",
+        "작성일": "1938 ~ 1949",
+        "URL 또는 식별자": "TNA Kew CO 323 · DO 35 · WO 230 · FO 1030",
+        "페이지·표·문서번호": "원문 조약서(1938 아일랜드·1940 대미 기지)·BMA/CCG 점령지 경계 의정서 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

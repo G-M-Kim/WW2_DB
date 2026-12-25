@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-375",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_12-population",
+  "topic": "영국 정규군 전투사망(26.4만) vs 전체 군사사망(38.3만) 및 상선선원 사망자(3.0만 vs 3.6만) 대조",
+  "detail": "1946 Cmd. 6832 전투사망(264,443명) vs CWGC 전체 군사사망(383,600~383,800명) 차액 내역 및 상선선원 순직자(30,248 vs 36,749명 — 라스카르·식민지 선원 포함 비중) 기준 차이",
+  "method": "Cmd. 6832 백서(S5)·CSO(S1)·CWGC 최신 데이터베이스 원문 대조로 세부 군종·국적별 내역 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/12-population.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-375_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-381",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_13-historical-place-names",
+  "topic": "독일 점령 채널제도 올더니 수용소 지명 및 PLUTO(Bambi·Dumbo)·멀베리 세부 좌표 원문 대조",
+  "detail": "1940~45 독일 점령 채널제도(Festung Kanalinseln) 올더니 섬 나치 강제수용소(Lager Sylt 등 4개소) 공식 지명·희생자 기록 및 1944 PLUTO(Bambi·Dumbo)·멀베리(Selsey·Dungeness→Port Winston) 원문 좌표 미대조",
+  "method": "TNA Kew(WO 199·CAB 106) 및 Bunting(S5)·UK Military Series(S6) 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-381_verified.md"
+}

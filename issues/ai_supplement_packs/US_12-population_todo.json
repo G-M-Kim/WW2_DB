@@ -1,0 +1,241 @@
+{
+  "doc_id": "US_12-population",
+  "seq": 78,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/12-population.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_12-population",
+      "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "edebf7ce0ed60200"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-528",
+      "doc_id": "US_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-528: 1940년 제16차 미국 인구조사(16th Census Vol. I–IV) 및 《Historical Statistics of the United States》(S1) 원문 표 직접 열람으로 본토·알래스카·하와이·필리핀·푸에르토리코 인구 및 1939~1946년 연도별 조출생률·사망률·주별 순이동(캘리포니아 691만→934만 등) 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-529",
+      "doc_id": "US_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-529: 선발징병청 4차 보고서(S3) 및 BLS 《Handbook of Labor Statistics》(S4) 원표 직접 대조로 병역 등록(4,900~5,000만)·징집(1,011만)·4-F 탈락(500~520만)·연도별 실업률(14.6%→1.2%)·여성 취업자 순증(500~650만) 및 브라세로(농업·철도 구분) 정밀 수치 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-530",
+      "doc_id": "US_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-530: CRS 보고서 RL32492 및 미 육군부 AGO 1953년 보고서(S5) 원문 직접 대조로 군종별 전투·비전투 사망자(405,399명), 해안경비대(1,917명) 합산/분리 기준, USAAF 단독 사망자(약 8.8만 명) 및 유럽(1.1%) vs 태평양(33~40%) 미군 포로 사망률 원표 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-531",
+      "doc_id": "US_12-population",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-531: 미 상선단 전시 사망자(초기 5,662~6,000명 vs 현대 보정 8,400~9,521명), 1940~45년 제2차 흑인 대이주 순이동 규모(70만~100만 명) 및 필리핀 연방 전시 희생자 추산(50만~100만 명) 1차 원문 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Sixteenth Census of the United States: 1940 (Population, Vol. I–IV) & Historical Statistics of the United States: Colonial Times to 1970",
+      "author": "U.S. Bureau of the Census",
+      "date": "1942~1943 / 1975",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "1940년 본토 131,669,275명·준주/해외령·인종·성비·1939~46 연도별 추계 및 출생률 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Sixteenth Census of the United States: 1940 (Population, Vol. I–IV) & Historical Statistics of the United States: Colonial Times to 1970",
+        "작성 주체": "U.S. Bureau of the Census",
+        "작성일": "1942~1943 / 1975",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "1940년 본토 131,669,275명·준주/해외령·인종·성비·1939~46 연도별 추계 및 출생률 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Freedom from Fear: The American People in Depression and War, 1929–1945 & Home Front U.S.A.",
+      "author": "David M. Kennedy / Allan M. Winkler",
+      "date": "1999 / 1986",
+      "url_or_id": "Oxford Univ. Press / Harlan Davidson",
+      "locator": "90개 사단 도박·4-F 탈락률·리벳공 로지 600만·브라세로·제2차 흑인 대이주·1943 디트로이트 폭동·베이비붐 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Freedom from Fear: The American People in Depression and War, 1929–1945 & Home Front U.S.A.",
+        "작성 주체": "David M. Kennedy / Allan M. Winkler",
+        "작성일": "1999 / 1986",
+        "URL 또는 식별자": "Oxford Univ. Press / Harlan Davidson",
+        "페이지·표·문서번호": "90개 사단 도박·4-F 탈락률·리벳공 로지 600만·브라세로·제2차 흑인 대이주·1943 디트로이트 폭동·베이비붐 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Selective Service and Victory (4th Report of the Director of Selective Service) & The Procurement and Training of Ground Combat Troops (CMH Green Book)",
+      "author": "Selective Service System / Robert R. Palmer 외 (CMH)",
+      "date": "1948",
+      "url_or_id": "U.S. Government Printing Office / U.S. Army CMH",
+      "locator": "병역 등록 4,900~5,000만·징집 1,011만·4-F 500~520만·소수집단/여성 군 복무 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Selective Service and Victory (4th Report of the Director of Selective Service) & The Procurement and Training of Ground Combat Troops (CMH Green Book)",
+        "작성 주체": "Selective Service System / Robert R. Palmer 외 (CMH)",
+        "작성일": "1948",
+        "URL 또는 식별자": "U.S. Government Printing Office / U.S. Army CMH",
+        "페이지·표·문서번호": "병역 등록 4,900~5,000만·징집 1,011만·4-F 500~520만·소수집단/여성 군 복무 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Handbook of Labor Statistics & Monthly Labor Review (1940–1946) & Bracero History Archive",
+      "author": "U.S. Bureau of Labor Statistics (BLS) / Smithsonian NMAH",
+      "date": "1947 / 상시",
+      "url_or_id": "U.S. Dept. of Labor / GPO",
+      "locator": "1940~45년 총노동력·실업률(14.6%→1.2%)·여성 취업자(1,200→1,950만)·브라세로 22~30만 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Handbook of Labor Statistics & Monthly Labor Review (1940–1946) & Bracero History Archive",
+        "작성 주체": "U.S. Bureau of Labor Statistics (BLS) / Smithsonian NMAH",
+        "작성일": "1947 / 상시",
+        "URL 또는 식별자": "U.S. Dept. of Labor / GPO",
+        "페이지·표·문서번호": "1940~45년 총노동력·실업률(14.6%→1.2%)·여성 취업자(1,200→1,950만)·브라세로 22~30만 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "American War and Military Operations Casualties: Lists and Statistics (CRS Report RL32492) & Army Battle Casualties and Nonbattle Deaths in World War II",
+      "author": "Congressional Research Service (CRS) / U.S. War Department AGO",
+      "date": "2020 개정 / 1953",
+      "url_or_id": "U.S. Congress / Department of the Army",
+      "locator": "미군 총복무 16,112,566명·총사망 405,399명(전투 291,557/비전투 113,842)·부상 670,846명·포로 130,201명 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "American War and Military Operations Casualties: Lists and Statistics (CRS Report RL32492) & Army Battle Casualties and Nonbattle Deaths in World War II",
+        "작성 주체": "Congressional Research Service (CRS) / U.S. War Department AGO",
+        "작성일": "2020 개정 / 1953",
+        "URL 또는 식별자": "U.S. Congress / Department of the Army",
+        "페이지·표·문서번호": "미군 총복무 16,112,566명·총사망 405,399명(전투 291,557/비전투 113,842)·부상 670,846명·포로 130,201명 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "World War II Casualties (National WWII Museum Research Starters) & U.S. Merchant Marine Casualties (MARAD / Coast Guard Records)",
+      "author": "National WWII Museum / U.S. Maritime Administration",
+      "date": "상시 갱신",
+      "url_or_id": "National WWII Museum / MARAD",
+      "locator": "미 상선단 사망(8,400~9,521명·3.9%)·해안경비대 1,917명·본토 민간인 및 필리핀 연방 50~100만 희생 분리 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_12-population",
+        "drive_url": "https://docs.google.com/document/d/13eOG1_6G2Yt8PYPp74EXEcK1Ry4c8ivb3F8d7MwA-1E/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "World War II Casualties (National WWII Museum Research Starters) & U.S. Merchant Marine Casualties (MARAD / Coast Guard Records)",
+        "작성 주체": "National WWII Museum / U.S. Maritime Administration",
+        "작성일": "상시 갱신",
+        "URL 또는 식별자": "National WWII Museum / MARAD",
+        "페이지·표·문서번호": "미 상선단 사망(8,400~9,521명·3.9%)·해안경비대 1,917명·본토 민간인 및 필리핀 연방 50~100만 희생 분리 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

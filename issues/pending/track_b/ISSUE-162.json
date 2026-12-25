@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-162",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_02-other-armored-vehicles",
+  "topic": "FR_02-other-armored-vehicles 수록 23개 항목(제식 17개+시제품 6개) 아카이브 사진 식별자 미확인",
+  "detail": "본 문서 수록 23개 항목의 프랑스 ECPAD, 독일 Bundesarchiv, 미국 NARA, 영국 IWM 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제. ECPAD·Bundesarchiv·NARA·IWM 디지털 카탈로그 원문 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/france/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-162_verified.md"
+}

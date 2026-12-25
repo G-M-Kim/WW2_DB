@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-047",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part3",
+  "topic": "점령지(체코·프랑스·네덜란드) 전시 생산분과 전후 현지 생산 경계 및 수출·면허 대수 교차검증",
+  "detail": "Fi 156(2,867~3,000+), Ar 96(2,891~3,500), Bü 181(약 3,400), Si 204(약 1,216), Do 24(독일용 218~220/전체 279)의 전시 반제품 전후 완조립 경계 및 Bü 131·Fw 44·Ar 196 동맹·중립국 면허·수출 대수 미확정",
+  "method": "체코(Avia·Letov·Aero·Zlín·Mráz)·프랑스(Amiot·Morane-Saulnier·SNCASO·SNCAC)·네덜란드(Fokker·Aviolanda) 공장 기록 및 RLM 수출 장부 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-047_verified.md"
+}

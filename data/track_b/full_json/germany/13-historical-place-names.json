@@ -1,0 +1,1384 @@
+{
+  "meta": {
+    "doc_id": "DE_13-historical-place-names",
+    "seq": 13,
+    "track": "B",
+    "country_code": "DE",
+    "country_slug": "germany",
+    "category_no": "13",
+    "category_name": "당시 기준 지명",
+    "github_path": "germany/13-historical-place-names.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-16",
+    "sha256": "21d3f379e2d31a74",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 6,
+    "unverified_source_count": 6,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-112",
+      "ISSUE-113",
+      "ISSUE-114",
+      "ISSUE-115"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "DE_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit",
+        "doc_last_modified": "2026-12-16",
+        "sha256": "21d3f379e2d31a74"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:42Z"
+  },
+  "title": "DE_13-historical-place-names: 독일 당시 기준 지명 (Germany: Historical Place Names, Administrative Units & Strategic Geography)",
+  "anchors": [
+    {
+      "anchor_id": "tb-de-13-1-조사-범위-지명-표기-원칙-및-타-카테고리-경계",
+      "level": "2",
+      "heading": "1. 조사 범위, 지명 표기 원칙 및 타 카테고리 경계"
+    },
+    {
+      "anchor_id": "tb-de-13-1-1-카테고리-경계-기준-de-13-vs-de-14-de-12-de-16-19",
+      "level": "3",
+      "heading": "1.1 카테고리 경계 기준 (DE_13 vs DE_14 / DE_12 / DE_16~19)"
+    },
+    {
+      "anchor_id": "tb-de-13-1-2-ww2-archive-지명-표기-기준-당시-명칭-우선-현대-명칭-병기-원칙",
+      "level": "3",
+      "heading": "1.2 WW2_Archive 지명 표기 기준 (당시 명칭 우선 · 현대 명칭 병기 원칙)"
+    },
+    {
+      "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+      "level": "2",
+      "heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표"
+    },
+    {
+      "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+      "level": "2",
+      "heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표"
+    },
+    {
+      "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+      "level": "2",
+      "heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표"
+    },
+    {
+      "anchor_id": "tb-de-13-5-나치-독일-광역-행정구역-l-nder-reichsgaue-대관구-gau-f8f9ff",
+      "level": "2",
+      "heading": "5. 나치 독일 광역 행정구역(Länder · Reichsgaue · 대관구 Gau) 및 점령지 통치기구 명칭 대조표"
+    },
+    {
+      "anchor_id": "tb-de-13-6-전략-방어선-교통축-관점의-역사-지리-종합-평가-및-타-카테고리-교차참조",
+      "level": "2",
+      "heading": "6. 전략 방어선 · 교통축 관점의 역사 지리 종합 평가 및 타 카테고리 교차참조"
+    },
+    {
+      "anchor_id": "tb-de-13-6-1-전시-주요-전략-방어선-지리-명칭과-작전적-의의",
+      "level": "3",
+      "heading": "6.1 전시 주요 전략 방어선 · 지리 명칭과 작전적 의의"
+    },
+    {
+      "anchor_id": "tb-de-13-6-2-타-카테고리-교차참조-목록",
+      "level": "3",
+      "heading": "6.2 타 카테고리 교차참조 목록"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-de-13-1-조사-범위-지명-표기-원칙-및-타-카테고리-경계\"></a>\n## 1. 조사 범위, 지명 표기 원칙 및 타 카테고리 경계\n\n<a id=\"tb-de-13-1-1-카테고리-경계-기준-de-13-vs-de-14-de-12-de-16-19\"></a>\n### 1.1 카테고리 경계 기준 (DE_13 vs DE_14 / DE_12 / DE_16~19)\n\n- 본 문서(DE_13-historical-place-names) 수록 범위: 제2차 세계대전 시기(1933~1945) 나치 독일 본토(구제국 Altreich), 1938~1941년 병합·직할 편입 영토, 그리고 주요 점령지 통치기구에서 공식 사용된 **당시 독일어 행정구역 명칭 및 주요 도시·요새·군수·보급 거점 지명**을 현대 대응 명칭(국명·원어·한글)과 대조하여 수록한다. 특히 ① 1936~1938년 나치 정권의 슬라브·발트 어원 지명 강제 독일화(Ortsnamenverdeutschung), ② 1939~1941년 점령·병합지 강제 개명, ③ 1945년 오데르-나이세선 확정과 포츠담 협정에 따른 동부 상실지 지명의 폴란드어·러시아어·리투아니아어 전환 이력, ④ 군사작전·보급·철도·방어선 관점의 전략적 중요성을 체계적으로 정리한다.\n\n- 타 카테고리 분리 범위: 영토 변동별 실측 면적(km²)과 국제법상 국경·괴뢰국·군정·민정 점령지 경계는 [참조: DE_14-territory]에, 지역별 총인구 및 전후 피난·추방 인구 통계는 [참조: DE_12-population]에, 개별 공업단지와 육·해·공군 기지의 1~10 규모 평가는 [참조: DE_16-industrial-centers-start]~[참조: DE_19-naval-bases-start]에 주수록한다.\n\n<a id=\"tb-de-13-1-2-ww2-archive-지명-표기-기준-당시-명칭-우선-현대-명칭-병기-원칙\"></a>\n### 1.2 WW2_Archive 지명 표기 기준 (당시 명칭 우선 · 현대 명칭 병기 원칙)\n\n- **당시 공식 명칭 우선 원칙:** 제2차 세계대전 작전 기록, 일차 사료, 연표 서술과의 정합성을 위해 1939~1945년 당시에 통용되던 공식 독일어 지명을 1차 표제어로 사용한다(예: Breslau, Königsberg, Stettin, Danzig, Litzmannstadt).\n\n- **현대 대응 명칭 필수 병기:** 1945년 이후 국경 변경·체제 전환으로 명칭이나 소속 국가가 바뀐 지명은 반드시 현대 공식 명칭과 국가를 함께 표시한다(예: 브레슬라우[현 폴란드 브로츠와프, Wrocław], 쾨니히스베르크[현 러시아 칼리닌그라드, Kaliningrad]).\n\n- **강제 독일화 지명 비판 표기:** 나치 정권이 점령지 민족 말살·게르만화 정책의 일환으로 강제 부여한 단명 지명(예: Gotenhafen ← Gdynia, Litzmannstadt ← Łódź, Heydebreck ← Kandrzin)은 원주민 고유 지명 및 개명 일자를 반드시 병기하여 나치 선전 용어가 무비판적으로 통용되지 않도록 구분한다.\n\n- **당시 명칭 부재·변동 시 별도 표시:** 1938~1945년 당시 독립 시(Stadt) 지위가 없거나 전후 신설·개명된 명칭(예: Wolfsburg ← 당시 Stadt des KdF-Wagens, Salzgitter ← 당시 Watenstedt-Salzgitter)은 현대 명칭 부여 사유와 개명 연도를 별도 표시한다.\n\n<a id=\"tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표\"></a>\n## 2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표\n\n1945년 7~8월 포츠담 협정으로 오데르-나이세선(Oder-Neiße-Linie) 동쪽 구제국 영토(동프로이센·포메른 동부·동브란덴부르크·슐레지엔 대부분 — 1937년 독일 영토의 약 24%)가 폴란드 및 소련(칼리닌그라드주) 관할로 이관되면서, 이 지역 수천 개 도시·마을의 독일어 지명이 폴란드어·러시아어로 전면 교체되었다 (출처: S1, S3, S4).\n\n| 당시 공식 지명 (원어 / 한글) | 당시 소속 행정구역 | 현대 대응 명칭 (원어 / 국가) | 지명 변경 이력 | 군사작전 · 보급 거점으로서의 전략적 중요성 |\n| --- | --- | --- | --- | --- |\n| Königsberg (쾨니히스베르크) | 프로이센 동프로이센주 (Ostpreußen) 주도 | Kaliningrad (칼리닌그라드 / 러시아) | 1945-04 소련 점령 후 1946-07-04 소련 최고회의 간부회의장 미하일 칼리닌을 기려 개명 | 동프로이센의 정치·군사·철도 중심지이자 발트해 부동항 배후 거점. 1944-08 영국 공군 대폭격으로 도심 파괴, 1945-01~04-09 요새화(Festung Königsberg) 공방전 끝 함락 |\n| Pillau (필라우) | 프로이센 동프로이센주 (잠란트 반도) | Baltiysk (발티스크 / 러시아) | 1946년 소련 칼리닌그라드주 편입과 함께 발트해 군항 명칭으로 개명 | 쾨니히스베르크 외항이자 독일 해군 잠수함 훈련·보급 핵심 부동항. 1945-01~04 '한니발 작전' 당시 동프로이센 피난민·장병 수십만 명의 최후 해상 탈출 관문 |\n| Tilsit (틸지트) & Insterburg (인스터부르크) | 프로이센 동프로이센주 동북부 | Sovetsk (소베츠크) & Chernyakhovsk (체르냐홉스크 / 러시아) | 1946년 소련 개명(인스터부르크는 1945-02 동프로이센 공세 중 전사한 소련 제3벨라루스전선군 사령관 체르냐홉스키 장군을 기림) | 틸지트는 네만강 도하·리투아니아 접경 철도 관문; 인스터부르크는 동프로이센 내륙 핵심 철도 분기점이자 1945-01 소련군 동프로이센 돌파전의 주요 공략 목표 |\n| Rastenburg (라스텐부르크) | 프로이센 동프로이센주 마주렌 | Kętrzyn (켕트신 / 폴란드) | 1946년 폴란드 역사가 보이치에흐 켕트신스키를 기려 개명 | 인근 괴를리츠(Görlitz, 현 Gierłoż) 삼림에 1941-06~1944-11 히틀러의 동부전선 총통 대본영 **'늑대의 소굴(Wolfsschanze)'**과 OKH 마우어발트 본부 위치(1944-07-20 암살 미수 현장) |\n| Allenstein (알렌슈타인) & Elbing (엘빙) | 프로이센 동프로이센주 남서부 | Olsztyn (올슈틴) & Elbląg (엘블롱크 / 폴란드) | 1945년 폴란드 편입과 함께 역사적 폴란드어 지명 공식 채택 | 알렌슈타인은 동프로이센 남부 철도 허브; 엘빙은 비스툴라 석호 군수조선(Schichau)·교통 요충지로 1945-01 소련군이 엘빙에 도달하며 동프로이센 육로 완전 차단 |\n| Marienburg (마리엔부르크) | 동프로이센 → 1939-10 단치히-서프로이센 편입 | Malbork (말보르크 / 폴란드) | 1945년 폴란드 복귀 후 역사적 명칭 말보르크 복원 | 베를린-쾨니히스베르크 간 '동부철도(Ostbahn)' 노가트강 핵심 교량 거점이자 포케-불프(Fw 190) 동부 분산 항공기 공장 소재지(1943-10-09 미 제8공군 정밀 폭격 표적) |\n| Stettin (슈테틴) & Swinemünde (슈비네뮌데) | 프로이센 포메른주 (Pommern) 주도·외항 | Szczecin (슈체친) & Świnoujście (시비노우이시치에 / 폴란드) | 1945-07 포츠담 협정으로 오데르강 하구 서안의 슈테틴·우제돔 동단 슈비네뮌데까지 폴란드 귀속 확정 | 베를린의 최단거리 발트해 외항이자 오데르강 수운 종점. 슈테틴 인근 푈리츠(Pölitz, 현 Police)에 IG 파르벤 초대형 합성석유 공장 집중, 슈비네뮌데는 1945-03-12 피난민 밀집 속 미 공군 대폭격 피해 |\n| Kolberg (콜베르크) & Schneidemühl (슈나이데뮐) | 프로이센 포메른주 | Kołobrzeg (코워브제크) & Piła (피와 / 폴란드) | 1945년 폴란드 편입과 함께 폴란드어 명칭 공식 복원 | 콜베르크는 발트해 연안 요새(Festung Kolberg — 1945-03 피난민 해상 철수 공방전 및 괴벨스 말기 선전영화 소재); 슈나이데뮐은 베를린-동프로이센 철도망 핵심 분기 요새 |\n| Küstrin (퀴스트린) & Landsberg an der Warthe (란츠베르크) | 프로이센 브란덴부르크주 동부 (노이마르크) | Kostrzyn nad Odrą (코스트신 나트 오드롱) & Gorzów Wielkopolski (고주프 비엘코폴스키 / 폴란드) | 1945년 오데르강 동쪽 노이마르크 전역 폴란드 귀속으로 개명 | 퀴스트린은 오데르강·바르타강 합류점의 베를린 직전 최중요 교두보 요새(베를린까지 직선 약 70~80km; 1945-02~03 소련 제1벨라루스전선군의 젤로 고지 돌파 발판) |\n| Breslau (브레슬라우) | 프로이센 슐레지엔주(1941 하슐레지엔주) 주도 | Wrocław (브로츠와프 / 폴란드) | 1945-05-06 항복 후 폴란드 편입, 역사적 슬라브·폴란드 명칭 브로츠와프 공식 채택 | 개전 시 인구 약 63만 명의 독일 동부 최대 대도시·공업·철도 허브. 1945-02~05-06 약 80일간 소련군에 포위된 '브레슬라우 요새(Festung Breslau)' 공방전으로 도시 약 70% 파괴 |\n| Oppeln (오펠른), Gleiwitz (글라이비츠), Hindenburg O.S. (힌덴부르크) | 프로이센 상슐레지엔주 (Oberschlesien) | Opole (오폴레), Gliwice (글리비체), Zabrze (자브제 / 폴란드) | 1945년 폴란드 복귀(Zabrze는 1915년 독일 제국이 힌덴부르크 원수를 기려 개명했던 것을 1945년 원명 복원) | 상슐레지엔 탄전·제철·합성석유 공업지대의 서쪽 핵심 거점(루르에 이은 제2 중공업 벨트). 특히 글라이비츠 방송국은 1939-08-31 SS 자작극(폴란드 침공 개전 명분 조작)의 현장 |\n| Liegnitz (리그니츠), Waldenburg (발덴부르크), Grünberg (그륀베르크) | 프로이센 하슐레지엔주 | Legnica (레그니차), Wałbrzych (바우브지흐), Zielona Góra (지엘로나구라 / 폴란드) | 1945년 폴란드 편입 후 폴란드어 지명 전환 | 리그니츠는 슐레지엔 철도·비행장 중심(전후 소련 북부집단군 사령부 주둔); 발덴부르크(인근 퓌르스텐슈타인·리제[Riese] 지하요새 복합공사)는 슐레지엔 탄전·지하 분산 공업 거점 |\n| [특수] 1936~1938년 구제국 동부 슬라브·발트 어원 지명 강제 독일화 사례 | 동프로이센(1938-07-16 일괄 개명 약 1,500+개소) · 상슐레지엔(1936) | Stallupönen(Ebenrode → 현 Nesterov), Pillkallen(Schloßberg → 현 Dobrovolsk), Kandrzin(Heydebreck → 현 Kędzierzyn-Koźle) 등 | 1936~38년 나치 내무부가 동부 구제국 내 고대 프로이센·리투아니아·폴란드 어원 지명을 인위적 독일어로 대거 교체 → 1945년 이후 전면 폐기 | 특히 상슐레지엔 Kandrzin(1934년 나치 돌격대 간부 이름을 따 Heydebreck으로 개명)과 인접 Blechhammer(현 Blachownia Śląska)는 IG 파르벤 거대 합성석유 공장·강제수용소 군집지 |\n\n<a id=\"tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표\"></a>\n## 3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표\n\n1938년 오스트리아·주데텐란트 병합부터 1939년 폴란드 서부 직할 편입, 1940년 알자스-로렌·오이펜-말메디·룩셈부르크, 1941년 슬로베니아 북부 편입에 이르기까지 나치 정권은 점령지에 독일식 지명과 제국대관구(Reichsgau) 명칭을 강제 부여했다 (출처: S1, S2, S4, S5).\n\n| 당시 독일 공식 명칭 (원어 / 한글) | 편입 시점 및 당시 행정 소속 | 현대 대응 명칭 (원어 / 국가) | 지명 변경·강제 독일화 이력 | 군사작전 · 군수 · 보급 거점으로서의 전략적 중요성 |\n| --- | --- | --- | --- | --- |\n| Danzig (단치히) | 1939-09-01 병합 / 단치히-서프로이센 제국대관구 주도 | Gdańsk (그단스크 / 폴란드) | 전간기 국제연맹 '단치히 자유시' → 1939-09-01 나치 강제 병합 → 1945-03 소련·폴란드군 해방 후 그단스크 확정 | 1939-09-01 새벽 04:45 슐레스비히-홀슈타인함의 베스테르플라테(Westerplatte) 포격으로 제2차 세계대전 개전 현장. 대형 조선소(Schichau·Danziger Werft) 유보트 건조 및 1945년 해상 피난 항구 |\n| Gotenhafen (고텐하펜 — 원명 Gdynia) | 1939-09-19 강제 개명 / 단치히-서프로이센 제국대관구 | Gdynia (그디니아 / 폴란드) | 전간기 폴란드가 건설한 최신 항구도시 그디니아를 나치가 고대 게르만 고트족을 빌려 '고트인의 항구(Gotenhafen)'로 강제 개명 → 1945-03 원명 복원 | 제2차 세계대전 독일 해군(Kriegsmarine) 발트해 최대 주력함·유보트 기지(비스마르크·그나이제나우·샤른호르스트 정박·훈련). 1945-01-30 피난선 빌헬름 구스틀로프호 출항지(역사상 최악의 해난 참사) |\n| Posen (포젠) | 1939-10 병합 / 바르테란트 제국대관구(Reichsgau Wartheland) 주도 | Poznań (포즈난 / 폴란드) | 구 프로이센 포젠주 주도 → 1919 폴란드 복귀 → 1939-10 나치 재병합(초기 Reichsgau Posen, 1940-01 Wartheland 개칭) → 1945-02 원명 복원 | 베를린-바르샤바 간 최중요 동서 간선철도·도로 요충지. 포케-불프 항공 분산 공장 소재, 1943-10 힘러 '포젠 비밀 연설' 장소 및 1945-01~02-23 치열한 포젠 요새(Festung Posen) 공방전 |\n| Litzmannstadt (리츠만슈타트 — 원명 Łódź) | 1940-04-11 강제 개명 / 바르테란트 제국대관구 | Łódź (우치 / 폴란드) | 초기 Lodsch 표기 → 1940-04-11 1차대전 1914년 우치 전투 독일군 장군 카를 리츠만을 기려 강제 개명 → 1945-01 원명 복원 | 폴란드 최대 섬유·군복 공업도시(국방군 군복·군수물자 대량 생산). 유럽에서 두 번째로 큰 유대인 강제격리구역(우치 게토, 약 16만~20만 명 수용 → 헤움노·아우슈비츠 절멸 이송) 설치 |\n| Bromberg (브롬베르크) & Thorn (토른) | 1939-10 병합 / 단치히-서프로이센 제국대관구 | Bydgoszcz (비드고슈치) & Toruń (토룬 / 폴란드) | 1919년 폴란드 귀속 후 1939년 나치 재병합·독일명 강제 사용 → 1945년 폴란드 원명 복원 | 브롬베르크는 1939-09-03 '피의 일요일' 사건을 나치 선전부가 대폴란드 보복 학살 명분으로 악용한 현장; 토른은 비스툴라강 도하 철도 요새 및 동부 보급 허브 |\n| Kattowitz (카토비츠) & Auschwitz (아우슈비츠) | 1939-10 병합 / 프로이센 상슐레지엔주 (1941 분리 신설) | Katowice (카토비체) & Oświęcim (오시비엥침 / 폴란드) | 1922년 폴란드 귀속 후 1939년 나치 병합·독일명 적용 → 1945-01 소련군 해방 후 폴란드 원명 복원 | 카토비츠는 유럽 최대급 석탄·철강·아연 상슐레지엔 공업분지의 중심. 아우슈비츠는 빈-크라쿠프-바르샤바 철도 결절점에 위치해 최대 절멸·강제노동 복합수용소(비르케나우·IG 파르벤 모노비츠) 설치 |\n| Memel (메멜) | 1939-03-23 병합 / 프로이센 동프로이센주 편입 | Klaipėda (클라이페다 / 리투아니아) | 1923년 리투아니아 편입 → 1939-03-23 최후통첩으로 나치 병합 → 1945-01 소련 리투아니아 SSR 귀속·클라이페다 복원 | 발트해 동북단 부동항이자 독일 해군 잠수함 훈련기지·동부전선 북부집단군 해상 보급 기지(1944-10~1945-01 메멜 교두보 방어전) |\n| Reichenberg (라이헨베르크), Karlsbad (카를스바트), Aussig (아우시히), Eger (에게르) | 1938-10 뮌헨협정 병합 / 주데텐란트 제국대관구 (Reichsgau Sudetenland) | Liberec (리베레츠), Karlovy Vary (카를로비바리), Ústí nad Labem (우스티나트라벰), Cheb (헤프 / 체코) | 1938-10 독일 병합 후 독일어 명칭 단독 공식화 → 1945-05 체코슬로바키아 복구·체코어 지명 환원 | 라이헨베르크는 주데텐란트 행정수도; 북부 보헤미아(브뤽스 Brüx[현 Most] 초대형 합성석유 공장 및 아우시히 화학단지 포함)는 연합군 폭격권 외곽의 핵심 에너지·화학·군수 지대 |\n| Prag (프라크), Pilsen (필젠), Brünn (브륀) | 1939-03-15 설치 / 보헤미아-모라비아 보호령 (Protektorat Böhmen und Mähren) | Praha (프라하), Plzeň (플젠), Brno (브르노 / 체코) | 보호령 기간 독일어·체코어 병기(독일어 우위) → 1945-05 체코슬로바키아 주권 회복 | 필젠(Škoda)·프라하(BMM)·브륀(Waffenwerke Brünn)은 나치 독일이 무혈 접수한 최대 외곽 중공업·기갑·소화기 병기창(38(t)·Hetzer·Kar 98k·MG 42 대량 공급) |\n| Ostmark (오스트마르크 → 1942 Alpen- und Donau-Reichsgaue) / Niederdonau · Oberdonau | 1938-03-12 안슐루스 병합 / 오스트리아 7개 제국대관구 | Österreich (오스트리아) / Niederösterreich · Oberösterreich | 나치는 '오스트리아(Österreich)' 국호를 폐지하고 1938년 Ostmark(동방변경)로, 1942-01에는 그마저 없애고 '알프스-도나우 제국대관구'로 재개칭 → 1945-04 오스트리아 공화국 복원 | 빈(Wien, 공업·항공·석유정제), 린츠(Linz, 헤르만 괴링 제철소), 슈타이어·장크트 발렌틴(Nibelungenwerk 유럽 최대 전차공장), 마우트하우젠·구젠 지하 Me 262 공장 등 제국 남동부 핵심 군수 심장부 |\n| Straßburg (슈트라스부르크), Mülhausen (뮐하우젠), Kolmar (콜마르), Metz (메츠), Diedenhofen (디덴호펜) | 1940-06 이후 사실상 민정 편입 / 바덴-엘자스(Elsass) 및 베스트마르크(Westmark, 로트링겐) | Strasbourg, Mulhouse, Colmar, Metz, Thionville (프랑스) | 1940년 여름 프랑스어 표기 금지·독일어 강제 전환(로트링겐 지방 사르-팔츠 통합 'Westmark' 창설) → 1944-11~1945-02 연합군 해방으로 프랑스어 복원 | 라인강 서안 교두보·마지노선 요새지대 및 로렌(Lothringen) 거대 철광석·제철 분지 확보 거점. 1944-11 메츠 요새전 및 1945-01~02 콜마르 포위전(Colmar Pocket)의 핵심 전장 |\n| Eupen-Malmedy (오이펜-말메디) · Luxemburg (룩셈부르크) · Marburg an der Drau (마르부르크) | 1940-05 병합(라인주) / 1940-08 민정(모젤란트) / 1941-04 민정(하슈타이어마르크) | Eupen·Malmedy (벨기에) / Luxembourg (룩셈부르크) / Maribor (슬로베니아) | 1940~41년 강제 독일화·징병 적용 → 1944-09~1945-05 해방 후 원국 주권·명칭 복원 | 오이펜-말메디·룩셈부르크는 1940년 서부전역 돌파로이자 1944-12 아르덴 공세(벌지 전투)의 핵심 기동축(말메디 포로 학살 현장 인접); 마르부르크는 발칸·아드리아해 철도 보급 거점 |\n\n<a id=\"tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표\"></a>\n## 4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표\n\n오데르-나이세선 서쪽(현대 독일 영토)에 남아 있는 도시들 중에서도 나치 정권이 군수·이념 목적으로 신설·개명했거나 전후 동·서독 체제 변동으로 지명이 바뀐 핵심 지역, 그리고 제2차 세계대전 전략·군사 작전의 상징적 지명들을 정리한다 (출처: S1, S5, S6).\n\n| 당시 공식 지명 (원어 / 한글) | 현대 대응 명칭 (원어 / 행정구역) | 지명 변경 이력 및 사유 | 군사작전 · 군수 · 보급 거점으로서의 전략적 중요성 |\n| --- | --- | --- | --- |\n| Stadt des KdF-Wagens bei Fallersleben (팔러슬레벤 인근 KdF 자동차 도시) | Wolfsburg (볼프스부르크 / 니더작센주) | 1938-07-01 나치 독일노동전선(DAF)이 폭스바겐 공장 배후 계획도시로 신설 → 1945-05-25 영국 군정 하 시의회가 인근 성 이름을 따 '볼프스부르크'로 개명(당시 독립명 대신 현대명 부여 대표 사례) | 전시 폭스바겐 군수단지(퀴벨바겐·슈빔바겐·V-1 순항미사일 기체·항공부품 대량 생산) 및 대규모 강제노동자 수용 거점 |\n| Stadtkreis Watenstedt-Salzgitter (통칭 Hermann-Göring-Stadt) | Salzgitter (잘츠기터 / 니더작센주) | 1942-04-01 헤르만 괴링 국영제철소(RHG) 건설을 위해 28개 촌락을 강제 통합해 신설 → 1951년 '잘츠기터'로 공식 단축 개명 | 4개년 계획 하 독일 국내 저품위 철광석 자급을 목표로 세워진 거대 국영 제철·탄약 공업단지(드뤼테 수용소 등 대규모 강제노동 동원) |\n| Wesermünde (베저뮌데) | Bremerhaven (브레머하펜 / 브레멘주) | 1924년 신설 후 1939년 구 브레머하펜 시가지를 베저뮌데로 흡수 통합 → 1947-01-01 브레멘주 편입과 함께 '브레머하펜'으로 공식 개명 | 북해 베저강 하구의 대형 군항·조선소(Deschimag 제베크베르프트) 및 상선·함정 정비 거점(전후 미군 유럽 보급 주항) |\n| Chemnitz (켐니츠) | Chemnitz (켐니츠 / 작센주 — 단, 1953~1990년 동독 시기 Karl-Marx-Stadt) | 1939~1945년 당시 명칭은 Chemnitz였으나, 냉전기 동독(1953-05-10)이 '카를 마르크스 시'로 개명했다가 1990-06-01 통일 직전 원명 복원 | 작센 기계·공작기계·자동차(Auto Union 본사) 군수 중심지. 1945-02~03 연합군 전략폭격('선더클랩' 연계)으로 도심 대파 |\n| Peenemünde (페네뮌데) | Peenemünde (페네뮌데 / 메클렌부르크-포어포메른주 우제돔섬 서북단) | 지명 유지(우제돔섬 동단 슈비네뮌데는 폴란드 귀속, 서단 페네뮌데는 동독→독일 잔류) | 육군병기연구소(HVA Peenemünde, V-2 탄도미사일 개발) 및 공군시험장(V-1 시험) 집적지. 1943-08-17 영국 공군 '하이드라 작전' 야간 폭격 후 생산 라인이 미텔베르크로 이전 |\n| Nordhausen / Kohnstein (노르트하우젠 · 코른슈타인) | Nordhausen (노르트하우젠 / 튀링겐주) | 지명 유지(하르츠 산맥 남록) | 미텔베르크(Mittelwerk) 지하 V-2·V-1 조립공장 및 미텔바우-도라 강제수용소 소재지(1945-04-03~04 영국 공군 폭격 후 04-11 미군 점령) |\n| Berchtesgaden / Obersalzberg (베르히테스가덴 · 오버잘츠베르크) | Berchtesgaden / Obersalzberg (바이에른주 남동단) | 지명 유지(오스트리아 잘츠부르크 접경) | 히틀러의 산장 '베르크호프(Berghof)'와 제2총통관저·OKW 남부 지휘소 집적지(외교 정상회담·전략 결정 핵심 무대; 1945-04-25 영국 공군 폭격, 말기 '알프스 요새' 신화의 중심) |\n| Wilhelmshaven (빌헬름스하펜) & Kiel (킬) | Wilhelmshaven (니더작센주) & Kiel (슐레스비히-홀슈타인주) | 지명 유지 | 독일 해군(Kriegsmarine) 북해·발트해 양대 최고 모항이자 대형 전함(티르피츠·샤른호르스트·그나이제나우·프린츠 오이겐) 및 유보트 건조·수리 거점(카이저 빌헬름 운하[킬 운하] 양단 연결) |\n| Leuna (로이나) & Schkopau (슐코파우) | Leuna & Schkopau (작센-안할트주 메르제부르크 인근) | 지명 유지 | IG 파르벤 중부 독일 화학·합성석유(로이나, 독일 최대 베르기우스 수소화 단지)·합성고무(슐코파우, Buna) 핵심 심장부(1944-05~1945-04 연합군 '석유 캠페인' 최우선 폭격 표적) |\n| Schweinfurt (슈바인푸르트) & Friedrichshafen (프리드리히스하펜) | Schweinfurt (바이에른주) & Friedrichshafen (바덴-뷔르템베르크주) | 지명 유지 | 슈바인푸르트는 독일 볼베어링 생산 약 40~50% 집중 병목(1943-08·10 대폭격); 프리드리히스하펜은 마이바흐 전차엔진·ZF 변속기·도르니에 집적(1944-04 대폭격) |\n| Aachen (아헨), Hürtgenwald (휘르트겐 숲), Remagen (레마겐) | Aachen, Hürtgenwald (노르트라인-베스트팔렌주), Remagen (라인란트-팔츠주) | 지명 유지 | 아헨은 1944-10 연합군이 점령한 최초의 독일 본토 대도시; 휘르트겐 숲은 1944-09~1945-02 미군 최악의 소모전; 레마겐은 1945-03-07 미군이 루덴도르프 철교를 무손실 탈취하며 라인강을 최초 도하한 결정적 거점 |\n| Flensburg-Mürwik (플렌스부르크-뮈르비크) | Flensburg-Mürwik (슐레스비히-홀슈타인주 덴마크 접경) | 지명 유지 | 1945-05-02~05-23 카를 되니츠 대제독이 이끈 나치 독일 최후의 임시정부('플렌스부르크 정부')가 해군사관학교에 주재하다 05-23 영국군에 전원 체포되며 제3제국이 최종 소멸한 지점 |\n\n<a id=\"tb-de-13-5-나치-독일-광역-행정구역-l-nder-reichsgaue-대관구-gau-f8f9ff\"></a>\n## 5. 나치 독일 광역 행정구역(Länder · Reichsgaue · 대관구 Gau) 및 점령지 통치기구 명칭 대조표\n\n나치 독일은 1933~1934년 강제동일화(Gleichschaltung)로 바이마르 연방 주(Länder)의 자치권을 형해화하는 동시에, 나치당의 지역 조직인 **대관구(Gau — 총 42~43개)**와 1938~1939년 병합지에 신설된 **제국대관구(Reichsgau)**를 국가 행정·전시 방위(제국방위위원 Reichsverteidigungskommissar)의 실질 단위로 격상시켰다 (출처: S1, S2).\n\n| 구분 | 당시 공식 광역 명칭 (원어 / 한글) | 영역 범위 및 현대 대응 국가·지역 | 전시 행정·군사 기능 및 변천 특징 |\n| --- | --- | --- | --- |\n| 프로이센 주 (구제국 최대 주) | Freistaat Preußen (프로이센 자유주 — 산하 12~14개 프로빈츠[Provinzen]: Ostpreußen, Pommern, Brandenburg, Schlesien, Sachsen, Hannover, Westfalen, Rheinprovinz 등) | 현대 독일 북·중부 대부분 + 폴란드 서·북부 + 러시아 칼리닌그라드주 | 구제국 면적·인구의 약 60% 이상을 차지(괴링이 총리 겸임). 1941년 슐레지엔을 상·하슐레지엔으로, 1944년 작센·헤센-나사우를 세분화. 1947-02-25 연합국 관리이사회 법령 제46호로 프로이센 주 공식 영구 해체 |\n| 비프로이센 주요 주 (Länder) | Bayern (바이에른), Sachsen (작센), Württemberg (뷔르템베르크), Baden (바덴), Thüringen (튀링겐), Hessen (헤센), Mecklenburg (메클렌부르크), Hamburg (함부르크 — 1937 대함부르크법 통합) 등 | 현대 독일 남·중·북부 각 연방주 (단, 전후 노르트라인-베스트팔렌·니더작센·라인란트-팔츠·바덴-뷔르템베르크 등 신규 연방주 재편) | 1934년 제국재건법으로 주 주권이 중앙정부에 귀속되고 제국대리인(Reichsstatthalter) 및 나치 대관구지도자(Gauleiter)가 실질 통치권 장악 |\n| 병합지 제국대관구 (Reichsgaue, 1938~1939 신설) | ① 오스트리아 7개 제국대관구(Wien, Niederdonau, Oberdonau, Steiermark, Kärnten, Salzburg, Tirol-Vorarlberg), ② Sudetenland, ③ Danzig-Westpreußen, ④ Wartheland (총 10개) | 현대 오스트리아 전역 + 체코 접경지 + 폴란드 중서부·북부 | 나치당 Gau와 국가 행정이 완전히 단일화된 직할 통치 모델(Gauleiter = Reichsstatthalter 겸임). 특히 단치히-서프로이센과 바르테란트는 폴란드인 추방·게르만화 실험장으로 가동 |\n| 사실상 민정 편입지 (CdZ-Gebiete, 1940~1941) | CdZ-Gebiet Elsass(알자스), Lothringen(로렌), Luxemburg(룩셈부르크), Untersteiermark(하슈타이어마르크), Kärnten und Krain(상카르니올라), Bezirk Bialystok(비아위스토크) | 프랑스 동부, 룩셈부르크, 슬로베니아 북부, 폴란드 동북부 | 공식 합병 포고 없이 민정장관(Chef der Zivilverwaltung, 인접 독일 Gauleiter 겸임)을 두어 독일 법률·지명·징병을 사실상 본토와 동일하게 강제 적용 |\n| 비본토 보호령·총독부·제국판무관부 (점령지 통치기구) | Protektorat Böhmen und Mähren(보헤미아-모라비아 보호령), Generalgouvernement(폴란드 총독부 — 주도 Krakau), Reichskommissariat Norwegen / Niederlande / Ostland(발트·벨라루스) / Ukraine(우크라이나) | 체코 중·동부, 폴란드 중·남부, 노르웨이, 네덜란드, 발트3국·벨라루스·우크라이나 | 제국 본토와 법적으로 분리된 피점령 식민·수탈·학살 관할구역(영토 면적·법적 구분 및 군정청[벨기에·북프랑스·세르비아 등] 상세는 DE_14에서 심화) |\n\n<a id=\"tb-de-13-6-전략-방어선-교통축-관점의-역사-지리-종합-평가-및-타-카테고리-교차참조\"></a>\n## 6. 전략 방어선 · 교통축 관점의 역사 지리 종합 평가 및 타 카테고리 교차참조\n\n<a id=\"tb-de-13-6-1-전시-주요-전략-방어선-지리-명칭과-작전적-의의\"></a>\n### 6.1 전시 주요 전략 방어선 · 지리 명칭과 작전적 의의\n\n독일군 작전 기록과 연합군 전사를 대조할 때 자주 혼동되는 전략 방어선·지리 명칭의 당시 독일어 정식 명칭과 연합군 통칭은 다음과 같다 (출처: S5, S6).\n\n- **서부 방벽 (Westwall / 연합군 통칭: 지그프리트선 Siegfried Line):** 1936~1940년 네덜란드 접경 클레베(Kleve)에서 스위스 국경 바젤(Basel)까지 약 630km에 걸쳐 구축된 콘크리트 벙커·대전차장애물(용치) 방어선. 1944-09~1945-03 아헨·휘르트겐 숲·자르-모젤 방어전의 핵심 지대.\n\n- **동부 방벽·포메른선·오데르-바르타호 (Ostwall / Pommernstellung / Oder-Warthe-Bogen):** 1930년대 구제국 동부(폴란드 국경)에 구축된 요새선. 1944~45년 소련군 비스툴라-오데르 공세 돌파 시 '판터-보탄선(Panther-Wotan-Linie, 드네프르강)'에 이어 본토 최후 방어선으로 긴급 재가동되었으나 병력 부족으로 신속 돌파됨.\n\n- **요새 도시 지정 (Fester Platz / Festung):** 1944년 3월 히틀러 총통 지령 제11호 이후 전선 주요 철도·하천 거점(비테프스크, 브레스트, 바르샤바, 쾨니히스베르크, 포젠, 퀴스트린, 콜베르크, 브레슬라우 등)을 '요새'로 지정해 사수 명령을 내렸으나, 기동 예비대 없는 고립 방어는 오히려 독일 야전군 주력의 대량 포위 섬멸과 도시 괴멸을 초래했다 (출처: S6).\n\n- **지명 변천이 남긴 역사 지리적 유산:** 1938~1945년 나치 정권의 강제 독일화 지명들은 제3제국 붕괴와 함께 전면 소멸했고, 반대로 수백 년간 독일어 지명이 쓰였던 오데르-나이세선 동쪽 구제국 영토(동프로이센·포메른·슐레지엔)는 1945년 이후 폴란드어·러시아어 지명으로 완전히 대체되었다. 제2차 세계대전 사료(특히 1945년 동부전선 전황·해상 철수·군수공장 분산 기록)를 현대 지도와 교차 검증할 때 당시-현대 이중 지명 대조표가 필수적인 이유다 (출처: S3, S4).\n\n<a id=\"tb-de-13-6-2-타-카테고리-교차참조-목록\"></a>\n### 6.2 타 카테고리 교차참조 목록\n\n- [참조: DE_14-territory] — 구제국(1937)·대독일(1939)·병합지·점령지·오데르-나이세선 변동에 따른 실측 면적(km²) 및 국제법적 지위\n\n- [참조: DE_12-population] — 동부 상실지(오데르-나이세선 동쪽 약 950만~960만 명) 거주 인구 및 전후 1,200만~1,400만 피난·추방 통계\n\n- [참조: DE_11-military-industry] — 슈테틴(푈리츠)·마리엔부르크·브레슬라우·카토비츠·플젠·브륀·팔러슬레벤(볼프스부르크)·잘츠기터·로이나·슈바인푸르트·노르트하우젠 군수기업 소재지 연계\n\n- [참조: DE_16-industrial-centers-start] / [참조: DE_17-industrial-centers-end] — 루르·상슐레지엔·중부 독일·베를린·함부르크·체코·오스트리아 공업단지 1~10 규모 평가\n\n- [참조: DE_18-air-bases-start] / [참조: DE_19-naval-bases-start] — 킬·빌헬름스하펜·고텐하펜(그디니아)·필라우(발티스크)·슈비네뮌데 등 군사기지 상세 평가",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Amtliches Gemeindeverzeichnis für das Deutsche Reich auf Grund der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 550)",
+        "author": "독일 제국통계청 (Statistisches Reichsamt)",
+        "date": "1940 (제2판 1941)",
+        "url_or_id": "Statistik des Deutschen Reichs Bd. 550",
+        "locator": "1939-05-17 기준 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 목록 원문 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Amtliches Gemeindeverzeichnis für das Deutsche Reich auf Grund der Volkszählung 1939 (Statistik des Deutschen Reichs, Bd. 550)",
+          "작성 주체": "독일 제국통계청 (Statistisches Reichsamt)",
+          "작성일": "1940 (제2판 1941)",
+          "URL 또는 식별자": "Statistik des Deutschen Reichs Bd. 550",
+          "페이지·표·문서번호": "1939-05-17 기준 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 목록 원문 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Reichsgesetzblatt (RGBl. — 제국법률관보) 1938~1942 및 Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874–1945",
+        "author": "제국 내무부 / Rolf Jehke (편)",
+        "date": "1938~1945 / 상시 갱신",
+        "url_or_id": "RGBl. 1938 I, 1939 I, 1940 I (Ostmark법·편입령·Wartheland·CdZ 규정)",
+        "locator": "1938 Ostmark→1942 알프스-도나우 개칭, 1940-04-11 Litzmannstadt, 1939-09-19 Gotenhafen 관보 원문 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Reichsgesetzblatt (RGBl. — 제국법률관보) 1938~1942 및 Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874–1945",
+          "작성 주체": "제국 내무부 / Rolf Jehke (편)",
+          "작성일": "1938~1945 / 상시 갱신",
+          "URL 또는 식별자": "RGBl. 1938 I, 1939 I, 1940 I (Ostmark법·편입령·Wartheland·CdZ 규정)",
+          "페이지·표·문서번호": "1938 Ostmark→1942 알프스-도나우 개칭, 1940-04-11 Litzmannstadt, 1939-09-19 Gotenhafen 관보 원문 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Słownik nazw geograficznych Polski zachodniej i północnej & 1946~1950년 폴란드 지명결정위원회(KUNM) 관보 / 소련 최고회의 칼리닌그라드 개명 포고령(1946-07-04)",
+        "author": "Stanisław Rospond / 폴란드 지명위원회(KUNM) / 소련 최고회의",
+        "date": "1951 / 1946~1950",
+        "url_or_id": "Polskie Towarzystwo Geograficzne / Monitor Polski",
+        "locator": "오데르-나이세선 동쪽 구제국 지명의 폴란드어·러시아어 공식 개명 일자·원표 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Słownik nazw geograficznych Polski zachodniej i północnej & 1946~1950년 폴란드 지명결정위원회(KUNM) 관보 / 소련 최고회의 칼리닌그라드 개명 포고령(1946-07-04)",
+          "작성 주체": "Stanisław Rospond / 폴란드 지명위원회(KUNM) / 소련 최고회의",
+          "작성일": "1951 / 1946~1950",
+          "URL 또는 식별자": "Polskie Towarzystwo Geograficzne / Monitor Polski",
+          "페이지·표·문서번호": "오데르-나이세선 동쪽 구제국 지명의 폴란드어·러시아어 공식 개명 일자·원표 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Ortsnamenwechsel im östlichen Deutschland 1933–1945 (1936~1938 동프로이센·슐레지엔 강제 독일화 연구) & Oder-Neisse Line 지명사",
+        "author": "Andreas Kossert / R.M. Douglas",
+        "date": "2005 / 2012",
+        "url_or_id": "Siedler Verlag / Yale Univ. Press",
+        "locator": "1938-07-16 동프로이센 약 1,500+개소 슬라브·발트 어원 지명 일괄 개명(Ebenrode·Schloßberg 등) 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Ortsnamenwechsel im östlichen Deutschland 1933–1945 (1936~1938 동프로이센·슐레지엔 강제 독일화 연구) & Oder-Neisse Line 지명사",
+          "작성 주체": "Andreas Kossert / R.M. Douglas",
+          "작성일": "2005 / 2012",
+          "URL 또는 식별자": "Siedler Verlag / Yale Univ. Press",
+          "페이지·표·문서번호": "1938-07-16 동프로이센 약 1,500+개소 슬라브·발트 어원 지명 일괄 개명(Ebenrode·Schloßberg 등) 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사, 전 10권)",
+        "author": "MGFA (Militärgeschichtliches Forschungsamt)",
+        "date": "1979~2008",
+        "url_or_id": "Deutsche Verlags-Anstalt (DVA)",
+        "locator": "서부방벽(Westwall)·동부요새(Fester Platz)·알자스-로렌·바르테란트·총독부 작전 지명 대조 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg (독일 연방군 군사사연구소 공식사, 전 10권)",
+          "작성 주체": "MGFA (Militärgeschichtliches Forschungsamt)",
+          "작성일": "1979~2008",
+          "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA)",
+          "페이지·표·문서번호": "서부방벽(Westwall)·동부요새(Fester Platz)·알자스-로렌·바르테란트·총독부 작전 지명 대조 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "The End: Hitler's Germany 1944–45 & Fortress Breslau / 1945년 동부·서부 본토 작전사",
+        "author": "Ian Kershaw / Richard Hargreaves",
+        "date": "2011 / 2014",
+        "url_or_id": "Allen Lane / Stackpole Books",
+        "locator": "쾨니히스베르크·브레슬라우·콜베르크·퀴스트린·포젠 요새전, 레마겐 교량, 플렌스부르크 정부 지리 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "The End: Hitler's Germany 1944–45 & Fortress Breslau / 1945년 동부·서부 본토 작전사",
+          "작성 주체": "Ian Kershaw / Richard Hargreaves",
+          "작성일": "2011 / 2014",
+          "URL 또는 식별자": "Allen Lane / Stackpole Books",
+          "페이지·표·문서번호": "쾨니히스베르크·브레슬라우·콜베르크·퀴스트린·포젠 요새전, 레마겐 교량, 플렌스부르크 정부 지리 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "1938년 동프로이센 슬라브·발트 어원 지명 강제 독일화 건수",
+        "출처별 표기 / 해석": "일부 문헌: 1938-07-16 단일 포고로 약 1,500여 개 지명 일괄 개명 vs 광의 집계(1933~1939년 촌락·농장·자연지명 포함, S4): 약 2,000~2,800여 개소(동프로이센 지명의 약 70% 내외 변경)",
+        "차이 원인 분석 (집계 기준·시기·법적 지위 등)": "기초자치단체(Gemeinde) 단위만 집계할지, 하위 자연부락·농장(Wohnplatz)·호수·하천명 변경까지 합산할지에 따른 집계 단위 차이"
+      },
+      {
+        "항목": "오스트리아 병합 후 공식 명칭 변천 (Ostmark vs Alpen- und Donau-Reichsgaue)",
+        "출처별 표기 / 해석": "일반 개설서: 1938~1945년 전 기간 오스트리아를 '오스트마르크(Ostmark)'라 불렀다고 서술 vs 제국 관보 원문(S2): 1942년 1월 히틀러 명령으로 오스트리아 단일 정체성 잔재마저 지우기 위해 'Ostmark' 사용을 금지하고 '알프스 및 도나우 제국대관구(Alpen- und Donau-Reichsgaue)'로 공식 대체",
+        "차이 원인 분석 (집계 기준·시기·법적 지위 등)": "1942년 이후 공식 공문서 용어 교체에도 불구하고 군사·대중 용법에서는 'Ostmark'가 관성적으로 계속 혼용되었기 때문"
+      },
+      {
+        "항목": "1940년 알자스-로렌(Elsass-Lothringen)·룩셈부르크의 법적 합병 여부와 지명 지위",
+        "출처별 표기 / 해석": "당대 나치 행정·지도: 독일어 지명(Straßburg, Diedenhofen)과 대관구 통합(Baden-Elsass, Westmark, Moselland)으로 사실상 제국 본토화 vs 국제법·제국법률관보(S2): 공식 합병 조약·법령(평화조약 체결 유보)이 발포되지 않은 '민정장관 관할구역(CdZ-Gebiet)' 상태 유지",
+        "차이 원인 분석 (집계 기준·시기·법적 지위 등)": "히틀러가 프랑스 비시 정부와의 외교적 마찰을 피해 공식 법적 합병 선언을 종전 후로 미루면서도, 실질 행정·언어·징병은 본토와 동일하게 강행한 괴리"
+      },
+      {
+        "항목": "전후 '잘츠기터(Salzgitter)'의 전시 공식 시명",
+        "출처별 표기 / 해석": "대중 문헌: 1942년부터 공식 시명이 '헤르만 괴링 시(Hermann-Göring-Stadt)'였다고 서술 vs 행정사 원문(S2): 1942-04-01 신설 시 공식 법정 명칭은 '바텐슈테트-잘츠기터(Stadt Watenstedt-Salzgitter)'였으며 '헤르만 괴링 시'는 광범위하게 쓰인 비공식 통칭(별칭)",
+        "차이 원인 분석 (집계 기준·시기·법적 지위 등)": "국영제철소(Reichswerke Hermann Göring)의 명칭이 신도시 전체의 일상 통칭으로 굳어지면서 법정 행정명과 혼동된 사례"
+      },
+      {
+        "항목": "1945년 오데르-나이세선 서안 슈테틴(Szczecin)·슈비네뮌데(Świnoujście) 귀속 경계",
+        "출처별 표기 / 해석": "일반 도식: 오데르강 본류가 전후 독일-폴란드 국경이라고 단순 설명 vs 포츠담 협정 및 1945-09 슈베린 협정 실측 경계(S3): 항만 운영권 확보를 위해 오데르강 하구 서안의 슈테틴 시가지와 우제돔섬 동단 슈비네뮌데를 예외적으로 폴란드에 귀속",
+        "차이 원인 분석 (집계 기준·시기·법적 지위 등)": "하천 중심선 원칙에 대한 포츠담 회담·소련 군정청의 정치·항만 예외 조정으로 인해 슈테틴·슈비네뮌데가 오데르강 서쪽에 위치함에도 폴란드 영토로 확정됨"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-112",
+        "doc_id": "DE_13-historical-place-names",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-112: 독일 제국통계청 1939년 공식 지명사전(Statistik des Deutschen Reichs Bd. 550, Amtliches Gemeindeverzeichnis) 원문 직접 열람을 통한 구제국·오스트리아·주데텐란트·메멜란트 공식 지명 및 행정구역 철자·경계 대조 필요"
+      },
+      {
+        "issue_id": "ISSUE-113",
+        "doc_id": "DE_13-historical-place-names",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-113: 제국법률관보(RGBl. 1938~1942) 및 1938-07-16 동프로이센 지명 개명 관보 원문 대조를 통한 Litzmannstadt(1940-04-11)·Gotenhafen(1939-09-19)·Alpen- und Donau-Reichsgaue(1942-01)·Watenstedt-Salzgitter(1942-04-01) 정확한 발효 일자 및 법령 번호 확인 필요"
+      },
+      {
+        "issue_id": "ISSUE-114",
+        "doc_id": "DE_13-historical-place-names",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-114: 1946~1950년 폴란드 지명결정위원회(KUNM, Monitor Polski) 관보 및 1946-07-04 소련 최고회의 칼리닌그라드주 지명 개명 포고령 원문 대조를 통한 동부 상실지 주요 도시별 정확한 현대 지명 확정 일자 검증 필요"
+      },
+      {
+        "issue_id": "ISSUE-115",
+        "doc_id": "DE_13-historical-place-names",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_13-historical-place-names",
+          "drive_url": "https://docs.google.com/document/d/10dtkcTWZM6v79sariNXIrgd8xn_YwCWDMnZib3ZL5K8/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- ISSUE-115: 동부전선 점령지(오스트란트·우크라이나 제국판무관부 및 폴란드 총독부) 내 단명 독일화 지명(예: Lemberg↔Lviv, Reval↔Tallinn, Dorpat↔Tartu, Hegewald 등)의 보완 수록 범위를 DE_14-territory 및 SU_13-historical-place-names와 연계해 교차 정비 필요"
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "socioeconomic_geography",
+    "tables": [
+      {
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "table_index": 1,
+        "header": [
+          "당시 공식 지명 (원어 / 한글)",
+          "당시 소속 행정구역",
+          "현대 대응 명칭 (원어 / 국가)",
+          "지명 변경 이력",
+          "군사작전 · 보급 거점으로서의 전략적 중요성"
+        ],
+        "row_count": 13,
+        "rows": [
+          {
+            "당시 공식 지명 (원어 / 한글)": "Königsberg (쾨니히스베르크)",
+            "당시 소속 행정구역": "프로이센 동프로이센주 (Ostpreußen) 주도",
+            "현대 대응 명칭 (원어 / 국가)": "Kaliningrad (칼리닌그라드 / 러시아)",
+            "지명 변경 이력": "1945-04 소련 점령 후 1946-07-04 소련 최고회의 간부회의장 미하일 칼리닌을 기려 개명",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "동프로이센의 정치·군사·철도 중심지이자 발트해 부동항 배후 거점. 1944-08 영국 공군 대폭격으로 도심 파괴, 1945-01~04-09 요새화(Festung Königsberg) 공방전 끝 함락"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Pillau (필라우)",
+            "당시 소속 행정구역": "프로이센 동프로이센주 (잠란트 반도)",
+            "현대 대응 명칭 (원어 / 국가)": "Baltiysk (발티스크 / 러시아)",
+            "지명 변경 이력": "1946년 소련 칼리닌그라드주 편입과 함께 발트해 군항 명칭으로 개명",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "쾨니히스베르크 외항이자 독일 해군 잠수함 훈련·보급 핵심 부동항. 1945-01~04 '한니발 작전' 당시 동프로이센 피난민·장병 수십만 명의 최후 해상 탈출 관문"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Tilsit (틸지트) & Insterburg (인스터부르크)",
+            "당시 소속 행정구역": "프로이센 동프로이센주 동북부",
+            "현대 대응 명칭 (원어 / 국가)": "Sovetsk (소베츠크) & Chernyakhovsk (체르냐홉스크 / 러시아)",
+            "지명 변경 이력": "1946년 소련 개명(인스터부르크는 1945-02 동프로이센 공세 중 전사한 소련 제3벨라루스전선군 사령관 체르냐홉스키 장군을 기림)",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "틸지트는 네만강 도하·리투아니아 접경 철도 관문; 인스터부르크는 동프로이센 내륙 핵심 철도 분기점이자 1945-01 소련군 동프로이센 돌파전의 주요 공략 목표"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Rastenburg (라스텐부르크)",
+            "당시 소속 행정구역": "프로이센 동프로이센주 마주렌",
+            "현대 대응 명칭 (원어 / 국가)": "Kętrzyn (켕트신 / 폴란드)",
+            "지명 변경 이력": "1946년 폴란드 역사가 보이치에흐 켕트신스키를 기려 개명",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "인근 괴를리츠(Görlitz, 현 Gierłoż) 삼림에 1941-06~1944-11 히틀러의 동부전선 총통 대본영 **'늑대의 소굴(Wolfsschanze)'**과 OKH 마우어발트 본부 위치(1944-07-20 암살 미수 현장)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Allenstein (알렌슈타인) & Elbing (엘빙)",
+            "당시 소속 행정구역": "프로이센 동프로이센주 남서부",
+            "현대 대응 명칭 (원어 / 국가)": "Olsztyn (올슈틴) & Elbląg (엘블롱크 / 폴란드)",
+            "지명 변경 이력": "1945년 폴란드 편입과 함께 역사적 폴란드어 지명 공식 채택",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "알렌슈타인은 동프로이센 남부 철도 허브; 엘빙은 비스툴라 석호 군수조선(Schichau)·교통 요충지로 1945-01 소련군이 엘빙에 도달하며 동프로이센 육로 완전 차단"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Marienburg (마리엔부르크)",
+            "당시 소속 행정구역": "동프로이센 → 1939-10 단치히-서프로이센 편입",
+            "현대 대응 명칭 (원어 / 국가)": "Malbork (말보르크 / 폴란드)",
+            "지명 변경 이력": "1945년 폴란드 복귀 후 역사적 명칭 말보르크 복원",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "베를린-쾨니히스베르크 간 '동부철도(Ostbahn)' 노가트강 핵심 교량 거점이자 포케-불프(Fw 190) 동부 분산 항공기 공장 소재지(1943-10-09 미 제8공군 정밀 폭격 표적)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Stettin (슈테틴) & Swinemünde (슈비네뮌데)",
+            "당시 소속 행정구역": "프로이센 포메른주 (Pommern) 주도·외항",
+            "현대 대응 명칭 (원어 / 국가)": "Szczecin (슈체친) & Świnoujście (시비노우이시치에 / 폴란드)",
+            "지명 변경 이력": "1945-07 포츠담 협정으로 오데르강 하구 서안의 슈테틴·우제돔 동단 슈비네뮌데까지 폴란드 귀속 확정",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "베를린의 최단거리 발트해 외항이자 오데르강 수운 종점. 슈테틴 인근 푈리츠(Pölitz, 현 Police)에 IG 파르벤 초대형 합성석유 공장 집중, 슈비네뮌데는 1945-03-12 피난민 밀집 속 미 공군 대폭격 피해"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Kolberg (콜베르크) & Schneidemühl (슈나이데뮐)",
+            "당시 소속 행정구역": "프로이센 포메른주",
+            "현대 대응 명칭 (원어 / 국가)": "Kołobrzeg (코워브제크) & Piła (피와 / 폴란드)",
+            "지명 변경 이력": "1945년 폴란드 편입과 함께 폴란드어 명칭 공식 복원",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "콜베르크는 발트해 연안 요새(Festung Kolberg — 1945-03 피난민 해상 철수 공방전 및 괴벨스 말기 선전영화 소재); 슈나이데뮐은 베를린-동프로이센 철도망 핵심 분기 요새"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Küstrin (퀴스트린) & Landsberg an der Warthe (란츠베르크)",
+            "당시 소속 행정구역": "프로이센 브란덴부르크주 동부 (노이마르크)",
+            "현대 대응 명칭 (원어 / 국가)": "Kostrzyn nad Odrą (코스트신 나트 오드롱) & Gorzów Wielkopolski (고주프 비엘코폴스키 / 폴란드)",
+            "지명 변경 이력": "1945년 오데르강 동쪽 노이마르크 전역 폴란드 귀속으로 개명",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "퀴스트린은 오데르강·바르타강 합류점의 베를린 직전 최중요 교두보 요새(베를린까지 직선 약 70~80km; 1945-02~03 소련 제1벨라루스전선군의 젤로 고지 돌파 발판)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Breslau (브레슬라우)",
+            "당시 소속 행정구역": "프로이센 슐레지엔주(1941 하슐레지엔주) 주도",
+            "현대 대응 명칭 (원어 / 국가)": "Wrocław (브로츠와프 / 폴란드)",
+            "지명 변경 이력": "1945-05-06 항복 후 폴란드 편입, 역사적 슬라브·폴란드 명칭 브로츠와프 공식 채택",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "개전 시 인구 약 63만 명의 독일 동부 최대 대도시·공업·철도 허브. 1945-02~05-06 약 80일간 소련군에 포위된 '브레슬라우 요새(Festung Breslau)' 공방전으로 도시 약 70% 파괴"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Oppeln (오펠른), Gleiwitz (글라이비츠), Hindenburg O.S. (힌덴부르크)",
+            "당시 소속 행정구역": "프로이센 상슐레지엔주 (Oberschlesien)",
+            "현대 대응 명칭 (원어 / 국가)": "Opole (오폴레), Gliwice (글리비체), Zabrze (자브제 / 폴란드)",
+            "지명 변경 이력": "1945년 폴란드 복귀(Zabrze는 1915년 독일 제국이 힌덴부르크 원수를 기려 개명했던 것을 1945년 원명 복원)",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "상슐레지엔 탄전·제철·합성석유 공업지대의 서쪽 핵심 거점(루르에 이은 제2 중공업 벨트). 특히 글라이비츠 방송국은 1939-08-31 SS 자작극(폴란드 침공 개전 명분 조작)의 현장"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Liegnitz (리그니츠), Waldenburg (발덴부르크), Grünberg (그륀베르크)",
+            "당시 소속 행정구역": "프로이센 하슐레지엔주",
+            "현대 대응 명칭 (원어 / 국가)": "Legnica (레그니차), Wałbrzych (바우브지흐), Zielona Góra (지엘로나구라 / 폴란드)",
+            "지명 변경 이력": "1945년 폴란드 편입 후 폴란드어 지명 전환",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "리그니츠는 슐레지엔 철도·비행장 중심(전후 소련 북부집단군 사령부 주둔); 발덴부르크(인근 퓌르스텐슈타인·리제[Riese] 지하요새 복합공사)는 슐레지엔 탄전·지하 분산 공업 거점"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "[특수] 1936~1938년 구제국 동부 슬라브·발트 어원 지명 강제 독일화 사례",
+            "당시 소속 행정구역": "동프로이센(1938-07-16 일괄 개명 약 1,500+개소) · 상슐레지엔(1936)",
+            "현대 대응 명칭 (원어 / 국가)": "Stallupönen(Ebenrode → 현 Nesterov), Pillkallen(Schloßberg → 현 Dobrovolsk), Kandrzin(Heydebreck → 현 Kędzierzyn-Koźle) 등",
+            "지명 변경 이력": "1936~38년 나치 내무부가 동부 구제국 내 고대 프로이센·리투아니아·폴란드 어원 지명을 인위적 독일어로 대거 교체 → 1945년 이후 전면 폐기",
+            "군사작전 · 보급 거점으로서의 전략적 중요성": "특히 상슐레지엔 Kandrzin(1934년 나치 돌격대 간부 이름을 따 Heydebreck으로 개명)과 인접 Blechhammer(현 Blachownia Śląska)는 IG 파르벤 거대 합성석유 공장·강제수용소 군집지"
+          }
+        ]
+      },
+      {
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "table_index": 1,
+        "header": [
+          "당시 독일 공식 명칭 (원어 / 한글)",
+          "편입 시점 및 당시 행정 소속",
+          "현대 대응 명칭 (원어 / 국가)",
+          "지명 변경·강제 독일화 이력",
+          "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성"
+        ],
+        "row_count": 12,
+        "rows": [
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Danzig (단치히)",
+            "편입 시점 및 당시 행정 소속": "1939-09-01 병합 / 단치히-서프로이센 제국대관구 주도",
+            "현대 대응 명칭 (원어 / 국가)": "Gdańsk (그단스크 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "전간기 국제연맹 '단치히 자유시' → 1939-09-01 나치 강제 병합 → 1945-03 소련·폴란드군 해방 후 그단스크 확정",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "1939-09-01 새벽 04:45 슐레스비히-홀슈타인함의 베스테르플라테(Westerplatte) 포격으로 제2차 세계대전 개전 현장. 대형 조선소(Schichau·Danziger Werft) 유보트 건조 및 1945년 해상 피난 항구"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Gotenhafen (고텐하펜 — 원명 Gdynia)",
+            "편입 시점 및 당시 행정 소속": "1939-09-19 강제 개명 / 단치히-서프로이센 제국대관구",
+            "현대 대응 명칭 (원어 / 국가)": "Gdynia (그디니아 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "전간기 폴란드가 건설한 최신 항구도시 그디니아를 나치가 고대 게르만 고트족을 빌려 '고트인의 항구(Gotenhafen)'로 강제 개명 → 1945-03 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "제2차 세계대전 독일 해군(Kriegsmarine) 발트해 최대 주력함·유보트 기지(비스마르크·그나이제나우·샤른호르스트 정박·훈련). 1945-01-30 피난선 빌헬름 구스틀로프호 출항지(역사상 최악의 해난 참사)"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Posen (포젠)",
+            "편입 시점 및 당시 행정 소속": "1939-10 병합 / 바르테란트 제국대관구(Reichsgau Wartheland) 주도",
+            "현대 대응 명칭 (원어 / 국가)": "Poznań (포즈난 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "구 프로이센 포젠주 주도 → 1919 폴란드 복귀 → 1939-10 나치 재병합(초기 Reichsgau Posen, 1940-01 Wartheland 개칭) → 1945-02 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "베를린-바르샤바 간 최중요 동서 간선철도·도로 요충지. 포케-불프 항공 분산 공장 소재, 1943-10 힘러 '포젠 비밀 연설' 장소 및 1945-01~02-23 치열한 포젠 요새(Festung Posen) 공방전"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Litzmannstadt (리츠만슈타트 — 원명 Łódź)",
+            "편입 시점 및 당시 행정 소속": "1940-04-11 강제 개명 / 바르테란트 제국대관구",
+            "현대 대응 명칭 (원어 / 국가)": "Łódź (우치 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "초기 Lodsch 표기 → 1940-04-11 1차대전 1914년 우치 전투 독일군 장군 카를 리츠만을 기려 강제 개명 → 1945-01 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "폴란드 최대 섬유·군복 공업도시(국방군 군복·군수물자 대량 생산). 유럽에서 두 번째로 큰 유대인 강제격리구역(우치 게토, 약 16만~20만 명 수용 → 헤움노·아우슈비츠 절멸 이송) 설치"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Bromberg (브롬베르크) & Thorn (토른)",
+            "편입 시점 및 당시 행정 소속": "1939-10 병합 / 단치히-서프로이센 제국대관구",
+            "현대 대응 명칭 (원어 / 국가)": "Bydgoszcz (비드고슈치) & Toruń (토룬 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "1919년 폴란드 귀속 후 1939년 나치 재병합·독일명 강제 사용 → 1945년 폴란드 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "브롬베르크는 1939-09-03 '피의 일요일' 사건을 나치 선전부가 대폴란드 보복 학살 명분으로 악용한 현장; 토른은 비스툴라강 도하 철도 요새 및 동부 보급 허브"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Kattowitz (카토비츠) & Auschwitz (아우슈비츠)",
+            "편입 시점 및 당시 행정 소속": "1939-10 병합 / 프로이센 상슐레지엔주 (1941 분리 신설)",
+            "현대 대응 명칭 (원어 / 국가)": "Katowice (카토비체) & Oświęcim (오시비엥침 / 폴란드)",
+            "지명 변경·강제 독일화 이력": "1922년 폴란드 귀속 후 1939년 나치 병합·독일명 적용 → 1945-01 소련군 해방 후 폴란드 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "카토비츠는 유럽 최대급 석탄·철강·아연 상슐레지엔 공업분지의 중심. 아우슈비츠는 빈-크라쿠프-바르샤바 철도 결절점에 위치해 최대 절멸·강제노동 복합수용소(비르케나우·IG 파르벤 모노비츠) 설치"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Memel (메멜)",
+            "편입 시점 및 당시 행정 소속": "1939-03-23 병합 / 프로이센 동프로이센주 편입",
+            "현대 대응 명칭 (원어 / 국가)": "Klaipėda (클라이페다 / 리투아니아)",
+            "지명 변경·강제 독일화 이력": "1923년 리투아니아 편입 → 1939-03-23 최후통첩으로 나치 병합 → 1945-01 소련 리투아니아 SSR 귀속·클라이페다 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "발트해 동북단 부동항이자 독일 해군 잠수함 훈련기지·동부전선 북부집단군 해상 보급 기지(1944-10~1945-01 메멜 교두보 방어전)"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Reichenberg (라이헨베르크), Karlsbad (카를스바트), Aussig (아우시히), Eger (에게르)",
+            "편입 시점 및 당시 행정 소속": "1938-10 뮌헨협정 병합 / 주데텐란트 제국대관구 (Reichsgau Sudetenland)",
+            "현대 대응 명칭 (원어 / 국가)": "Liberec (리베레츠), Karlovy Vary (카를로비바리), Ústí nad Labem (우스티나트라벰), Cheb (헤프 / 체코)",
+            "지명 변경·강제 독일화 이력": "1938-10 독일 병합 후 독일어 명칭 단독 공식화 → 1945-05 체코슬로바키아 복구·체코어 지명 환원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "라이헨베르크는 주데텐란트 행정수도; 북부 보헤미아(브뤽스 Brüx[현 Most] 초대형 합성석유 공장 및 아우시히 화학단지 포함)는 연합군 폭격권 외곽의 핵심 에너지·화학·군수 지대"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Prag (프라크), Pilsen (필젠), Brünn (브륀)",
+            "편입 시점 및 당시 행정 소속": "1939-03-15 설치 / 보헤미아-모라비아 보호령 (Protektorat Böhmen und Mähren)",
+            "현대 대응 명칭 (원어 / 국가)": "Praha (프라하), Plzeň (플젠), Brno (브르노 / 체코)",
+            "지명 변경·강제 독일화 이력": "보호령 기간 독일어·체코어 병기(독일어 우위) → 1945-05 체코슬로바키아 주권 회복",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "필젠(Škoda)·프라하(BMM)·브륀(Waffenwerke Brünn)은 나치 독일이 무혈 접수한 최대 외곽 중공업·기갑·소화기 병기창(38(t)·Hetzer·Kar 98k·MG 42 대량 공급)"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Ostmark (오스트마르크 → 1942 Alpen- und Donau-Reichsgaue) / Niederdonau · Oberdonau",
+            "편입 시점 및 당시 행정 소속": "1938-03-12 안슐루스 병합 / 오스트리아 7개 제국대관구",
+            "현대 대응 명칭 (원어 / 국가)": "Österreich (오스트리아) / Niederösterreich · Oberösterreich",
+            "지명 변경·강제 독일화 이력": "나치는 '오스트리아(Österreich)' 국호를 폐지하고 1938년 Ostmark(동방변경)로, 1942-01에는 그마저 없애고 '알프스-도나우 제국대관구'로 재개칭 → 1945-04 오스트리아 공화국 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "빈(Wien, 공업·항공·석유정제), 린츠(Linz, 헤르만 괴링 제철소), 슈타이어·장크트 발렌틴(Nibelungenwerk 유럽 최대 전차공장), 마우트하우젠·구젠 지하 Me 262 공장 등 제국 남동부 핵심 군수 심장부"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Straßburg (슈트라스부르크), Mülhausen (뮐하우젠), Kolmar (콜마르), Metz (메츠), Diedenhofen (디덴호펜)",
+            "편입 시점 및 당시 행정 소속": "1940-06 이후 사실상 민정 편입 / 바덴-엘자스(Elsass) 및 베스트마르크(Westmark, 로트링겐)",
+            "현대 대응 명칭 (원어 / 국가)": "Strasbourg, Mulhouse, Colmar, Metz, Thionville (프랑스)",
+            "지명 변경·강제 독일화 이력": "1940년 여름 프랑스어 표기 금지·독일어 강제 전환(로트링겐 지방 사르-팔츠 통합 'Westmark' 창설) → 1944-11~1945-02 연합군 해방으로 프랑스어 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "라인강 서안 교두보·마지노선 요새지대 및 로렌(Lothringen) 거대 철광석·제철 분지 확보 거점. 1944-11 메츠 요새전 및 1945-01~02 콜마르 포위전(Colmar Pocket)의 핵심 전장"
+          },
+          {
+            "당시 독일 공식 명칭 (원어 / 한글)": "Eupen-Malmedy (오이펜-말메디) · Luxemburg (룩셈부르크) · Marburg an der Drau (마르부르크)",
+            "편입 시점 및 당시 행정 소속": "1940-05 병합(라인주) / 1940-08 민정(모젤란트) / 1941-04 민정(하슈타이어마르크)",
+            "현대 대응 명칭 (원어 / 국가)": "Eupen·Malmedy (벨기에) / Luxembourg (룩셈부르크) / Maribor (슬로베니아)",
+            "지명 변경·강제 독일화 이력": "1940~41년 강제 독일화·징병 적용 → 1944-09~1945-05 해방 후 원국 주권·명칭 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "오이펜-말메디·룩셈부르크는 1940년 서부전역 돌파로이자 1944-12 아르덴 공세(벌지 전투)의 핵심 기동축(말메디 포로 학살 현장 인접); 마르부르크는 발칸·아드리아해 철도 보급 거점"
+          }
+        ]
+      },
+      {
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "table_index": 1,
+        "header": [
+          "당시 공식 지명 (원어 / 한글)",
+          "현대 대응 명칭 (원어 / 행정구역)",
+          "지명 변경 이력 및 사유",
+          "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성"
+        ],
+        "row_count": 12,
+        "rows": [
+          {
+            "당시 공식 지명 (원어 / 한글)": "Stadt des KdF-Wagens bei Fallersleben (팔러슬레벤 인근 KdF 자동차 도시)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Wolfsburg (볼프스부르크 / 니더작센주)",
+            "지명 변경 이력 및 사유": "1938-07-01 나치 독일노동전선(DAF)이 폭스바겐 공장 배후 계획도시로 신설 → 1945-05-25 영국 군정 하 시의회가 인근 성 이름을 따 '볼프스부르크'로 개명(당시 독립명 대신 현대명 부여 대표 사례)",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "전시 폭스바겐 군수단지(퀴벨바겐·슈빔바겐·V-1 순항미사일 기체·항공부품 대량 생산) 및 대규모 강제노동자 수용 거점"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Stadtkreis Watenstedt-Salzgitter (통칭 Hermann-Göring-Stadt)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Salzgitter (잘츠기터 / 니더작센주)",
+            "지명 변경 이력 및 사유": "1942-04-01 헤르만 괴링 국영제철소(RHG) 건설을 위해 28개 촌락을 강제 통합해 신설 → 1951년 '잘츠기터'로 공식 단축 개명",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "4개년 계획 하 독일 국내 저품위 철광석 자급을 목표로 세워진 거대 국영 제철·탄약 공업단지(드뤼테 수용소 등 대규모 강제노동 동원)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Wesermünde (베저뮌데)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Bremerhaven (브레머하펜 / 브레멘주)",
+            "지명 변경 이력 및 사유": "1924년 신설 후 1939년 구 브레머하펜 시가지를 베저뮌데로 흡수 통합 → 1947-01-01 브레멘주 편입과 함께 '브레머하펜'으로 공식 개명",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "북해 베저강 하구의 대형 군항·조선소(Deschimag 제베크베르프트) 및 상선·함정 정비 거점(전후 미군 유럽 보급 주항)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Chemnitz (켐니츠)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Chemnitz (켐니츠 / 작센주 — 단, 1953~1990년 동독 시기 Karl-Marx-Stadt)",
+            "지명 변경 이력 및 사유": "1939~1945년 당시 명칭은 Chemnitz였으나, 냉전기 동독(1953-05-10)이 '카를 마르크스 시'로 개명했다가 1990-06-01 통일 직전 원명 복원",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "작센 기계·공작기계·자동차(Auto Union 본사) 군수 중심지. 1945-02~03 연합군 전략폭격('선더클랩' 연계)으로 도심 대파"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Peenemünde (페네뮌데)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Peenemünde (페네뮌데 / 메클렌부르크-포어포메른주 우제돔섬 서북단)",
+            "지명 변경 이력 및 사유": "지명 유지(우제돔섬 동단 슈비네뮌데는 폴란드 귀속, 서단 페네뮌데는 동독→독일 잔류)",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "육군병기연구소(HVA Peenemünde, V-2 탄도미사일 개발) 및 공군시험장(V-1 시험) 집적지. 1943-08-17 영국 공군 '하이드라 작전' 야간 폭격 후 생산 라인이 미텔베르크로 이전"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Nordhausen / Kohnstein (노르트하우젠 · 코른슈타인)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Nordhausen (노르트하우젠 / 튀링겐주)",
+            "지명 변경 이력 및 사유": "지명 유지(하르츠 산맥 남록)",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "미텔베르크(Mittelwerk) 지하 V-2·V-1 조립공장 및 미텔바우-도라 강제수용소 소재지(1945-04-03~04 영국 공군 폭격 후 04-11 미군 점령)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Berchtesgaden / Obersalzberg (베르히테스가덴 · 오버잘츠베르크)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Berchtesgaden / Obersalzberg (바이에른주 남동단)",
+            "지명 변경 이력 및 사유": "지명 유지(오스트리아 잘츠부르크 접경)",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "히틀러의 산장 '베르크호프(Berghof)'와 제2총통관저·OKW 남부 지휘소 집적지(외교 정상회담·전략 결정 핵심 무대; 1945-04-25 영국 공군 폭격, 말기 '알프스 요새' 신화의 중심)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Wilhelmshaven (빌헬름스하펜) & Kiel (킬)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Wilhelmshaven (니더작센주) & Kiel (슐레스비히-홀슈타인주)",
+            "지명 변경 이력 및 사유": "지명 유지",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "독일 해군(Kriegsmarine) 북해·발트해 양대 최고 모항이자 대형 전함(티르피츠·샤른호르스트·그나이제나우·프린츠 오이겐) 및 유보트 건조·수리 거점(카이저 빌헬름 운하[킬 운하] 양단 연결)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Leuna (로이나) & Schkopau (슐코파우)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Leuna & Schkopau (작센-안할트주 메르제부르크 인근)",
+            "지명 변경 이력 및 사유": "지명 유지",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "IG 파르벤 중부 독일 화학·합성석유(로이나, 독일 최대 베르기우스 수소화 단지)·합성고무(슐코파우, Buna) 핵심 심장부(1944-05~1945-04 연합군 '석유 캠페인' 최우선 폭격 표적)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Schweinfurt (슈바인푸르트) & Friedrichshafen (프리드리히스하펜)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Schweinfurt (바이에른주) & Friedrichshafen (바덴-뷔르템베르크주)",
+            "지명 변경 이력 및 사유": "지명 유지",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "슈바인푸르트는 독일 볼베어링 생산 약 40~50% 집중 병목(1943-08·10 대폭격); 프리드리히스하펜은 마이바흐 전차엔진·ZF 변속기·도르니에 집적(1944-04 대폭격)"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Aachen (아헨), Hürtgenwald (휘르트겐 숲), Remagen (레마겐)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Aachen, Hürtgenwald (노르트라인-베스트팔렌주), Remagen (라인란트-팔츠주)",
+            "지명 변경 이력 및 사유": "지명 유지",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "아헨은 1944-10 연합군이 점령한 최초의 독일 본토 대도시; 휘르트겐 숲은 1944-09~1945-02 미군 최악의 소모전; 레마겐은 1945-03-07 미군이 루덴도르프 철교를 무손실 탈취하며 라인강을 최초 도하한 결정적 거점"
+          },
+          {
+            "당시 공식 지명 (원어 / 한글)": "Flensburg-Mürwik (플렌스부르크-뮈르비크)",
+            "현대 대응 명칭 (원어 / 행정구역)": "Flensburg-Mürwik (슐레스비히-홀슈타인주 덴마크 접경)",
+            "지명 변경 이력 및 사유": "지명 유지",
+            "군사작전 · 군수 · 보급 거점으로서의 전략적 중요성": "1945-05-02~05-23 카를 되니츠 대제독이 이끈 나치 독일 최후의 임시정부('플렌스부르크 정부')가 해군사관학교에 주재하다 05-23 영국군에 전원 체포되며 제3제국이 최종 소멸한 지점"
+          }
+        ]
+      },
+      {
+        "section_heading": "5. 나치 독일 광역 행정구역(Länder · Reichsgaue · 대관구 Gau) 및 점령지 통치기구 명칭 대조표",
+        "anchor_id": "tb-de-13-5-나치-독일-광역-행정구역-l-nder-reichsgaue-대관구-gau-f8f9ff",
+        "table_index": 1,
+        "header": [
+          "구분",
+          "당시 공식 광역 명칭 (원어 / 한글)",
+          "영역 범위 및 현대 대응 국가·지역",
+          "전시 행정·군사 기능 및 변천 특징"
+        ],
+        "row_count": 5,
+        "rows": [
+          {
+            "구분": "프로이센 주 (구제국 최대 주)",
+            "당시 공식 광역 명칭 (원어 / 한글)": "Freistaat Preußen (프로이센 자유주 — 산하 12~14개 프로빈츠[Provinzen]: Ostpreußen, Pommern, Brandenburg, Schlesien, Sachsen, Hannover, Westfalen, Rheinprovinz 등)",
+            "영역 범위 및 현대 대응 국가·지역": "현대 독일 북·중부 대부분 + 폴란드 서·북부 + 러시아 칼리닌그라드주",
+            "전시 행정·군사 기능 및 변천 특징": "구제국 면적·인구의 약 60% 이상을 차지(괴링이 총리 겸임). 1941년 슐레지엔을 상·하슐레지엔으로, 1944년 작센·헤센-나사우를 세분화. 1947-02-25 연합국 관리이사회 법령 제46호로 프로이센 주 공식 영구 해체"
+          },
+          {
+            "구분": "비프로이센 주요 주 (Länder)",
+            "당시 공식 광역 명칭 (원어 / 한글)": "Bayern (바이에른), Sachsen (작센), Württemberg (뷔르템베르크), Baden (바덴), Thüringen (튀링겐), Hessen (헤센), Mecklenburg (메클렌부르크), Hamburg (함부르크 — 1937 대함부르크법 통합) 등",
+            "영역 범위 및 현대 대응 국가·지역": "현대 독일 남·중·북부 각 연방주 (단, 전후 노르트라인-베스트팔렌·니더작센·라인란트-팔츠·바덴-뷔르템베르크 등 신규 연방주 재편)",
+            "전시 행정·군사 기능 및 변천 특징": "1934년 제국재건법으로 주 주권이 중앙정부에 귀속되고 제국대리인(Reichsstatthalter) 및 나치 대관구지도자(Gauleiter)가 실질 통치권 장악"
+          },
+          {
+            "구분": "병합지 제국대관구 (Reichsgaue, 1938~1939 신설)",
+            "당시 공식 광역 명칭 (원어 / 한글)": "① 오스트리아 7개 제국대관구(Wien, Niederdonau, Oberdonau, Steiermark, Kärnten, Salzburg, Tirol-Vorarlberg), ② Sudetenland, ③ Danzig-Westpreußen, ④ Wartheland (총 10개)",
+            "영역 범위 및 현대 대응 국가·지역": "현대 오스트리아 전역 + 체코 접경지 + 폴란드 중서부·북부",
+            "전시 행정·군사 기능 및 변천 특징": "나치당 Gau와 국가 행정이 완전히 단일화된 직할 통치 모델(Gauleiter = Reichsstatthalter 겸임). 특히 단치히-서프로이센과 바르테란트는 폴란드인 추방·게르만화 실험장으로 가동"
+          },
+          {
+            "구분": "사실상 민정 편입지 (CdZ-Gebiete, 1940~1941)",
+            "당시 공식 광역 명칭 (원어 / 한글)": "CdZ-Gebiet Elsass(알자스), Lothringen(로렌), Luxemburg(룩셈부르크), Untersteiermark(하슈타이어마르크), Kärnten und Krain(상카르니올라), Bezirk Bialystok(비아위스토크)",
+            "영역 범위 및 현대 대응 국가·지역": "프랑스 동부, 룩셈부르크, 슬로베니아 북부, 폴란드 동북부",
+            "전시 행정·군사 기능 및 변천 특징": "공식 합병 포고 없이 민정장관(Chef der Zivilverwaltung, 인접 독일 Gauleiter 겸임)을 두어 독일 법률·지명·징병을 사실상 본토와 동일하게 강제 적용"
+          },
+          {
+            "구분": "비본토 보호령·총독부·제국판무관부 (점령지 통치기구)",
+            "당시 공식 광역 명칭 (원어 / 한글)": "Protektorat Böhmen und Mähren(보헤미아-모라비아 보호령), Generalgouvernement(폴란드 총독부 — 주도 Krakau), Reichskommissariat Norwegen / Niederlande / Ostland(발트·벨라루스) / Ukraine(우크라이나)",
+            "영역 범위 및 현대 대응 국가·지역": "체코 중·동부, 폴란드 중·남부, 노르웨이, 네덜란드, 발트3국·벨라루스·우크라이나",
+            "전시 행정·군사 기능 및 변천 특징": "제국 본토와 법적으로 분리된 피점령 식민·수탈·학살 관할구역(영토 면적·법적 구분 및 군정청[벨기에·북프랑스·세르비아 등] 상세는 DE_14에서 심화)"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "entity_id": "ent-de-13-001-k-nigsberg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Königsberg (쾨니히스베르크)",
+        "display_name": "Königsberg",
+        "native_name": "Kaliningrad",
+        "aliases": [
+          "Königsberg",
+          "쾨니히스베르크",
+          "Kaliningrad",
+          "칼리닌그라드"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-002-pillau",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Pillau (필라우)",
+        "display_name": "Pillau",
+        "native_name": "Baltiysk",
+        "aliases": [
+          "Pillau",
+          "필라우",
+          "Baltiysk",
+          "발티스크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-003-tilsit",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Tilsit (틸지트) & Insterburg (인스터부르크)",
+        "display_name": "Tilsit",
+        "native_name": "Sovetsk",
+        "aliases": [
+          "Tilsit",
+          "틸지트",
+          "Insterburg",
+          "인스터부르크",
+          "Sovetsk",
+          "소베츠크",
+          "Chernyakhovsk",
+          "체르냐홉스크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-004-rastenburg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Rastenburg (라스텐부르크)",
+        "display_name": "Rastenburg",
+        "native_name": "Kętrzyn",
+        "aliases": [
+          "Rastenburg",
+          "라스텐부르크",
+          "Kętrzyn",
+          "켕트신"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-005-allenstein",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Allenstein (알렌슈타인) & Elbing (엘빙)",
+        "display_name": "Allenstein",
+        "native_name": "Olsztyn",
+        "aliases": [
+          "Allenstein",
+          "알렌슈타인",
+          "Elbing",
+          "엘빙",
+          "Olsztyn",
+          "올슈틴",
+          "Elbląg",
+          "엘블롱크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-006-marienburg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Marienburg (마리엔부르크)",
+        "display_name": "Marienburg",
+        "native_name": "Malbork",
+        "aliases": [
+          "Marienburg",
+          "마리엔부르크",
+          "Malbork",
+          "말보르크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-007-stettin",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Stettin (슈테틴) & Swinemünde (슈비네뮌데)",
+        "display_name": "Stettin",
+        "native_name": "Szczecin",
+        "aliases": [
+          "Stettin",
+          "슈테틴",
+          "Swinemünde",
+          "슈비네뮌데",
+          "Szczecin",
+          "슈체친",
+          "Świnoujście",
+          "시비노우이시치에"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-008-kolberg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Kolberg (콜베르크) & Schneidemühl (슈나이데뮐)",
+        "display_name": "Kolberg",
+        "native_name": "Kołobrzeg",
+        "aliases": [
+          "Kolberg",
+          "콜베르크",
+          "Schneidemühl",
+          "슈나이데뮐",
+          "Kołobrzeg",
+          "코워브제크",
+          "Piła",
+          "피와"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-009-k-strin",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Küstrin (퀴스트린) & Landsberg an der Warthe (란츠베르크)",
+        "display_name": "Küstrin",
+        "native_name": "Kostrzyn nad Odrą",
+        "aliases": [
+          "Küstrin",
+          "퀴스트린",
+          "Landsberg an der Warthe",
+          "란츠베르크",
+          "Kostrzyn nad Odrą",
+          "코스트신 나트 오드롱",
+          "Gorzów Wielkopolski",
+          "고주프 비엘코폴스키"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-010-breslau",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Breslau (브레슬라우)",
+        "display_name": "Breslau",
+        "native_name": "Wrocław",
+        "aliases": [
+          "Breslau",
+          "브레슬라우",
+          "Wrocław",
+          "브로츠와프"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-011-oppeln",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Oppeln (오펠른), Gleiwitz (글라이비츠), Hindenburg O.S. (힌덴부르크)",
+        "display_name": "Oppeln",
+        "native_name": "Opole",
+        "aliases": [
+          "Oppeln",
+          "오펠른",
+          "Opole",
+          "오폴레"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-012-liegnitz",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "Liegnitz (리그니츠), Waldenburg (발덴부르크), Grünberg (그륀베르크)",
+        "display_name": "Liegnitz",
+        "native_name": "Legnica",
+        "aliases": [
+          "Liegnitz",
+          "리그니츠",
+          "Legnica",
+          "레그니차"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-013-특수-1936-1938년-구제국-동부-d11eeb",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "2. 구제국(Altreich, 1937년 국경) 동부 상실 지역 핵심 지명 대조표",
+        "anchor_id": "tb-de-13-2-구제국-altreich-1937년-국경-동부-상실-지역-핵심-지명-대조표",
+        "name": "[특수] 1936~1938년 구제국 동부 슬라브·발트 어원 지명 강제 독일화 사례",
+        "display_name": "[특수] 1936~1938년 구제국 동부 슬라브·발트 어원 지명 강제 독일화 사례",
+        "native_name": "Stallupönen",
+        "aliases": [
+          "특수] 1936~1938년 구제국 동부 슬라브·발트 어원 지명 강제 독일화 사례",
+          "Stallupönen",
+          "Ebenrode → 현 Nesterov"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-014-danzig",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Danzig (단치히)",
+        "display_name": "Danzig",
+        "native_name": "Gdańsk",
+        "aliases": [
+          "Danzig",
+          "단치히",
+          "Gdańsk",
+          "그단스크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-015-gotenhafen",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Gotenhafen (고텐하펜 — 원명 Gdynia)",
+        "display_name": "Gotenhafen",
+        "native_name": "Gdynia",
+        "aliases": [
+          "Gotenhafen",
+          "고텐하펜 — 원명 Gdynia",
+          "Gdynia",
+          "그디니아"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-016-posen",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Posen (포젠)",
+        "display_name": "Posen",
+        "native_name": "Poznań",
+        "aliases": [
+          "Posen",
+          "포젠",
+          "Poznań",
+          "포즈난"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-017-litzmannstadt",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Litzmannstadt (리츠만슈타트 — 원명 Łódź)",
+        "display_name": "Litzmannstadt",
+        "native_name": "Łódź",
+        "aliases": [
+          "Litzmannstadt",
+          "리츠만슈타트 — 원명 Łódź",
+          "Łódź",
+          "우치"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-018-bromberg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Bromberg (브롬베르크) & Thorn (토른)",
+        "display_name": "Bromberg",
+        "native_name": "Bydgoszcz",
+        "aliases": [
+          "Bromberg",
+          "브롬베르크",
+          "Thorn",
+          "토른",
+          "Bydgoszcz",
+          "비드고슈치",
+          "Toruń",
+          "토룬"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-019-kattowitz",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Kattowitz (카토비츠) & Auschwitz (아우슈비츠)",
+        "display_name": "Kattowitz",
+        "native_name": "Katowice",
+        "aliases": [
+          "Kattowitz",
+          "카토비츠",
+          "Auschwitz",
+          "아우슈비츠",
+          "Katowice",
+          "카토비체",
+          "Oświęcim",
+          "오시비엥침"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-020-memel",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Memel (메멜)",
+        "display_name": "Memel",
+        "native_name": "Klaipėda",
+        "aliases": [
+          "Memel",
+          "메멜",
+          "Klaipėda",
+          "클라이페다"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-021-reichenberg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Reichenberg (라이헨베르크), Karlsbad (카를스바트), Aussig (아우시히), Eger (에게르)",
+        "display_name": "Reichenberg",
+        "native_name": "Liberec",
+        "aliases": [
+          "Reichenberg",
+          "라이헨베르크",
+          "Liberec",
+          "리베레츠"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-022-prag",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Prag (프라크), Pilsen (필젠), Brünn (브륀)",
+        "display_name": "Prag",
+        "native_name": "Praha",
+        "aliases": [
+          "Prag",
+          "프라크",
+          "Praha",
+          "프라하"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-023-ostmark",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Ostmark (오스트마르크 → 1942 Alpen- und Donau-Reichsgaue) / Niederdonau · Oberdonau",
+        "display_name": "Ostmark",
+        "native_name": "Österreich",
+        "aliases": [
+          "Ostmark",
+          "오스트마르크 → 1942 Alpen- und Donau-Reichsgaue",
+          "Österreich",
+          "오스트리아"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-024-stra-burg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Straßburg (슈트라스부르크), Mülhausen (뮐하우젠), Kolmar (콜마르), Metz (메츠), Diedenhofen (디덴호펜)",
+        "display_name": "Straßburg",
+        "native_name": "Strasbourg, Mulhouse, Colmar, Metz, Thionville",
+        "aliases": [
+          "Straßburg",
+          "슈트라스부르크",
+          "Strasbourg",
+          "Mulhouse",
+          "Colmar",
+          "Metz",
+          "Thionville"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-025-eupen-malmedy",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "3. 1938~1941년 병합 · 직할 편입 영토의 주요 지명 및 강제 독일화 대조표",
+        "anchor_id": "tb-de-13-3-1938-1941년-병합-직할-편입-영토의-주요-지명-및-강제-독일화-대조표",
+        "name": "Eupen-Malmedy (오이펜-말메디) · Luxemburg (룩셈부르크) · Marburg an der Drau (마르부르크)",
+        "display_name": "Eupen-Malmedy",
+        "native_name": "Eupen·Malmedy",
+        "aliases": [
+          "Eupen-Malmedy",
+          "오이펜-말메디",
+          "Eupen",
+          "Malmedy",
+          "벨기에"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-026-stadt-des-kdf-wagens-289114",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Stadt des KdF-Wagens bei Fallersleben (팔러슬레벤 인근 KdF 자동차 도시)",
+        "display_name": "Stadt des KdF-Wagens bei Fallersleben",
+        "native_name": "Wolfsburg",
+        "aliases": [
+          "Stadt des KdF-Wagens bei Fallersleben",
+          "팔러슬레벤 인근 KdF 자동차 도시",
+          "Wolfsburg",
+          "볼프스부르크"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-027-stadtkreis-watenstedt-f7d786",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Stadtkreis Watenstedt-Salzgitter (통칭 Hermann-Göring-Stadt)",
+        "display_name": "Stadtkreis Watenstedt-Salzgitter",
+        "native_name": "Salzgitter",
+        "aliases": [
+          "Stadtkreis Watenstedt-Salzgitter",
+          "통칭 Hermann-Göring-Stadt",
+          "Salzgitter",
+          "잘츠기터"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-028-weserm-nde",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Wesermünde (베저뮌데)",
+        "display_name": "Wesermünde",
+        "native_name": "Bremerhaven",
+        "aliases": [
+          "Wesermünde",
+          "베저뮌데",
+          "Bremerhaven",
+          "브레머하펜"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-029-chemnitz",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Chemnitz (켐니츠)",
+        "display_name": "Chemnitz",
+        "native_name": "Chemnitz",
+        "aliases": [
+          "Chemnitz",
+          "켐니츠",
+          "작센주 — 단"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-030-peenem-nde",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Peenemünde (페네뮌데)",
+        "display_name": "Peenemünde",
+        "native_name": "Peenemünde",
+        "aliases": [
+          "Peenemünde",
+          "페네뮌데"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-031-nordhausen-kohnstein",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Nordhausen / Kohnstein (노르트하우젠 · 코른슈타인)",
+        "display_name": "Nordhausen / Kohnstein",
+        "native_name": "Nordhausen",
+        "aliases": [
+          "Nordhausen",
+          "Kohnstein",
+          "노르트하우젠 · 코른슈타인",
+          "노르트하우젠"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-032-berchtesgaden-obersalzberg",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Berchtesgaden / Obersalzberg (베르히테스가덴 · 오버잘츠베르크)",
+        "display_name": "Berchtesgaden / Obersalzberg",
+        "native_name": "Berchtesgaden / Obersalzberg",
+        "aliases": [
+          "Berchtesgaden",
+          "Obersalzberg",
+          "베르히테스가덴 · 오버잘츠베르크",
+          "바이에른주 남동단"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-033-wilhelmshaven",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Wilhelmshaven (빌헬름스하펜) & Kiel (킬)",
+        "display_name": "Wilhelmshaven",
+        "native_name": "Wilhelmshaven",
+        "aliases": [
+          "Wilhelmshaven",
+          "빌헬름스하펜",
+          "Kiel",
+          "니더작센주",
+          "슐레스비히-홀슈타인주"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-034-leuna",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Leuna (로이나) & Schkopau (슐코파우)",
+        "display_name": "Leuna",
+        "native_name": "Leuna",
+        "aliases": [
+          "Leuna",
+          "로이나",
+          "Schkopau",
+          "슐코파우",
+          "작센-안할트주 메르제부르크 인근"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-035-schweinfurt",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Schweinfurt (슈바인푸르트) & Friedrichshafen (프리드리히스하펜)",
+        "display_name": "Schweinfurt",
+        "native_name": "Schweinfurt",
+        "aliases": [
+          "Schweinfurt",
+          "슈바인푸르트",
+          "Friedrichshafen",
+          "프리드리히스하펜",
+          "바이에른주",
+          "바덴-뷔르템베르크주"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-036-aachen",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Aachen (아헨), Hürtgenwald (휘르트겐 숲), Remagen (레마겐)",
+        "display_name": "Aachen",
+        "native_name": "Aachen, Hürtgenwald",
+        "aliases": [
+          "Aachen",
+          "아헨",
+          "Hürtgenwald",
+          "노르트라인-베스트팔렌주"
+        ]
+      },
+      {
+        "entity_id": "ent-de-13-037-flensburg-m-rwik",
+        "entity_type": "historical_place",
+        "doc_id": "DE_13-historical-place-names",
+        "country_slug": "germany",
+        "category_no": "13",
+        "section_heading": "4. 독일 본토(현대 독일 영토) 내 나치 신설·이념 개명 지명 및 핵심 전략 거점 대조표",
+        "anchor_id": "tb-de-13-4-독일-본토-현대-독일-영토-내-나치-신설-이념-개명-지명-및-핵심-전략-거점-대조표",
+        "name": "Flensburg-Mürwik (플렌스부르크-뮈르비크)",
+        "display_name": "Flensburg-Mürwik",
+        "native_name": "Flensburg-Mürwik",
+        "aliases": [
+          "Flensburg-Mürwik",
+          "플렌스부르크-뮈르비크",
+          "슐레스비히-홀슈타인주 덴마크 접경"
+        ]
+      }
+    ],
+    "summary": {
+      "total_tables": 4,
+      "total_rows": 42,
+      "total_items": 37,
+      "place_aliases_extracted": 37
+    }
+  }
+}

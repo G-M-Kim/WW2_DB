@@ -1,0 +1,234 @@
+{
+  "doc_id": "US_10-speech-videos",
+  "seq": 76,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/10-speech-videos.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_10-speech-videos",
+      "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "6cd5175e6b279e3e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-516",
+      "doc_id": "US_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-516: 본 문서 수록 미국 전시 핵심 연설 16건의 실제 당대 유성 필름 및 라디오 육성 원반에 대한 직접 시청·청취 대조(외부 스트리밍 제한 세션으로 [원문 영상/음성 미열람 / 인적 검토 대기] 상태) 필요"
+    },
+    {
+      "issue_id": "ISSUE-517",
+      "doc_id": "US_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-517: 16개 항목별 NARA(RG 111 Signal Corps, RG 80 Navy, RG 208 OWI), FDR/Truman/Eisenhower Presidential Libraries, MacArthur Memorial 및 Library of Congress의 정확한 공식 카탈로그 ID·필름 릴 번호·재생 길이(분:초) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-518",
+      "doc_id": "US_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-518: 1945-08-09 트루먼 원폭 뉴스릴 사후 촬영 원판(촬영 장소 집무실 vs 백악관 잔디 세부 확인), 1944-10-20 맥아더 레이테 상륙 필름 릴(팔로 레드비치 vs 타클로반 순회 컷 구분) 및 루스벨트 노변정담 공식 회차(30회 vs 31회) 1차 아카이브 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-519",
+      "doc_id": "US_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-519: 1941-12-08 진주만 연설 후퍼(Hooper) 청취율(79~81%) 원표, 1940-12-29 '민주주의의 병기창' 라디오 완본 vs 뉴스릴 별도 촬영본 문구 차이, 및 존 휴스턴 《Let There Be Light》 군부 공개 보류 공식 문건(1946~1980) 1차 사료 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "National Archives and Records Administration (NARA) — Motion Picture, Sound, and Video Holdings (RG 111 Signal Corps, RG 80 Navy, RG 208 OWI) & Presidential Libraries (FDR / Truman / Eisenhower)",
+      "author": "U.S. National Archives (NARA)",
+      "date": "1937~1945 (상시 갱신)",
+      "url_or_id": "NARA Online Catalog / FDR·Truman Presidential Library 공식 아카이브",
+      "locator": "16개 연설별 공식 필름 릴·음반 카탈로그 ID 및 재생 시간 원문 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "National Archives and Records Administration (NARA) — Motion Picture, Sound, and Video Holdings (RG 111 Signal Corps, RG 80 Navy, RG 208 OWI) & Presidential Libraries (FDR / Truman / Eisenhower)",
+        "작성 주체": "U.S. National Archives (NARA)",
+        "작성일": "1937~1945 (상시 갱신)",
+        "URL 또는 식별자": "NARA Online Catalog / FDR·Truman Presidential Library 공식 아카이브",
+        "페이지·표·문서번호": "16개 연설별 공식 필름 릴·음반 카탈로그 ID 및 재생 시간 원문 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The American Presidency Project (UCSB) & Freedom from Fear: The American People in Depression and War, 1929–1945",
+      "author": "John Woolley & Gerhard Peters / David M. Kennedy",
+      "date": "1999~현재",
+      "url_or_id": "UC Santa Barbara / Oxford Univ. Press",
+      "locator": "루스벨트·트루먼 공식 연설문 원문, 1941-12-08 초고 수정('infamy'), 1945-03-01 얄타 연설·08-06/08-09 원폭 성명 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The American Presidency Project (UCSB) & Freedom from Fear: The American People in Depression and War, 1929–1945",
+        "작성 주체": "John Woolley & Gerhard Peters / David M. Kennedy",
+        "작성일": "1999~현재",
+        "URL 또는 식별자": "UC Santa Barbara / Oxford Univ. Press",
+        "페이지·표·문서번호": "루스벨트·트루먼 공식 연설문 원문, 1941-12-08 초고 수정('infamy'), 1945-03-01 얄타 연설·08-06/08-09 원폭 성명 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Golden Web: A History of Broadcasting in the United States, 1933–1953 & The American Newsreel: A Complete History, 1911–1967",
+      "author": "Erik Barnouw / Raymond Fielding",
+      "date": "1968 / 1972 (2006 개정)",
+      "url_or_id": "Oxford Univ. Press / McFarland",
+      "locator": "NBC·CBS·MBS 청취율(진주만 79~81%)·5대 뉴스릴 관람객·노변정담 뉴스릴 별도 재촬영 관행 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Golden Web: A History of Broadcasting in the United States, 1933–1953 & The American Newsreel: A Complete History, 1911–1967",
+        "작성 주체": "Erik Barnouw / Raymond Fielding",
+        "작성일": "1968 / 1972 (2006 개정)",
+        "URL 또는 식별자": "Oxford Univ. Press / McFarland",
+        "페이지·표·문서번호": "NBC·CBS·MBS 청취율(진주만 79~81%)·5대 뉴스릴 관람객·노변정담 뉴스릴 별도 재촬영 관행 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "FDR's Splendid Deception & Truman & Prompt and Utter Destruction",
+      "author": "Hugh Gregory Gallagher / David McCullough / J. Samuel Walker",
+      "date": "1985 / 1992 / 1997",
+      "url_or_id": "Vandamere Press / Simon & Schuster / UNC Press",
+      "locator": "루스벨트 장애 시각 은폐 협정·1945-03-01 10파운드 쇠붙이 발언·1945-08-06 오거스타호 vs 08-09 뉴스릴 촬영 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "FDR's Splendid Deception & Truman & Prompt and Utter Destruction",
+        "작성 주체": "Hugh Gregory Gallagher / David McCullough / J. Samuel Walker",
+        "작성일": "1985 / 1992 / 1997",
+        "URL 또는 식별자": "Vandamere Press / Simon & Schuster / UNC Press",
+        "페이지·표·문서번호": "루스벨트 장애 시각 은폐 협정·1945-03-01 10파운드 쇠붙이 발언·1945-08-06 오거스타호 vs 08-09 뉴스릴 촬영 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "American Caesar (MacArthur) · Patton: A Genius for War · Crusade in Europe (Eisenhower)",
+      "author": "William Manchester / Carlo D'Este / Dwight D. Eisenhower",
+      "date": "1948~1995",
+      "url_or_id": "Little, Brown / HarperCollins / Doubleday",
+      "locator": "맥아더 테로위역 및 레이테 팔로 해변 촬영 경위·패튼 제3군 연설 복수 판본·아이젠하워 D-Day 사전 녹음 및 July 5 사임 메모 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "American Caesar (MacArthur) · Patton: A Genius for War · Crusade in Europe (Eisenhower)",
+        "작성 주체": "William Manchester / Carlo D'Este / Dwight D. Eisenhower",
+        "작성일": "1948~1995",
+        "URL 또는 식별자": "Little, Brown / HarperCollins / Doubleday",
+        "페이지·표·문서번호": "맥아더 테로위역 및 레이테 팔로 해변 촬영 경위·패튼 제3군 연설 복수 판본·아이젠하워 D-Day 사전 녹음 및 July 5 사임 메모 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Five Came Back: A Story of Hollywood and the Second World War & Hollywood Goes to War",
+      "author": "Mark Harris / Clayton R. Koppes & Gregory D. Black",
+      "date": "2014 / 1987",
+      "url_or_id": "Penguin Press / Free Press",
+      "locator": "OWI·카프라 Why We Fight·존 포드 미드웨이·와일러 멤피스 벨·존 휴스턴 산 피에트로 및 Let There Be Light 군부 보류 기록 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/15onM9UR2AvSg6rCOPtLdtLG5DIPbNSJYPEKK_HuZWfU/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Five Came Back: A Story of Hollywood and the Second World War & Hollywood Goes to War",
+        "작성 주체": "Mark Harris / Clayton R. Koppes & Gregory D. Black",
+        "작성일": "2014 / 1987",
+        "URL 또는 식별자": "Penguin Press / Free Press",
+        "페이지·표·문서번호": "OWI·카프라 Why We Fight·존 포드 미드웨이·와일러 멤피스 벨·존 휴스턴 산 피에트로 및 Let There Be Light 군부 보류 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

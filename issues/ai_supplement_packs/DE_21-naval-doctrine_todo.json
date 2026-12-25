@@ -1,0 +1,295 @@
+{
+  "doc_id": "DE_21-naval-doctrine",
+  "seq": 21,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "DE_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit",
+      "doc_last_modified": "2026-12-17",
+      "sha256": "bfc85e62888cdd8d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-144",
+      "doc_id": "DE_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-144] BA-MA RM 7(해군전쟁지도부 전투일지 SKL KTB, S3) 및 되니츠 《Die U-Bootswaffe》(1939, S1)·베게너 《Die Seestrategie des Weltkrieges》(1929, S3) 원문 직접 열람을 통한 핵심 교리 조문·문서번호·페이지 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-145",
+      "doc_id": "DE_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S8",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-145] 대서양 전투 전체 연합국 상선 격침 톤수(약 1,350만~1,468만 GRT) 및 독일 유보트 손실(757~785척)·승조원 전사율(70~75%)의 연도별·해역별 1차 통계표(Rohwer S6·Roskill S8·Blair S5) 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-146",
+      "doc_id": "DE_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "linked_sources": [
+        "S6",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-146] 1943년 5월 '검은 5월'(41 vs 43척) 및 1943년 3월 SC 122·HX 229 호송선단 전투 당시 Ultra(에니그마 M4 해독)·HF/DF·10cm 레이더(ASV Mk III)가 각 개별 교전 손실에 기여한 비중을 1차 전후 분석 보고서(영국 해군성·S6·S8)로 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-147",
+      "doc_id": "DE_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-147] Z계획(1939-01 승인)의 최종 건조 목표(H급 전함 6척·항모 4척·잠수함 249척 등) 대 실제 전시 완공 척수, 그리고 1943-01-30 레더 사임·되니츠 취임 당시 히틀러-레더 회의록(Lagevorträge des Oberbefehlshabers der Kriegsmarine) 원문 대조(S2·S3) 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Die U-Bootswaffe (1939) 및 Zehn Jahre und zwanzig Tage (영역판 Memoirs: Ten Years and Twenty Days, 1959)",
+      "author": "Karl Dönitz",
+      "date": "1939 / 1958",
+      "url_or_id": "Mittler & Sohn / Athenäum Verlag (이리떼 전술 교범 원형 및 BdU 작전 회고)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Die U-Bootswaffe (1939) 및 Zehn Jahre und zwanzig Tage (영역판 Memoirs: Ten Years and Twenty Days, 1959)",
+        "작성 주체": "Karl Dönitz",
+        "작성일": "1939 / 1958",
+        "URL 또는 식별자": "Mittler & Sohn / Athenäum Verlag (이리떼 전술 교범 원형 및 BdU 작전 회고)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Die deutsche Seekriegsleitung 1935–1945 (Bd. 1~3) 및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 6, 10",
+      "author": "Michael Salewski / MGFA (Werner Rahn, Bernd Stegemann 등)",
+      "date": "1970~1975 / 1979~2008",
+      "url_or_id": "Bernard & Graefe Verlag / Deutsche Verlags-Anstalt (DVA)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Die deutsche Seekriegsleitung 1935–1945 (Bd. 1~3) 및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2, 6, 10",
+        "작성 주체": "Michael Salewski / MGFA (Werner Rahn, Bernd Stegemann 등)",
+        "작성일": "1970~1975 / 1979~2008",
+        "URL 또는 식별자": "Bernard & Graefe Verlag / Deutsche Verlags-Anstalt (DVA)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Kriegstagebuch der Seekriegsleitung 1939–1945 (SKL 전투일지) 및 The Naval Strategy of the World War (Wolfgang Wegener, 1929 / 영역 Holger Herwig 1989)",
+      "author": "독일 해군전쟁지도부(SKL) / Wolfgang Wegener",
+      "date": "1929 / 1939~1945",
+      "url_or_id": "BA-MA RM 7 / Naval Institute Press (ISBN 978-0-87021-489-9)",
+      "locator": "원문 권·일자·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Kriegstagebuch der Seekriegsleitung 1939–1945 (SKL 전투일지) 및 The Naval Strategy of the World War (Wolfgang Wegener, 1929 / 영역 Holger Herwig 1989)",
+        "작성 주체": "독일 해군전쟁지도부(SKL) / Wolfgang Wegener",
+        "작성일": "1929 / 1939~1945",
+        "URL 또는 식별자": "BA-MA RM 7 / Naval Institute Press (ISBN 978-0-87021-489-9)",
+        "페이지·표·문서번호": "원문 권·일자·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Die Organisation der Kriegsmarine 1935–1945 및 Chronik des Seekrieges 1939–1945",
+      "author": "Walter Lohmann & Hans H. Hildebrand / Jürgen Rohwer & Gerhard Hümmelchen",
+      "date": "1956~1964 / 1968",
+      "url_or_id": "Podzun Verlag / Württ. Landesbibliothek",
+      "locator": "원문 편제·작전 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Die Organisation der Kriegsmarine 1935–1945 및 Chronik des Seekrieges 1939–1945",
+        "작성 주체": "Walter Lohmann & Hans H. Hildebrand / Jürgen Rohwer & Gerhard Hümmelchen",
+        "작성일": "1956~1964 / 1968",
+        "URL 또는 식별자": "Podzun Verlag / Württ. Landesbibliothek",
+        "페이지·표·문서번호": "원문 편제·작전 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Hitler's U-Boat War: Vol. 1 The Hunters (1939–1942) & Vol. 2 The Hunted (1942–1945)",
+      "author": "Clay Blair",
+      "date": "1996 / 1998",
+      "url_or_id": "Random House, ISBN 978-0-394-58839-1 / 978-0-679-45742-8",
+      "locator": "원문 세부 부록표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Hitler's U-Boat War: Vol. 1 The Hunters (1939–1942) & Vol. 2 The Hunted (1942–1945)",
+        "작성 주체": "Clay Blair",
+        "작성일": "1996 / 1998",
+        "URL 또는 식별자": "Random House, ISBN 978-0-394-58839-1 / 978-0-679-45742-8",
+        "페이지·표·문서번호": "원문 세부 부록표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Axis Submarine Successes of World War Two / Critical Convoy Battles of March 1943 (및 Peter Padfield, Dönitz: The Last Führer, 1984)",
+      "author": "Jürgen Rohwer / Peter Padfield",
+      "date": "1977 / 1983 / 1984",
+      "url_or_id": "Naval Institute Press / Greenhill Books",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Axis Submarine Successes of World War Two / Critical Convoy Battles of March 1943 (및 Peter Padfield, Dönitz: The Last Führer, 1984)",
+        "작성 주체": "Jürgen Rohwer / Peter Padfield",
+        "작성일": "1977 / 1983 / 1984",
+        "URL 또는 식별자": "Naval Institute Press / Greenhill Books",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Geschichte des deutschen U-Bootbaus (영역판 The U-Boat: The Evolution and Technical History of German Submarines)",
+      "author": "Eberhard Rössler",
+      "date": "1975 (영역 1981)",
+      "url_or_id": "Bernard & Graefe Verlag / Arms & Armour Press",
+      "locator": "원문 세부 제원·건조표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Geschichte des deutschen U-Bootbaus (영역판 The U-Boat: The Evolution and Technical History of German Submarines)",
+        "작성 주체": "Eberhard Rössler",
+        "작성일": "1975 (영역 1981)",
+        "URL 또는 식별자": "Bernard & Graefe Verlag / Arms & Armour Press",
+        "페이지·표·문서번호": "원문 세부 제원·건조표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Battle of the Atlantic (및 S. W. Roskill, The War at Sea 1939–1945, Vol. I–III; Marc Milner, Battle of the Atlantic, 2003)",
+      "author": "Stephen W. Roskill / Marc Milner / David Syrett",
+      "date": "1954~1961 / 2003",
+      "url_or_id": "HMSO Official History / Tempus Publishing",
+      "locator": "원문 세부 통계표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1127g3xn27q4ah8Z_8dSnl9MABrWUEaVuQTS_8YOTNYw/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Battle of the Atlantic (및 S. W. Roskill, The War at Sea 1939–1945, Vol. I–III; Marc Milner, Battle of the Atlantic, 2003)",
+        "작성 주체": "Stephen W. Roskill / Marc Milner / David Syrett",
+        "작성일": "1954~1961 / 2003",
+        "URL 또는 식별자": "HMSO Official History / Tempus Publishing",
+        "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

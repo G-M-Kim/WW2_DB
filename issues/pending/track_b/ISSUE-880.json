@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-880",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part2",
+  "topic": "RGAVMF·Berezhnoy/Platonov 구축함·어뢰정·하천장갑정 출고 원장, 프로젝트 훌라 원표 및 참고 문헌 P2-S1~S12 대조",
+  "detail": "러시아 국립해군문서보관소(RGAVMF)·Berezhnoy(P2-S3)·Platonov(P2-S3·S10) 구축함·어뢰정·하천장갑정 출고·손실 원장 및 미 해군성 프로젝트 훌라·랜드리스 원표(Russell P2-S8·NARA P2-S6) 원문 대조 및 참고 문헌 P2-S1~P2-S12 세부 페이지·ISBN 확인",
+  "method": "RGAVMF·NARA·Russell·Platonov·Berezhnoy 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-880_verified.md"
+}

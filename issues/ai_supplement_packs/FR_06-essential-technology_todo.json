@@ -1,0 +1,478 @@
+{
+  "doc_id": "FR_06-essential-technology",
+  "seq": 28,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "8ea6bc6883b3a3b2"
+    },
+    {
+      "title": "FR_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "8a2918ca854f8524"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-196",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-196: Part 1 수록 프랑스 암호·신호정보(PC Bruno/Cadix·Hagelin B-211/C-36·ER 무전기·BCRA 비밀 무선망), 레이더·전자탐지(CSF M16 마그네트론·바라주 도플러·육/해군 DEM), 요새공학·화포탄도·추진·수중/광학 기술(마지노선 CORF·HS.404·Brandt 아구경/성형작약·Naeder·주조장갑·HS 12Y·550mm 어뢰/Saphir 기뢰)의 1차 사료(SHD Vincennes·UK TNA HW/AVIA/HS 6·Blanchard·Mary & Hohnadel) 직접 열람 및 페이지·문서번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-197",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-197: Part 1 수록 프랑스 핵심 군사과학기술·장비 16개 항목의 공식 아카이브 사진·설계도 식별자(ECPAD, SHD, IWM, Musée des Blindés, CNAM, Thales 아카이브 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-198",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-198: CSF M16 산화물 음극 마그네트론의 1940-05-08 대영 전달과 영국 공동 마그네트론 완성 간 기술 기여 비중 논쟁, PC Bruno/Cadix 에니그마 해독 건수의 블레츨리 파크 교차 대조, 및 마지노선 총건설비용(50억~90억 프랑) 회계 기준 통일 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-200",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-200: Part 2 수록 프랑스 핵물리(CNRS 1939 특허 Cas 1~5·벨기에 우라늄 5~8톤·노르웨이 벰오르크 중수 185.5kg SS Broompark 반출·케임브리지/몬트리올 연구소·ZEEP), 화생방·대체에너지(ANP 31·화학작용제 비축 톤수·Gazogène 10~15만 대)·전시의학(파스퇴르 연구소 TABDT 백신·수혈망), 미완성 시제품(Leduc 0.10·Rateau SRA-1·Pierre Clerget 14F/16H·랑주뱅 초음파·케그레스 VP·1940 대영 반출 연구 서류)의 1차 사료(SHD·CNRS·INPI·Archives Nationales·Institut Pasteur·UK TNA AB/AVIA·Weart·Gowing·Dahl) 직접 열람 및 페이지·문서번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-201",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-201: Part 2 수록 프랑스 핵심 과학기술·중수 작전·대체에너지·시제품 13개 항목의 공식 아카이브 사진·설계도 식별자(ECPAD, SHD, CNRS, Archives de l'Institut Pasteur, Musée de l'Air et de l'Espace, UK TNA, AECL 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-202",
+      "doc_id": "FR_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-202: 1939년 벨기에 우라늄 본토 인도량(5~8톤 vs 10톤) 및 모로코 은닉 경위, 1940년 5월 프랑스 화학작용제 정확한 비축 톤수, 1942~1944년 점령기 Gazogène 실가동 대수(10~13만 vs 15만 대), 및 1940년 6월 센강 인양 케그레스 VP 시제의 독일 Goliath 개발 직접 반영 내역에 대한 1차 문서 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Enigma ou la plus grande énigme de la guerre 1939–1945 / Codebreakers: The Inside Story of Bletchley Park (PC Bruno·PC Cadix·Asché 첩보 부문)",
+      "author": "Gustave Bertrand / F. H. Hinsley & Alan Stripp (편)",
+      "date": "1973~1993",
+      "url_or_id": "Plon / Oxford University Press",
+      "locator": "베르트랑 첩보 전달·PC Bruno 8,000+건 해독 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Enigma ou la plus grande énigme de la guerre 1939–1945 / Codebreakers: The Inside Story of Bletchley Park (PC Bruno·PC Cadix·Asché 첩보 부문)",
+        "작성 주체": "Gustave Bertrand / F. H. Hinsley & Alan Stripp (편)",
+        "작성일": "1973~1993",
+        "URL 또는 식별자": "Plon / Oxford University Press",
+        "페이지·표·문서번호": "베르트랑 첩보 전달·PC Bruno 8,000+건 해독 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Technical and Military Imperatives: A Radar History of World War II / Les Origines du Radar en France (DEM·바라주·CSF M16 마그네트론)",
+      "author": "Louis Brown / Yves Blanchard",
+      "date": "1999~2004",
+      "url_or_id": "Institute of Physics Publishing / Ellipses",
+      "locator": "1940-05-08 M16 대영 전달·피에르 다비드 바라주·해군 DEM 탑재 표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Technical and Military Imperatives: A Radar History of World War II / Les Origines du Radar en France (DEM·바라주·CSF M16 마그네트론)",
+        "작성 주체": "Louis Brown / Yves Blanchard",
+        "작성일": "1999~2004",
+        "URL 또는 식별자": "Institute of Physics Publishing / Ellipses",
+        "페이지·표·문서번호": "1940-05-08 M16 대영 전달·피에르 다비드 바라주·해군 DEM 탑재 표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Invention That Changed the World / British & French Cavity Magnetron Cooperation Records",
+      "author": "Robert Buderi / E. B. Callick / UK TNA AVIA",
+      "date": "1990~1996",
+      "url_or_id": "Simon & Schuster / Peter Peregrinus / UK TNA",
+      "locator": "CSF M16 산화물 음극 적용 경위 및 웸블리 GEC 시험 기록 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Invention That Changed the World / British & French Cavity Magnetron Cooperation Records",
+        "작성 주체": "Robert Buderi / E. B. Callick / UK TNA AVIA",
+        "작성일": "1990~1996",
+        "URL 또는 식별자": "Simon & Schuster / Peter Peregrinus / UK TNA",
+        "페이지·표·문서번호": "CSF M16 산화물 음극 적용 경위 및 웸블리 GEC 시험 기록 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Hommes et Ouvrages de la Ligne Maginot (Vol. 1~5) / France 1940: L'armement terrestre",
+      "author": "Jean-Yves Mary & Alain Hohnadel / Stéphane Ferrard",
+      "date": "1998~2005",
+      "url_or_id": "Histoire & Collections / E.T.A.I.",
+      "locator": "마지노선 CORF 포탑·NBC 양압·건설 총비용·ER 무전기·나에데르/주조장갑 제원 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Hommes et Ouvrages de la Ligne Maginot (Vol. 1~5) / France 1940: L'armement terrestre",
+        "작성 주체": "Jean-Yves Mary & Alain Hohnadel / Stéphane Ferrard",
+        "작성일": "1998~2005",
+        "URL 또는 식별자": "Histoire & Collections / E.T.A.I.",
+        "페이지·표·문서번호": "마지노선 CORF 포탑·NBC 양압·건설 총비용·ER 무전기·나에데르/주조장갑 제원 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Hispano-Suiza in Aeronautics / Les Armes et Munitions Brandt (HS.404 모터캐논·HS 12Y·Brandt 아구경탄/성형작약)",
+      "author": "Manuel Lage / Jean Huon / Ian V. Hogg",
+      "date": "1995~2004",
+      "url_or_id": "SAE International / Crépin-Leblond / Greenhill",
+      "locator": "HS.404 초속/탄도·소련 M-105 면허 계보·1940-06 브랑트 도면 반출 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Hispano-Suiza in Aeronautics / Les Armes et Munitions Brandt (HS.404 모터캐논·HS 12Y·Brandt 아구경탄/성형작약)",
+        "작성 주체": "Manuel Lage / Jean Huon / Ian V. Hogg",
+        "작성일": "1995~2004",
+        "URL 또는 식별자": "SAE International / Crépin-Leblond / Greenhill",
+        "페이지·표·문서번호": "HS.404 초속/탄도·소련 M-105 면허 계보·1940-06 브랑트 도면 반출 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "French Battleships 1922–1956 / French Submarines & Cruisers of World War II (550mm 어뢰·Saphir급 기뢰관·해군 DEM·사격통제)",
+      "author": "John Jordan & Robert Dumas / Jean Moulin",
+      "date": "2009~2015",
+      "url_or_id": "Seaforth Publishing / Naval Institute Press",
+      "locator": "Richelieu 1941-04 DEM 탑재·Rubis 기뢰 전과·380mm 탄착 분산 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "French Battleships 1922–1956 / French Submarines & Cruisers of World War II (550mm 어뢰·Saphir급 기뢰관·해군 DEM·사격통제)",
+        "작성 주체": "John Jordan & Robert Dumas / Jean Moulin",
+        "작성일": "2009~2015",
+        "URL 또는 식별자": "Seaforth Publishing / Naval Institute Press",
+        "페이지·표·문서번호": "Richelieu 1941-04 DEM 탑재·Rubis 기뢰 전과·380mm 탄착 분산 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "SHD Vincennes 육·해·공군 기술국 아카이브, UK TNA HW/HS 6 (SOE/BCRA 무선망) 및 L'Armée française en 1940 통신·지휘 연구",
+      "author": "SHD Vincennes / UK TNA / Karl-Heinz Frieser / Martin Alexander",
+      "date": "1939~2007",
+      "url_or_id": "SHD · UK TNA 소장 원사료 (P1-S1·S2·S4 간접 인용)",
+      "locator": "개별 카르통·문서번호 및 ER 무전기 배치 대수·BCRA 비밀 무선국 통계 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "SHD Vincennes 육·해·공군 기술국 아카이브, UK TNA HW/HS 6 (SOE/BCRA 무선망) 및 L'Armée française en 1940 통신·지휘 연구",
+        "작성 주체": "SHD Vincennes / UK TNA / Karl-Heinz Frieser / Martin Alexander",
+        "작성일": "1939~2007",
+        "URL 또는 식별자": "SHD · UK TNA 소장 원사료 (P1-S1·S2·S4 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통·문서번호 및 ER 무전기 배치 대수·BCRA 비밀 무선국 통계 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Scientists in Power (콜레주 드 프랑스 핵분열·CNRS 1939 특허 5건·벨기에 우라늄·중수 반출 및 CEA 기원)",
+      "author": "Spencer R. Weart",
+      "date": "1979",
+      "url_or_id": "Harvard University Press (ISBN 978-0674795150)",
+      "locator": "1939년 5월 Cas 1~5 출원일·산화우라늄 5~8톤·케임브리지 실험 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Scientists in Power (콜레주 드 프랑스 핵분열·CNRS 1939 특허 5건·벨기에 우라늄·중수 반출 및 CEA 기원)",
+        "작성 주체": "Spencer R. Weart",
+        "작성일": "1979",
+        "URL 또는 식별자": "Harvard University Press (ISBN 978-0674795150)",
+        "페이지·표·문서번호": "1939년 5월 Cas 1~5 출원일·산화우라늄 5~8톤·케임브리지 실험 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Britain and Atomic Energy 1939–1945 (노르웨이 중수 SS Broompark 반출·케임브리지 할반/코바르스키 실험·MAUD 보고서·몬트리올 연구소·퀘벡 협정)",
+      "author": "Margaret Gowing (영국 원자력공사 공식 역사학자)",
+      "date": "1964",
+      "url_or_id": "Macmillan / UKAEA Official History",
+      "locator": "1940-06-18~21 SS Broompark·1940-12 증배 실험·몬트리올 연구소 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Britain and Atomic Energy 1939–1945 (노르웨이 중수 SS Broompark 반출·케임브리지 할반/코바르스키 실험·MAUD 보고서·몬트리올 연구소·퀘벡 협정)",
+        "작성 주체": "Margaret Gowing (영국 원자력공사 공식 역사학자)",
+        "작성일": "1964",
+        "URL 또는 식별자": "Macmillan / UKAEA Official History",
+        "페이지·표·문서번호": "1940-06-18~21 SS Broompark·1940-12 증배 실험·몬트리올 연구소 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Pionniers de l'atome / Atomic Rivals (CNRS 특허·시카고 야금연구소·몬트리올 연구소·ZEEP 및 프랑스 CEA 설립 회고·사료)",
+      "author": "Bertrand Goldschmidt",
+      "date": "1987~1990",
+      "url_or_id": "Stock / Rutgers University Press",
+      "locator": "1942년 시카고 플루토늄 분리·1945-09-05 ZEEP 임계·미국 보안 구획화 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Pionniers de l'atome / Atomic Rivals (CNRS 특허·시카고 야금연구소·몬트리올 연구소·ZEEP 및 프랑스 CEA 설립 회고·사료)",
+        "작성 주체": "Bertrand Goldschmidt",
+        "작성일": "1987~1990",
+        "URL 또는 식별자": "Stock / Rutgers University Press",
+        "페이지·표·문서번호": "1942년 시카고 플루토늄 분리·1945-09-05 ZEEP 임계·미국 보안 구획화 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Heavy Water and the Wartime Race for Nuclear Energy (자크 알리에 Mission Allier·노르스크 하이드로 벰오르크 185.5kg 확보·미끼 항공기 기만 작전)",
+      "author": "Per F. Dahl",
+      "date": "1999",
+      "url_or_id": "Institute of Physics Publishing (ISBN 978-0750306331)",
+      "locator": "1940-03-09 계약 조건·26용기 185.5kg 정량 수치·함부르크 강제착륙 경위 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Heavy Water and the Wartime Race for Nuclear Energy (자크 알리에 Mission Allier·노르스크 하이드로 벰오르크 185.5kg 확보·미끼 항공기 기만 작전)",
+        "작성 주체": "Per F. Dahl",
+        "작성일": "1999",
+        "URL 또는 식별자": "Institute of Physics Publishing (ISBN 978-0750306331)",
+        "페이지·표·문서번호": "1940-03-09 계약 조건·26용기 185.5kg 정량 수치·함부르크 강제착륙 경위 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "La France des années noires / Vichy France: Old Guard and New Order / 점령기 대체연료(Gazogène)·파스퇴르 연구소·전시 보건사",
+      "author": "Jean-Pierre Azéma & François Bédarida (편) / Robert O. Paxton / Patrick Zylberman 등",
+      "date": "1972~2000",
+      "url_or_id": "Éditions du Seuil / Columbia University Press",
+      "locator": "1940~1944년 Gazogène 등록 대수(10~15만 대)·ANP 31/화학작용제 비축·TABDT 백신 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "La France des années noires / Vichy France: Old Guard and New Order / 점령기 대체연료(Gazogène)·파스퇴르 연구소·전시 보건사",
+        "작성 주체": "Jean-Pierre Azéma & François Bédarida (편) / Robert O. Paxton / Patrick Zylberman 등",
+        "작성일": "1972~2000",
+        "URL 또는 식별자": "Éditions du Seuil / Columbia University Press",
+        "페이지·표·문서번호": "1940~1944년 Gazogène 등록 대수(10~15만 대)·ANP 31/화학작용제 비축·TABDT 백신 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Les Avions de René Leduc / Histoire de l'aviation française (Leduc 0.10·Rateau SRA-1·Pierre Clerget 디젤·랑주뱅 초음파·케그레스 원격폭파차)",
+      "author": "Jean Lacroze & Philippe Ricco / Gérard Hartmann / Stéphane Ferrard",
+      "date": "1998~2005",
+      "url_or_id": "Éditions Larivière / E.T.A.I.",
+      "locator": "Leduc 0.10 은닉 경위·Clerget 16H 출력·1940-06 케그레스 VP 센강 인양 기록 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Les Avions de René Leduc / Histoire de l'aviation française (Leduc 0.10·Rateau SRA-1·Pierre Clerget 디젤·랑주뱅 초음파·케그레스 원격폭파차)",
+        "작성 주체": "Jean Lacroze & Philippe Ricco / Gérard Hartmann / Stéphane Ferrard",
+        "작성일": "1998~2005",
+        "URL 또는 식별자": "Éditions Larivière / E.T.A.I.",
+        "페이지·표·문서번호": "Leduc 0.10 은닉 경위·Clerget 16H 출력·1940-06 케그레스 VP 센강 인양 기록 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "SHD Vincennes 육·해·공군 기술국, Archives Nationales, CNRS·Institut Pasteur 아카이브 및 UK TNA AB 1 / AVIA 소장 원사료",
+      "author": "SHD / AN / CNRS / UK TNA",
+      "date": "1939~1945",
+      "url_or_id": "각국 국립·기관 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+      "locator": "개별 문서번호·카르통 번호·1940-05~06 대영 반출 연구 서류 상세 목록 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1lZ8I0u10EmqAxO8wG8Kqrhbf5zBINyMl1ftMJnNUk9k/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "SHD Vincennes 육·해·공군 기술국, Archives Nationales, CNRS·Institut Pasteur 아카이브 및 UK TNA AB 1 / AVIA 소장 원사료",
+        "작성 주체": "SHD / AN / CNRS / UK TNA",
+        "작성일": "1939~1945",
+        "URL 또는 식별자": "각국 국립·기관 아카이브 소장 원사료 (P2-S1~S6 간접 인용)",
+        "페이지·표·문서번호": "개별 문서번호·카르통 번호·1940-05~06 대영 반출 연구 서류 상세 목록 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-199",
+      "doc_id": "FR_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1Or_XhHDNabMU-O78h83ePaobXsQQ2PAn860RH6nWocs/edit"
+      }
+    }
+  ]
+}

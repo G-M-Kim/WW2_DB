@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-274",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_21-naval-doctrine",
+  "topic": "라울 카스텍스 《Théories stratégiques》(5권)·SHD Marine 해군 전투교범(S1) 원문 조항·페이지 대조",
+  "detail": "카스텍스의 '기동(Manœuvre)'·대륙-해양 통합·북아프리카 해상교통로 방호론과 해군참모본부 《Instructions générales sur la conduite des forces maritimes》 핵심 조항을 메타데이터·2차 학술 인용(S2·S4) 기준으로 수록",
+  "method": "원문 저작물 및 SHD Marine Série BB 교범 직접 열람으로 조항·페이지 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-274_verified.md"
+}

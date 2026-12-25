@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-775",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part3",
+  "topic": "해군 병원선(Navi Ospedale) 후송 통계 및 그리스·동부전선 동상·질병 비전투 손실 대조",
+  "detail": "이탈리아 해군 대형 병원선(12~14척 vs 소형 포함 20척+) 함정별 항차·누적 후송 환자 수(약 25만~30만 명+ 단독 vs 독일군/포로 포함) 및 침몰 경위(Po·California·Arno·Sicilia 등), 그리스·동부전선 동상(congelamento) 및 북아프리카 말라리아·이질 비전투 손실 공식 통계 대조",
+  "method": "USMM 공식 전사(Navi Ospedale 편), AUSSME 군의무사 및 Croce Rossa Italiana 아카이브 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-775_verified.md"
+}

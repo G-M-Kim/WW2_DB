@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-916",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part3",
+  "topic": "TsAMO·GKO 소개위원회·NKPS·스미르노프 군사의학사·플로리 방소 보고서·미 전쟁부 랜드리스·Holloway 및 참고 문헌 P3-S1~S12 대조",
+  "detail": "러시아 중앙국방문서보관소(TsAMO)·GKO 소개위원회·NKPS 철도 원장·스미르노프 군사의학사(P3-S8)·하워드 플로리 1944년 방소 보고서(P3-S9)·미 전쟁부 랜드리스 원표(P3-S4)·Holloway(P3-S11) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·GKO·NKPS·스미르노프·플로리·미 전쟁부·Holloway 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-916_verified.md"
+}

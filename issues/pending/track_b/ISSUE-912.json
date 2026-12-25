@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-912",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_06-essential-technology_part1",
+  "topic": "SU_06-essential-technology_part1 수록 전자·통신·기만·레이더·소나 12개 체계군 공식 사진 식별자 조회",
+  "detail": "본 Part 1 수록 전자·통신·기만·레이더·소나 12개 체계군(VCh 비화전화·M-100/101, OSNAZ 감청/방탐, 마스키로프카 더미 T-34/위장장비, 9-R/10-R·RSI-4·RSB-F·RAF-KV, 랜드리스 SCR-299/EE-8, RUS-1, RUS-2/2s 페그마티트, SON-2, Gneis-2, Redut-K/Gyuis-1, ZT-2/5·B-200 탐조등, Mars-16/Tamir 소나)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·상트페테르부르크 포병/해군/통신박물관·방공군박물관·NARA·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·포병/해군/통신/방공군박물관·NARA·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-912_verified.md"
+}

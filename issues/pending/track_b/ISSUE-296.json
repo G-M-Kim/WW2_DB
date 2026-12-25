@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-296",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_02-other-armored-vehicles_part2",
+  "topic": "Universal/Loyd Carrier 국가별 생산량 및 미국 공여 Half-Track·LVT Buffalo·Staghound Mk III 수령 통계 1차 대조",
+  "detail": "Universal Carrier 총생산(85,000~99,000 vs 미국 T16·호주·뉴질랜드 합산 ~113,000대), 미국 공여 Half-Track(5,000~7,000대+, M14 1,605대 포함), LVT Buffalo(유럽 500~600대 vs 영연방 650대+), Staghound Mk III(32 vs 100대) 편차 확인",
+  "method": "미국 T16·초기형 합산 범위, 영국 경유 연합군 재배정분·M14 개조분, 호주군 수령 LVT 합산 및 개조 계획 대 전선 인도 차이. TNA Kew WO 194·Postan·U.S. War Dept(1946, P2-S3) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-296_verified.md"
+}

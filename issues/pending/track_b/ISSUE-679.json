@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-679",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_14-territory",
+  "topic": "1941-11-26 육·해군 남방 군정 중앙협정 원문 및 1942년 최대 점령 면적(740만 vs 800~850만 km²) 교차검증",
+  "detail": "중국 '점과 선' 점령지 산정 기준과 동맹국 태국(51만 km²) 포함 여부에 따른 1942년 최대 지배 면적 편차 및 중앙협정 원문 미열람",
+  "method": "JACAR 원문 및 1차 군사지리 원표 교차 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/japan/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-679_verified.md"
+}

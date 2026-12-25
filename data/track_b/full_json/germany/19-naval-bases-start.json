@@ -1,0 +1,1022 @@
+{
+  "meta": {
+    "doc_id": "DE_19-naval-bases-start",
+    "seq": 19,
+    "track": "B",
+    "country_code": "DE",
+    "country_slug": "germany",
+    "category_no": "19",
+    "category_name": "개전 시점 주요 해군기지와 규모(1~10)",
+    "github_path": "germany/19-naval-bases-start.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-17",
+    "sha256": "d1e3449e0385bde5",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 7,
+    "unverified_source_count": 7,
+    "discrepancy_count": 4,
+    "issue_ids": [
+      "ISSUE-136",
+      "ISSUE-137",
+      "ISSUE-138",
+      "ISSUE-139"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "DE_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit",
+        "doc_last_modified": "2026-12-17",
+        "sha256": "d1e3449e0385bde5"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:42Z"
+  },
+  "title": "DE_19-naval-bases-start — 독일 개전 시점(1939-09) 주요 해군기지와 규모(1~10)",
+  "anchors": [
+    {
+      "anchor_id": "tb-de-19-1-기준-시점-1939-09-정의-독일-해군-기지-체계-및-rubric-적용-원칙",
+      "level": "2",
+      "heading": "1. 기준 시점(1939-09) 정의, 독일 해군 기지 체계 및 RUBRIC 적용 원칙"
+    },
+    {
+      "anchor_id": "tb-de-19-1-1-1939-09-독일-해군-kriegsmarine-지휘-구역-및-전력-4c8fd6",
+      "level": "3",
+      "heading": "1.1 1939-09 독일 해군(Kriegsmarine) 지휘 구역 및 전력·시설 시점 경계"
+    },
+    {
+      "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+      "level": "2",
+      "heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표"
+    },
+    {
+      "anchor_id": "tb-de-19-3-초대형-양대-함대-모항-및-대형-조선-수리-거점-상세-평가-7-9점",
+      "level": "2",
+      "heading": "3. 초대형 양대 함대 모항 및 대형 조선·수리 거점 상세 평가 (7~9점)"
+    },
+    {
+      "anchor_id": "tb-de-19-3-1-킬-군항-reichskriegshafen-kiel-규모-점수-9",
+      "level": "3",
+      "heading": "3.1 킬 군항 (Reichskriegshafen Kiel) — 규모 점수: 9"
+    },
+    {
+      "anchor_id": "tb-de-19-3-2-빌헬름스하펜-군항-reichskriegshafen-wilhelmsh-0c7d24",
+      "level": "3",
+      "heading": "3.2 빌헬름스하펜 군항 (Reichskriegshafen Wilhelmshaven) — 규모 점수: 9"
+    },
+    {
+      "anchor_id": "tb-de-19-3-3-함부르크-군함조선-수리-복합항-hamburg-규모-점수-8",
+      "level": "3",
+      "heading": "3.3 함부르크 군함조선·수리 복합항 (Hamburg) — 규모 점수: 8"
+    },
+    {
+      "anchor_id": "tb-de-19-3-4-브레머하펜-브레멘-조선-수리-군항-bremerhaven-bremen-e2b389",
+      "level": "3",
+      "heading": "3.4 브레머하펜 & 브레멘 조선·수리 군항 (Bremerhaven–Bremen) — 규모 점수: 7"
+    },
+    {
+      "anchor_id": "tb-de-19-4-북해-발트해-중급-작전-군항-및-전략-관문-기지-5-6점",
+      "level": "2",
+      "heading": "4. 북해·발트해 중급 작전 군항 및 전략 관문 기지 (5~6점)"
+    },
+    {
+      "anchor_id": "tb-de-19-4-1-발트해-동부-중부-전진-군항-스비네뮌데-6점-필라우-6점",
+      "level": "3",
+      "heading": "4.1 발트해 동부·중부 전진 군항 (스비네뮌데 6점 · 필라우 6점)"
+    },
+    {
+      "anchor_id": "tb-de-19-4-2-북해-관문-및-외해-요새-기지-쿠크스하펜-6점-브룬스뷔텔코크-5점-헬골란트-5점",
+      "level": "3",
+      "heading": "4.2 북해 관문 및 외해 요새 기지 (쿠크스하펜 6점 · 브룬스뷔텔코크 5점 · 헬골란트 5점)"
+    },
+    {
+      "anchor_id": "tb-de-19-4-3-교육-시험-보조-조선-군항-플렌스부르크-5점-바르네뮌데-5점-엠덴-bbb7f2",
+      "level": "3",
+      "heading": "4.3 교육·시험·보조 조선 군항 (플렌스부르크 5점 · 바르네뮌데 5점 · 엠덴 5점 · 에케른푀르데 5점 · 슈테틴 5점)"
+    },
+    {
+      "anchor_id": "tb-de-19-5-연안-전진-보급소-및-미확정-소규모-하천-기지-4점-및-null",
+      "level": "2",
+      "heading": "5. 연안 전진 보급소 및 미확정 소규모·하천 기지 (4점 및 null)"
+    },
+    {
+      "anchor_id": "tb-de-19-6-개전-시점-1939-09-독일-해군기지망의-지정학적-딜레마-총평",
+      "level": "2",
+      "heading": "6. 개전 시점(1939-09) 독일 해군기지망의 지정학적 딜레마 총평"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-de-19-1-기준-시점-1939-09-정의-독일-해군-기지-체계-및-rubric-적용-원칙\"></a>\n## 1. 기준 시점(1939-09) 정의, 독일 해군 기지 체계 및 RUBRIC 적용 원칙\n\n본 정본은 WW2_Archive_RUBRIC_FACILITIES 제4절에 따라 **1939년 9월 1일 제2차 세계대전 개전 시점**에 독일 해군(Kriegsmarine)이 실효 보유·운용한 주요 해군기지(Kriegshäfen), 해군공창(Kriegsmarinewerften), 대형 군함 수리·건조 복합항, 해안요새 전초기지 및 잠수함·기뢰전 기지의 위치(당시/현대 지명·좌표), 기능, 물리적 규모, 수용·작전 능력, 운영 시기 및 절대 전략 규모 점수(1~10 정수 또는 null)를 정량 기록한다.\n\n<a id=\"tb-de-19-1-1-1939-09-독일-해군-kriegsmarine-지휘-구역-및-전력-4c8fd6\"></a>\n### 1.1 1939-09 독일 해군(Kriegsmarine) 지휘 구역 및 전력·시설 시점 경계\n\n1939년 9월 1일 독일 해군은 Z계획(Plan Z, 1945~48년 완성 목표)이 착수된 지 불과 7개월 만에 전쟁을 맞이하였다. 개전 당일 취역 전투 전력은 전함(Schlachtschiffe) 2척(Scharnhorst·Gneisenau; Bismarck·Tirpitz는 진수 후 의장 중 미취역), 구식 전노급 전함 2척(Schleswig-Holstein·Schlesien), 장갑함 3척(Deutschland·Admiral Scheer·Admiral Graf Spee), 중순양함 1척(Admiral Hipper; Blücher 9월 하순 취역·Prinz Eugen 의장 중), 경순양함 6척, 구축함 21~22척, 어뢰정 12~20척, 잠수함(U-Boot) 57척(실전 가동 약 46~49척, 원양형 약 22~26척) 규모였다 [S1, S2, S4].\n\n기지망은 발트해의 **동해 해군기지 사령부(Marinestation der Ostsee — 킬 본부)**와 북해의 **북해 해군기지 사령부(Marinestation der Nordsee — 빌헬름스하펜 본부)**의 양대 축으로 편성되었으며, 양 해역을 연결하는 **킬 운하(Kaiser-Wilhelm-Kanal)**가 전함급 내부 기동축 역할을 수행하였다 [S2, S5]. 본 정본은 개전 시점 왜곡을 막기 위해 다음 **3대 시점 경계**를 엄격히 적용한다.\n\n- **전시 점령·편입 항만 제외:** 1939년 9월 이후 점령·병합한 단치히(Danzig)·그디니아(후일 고텐하펜 Gotenhafen), 1940년 노르웨이(트론헤임·베르겐·나르비크), 프랑스 대서양 연안(브레스트·로리앙·생나제르·라팔리스·보르도) 기지는 1939-09 독일 보유 기지에서 엄격히 제외한다(단, 1939년 3월 이미 합병된 동프로이센 **메멜[Memel]**과 1938년 오스트리아 병합으로 접수한 **도나우 하천전대 기지**는 개전 시점 보유분으로 검토한다) [S2, S5].\n\n- **전시 건설 유보트 벙커(U-Boot-Bunker) 및 미완공 대형 독 분리:** 킬(Kilian)·함부르크(Elbe II)·브레멘(Valentin)·헬골란트(Nordsee III)의 대형 콘크리트 유보트 벙커는 모두 1940~44년 전시 중에 착공·건설된 시설로, **1939년 9월 개전 시점 독일 본토에는 완공된 대형 콘크리트 잠수함 벙커가 단 1기도 존재하지 않았다** [S2, S5, S6]. 또한 빌헬름스하펜 제4갑문(Raederschleuse, 1936 착공·1942 완공), 함부르크 초대형 건선거 Elbe 17(1938 착공·1942 완공), 헬골란트 외항 대확장 '후머셰레 계획(Projekt Hummerschere)' 역시 1939-09 기준 미완공 상태임을 명확히 분리 기재한다 [S5, S6, S7].\n\n- **RUBRIC 절대 전략 규모(1~10 / null) 적용:** WW2_Archive_RUBRIC_FACILITIES 4.2절은 **킬(Kiel)**을 9~10점(초대형 함대 모항) 대표 사례로 명시한다. 킬과 쌍벽을 이루는 북해 주력 모항 **빌헬름스하펜(Wilhelmshaven)** 역시 40,000톤급 전함 건조·입거 독, 해군 직속 공창(Kriegsmarinewerft), 해군기지 사령부를 완비해 동일하게 **9점**으로 산정한다(단, 미·영·일의 대양 초대형 모항[진주만·노퍽·스캐퍼플로·구레]과 개전 시점 독일 함대 총체급 차이를 반영해 10점이 아닌 9점을 부여한다). 정량 사료가 미확정된 내륙 하천 기지 및 소규모 임시 연안 정박지군은 RUBRIC 1.2절에 따라 **null** 처리한다.\n\n<a id=\"tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표\"></a>\n## 2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표\n\n| 순번 | 기지명 (해역 / 관할) | 당시 명칭 / 현대 지명 (좌표) | 핵심 기능 및 1939-09 주둔 전력 | 건선거·공창·방어 인프라 규모 요약 | 운영 시기 | 규모 점수 | RUBRIC 산정 근거 요약 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 01 | 킬 군항 (발트해 / 동해 해군기지 사령부) | Reichskriegshafen Kiel / 킬, 독일 (54°19'N 10°09'E) | 발트해 주력 함대 모항, 동해 사령부(Marinestation der Ostsee), 제1유보트전단(Weddigen)·주력함 정박 및 건조·의장 | 40,000t+ 대형 건선거·부유독 다수, Deutsche Werke(항모 Graf Zeppelin·Blücher 건조)·Germaniawerft(Prinz Eugen·U-Boot), 킬 운하 동단, 라보에 해안요새·대형 지하 중유고 [S1, S2, S5] | 1865 / 1935 대확장 ~ 1945-05 | 9 | RUBRIC 4.2절 9~10점 명시 사례; 지표 A(40,000t+ 독·건조)·B(주력 모항)·C(공창·요새) 충족 [S2, S5] |\n| 02 | 빌헬름스하펜 군항 (북해 / 북해 해군기지 사령부) | Reichskriegshafen Wilhelmshaven / 빌헬름스하펜, 독일 (53°31'N 08°09'E) | 북해 주력 함대 모항, 북해 사령부(Marinestation der Nordsee), 대양 수상함대 출격 및 제2유보트전단(Saltzwedel) 모항 | 국영 해군공창(Kriegsmarinewerft — 전함 Tirpitz 1939-04 진수 의장·Scharnhorst·Graf Spee 건조), 대형 건선거 I~VI·제3갑문(260×40m; 제4갑문은 1942 완공), 야데 만 요새·대형 중유고 [S1, S2, S5, S7] | 1869 / 1935 대확장 ~ 1945-05 | 9 | 지표 A(40,000t+ 전함 건조·입거 공창)·B(북해 주력 모항)·C(갑문 방호·해안요새·중유고) 충족 [S2, S5, S7] |\n| 03 | 함부르크 군함조선·수리 복합항 (북해·엘베강 / 북해 사령부 연계) | Hamburg (Blohm & Voss·Deutsche Werft 등) / 함부르크, 독일 (53°32'N 09°57'E) | 독일 최대 대형 군함·상선 건조 및 수리 거점 (전함 Bismarck 1939-02 진수 의장·Admiral Hipper 건조·U-Boot 양산) | Blohm & Voss 대형 부유독(최대 46,000t급 포함)·대형 선대 다수 (초대형 건선거 Elbe 17은 1938 착공·1942 완공으로 1939-09 미가동), 원유정제·보급 집적 [S1, S2, S5, S6] | 19세기 후반 ~ 1945-05 | 8 | 지표 A(40,000t+ 전함 건조·부유독 최상위)이나 전용 함대 모항·해안요새(지표 B·C) 부재로 8점 [S2, S5] |\n| 04 | 브레머하펜 & 브레멘 조선·수리 군항 (북해·베저강 / 북해 사령부) | Bremerhaven–Wesermünde & Bremen / 브레머하펜·브레멘, 독일 (53°33'N 08°34'E) | 북해 대형함 수리·의장·보급 거점 및 중순양함(Seydlitz/Lützow)·구축함·Type IX/VII 유보트 주력 건조 | 브레머하펜 Kaiserdock II(길이 335m, 40,000t+ 전함·대형선 입거 가능)·Kaiserdock I + 브레멘 AG Weser·Bremer Vulkan 대형 조선소군, 해안포대 방어 [S1, S2, S5] | 1899(카이저독) / 1935 확장 ~ 1945-04 | 7 | 지표 A(40,000t급 Kaiserdock II·대형 조선소)·B(전대 수리·보급)·C(베저강 방호) [S2, S5] |\n| 05 | 스비네뮌데 전진 군항 (발트해 중부 / 동해 사령부) | Marinestandort Swinemünde / 스비노우이시치에, 폴란드 (53°55'N 14°16'E) | 오데르강 하구 발트해 중부 주력 전진 기지; 구축함·어뢰정·소해정·기뢰전·해군포병학교 (1939-09 폴란드전 발진) | 중소형 함정 수리·부유독·대형 기뢰/탄약창·연료고·해안요새 포대 완비, 순양함~구축함 전대 수용 [S2, S4, S5] | 19세기 말 / 1935 확장 ~ 1945-05 | 6 | 지표 A(구축함·소형함 정비)·B(분함대·전진 전대 주둔)·C(기뢰창·해안요새) [S2, S5] |\n| 06 | 필라우 동부 전진 군항 (발트해 동부·동프로이센 / 동해 사령부) | Marinestandort Pillau / 발티스크, 러시아 (54°38'N 19°53'E) | 동프로이센 최동단 전진 군항; 1939-09 폴란드 회랑 봉쇄·단치히 만 작전 직접 지원(구축함·잠수함·소해정·보조함) | 부동항 수로·중소형 부유독 및 수리창·어뢰/기뢰창·유류 비축고·요새 해안포대 구비, 순양함·구축함 분함대 정박 [S2, S4, S5] | 19세기 후반 / 1935 확장 ~ 1945-04 | 6 | 지표 A(중소형 수리·부유독)·B(동부 분함대 주둔)·C(요새·어뢰/기뢰 보급창) [S2, S5] |\n| 07 | 쿠크스하펜 북해 전초 군항 (북해·엘베강 하구 / 북해 사령부) | Marinestandort Cuxhaven / 쿠크스하펜, 독일 (53°52'N 08°42'E) | 엘베강 하구·킬 운하 서단 관문 방어; 북해 기뢰부설함·소해정·구축함·어뢰정 전진 기지 (1939-09 서벽 기뢰원 부설) | 중·소형 함정 안벽·보급창·대형 기뢰창·중유 탱크·쿠겔바케(Kugelbake) 등 중구경 해안요새 포대 [S2, S4, S5] | 19세기 후반 / 1935 확장 ~ 1945-05 | 6 | 지표 A(경함정 수리)·B(북해 기뢰·호위 분함대 주둔)·C(엘베 관문 해안요새·기뢰창) [S2, S5] |\n| 08 | 브룬스뷔텔코크 운하 갑문 기지 (북해·킬 운하 서단 / 북해 사령부) | Marinestützpunkt Brunsbüttelkoog / 브룬스뷔텔, 독일 (53°53'N 09°08'E) | 발트해-북해 전략 내부통로(킬 운하) 서단 관문; 주력함 통과 대기·급유·호위함 집결 거점 | 대형 신갑문(길이 330m·폭 45m, 전함 통과 가능)·내항 안벽·중유 비축 탱크·대공/해안 방어 포대 [S2, S5] | 1895 / 1914 신갑문 확장 ~ 1945-05 | 5 | 지표 A(대형 갑문·전함 통과 인프라; 자체 건선거 부재)·B(전함 경유·호위정 주둔)·C(전략 요충 방어) [S2, S5] |\n| 09 | 헬골란트 북해 해군요새 (북해 외해 / 북해 사령부) | Festung Helgoland / 헬골란트섬, 독일 (54°11'N 07°53'E) | 독일만(Deutsche Bucht) 전초 해군요새, 소형 잠수함·고속어뢰정(S-Boot)·소해정 전진 피항 및 레이더·포대 방어 | 30.5cm·17cm 해안요새 포대·지하 터널 탄약고·남항(Südhafen) 경함정 계류지 (초대형 외항 확장 '후머셰레'는 1939-09 미완공) [S2, S5, S6] | 1890 / 1935 재요새화 ~ 1945-05 | 5 | 지표 A(경함정 피항·대형 독 없음)·B(경함정·U-Boot 전진 정박)·C(최고급 외해 해안요새) [S2, S6] |\n| 10 | 플렌스부르크-뮈르비크 (발트해 서북부 / 동해 사령부) | Marinestandort Flensburg-Mürwik / 플렌스부르크, 독일 (54°48'N 09°27'E) | 해군사관학교(Marineschule Mürwik)·해군통신학교·어뢰시험 및 조선·보조 정박 기지 | Flensburger Schiffbau-Gesellschaft 조선소(중소형 독·선대)·어뢰정/소해정/훈련함 계류 안벽·통신/교육 인프라 [S2, S5] | 1910(사관학교) ~ 1945-05 | 5 | 지표 A(중소형 조선·수리)·B(훈련함·경함정 주둔)·C(해군 장교·통신 핵심 중추) [S2, S5] |\n| 11 | 바르네뮌데 & 로스토크 (발트해 서남부 / 동해 사령부) | Marinestandort Warnemünde–Rostock / 로스토크, 독일 (54°11'N 12°05'E) | 메클렌부르크 발트해 조선·보급 보조 군항 및 덴마크 해협 감시·수송 기지 | Neptun Werft 조선소(부유독·중소형 함정 건조/수리)·바르네뮌데 외항 안벽·소해정/경비정/보조함 수용 [S2, S5] | 19세기 후반 ~ 1945-05 | 5 | 지표 A(중소형 조선·부유독)·B(경함정·보조함 주둔)·C(발트 서부 보급·해상항공 연계) [S2, S5] |\n| 12 | 엠덴 북해 서단 항만·조선 기지 (북해·엠스강 / 북해 사령부) | Marinestandort Emden / 엠덴, 독일 (53°21'N 07°12'E) | 네덜란드 접경 최서단 경함정 전진항, 중소형 유보트·보조함 조선 및 스웨덴 철광석 전략 하역항 | Nordseewerke 조선소(건선거·부유독)·대형 갑문 내항·구축함/소해정/어뢰정 보급·보르쿰 해안포 엄호 [S2, S5] | 1903(노르트제베르케) ~ 1945-05 | 5 | 지표 A(중소형 유보트·상선 독)·B(경함정·수송선 주둔)·C(철광석 수운 관문) [S2, S5] |\n| 13 | 에케른푀르데 어뢰시험·잠수함 기지 (발트해·킬 인접 / 동해 사령부) | Marinestandort Eckernförde (TVA) / 에케른푀르데, 독일 (54°28'N 09°50'E) | 독일 해군 최대 어뢰시험소(Torpedoversuchsanstalt — G7a/G7e 어뢰 시험)·잠수함 훈련 기지 | 전용 어뢰 발사 시험장·정밀 어뢰 정비공창·잠수함/어뢰회수정 계류 안벽·탄약고 [S2, S5] | 1913 / 1935 대확장 ~ 1945-05 | 5 | 지표 A(특수 어뢰공창·소형 정비)·B(시험·훈련 잠수함 주둔)·C(전군 어뢰 기술 중추) [S2, S5] |\n| 14 | 슈테틴 오데르강 후방 조선항 (발트해·포메라니아 / 동해 사령부) | Stettin (Oderwerke 등) / 슈체친, 폴란드 (53°26'N 14°34'E) | 발트해 중부 후방 조선·수리 및 수송 보급항 (외항 스비네뮌데와 기능 분담) | Stettiner Oderwerke 부유독·선대(소해정·호위함·U-Boot 건조 및 상선 수리), 대형 철도·수운 보급창 [S2, S5] | 19세기 후반 ~ 1945-04 | 5 | 지표 A(중소형 독·수리 역량)·B(보조함·수송선 주둔)·C(발트 후방 병참 거점) [S2, S5] |\n| 15 | 메멜 동부 최북단 전진 기지 (발트해 동북부 / 1939-03 합병) | Marinestützpunkt Memel / 클라이페다, 리투아니아 (55°42'N 21°07'E) | 1939-03-23 독일 합병 직후 편성된 최동북단 부동 전진 기지; 어뢰정·소해정·유보트 전진 보급 및 연안 초계 | 중소형 선박 수리·슬립웨이(대형 건선거 부재)·연료/탄약 보급창·초기 해안포대 설치 [S2, S4, S5] | 1939-03 독일 접수 ~ 1945-01 | 4 | 지표 A(대형 독 부재·슬립웨이 수준)·B(경함정·U-Boot 전진 보급)·C(최동단 부동항) [S2, S5] |\n| 16 | 자스니츠 뤼겐섬 기뢰·초계 기지 (발트해 서부 / 동해 사령부) | Marinestützpunkt Sassnitz (Rügen) / 자스니츠, 독일 (54°30'N 13°38'E) | 발트해 서부 보른홀름 해협 초계·기뢰전 및 대스웨덴 철도연락선 호위 전진 보급소 | 방파제 외항·소형 함정 안벽·지상 연료/기뢰 보급 시설(대형 건선거 부재) [S2, S5] | 1930년대 군사화 ~ 1945-05 | 4 | 지표 A(건선거 부재)·B(어뢰정·소해정·초계정 편대)·C(대스웨덴 항로 호위 전초) [S2, S5] |\n| 17 | 노이슈타트 인 홀슈타인 잠수함 훈련 기지 (발트해·뤼베크 만 / 동해 사령부) | U-Boot-Stützpunkt Neustadt in Holstein / 노이슈타트, 독일 (54°06'N 10°49'E) | 해군 잠수함학교(U-Boot-Schule) 및 Type II 훈련전단 정박·어뢰 보급 거점 | 소형 잠수함 계류 부두·훈련 병영·어뢰/연료 보급소(대형 건선거 부재, 대수리는 킬 의존) [S2, S5] | 1935 ~ 1945-05 | 4 | 지표 A(대형 독 없음)·B(훈련용 소형 U-Boot 편대)·C(잠수함 승조원 양성 거점) [S2, S5] |\n| 18 | 북해 도서 연안방어·초계 전초군 (질트·보르쿰·방어로게·노르더나이) | Nordseeinseln (Sylt·Borkum·Wangerooge·Norderney) / 독일 | 독일만 연안 해안요새 포대, 초기 레이더(Freya/Seetakt) 경계 및 어뢰정·소해정·경비정 전초 정박 | 중구경 해안포대·소형 항만 계류시설·해상항공(질트 DE_18 연계), 자체 건선거 부재 [S2, S5, S6] | 19세기 말 / 1935 강화 ~ 1945-05 | 4 | 지표 A(독 부재·경정 계류)·B(연안 초계정 편대)·C(북해 외곽 해안포·레이더 방벽) [S2, S6] |\n| 19 | 도나우강 하천함대 기지 — 린츠/빈 (내륙 하천 / 1938-03 편입) | Donauflottille Stützpunkt Linz–Wien / 린츠·빈, 오스트리아 | 1938년 오스트리아 병합으로 창설된 다뉴브강 하천초계정·기뢰소해정 전대(Donauflottille) 내륙 기지 | 내륙 하천 소형 계류장·소형 슬립웨이; 1939-09 기준 독립 해군기지 정량 제원(독·유류고·방어) 1차 대조 미확정 [S2, S5] | 1938-03 ~ 1945-05 | null | 내륙 하천 소형 전대 기지이며 1939-09 독립 정량 인프라 통계 1차 미확정(RUBRIC null) [S2, S5] |\n| 20 | 발트·북해 소규모 어항·임시 경비정 정박지군 (콜베르크·슈톨프뮌데·뷔줌 등) | Kolberg·Stolpmünde·Büsum 등 / 폴란드·독일 | 1939-09 개전 직후 소해정·연안경비정(Vorpostenboote)·어뢰정이 일시 전개된 소규모 연안 정박지군 | 자연·소형 어항 안벽 및 임시 연료 보급 수준; 개별 정박지별 1939-09 정량 1차 통계 미확정 [S2, S5] | 1939-09 ~ 1945-05 | null | 소규모 임시 정박지군으로 개별 물리 제원 1차 아카이브 미대조(RUBRIC null) [S2, S5] |\n\n*(비보유 제외 명기: **단치히 자유시 항만** 및 폴란드령 **그디니아[후일 고텐하펜]**는 1939년 9월 1일 개전 당일 독일 주권 보유 기지가 아니므로 위 표에서 제외하였다. 단, 1939년 9월 중순 점령 직후 독일 해군이 즉시 접수해 발트해 최대의 유보트 훈련·함대 정박 기지로 편입하였다.)*\n\n<a id=\"tb-de-19-3-초대형-양대-함대-모항-및-대형-조선-수리-거점-상세-평가-7-9점\"></a>\n## 3. 초대형 양대 함대 모항 및 대형 조선·수리 거점 상세 평가 (7~9점)\n\n<a id=\"tb-de-19-3-1-킬-군항-reichskriegshafen-kiel-규모-점수-9\"></a>\n### 3.1 킬 군항 (Reichskriegshafen Kiel) — 규모 점수: 9\n\n- **위치:** 슐레스비히-홀슈타인주 킬 만(Kieler Förde) 및 킬 운하(Kaiser-Wilhelm-Kanal) 동단 출구(54°19'N 10°09'E / 현 슐레스비히-홀슈타인주 킬, 독일).\n\n- **기능:** 독일 해군 발트해 주력 함대 모항이자 **동해 해군기지 사령부(Marinestation der Ostsee)** 본부. 대형 수상함(전함·중순양함·항공모함)의 건조·의장·정비, 제1유보트전단(U-Flottille \"Weddigen\") 모항, 함대 보급 및 교육 중추 [S1, S2, S5].\n\n- **규모 및 수용 능력 (1939-09 기준):** 천연 심수 피오르드 지형인 킬 만 양안에 **도이체 베르케 킬(Deutsche Werke Kiel — 전함 Gneisenau 건조 완료, 항공모함 Graf Zeppelin 및 중순양함 Blücher 의장 중)**, **크루프 게르마니아베르프트(Germaniawerft — 중순양함 Prinz Eugen 의장 및 주력 유보트 건조)**, **호발츠베르케(Howaldtswerke)**가 밀집하였다. 40,000톤급 이상 대형 전함·항공모함을 수용할 수 있는 대형 건선거(Trockendocks)와 대형 부유독 다수, 장대한 의장 안벽, 수십만 톤급 지하·지상 중유 비축 탱크, 만 입구 라보에(Laboe)·프리드리히소르트 해안요새 포대 및 인접 킬-홀테나우 해군항공기지(DE_18 5점)가 결합되어 있었다 [S1, S2, S5]. *(단, 콘크리트 유보트 벙커 '킬리안[Kilian]'은 1941년 전시 착공으로 1939-09에는 미존재.)*\n\n- **운영 시기 및 점수 근거:** 1865년 프로이센 해군 모항 지정 → 1935년 대확장 ~ 1945년 5월 영국군 점령. WW2_Archive_RUBRIC_FACILITIES 4.2절 **9~10점 대표 사례(\"킬[Kiel]\")**에 직접 해당하며, 1939-09 독일 함대 총규모를 글로벌 10점급(진주만·노퍽·구레)과 교정해 **9점**을 부여한다 [S2, S5].\n\n<a id=\"tb-de-19-3-2-빌헬름스하펜-군항-reichskriegshafen-wilhelmsh-0c7d24\"></a>\n### 3.2 빌헬름스하펜 군항 (Reichskriegshafen Wilhelmshaven) — 규모 점수: 9\n\n- **위치:** 올덴부르크/하노버 경계 북해 야데 만(Jadebusen) 서안(53°31'N 08°09'E / 현 니더작센주 빌헬름스하펜, 독일).\n\n- **기능:** 독일 해군 북해 주력 함대 모항이자 **북해 해군기지 사령부(Marinestation der Nordsee)** 본부. 대서양·북해 출격 수상함대(전함·장갑함·순양함·구축함) 및 제2유보트전단(U-Flottille \"Saltzwedel\")의 최전방 출격·수리 거점 [S1, S2, S5].\n\n- **규모 및 수용 능력 (1939-09 기준):** 독일 해군 직속 국영 공창인 **크릭스마리네 공창(Kriegsmarinewerft Wilhelmshaven)**이 소재하여 전함 Scharnhorst·장갑함 Admiral Graf Spee를 완공했고, 1939년 4월 진수된 초대형 전함 **Tirpitz(만재 52,000톤급)**가 개전 시점 의장 공사 중이었다. 간만의 차가 큰 북해 지형에 대응한 초대형 갑문 방호 내항(제3갑문 Einfahrt III: 길이 260m·폭 40m — 40,000톤급 전함 통과 가능; 제4갑문 Raederschleuse 길이 390m·폭 60m는 1936 착공 후 1942 완공)과 대형 건선거 I~VI, 대형 탄약·중유 비축고, 야데 만 입구 방어로게·실리히 해안요새 포대 및 인접 예버 전투기 기지(DE_18 6점)의 방공 엄호를 완비하였다 [S2, S5, S7].\n\n- **운영 시기 및 점수 근거:** 1869년 프로이센 북해 군항 개항 → 1935년 대확장 ~ 1945년 5월 폴란드·캐나다군 점령. 킬과 더불어 독일 해군을 지탱한 양대 40,000톤급 전함 모항·직속 공창이므로 동일하게 **9점**을 부여한다 [S2, S5, S7].\n\n<a id=\"tb-de-19-3-3-함부르크-군함조선-수리-복합항-hamburg-규모-점수-8\"></a>\n### 3.3 함부르크 군함조선·수리 복합항 (Hamburg) — 규모 점수: 8\n\n- **위치:** 엘베강 하류 내륙 100 km 지점 한자 자유시 함부르크(53°32'N 09°57'E / 현 함부르크, 독일).\n\n- **기능:** 독일 최대의 상선·군함 통합 조선·수리·정유 복합항. 해군 전용 사령부 모항은 아니었으나, 독일 해군 최중요 주력함 건조·대수리를 담당하였다 [S1, S2, S5].\n\n- **규모 및 수용 능력 (1939-09 기준): 블롬 운트 포스(Blohm & Voss)**에서 초대형 전함 **Bismarck(1939-02-14 진수)**가 의장 중이었고 중순양함 Admiral Hipper를 건조했으며, 대형 선대 및 최대 46,000톤급을 포함한 다수의 대형 부유독(Schwimmdocks)을 가동하였다. 또한 **도이체 베르프트(Deutsche Werft)**·**호발츠베르케 함부르크**·**슈튈켄**이 구축함·유보트·보조순양함 개조를 뒷받침했고, 하르부르크 정유 단지가 해군 연료를 공급하였다 [S1, S5, S6]. *(주의: 50,000톤급 이상을 수용한 초대형 건선거* ***Elbe 17은 1938년 착공되어 1942년에 완공되었으므로 1939-09 시점에는 미가동 상태였다.)*\n\n- **운영 시기 및 점수 근거:** 19세기 후반 ~ 1945년 5월. 건조·부유독 역량(지표 A)은 9점급이나, 전용 함대 사령부·해안요새 방어선(지표 B·C)을 쿠크스하펜에 의존하는 내륙 복합항 특성을 반영해 **8점**을 부여한다 [S2, S5].\n\n<a id=\"tb-de-19-3-4-브레머하펜-브레멘-조선-수리-군항-bremerhaven-bremen-e2b389\"></a>\n### 3.4 브레머하펜 & 브레멘 조선·수리 군항 (Bremerhaven–Bremen) — 규모 점수: 7\n\n- **위치:** 베저강 하구 브레머하펜-베저뮌데(53°33'N 08°34'E) 및 내륙 브레멘-베게자크(현 브레멘주, 독일).\n\n- **기능:** 북해 대형함정 입거 수리(브레머하펜)와 중순양함·구축함·원양 유보트 주력 건조(브레멘)가 결합된 북해 제2의 조선·수리 축 [S1, S2, S5].\n\n- **규모 및 수용 능력 (1939-09 기준):** 브레머하펜에는 길이 335m·폭 35~40m에 달해 **40,000톤급 이상 초대형 전함·여객선을 입거할 수 있는 카이저독 II(Kaiserdock II, 1913 완공)**와 카이저독 I(길이 226m)이 1939-09 시점에 이미 정상 가동 중이었다. 상류 브레멘의 **데시마그 AG 베저(Deschimag AG Weser)**는 중순양함 Seydlitz·Lützow(미완성), 주력 구축함 및 대형 원양 Type IX 유보트를, **브레머 불칸(Bremer Vulkan)**은 Type VII 유보트를 건조하였다 [S1, S2, S5].\n\n- **운영 시기 및 점수 근거:** 1899~1913(카이저독) / 1935 확장 ~ 1945년 4월. 40,000톤급 건선거와 대형 조선소군(지표 A)을 보유하나 주력 함대 모항(지표 B) 기능은 빌헬름스하펜에 종속되어 **7점**을 부여한다 [S2, S5].\n\n<a id=\"tb-de-19-4-북해-발트해-중급-작전-군항-및-전략-관문-기지-5-6점\"></a>\n## 4. 북해·발트해 중급 작전 군항 및 전략 관문 기지 (5~6점)\n\n<a id=\"tb-de-19-4-1-발트해-동부-중부-전진-군항-스비네뮌데-6점-필라우-6점\"></a>\n### 4.1 발트해 동부·중부 전진 군항 (스비네뮌데 6점 · 필라우 6점)\n\n- **스비네뮌데 (Swinemünde / 현 스비노우이시치에, 6점):** 오데르강 하구 우제돔·볼린 섬 사이의 전략 수로에 자리한 발트해 중부 핵심 전진 군항. 해군포병학교, 대형 기뢰·탄약창, 부유독 및 해안요새 포대를 구비해 1939년 9월 폴란드 침공 당시 독일 구축함·소해정·어뢰정·포함 전대의 직접 발진 기지로 가동되었다 [S2, S4, S5].\n\n- **필라우 (Pillau / 현 발티스크, 6점):** 동프로이센 월경지 쾨니히스베르크의 외항이자 프리스 석호 입구 부동항. 1939년 9월 1일 개전 직후 폴란드 해군(헬 반도·그디니아) 봉쇄와 단치히 만 작전을 최전방에서 지원한 동부 핵심 작전 군항으로, 중소형 부유독·수리창·어뢰/기뢰창·해안포대를 완비하였다 [S2, S4, S5].\n\n<a id=\"tb-de-19-4-2-북해-관문-및-외해-요새-기지-쿠크스하펜-6점-브룬스뷔텔코크-5점-헬골란트-5점\"></a>\n### 4.2 북해 관문 및 외해 요새 기지 (쿠크스하펜 6점 · 브룬스뷔텔코크 5점 · 헬골란트 5점)\n\n- **쿠크스하펜 (Cuxhaven, 6점):** 엘베강 하구 남안에 위치해 함부르크와 킬 운하 서단을 방호하는 북해 전초 군항. 1939년 9월 개전 즉시 북해 방어 기뢰원('서벽' Westwall 기뢰대)을 부설한 기뢰부설함·소해정·구축함 분함대의 전진 기지였으며 쿠겔바케 해안요새 포대와 대형 기뢰창을 보유하였다 [S2, S4, S5].\n\n- **브룬스뷔텔코크 (Brunsbüttelkoog, 5점):** 킬 운하(카이자 빌헬름 운하) 북해 입구의 전략 갑문 기지. 1914년 완공된 신갑문(길이 330m·폭 45m)은 Bismarck급 전함까지 발트해-북해 간 안전 내부 기동을 가능케 했으며, 주력함 출격 전 집결·급유·대공 방어 거점으로 운용되었다 [S2, S5].\n\n- **헬골란트 해군요새 (Festung Helgoland, 5점):** 독일만 중앙에 돌출한 암석섬 요새로, 베르사유 조약의 요새 해체 조항을 파기하고 1935년부터 재무장되었다. 1939년 9월 기준 30.5cm·17cm 해안포대와 지하 탄약고, 남항(Südhafen)의 경함정·유보트·S-Boot 전진 피항 시설을 갖추어 북해 방어의 전진 보루 역할을 수행하였다. 다만 외항을 초대형 함대 정박지로 개조하려던 **'후머셰레 계획(Projekt Hummerschere)'**은 1939년 9월 공사 초기 단계에서 전시 자재 부족으로 중단되었다 [S2, S5, S6].\n\n<a id=\"tb-de-19-4-3-교육-시험-보조-조선-군항-플렌스부르크-5점-바르네뮌데-5점-엠덴-bbb7f2\"></a>\n### 4.3 교육·시험·보조 조선 군항 (플렌스부르크 5점 · 바르네뮌데 5점 · 엠덴 5점 · 에케른푀르데 5점 · 슈테틴 5점)\n\n- **플렌스부르크-뮈르비크 (5점) 및 에케른푀르데 (5점):** 킬 북방의 해군 핵심 지원 벨트. 플렌스부르크-뮈르비크는 해군사관학교·통신학교 및 중소형 조선소를, 에케른푀르데는 독일 해군 어뢰 개발·시험의 심장부인 **어뢰시험소(TVA Eckernförde)**와 잠수함 훈련 정박지를 운영하였다 [S2, S5]. *(개전 초 독일 어뢰 G7a/G7e 자기신관·심도유지 결함으로 촉발된 '어뢰 위기'의 직접적 검증 현장이다.)*\n\n- **바르네뮌데-로스토크 (5점) · 엠덴 (5점) · 슈테틴 (5점):** 각각 넵툰 조선소(로스토크), 노르트제베르케(엠덴 — 스웨덴 철광석 하역 및 서단 경함정 전진항), 오더베르케(슈테틴 — 오데르강 후방 수리·보급) 등 중소형 건선거·부유독을 바탕으로 유보트·소해정·보조함 건조와 연안 작전을 뒷받침하였다 [S2, S5].\n\n<a id=\"tb-de-19-5-연안-전진-보급소-및-미확정-소규모-하천-기지-4점-및-null\"></a>\n## 5. 연안 전진 보급소 및 미확정 소규모·하천 기지 (4점 및 null)\n\n- **메멜 (Memel / 현 클라이페다, 4점):** 1939년 3월 23일 리투아니아로부터 합병한 최동북단 부동항. 개전 시점 대형 건선거는 없었으나 동부 발트해 어뢰정·소해정·잠수함 전진 보급 및 연안 초계 거점으로 즉시 편입되었다 [S2, S4, S5].\n\n- **자스니츠 (Sassnitz, 4점) · 노이슈타트 인 홀슈타인 (4점) · 북해 도서 전초군 (4점):** 자스니츠는 스웨덴 철도연락선 호위 및 보른홀름 해협 기뢰·초계 전초, 노이슈타트는 잠수함학교(U-Boot-Schule) 및 Type II 훈련전단 거점, 보르쿰·방어로게·노르더나이·질트 도서군은 중구경 해안포대·초기 레이더(Freya/Seetakt) 및 경비정 전초 방어선으로 기능하였다 [S2, S5, S6].\n\n- **RUBRIC null 격리 항목 (2개군):**\n\n  - **도나우강 하천함대 기지 — 린츠/빈 (Donauflottille, null):** 1938년 오스트리아 병합으로 확보한 다뉴브강 하천초계·소해 전대 기지이나, 외양 해군기지와 척도가 상이하고 1939-09 시점 독립 정량 인프라(독·유류고·수용능력) 1차 대조가 미완료되어 null 처리한다 [S2, S5].\n\n  - **발트·북해 소규모 어항·임시 경비정 정박지군 (콜베르크·슈톨프뮌데·뷔줌 등, null):** 개전 직후 소해정·연안경비정이 일시 전개된 소규모 항구군으로 개별 군항 제원 1차 통계 미확정에 따라 null을 부여한다 [S2, S5].\n\n<a id=\"tb-de-19-6-개전-시점-1939-09-독일-해군기지망의-지정학적-딜레마-총평\"></a>\n## 6. 개전 시점(1939-09) 독일 해군기지망의 지정학적 딜레마 총평\n\n- **'젖은 삼각형(Nasses Dreieck)'의 지정학적 봉쇄 취약성:** 1939년 9월 독일 본토 해군기지는 최상급 인프라(킬 9점·빌헬름스하펜 9점·함부르크 8점·브레머하펜 7점)를 보유했으나, 지정학적으로는 **북해 독일만(헬골란트 만)과 폐쇄된 발트해 안쪽**에 갇혀 있었다 [S1, S2, S4]. 영국 본토함대(스캐퍼플로)가 도버 해협과 스코틀랜드-아이슬란드 해협(GIUK 간극)을 원거리 봉쇄하는 순간, 독일 수상함대와 유보트는 대서양 진출을 위해 1,500~2,500 km의 위험한 우회 항해를 감수해야 했다 [S1, S4].\n\n- **킬 운하의 내부 기동 이점과 공습 취약성:** 킬 운하(브룬스뷔텔~킬)는 독일 주력함이 덴마크 해협을 우회하지 않고 12시간 내에 북해와 발트해를 오갈 수 있는 결정적 전략 자산이었으나, 모든 대형 모항·공창(빌헬름스하펜·함부르크·브레멘·킬)이 영국 동부 폭격기 기지에서 직선거리 500~700 km 이내에 밀집해 향후 연합군 전략폭격의 직격탄에 노출되었다 [S2, S5].\n\n- **1940년 노르웨이·프랑스 점령의 직접적 전략 동기:** 이러한 1939-09 본토 해군기지의 지정학적 질식은 에리히 레더(Erich Raeder) 해군 총사령관이 1940년 4월 노르웨이 침공(베저위붕 작전 — 트론헤임·나르비크 확보)을 강력히 관철시키고, 1940년 6월 프랑스 항복 즉시 대서양 연안(브레스트·로리앙·생나제르·라팔리스·보르도)으로 유보트와 대형 수상함 기지를 전면 이전하게 만든 근본 원인이 되었다 [S1, S4, S5].",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Die deutschen Kriegsschiffe 1815–1945 (Bd. 1~8) 및 Chronik des Seekrieges 1939–1945",
+        "author": "Erich Gröner / Jürgen Rohwer & Gerhard Hümmelchen",
+        "date": "1982~1994 / 1968",
+        "url_or_id": "Bernard & Graefe Verlag / Bibliothek für Zeitgeschichte (Württ. Landesbibliothek)",
+        "locator": "원문 함정 건조·취역 및 1939-09 배치표 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Die deutschen Kriegsschiffe 1815–1945 (Bd. 1~8) 및 Chronik des Seekrieges 1939–1945",
+          "작성 주체": "Erich Gröner / Jürgen Rohwer & Gerhard Hümmelchen",
+          "작성일": "1982~1994 / 1968",
+          "URL 또는 식별자": "Bernard & Graefe Verlag / Bibliothek für Zeitgeschichte (Württ. Landesbibliothek)",
+          "페이지·표·문서번호": "원문 함정 건조·취역 및 1939-09 배치표 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Die Organisation der Kriegsmarine 1935–1945 (및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+        "author": "Walter Lohmann & Hans H. Hildebrand / MGFA (Klaus A. Maier 등)",
+        "date": "1956~1964 / 1979",
+        "url_or_id": "Podzun Verlag / Deutsche Verlags-Anstalt (DVA)",
+        "locator": "Marinestation der Ostsee/Nordsee 편제·기지 목록 원문 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Die Organisation der Kriegsmarine 1935–1945 (및 Das Deutsche Reich und der Zweite Weltkrieg, Bd. 2)",
+          "작성 주체": "Walter Lohmann & Hans H. Hildebrand / MGFA (Klaus A. Maier 등)",
+          "작성일": "1956~1964 / 1979",
+          "URL 또는 식별자": "Podzun Verlag / Deutsche Verlags-Anstalt (DVA)",
+          "페이지·표·문서번호": "Marinestation der Ostsee/Nordsee 편제·기지 목록 원문 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Kriegstagebuch der Seekriegsleitung 1939–1945, Teil A, Bd. 1 (1939년 8~9월)",
+        "author": "독일 해군전쟁지도부(SKL) / Werner Rahn & Gerhard Schreiber (ed.)",
+        "date": "1939-08~09 (간행 1988)",
+        "url_or_id": "BA-MA RM 7 / Mittler & Sohn Verlag",
+        "locator": "1939-08~09 개전 기지·출격 원문 일지 대조 필요",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Kriegstagebuch der Seekriegsleitung 1939–1945, Teil A, Bd. 1 (1939년 8~9월)",
+          "작성 주체": "독일 해군전쟁지도부(SKL) / Werner Rahn & Gerhard Schreiber (ed.)",
+          "작성일": "1939-08~09 (간행 1988)",
+          "URL 또는 식별자": "BA-MA RM 7 / Mittler & Sohn Verlag",
+          "페이지·표·문서번호": "1939-08~09 개전 기지·출격 원문 일지 대조 필요",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Hitler's U-Boat War: The Hunters 1939–1942 (및 Gerhard Koop & Klaus-Peter Schmolke, Battleships of the Bismarck/Scharnhorst Class)",
+        "author": "Clay Blair / Michael Salewski (Die deutsche Seekriegsleitung 1935–1945)",
+        "date": "1996 / 1970",
+        "url_or_id": "Random House / Bernard & Graefe Verlag",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Hitler's U-Boat War: The Hunters 1939–1942 (및 Gerhard Koop & Klaus-Peter Schmolke, Battleships of the Bismarck/Scharnhorst Class)",
+          "작성 주체": "Clay Blair / Michael Salewski (Die deutsche Seekriegsleitung 1935–1945)",
+          "작성일": "1996 / 1970",
+          "URL 또는 식별자": "Random House / Bernard & Graefe Verlag",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Die deutschen Kriegshäfen und Marinestützpunkte (및 Eberhard Rössler, Geschichte des deutschen U-Bootbaus; Siegfried Breyer, Die deutsche Kriegsmarine 1935–1945)",
+        "author": "Siegfried Breyer / Eberhard Rössler",
+        "date": "1985~1996",
+        "url_or_id": "Podzun-Pallas / Bernard & Graefe Verlag",
+        "locator": "기지별 건선거·갑문·공창 제원 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Die deutschen Kriegshäfen und Marinestützpunkte (및 Eberhard Rössler, Geschichte des deutschen U-Bootbaus; Siegfried Breyer, Die deutsche Kriegsmarine 1935–1945)",
+          "작성 주체": "Siegfried Breyer / Eberhard Rössler",
+          "작성일": "1985~1996",
+          "URL 또는 식별자": "Podzun-Pallas / Bernard & Graefe Verlag",
+          "페이지·표·문서번호": "기지별 건선거·갑문·공창 제원 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "U-Boot-Bunker im Zweiten Weltkrieg (및 Claude Fröhle & Hans-Jürgen Kühn, Hochseefestung Helgoland)",
+        "author": "Jak P. Mallmann Showell / Claude Fröhle & Hans-Jürgen Kühn",
+        "date": "2002 / 1998",
+        "url_or_id": "Naval Institute Press / Fröhle-Kühn (헬골란트 후머셰레·Elbe 17·유보트 벙커 착공 시점 검증)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "U-Boot-Bunker im Zweiten Weltkrieg (및 Claude Fröhle & Hans-Jürgen Kühn, Hochseefestung Helgoland)",
+          "작성 주체": "Jak P. Mallmann Showell / Claude Fröhle & Hans-Jürgen Kühn",
+          "작성일": "2002 / 1998",
+          "URL 또는 식별자": "Naval Institute Press / Fröhle-Kühn (헬골란트 후머셰레·Elbe 17·유보트 벙커 착공 시점 검증)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Die Kriegsmarinewerft Wilhelmshaven 1918–1945",
+        "author": "Friedrich-Wilhelm Lüttmann / G. Koop",
+        "date": "1990s",
+        "url_or_id": "Bernard & Graefe Verlag (빌헬름스하펜 공창 건선거·제3/제4갑문 제원)",
+        "locator": "원문 세부 페이지 대조 필요",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Die Kriegsmarinewerft Wilhelmshaven 1918–1945",
+          "작성 주체": "Friedrich-Wilhelm Lüttmann / G. Koop",
+          "작성일": "1990s",
+          "URL 또는 식별자": "Bernard & Graefe Verlag (빌헬름스하펜 공창 건선거·제3/제4갑문 제원)",
+          "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "1939-09-01 독일 해군 잠수함(U-Boot) 개전 보유·가동 척수",
+        "출처별 수치": "총 취역 57척(S1·S4) 중 실전 작전 가동 약 46~49척, 대서양 원양 작전 가능형(Type VII·IX) 약 22~26척(개전 당일 대서양 사전 전개 18척 + 북해/발트 전개)",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "총 취역 척수(훈련용 Type II·정비 중 함정 포함) 대 즉각 작전 가용 척수 및 대서양 원양형 한정 집계 기준 차이"
+      },
+      {
+        "항목": "빌헬름스하펜·함부르크 대형 건선거 완공 시점 (1939-09 vs 1942)",
+        "출처별 수치": "빌헬름스하펜 제4갑문(Raederschleuse, 390×60m) 및 함부르크 Elbe 17(351×59m): 1936~38년 착공·1942년 완공(S5·S6·S7) / 1939-09 실가동 대형 시설: 빌헬름스하펜 제3갑문(260×40m)·건선거 I~VI, 브레머하펜 Kaiserdock II(335m), 함부르크 Blohm & Voss 46,000t 부유독",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "전후 연합군 조사 보고서에 기록된 1942년 완공 초대형 독(Elbe 17·Raederschleuse)을 1939년 9월 개전 시점 가동 시설로 소급 혼동하는 2차 자료 오류 빈발"
+      },
+      {
+        "항목": "킬·빌헬름스하펜 RUBRIC 규모 점수 (9점 vs 10점)",
+        "출처별 수치": "RUBRIC 4.2절은 킬(Kiel)을 9~10점 대표 사례로 제시; 본 정본은 킬·빌헬름스하펜을 공히 9점으로 산정",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "양 모항 모두 40,000톤급 전함 건조·입거 독·해군공창·사령부·해안요새를 완비해 9~10점 구간에 확고히 속하나, 1939-09 기준 독일 해군 함대 총체급(주력함 5~7척)을 영·미·일 대양 초대형 모항(스캐퍼플로·진주만·노퍽·구레, 10점)과 절대 비교 교정해 9점으로 배정"
+      },
+      {
+        "항목": "1939-09 단치히(Danzig) 및 그디니아(Gotenhafen) 포함 여부",
+        "출처별 수치": "1939-09-01 개전 당일 기준 비독일 영토(국제연맹 자유시·폴란드령, S2·S3) / 1939-09-14~19 점령 직후 독일 해군 발트해 최대 기지군 편입",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "개전 당일(1939-09-01) 기준선과 폴란드 전역 종결 직후(1939-10) 기준선 간의 시점 차이. 본 정본은 1939-09-01 원칙을 엄수해 본표에서 제외하고 별도 주석 처리함"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-136",
+        "doc_id": "DE_19-naval-bases-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "linked_sources": [
+          "S3",
+          "S2",
+          "S5"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-136] BA-MA RM 7(해군전쟁지도부 전투일지 S3) 및 Lohmann & Hildebrand(S2)·Breyer(S5) 원문 직접 열람을 통한 킬·빌헬름스하펜·함부르크·브레머하펜의 1939-09-01 당일 가동 건선거·부유독 개별 길이(m)·폭(m)·최대 부양 톤수 및 지하 중유 저장 용량(톤) 1차 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-137",
+        "doc_id": "DE_19-naval-bases-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "linked_sources": [
+          "S2",
+          "S3",
+          "S6"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-137] 스비네뮌데·필라우·쿠크스하펜·브룬스뷔텔코크·헬골란트 5개 중급 작전 군항의 1939-09-01 당일 주둔 전대(구축함·어뢰정·소해정·기뢰부설함) 전투서열 및 해안포대 구경·문수 1차 기록(S2·S3·S6) 검증 필요."
+      },
+      {
+        "issue_id": "ISSUE-138",
+        "doc_id": "DE_19-naval-bases-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-138] 1939-09 시점 null 처리된 도나우강 하천함대 기지(린츠·빈 Donauflottille) 및 발트·북해 소규모 임시 정박지군(콜베르크·슈톨프뮌데·뷔줌 등)의 개전 당시 물리적 계류·수리·연료 인프라 1차 아카이브(BA-MA RM 7·RM 45) 확인 후 점수 확정 또는 null 유지 판정 필요."
+      },
+      {
+        "issue_id": "ISSUE-139",
+        "doc_id": "DE_19-naval-bases-start",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "DE_19-naval-bases-start",
+          "drive_url": "https://docs.google.com/document/d/1LcwNZfc4ILePQZDaq21k0OohVKRKTfW1Bi91KiRTDdk/edit"
+        },
+        "linked_sources": [
+          "S2",
+          "S3"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISSUE-139] 1939년 3월 합병된 메멜(Memel) 항의 1939-09-01 기준 독일 해군 시설 개보수 진척도(해안포대 배치 완료 시점 및 잠수함·경함정 보급 능력) 1차 사료(S2·S3) 교차검증 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "facilities_rubric",
+    "items": [
+      {
+        "entity_id": "ent-de-19-001-킬-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "킬 군항 (발트해 / 동해 해군기지 사령부)",
+        "display_name": "킬 군항",
+        "native_name": "발트해 / 동해 해군기지 사령부",
+        "location": "Reichskriegshafen Kiel / 킬, 독일 (54°19'N 10°09'E)",
+        "function": "발트해 주력 함대 모항, 동해 사령부(Marinestation der Ostsee), 제1유보트전단(Weddigen)·주력함 정박 및 건조·의장",
+        "capacity": "40,000t+ 대형 건선거·부유독 다수, Deutsche Werke(항모 Graf Zeppelin·Blücher 건조)·Germaniawerft(Prinz Eugen·U-Boot), 킬 운하 동단, 라보에 해안요새·대형 지하 중유고 [S1, S2, S5]",
+        "operating_period": "1865 / 1935 대확장 ~ 1945-05",
+        "scale_score": 9,
+        "scale_score_raw": "9",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "RUBRIC 4.2절 9~10점 명시 사례; 지표 A(40,000t+ 독·건조)·B(주력 모항)·C(공창·요새) 충족 [S2, S5]",
+        "raw_columns": {
+          "순번": "01",
+          "기지명 (해역 / 관할)": "킬 군항 (발트해 / 동해 해군기지 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Reichskriegshafen Kiel / 킬, 독일 (54°19'N 10°09'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "발트해 주력 함대 모항, 동해 사령부(Marinestation der Ostsee), 제1유보트전단(Weddigen)·주력함 정박 및 건조·의장",
+          "건선거·공창·방어 인프라 규모 요약": "40,000t+ 대형 건선거·부유독 다수, Deutsche Werke(항모 Graf Zeppelin·Blücher 건조)·Germaniawerft(Prinz Eugen·U-Boot), 킬 운하 동단, 라보에 해안요새·대형 지하 중유고 [S1, S2, S5]",
+          "운영 시기": "1865 / 1935 대확장 ~ 1945-05",
+          "규모 점수": "9",
+          "RUBRIC 산정 근거 요약": "RUBRIC 4.2절 9~10점 명시 사례; 지표 A(40,000t+ 독·건조)·B(주력 모항)·C(공창·요새) 충족 [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-002-빌헬름스하펜-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "빌헬름스하펜 군항 (북해 / 북해 해군기지 사령부)",
+        "display_name": "빌헬름스하펜 군항",
+        "native_name": "북해 / 북해 해군기지 사령부",
+        "location": "Reichskriegshafen Wilhelmshaven / 빌헬름스하펜, 독일 (53°31'N 08°09'E)",
+        "function": "북해 주력 함대 모항, 북해 사령부(Marinestation der Nordsee), 대양 수상함대 출격 및 제2유보트전단(Saltzwedel) 모항",
+        "capacity": "국영 해군공창(Kriegsmarinewerft — 전함 Tirpitz 1939-04 진수 의장·Scharnhorst·Graf Spee 건조), 대형 건선거 I~VI·제3갑문(260×40m; 제4갑문은 1942 완공), 야데 만 요새·대형 중유고 [S1, S2, S5, S7]",
+        "operating_period": "1869 / 1935 대확장 ~ 1945-05",
+        "scale_score": 9,
+        "scale_score_raw": "9",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(40,000t+ 전함 건조·입거 공창)·B(북해 주력 모항)·C(갑문 방호·해안요새·중유고) 충족 [S2, S5, S7]",
+        "raw_columns": {
+          "순번": "02",
+          "기지명 (해역 / 관할)": "빌헬름스하펜 군항 (북해 / 북해 해군기지 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Reichskriegshafen Wilhelmshaven / 빌헬름스하펜, 독일 (53°31'N 08°09'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "북해 주력 함대 모항, 북해 사령부(Marinestation der Nordsee), 대양 수상함대 출격 및 제2유보트전단(Saltzwedel) 모항",
+          "건선거·공창·방어 인프라 규모 요약": "국영 해군공창(Kriegsmarinewerft — 전함 Tirpitz 1939-04 진수 의장·Scharnhorst·Graf Spee 건조), 대형 건선거 I~VI·제3갑문(260×40m; 제4갑문은 1942 완공), 야데 만 요새·대형 중유고 [S1, S2, S5, S7]",
+          "운영 시기": "1869 / 1935 대확장 ~ 1945-05",
+          "규모 점수": "9",
+          "RUBRIC 산정 근거 요약": "지표 A(40,000t+ 전함 건조·입거 공창)·B(북해 주력 모항)·C(갑문 방호·해안요새·중유고) 충족 [S2, S5, S7]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-003-함부르크-군함조선-수리-복합항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "함부르크 군함조선·수리 복합항 (북해·엘베강 / 북해 사령부 연계)",
+        "display_name": "함부르크 군함조선·수리 복합항",
+        "native_name": "북해·엘베강 / 북해 사령부 연계",
+        "location": "Hamburg (Blohm & Voss·Deutsche Werft 등) / 함부르크, 독일 (53°32'N 09°57'E)",
+        "function": "독일 최대 대형 군함·상선 건조 및 수리 거점 (전함 Bismarck 1939-02 진수 의장·Admiral Hipper 건조·U-Boot 양산)",
+        "capacity": "Blohm & Voss 대형 부유독(최대 46,000t급 포함)·대형 선대 다수 (초대형 건선거 Elbe 17은 1938 착공·1942 완공으로 1939-09 미가동), 원유정제·보급 집적 [S1, S2, S5, S6]",
+        "operating_period": "19세기 후반 ~ 1945-05",
+        "scale_score": 8,
+        "scale_score_raw": "8",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(40,000t+ 전함 건조·부유독 최상위)이나 전용 함대 모항·해안요새(지표 B·C) 부재로 8점 [S2, S5]",
+        "raw_columns": {
+          "순번": "03",
+          "기지명 (해역 / 관할)": "함부르크 군함조선·수리 복합항 (북해·엘베강 / 북해 사령부 연계)",
+          "당시 명칭 / 현대 지명 (좌표)": "Hamburg (Blohm & Voss·Deutsche Werft 등) / 함부르크, 독일 (53°32'N 09°57'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "독일 최대 대형 군함·상선 건조 및 수리 거점 (전함 Bismarck 1939-02 진수 의장·Admiral Hipper 건조·U-Boot 양산)",
+          "건선거·공창·방어 인프라 규모 요약": "Blohm & Voss 대형 부유독(최대 46,000t급 포함)·대형 선대 다수 (초대형 건선거 Elbe 17은 1938 착공·1942 완공으로 1939-09 미가동), 원유정제·보급 집적 [S1, S2, S5, S6]",
+          "운영 시기": "19세기 후반 ~ 1945-05",
+          "규모 점수": "8",
+          "RUBRIC 산정 근거 요약": "지표 A(40,000t+ 전함 건조·부유독 최상위)이나 전용 함대 모항·해안요새(지표 B·C) 부재로 8점 [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-004-브레머하펜-브레멘-조선-수리-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "브레머하펜 & 브레멘 조선·수리 군항 (북해·베저강 / 북해 사령부)",
+        "display_name": "브레머하펜 & 브레멘 조선·수리 군항",
+        "native_name": "북해·베저강 / 북해 사령부",
+        "location": "Bremerhaven–Wesermünde & Bremen / 브레머하펜·브레멘, 독일 (53°33'N 08°34'E)",
+        "function": "북해 대형함 수리·의장·보급 거점 및 중순양함(Seydlitz/Lützow)·구축함·Type IX/VII 유보트 주력 건조",
+        "capacity": "브레머하펜 Kaiserdock II(길이 335m, 40,000t+ 전함·대형선 입거 가능)·Kaiserdock I + 브레멘 AG Weser·Bremer Vulkan 대형 조선소군, 해안포대 방어 [S1, S2, S5]",
+        "operating_period": "1899(카이저독) / 1935 확장 ~ 1945-04",
+        "scale_score": 7,
+        "scale_score_raw": "7",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(40,000t급 Kaiserdock II·대형 조선소)·B(전대 수리·보급)·C(베저강 방호) [S2, S5]",
+        "raw_columns": {
+          "순번": "04",
+          "기지명 (해역 / 관할)": "브레머하펜 & 브레멘 조선·수리 군항 (북해·베저강 / 북해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Bremerhaven–Wesermünde & Bremen / 브레머하펜·브레멘, 독일 (53°33'N 08°34'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "북해 대형함 수리·의장·보급 거점 및 중순양함(Seydlitz/Lützow)·구축함·Type IX/VII 유보트 주력 건조",
+          "건선거·공창·방어 인프라 규모 요약": "브레머하펜 Kaiserdock II(길이 335m, 40,000t+ 전함·대형선 입거 가능)·Kaiserdock I + 브레멘 AG Weser·Bremer Vulkan 대형 조선소군, 해안포대 방어 [S1, S2, S5]",
+          "운영 시기": "1899(카이저독) / 1935 확장 ~ 1945-04",
+          "규모 점수": "7",
+          "RUBRIC 산정 근거 요약": "지표 A(40,000t급 Kaiserdock II·대형 조선소)·B(전대 수리·보급)·C(베저강 방호) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-005-스비네뮌데-전진-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "스비네뮌데 전진 군항 (발트해 중부 / 동해 사령부)",
+        "display_name": "스비네뮌데 전진 군항",
+        "native_name": "발트해 중부 / 동해 사령부",
+        "location": "Marinestandort Swinemünde / 스비노우이시치에, 폴란드 (53°55'N 14°16'E)",
+        "function": "오데르강 하구 발트해 중부 주력 전진 기지; 구축함·어뢰정·소해정·기뢰전·해군포병학교 (1939-09 폴란드전 발진)",
+        "capacity": "중소형 함정 수리·부유독·대형 기뢰/탄약창·연료고·해안요새 포대 완비, 순양함~구축함 전대 수용 [S2, S4, S5]",
+        "operating_period": "19세기 말 / 1935 확장 ~ 1945-05",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(구축함·소형함 정비)·B(분함대·전진 전대 주둔)·C(기뢰창·해안요새) [S2, S5]",
+        "raw_columns": {
+          "순번": "05",
+          "기지명 (해역 / 관할)": "스비네뮌데 전진 군항 (발트해 중부 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Swinemünde / 스비노우이시치에, 폴란드 (53°55'N 14°16'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "오데르강 하구 발트해 중부 주력 전진 기지; 구축함·어뢰정·소해정·기뢰전·해군포병학교 (1939-09 폴란드전 발진)",
+          "건선거·공창·방어 인프라 규모 요약": "중소형 함정 수리·부유독·대형 기뢰/탄약창·연료고·해안요새 포대 완비, 순양함~구축함 전대 수용 [S2, S4, S5]",
+          "운영 시기": "19세기 말 / 1935 확장 ~ 1945-05",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "지표 A(구축함·소형함 정비)·B(분함대·전진 전대 주둔)·C(기뢰창·해안요새) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-006-필라우-동부-전진-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "필라우 동부 전진 군항 (발트해 동부·동프로이센 / 동해 사령부)",
+        "display_name": "필라우 동부 전진 군항",
+        "native_name": "발트해 동부·동프로이센 / 동해 사령부",
+        "location": "Marinestandort Pillau / 발티스크, 러시아 (54°38'N 19°53'E)",
+        "function": "동프로이센 최동단 전진 군항; 1939-09 폴란드 회랑 봉쇄·단치히 만 작전 직접 지원(구축함·잠수함·소해정·보조함)",
+        "capacity": "부동항 수로·중소형 부유독 및 수리창·어뢰/기뢰창·유류 비축고·요새 해안포대 구비, 순양함·구축함 분함대 정박 [S2, S4, S5]",
+        "operating_period": "19세기 후반 / 1935 확장 ~ 1945-04",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중소형 수리·부유독)·B(동부 분함대 주둔)·C(요새·어뢰/기뢰 보급창) [S2, S5]",
+        "raw_columns": {
+          "순번": "06",
+          "기지명 (해역 / 관할)": "필라우 동부 전진 군항 (발트해 동부·동프로이센 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Pillau / 발티스크, 러시아 (54°38'N 19°53'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "동프로이센 최동단 전진 군항; 1939-09 폴란드 회랑 봉쇄·단치히 만 작전 직접 지원(구축함·잠수함·소해정·보조함)",
+          "건선거·공창·방어 인프라 규모 요약": "부동항 수로·중소형 부유독 및 수리창·어뢰/기뢰창·유류 비축고·요새 해안포대 구비, 순양함·구축함 분함대 정박 [S2, S4, S5]",
+          "운영 시기": "19세기 후반 / 1935 확장 ~ 1945-04",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "지표 A(중소형 수리·부유독)·B(동부 분함대 주둔)·C(요새·어뢰/기뢰 보급창) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-007-쿠크스하펜-북해-전초-군항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "쿠크스하펜 북해 전초 군항 (북해·엘베강 하구 / 북해 사령부)",
+        "display_name": "쿠크스하펜 북해 전초 군항",
+        "native_name": "북해·엘베강 하구 / 북해 사령부",
+        "location": "Marinestandort Cuxhaven / 쿠크스하펜, 독일 (53°52'N 08°42'E)",
+        "function": "엘베강 하구·킬 운하 서단 관문 방어; 북해 기뢰부설함·소해정·구축함·어뢰정 전진 기지 (1939-09 서벽 기뢰원 부설)",
+        "capacity": "중·소형 함정 안벽·보급창·대형 기뢰창·중유 탱크·쿠겔바케(Kugelbake) 등 중구경 해안요새 포대 [S2, S4, S5]",
+        "operating_period": "19세기 후반 / 1935 확장 ~ 1945-05",
+        "scale_score": 6,
+        "scale_score_raw": "6",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(경함정 수리)·B(북해 기뢰·호위 분함대 주둔)·C(엘베 관문 해안요새·기뢰창) [S2, S5]",
+        "raw_columns": {
+          "순번": "07",
+          "기지명 (해역 / 관할)": "쿠크스하펜 북해 전초 군항 (북해·엘베강 하구 / 북해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Cuxhaven / 쿠크스하펜, 독일 (53°52'N 08°42'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "엘베강 하구·킬 운하 서단 관문 방어; 북해 기뢰부설함·소해정·구축함·어뢰정 전진 기지 (1939-09 서벽 기뢰원 부설)",
+          "건선거·공창·방어 인프라 규모 요약": "중·소형 함정 안벽·보급창·대형 기뢰창·중유 탱크·쿠겔바케(Kugelbake) 등 중구경 해안요새 포대 [S2, S4, S5]",
+          "운영 시기": "19세기 후반 / 1935 확장 ~ 1945-05",
+          "규모 점수": "6",
+          "RUBRIC 산정 근거 요약": "지표 A(경함정 수리)·B(북해 기뢰·호위 분함대 주둔)·C(엘베 관문 해안요새·기뢰창) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-008-브룬스뷔텔코크-운하-갑문-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "브룬스뷔텔코크 운하 갑문 기지 (북해·킬 운하 서단 / 북해 사령부)",
+        "display_name": "브룬스뷔텔코크 운하 갑문 기지",
+        "native_name": "북해·킬 운하 서단 / 북해 사령부",
+        "location": "Marinestützpunkt Brunsbüttelkoog / 브룬스뷔텔, 독일 (53°53'N 09°08'E)",
+        "function": "발트해-북해 전략 내부통로(킬 운하) 서단 관문; 주력함 통과 대기·급유·호위함 집결 거점",
+        "capacity": "대형 신갑문(길이 330m·폭 45m, 전함 통과 가능)·내항 안벽·중유 비축 탱크·대공/해안 방어 포대 [S2, S5]",
+        "operating_period": "1895 / 1914 신갑문 확장 ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(대형 갑문·전함 통과 인프라; 자체 건선거 부재)·B(전함 경유·호위정 주둔)·C(전략 요충 방어) [S2, S5]",
+        "raw_columns": {
+          "순번": "08",
+          "기지명 (해역 / 관할)": "브룬스뷔텔코크 운하 갑문 기지 (북해·킬 운하 서단 / 북해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestützpunkt Brunsbüttelkoog / 브룬스뷔텔, 독일 (53°53'N 09°08'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "발트해-북해 전략 내부통로(킬 운하) 서단 관문; 주력함 통과 대기·급유·호위함 집결 거점",
+          "건선거·공창·방어 인프라 규모 요약": "대형 신갑문(길이 330m·폭 45m, 전함 통과 가능)·내항 안벽·중유 비축 탱크·대공/해안 방어 포대 [S2, S5]",
+          "운영 시기": "1895 / 1914 신갑문 확장 ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(대형 갑문·전함 통과 인프라; 자체 건선거 부재)·B(전함 경유·호위정 주둔)·C(전략 요충 방어) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-009-헬골란트-북해-해군요새",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "헬골란트 북해 해군요새 (북해 외해 / 북해 사령부)",
+        "display_name": "헬골란트 북해 해군요새",
+        "native_name": "북해 외해 / 북해 사령부",
+        "location": "Festung Helgoland / 헬골란트섬, 독일 (54°11'N 07°53'E)",
+        "function": "독일만(Deutsche Bucht) 전초 해군요새, 소형 잠수함·고속어뢰정(S-Boot)·소해정 전진 피항 및 레이더·포대 방어",
+        "capacity": "30.5cm·17cm 해안요새 포대·지하 터널 탄약고·남항(Südhafen) 경함정 계류지 (초대형 외항 확장 '후머셰레'는 1939-09 미완공) [S2, S5, S6]",
+        "operating_period": "1890 / 1935 재요새화 ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(경함정 피항·대형 독 없음)·B(경함정·U-Boot 전진 정박)·C(최고급 외해 해안요새) [S2, S6]",
+        "raw_columns": {
+          "순번": "09",
+          "기지명 (해역 / 관할)": "헬골란트 북해 해군요새 (북해 외해 / 북해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Festung Helgoland / 헬골란트섬, 독일 (54°11'N 07°53'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "독일만(Deutsche Bucht) 전초 해군요새, 소형 잠수함·고속어뢰정(S-Boot)·소해정 전진 피항 및 레이더·포대 방어",
+          "건선거·공창·방어 인프라 규모 요약": "30.5cm·17cm 해안요새 포대·지하 터널 탄약고·남항(Südhafen) 경함정 계류지 (초대형 외항 확장 '후머셰레'는 1939-09 미완공) [S2, S5, S6]",
+          "운영 시기": "1890 / 1935 재요새화 ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(경함정 피항·대형 독 없음)·B(경함정·U-Boot 전진 정박)·C(최고급 외해 해안요새) [S2, S6]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-010-플렌스부르크-뮈르비크",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "플렌스부르크-뮈르비크 (발트해 서북부 / 동해 사령부)",
+        "display_name": "플렌스부르크-뮈르비크",
+        "native_name": "발트해 서북부 / 동해 사령부",
+        "location": "Marinestandort Flensburg-Mürwik / 플렌스부르크, 독일 (54°48'N 09°27'E)",
+        "function": "해군사관학교(Marineschule Mürwik)·해군통신학교·어뢰시험 및 조선·보조 정박 기지",
+        "capacity": "Flensburger Schiffbau-Gesellschaft 조선소(중소형 독·선대)·어뢰정/소해정/훈련함 계류 안벽·통신/교육 인프라 [S2, S5]",
+        "operating_period": "1910(사관학교) ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중소형 조선·수리)·B(훈련함·경함정 주둔)·C(해군 장교·통신 핵심 중추) [S2, S5]",
+        "raw_columns": {
+          "순번": "10",
+          "기지명 (해역 / 관할)": "플렌스부르크-뮈르비크 (발트해 서북부 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Flensburg-Mürwik / 플렌스부르크, 독일 (54°48'N 09°27'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "해군사관학교(Marineschule Mürwik)·해군통신학교·어뢰시험 및 조선·보조 정박 기지",
+          "건선거·공창·방어 인프라 규모 요약": "Flensburger Schiffbau-Gesellschaft 조선소(중소형 독·선대)·어뢰정/소해정/훈련함 계류 안벽·통신/교육 인프라 [S2, S5]",
+          "운영 시기": "1910(사관학교) ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(중소형 조선·수리)·B(훈련함·경함정 주둔)·C(해군 장교·통신 핵심 중추) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-011-바르네뮌데-로스토크",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "바르네뮌데 & 로스토크 (발트해 서남부 / 동해 사령부)",
+        "display_name": "바르네뮌데 & 로스토크",
+        "native_name": "발트해 서남부 / 동해 사령부",
+        "location": "Marinestandort Warnemünde–Rostock / 로스토크, 독일 (54°11'N 12°05'E)",
+        "function": "메클렌부르크 발트해 조선·보급 보조 군항 및 덴마크 해협 감시·수송 기지",
+        "capacity": "Neptun Werft 조선소(부유독·중소형 함정 건조/수리)·바르네뮌데 외항 안벽·소해정/경비정/보조함 수용 [S2, S5]",
+        "operating_period": "19세기 후반 ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중소형 조선·부유독)·B(경함정·보조함 주둔)·C(발트 서부 보급·해상항공 연계) [S2, S5]",
+        "raw_columns": {
+          "순번": "11",
+          "기지명 (해역 / 관할)": "바르네뮌데 & 로스토크 (발트해 서남부 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Warnemünde–Rostock / 로스토크, 독일 (54°11'N 12°05'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "메클렌부르크 발트해 조선·보급 보조 군항 및 덴마크 해협 감시·수송 기지",
+          "건선거·공창·방어 인프라 규모 요약": "Neptun Werft 조선소(부유독·중소형 함정 건조/수리)·바르네뮌데 외항 안벽·소해정/경비정/보조함 수용 [S2, S5]",
+          "운영 시기": "19세기 후반 ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(중소형 조선·부유독)·B(경함정·보조함 주둔)·C(발트 서부 보급·해상항공 연계) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-012-엠덴-북해-서단-항만-조선-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "엠덴 북해 서단 항만·조선 기지 (북해·엠스강 / 북해 사령부)",
+        "display_name": "엠덴 북해 서단 항만·조선 기지",
+        "native_name": "북해·엠스강 / 북해 사령부",
+        "location": "Marinestandort Emden / 엠덴, 독일 (53°21'N 07°12'E)",
+        "function": "네덜란드 접경 최서단 경함정 전진항, 중소형 유보트·보조함 조선 및 스웨덴 철광석 전략 하역항",
+        "capacity": "Nordseewerke 조선소(건선거·부유독)·대형 갑문 내항·구축함/소해정/어뢰정 보급·보르쿰 해안포 엄호 [S2, S5]",
+        "operating_period": "1903(노르트제베르케) ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중소형 유보트·상선 독)·B(경함정·수송선 주둔)·C(철광석 수운 관문) [S2, S5]",
+        "raw_columns": {
+          "순번": "12",
+          "기지명 (해역 / 관할)": "엠덴 북해 서단 항만·조선 기지 (북해·엠스강 / 북해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Emden / 엠덴, 독일 (53°21'N 07°12'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "네덜란드 접경 최서단 경함정 전진항, 중소형 유보트·보조함 조선 및 스웨덴 철광석 전략 하역항",
+          "건선거·공창·방어 인프라 규모 요약": "Nordseewerke 조선소(건선거·부유독)·대형 갑문 내항·구축함/소해정/어뢰정 보급·보르쿰 해안포 엄호 [S2, S5]",
+          "운영 시기": "1903(노르트제베르케) ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(중소형 유보트·상선 독)·B(경함정·수송선 주둔)·C(철광석 수운 관문) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-013-에케른푀르데-어뢰시험-잠수함-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "에케른푀르데 어뢰시험·잠수함 기지 (발트해·킬 인접 / 동해 사령부)",
+        "display_name": "에케른푀르데 어뢰시험·잠수함 기지",
+        "native_name": "발트해·킬 인접 / 동해 사령부",
+        "location": "Marinestandort Eckernförde (TVA) / 에케른푀르데, 독일 (54°28'N 09°50'E)",
+        "function": "독일 해군 최대 어뢰시험소(Torpedoversuchsanstalt — G7a/G7e 어뢰 시험)·잠수함 훈련 기지",
+        "capacity": "전용 어뢰 발사 시험장·정밀 어뢰 정비공창·잠수함/어뢰회수정 계류 안벽·탄약고 [S2, S5]",
+        "operating_period": "1913 / 1935 대확장 ~ 1945-05",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(특수 어뢰공창·소형 정비)·B(시험·훈련 잠수함 주둔)·C(전군 어뢰 기술 중추) [S2, S5]",
+        "raw_columns": {
+          "순번": "13",
+          "기지명 (해역 / 관할)": "에케른푀르데 어뢰시험·잠수함 기지 (발트해·킬 인접 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestandort Eckernförde (TVA) / 에케른푀르데, 독일 (54°28'N 09°50'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "독일 해군 최대 어뢰시험소(Torpedoversuchsanstalt — G7a/G7e 어뢰 시험)·잠수함 훈련 기지",
+          "건선거·공창·방어 인프라 규모 요약": "전용 어뢰 발사 시험장·정밀 어뢰 정비공창·잠수함/어뢰회수정 계류 안벽·탄약고 [S2, S5]",
+          "운영 시기": "1913 / 1935 대확장 ~ 1945-05",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(특수 어뢰공창·소형 정비)·B(시험·훈련 잠수함 주둔)·C(전군 어뢰 기술 중추) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-014-슈테틴-오데르강-후방-조선항",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "슈테틴 오데르강 후방 조선항 (발트해·포메라니아 / 동해 사령부)",
+        "display_name": "슈테틴 오데르강 후방 조선항",
+        "native_name": "발트해·포메라니아 / 동해 사령부",
+        "location": "Stettin (Oderwerke 등) / 슈체친, 폴란드 (53°26'N 14°34'E)",
+        "function": "발트해 중부 후방 조선·수리 및 수송 보급항 (외항 스비네뮌데와 기능 분담)",
+        "capacity": "Stettiner Oderwerke 부유독·선대(소해정·호위함·U-Boot 건조 및 상선 수리), 대형 철도·수운 보급창 [S2, S5]",
+        "operating_period": "19세기 후반 ~ 1945-04",
+        "scale_score": 5,
+        "scale_score_raw": "5",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(중소형 독·수리 역량)·B(보조함·수송선 주둔)·C(발트 후방 병참 거점) [S2, S5]",
+        "raw_columns": {
+          "순번": "14",
+          "기지명 (해역 / 관할)": "슈테틴 오데르강 후방 조선항 (발트해·포메라니아 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Stettin (Oderwerke 등) / 슈체친, 폴란드 (53°26'N 14°34'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "발트해 중부 후방 조선·수리 및 수송 보급항 (외항 스비네뮌데와 기능 분담)",
+          "건선거·공창·방어 인프라 규모 요약": "Stettiner Oderwerke 부유독·선대(소해정·호위함·U-Boot 건조 및 상선 수리), 대형 철도·수운 보급창 [S2, S5]",
+          "운영 시기": "19세기 후반 ~ 1945-04",
+          "규모 점수": "5",
+          "RUBRIC 산정 근거 요약": "지표 A(중소형 독·수리 역량)·B(보조함·수송선 주둔)·C(발트 후방 병참 거점) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-015-메멜-동부-최북단-전진-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "메멜 동부 최북단 전진 기지 (발트해 동북부 / 1939-03 합병)",
+        "display_name": "메멜 동부 최북단 전진 기지",
+        "native_name": "발트해 동북부 / 1939-03 합병",
+        "location": "Marinestützpunkt Memel / 클라이페다, 리투아니아 (55°42'N 21°07'E)",
+        "function": "1939-03-23 독일 합병 직후 편성된 최동북단 부동 전진 기지; 어뢰정·소해정·유보트 전진 보급 및 연안 초계",
+        "capacity": "중소형 선박 수리·슬립웨이(대형 건선거 부재)·연료/탄약 보급창·초기 해안포대 설치 [S2, S4, S5]",
+        "operating_period": "1939-03 독일 접수 ~ 1945-01",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(대형 독 부재·슬립웨이 수준)·B(경함정·U-Boot 전진 보급)·C(최동단 부동항) [S2, S5]",
+        "raw_columns": {
+          "순번": "15",
+          "기지명 (해역 / 관할)": "메멜 동부 최북단 전진 기지 (발트해 동북부 / 1939-03 합병)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestützpunkt Memel / 클라이페다, 리투아니아 (55°42'N 21°07'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "1939-03-23 독일 합병 직후 편성된 최동북단 부동 전진 기지; 어뢰정·소해정·유보트 전진 보급 및 연안 초계",
+          "건선거·공창·방어 인프라 규모 요약": "중소형 선박 수리·슬립웨이(대형 건선거 부재)·연료/탄약 보급창·초기 해안포대 설치 [S2, S4, S5]",
+          "운영 시기": "1939-03 독일 접수 ~ 1945-01",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(대형 독 부재·슬립웨이 수준)·B(경함정·U-Boot 전진 보급)·C(최동단 부동항) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-016-자스니츠-뤼겐섬-기뢰-초계-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "자스니츠 뤼겐섬 기뢰·초계 기지 (발트해 서부 / 동해 사령부)",
+        "display_name": "자스니츠 뤼겐섬 기뢰·초계 기지",
+        "native_name": "발트해 서부 / 동해 사령부",
+        "location": "Marinestützpunkt Sassnitz (Rügen) / 자스니츠, 독일 (54°30'N 13°38'E)",
+        "function": "발트해 서부 보른홀름 해협 초계·기뢰전 및 대스웨덴 철도연락선 호위 전진 보급소",
+        "capacity": "방파제 외항·소형 함정 안벽·지상 연료/기뢰 보급 시설(대형 건선거 부재) [S2, S5]",
+        "operating_period": "1930년대 군사화 ~ 1945-05",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(건선거 부재)·B(어뢰정·소해정·초계정 편대)·C(대스웨덴 항로 호위 전초) [S2, S5]",
+        "raw_columns": {
+          "순번": "16",
+          "기지명 (해역 / 관할)": "자스니츠 뤼겐섬 기뢰·초계 기지 (발트해 서부 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "Marinestützpunkt Sassnitz (Rügen) / 자스니츠, 독일 (54°30'N 13°38'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "발트해 서부 보른홀름 해협 초계·기뢰전 및 대스웨덴 철도연락선 호위 전진 보급소",
+          "건선거·공창·방어 인프라 규모 요약": "방파제 외항·소형 함정 안벽·지상 연료/기뢰 보급 시설(대형 건선거 부재) [S2, S5]",
+          "운영 시기": "1930년대 군사화 ~ 1945-05",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(건선거 부재)·B(어뢰정·소해정·초계정 편대)·C(대스웨덴 항로 호위 전초) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-017-노이슈타트-인-홀슈타인-잠수함-훈련-기지",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "노이슈타트 인 홀슈타인 잠수함 훈련 기지 (발트해·뤼베크 만 / 동해 사령부)",
+        "display_name": "노이슈타트 인 홀슈타인 잠수함 훈련 기지",
+        "native_name": "발트해·뤼베크 만 / 동해 사령부",
+        "location": "U-Boot-Stützpunkt Neustadt in Holstein / 노이슈타트, 독일 (54°06'N 10°49'E)",
+        "function": "해군 잠수함학교(U-Boot-Schule) 및 Type II 훈련전단 정박·어뢰 보급 거점",
+        "capacity": "소형 잠수함 계류 부두·훈련 병영·어뢰/연료 보급소(대형 건선거 부재, 대수리는 킬 의존) [S2, S5]",
+        "operating_period": "1935 ~ 1945-05",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(대형 독 없음)·B(훈련용 소형 U-Boot 편대)·C(잠수함 승조원 양성 거점) [S2, S5]",
+        "raw_columns": {
+          "순번": "17",
+          "기지명 (해역 / 관할)": "노이슈타트 인 홀슈타인 잠수함 훈련 기지 (발트해·뤼베크 만 / 동해 사령부)",
+          "당시 명칭 / 현대 지명 (좌표)": "U-Boot-Stützpunkt Neustadt in Holstein / 노이슈타트, 독일 (54°06'N 10°49'E)",
+          "핵심 기능 및 1939-09 주둔 전력": "해군 잠수함학교(U-Boot-Schule) 및 Type II 훈련전단 정박·어뢰 보급 거점",
+          "건선거·공창·방어 인프라 규모 요약": "소형 잠수함 계류 부두·훈련 병영·어뢰/연료 보급소(대형 건선거 부재, 대수리는 킬 의존) [S2, S5]",
+          "운영 시기": "1935 ~ 1945-05",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(대형 독 없음)·B(훈련용 소형 U-Boot 편대)·C(잠수함 승조원 양성 거점) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-018-북해-도서-연안방어-초계-전초군",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "북해 도서 연안방어·초계 전초군 (질트·보르쿰·방어로게·노르더나이)",
+        "display_name": "북해 도서 연안방어·초계 전초군",
+        "native_name": "질트·보르쿰·방어로게·노르더나이",
+        "location": "Nordseeinseln (Sylt·Borkum·Wangerooge·Norderney) / 독일",
+        "function": "독일만 연안 해안요새 포대, 초기 레이더(Freya/Seetakt) 경계 및 어뢰정·소해정·경비정 전초 정박",
+        "capacity": "중구경 해안포대·소형 항만 계류시설·해상항공(질트 DE_18 연계), 자체 건선거 부재 [S2, S5, S6]",
+        "operating_period": "19세기 말 / 1935 강화 ~ 1945-05",
+        "scale_score": 4,
+        "scale_score_raw": "4",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "지표 A(독 부재·경정 계류)·B(연안 초계정 편대)·C(북해 외곽 해안포·레이더 방벽) [S2, S6]",
+        "raw_columns": {
+          "순번": "18",
+          "기지명 (해역 / 관할)": "북해 도서 연안방어·초계 전초군 (질트·보르쿰·방어로게·노르더나이)",
+          "당시 명칭 / 현대 지명 (좌표)": "Nordseeinseln (Sylt·Borkum·Wangerooge·Norderney) / 독일",
+          "핵심 기능 및 1939-09 주둔 전력": "독일만 연안 해안요새 포대, 초기 레이더(Freya/Seetakt) 경계 및 어뢰정·소해정·경비정 전초 정박",
+          "건선거·공창·방어 인프라 규모 요약": "중구경 해안포대·소형 항만 계류시설·해상항공(질트 DE_18 연계), 자체 건선거 부재 [S2, S5, S6]",
+          "운영 시기": "19세기 말 / 1935 강화 ~ 1945-05",
+          "규모 점수": "4",
+          "RUBRIC 산정 근거 요약": "지표 A(독 부재·경정 계류)·B(연안 초계정 편대)·C(북해 외곽 해안포·레이더 방벽) [S2, S6]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-019-도나우강-하천함대-기지-린츠-빈",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "도나우강 하천함대 기지 — 린츠/빈 (내륙 하천 / 1938-03 편입)",
+        "display_name": "도나우강 하천함대 기지 — 린츠/빈",
+        "native_name": "내륙 하천 / 1938-03 편입",
+        "location": "Donauflottille Stützpunkt Linz–Wien / 린츠·빈, 오스트리아",
+        "function": "1938년 오스트리아 병합으로 창설된 다뉴브강 하천초계정·기뢰소해정 전대(Donauflottille) 내륙 기지",
+        "capacity": "내륙 하천 소형 계류장·소형 슬립웨이; 1939-09 기준 독립 해군기지 정량 제원(독·유류고·방어) 1차 대조 미확정 [S2, S5]",
+        "operating_period": "1938-03 ~ 1945-05",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "내륙 하천 소형 전대 기지이며 1939-09 독립 정량 인프라 통계 1차 미확정(RUBRIC null) [S2, S5]",
+        "raw_columns": {
+          "순번": "19",
+          "기지명 (해역 / 관할)": "도나우강 하천함대 기지 — 린츠/빈 (내륙 하천 / 1938-03 편입)",
+          "당시 명칭 / 현대 지명 (좌표)": "Donauflottille Stützpunkt Linz–Wien / 린츠·빈, 오스트리아",
+          "핵심 기능 및 1939-09 주둔 전력": "1938년 오스트리아 병합으로 창설된 다뉴브강 하천초계정·기뢰소해정 전대(Donauflottille) 내륙 기지",
+          "건선거·공창·방어 인프라 규모 요약": "내륙 하천 소형 계류장·소형 슬립웨이; 1939-09 기준 독립 해군기지 정량 제원(독·유류고·방어) 1차 대조 미확정 [S2, S5]",
+          "운영 시기": "1938-03 ~ 1945-05",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "내륙 하천 소형 전대 기지이며 1939-09 독립 정량 인프라 통계 1차 미확정(RUBRIC null) [S2, S5]"
+        }
+      },
+      {
+        "entity_id": "ent-de-19-020-발트-북해-소규모-어항-임시-경비정-정박지군",
+        "entity_type": "facility",
+        "doc_id": "DE_19-naval-bases-start",
+        "country_slug": "germany",
+        "category_no": "19",
+        "section_heading": "2. 개전 시점(1939-09) 독일 주요 해군기지 규모(1~10 / null) 총괄 요약표",
+        "anchor_id": "tb-de-19-2-개전-시점-1939-09-독일-주요-해군기지-규모-1-10-null-총괄-요약표",
+        "name": "발트·북해 소규모 어항·임시 경비정 정박지군 (콜베르크·슈톨프뮌데·뷔줌 등)",
+        "display_name": "발트·북해 소규모 어항·임시 경비정 정박지군",
+        "native_name": "콜베르크·슈톨프뮌데·뷔줌 등",
+        "location": "Kolberg·Stolpmünde·Büsum 등 / 폴란드·독일",
+        "function": "1939-09 개전 직후 소해정·연안경비정(Vorpostenboote)·어뢰정이 일시 전개된 소규모 연안 정박지군",
+        "capacity": "자연·소형 어항 안벽 및 임시 연료 보급 수준; 개별 정박지별 1939-09 정량 1차 통계 미확정 [S2, S5]",
+        "operating_period": "1939-09 ~ 1945-05",
+        "scale_score": null,
+        "scale_score_raw": "null",
+        "opening_scale_score": null,
+        "score_delta": null,
+        "rubric_basis": "소규모 임시 정박지군으로 개별 물리 제원 1차 아카이브 미대조(RUBRIC null) [S2, S5]",
+        "raw_columns": {
+          "순번": "20",
+          "기지명 (해역 / 관할)": "발트·북해 소규모 어항·임시 경비정 정박지군 (콜베르크·슈톨프뮌데·뷔줌 등)",
+          "당시 명칭 / 현대 지명 (좌표)": "Kolberg·Stolpmünde·Büsum 등 / 폴란드·독일",
+          "핵심 기능 및 1939-09 주둔 전력": "1939-09 개전 직후 소해정·연안경비정(Vorpostenboote)·어뢰정이 일시 전개된 소규모 연안 정박지군",
+          "건선거·공창·방어 인프라 규모 요약": "자연·소형 어항 안벽 및 임시 연료 보급 수준; 개별 정박지별 1939-09 정량 1차 통계 미확정 [S2, S5]",
+          "운영 시기": "1939-09 ~ 1945-05",
+          "규모 점수": "null",
+          "RUBRIC 산정 근거 요약": "소규모 임시 정박지군으로 개별 물리 제원 1차 아카이브 미대조(RUBRIC null) [S2, S5]"
+        }
+      }
+    ],
+    "summary": {
+      "total_facilities": 20,
+      "scored_count": 18,
+      "null_score_count": 2,
+      "min_score": 4,
+      "max_score": 9,
+      "scale_score_errors": 0
+    }
+  }
+}

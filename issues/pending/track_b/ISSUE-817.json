@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-817",
+  "registered_date": "2026-12-25",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_13-historical-place-names",
+  "topic": "IT_13-historical-place-names 검증 항목",
+  "detail": "- **ISSUE-817:** 에토레 톨로메이 《Prontuario》(1923/1935)의 남티롤 강제 이탈리아화 총 지명 수, 1943-09-10 히틀러의 OZAV·OZAK 설치 명령 원문, 그리고 1947-02-10 파리 평화조약 부속 지도(UNTS Vol. 49, S4·S5)의 베네치아 줄리아·이스트리아·TLT·브리가/텐다 세부 경계선 및 할양 면적 원문 대조 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "italy/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/italy/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-817_verified.md"
+}

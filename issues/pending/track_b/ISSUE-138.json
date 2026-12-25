@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-138",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_19-naval-bases-start",
+  "topic": "1939-09 null 처리된 도나우강 하천함대 기지(린츠·빈 Donauflottille) 및 발트·북해 소규모 임시 정박지군 제원 검증",
+  "detail": "1938 오스트리아 편입 도나우 하천전대 기지(린츠·빈) 및 콜베르크·슈톨프뮌데·뷔줌 등 임시 경비정 정박지군의 1939-09 물리적 인프라 1차 통계 미확정으로 RUBRIC null 원칙 적용",
+  "method": "BA-MA RM 7·RM 45 1차 아카이브에서 개전 당시 계류·수리·연료 인프라 확인 후 점수 확정 또는 null 유지 판정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-138_verified.md"
+}

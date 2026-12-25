@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-142",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_20-army-doctrine",
+  "topic": "1939-10~1940-04 폴란드 전역 직후 OKH 사후 전훈 보고서(Erfahrungsberichte) 및 재훈련 지침 원문 검증",
+  "detail": "폴란드전 직후 OKH의 보병-기갑 협동 미흡·야간기동 결함 자아비판 및 6개월 재훈련 지침을 Frieser(S4)·Corum/Murray(S6) 2차 인용으로 수록",
+  "method": "BA-MA RH 2 및 Frieser(S4)·Murray(S6) 원문 문서번호·페이지 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-142_verified.md"
+}

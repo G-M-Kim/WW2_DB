@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-261",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_17-industrial-centers-end",
+  "topic": "1945-05 VE-Day 대서양 포켓(생나제르·로리앙·라로셸·덩케르크)·노르망디·센 하류 완파율 및 1945 하반기 복구 속도 편차 검증",
+  "detail": "1945-05 당월 조강(1939 대비 15~20%)·공업지수(1938 대비 35~45%)·정유(0~5%) 저점 vs 1945 연간 실적(석탄 3,500만t=70%, 조강 166만t=21%, 알루미늄 3.7만t=71%) 및 4대 1점 완파 거점의 80~95% 파괴율 세부 수치 대조 필요",
+  "method": "CCDR(S1)·USSBS(S6)·Voldman(S7)·Desquesnes(S8) 원문 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/france/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-261_verified.md"
+}

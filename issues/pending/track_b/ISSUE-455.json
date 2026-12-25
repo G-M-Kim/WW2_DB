@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-455",
+  "registered_date": "2026-12-20",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part1",
+  "topic": "미국 육상·함상 전투기군(Part 1, 12개 기종군) 아카이브 사진 식별자 미확인",
+  "detail": "Part 1 수록 12개 기종군(P-35/P-36·P-40·P-39/P-63·P-38·P-47·P-51·P-61/P-59/P-80·F2A·F4F/FM·F6F·F4U·F7F/F8F/FR-1)의 NARA RG 342/RG 80·USAF Museum·NHHC·IWM 공식 카탈로그 ID 미기재",
+  "method": "원문 아카이브 미열람 원칙 준수로 임의 기재 배제; NARA·USAF Museum·NHHC·IWM 디지털 아카이브 직접 조회 후 보완 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-455_verified.md"
+}

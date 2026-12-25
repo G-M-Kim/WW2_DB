@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-386",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_15-resources",
+  "topic": "CSO Statistical Digest(S1)·Hurstfield(S3)·Howlett(S8) 영국 본토 6대 전략자원 연도별 롱톤 통계 원문 대조",
+  "detail": "1938~1945년 석유·석탄/철광석/조강·고무·알루미늄·크롬·텅스텐 본토 생산·수입·소비 수치를 2차 인용 상태로 수록; 영국 롱톤(1,016kg) vs 국제 비교 미터톤(1,000kg)·미국 쇼트톤 환산 편차 및 노천탄/2차 재생 알루미늄 합산 기준 확인",
+  "method": "CSO Statistical Digest of the War(S1)·Hurstfield(S3)·Howlett(S8) 원문 통계표 직접 열람으로 표 번호·페이지·단위 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-386_verified.md"
+}

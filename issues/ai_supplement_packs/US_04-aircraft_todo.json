@@ -1,0 +1,1140 @@
+{
+  "doc_id": "US_04-aircraft",
+  "seq": 70,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/04-aircraft.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_04-aircraft_part1",
+      "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "cb056919cafe4aa8"
+    },
+    {
+      "title": "US_04-aircraft_part2",
+      "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "aad4c2778ff75c2c"
+    },
+    {
+      "title": "US_04-aircraft_part3",
+      "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "68bb0bfec8e7e91c"
+    },
+    {
+      "title": "US_04-aircraft_part4",
+      "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "697682448a62944e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-453",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S1",
+        "P1-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-453] 《Army Air Forces Statistical Digest (1945-12)》(P1-S4), Swanborough & Bowers(P1-S1), Francillon 《Grumman Aircraft》(P1-S3) 원문 직접 열람을 통한 P-47(15,636 vs 15,683기)·P-51(15,486 vs 15,586기)·F4F/FM(FM-1 839+312=1,151기 확인)·F4U 종전 시점 정확 인도량(11,200~11,400기)의 공장별·연도별 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-454",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "linked_sources": [
+        "P1-S8",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-454] 미 해군 항공국(BuAer, NARA RG 72 — P1-S8) 전과 보고서 및 미·소 랜드리스 기록(NARA RG 18/342 — P1-S7) 원문 대조를 통한 F6F(5,156~5,223기)·F4U(2,140기)·P-51(4,950기) 공중전 교환비의 현대 교차검증 보정치 및 ALSIB 항로 P-39/P-63 손실·실수령 대수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-455",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-455] Part 1 수록 12개 USAAF·USN/USMC 전투기 기종군(P-35/P-36·P-40·P-39/P-63·P-38·P-47·P-51·P-61/P-59/P-80·F2A·F4F/FM·F6F·F4U·F7F/F8F/FR-1)의 미국 국립문서보관소(NARA RG 342 / RG 80)·USAF Museum·NHHC·IWM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-457",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S1",
+        "P2-S3",
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-457] 《Army Air Forces Statistical Digest (1945-12)》(P2-S4), Swanborough & Bowers(P2-S1), Blue/Hess/Wolf 모노그래프(P2-S3, P2-S6) 원문 직접 열람을 통한 B-24(18,482 vs 19,221기)·B-29(VJ-Day 3,760 vs 최종 3,970기)·B-25(9,816 vs 9,984기)·A-26(2,452 vs 2,503기)·Vengeance(1,528 vs 1,931기) 공장별·형식별 최종 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-458",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "linked_sources": [
+        "P2-S8",
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-458] USSBS 요약보고서(NARA RG 243 — P2-S8) 및 미·소 랜드리스 기록(NARA RG 18/342 — P2-S7) 원문 대조를 통한 B-17 유럽 투하량(약 64만 톤)·B-26 제9항공군 손실률(0.5% 미만)·B-29 기아 작전 기뢰 12,000발 실적 및 대소 A-20(3,125 선적 vs 2,908 실수령)·B-25(862기) 인도 수치의 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-459",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-459] Part 2 수록 10개 USAAF 전략·전술 폭격기 및 랜드리스 경폭격기 기종군(B-17·B-24/PB4Y·B-29·B-32·B-18/B-23·B-25·B-26·A-20·A-26·Maryland/Baltimore/Hudson/Vengeance)의 미국 국립문서보관소(NARA RG 342 / RG 80 / RG 243)·USAF Museum·NASM·IWM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-460",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S1",
+        "P3-S2",
+        "P3-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-460] 《Army Air Forces Statistical Digest (1945-12)》(P3-S5), Swanborough & Bowers(P3-S1), Francillon(P3-S2), Legg(P3-S3) 원문 직접 열람을 통한 SBD(5,936)·SB2C(7,140)·TBF/TBM(9,839)·PBY(3,305 vs 4,051)·C-47(10,174)·C-54(1,080 vs 1,170)·CG-4A(13,909)·PT-17(8,584 vs 10,626) 공장별·군종별 최종 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-461",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "linked_sources": [
+        "P3-S7",
+        "P3-S6",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-461] Craven & Cate 《AAF in WWII Vol. VII》(P3-S7), NHHC(P3-S6), NARA RG 72 BuAer(P3-S8) 원문 대조를 통한 '더 험프' C-46 공수 톤수(65만 톤)·손실 기수, C-54 대서양 횡단 79,600회 중 3기 손실 통계, PBY/TBM 대서양 U보트 격침 실적 및 Sikorsky R-4 1944-04-25 버마 최초 구조 임무 기록의 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-462",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-462] Part 3 수록 16개 기종군(함상 급강하·뇌격기 5개 · 초계/비행정/수상기 5개 · 수송/글라이더/연락/훈련기/헬기 6개)의 미국 국립문서보관소(NARA RG 72 / RG 80 / RG 342)·NHHC·USAF Museum·NASM·IWM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-463",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [
+        "P4-S1",
+        "P4-S2",
+        "P4-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-463] Swanborough & Bowers(P4-S1), Balzer(P4-S2), Francillon(P4-S3) 원문 직접 열람을 통한 XB-19·XB-35/YB-49·XB-36·XP-54/55/56·XP-67·XP-72·Fisher P-75(14기)·XP-82·XFD-1·BTD-1(30기)/XTB2D(2기)/XBT2D 초도비행일·실측 성능·취소 사유 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-464",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [
+        "P4-S4",
+        "P4-S6",
+        "P4-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-464] 《Army Air Forces Statistical Digest (1945-12)》(P4-S4), WPB 최종 보고서(NARA RG 179 — P4-S6), 랜드리스 국별 인도표(NARA RG 18/169 — P4-S7) 원문 대조를 통한 미국 총생산량(1940-07~1945-08 295,959~296,429기 vs 1940~45 303,713기), 1944년 정점(96,318기), 기체 중량 비교 및 대영·대소(14,795 발송 vs 14,018~14,126 실수령) 랜드리스 회계 수치의 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-465",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": null,
+      "master_sheet_source": null,
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-465] Part 4 수록 10개 시제품·실험기·설계 기획안 기종군(XB-19·XB-35/YB-49·XB-36·XP-54/55/56·XP-67·XP-72·P-75·P-82·XFD-1/XF2R·BTD/XTB2D/XBT2D)의 NARA RG 72 / RG 342·USAF Museum·NHHC·NASM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-453",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-456 해결 마감 기록] US_04-aircraft 4부 물리적 분할(Part 1 육상·함상 전투기 12개 기종군 · Part 2 USAAF 전략·전술 폭격기/공격기 10개 기종군 · Part 3 USN/USMC 함상공격기·초계비행정·수송/글라이더/연락/훈련기/헬기 16개 기종군 · Part 4 시제품/실험기/기획안 10개 기종군 + 전시 총생산 ~30만 기/랜드리스 결산 + 5대 항공강국 비교 최종 종합 평가, 합산 약 72,000자) 전 구간 완결로 분할 진행 이슈 ISSUE-456을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-453~455, 457~465에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-454",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-456 해결 마감 기록] US_04-aircraft 4부 물리적 분할(Part 1 육상·함상 전투기 12개 기종군 · Part 2 USAAF 전략·전술 폭격기/공격기 10개 기종군 · Part 3 USN/USMC 함상공격기·초계비행정·수송/글라이더/연락/훈련기/헬기 16개 기종군 · Part 4 시제품/실험기/기획안 10개 기종군 + 전시 총생산 ~30만 기/랜드리스 결산 + 5대 항공강국 비교 최종 종합 평가, 합산 약 72,000자) 전 구간 완결로 분할 진행 이슈 ISSUE-456을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-453~455, 457~465에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-455",
+      "doc_id": "US_04-aircraft",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-456 해결 마감 기록] US_04-aircraft 4부 물리적 분할(Part 1 육상·함상 전투기 12개 기종군 · Part 2 USAAF 전략·전술 폭격기/공격기 10개 기종군 · Part 3 USN/USMC 함상공격기·초계비행정·수송/글라이더/연락/훈련기/헬기 16개 기종군 · Part 4 시제품/실험기/기획안 10개 기종군 + 전시 총생산 ~30만 기/랜드리스 결산 + 5대 항공강국 비교 최종 종합 평가, 합산 약 72,000자) 전 구간 완결로 분할 진행 이슈 ISSUE-456을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-453~455, 457~465에서 지속 추적)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "United States Military Aircraft Since 1909 & United States Navy Aircraft Since 1911 (Putnam Aeronautical Series)",
+      "author": "Gordon Swanborough & Peter M. Bowers",
+      "date": "1963 / 1968 (개정 1989·1990)",
+      "url_or_id": "Putnam / Naval Institute Press, ISBN 978-0-85177-816-7 / 978-0-87021-792-0 (USAAF·USN·USMC 전 기종 형식별 생산량·제원·부대 배치 표준 정본)",
+      "locator": "원문 각 기종 장 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "United States Military Aircraft Since 1909 & United States Navy Aircraft Since 1911 (Putnam Aeronautical Series)",
+        "작성 주체": "Gordon Swanborough & Peter M. Bowers",
+        "작성일": "1963 / 1968 (개정 1989·1990)",
+        "URL 또는 식별자": "Putnam / Naval Institute Press, ISBN 978-0-85177-816-7 / 978-0-87021-792-0 (USAAF·USN·USMC 전 기종 형식별 생산량·제원·부대 배치 표준 정본)",
+        "페이지·표·문서번호": "원문 각 기종 장 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "American Combat Planes of the 20th Century & Fighters of the United States Air Force",
+      "author": "Ray Wagner / Robert F. Dorr & David Donald",
+      "date": "2004 / 1990",
+      "url_or_id": "Jack Bacon & Co. / Temple Press (P-35/P-36·P-40·P-39/P-63·P-38·P-47·P-51·P-61·P-59/P-80 설계·전술·생산 정본)",
+      "locator": "원문 세부 장·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "American Combat Planes of the 20th Century & Fighters of the United States Air Force",
+        "작성 주체": "Ray Wagner / Robert F. Dorr & David Donald",
+        "작성일": "2004 / 1990",
+        "URL 또는 식별자": "Jack Bacon & Co. / Temple Press (P-35/P-36·P-40·P-39/P-63·P-38·P-47·P-51·P-61·P-59/P-80 설계·전술·생산 정본)",
+        "페이지·표·문서번호": "원문 세부 장·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Grumman Aircraft Since 1929 & U.S. Naval Fighters of World War II",
+      "author": "René J. Francillon / Barrett Tillman",
+      "date": "1989 / 1996",
+      "url_or_id": "Naval Institute Press / Osprey (F4F/FM 7,867기·F6F 12,275기·F4U 12,571기·F7F·F8F 제원·공중전 교환비·영국 FAA 운용 정본)",
+      "locator": "원문 생산표·교환비 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Grumman Aircraft Since 1929 & U.S. Naval Fighters of World War II",
+        "작성 주체": "René J. Francillon / Barrett Tillman",
+        "작성일": "1989 / 1996",
+        "URL 또는 식별자": "Naval Institute Press / Osprey (F4F/FM 7,867기·F6F 12,275기·F4U 12,571기·F7F·F8F 제원·공중전 교환비·영국 FAA 운용 정본)",
+        "페이지·표·문서번호": "원문 생산표·교환비 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Army Air Forces Statistical Digest (World War II)",
+      "author": "Office of Statistical Control, Headquarters USAAF",
+      "date": "1945-12",
+      "url_or_id": "U.S. Army Air Forces Official Publication (1940~1945년 월별·형식별 항공기 인수·전구 배치·손실·랜드리스 1차 공식 통계)",
+      "locator": "Table 82~95 생산·손실표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Army Air Forces Statistical Digest (World War II)",
+        "작성 주체": "Office of Statistical Control, Headquarters USAAF",
+        "작성일": "1945-12",
+        "URL 또는 식별자": "U.S. Army Air Forces Official Publication (1940~1945년 월별·형식별 항공기 인수·전구 배치·손실·랜드리스 1차 공식 통계)",
+        "페이지·표·문서번호": "Table 82~95 생산·손실표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Army Air Forces in World War II (7 Vols. — Official History)",
+      "author": "Wesley Frank Craven & James Lea Cate (Eds.)",
+      "date": "1948~1958",
+      "url_or_id": "University of Chicago Press / Office of Air Force History (유럽 제8항공군 P-47/P-51 호위전·태평양 P-38/P-40·AVG·야마모토 작전 공식 전사)",
+      "locator": "원문 Vol. II·III·IV·VI 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Army Air Forces in World War II (7 Vols. — Official History)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (Eds.)",
+        "작성일": "1948~1958",
+        "URL 또는 식별자": "University of Chicago Press / Office of Air Force History (유럽 제8항공군 P-47/P-51 호위전·태평양 P-38/P-40·AVG·야마모토 작전 공식 전사)",
+        "페이지·표·문서번호": "원문 Vol. II·III·IV·VI 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "United States Naval Aviation 1910–2010 (NHHC) & War Planes of the Second World War: Fighters (Vol. 4, USA)",
+      "author": "Naval History and Heritage Command / William Green",
+      "date": "2017 / 1961",
+      "url_or_id": "NHHC Official Online / Macdonald (F2A·F4F·F6F·F4U·F7F·F8F·FR-1·P-59·P-80 세부 제원·비행시험 기록)",
+      "locator": "원문 세부 기종 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "United States Naval Aviation 1910–2010 (NHHC) & War Planes of the Second World War: Fighters (Vol. 4, USA)",
+        "작성 주체": "Naval History and Heritage Command / William Green",
+        "작성일": "2017 / 1961",
+        "URL 또는 식별자": "NHHC Official Online / Macdonald (F2A·F4F·F6F·F4U·F7F·F8F·FR-1·P-59·P-80 세부 제원·비행시험 기록)",
+        "페이지·표·문서번호": "원문 세부 기종 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "U.S. Aircraft Production 1940–1945 & Lend-Lease Aircraft Transfers to USSR / UK (NARA RG 18 / RG 342)",
+      "author": "U.S. War Production Board / NARA / Carl-Fredrik Geust",
+      "date": "1945 / 1993",
+      "url_or_id": "NARA RG 18·RG 342 / Red Stars Series (미국 총생산 295,959~303,713기 및 대소 P-39 4,719~4,773기·P-63 2,397~2,421기·P-40 선적/인수 대조)",
+      "locator": "원문 선적·인수표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "U.S. Aircraft Production 1940–1945 & Lend-Lease Aircraft Transfers to USSR / UK (NARA RG 18 / RG 342)",
+        "작성 주체": "U.S. War Production Board / NARA / Carl-Fredrik Geust",
+        "작성일": "1945 / 1993",
+        "URL 또는 식별자": "NARA RG 18·RG 342 / Red Stars Series (미국 총생산 295,959~303,713기 및 대소 P-39 4,719~4,773기·P-63 2,397~2,421기·P-40 선적/인수 대조)",
+        "페이지·표·문서번호": "원문 선적·인수표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Hellcat vs Zero / Corsair vs Zero / Wildcat vs Zero & Naval Fighter Kill Ratio Audits (USN Bureau of Aeronautics)",
+      "author": "Barrett Tillman / U.S. Navy BuAer (NARA RG 72)",
+      "date": "1945 / 2005",
+      "url_or_id": "NARA RG 72 / Osprey (F6F 5,156~5,223기·F4U 2,140기 격추 통계 및 19:1·11.3:1 교환비 산정 기준)",
+      "locator": "BuAer 최종 전과 보고서 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Hellcat vs Zero / Corsair vs Zero / Wildcat vs Zero & Naval Fighter Kill Ratio Audits (USN Bureau of Aeronautics)",
+        "작성 주체": "Barrett Tillman / U.S. Navy BuAer (NARA RG 72)",
+        "작성일": "1945 / 2005",
+        "URL 또는 식별자": "NARA RG 72 / Osprey (F6F 5,156~5,223기·F4U 2,140기 격추 통계 및 19:1·11.3:1 교환비 산정 기준)",
+        "페이지·표·문서번호": "BuAer 최종 전과 보고서 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "United States Military Aircraft Since 1909 (Putnam Aeronautical Series)",
+      "author": "Gordon Swanborough & Peter M. Bowers",
+      "date": "1963 (개정 1989)",
+      "url_or_id": "Putnam / Smithsonian Institution Press, ISBN 978-0-85177-816-7 (B-17·B-24·B-29·B-32·B-18/23·B-25·B-26·A-20·A-26·A-22/30/28/35 정본 제원·생산표)",
+      "locator": "원문 각 폭격기·공격기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "United States Military Aircraft Since 1909 (Putnam Aeronautical Series)",
+        "작성 주체": "Gordon Swanborough & Peter M. Bowers",
+        "작성일": "1963 (개정 1989)",
+        "URL 또는 식별자": "Putnam / Smithsonian Institution Press, ISBN 978-0-85177-816-7 (B-17·B-24·B-29·B-32·B-18/23·B-25·B-26·A-20·A-26·A-22/30/28/35 정본 제원·생산표)",
+        "페이지·표·문서번호": "원문 각 폭격기·공격기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "American Combat Planes of the 20th Century & Bombers of the United States Air Force",
+      "author": "Ray Wagner / Robert F. Dorr & David Donald",
+      "date": "2004 / 1990",
+      "url_or_id": "Jack Bacon & Co. / Temple Press (B-17 12,731·B-24 18,482·B-29 3,970·B-32 118·B-25 9,816·B-26 5,288·A-20 7,478·A-26 2,452 설계·운용 정본)",
+      "locator": "원문 세부 장·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "American Combat Planes of the 20th Century & Bombers of the United States Air Force",
+        "작성 주체": "Ray Wagner / Robert F. Dorr & David Donald",
+        "작성일": "2004 / 1990",
+        "URL 또는 식별자": "Jack Bacon & Co. / Temple Press (B-17 12,731·B-24 18,482·B-29 3,970·B-32 118·B-25 9,816·B-26 5,288·A-20 7,478·A-26 2,452 설계·운용 정본)",
+        "페이지·표·문서번호": "원문 세부 장·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Consolidated B-24 Liberator / Boeing B-17 / North American B-25 / Douglas A-20 Monographs & Production Lists",
+      "author": "Allan G. Blue / William Hess / René J. Francillon",
+      "date": "1975~1998",
+      "url_or_id": "Aero / Osprey / Naval Institute Press (포드 윌로우런 6,792+1,893기 분업, PB4Y-1/-2, B-25 75mm 건십, A-20 대소 인도 세부표)",
+      "locator": "원문 공장별 시리얼 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Consolidated B-24 Liberator / Boeing B-17 / North American B-25 / Douglas A-20 Monographs & Production Lists",
+        "작성 주체": "Allan G. Blue / William Hess / René J. Francillon",
+        "작성일": "1975~1998",
+        "URL 또는 식별자": "Aero / Osprey / Naval Institute Press (포드 윌로우런 6,792+1,893기 분업, PB4Y-1/-2, B-25 75mm 건십, A-20 대소 인도 세부표)",
+        "페이지·표·문서번호": "원문 공장별 시리얼 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Army Air Forces Statistical Digest (World War II)",
+      "author": "Office of Statistical Control, Headquarters USAAF",
+      "date": "1945-12",
+      "url_or_id": "U.S. Army Air Forces Official Publication (1940~1945년 폭격기 월별 인수·출격 소티·폭탄 투하량·전투 손실률 1차 공식 통계)",
+      "locator": "Table 82~120 폭격기 통계표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Army Air Forces Statistical Digest (World War II)",
+        "작성 주체": "Office of Statistical Control, Headquarters USAAF",
+        "작성일": "1945-12",
+        "URL 또는 식별자": "U.S. Army Air Forces Official Publication (1940~1945년 폭격기 월별 인수·출격 소티·폭탄 투하량·전투 손실률 1차 공식 통계)",
+        "페이지·표·문서번호": "Table 82~120 폭격기 통계표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The Army Air Forces in World War II (Vols. I–V — Official History)",
+      "author": "Wesley Frank Craven & James Lea Cate (Eds.)",
+      "date": "1948~1953",
+      "url_or_id": "University of Chicago Press / Office of Air Force History (유럽 제8·9·15항공군 전략·전술폭격, 비스마르크해·둘리틀·제20항공군 마리아나 대공습 공식 전사)",
+      "locator": "원문 Vol. II·III·IV·V 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vols. I–V — Official History)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (Eds.)",
+        "작성일": "1948~1953",
+        "URL 또는 식별자": "University of Chicago Press / Office of Air Force History (유럽 제8·9·15항공군 전략·전술폭격, 비스마르크해·둘리틀·제20항공군 마리아나 대공습 공식 전사)",
+        "페이지·표·문서번호": "원문 Vol. II·III·IV·V 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Boeing B-29 Superfortress & Consolidated B-32 Dominator: The Ultimate Look & Silverplate Atomic Mission Records",
+      "author": "William Wolf / Richard H. Campbell",
+      "date": "2005 / 2006",
+      "url_or_id": "Schiffer Publishing (B-29 개발비 ~30억 달러·R-3350 엔진 결함·Silverplate 65기 원폭 개조·B-32 118기 및 1945-08-18 최후 교전 기록)",
+      "locator": "원문 부록·임무 일지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Boeing B-29 Superfortress & Consolidated B-32 Dominator: The Ultimate Look & Silverplate Atomic Mission Records",
+        "작성 주체": "William Wolf / Richard H. Campbell",
+        "작성일": "2005 / 2006",
+        "URL 또는 식별자": "Schiffer Publishing (B-29 개발비 ~30억 달러·R-3350 엔진 결함·Silverplate 65기 원폭 개조·B-32 118기 및 1945-08-18 최후 교전 기록)",
+        "페이지·표·문서번호": "원문 부록·임무 일지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Lend-Lease Bomber & Attack Aircraft Transfers to USSR and UK (NARA RG 18 / RG 342 / Red Stars)",
+      "author": "U.S. War Dept. / Carl-Fredrik Geust / Gordon & Khazanov",
+      "date": "1945 / 1993~1998",
+      "url_or_id": "NARA RG 18·RG 342 / Apali (소련 A-20 2,908~3,125기·B-25 862기, 영국 B-24 2,100+·Hudson 2,000+·Baltimore 1,575기 랜드리스 대조)",
+      "locator": "원문 선적·인수표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Lend-Lease Bomber & Attack Aircraft Transfers to USSR and UK (NARA RG 18 / RG 342 / Red Stars)",
+        "작성 주체": "U.S. War Dept. / Carl-Fredrik Geust / Gordon & Khazanov",
+        "작성일": "1945 / 1993~1998",
+        "URL 또는 식별자": "NARA RG 18·RG 342 / Apali (소련 A-20 2,908~3,125기·B-25 862기, 영국 B-24 2,100+·Hudson 2,000+·Baltimore 1,575기 랜드리스 대조)",
+        "페이지·표·문서번호": "원문 선적·인수표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "United States Strategic Bombing Survey (USSBS — Summary Reports: European War & Pacific War)",
+      "author": "U.S. Strategic Bombing Survey (NARA RG 243)",
+      "date": "1945-09 / 1946-07",
+      "url_or_id": "U.S. Government Printing Office / NARA RG 243 (대독 합성석유·철도 타격 효과, 대일 소이탄·기아 작전 기뢰 봉쇄·원폭 피해 공식 평가)",
+      "locator": "USSBS 유럽·태평양 요약보고서 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "United States Strategic Bombing Survey (USSBS — Summary Reports: European War & Pacific War)",
+        "작성 주체": "U.S. Strategic Bombing Survey (NARA RG 243)",
+        "작성일": "1945-09 / 1946-07",
+        "URL 또는 식별자": "U.S. Government Printing Office / NARA RG 243 (대독 합성석유·철도 타격 효과, 대일 소이탄·기아 작전 기뢰 봉쇄·원폭 피해 공식 평가)",
+        "페이지·표·문서번호": "USSBS 유럽·태평양 요약보고서 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "United States Navy Aircraft Since 1911 & United States Military Aircraft Since 1909 (Putnam Series)",
+      "author": "Gordon Swanborough & Peter M. Bowers",
+      "date": "1968 / 1963 (개정 1989·1990)",
+      "url_or_id": "Putnam / Naval Institute Press (SBD·SB2C·TBD·SB2U·TBF/TBM·PBY·PBM·PB2Y·JRM·PV-1/2·OS2U/SOC/SC-1·C-47/46/54·CG-4A·L-4/5·AT-6/BT-13/PT-17·R-4 정본 제원·생산표)",
+      "locator": "원문 각 기종 장 제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "United States Navy Aircraft Since 1911 & United States Military Aircraft Since 1909 (Putnam Series)",
+        "작성 주체": "Gordon Swanborough & Peter M. Bowers",
+        "작성일": "1968 / 1963 (개정 1989·1990)",
+        "URL 또는 식별자": "Putnam / Naval Institute Press (SBD·SB2C·TBD·SB2U·TBF/TBM·PBY·PBM·PB2Y·JRM·PV-1/2·OS2U/SOC/SC-1·C-47/46/54·CG-4A·L-4/5·AT-6/BT-13/PT-17·R-4 정본 제원·생산표)",
+        "페이지·표·문서번호": "원문 각 기종 장 제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Grumman Aircraft Since 1929 / McDonnell Douglas Aircraft Since 1920 / U.S. Naval Attack & Patrol Aircraft",
+      "author": "René J. Francillon / Barrett Tillman",
+      "date": "1979~1990",
+      "url_or_id": "Naval Institute Press / Osprey (SBD 5,936·TBF/TBM 9,839·SB2C 7,140·TBD 130·PBY·PBM·PV-1/2 생산·실전 기록 정본)",
+      "locator": "원문 생산 부록·전투 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Grumman Aircraft Since 1929 / McDonnell Douglas Aircraft Since 1920 / U.S. Naval Attack & Patrol Aircraft",
+        "작성 주체": "René J. Francillon / Barrett Tillman",
+        "작성일": "1979~1990",
+        "URL 또는 식별자": "Naval Institute Press / Osprey (SBD 5,936·TBF/TBM 9,839·SB2C 7,140·TBD 130·PBY·PBM·PV-1/2 생산·실전 기록 정본)",
+        "페이지·표·문서번호": "원문 생산 부록·전투 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Consolidated PBY Catalina: The Peacetime and Wartime History & Flying Boats of World War II",
+      "author": "David Legg / Richard C. Knott",
+      "date": "2002 / 1979",
+      "url_or_id": "Naval Institute Press (PBY 3,305/4,051기·비스마르크/미드웨이 발견·블랙 캣/덤보 구조 및 캐나다 Canso·소련 GST 대조)",
+      "locator": "원문 생산·운용 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Consolidated PBY Catalina: The Peacetime and Wartime History & Flying Boats of World War II",
+        "작성 주체": "David Legg / Richard C. Knott",
+        "작성일": "2002 / 1979",
+        "URL 또는 식별자": "Naval Institute Press (PBY 3,305/4,051기·비스마르크/미드웨이 발견·블랙 캣/덤보 구조 및 캐나다 Canso·소련 GST 대조)",
+        "페이지·표·문서번호": "원문 생산·운용 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "U.S. Military Transport Aircraft, Gliders & Trainers of WWII (C-47/C-46/C-54/CG-4A/L-4/AT-6)",
+      "author": "Arthur Pearcy / Dan Hagedorn / Charles L. Day",
+      "date": "1995~2009",
+      "url_or_id": "Airlife / Specialty Press (C-47 10,174·C-46 3,181·C-54 1,170·CG-4A 13,909·L-4/L-5·AT-6 15,495·BT-13·PT-17 생산·운용 정본)",
+      "locator": "원문 공장별 생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "U.S. Military Transport Aircraft, Gliders & Trainers of WWII (C-47/C-46/C-54/CG-4A/L-4/AT-6)",
+        "작성 주체": "Arthur Pearcy / Dan Hagedorn / Charles L. Day",
+        "작성일": "1995~2009",
+        "URL 또는 식별자": "Airlife / Specialty Press (C-47 10,174·C-46 3,181·C-54 1,170·CG-4A 13,909·L-4/L-5·AT-6 15,495·BT-13·PT-17 생산·운용 정본)",
+        "페이지·표·문서번호": "원문 공장별 생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Army Air Forces Statistical Digest (World War II)",
+      "author": "Office of Statistical Control, Headquarters USAAF",
+      "date": "1945-12",
+      "url_or_id": "U.S. Army Air Forces Official Publication (수송기 23,900+·훈련기 57,623·글라이더 14,600+·연락기 1940~45 공식 인수·공수 톤수 통계)",
+      "locator": "Table 82~95 및 공수 통계표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Army Air Forces Statistical Digest (World War II)",
+        "작성 주체": "Office of Statistical Control, Headquarters USAAF",
+        "작성일": "1945-12",
+        "URL 또는 식별자": "U.S. Army Air Forces Official Publication (수송기 23,900+·훈련기 57,623·글라이더 14,600+·연락기 1940~45 공식 인수·공수 톤수 통계)",
+        "페이지·표·문서번호": "Table 82~95 및 공수 통계표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "United States Naval Aviation 1910–2010 & History of U.S. Naval Operations in WWII",
+      "author": "NHHC / Samuel Eliot Morison",
+      "date": "2017 / 1947~1962",
+      "url_or_id": "NHHC Official Online / Little, Brown (미드웨이 SBD/TBD/SB2U 손실·전과, 레이테/야마토 TBM/SB2C 타격, 트루크 OS2U 9명 구조 기록)",
+      "locator": "NHHC 연대기·Morison Vol. IV·XII 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "United States Naval Aviation 1910–2010 & History of U.S. Naval Operations in WWII",
+        "작성 주체": "NHHC / Samuel Eliot Morison",
+        "작성일": "2017 / 1947~1962",
+        "URL 또는 식별자": "NHHC Official Online / Little, Brown (미드웨이 SBD/TBD/SB2U 손실·전과, 레이테/야마토 TBM/SB2C 타격, 트루크 OS2U 9명 구조 기록)",
+        "페이지·표·문서번호": "NHHC 연대기·Morison Vol. IV·XII 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Army Air Forces in World War II (Vol. IV, V, VII — Services Around the World: ATC, The Hump, Airborne Ops)",
+      "author": "Wesley Frank Craven & James Lea Cate (Eds.)",
+      "date": "1950~1958",
+      "url_or_id": "University of Chicago Press (C-46 더 험프 65만 톤 공수·C-54 대서양 79,600회 횡단 3기 손실·C-47/CG-4A 노르망디·마켓가든 공수 공식 전사)",
+      "locator": "원문 Vol. VII ATC·공수 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vol. IV, V, VII — Services Around the World: ATC, The Hump, Airborne Ops)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (Eds.)",
+        "작성일": "1950~1958",
+        "URL 또는 식별자": "University of Chicago Press (C-46 더 험프 65만 톤 공수·C-54 대서양 79,600회 횡단 3기 손실·C-47/CG-4A 노르망디·마켓가든 공수 공식 전사)",
+        "페이지·표·문서번호": "원문 Vol. VII ATC·공수 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "U.S. Navy Bureau of Aeronautics (BuAer) Production & Lend-Lease Records (NARA RG 72) / History of Sikorsky R-4",
+      "author": "U.S. Navy BuAer / Jay P. Spenser",
+      "date": "1945 / 1998",
+      "url_or_id": "NARA RG 72 / Smithsonian Institution Press (GM Eastern Aircraft TBM 7,546기·영국 FAA Avenger 958기·Sikorsky R-4 131기 및 1944-04-25 버마 최초 헬기 구조 기록)",
+      "locator": "BuAer 원장·Smithsonian 기록 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "U.S. Navy Bureau of Aeronautics (BuAer) Production & Lend-Lease Records (NARA RG 72) / History of Sikorsky R-4",
+        "작성 주체": "U.S. Navy BuAer / Jay P. Spenser",
+        "작성일": "1945 / 1998",
+        "URL 또는 식별자": "NARA RG 72 / Smithsonian Institution Press (GM Eastern Aircraft TBM 7,546기·영국 FAA Avenger 958기·Sikorsky R-4 131기 및 1944-04-25 버마 최초 헬기 구조 기록)",
+        "페이지·표·문서번호": "BuAer 원장·Smithsonian 기록 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S1",
+      "title": "United States Military Aircraft Since 1909 & United States Navy Aircraft Since 1911 (Putnam Series)",
+      "author": "Gordon Swanborough & Peter M. Bowers",
+      "date": "1963 / 1968 (개정 1989·1990)",
+      "url_or_id": "Putnam / Naval Institute Press (XB-19·XB-35/YB-49·XB-36·XP-54/55/56/67/72·P-75·P-82·XFD-1·BTD/XTB2D/XBT2D 정본 제원·제작 수량)",
+      "locator": "원문 시제기·실험기 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S1",
+        "문서명 / 저작물": "United States Military Aircraft Since 1909 & United States Navy Aircraft Since 1911 (Putnam Series)",
+        "작성 주체": "Gordon Swanborough & Peter M. Bowers",
+        "작성일": "1963 / 1968 (개정 1989·1990)",
+        "URL 또는 식별자": "Putnam / Naval Institute Press (XB-19·XB-35/YB-49·XB-36·XP-54/55/56/67/72·P-75·P-82·XFD-1·BTD/XTB2D/XBT2D 정본 제원·제작 수량)",
+        "페이지·표·문서번호": "원문 시제기·실험기 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S2",
+      "title": "American Secret Pusher Fighters of World War II & American Combat Planes of the 20th Century",
+      "author": "Gerald H. Balzer / Ray Wagner",
+      "date": "2008 / 2004",
+      "url_or_id": "Specialty Press / Jack Bacon & Co. (R-40C 경합 XP-54/55/56, XP-67, XP-72, Fisher P-75, XB-19, XB-35/36 개발·시험 정본)",
+      "locator": "원문 각 시제기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S2",
+        "문서명 / 저작물": "American Secret Pusher Fighters of World War II & American Combat Planes of the 20th Century",
+        "작성 주체": "Gerald H. Balzer / Ray Wagner",
+        "작성일": "2008 / 2004",
+        "URL 또는 식별자": "Specialty Press / Jack Bacon & Co. (R-40C 경합 XP-54/55/56, XP-67, XP-72, Fisher P-75, XB-19, XB-35/36 개발·시험 정본)",
+        "페이지·표·문서번호": "원문 각 시제기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S3",
+      "title": "U.S. Naval Aircraft Prototypes & McDonnell Douglas Aircraft Since 1920",
+      "author": "René J. Francillon / Tommy H. Thomason",
+      "date": "1979 / 2008",
+      "url_or_id": "Naval Institute Press / Specialty Press (XFD-1/FH-1 1946-07-21 최초 함상 제트 이착함, BTD-1 30기, XTB2D 2기, XBT2D/AD 스카이레이더 3,180기 계보)",
+      "locator": "원문 해군 시제기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S3",
+        "문서명 / 저작물": "U.S. Naval Aircraft Prototypes & McDonnell Douglas Aircraft Since 1920",
+        "작성 주체": "René J. Francillon / Tommy H. Thomason",
+        "작성일": "1979 / 2008",
+        "URL 또는 식별자": "Naval Institute Press / Specialty Press (XFD-1/FH-1 1946-07-21 최초 함상 제트 이착함, BTD-1 30기, XTB2D 2기, XBT2D/AD 스카이레이더 3,180기 계보)",
+        "페이지·표·문서번호": "원문 해군 시제기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S4",
+      "title": "Army Air Forces Statistical Digest (World War II)",
+      "author": "Office of Statistical Control, Headquarters USAAF",
+      "date": "1945-12",
+      "url_or_id": "U.S. Army Air Forces Official Publication (1940-07~1945-08 총생산 295,959~296,429기, 연도별 생산표·1944년 96,318기 정점·랜드리스 총괄표)",
+      "locator": "Table 79~95 생산·랜드리스표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S4",
+        "문서명 / 저작물": "Army Air Forces Statistical Digest (World War II)",
+        "작성 주체": "Office of Statistical Control, Headquarters USAAF",
+        "작성일": "1945-12",
+        "URL 또는 식별자": "U.S. Army Air Forces Official Publication (1940-07~1945-08 총생산 295,959~296,429기, 연도별 생산표·1944년 96,318기 정점·랜드리스 총괄표)",
+        "페이지·표·문서번호": "Table 79~95 생산·랜드리스표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S5",
+      "title": "The Army Air Forces in World War II (Vol. VI: Men and Planes — Official History)",
+      "author": "Wesley Frank Craven & James Lea Cate (Eds.)",
+      "date": "1955",
+      "url_or_id": "University of Chicago Press / Office of Air Force History (루스벨트 5만 기 선언, 자동차 산업 전환, 항공기 총생산·훈련 생태계 공식 전사)",
+      "locator": "원문 Vol. VI Ch. 10–12 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S5",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vol. VI: Men and Planes — Official History)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (Eds.)",
+        "작성일": "1955",
+        "URL 또는 식별자": "University of Chicago Press / Office of Air Force History (루스벨트 5만 기 선언, 자동차 산업 전환, 항공기 총생산·훈련 생태계 공식 전사)",
+        "페이지·표·문서번호": "원문 Vol. VI Ch. 10–12 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P4-S6",
+      "title": "War Production Board (WPB) Wartime Aircraft Production Reports (NARA RG 179) & Aircraft Production Statistics 1939–1945",
+      "author": "U.S. War Production Board / Irving Brinton Holley Jr.",
+      "date": "1945 / 1964",
+      "url_or_id": "NARA RG 179 / Office of the Chief of Military History (전시 기체 중량[Airframe Weight] 증가 추이 및 5대 교전국 총생산 비교)",
+      "locator": "WPB 최종 보고서·Holley 부록 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S6",
+        "문서명 / 저작물": "War Production Board (WPB) Wartime Aircraft Production Reports (NARA RG 179) & Aircraft Production Statistics 1939–1945",
+        "작성 주체": "U.S. War Production Board / Irving Brinton Holley Jr.",
+        "작성일": "1945 / 1964",
+        "URL 또는 식별자": "NARA RG 179 / Office of the Chief of Military History (전시 기체 중량[Airframe Weight] 증가 추이 및 5대 교전국 총생산 비교)",
+        "페이지·표·문서번호": "WPB 최종 보고서·Holley 부록 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S7",
+      "title": "Lend-Lease Aircraft Transfers to Allied Powers (1941–1945) & Red Stars: Lend-Lease in Soviet Air Force",
+      "author": "Office of Foreign Economic Administration / Carl-Fredrik Geust",
+      "date": "1946 / 1993",
+      "url_or_id": "NARA RG 18·RG 169 / Apali (영국·영연방 24,000~30,000+기, 소련 14,795기 발송/14,018~14,126기 실수령, 자유프랑스·중국 랜드리스 결산)",
+      "locator": "원문 국별 인도 총괄표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S7",
+        "문서명 / 저작물": "Lend-Lease Aircraft Transfers to Allied Powers (1941–1945) & Red Stars: Lend-Lease in Soviet Air Force",
+        "작성 주체": "Office of Foreign Economic Administration / Carl-Fredrik Geust",
+        "작성일": "1946 / 1993",
+        "URL 또는 식별자": "NARA RG 18·RG 169 / Apali (영국·영연방 24,000~30,000+기, 소련 14,795기 발송/14,018~14,126기 실수령, 자유프랑스·중국 랜드리스 결산)",
+        "페이지·표·문서번호": "원문 국별 인도 총괄표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P4-S8",
+      "title": "Why the Allies Won & How the War Was Won: Air-Sea Power and Allied Victory in World War II",
+      "author": "Richard Overy / Phillips Payson O'Brien",
+      "date": "1995 / 2015",
+      "url_or_id": "W. W. Norton / Cambridge University Press (미·독·영·일·소 항공 생산력·기체 중량·엔진 출력·전략 공중전 5대국 비교 종합 분석)",
+      "locator": "원문 항공 생산·교환비 비교표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      },
+      "raw_columns": {
+        "ID": "P4-S8",
+        "문서명 / 저작물": "Why the Allies Won & How the War Was Won: Air-Sea Power and Allied Victory in World War II",
+        "작성 주체": "Richard Overy / Phillips Payson O'Brien",
+        "작성일": "1995 / 2015",
+        "URL 또는 식별자": "W. W. Norton / Cambridge University Press (미·독·영·일·소 항공 생산력·기체 중량·엔진 출력·전략 공중전 5대국 비교 종합 분석)",
+        "페이지·표·문서번호": "원문 항공 생산·교환비 비교표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-456",
+      "doc_id": "US_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part1",
+        "drive_url": "https://docs.google.com/document/d/1SaqB7cn9dAYxGbL_V9Msvaz9evBx1bJBpCL3odpbHEQ/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-456",
+      "doc_id": "US_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part2",
+        "drive_url": "https://docs.google.com/document/d/1HZFC_d5A9JMrYK8iv9WAEcfsPgZFGuB7LMh95XxkaiU/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-456",
+      "doc_id": "US_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part3",
+        "drive_url": "https://docs.google.com/document/d/1JjKydgXhFt5-O53WloytgCXBmgm7rkbTfMeek3npzgA/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-456",
+      "doc_id": "US_04-aircraft",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_04-aircraft_part4",
+        "drive_url": "https://docs.google.com/document/d/1oVzEnbPkivX_MOEYKmSBF3WdqS1LE15lR3Ndmx6Op48/edit"
+      }
+    }
+  ]
+}

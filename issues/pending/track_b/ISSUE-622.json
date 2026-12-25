@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-622",
+  "registered_date": "2026-12-21",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part3",
+  "topic": "미 육군성 TM-E 30-480·방위연구소 전사총서 육군군수동원(제10·33권)·USSBS Report No.53 원문 대조",
+  "detail": "수류탄·지뢰·화염방사기·방독면 7, 도검·철모·피복·장구류·식량·통신 7, 노획화기 3개 군 제원 및 전시 보병화기 총생산 결산표를 2차 인용·메타데이터 확인 상태로 수록",
+  "method": "미 육군성 TM-E 30-480(P3-S1)·방위연구소 전사총서 『陸軍軍需動員』(P3-S5)·USSBS Report No.53(P3-S6) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-622_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-890",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_04-aircraft_part2",
+  "topic": "TsAMO·NKAP 공장별 공격·폭격기 출고 원장, Rastrenin·Gordon·Maslov·Moore 및 참고 문헌 P2-S1~S12 대조",
+  "detail": "러시아 중앙국방문서보관소(TsAMO)·NKAP 공장별 출고 원장(Kotelnikov P2-S3 · Rastrenin P2-S4/S5 · Gordon P2-S4/S7 · Maslov P2-S8 · Moore P2-S10) 원문 대조 및 참고 문헌 P2-S1~P2-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·NKAP·Shavrov·Kotelnikov·Rastrenin·Gordon·Maslov 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-890_verified.md"
+}

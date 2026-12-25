@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-099",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_10-speech-videos",
+  "topic": "1933-03-23 수권법 제국의회 본회의(오토 벨스·히틀러) 현존 영상 릴 대 음성 단독 보존 경계 확인",
+  "detail": "1933-03-21 포츠담의 날과 03-23 수권법 크롤 오페라하우스 회의 영상 단편 혼용 빈번; 오토 벨스 반대 연설·히틀러 반박의 영상 보존 구간 경계 미확인",
+  "method": "Bundesarchiv-Filmarchiv 및 DRA 1933년 3월 소장 목록 직접 조회로 영상·음성 경계 확정",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/germany/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-099_verified.md"
+}

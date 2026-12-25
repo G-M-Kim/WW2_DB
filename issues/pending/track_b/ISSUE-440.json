@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-440",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part1",
+  "topic": "Friedman(P1-S2/S3)·Conway's(P1-S1)·NHHC DANFS(P1-S5) 미국 전함·항공모함 제원·최종 대공포·취역일 원문 대조",
+  "detail": "전함 25척(구형 15+고속 10, 훈련함 Wyoming/표적함 Utah 별도)·대형순양함 2척·정규항모 24척(에식스 전시 취역 17+전후 7)·경항모 9척·호위항모 115척(전후 포함 124척, 미 77+영 랜드리스 38)의 세부 배수량·대공포 증설·취역일을 2차 인용·메타데이터 상태로 수록",
+  "method": "Friedman 《U.S. Battleships》/《U.S. Aircraft Carriers》·Conway's 1922–1946·NHHC DANFS 원문 직접 열람으로 함급별 수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-440_verified.md"
+}

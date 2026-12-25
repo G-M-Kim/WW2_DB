@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-756",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part4",
+  "topic": "IT_04-aircraft_part4 수록 전 실험·특수·공여/노획·시제기 공식 아카이브 사진 식별자 조회",
+  "detail": "Caproni Campini N.1, SM.79 ARP, AR.4, AL.12P, 이탈리아군 마킹 Ju 87 Picchiatello·Bf 109 G/K·Do 217 J·Dewoitine D.520, ICAF P-39·Spitfire·Baltimore, Fiat G.56, Macchi C.205N, Reggiane Re.2006, SAI.207/403, Piaggio P.119, Fiat G.55S, IMAM Ro.57/58, SM.91/92 등의 USAM·Istituto Luce·Bundesarchiv·IWM·NARA 사진 식별자 미확인 상태",
+  "method": "공식 아카이브 카탈로그(USAM, Istituto Luce, Bundesarchiv, IWM, NARA) 원문 조회를 통한 정확한 사진 식별자 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-756_verified.md"
+}

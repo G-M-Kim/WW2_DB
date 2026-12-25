@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-935",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_08-political-personnel_part2",
+  "topic": "SU_08-political-personnel_part2 수록 전시 외교관 5명 및 군수·공안·정치총국·정보·파르티잔·코민테른 수뇌 10명(총 15명) 공식 초상화 아카이브 사진 식별자 조회",
+  "detail": "리트비노프, 마이스키, 그로미코, 비신스키, 데카노조프, 우스티노프, 반니코프, 말리셰프, 샤후린, 포노마렌코, 메흘리스, 아바쿠모프, 수도플라토프, 디미트로프, 콜론타이 등 15명 전원의 공식 초상화 아카이브 사진 식별자 미확인 상태",
+  "method": "RGAKFD·RGASPI·NARA(주미대사·UN·뉘른베르크)·IWM(마이스키)·Bundesarchiv(데카노조프)·스웨덴 국립아카이브(콜론타이)·벨라루스 국립아카이브 공식 카탈로그 직접 조회 후 정확한 식별자 및 촬영일 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-935_verified.md"
+}

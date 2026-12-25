@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-790",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_08-political-personnel_part1",
+  "topic": "IT_08 Part 1 수록 왕실·파시스트 최고권력층·핵심 각료 18개 항목(29명) 공식 초상화 아카이브 식별자 조회",
+  "detail": "Part 1 인물표 수록 무솔리니·비토리오 에마누엘레 3세·움베르토 2세·다콰로네·치아노·그란디·보타이·데 보노·데 베키·파리나치·스타라체·스코르차·아톨리코·알피에리·바스티아니니·과릴리아·페데르초니·타온 디 레벨·베네두체·파바그로사·리치·보키니·세니세·부파리니 귀디·프레치오시·인테를란디·젠틸레·볼피 등 18개 항목(29명) 공식 초상화 아카이브 사진 식별자 미기입 상태",
+  "method": "Archivio Storico Istituto Luce·ACS·ASMAE·CDEC·Archivio Storico IRI·AUSSME·Bundesarchiv·IWM·NARA 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-790_verified.md"
+}

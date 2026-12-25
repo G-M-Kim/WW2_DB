@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-135",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_18-air-bases-start",
+  "topic": "1939-09~12 북해 연안 방공 기지(예버·질트)와 초기 프레야(Freya) 조기경보 레이더 관제 연동 범위 검증",
+  "detail": "예버(6점)·질트(5점) 기지와 방어로게 등 북해 도서 초기 Freya 레이더 간의 1939년 9월·12월 헬골란트 만 공중전 실제 관제·통신 연동 절차를 2차 인용 상태로 수록",
+  "method": "Aders / Holmes(S6) 및 독일 해군·공군 북해 방공 1차 전투상보 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-135_verified.md"
+}

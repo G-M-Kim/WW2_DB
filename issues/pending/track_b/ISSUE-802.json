@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-802",
+  "registered_date": "2026-12-25",
+  "issue_type": "영상진위확인필요",
+  "track": "조사 B",
+  "related_doc": "IT_10-speech-videos",
+  "topic": "IT_10 수록 16개 영상·음성 사료 실제 화면·음향 인적 직접 대조 검토",
+  "detail": "외부 영상·음성 스트리밍 직접 재생이 제한된 세션 특성상 16개 사료 전 건의 실물 시청·청취 대조 미실시(특히 1936-05-09 야간 제국선포 vs 1940-06-10 오후 선전포고 컷 교차 확인, 1937-09-28 마이펠트 폭우 원음 열화·후시 구간 확인, 1943-09-18 뮌헨 방송 음질 대조, 1944-01-11 베로나 총살 독일 PK 필름 실물 확인)",
+  "method": "사람/오프라인 아카이브 직접 재생 검수 후 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/italy/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-802_verified.md"
+}

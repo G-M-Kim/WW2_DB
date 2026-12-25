@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "doc_id": "IT_22-air-doctrine",
+    "seq": 132,
+    "track": "B",
+    "country_code": "IT",
+    "country_slug": "italy",
+    "category_no": "22",
+    "category_name": "공군 교리",
+    "github_path": "italy/22-air-doctrine.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-25",
+    "sha256": "841cb2457f0a9c50",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 10,
+    "unverified_source_count": 9,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-852",
+      "ISSUE-853",
+      "ISSUE-854",
+      "ISSUE-855"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "IT_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit",
+        "doc_last_modified": "2026-12-25",
+        "sha256": "841cb2457f0a9c50"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:49Z"
+  },
+  "title": "IT_22-air-doctrine: 이탈리아 공군 교리 (1919~1945)",
+  "anchors": [
+    {
+      "anchor_id": "tb-it-22-1-핵심-교범-및-항공-군사-사상",
+      "level": "2",
+      "heading": "1. 핵심 교범 및 항공 군사 사상"
+    },
+    {
+      "anchor_id": "tb-it-22-1-1-핵심-공식-교범-및-전간기-전시-항공-사상-계보",
+      "level": "3",
+      "heading": "1.1 핵심 공식 교범 및 전간기·전시 항공 사상 계보"
+    },
+    {
+      "anchor_id": "tb-it-22-2-훈련-방식-및-지휘-체계",
+      "level": "2",
+      "heading": "2. 훈련 방식 및 지휘 체계"
+    },
+    {
+      "anchor_id": "tb-it-22-2-1-지휘-구조-superaereo-독립-고립-합동-마비-및-본토-방공-분열",
+      "level": "3",
+      "heading": "2.1 지휘 구조: Superaereo 독립 고립, 합동 마비 및 본토 방공 분열"
+    },
+    {
+      "anchor_id": "tb-it-22-2-2-카세르타-공군사관학교-곡예비행-편향-무전기-기피-및-조종사-양성-한계",
+      "level": "3",
+      "heading": "2.2 카세르타 공군사관학교, 곡예비행 편향, 무전기 기피 및 조종사 양성 한계"
+    },
+    {
+      "anchor_id": "tb-it-22-3-이론적-교리-내용-항공-부문별-이론-대-장비-현실-괴리",
+      "level": "2",
+      "heading": "3. 이론적 교리 내용: 항공 부문별 이론 대 장비·현실 괴리"
+    },
+    {
+      "anchor_id": "tb-it-22-3-1-5대-항공-임무별-교리-이론-주력-기종-및-실전-한계-요약표",
+      "level": "3",
+      "heading": "3.1 5대 항공 임무별 교리 이론, 주력 기종 및 실전 한계 요약표"
+    },
+    {
+      "anchor_id": "tb-it-22-4-실전-전역-검증-성공-적응-사례-대-교리-파탄-실패-사례",
+      "level": "2",
+      "heading": "4. 실전 전역 검증: 성공·적응 사례 대 교리 파탄·실패 사례"
+    },
+    {
+      "anchor_id": "tb-it-22-4-1-1940-1945년-8대-주요-항공-전역-교리-검증표",
+      "level": "3",
+      "heading": "4.1 1940~1945년 8대 주요 항공 전역 교리 검증표"
+    },
+    {
+      "anchor_id": "tb-it-22-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-공군-교리-비교",
+      "level": "2",
+      "heading": "5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 공군 교리 비교"
+    },
+    {
+      "anchor_id": "tb-it-22-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-icaf-5b2d0d",
+      "level": "3",
+      "heading": "5.1 1940~1945 교리 검증 결산 및 1943-09 이후 ICAF/ANR 남북 분화"
+    },
+    {
+      "anchor_id": "tb-it-22-5-2-주요-6대-교전국-공군-교리-핵심-비교표-it-22-완결-6개국-공군-교리-완료",
+      "level": "3",
+      "heading": "5.2 주요 6대 교전국 공군 교리 핵심 비교표 (IT_22 완결 — 6개국 공군 교리 완료)"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-it-22-1-핵심-교범-및-항공-군사-사상\"></a>\n## 1. 핵심 교범 및 항공 군사 사상\n\n1923년 3월 28일 영국(RAF)에 이어 세계 두 번째 독립 공군으로 창설된 이탈리아 왕립공군(Regia Aeronautica, RA)의 군사 사상은 **'전략폭격 이론가 줄리오 두에(Giulio Douhet)의 조국이면서도 정작 두에의 전략폭격 공군을 건설하지 못한 역사적 역설'**로 요약된다 (출처: S1, S2, S3).\n\n줄리오 두에는 1921년 《제공권(Il dominio dell'aria)》을 통해 \"4발 중무장 공중전함(Battleplane)의 대편대가 적 비행장과 도시·산업 중심지를 선제 괴멸시키면 육·해군 없이도 전쟁을 끝낼 수 있다\"는 급진적 독립 공군론을 세계 최초로 체계화했다 (출처: S1, S3). 그러나 이탈리아의 협소한 알루미늄·항공유·엔진 공업력(1,000마력 미만 공랭 성형엔진 한계)으로는 4발 전략폭격기 대함대를 양산할 수 없었고, 대신 왕립공군 내부에서는 두에의 전략폭격론, 아메데오 메코치(Amedeo Mecozzi) 대령의 **저공 전술 강습항공론(Aviazione d'Assalto)**, 그리고 **이탈로 발보(Italo Balbo)** 공군장관의 **정치적 과시 비행 노선**이 격렬히 경합했다 (출처: S2, S3, S4). 결과적으로 왕립공군 수뇌부는 두에주의에서 실질적 4발 전략폭격 능력은 포기한 채 **'육·해군의 간섭을 배제하는 공군 독점주의'와 '항모 불필요론'**만 취사선택하는 기형적 절충('반쪽짜리 두에주의')에 빠졌고, 스페인 내전·에티오피아전의 전훈을 오독해 복엽기 선회전과 3발 중형 수평폭격기에 집착한 채 1940년 6월 개전을 맞이했다 (출처: S2, S3, S5).\n\n<a id=\"tb-it-22-1-1-핵심-공식-교범-및-전간기-전시-항공-사상-계보\"></a>\n### 1.1 핵심 공식 교범 및 전간기·전시 항공 사상 계보\n\n| 교범 / 사상 체계 | 공포·형성 시기 | 주도 인물·기관 | 핵심 내용 및 교리적 의의 |\n| --- | --- | --- | --- |\n| 《제공권》 (Il dominio dell'aria) — 두에주의 전략폭격 사상 | 1921 초판 / 1927 개정 | 줄리오 두에 (Giulio Douhet) 장군 | 독립 공군에 의한 선제 제공권 장악 및 적 본토 산업·도시 무차별 폭격(고폭탄·소이탄·독가스 결합)을 통한 단기 결전 주창; 육·해군 전용 보조항공대 폐지론으로 왕립공군 독립 이념 제공 (출처: S1, S3) |\n| 강습항공론 (Aviazione d'Assalto) — 전술항공 반론 | 1926 ~ 1936 | 아메데오 메코치 (Amedeo Mecozzi) 대령 | 두에의 민간 도시 폭격을 비현실적·비효율적이라 정면 비판하고, 고속·기동 강습기(Ba.65 등)의 초저공 기습으로 적 전선 부대·함정·교량을 정밀 타격하는 전술항공 교리 정립 (출처: S2, S3, S4) |\n| 발보 체제(대서양 집단횡단) 및 발레 차관의 《공중전 운용 규범》 | 1926~1933 (발보) / 1934~1939 (발레) | 이탈로 발보(공군장관), 주세페 발레(공군차관 겸 참모총장) | 1933년 시카고 대서양 횡단·슈나이더 컵 속도 기록 등 파시스트 선전 과시에 예산 집중; 1935~39년 에티오피아·스페인 내전 승리 직후 복엽기(CR.32/42) 선회전과 3발 중형기(SM.79) 수평폭격 우월성을 과신하며 차세대 액랭 고속기 개발 지체 (출처: S2, S4, S5) |\n| 1938~1940 공군 작전규범 및 '불침항모 반도' 교리 | 1938 ~ 1940-06 | 공군성 · Superaereo (발레 → 프란체스코 프리콜로) | 본토·시칠리아·사르데냐·리비아·도데카니사 육상기지망으로 지중해를 통제한다는 교리. 해군 항공모함 건조를 봉쇄하고 해상정찰·뇌격까지 공군이 독점했으나, 조기경보 레이더 0기 및 해·공 지휘 단절을 방치 (출처: S1, S2, S5) |\n| 전시 교리 전환 — SM.79 대함 뇌격대 · '세리에 5' 일격이탈 · 1943-09 분화 | 1940-08 ~ 1945-05 | 프란체스코 프리콜로, 리노 코르소 푸지에(Rino Corso Fougier), 카를로 에마누엘레 부스칼리아 | 개전 직후 고공 수평폭격의 대함 실패를 인정하고 1940-08 SM.79 뇌격대(Aerosiluranti) 급조·대성공; 1941~43년 독일 DB 601/605 액랭엔진 도입으로 일격이탈 고속전투기 전환; 1943-09 이후 남부 ICAF·북부 ANR 분화 (출처: S1, S4, S6) |\n\n<a id=\"tb-it-22-2-훈련-방식-및-지휘-체계\"></a>\n## 2. 훈련 방식 및 지휘 체계\n\n왕립공군은 육·해군으로부터 완전 독립한 공군성과 로마 작전사령부(*Superaereo*)를 보유했으나, **육·해군과의 실시간 합동 지휘 단절, 본토 방공 지휘(DICAT) 분열, 조기경보 레이더 부재, 항공 무전기 기피 관행, 그리고 전시 조종사 양성 파이프라인 협소**라는 구조적 약점을 끝내 해소하지 못했다 (출처: S1, S2, S5).\n\n<a id=\"tb-it-22-2-1-지휘-구조-superaereo-독립-고립-합동-마비-및-본토-방공-분열\"></a>\n### 2.1 지휘 구조: Superaereo 독립 고립, 합동 마비 및 본토 방공 분열\n\n- ***Superaereo*** **지역 관구 편제와 육·해군 협동 단절:** 왕립공군은 본토 4개 항공군/관구(1ª~3ª Squadra, 2ª·4ª ZAT), 사르데냐·리비아(5ª Squadra)·에게해·알바니아·AOI 사령부로 편성되어 로마 *Superaereo*의 중앙 통제를 받았다 (출처: S1, S5). 그러나 독일 루프트바페의 전선 공군연락장교(Flivo)나 영국 사막공군(DAF)의 육·공 사령부 병치 체계가 전무해, 1940년 칼라브리아 해전에서 함대 지원 출격에 **3~5시간 지연과 아군 전함 오폭**이 발생했고 그리스·리비아 지상전에서도 실시간 근접항공지원(CAS)이 마비되었다 (출처: S2, S5).\n\n- **본토 방공망의 이원 분열과 레이더 0기:** 영국 다우딩 시스템(Chain Home 레이더 + 필터룸 + 섹터 관제)과 정반대로, 1940년 이탈리아는 방공 대공포와 육안·청음 감시는 파시스트 민병대 소속 **DICAT(지상방공민병대)**가 맡고 요격기는 공군성이 관할하는 이중 분열 구조였다. 개전 시점 실전 조기경보 레이더는 0기였고(1942~43년에야 독일 Freya·Würzburg 레이더 소수 도입), 야간 요격관제망 부재로 1942년 가을~1943년 8월 연합군 전략폭격이 밀라노·토리노·제노바·나폴리·로마를 유린할 때 본토 방공망이 무기력하게 무너졌다 (출처: S2, S5, S7).\n\n- **독일 루프트바페에 대한 지중해 작전 종속 (1941-01 이후):** 1940년 말 그리스·리비아·몰타에서 왕립공군이 제공권 장악에 실패하자 1941년 1월 독일 제10항공군단(후일 케셀링의 제2항공함대)이 시칠리아와 리비아에 진주했다. 이후 지중해 중핵 항공작전의 주도권은 사실상 독일 공군으로 넘어갔다 (출처: S2, S5).\n\n<a id=\"tb-it-22-2-2-카세르타-공군사관학교-곡예비행-편향-무전기-기피-및-조종사-양성-한계\"></a>\n### 2.2 카세르타 공군사관학교, 곡예비행 편향, 무전기 기피 및 조종사 양성 한계\n\n- **세계 최정상급 개인 조종술 대 밀집 3기 V자 편대(Vic) 고착:** 카세르타 왕립공군사관학교(Accademia Aeronautica)와 고리치아·캄포포르미도의 곡예비행단 전통 덕분에, 1940년 개전 시점 이탈리아 전투기 조종사들의 개인 선회·곡예 기량은 유럽 최상위권이었다. 그러나 이 전통은 스페인 내전 이후에도 **복엽기(CR.42) 선회 도그파이트와 경직된 밀집 3기 V자 편대**에 집착하게 만들어, 독일식 2기 1조(Rotte)·4기 산개(Schwarm) 일격이탈(Boom-and-Zoom) 전술 도입이 1941~42년으로 지체되었다 (출처: S4, S5, S6).\n\n- **기체 무전기 불신·제거 관행:** 일본 육·해군 항공대와 마찬가지로, 1940~41년 이탈리아 전투기(CR.42·MC.200·G.50) 대다수는 무전기가 없거나 점화 잡음·중량 문제를 이유로 일선 조종사들이 떼어내고 날개 흔들기와 수기로 교신했다. 이는 대규모 공중전에서 다중 편대 협동과 지상 요격 유도를 근본적으로 봉쇄했다 (출처: S4, S6).\n\n- **항공유(87옥탄 위주)·연습기 부족과 대량 순환제 부재:** 100옥탄 고급 항공휘발유 공급 부족과 협소한 비행학교 인프라 때문에 영국 BCATP(13만+ 양성)·미국(19만+ 양성) 같은 대량 조종사 보충·순환 체계가 불가능했고, 1940~43년 베테랑 조종사들이 전선에서 소진되면서 전체 전력의 질적 하락이 가속화되었다 (출처: S2, S5).\n\n<a id=\"tb-it-22-3-이론적-교리-내용-항공-부문별-이론-대-장비-현실-괴리\"></a>\n## 3. 이론적 교리 내용: 항공 부문별 이론 대 장비·현실 괴리\n\n<a id=\"tb-it-22-3-1-5대-항공-임무별-교리-이론-주력-기종-및-실전-한계-요약표\"></a>\n### 3.1 5대 항공 임무별 교리 이론, 주력 기종 및 실전 한계 요약표\n\n| 항공 임무 부문 | 1940-06 공식 이론·교리 | 주력 운용 기종 (초기 → 후기 전환) | 실전 검증된 구조적 한계 및 전시 수정 |\n| --- | --- | --- | --- |\n| 제공·전투기 (Caccia) | 스페인 전훈 기반의 민첩한 선회 도그파이트 · 밀집 3기 V자 편대 · 12.7mm 중기관총 2정 경무장 | CR.42 복엽 · G.50 · MC.200 → MC.202(DB 601) → '세리에 5'(MC.205V · G.55 · Re.2005, DB 605 + 20mm) | 개전 초 복엽기·경무장·무전기 부재로 허리케인·스핏파이어에 열세 → 1942~43년 독일 액랭엔진·20mm 기관포로 세계 정상급 성능 도달했으나 생산량(세리에 5 합산 수백 기) 부족 (출처: S4, S6) |\n| 폭격·전략폭격 (Bombardamento) | 두에식 고속 중폭격기 선제 강타 · 고공 수평폭격으로 적 함대 및 기지 제압 | SM.79 · BR.20 · CANT Z.1007 · SM.84 (4발 중폭격기 Piaggio P.108B는 1941~42년 단 24기) | 폭탄 탑재량(1~1.2톤) 빈약·야간 항법 미흡·고공 수평폭격의 기동 군함 명중률 극저 → 전략폭격 교리 전면 파탄 (출처: S1, S4, S5) |\n| 대함 뇌격 (Aerosiluranti) | 개전 전 공군 수뇌부가 고공 수평폭격 만능론에 밀려 정규 뇌격대 창설 방치 | SM.79-II/bis Sparviero (1940-08 긴급 개조) · SM.84 · CANT Z.1007 | 전시 교리 혁신의 최고 성공작: 부스칼리아·그라치아니·카를로 파조니(Carlo Faggioni) 등이 저공 대함 뇌격 교리를 정립해 영국 지중해함대·몰타 선단에 최대 위협으로 부상 (출처: S1, S4, S6) |\n| 강습·근접지원 (Assalto / CAS) | 메코치 강습항공론(저공 정밀 지상·함정 타격) 계승 표방 | Breda Ba.65 · Ba.88(실패) · CR.42 강습형 · 독일 공여 Ju 87 Picchiatello | Ba.88 설계 파탄과 육군과의 실시간 무선 CAS 관제 부재로 북아프리카·그리스 지상지원 효율 저조 (출처: S2, S4, S5) |\n| 해상정찰·전략수송 (Ricognizione / Trasporto) | 공군 소속 해군협동항공대(수상기)로 해군 지원; 3발 대형 수송기로 식민지 공수 | CANT Z.501 · Z.506B · IMAM Ro.43 / SM.82 Marsupiale · SM.81 · Fiat G.12 | 수상기–함대 간 6단계 보고 지연이 치명적; 반면 SM.82 대형 수송기는 동아프리카(AOI)·북아프리카 장거리 병력·분해 전투기 공수에서 탁월한 성과 (출처: S1, S5, S6) |\n\n<a id=\"tb-it-22-4-실전-전역-검증-성공-적응-사례-대-교리-파탄-실패-사례\"></a>\n## 4. 실전 전역 검증: 성공·적응 사례 대 교리 파탄·실패 사례\n\n<a id=\"tb-it-22-4-1-1940-1945년-8대-주요-항공-전역-교리-검증표\"></a>\n### 4.1 1940~1945년 8대 주요 항공 전역 교리 검증표\n\n| 전역 / 작전명 (시기 · 전구) | 성격 | 적용 교리 및 작전 양상 | 결과 및 교리적 검증 의의 |\n| --- | --- | --- | --- |\n| 지중해 SM.79 대함 뇌격전 (1940-08~1942-08 · 중앙지중해) | 대성공 | 고공 수평폭격 실패 직후 급조된 SM.79 뇌격대(제278·281비행대 등)가 초저공 편대 어뢰 공격으로 영국 몰타 구원선단·호위함대 강타 | 1942-06 하푼·1942-08 페데스탈 선단 등에서 연합군 상선 수십 척 및 군함 다수 격침·대파; 이탈리아 공군 전시 교리 적응의 대표적 승리 (출처: S1, S4, S6) |\n| SM.82 리비아·동아프리카(AOI) 장거리 전략 공수 (1940-06~1943-04) | 성공 | 수에즈 봉쇄로 고립된 에티오피아(AOI)와 북아프리카 전선에 대형 3발 SM.82 수송기로 병력·연료·분해 CR.42 전투기까지 장거리 야간 공수 | 추축국 항공 수송망의 핵심 축 수행(단 1943-04 튀니지 공수전 '플랙스 작전'에서는 연합군 레이더·전투기 매복으로 막대한 손실) (출처: S1, S6) |\n| 북아프리카·몰타 MC.202 Folgore 제공전 (1941-10~1942-11) | 선전 | 독일 DB 601 액랭엔진 면허생산으로 탄생한 고속 단엽기 MC.202로 영국 RAF 허리케인·P-40·스핏파이어 V와 치열한 제공권 쟁탈 | 기동성·상승력으로 허리케인·P-40을 압도하고 에이스 다수 배출; 단 12.7mm 2정 화력 부족과 연료·수량 열세로 제공권 역전에는 미달 (출처: S4, S6) |\n| 바레인 정유소 장거리 기습 폭격 (1940-10-19 · 페르시아만) | 제한 성공 | SM.82 4기(에토레 무티 지휘)가 로도스 기지에서 편도 2,100km(왕복 4,200km)를 무착륙 비행해 영국령 바레인·다란 유전 기습 폭격 | 장거리 항법·기체 신뢰성으로 영국에 심리적 충격을 주었으나 폭탄 탑재량 소량(기당 1.5톤)으로 전략적 파괴 효과는 미미 (출처: S1, S6) |\n| 초기 몰타 공습 & 칼라브리아 고공폭격 (1940-06~12 · 중앙지중해) | 실패 | 시칠리아 기지 발진 SM.79·MC.200·CR.42로 몰타 폭격 및 영국 지중해함대 고공 수평폭격 실시 | 고공폭격의 극저 명중률·아군 전함 오폭·몰타 소수 방공망 제압 실패로 1941-01 독일 루프트바페 제10항공군단 구원 진주 초래 (출처: S1, S2, S5) |\n| 이탈리아 항공군단(CAI) 영국 본토 항공전 파견 (1940-10~1941-01 · 북해/영국) | 대실패 | 무솔리니의 정치적 체면으로 벨기에 기지에 BR.20M·CR.42·G.50 약 180~200기 파견, 영국 동남부 주간·야간 공습 시도 | 북유럽 악천후·계기비행 및 무전기 부재·복엽기 CR.42의 허리케인/스핏파이어 열세로 1940-11-11 하위치 공습 참패 후 성과 없이 철수 (출처: S1, S5, S6) |\n| 그리스-알바니아 겨울 항공전 (1940-10~1941-04 · 발칸) | 실패 | 알바니아 비포장 진흙 활주로와 동계 제빙·정비 부족, 육군 CAS 통신 단절 상태에서 산악전 투입 | 영국 RAF 소수 파견대(글래디에이터·블레넘)와 그리스 공군을 제압하지 못해 지상군 패퇴를 막지 못함 (출처: S2, S5) |\n| 본토 방공 붕괴 (1942-10~1943-08) & ANR 최후 요격전 (1944~45) | 체제 붕괴 | 레이더 0·야간전투기 부재 속에 연합군 전략폭격이 산업삼각지대·나폴리·로마 강타 → 1943-09 휴전 후 북부 ANR이 독일 레이더망 하에서 최후 분전 | 왕립공군 본토 방공은 완전 실패; 단 1944~45년 북부 ANR은 독일 GCI 레이더·세리에 5·Bf 109 결합으로 260기+ 격추 선전 후 연료 고갈로 소멸 (출처: S2, S6, S7) |\n\n<a id=\"tb-it-22-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-공군-교리-비교\"></a>\n## 5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 공군 교리 비교\n\n<a id=\"tb-it-22-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-icaf-5b2d0d\"></a>\n### 5.1 1940~1945 교리 검증 결산 및 1943-09 이후 ICAF/ANR 남북 분화\n\n제2차 세계대전 공중전은 이탈리아 왕립공군의 패배 원인이 조종사의 용기나 항공역학 설계 능력(MC.202/205·G.55·Re.2005·SM.79는 우수한 기체)의 부재가 아니라 **① 공업력 한계를 외면한 '반쪽짜리 두에주의'와 육·해군 협동 단절, ② 복엽기 선회전·무전기 기피·밀집 V자 편대라는 전간기 전술 지체, ③ 1,000마력 이상 독자 액랭엔진 개발 실패와 1941년 독일 DB 엔진 의존, ④ 조기경보 레이더 0기·DICAT 방공 지휘 분열 및 항공유 고갈**이라는 구조적 결함에 있었음을 입증했다 (출처: S2, S3, S5, S9).\n\n1943년 9월 8일 휴전 직후 왕립공군은 두 갈래로 완전히 갈라졌다 (출처: S1, S6):\n\n- **남부 이탈리아 공동교전공군 (ICAF /** ***Aeronautica Cobelligerante Italiana*, 1943-10~1945-05):** 남부 연합군 기지로 탈출한 약 200~280여 기와 연합군이 공여한 P-39 에어라코브라·스핏파이어·마틴 볼티모어 폭격기로 편성되어 발칸(유고슬라비아·알바니아) 파르티잔 지원·수송·정찰 임무 1만 1,000회+ 출격을 수행했다(연합국 지침상 본토 동족 폭격 제외).\n\n- **북부 공화국 공군 (ANR /** ***Aeronautica Nazionale Repubblicana*, 1943-10~1945-04):** 북부 살로 공화국(RSI) 공군으로, 독일 루프트바페의 지상 레이더 관제(GCI)망과 최신예 '세리에 5' 전투기(MC.205V·G.55·Re.2005)·독일 공여 Bf 109 G/K·SM.79 뇌격대(부스칼리아-파조니 비행단)를 결합해 북부 영공에서 미 제15공군 B-17/B-24 중폭격기 편대를 요격하며 높은 전술 효율을 보였으나, 압도적 물량 격차와 독일 지휘부와의 갈등 속에 1945년 4월 해체되었다.\n\n<a id=\"tb-it-22-5-2-주요-6대-교전국-공군-교리-핵심-비교표-it-22-완결-6개국-공군-교리-완료\"></a>\n### 5.2 주요 6대 교전국 공군 교리 핵심 비교표 (IT_22 완결 — 6개국 공군 교리 완료)\n\n| 비교 항목 | 독일 (DE) | 프랑스 (FR) | 영국 (GB) | 미국 (US) | 일본 (JP) | 이탈리아 (IT) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 항공군 조직 형태 | 독립 공군 (Luftwaffe) · 해군항공 독점 | 독립 공군 + 해군항공(BAN) 병존 | 세계 최초 독립 공군(RAF) + 해군 FAA | 육군 소속 준독립 USAAF + 독립 해군/해병항공 | 독립 공군 부재 — 육군(IJAAS)·해군(IJNAS) 적대 이원화 | 세계 2위 독립 공군(RA) · 해군항공(항모 0) 독점 봉쇄 |\n| 핵심 항공 교리 | 작전적 공중전 (제공권·전장차단·CAS Flivo) | BCR 만능기 동요 → 1938 Plan V 방공 급선회 | 독립 야간 지역전략폭격 + 다우딩 통합방공 + 전술공군 | 고고도 주간 정밀전략폭격(산업망) → 장거리 호위 + 저고도 소이탄/원폭 | 육군 항공격멸전 + 해군 다항모/도양 아웃레인지 → 자살특공 | '반쪽짜리 두에주의' (4발기 0·육/해 단절) → SM.79 대함뇌격·세리에 5 일격이탈 적응 |\n| 최고 공식 교범·이론 | 《공중전 지휘》(L.Dv. 16) · 베버 우랄폭격기(좌절) | 1936 대항공부대 교범 · Plan I/V | 트렌차드 사상 · AP 1300 · 인스킵/다우딩 체계 | 미첼 · ACTS 산업망 이론 · AWPD-1 · FM 100-20 | 《항공작전강요》 · 항공주병론 · 본토방공/특공 교령 | 두에 《제공권》 대 메코치 강습론 · 1938 공군 작전규범 |\n| 방공 관제(레이더) · 무선 전술 | Freya/Würzburg 캄후버 라인 → 자유추적 · 4기 Schwarm | 레이더 방공망 부재 · 유선 보고 지연 | 세계 최초 Chain Home + 필터룸 + 섹터 관제 완비 | SCR-270/CIC · VHF 공지합동(IX TAC) 최강 | 레이더 방공망 미비 · 무전기 제거 관행 | 개전 레이더 0기 · DICAT 방공 분열 · 무전기 제거 관행 · 3기 V자 편대 고착 |\n| 조종사 양성 · 순환 체계 | 초기 최정예 → 말기 연료 고갈(80~110h)·순환 부재 | 살롱 공군사관학교 초기 · EAA 보급 병목 | 영연방 BCATP(13만+ 양성) + 출격 투어 순환제 | 19만+ 대량 양성(300~400h+) + 투어 순환제 | 초기 장인형 최정예 → 교관 순환 부재·연료 고갈 붕괴 | 카세르타 곡예비행 엘리트 → 연료/기체 부족으로 대량 양성·순환제 부재 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "L'Aeronautica Italiana nella Seconda Guerra Mondiale (전 2권) & La Regia Aeronautica nella Seconda Guerra Mondiale",
+        "author": "Giuseppe Santoro / Ufficio Storico Aeronautica Militare (USAM)",
+        "date": "1957 / 1980s~2000s",
+        "url_or_id": "Edizioni Esse / USAM (Roma)",
+        "locator": "1938 공군 작전규범, SM.79 뇌격대 창설(1940-08), 바레인 폭격(1940-10-19), CAI 영국 파견·ICAF 1.1만+ 출격 공식 통계 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "L'Aeronautica Italiana nella Seconda Guerra Mondiale (전 2권) & La Regia Aeronautica nella Seconda Guerra Mondiale",
+          "작성 주체": "Giuseppe Santoro / Ufficio Storico Aeronautica Militare (USAM)",
+          "작성일": "1957 / 1980s~2000s",
+          "URL 또는 식별자": "Edizioni Esse / USAM (Roma)",
+          "페이지·표·문서번호": "1938 공군 작전규범, SM.79 뇌격대 창설(1940-08), 바레인 폭격(1940-10-19), CAI 영국 파견·ICAF 1.1만+ 출격 공식 통계 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "The Command of the Air (Il dominio dell'aria) & Amedeo Mecozzi / La dottrina della Regia Aeronautica",
+        "author": "Giulio Douhet / Ferruccio Botti & Virgilio Ilari / Giorgio Rochat",
+        "date": "1921·1927 / 1985~2005",
+        "url_or_id": "USAM / Einaudi / Praeger",
+        "locator": "두에 《제공권》 원문 논지, 메코치 강습항공론(Aviazione d'Assalto) 논쟁, 발보·발레 체제의 '반쪽짜리 두에주의' 형성 과정 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "The Command of the Air (Il dominio dell'aria) & Amedeo Mecozzi / La dottrina della Regia Aeronautica",
+          "작성 주체": "Giulio Douhet / Ferruccio Botti & Virgilio Ilari / Giorgio Rochat",
+          "작성일": "1921·1927 / 1985~2005",
+          "URL 또는 식별자": "USAM / Einaudi / Praeger",
+          "페이지·표·문서번호": "두에 《제공권》 원문 논지, 메코치 강습항공론(Aviazione d'Assalto) 논쟁, 발보·발레 체제의 '반쪽짜리 두에주의' 형성 과정 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Air Power in the Mediterranean 1940–1943 & The Paths of Heaven: The Evolution of Airpower Theory (Douhet Chapter)",
+        "author": "Phillip S. Meilinger (편집) / Brian R. Sullivan / MacGregor Knox",
+        "date": "1997 / 2000",
+        "url_or_id": "Air University Press / Cambridge Univ. Press",
+        "locator": "두에 이론과 이탈리아 공업력 간 괴리, '불침항모 반도' 교리 및 3군 합동 실패의 전략적 원인 분석 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Air Power in the Mediterranean 1940–1943 & The Paths of Heaven: The Evolution of Airpower Theory (Douhet Chapter)",
+          "작성 주체": "Phillip S. Meilinger (편집) / Brian R. Sullivan / MacGregor Knox",
+          "작성일": "1997 / 2000",
+          "URL 또는 식별자": "Air University Press / Cambridge Univ. Press",
+          "페이지·표·문서번호": "두에 이론과 이탈리아 공업력 간 괴리, '불침항모 반도' 교리 및 3군 합동 실패의 전략적 원인 분석 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Dimensione Cielo (Vol. 1–11) · Ali d'Italia 총서 & Courage Alone: The Italian Air Force 1940–1943",
+        "author": "Emilio Brotzu · Michele Caso · Gherardo Cosolo / Chris Dunning",
+        "date": "1972~2000",
+        "url_or_id": "Edizioni Bizzarri / Hikoki Publications",
+        "locator": "CR.42·MC.200/202/205·G.55·Re.2005·SM.79·P.108B·Ba.88 실전 운용 교리, 무전기 미장착 관행 및 SM.79 뇌격전술 발전 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Dimensione Cielo (Vol. 1–11) · Ali d'Italia 총서 & Courage Alone: The Italian Air Force 1940–1943",
+          "작성 주체": "Emilio Brotzu · Michele Caso · Gherardo Cosolo / Chris Dunning",
+          "작성일": "1972~2000",
+          "URL 또는 식별자": "Edizioni Bizzarri / Hikoki Publications",
+          "페이지·표·문서번호": "CR.42·MC.200/202/205·G.55·Re.2005·SM.79·P.108B·Ba.88 실전 운용 교리, 무전기 미장착 관행 및 SM.79 뇌격전술 발전 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "Mussolini's Air Force: The Regia Aeronautica 1935–1943 & Air War for Yugoslavia, Greece and Crete / Malta: The Hurricane Years",
+        "author": "Giorgio Rochat / Christopher Shores · Brian Cull · Nicola Malizia",
+        "date": "1987~2005",
+        "url_or_id": "Grub Street / Einaudi",
+        "locator": "칼라브리아 아군 오폭(3~5시간 지연), 초기 몰타·그리스 겨울 항공전 마비, 1941-01 독일 제10항공군단 진주 및 본토 방공 취약 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "Mussolini's Air Force: The Regia Aeronautica 1935–1943 & Air War for Yugoslavia, Greece and Crete / Malta: The Hurricane Years",
+          "작성 주체": "Giorgio Rochat / Christopher Shores · Brian Cull · Nicola Malizia",
+          "작성일": "1987~2005",
+          "URL 또는 식별자": "Grub Street / Einaudi",
+          "페이지·표·문서번호": "칼라브리아 아군 오폭(3~5시간 지연), 초기 몰타·그리스 겨울 항공전 마비, 1941-01 독일 제10항공군단 진주 및 본토 방공 취약 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Italian Aces of World War 2 · Regia Aeronautica & Aeronautica Nazionale Repubblicana (ANR) / ICAF (1943–1945)",
+        "author": "Giovanni Massimello & Giorgio Apostolo / Ferdinando D'Amico & Gabriele Valentini",
+        "date": "1991 / 2000",
+        "url_or_id": "Osprey Publishing / Squadron/Signal",
+        "locator": "3기 V자 편대→일격이탈 전환, 부스칼리아 뇌격대, 1943-09 이후 남부 ICAF(P-39/스핏파이어) 및 북부 ANR(세리에 5/Bf 109, 260기+ 격추) 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Italian Aces of World War 2 · Regia Aeronautica & Aeronautica Nazionale Repubblicana (ANR) / ICAF (1943–1945)",
+          "작성 주체": "Giovanni Massimello & Giorgio Apostolo / Ferdinando D'Amico & Gabriele Valentini",
+          "작성일": "1991 / 2000",
+          "URL 또는 식별자": "Osprey Publishing / Squadron/Signal",
+          "페이지·표·문서번호": "3기 V자 편대→일격이탈 전환, 부스칼리아 뇌격대, 1943-09 이후 남부 ICAF(P-39/스핏파이어) 및 북부 ANR(세리에 5/Bf 109, 260기+ 격추) 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Bombardate l'Italia (1940–1945) & La difesa antiaerea dell'Italia (DICAT · Radar)",
+        "author": "Marco Gioannini & Giulio Massobrio / Nicola Della Volpe / Luigi Carillo",
+        "date": "1980s~2007",
+        "url_or_id": "Rizzoli / USSME / USMM",
+        "locator": "본토 방공 지휘 이원화(DICAT 대 공군성), 1940-06 레이더 0기 및 1942~43 독일 Freya/Würzburg 도입·본토 방공 붕괴 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Bombardate l'Italia (1940–1945) & La difesa antiaerea dell'Italia (DICAT · Radar)",
+          "작성 주체": "Marco Gioannini & Giulio Massobrio / Nicola Della Volpe / Luigi Carillo",
+          "작성일": "1980s~2007",
+          "URL 또는 식별자": "Rizzoli / USSME / USMM",
+          "페이지·표·문서번호": "본토 방공 지휘 이원화(DICAT 대 공군성), 1940-06 레이더 0기 및 1942~43 독일 Freya/Würzburg 도입·본토 방공 붕괴 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "The Italian Air Force in the Battle of Britain (Corpo Aereo Italiano, CAI) & UK Air Ministry Reports",
+        "author": "Peter Haining / Marco Mattioli / UK TNA AIR 20/24",
+        "date": "1940~1941 / 2005~2010",
+        "url_or_id": "Osprey / UK TNA",
+        "locator": "1940-10~1941-01 벨기에 파견 CAI(약 180~200기: BR.20M·CR.42·G.50) 출격 횟수·11-11 하위치 공습 손실·영국 측 격추 대조 원문 확인 필요 (미확인)",
+        "read_status": "메타데이터 확인",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "The Italian Air Force in the Battle of Britain (Corpo Aereo Italiano, CAI) & UK Air Ministry Reports",
+          "작성 주체": "Peter Haining / Marco Mattioli / UK TNA AIR 20/24",
+          "작성일": "1940~1941 / 2005~2010",
+          "URL 또는 식별자": "Osprey / UK TNA",
+          "페이지·표·문서번호": "1940-10~1941-01 벨기에 파견 CAI(약 180~200기: BR.20M·CR.42·G.50) 출격 횟수·11-11 하위치 공습 손실·영국 측 격추 대조 원문 확인 필요 (미확인)",
+          "열람 상태": "메타데이터 확인"
+        }
+      },
+      {
+        "source_id": "S9",
+        "title": "WW2_Archive 프로젝트 조사 프로토콜 (WW2_Archive_PROTOCOL)",
+        "author": "WW2_Archive 프로젝트",
+        "date": "2026-12-15",
+        "url_or_id": "Google Drive 00_docs/WW2_Archive_PROTOCOL",
+        "locator": "카테고리 22(공군 교리) 필수 요건: 이론과 실제 작전 구분, 교범·사상·훈련·지휘·성공/실패 사례 및 실전 적용 검증 원칙",
+        "read_status": "원문 열람",
+        "needs_review": false,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S9",
+          "문서명 / 저작물": "WW2_Archive 프로젝트 조사 프로토콜 (WW2_Archive_PROTOCOL)",
+          "작성 주체": "WW2_Archive 프로젝트",
+          "작성일": "2026-12-15",
+          "URL 또는 식별자": "Google Drive 00_docs/WW2_Archive_PROTOCOL",
+          "페이지·표·문서번호": "카테고리 22(공군 교리) 필수 요건: 이론과 실제 작전 구분, 교범·사상·훈련·지휘·성공/실패 사례 및 실전 적용 검증 원칙",
+          "열람 상태": "원문 열람"
+        }
+      },
+      {
+        "source_id": "S10",
+        "title": "The Air Forces of World War II & Why Air Forces Fail (Comparative Air Doctrine 1939–1945)",
+        "author": "Williamson Murray / Richard Overy / Robin Higham & Stephen J. Harris (편집)",
+        "date": "1983~2006",
+        "url_or_id": "Air University Press / Univ. Press of Kentucky",
+        "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 공군 교리·전략폭격·통합방공·공지합동·조종사 순환 체계 비교 기준 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "raw_columns": {
+          "ID": "S10",
+          "문서명 / 저작물": "The Air Forces of World War II & Why Air Forces Fail (Comparative Air Doctrine 1939–1945)",
+          "작성 주체": "Williamson Murray / Richard Overy / Robin Higham & Stephen J. Harris (편집)",
+          "작성일": "1983~2006",
+          "URL 또는 식별자": "Air University Press / Univ. Press of Kentucky",
+          "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 공군 교리·전략폭격·통합방공·공지합동·조종사 순환 체계 비교 기준 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "줄리오 두에(Douhet)의 전략폭격 사상이 실제 왕립공군 교리를 지배했는가 여부",
+        "출처별 수치 / 해석": "영미권 개설서: 이탈리아 왕립공군을 \"두에의 교리를 그대로 채택했다가 실패한 전략폭격 공군\"으로 서술 vs 이탈리아 군사사 주류(Rochat·Botti & Ilari·Sullivan, S2·S3·S5): 왕립공군은 4발 전략폭격기(P.108B 24기)를 양산하지 못했고 실제로는 중형 전술폭격·선회 전투기·과시 비행에 예산을 써 두에의 조직 독립 논리만 차용한 '반쪽짜리 두에주의'에 불과했다고 규명",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "두에 개인의 국제적 명성·독립 공군 이념과, 실제 이탈리아 항공산업·기종 배치·1938년 작전규범의 전술적 현실 간 괴리"
+      },
+      {
+        "항목": "1940-10~1941-01 이탈리아 항공군단(CAI) 영국 본토 파견 전력 및 손실·전과",
+        "출처별 수치 / 해석": "이탈리아 USAM 집계(S1·S8): 총 파견 약 180~200기(BR.20M 약 75~80·CR.42 약 50·G.50 약 48·정찰/수송), 전투 손실 약 13~20기(사고 포함 ~30기+) vs 영국 RAF 전투기사령부 기록(S8): 1940-11-11 하위치 공습 등에서 이탈리아 폭격기·전투기 다수 격추 보고(이탈리아 주장 격추 ~10기 vs 영국 실손실 극소)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "전투 피격 손실만 집계한 수치와 북유럽 악천후 착륙 사고·고장 폐기 포함 수치, 그리고 양측 공중전 격추 과장 보고(Overclaiming)의 차이"
+      },
+      {
+        "항목": "SM.79 뇌격대(Aerosiluranti)의 지중해 대함 격침 전과 귀속",
+        "출처별 수치 / 해석": "이탈리아 전시 선전 및 일부 전사(S1·S4): 단독으로 연합군 군함·상선 약 70만 톤+ 격침·대파 주장 vs 영·이 전후 교차 대조(Mattioli·UK TNA ADM 199, S4·S6): 독일 루프트바페(Ju 88·He 111) 및 잠수함·기뢰와의 합동 타격 중복분을 분리하면 단독 확정 격침은 크게 축소되나(대파·임무 불능 포함 전략적 기여도는 여전히 매우 높음)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "1941~42년 몰타 선단전(하푼·페데스탈 등)에서 이탈리아 SM.79 뇌격대와 독일 루프트바페가 동일 선단을 동시 공격한 데 따른 전과 귀속 중복"
+      },
+      {
+        "항목": "1943-10~1945-04 북부 공화국 공군(ANR)의 공식 공중전 격추 전과 (260기 vs 300기+)",
+        "출처별 수치 / 해석": "D'Amico & Valentini 교차검증(S6): ANR 전투비행단(1°·2° Gruppo Caccia) 확정 격추 약 260여 기(자체 전투·비전투 손실 약 150~200기대) vs ANR 전시 보고 합산: 미확인·협동 격추 포함 300~330기+",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "미 제15공군 4발 폭격기(B-17/B-24) 및 호위 전투기(P-38/P-51)와의 대규모 난전 중 독일 루프트바페와의 공동 격추 및 미확인 격추 산입 기준 차이"
+      },
+      {
+        "항목": "1943-10~1945-05 남부 공동교전공군(ICAF) 출격 실적 및 본토 작전 배제 평가",
+        "출처별 수치 / 해석": "USAM 공식 집계(S1·S6): ICAF는 총 약 1만 1,000회+ 출격(발칸·아드리아해 정찰·수송·근접지원)을 수행하며 연합국 지휘부의 신임을 회복 vs 일부 비판적 평가: 연합국이 이탈리아 본토 상공 전투·폭격을 금지해 발칸 보조 전선에만 국한되었다고 지적",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "1943년 9월 휴전 직후 연합국의 정치적 불신 및 동족 폭격 회피라는 쌍방의 합의에 따라 임무 해역이 발칸으로 특화된 역사적 맥락 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-852",
+        "doc_id": "IT_22-air-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S2"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-852:** 이탈리아 공군 전사편찬국(USAM, S1·S2) 원문에서 1938년 공식 공군 작전규범, 줄리오 두에 《제공권》 1927년 개정판 핵심 조항 및 아메데오 메코치의 강습항공론(Aviazione d'Assalto) 공식 논쟁 문건 원문 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-853",
+        "doc_id": "IT_22-air-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S8"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-853:** 1940-10~1941-01 벨기에 파견 이탈리아 항공군단(CAI)의 정확한 파견 기수(BR.20M·CR.42·G.50)·총 출격 횟수·전투/사고 손실 내역(USAM S1 대 영국 TNA AIR 20/24 S8) 교차검증 필요."
+      },
+      {
+        "issue_id": "ISSUE-854",
+        "doc_id": "IT_22-air-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "linked_sources": [
+          "S5",
+          "S7"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-854:** 1940-06~1943-09 왕립공군 전체 조종사 양성 인원·항공유(87옥탄 vs 100옥탄) 연간 소비 원표 및 1942~1943년 독일 공여 Freya·Würzburg 레이더 배치 거점과 본토 방공 요격률 원표(S5·S7) 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-855",
+        "doc_id": "IT_22-air-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_22-air-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1GhUk6JdQx4prs1QcO4fmZA77aygE22b0JRsyqDF91tM/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-855:** 1943-10~1945-05 남부 ICAF(출격 ~1.1만 회·공여 기체별 전과) 및 북부 ANR(확정 격추 260 vs 300+기·독일 GCI 연동 전술) 공식 결산 원표(S1·S6)와 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "military_doctrine",
+    "sections": [
+      {
+        "anchor_id": "tb-it-22-1-핵심-교범-및-항공-군사-사상",
+        "level": 2,
+        "heading": "1. 핵심 교범 및 항공 군사 사상",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "1923년 3월 28일 영국(RAF)에 이어 세계 두 번째 독립 공군으로 창설된 이탈리아 왕립공군(Regia Aeronautica, RA)의 군사 사상은 **'전략폭격 이론가 줄리오 두에(Giulio Douhet)의 조국이면서도 정작 두에의 전략폭격 공군을 건설하지 못한 역사적 역설'**로 요약된다 (출처: S1, S2, S3). 줄리오 두에는 1921년 《제공권(Il dominio dell'aria)》을 통해 \"4발 중무장 공중전함(Battleplane)의 대편대가 적 비행장과 도시·산업 중심지를 선제 괴멸시키면 육·해군 없이도 "
+      },
+      {
+        "anchor_id": "tb-it-22-1-1-핵심-공식-교범-및-전간기-전시-항공-사상-계보",
+        "level": 3,
+        "heading": "1.1 핵심 공식 교범 및 전간기·전시 항공 사상 계보",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "교범 / 사상 체계",
+              "공포·형성 시기",
+              "주도 인물·기관",
+              "핵심 내용 및 교리적 의의"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "교범 / 사상 체계": "《제공권》 (Il dominio dell'aria) — 두에주의 전략폭격 사상",
+                "공포·형성 시기": "1921 초판 / 1927 개정",
+                "주도 인물·기관": "줄리오 두에 (Giulio Douhet) 장군",
+                "핵심 내용 및 교리적 의의": "독립 공군에 의한 선제 제공권 장악 및 적 본토 산업·도시 무차별 폭격(고폭탄·소이탄·독가스 결합)을 통한 단기 결전 주창; 육·해군 전용 보조항공대 폐지론으로 왕립공군 독립 이념 제공 (출처: S1, S3)"
+              },
+              {
+                "교범 / 사상 체계": "강습항공론 (Aviazione d'Assalto) — 전술항공 반론",
+                "공포·형성 시기": "1926 ~ 1936",
+                "주도 인물·기관": "아메데오 메코치 (Amedeo Mecozzi) 대령",
+                "핵심 내용 및 교리적 의의": "두에의 민간 도시 폭격을 비현실적·비효율적이라 정면 비판하고, 고속·기동 강습기(Ba.65 등)의 초저공 기습으로 적 전선 부대·함정·교량을 정밀 타격하는 전술항공 교리 정립 (출처: S2, S3, S4)"
+              },
+              {
+                "교범 / 사상 체계": "발보 체제(대서양 집단횡단) 및 발레 차관의 《공중전 운용 규범》",
+                "공포·형성 시기": "1926~1933 (발보) / 1934~1939 (발레)",
+                "주도 인물·기관": "이탈로 발보(공군장관), 주세페 발레(공군차관 겸 참모총장)",
+                "핵심 내용 및 교리적 의의": "1933년 시카고 대서양 횡단·슈나이더 컵 속도 기록 등 파시스트 선전 과시에 예산 집중; 1935~39년 에티오피아·스페인 내전 승리 직후 복엽기(CR.32/42) 선회전과 3발 중형기(SM.79) 수평폭격 우월성을 과신하며 차세대 액랭 고속기 개발 지체 (출처: S2, S4, S5)"
+              },
+              {
+                "교범 / 사상 체계": "1938~1940 공군 작전규범 및 '불침항모 반도' 교리",
+                "공포·형성 시기": "1938 ~ 1940-06",
+                "주도 인물·기관": "공군성 · Superaereo (발레 → 프란체스코 프리콜로)",
+                "핵심 내용 및 교리적 의의": "본토·시칠리아·사르데냐·리비아·도데카니사 육상기지망으로 지중해를 통제한다는 교리. 해군 항공모함 건조를 봉쇄하고 해상정찰·뇌격까지 공군이 독점했으나, 조기경보 레이더 0기 및 해·공 지휘 단절을 방치 (출처: S1, S2, S5)"
+              },
+              {
+                "교범 / 사상 체계": "전시 교리 전환 — SM.79 대함 뇌격대 · '세리에 5' 일격이탈 · 1943-09 분화",
+                "공포·형성 시기": "1940-08 ~ 1945-05",
+                "주도 인물·기관": "프란체스코 프리콜로, 리노 코르소 푸지에(Rino Corso Fougier), 카를로 에마누엘레 부스칼리아",
+                "핵심 내용 및 교리적 의의": "개전 직후 고공 수평폭격의 대함 실패를 인정하고 1940-08 SM.79 뇌격대(Aerosiluranti) 급조·대성공; 1941~43년 독일 DB 601/605 액랭엔진 도입으로 일격이탈 고속전투기 전환; 1943-09 이후 남부 ICAF·북부 ANR 분화 (출처: S1, S4, S6)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-2-훈련-방식-및-지휘-체계",
+        "level": 2,
+        "heading": "2. 훈련 방식 및 지휘 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "왕립공군은 육·해군으로부터 완전 독립한 공군성과 로마 작전사령부(*Superaereo*)를 보유했으나, **육·해군과의 실시간 합동 지휘 단절, 본토 방공 지휘(DICAT) 분열, 조기경보 레이더 부재, 항공 무전기 기피 관행, 그리고 전시 조종사 양성 파이프라인 협소**라는 구조적 약점을 끝내 해소하지 못했다 (출처: S1, S2, S5)."
+      },
+      {
+        "anchor_id": "tb-it-22-2-1-지휘-구조-superaereo-독립-고립-합동-마비-및-본토-방공-분열",
+        "level": 3,
+        "heading": "2.1 지휘 구조: Superaereo 독립 고립, 합동 마비 및 본토 방공 분열",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- ***Superaereo*** **지역 관구 편제와 육·해군 협동 단절:** 왕립공군은 본토 4개 항공군/관구(1ª~3ª Squadra, 2ª·4ª ZAT), 사르데냐·리비아(5ª Squadra)·에게해·알바니아·AOI 사령부로 편성되어 로마 *Superaereo*의 중앙 통제를 받았다 (출처: S1, S5). 그러나 독일 루프트바페의 전선 공군연락장교(Flivo)나 영국 사막공군(DAF)의 육·공 사령부 병치 체계가 전무해, 1940년 칼라브리아 해전에서 함대 지원 출격에 **3~5시간 지연과 아군 전함 오폭**이 발생했고 그"
+      },
+      {
+        "anchor_id": "tb-it-22-2-2-카세르타-공군사관학교-곡예비행-편향-무전기-기피-및-조종사-양성-한계",
+        "level": 3,
+        "heading": "2.2 카세르타 공군사관학교, 곡예비행 편향, 무전기 기피 및 조종사 양성 한계",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **세계 최정상급 개인 조종술 대 밀집 3기 V자 편대(Vic) 고착:** 카세르타 왕립공군사관학교(Accademia Aeronautica)와 고리치아·캄포포르미도의 곡예비행단 전통 덕분에, 1940년 개전 시점 이탈리아 전투기 조종사들의 개인 선회·곡예 기량은 유럽 최상위권이었다. 그러나 이 전통은 스페인 내전 이후에도 **복엽기(CR.42) 선회 도그파이트와 경직된 밀집 3기 V자 편대**에 집착하게 만들어, 독일식 2기 1조(Rotte)·4기 산개(Schwarm) 일격이탈(Boom-and-Zoom) 전술 도입이 1941~4"
+      },
+      {
+        "anchor_id": "tb-it-22-3-이론적-교리-내용-항공-부문별-이론-대-장비-현실-괴리",
+        "level": 2,
+        "heading": "3. 이론적 교리 내용: 항공 부문별 이론 대 장비·현실 괴리",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-3-1-5대-항공-임무별-교리-이론-주력-기종-및-실전-한계-요약표",
+        "level": 3,
+        "heading": "3.1 5대 항공 임무별 교리 이론, 주력 기종 및 실전 한계 요약표",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "항공 임무 부문",
+              "1940-06 공식 이론·교리",
+              "주력 운용 기종 (초기 → 후기 전환)",
+              "실전 검증된 구조적 한계 및 전시 수정"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "항공 임무 부문": "제공·전투기 (Caccia)",
+                "1940-06 공식 이론·교리": "스페인 전훈 기반의 민첩한 선회 도그파이트 · 밀집 3기 V자 편대 · 12.7mm 중기관총 2정 경무장",
+                "주력 운용 기종 (초기 → 후기 전환)": "CR.42 복엽 · G.50 · MC.200 → MC.202(DB 601) → '세리에 5'(MC.205V · G.55 · Re.2005, DB 605 + 20mm)",
+                "실전 검증된 구조적 한계 및 전시 수정": "개전 초 복엽기·경무장·무전기 부재로 허리케인·스핏파이어에 열세 → 1942~43년 독일 액랭엔진·20mm 기관포로 세계 정상급 성능 도달했으나 생산량(세리에 5 합산 수백 기) 부족 (출처: S4, S6)"
+              },
+              {
+                "항공 임무 부문": "폭격·전략폭격 (Bombardamento)",
+                "1940-06 공식 이론·교리": "두에식 고속 중폭격기 선제 강타 · 고공 수평폭격으로 적 함대 및 기지 제압",
+                "주력 운용 기종 (초기 → 후기 전환)": "SM.79 · BR.20 · CANT Z.1007 · SM.84 (4발 중폭격기 Piaggio P.108B는 1941~42년 단 24기)",
+                "실전 검증된 구조적 한계 및 전시 수정": "폭탄 탑재량(1~1.2톤) 빈약·야간 항법 미흡·고공 수평폭격의 기동 군함 명중률 극저 → 전략폭격 교리 전면 파탄 (출처: S1, S4, S5)"
+              },
+              {
+                "항공 임무 부문": "대함 뇌격 (Aerosiluranti)",
+                "1940-06 공식 이론·교리": "개전 전 공군 수뇌부가 고공 수평폭격 만능론에 밀려 정규 뇌격대 창설 방치",
+                "주력 운용 기종 (초기 → 후기 전환)": "SM.79-II/bis Sparviero (1940-08 긴급 개조) · SM.84 · CANT Z.1007",
+                "실전 검증된 구조적 한계 및 전시 수정": "전시 교리 혁신의 최고 성공작: 부스칼리아·그라치아니·카를로 파조니(Carlo Faggioni) 등이 저공 대함 뇌격 교리를 정립해 영국 지중해함대·몰타 선단에 최대 위협으로 부상 (출처: S1, S4, S6)"
+              },
+              {
+                "항공 임무 부문": "강습·근접지원 (Assalto / CAS)",
+                "1940-06 공식 이론·교리": "메코치 강습항공론(저공 정밀 지상·함정 타격) 계승 표방",
+                "주력 운용 기종 (초기 → 후기 전환)": "Breda Ba.65 · Ba.88(실패) · CR.42 강습형 · 독일 공여 Ju 87 Picchiatello",
+                "실전 검증된 구조적 한계 및 전시 수정": "Ba.88 설계 파탄과 육군과의 실시간 무선 CAS 관제 부재로 북아프리카·그리스 지상지원 효율 저조 (출처: S2, S4, S5)"
+              },
+              {
+                "항공 임무 부문": "해상정찰·전략수송 (Ricognizione / Trasporto)",
+                "1940-06 공식 이론·교리": "공군 소속 해군협동항공대(수상기)로 해군 지원; 3발 대형 수송기로 식민지 공수",
+                "주력 운용 기종 (초기 → 후기 전환)": "CANT Z.501 · Z.506B · IMAM Ro.43 / SM.82 Marsupiale · SM.81 · Fiat G.12",
+                "실전 검증된 구조적 한계 및 전시 수정": "수상기–함대 간 6단계 보고 지연이 치명적; 반면 SM.82 대형 수송기는 동아프리카(AOI)·북아프리카 장거리 병력·분해 전투기 공수에서 탁월한 성과 (출처: S1, S5, S6)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-4-실전-전역-검증-성공-적응-사례-대-교리-파탄-실패-사례",
+        "level": 2,
+        "heading": "4. 실전 전역 검증: 성공·적응 사례 대 교리 파탄·실패 사례",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-4-1-1940-1945년-8대-주요-항공-전역-교리-검증표",
+        "level": 3,
+        "heading": "4.1 1940~1945년 8대 주요 항공 전역 교리 검증표",
+        "section_role": "general",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "전역 / 작전명 (시기 · 전구)",
+              "성격",
+              "적용 교리 및 작전 양상",
+              "결과 및 교리적 검증 의의"
+            ],
+            "row_count": 8,
+            "rows": [
+              {
+                "전역 / 작전명 (시기 · 전구)": "지중해 SM.79 대함 뇌격전 (1940-08~1942-08 · 중앙지중해)",
+                "성격": "대성공",
+                "적용 교리 및 작전 양상": "고공 수평폭격 실패 직후 급조된 SM.79 뇌격대(제278·281비행대 등)가 초저공 편대 어뢰 공격으로 영국 몰타 구원선단·호위함대 강타",
+                "결과 및 교리적 검증 의의": "1942-06 하푼·1942-08 페데스탈 선단 등에서 연합군 상선 수십 척 및 군함 다수 격침·대파; 이탈리아 공군 전시 교리 적응의 대표적 승리 (출처: S1, S4, S6)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "SM.82 리비아·동아프리카(AOI) 장거리 전략 공수 (1940-06~1943-04)",
+                "성격": "성공",
+                "적용 교리 및 작전 양상": "수에즈 봉쇄로 고립된 에티오피아(AOI)와 북아프리카 전선에 대형 3발 SM.82 수송기로 병력·연료·분해 CR.42 전투기까지 장거리 야간 공수",
+                "결과 및 교리적 검증 의의": "추축국 항공 수송망의 핵심 축 수행(단 1943-04 튀니지 공수전 '플랙스 작전'에서는 연합군 레이더·전투기 매복으로 막대한 손실) (출처: S1, S6)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "북아프리카·몰타 MC.202 Folgore 제공전 (1941-10~1942-11)",
+                "성격": "선전",
+                "적용 교리 및 작전 양상": "독일 DB 601 액랭엔진 면허생산으로 탄생한 고속 단엽기 MC.202로 영국 RAF 허리케인·P-40·스핏파이어 V와 치열한 제공권 쟁탈",
+                "결과 및 교리적 검증 의의": "기동성·상승력으로 허리케인·P-40을 압도하고 에이스 다수 배출; 단 12.7mm 2정 화력 부족과 연료·수량 열세로 제공권 역전에는 미달 (출처: S4, S6)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "바레인 정유소 장거리 기습 폭격 (1940-10-19 · 페르시아만)",
+                "성격": "제한 성공",
+                "적용 교리 및 작전 양상": "SM.82 4기(에토레 무티 지휘)가 로도스 기지에서 편도 2,100km(왕복 4,200km)를 무착륙 비행해 영국령 바레인·다란 유전 기습 폭격",
+                "결과 및 교리적 검증 의의": "장거리 항법·기체 신뢰성으로 영국에 심리적 충격을 주었으나 폭탄 탑재량 소량(기당 1.5톤)으로 전략적 파괴 효과는 미미 (출처: S1, S6)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "초기 몰타 공습 & 칼라브리아 고공폭격 (1940-06~12 · 중앙지중해)",
+                "성격": "실패",
+                "적용 교리 및 작전 양상": "시칠리아 기지 발진 SM.79·MC.200·CR.42로 몰타 폭격 및 영국 지중해함대 고공 수평폭격 실시",
+                "결과 및 교리적 검증 의의": "고공폭격의 극저 명중률·아군 전함 오폭·몰타 소수 방공망 제압 실패로 1941-01 독일 루프트바페 제10항공군단 구원 진주 초래 (출처: S1, S2, S5)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "이탈리아 항공군단(CAI) 영국 본토 항공전 파견 (1940-10~1941-01 · 북해/영국)",
+                "성격": "대실패",
+                "적용 교리 및 작전 양상": "무솔리니의 정치적 체면으로 벨기에 기지에 BR.20M·CR.42·G.50 약 180~200기 파견, 영국 동남부 주간·야간 공습 시도",
+                "결과 및 교리적 검증 의의": "북유럽 악천후·계기비행 및 무전기 부재·복엽기 CR.42의 허리케인/스핏파이어 열세로 1940-11-11 하위치 공습 참패 후 성과 없이 철수 (출처: S1, S5, S6)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "그리스-알바니아 겨울 항공전 (1940-10~1941-04 · 발칸)",
+                "성격": "실패",
+                "적용 교리 및 작전 양상": "알바니아 비포장 진흙 활주로와 동계 제빙·정비 부족, 육군 CAS 통신 단절 상태에서 산악전 투입",
+                "결과 및 교리적 검증 의의": "영국 RAF 소수 파견대(글래디에이터·블레넘)와 그리스 공군을 제압하지 못해 지상군 패퇴를 막지 못함 (출처: S2, S5)"
+              },
+              {
+                "전역 / 작전명 (시기 · 전구)": "본토 방공 붕괴 (1942-10~1943-08) & ANR 최후 요격전 (1944~45)",
+                "성격": "체제 붕괴",
+                "적용 교리 및 작전 양상": "레이더 0·야간전투기 부재 속에 연합군 전략폭격이 산업삼각지대·나폴리·로마 강타 → 1943-09 휴전 후 북부 ANR이 독일 레이더망 하에서 최후 분전",
+                "결과 및 교리적 검증 의의": "왕립공군 본토 방공은 완전 실패; 단 1944~45년 북부 ANR은 독일 GCI 레이더·세리에 5·Bf 109 결합으로 260기+ 격추 선전 후 연료 고갈로 소멸 (출처: S2, S6, S7)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-공군-교리-비교",
+        "level": 2,
+        "heading": "5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 공군 교리 비교",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-22-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-icaf-5b2d0d",
+        "level": 3,
+        "heading": "5.1 1940~1945 교리 검증 결산 및 1943-09 이후 ICAF/ANR 남북 분화",
+        "section_role": "general",
+        "prose_paragraphs": 4,
+        "tables": [],
+        "summary_excerpt": "제2차 세계대전 공중전은 이탈리아 왕립공군의 패배 원인이 조종사의 용기나 항공역학 설계 능력(MC.202/205·G.55·Re.2005·SM.79는 우수한 기체)의 부재가 아니라 **① 공업력 한계를 외면한 '반쪽짜리 두에주의'와 육·해군 협동 단절, ② 복엽기 선회전·무전기 기피·밀집 V자 편대라는 전간기 전술 지체, ③ 1,000마력 이상 독자 액랭엔진 개발 실패와 1941년 독일 DB 엔진 의존, ④ 조기경보 레이더 0기·DICAT 방공 지휘 분열 및 항공유 고갈**이라는 구조적 결함에 있었음을 입증했다 (출처: S2, S3,"
+      },
+      {
+        "anchor_id": "tb-it-22-5-2-주요-6대-교전국-공군-교리-핵심-비교표-it-22-완결-6개국-공군-교리-완료",
+        "level": 3,
+        "heading": "5.2 주요 6대 교전국 공군 교리 핵심 비교표 (IT_22 완결 — 6개국 공군 교리 완료)",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "비교 항목",
+              "독일 (DE)",
+              "프랑스 (FR)",
+              "영국 (GB)",
+              "미국 (US)",
+              "일본 (JP)",
+              "이탈리아 (IT)"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "비교 항목": "항공군 조직 형태",
+                "독일 (DE)": "독립 공군 (Luftwaffe) · 해군항공 독점",
+                "프랑스 (FR)": "독립 공군 + 해군항공(BAN) 병존",
+                "영국 (GB)": "세계 최초 독립 공군(RAF) + 해군 FAA",
+                "미국 (US)": "육군 소속 준독립 USAAF + 독립 해군/해병항공",
+                "일본 (JP)": "독립 공군 부재 — 육군(IJAAS)·해군(IJNAS) 적대 이원화",
+                "이탈리아 (IT)": "세계 2위 독립 공군(RA) · 해군항공(항모 0) 독점 봉쇄"
+              },
+              {
+                "비교 항목": "핵심 항공 교리",
+                "독일 (DE)": "작전적 공중전 (제공권·전장차단·CAS Flivo)",
+                "프랑스 (FR)": "BCR 만능기 동요 → 1938 Plan V 방공 급선회",
+                "영국 (GB)": "독립 야간 지역전략폭격 + 다우딩 통합방공 + 전술공군",
+                "미국 (US)": "고고도 주간 정밀전략폭격(산업망) → 장거리 호위 + 저고도 소이탄/원폭",
+                "일본 (JP)": "육군 항공격멸전 + 해군 다항모/도양 아웃레인지 → 자살특공",
+                "이탈리아 (IT)": "'반쪽짜리 두에주의' (4발기 0·육/해 단절) → SM.79 대함뇌격·세리에 5 일격이탈 적응"
+              },
+              {
+                "비교 항목": "최고 공식 교범·이론",
+                "독일 (DE)": "《공중전 지휘》(L.Dv. 16) · 베버 우랄폭격기(좌절)",
+                "프랑스 (FR)": "1936 대항공부대 교범 · Plan I/V",
+                "영국 (GB)": "트렌차드 사상 · AP 1300 · 인스킵/다우딩 체계",
+                "미국 (US)": "미첼 · ACTS 산업망 이론 · AWPD-1 · FM 100-20",
+                "일본 (JP)": "《항공작전강요》 · 항공주병론 · 본토방공/특공 교령",
+                "이탈리아 (IT)": "두에 《제공권》 대 메코치 강습론 · 1938 공군 작전규범"
+              },
+              {
+                "비교 항목": "방공 관제(레이더) · 무선 전술",
+                "독일 (DE)": "Freya/Würzburg 캄후버 라인 → 자유추적 · 4기 Schwarm",
+                "프랑스 (FR)": "레이더 방공망 부재 · 유선 보고 지연",
+                "영국 (GB)": "세계 최초 Chain Home + 필터룸 + 섹터 관제 완비",
+                "미국 (US)": "SCR-270/CIC · VHF 공지합동(IX TAC) 최강",
+                "일본 (JP)": "레이더 방공망 미비 · 무전기 제거 관행",
+                "이탈리아 (IT)": "개전 레이더 0기 · DICAT 방공 분열 · 무전기 제거 관행 · 3기 V자 편대 고착"
+              },
+              {
+                "비교 항목": "조종사 양성 · 순환 체계",
+                "독일 (DE)": "초기 최정예 → 말기 연료 고갈(80~110h)·순환 부재",
+                "프랑스 (FR)": "살롱 공군사관학교 초기 · EAA 보급 병목",
+                "영국 (GB)": "영연방 BCATP(13만+ 양성) + 출격 투어 순환제",
+                "미국 (US)": "19만+ 대량 양성(300~400h+) + 투어 순환제",
+                "일본 (JP)": "초기 장인형 최정예 → 교관 순환 부재·연료 고갈 붕괴",
+                "이탈리아 (IT)": "카세르타 곡예비행 엘리트 → 연료/기체 부족으로 대량 양성·순환제 부재"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      }
+    ],
+    "items": [],
+    "summary": {
+      "total_sections": 12,
+      "by_role": {
+        "doctrine_theory": 2,
+        "command_and_training": 2,
+        "failure_cases": 3,
+        "theory_vs_practice_gap": 3,
+        "general": 2
+      },
+      "total_tables": 4
+    }
+  }
+}

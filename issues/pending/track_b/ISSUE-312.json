@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-312",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part1",
+  "topic": "1944년 V-1 비행폭탄 기종별 요격 격추 수 및 Tempest V·Spitfire XIV의 독일 Me 262 격추 교차검증",
+  "detail": "1944년 V-1 요격 추계(Tempest V ~638발 · Mosquito ~428발 · Spitfire XIV ~300발 · Meteor 13~14발) 및 1944~45년 Tempest V(약 20기)·Spitfire XIV의 Me 262 격추·본토항공전 Hurricane/Spitfire 격추 비율(60% vs 35~40%)을 2차 문헌(P1-S4·P1-S6·P1-S7) 기준으로 수록",
+  "method": "Air Ministry 전투보고서(TNA Kew AIR 27) 및 루프트바페 일자별 손실 장부 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-312_verified.md"
+}

@@ -1,0 +1,327 @@
+{
+  "doc_id": "IT_16-industrial-centers-start",
+  "seq": 126,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/16-industrial-centers-start.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_16-industrial-centers-start",
+      "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "b9c48aebbd23b682"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-828",
+      "doc_id": "IT_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-828:** ISTAT 《Censimento industriale e commerciale 1937–1939》(S1)의 주별·현별(밀라노·토리노·제노바·라스페치아·브레시아·트리에스테·베네치아·나폴리·테르니·볼로냐·피옴비노·타란토·볼차노) 금속·기계·조선·화학·항공 부문 정확한 직접 고용 인원 및 마력(HP) 원표 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-829",
+      "doc_id": "IT_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-829:** 전시생산차관부(Fabbriguerra) 지정 '군수 보조공장(Stabilimenti ausiliari)' 전체 목록 및 1940년 6월 개전 시점 기준 FIAT 미라피오리·RIV 빌라르 페로사·Ansaldo·Breda·OTO·CRDA·Terni·BPD 콜레페로의 공장별 상시 고용·월간 생산능력 원표(S2·S4·S5) 직접 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-830",
+      "doc_id": "IT_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S6",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-830:** 1940년 6월 개전 시점 기준 미완공·가동 전 거점군(SAIGS 페라라·테르니 합성고무 공장, Alfa Romeo 포밀리아노 다르코 신공장, Ilva 제노바 코르닐리아노 '오스카 시니갈리아' 일관제철소, S4·S6·S7)의 정확한 착공일·초도 출하일·설비 투자액 원문 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-831",
+      "doc_id": "IT_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-831:** 영국 경제전부(MEW) 및 연합군 정보당국의 1940년 이탈리아 주요 공업 표적 우선순위 평가 문건(S8), 15개 본토 공업단지별 1940-06 기준 정량 수치와 1945-04 종전 시점(IT_17) 비교 연계 정합성 및 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Censimento industriale e commerciale 1937–1939 & Annuario Statistico Italiano (1938~1941)",
+      "author": "ISTAT (Istituto Centrale di Statistica)",
+      "date": "1938~1942",
+      "url_or_id": "ISTAT (Roma) 공식 간행물",
+      "locator": "1937~39 주별·업종별 공업 고용(총 437만 명, 롬바르디아·피에몬테·리구리아 비중), 제철·알루미늄·광업 지역별 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Censimento industriale e commerciale 1937–1939 & Annuario Statistico Italiano (1938~1941)",
+        "작성 주체": "ISTAT (Istituto Centrale di Statistica)",
+        "작성일": "1938~1942",
+        "URL 또는 식별자": "ISTAT (Roma) 공식 간행물",
+        "페이지·표·문서번호": "1937~39 주별·업종별 공업 고용(총 437만 명, 롬바르디아·피에몬테·리구리아 비중), 제철·알루미늄·광업 지역별 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "L'industria italiana nella Seconda guerra mondiale & La preparazione economica dell'Italia",
+      "author": "Valerio Castronovo / Fortunato Minniti / Carlo Favagrossa",
+      "date": "1946 / 1978~2000",
+      "url_or_id": "Rizzoli / FrancoAngeli / Einaudi",
+      "locator": "Fabbriguerra 동원 대상 보조공장(Stabilimenti ausiliari) 지역 분포, FIAT·Ansaldo·Breda·Terni·BPD 고용 및 생산능력 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "L'industria italiana nella Seconda guerra mondiale & La preparazione economica dell'Italia",
+        "작성 주체": "Valerio Castronovo / Fortunato Minniti / Carlo Favagrossa",
+        "작성일": "1946 / 1978~2000",
+        "URL 또는 식별자": "Rizzoli / FrancoAngeli / Einaudi",
+        "페이지·표·문서번호": "Fabbriguerra 동원 대상 보조공장(Stabilimenti ausiliari) 지역 분포, FIAT·Ansaldo·Breda·Terni·BPD 고용 및 생산능력 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Economic History of Italy 1860–1990 & The Economics of World War II: Italy",
+      "author": "Vera Zamagni / Gianni Toniolo",
+      "date": "1993 / 1998",
+      "url_or_id": "Oxford Univ. Press / Cambridge Univ. Press",
+      "locator": "북서부 산업삼각지대(밀라노·토리노·제노바) 55~65% 비중, 남북 공업 이중구조, IRI 산하 기업 및 자급자족(Autarchia) 설비 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Economic History of Italy 1860–1990 & The Economics of World War II: Italy",
+        "작성 주체": "Vera Zamagni / Gianni Toniolo",
+        "작성일": "1993 / 1998",
+        "URL 또는 식별자": "Oxford Univ. Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "북서부 산업삼각지대(밀라노·토리노·제노바) 55~65% 비중, 남북 공업 이중구조, IRI 산하 기업 및 자급자족(Autarchia) 설비 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Storia della FIAT · Storia dell'Ansaldo · La Breda · L'industria aeronautica italiana (1935–1945)",
+      "author": "Valerio Castronovo / Giorgio Mori / Curami & Rastelli",
+      "date": "1977~2005",
+      "url_or_id": "Rizzoli / Laterza / Einaudi",
+      "locator": "FIAT Mirafiori(1939-05 준공)·RIV 볼베어링(70%+)·Breda 세스토/브레시아·Alfa Romeo Portello/Pomigliano·Reggiane·Beretta·BPD 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Storia della FIAT · Storia dell'Ansaldo · La Breda · L'industria aeronautica italiana (1935–1945)",
+        "작성 주체": "Valerio Castronovo / Giorgio Mori / Curami & Rastelli",
+        "작성일": "1977~2005",
+        "URL 또는 식별자": "Rizzoli / Laterza / Einaudi",
+        "페이지·표·문서번호": "FIAT Mirafiori(1939-05 준공)·RIV 볼베어링(70%+)·Breda 세스토/브레시아·Alfa Romeo Portello/Pomigliano·Reggiane·Beretta·BPD 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (조선소·공창편) & I cantieri navali italiani",
+      "author": "Ufficio Storico Marina Militare (USMM) / Erminio Bagnasco / Giorgio Giorgerini",
+      "date": "1960s~2000s",
+      "url_or_id": "USMM / Albertelli / Mursia",
+      "locator": "제노바 Ansaldo·라스페치아 OTO/공창·트리에스테/몬팔코네 CRDA·피우메 Whitehead·나폴리 Navalmeccanica·타란토 공창/토시·팔레르모 조선소 제원 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (조선소·공창편) & I cantieri navali italiani",
+        "작성 주체": "Ufficio Storico Marina Militare (USMM) / Erminio Bagnasco / Giorgio Giorgerini",
+        "작성일": "1960s~2000s",
+        "URL 또는 식별자": "USMM / Albertelli / Mursia",
+        "페이지·표·문서번호": "제노바 Ansaldo·라스페치아 OTO/공창·트리에스테/몬팔코네 CRDA·피우메 Whitehead·나폴리 Navalmeccanica·타란토 공창/토시·팔레르모 조선소 제원 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Il sistema siderurgico italiano (Finsider · Ilva · Terni · Falck · Cogne) & L'industria dell'alluminio",
+      "author": "Franco Bonelli / Gian Lupo Osti / Rolf Petri / Marco Bertilorenzi",
+      "date": "1975~2015",
+      "url_or_id": "Einaudi / Il Mulino / Routledge",
+      "locator": "Ilva 바뇰리·피옴비노·세르볼라·코르닐리아노(시니갈리아 미완), Terni 장갑판/화포, Falck, Cogne, INA/SAVA 포르토 마르게라·볼차노·모리 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Il sistema siderurgico italiano (Finsider · Ilva · Terni · Falck · Cogne) & L'industria dell'alluminio",
+        "작성 주체": "Franco Bonelli / Gian Lupo Osti / Rolf Petri / Marco Bertilorenzi",
+        "작성일": "1975~2015",
+        "URL 또는 식별자": "Einaudi / Il Mulino / Routledge",
+        "페이지·표·문서번호": "Ilva 바뇰리·피옴비노·세르볼라·코르닐리아노(시니갈리아 미완), Terni 장갑판/화포, Falck, Cogne, INA/SAVA 포르토 마르게라·볼차노·모리 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "L'industria chimica e della gomma sintetica (Montecatini · Pirelli · SAIGS · ANIC) & L'Italia coloniale",
+      "author": "Franco Amatori / Bruno Bezza / Nicola Labanca",
+      "date": "1990~2002",
+      "url_or_id": "Laterza / Il Mulino",
+      "locator": "SAIGS 페라라(1942 가동)·테르니 착공 시점, ANIC 바리·리보르노 정유, 알바니아 데볼리·불키저 및 식민지 경정비 설비 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "L'industria chimica e della gomma sintetica (Montecatini · Pirelli · SAIGS · ANIC) & L'Italia coloniale",
+        "작성 주체": "Franco Amatori / Bruno Bezza / Nicola Labanca",
+        "작성일": "1990~2002",
+        "URL 또는 식별자": "Laterza / Il Mulino",
+        "페이지·표·문서번호": "SAIGS 페라라(1942 가동)·테르니 착공 시점, ANIC 바리·리보르노 정유, 알바니아 데볼리·불키저 및 식민지 경정비 설비 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Strategic Air Offensive Against Germany & Italy (1940–1945) & RAF Bomber Command War Diaries",
+      "author": "Charles Webster & Noble Frankland / Martin Middlebrook / Marco Gioannini & Giulio Massobrio",
+      "date": "1961 / 2007",
+      "url_or_id": "HMSO / Rizzoli",
+      "locator": "1940-06-11 토리노·제노바 최초 폭격, 1941-02 제노바 함포 포격 및 영국 경제전부(MEW) 이탈리아 표적 공업단지 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Strategic Air Offensive Against Germany & Italy (1940–1945) & RAF Bomber Command War Diaries",
+        "작성 주체": "Charles Webster & Noble Frankland / Martin Middlebrook / Marco Gioannini & Giulio Massobrio",
+        "작성일": "1961 / 2007",
+        "URL 또는 식별자": "HMSO / Rizzoli",
+        "페이지·표·문서번호": "1940-06-11 토리노·제노바 최초 폭격, 1941-02 제노바 함포 포격 및 영국 경제전부(MEW) 이탈리아 표적 공업단지 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "International Historical Statistics: Europe 1750–2005 & Comparative Industrial Mobilization in WWII",
+      "author": "B. R. Mitchell / Mark Harrison (편집)",
+      "date": "1998 / 2007",
+      "url_or_id": "Palgrave Macmillan / Cambridge Univ. Press",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 조강·항공기·중공업 고용 절대 규모 비교 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1jBhh_4dvXxcFH9qFBqIb5ghvPT0K1CTn_ryuMKcqUGA/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "International Historical Statistics: Europe 1750–2005 & Comparative Industrial Mobilization in WWII",
+        "작성 주체": "B. R. Mitchell / Mark Harrison (편집)",
+        "작성일": "1998 / 2007",
+        "URL 또는 식별자": "Palgrave Macmillan / Cambridge Univ. Press",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 조강·항공기·중공업 고용 절대 규모 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

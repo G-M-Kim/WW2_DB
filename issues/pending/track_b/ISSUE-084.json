@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-084",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_08-political-personnel_part1",
+  "topic": "자우켈 강제노동 징발 규모(500만 vs 1,200만+), 토트 추락 사고 및 시라흐 빈 유대인 추방 통계 검증",
+  "detail": "자우켈 직접 징발 약 500만 명(자발 20만 미만) vs 전시 독일 전체 강제노동·포로 누적 약 1,200만~1,350만 명; 1942-02-08 프리츠 토트 항공기 추락 사고 조사 기록; 시라흐 빈 유대인 추방 약 6만~6.5만 명 통계 1차 원문 대조 미완료",
+  "method": "집계 시기(1942-03 이후 vs 1939~1945 전체) 및 포로·수용소 인원 포함 범위 차이. IMT 증거문서 및 독일 노동부·오스트리아 유대인 추방 원표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-084_verified.md"
+}

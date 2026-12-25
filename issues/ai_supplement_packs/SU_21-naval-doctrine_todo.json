@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_21-naval-doctrine",
+  "seq": 153,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:51Z",
+  "source_parts": [
+    {
+      "title": "SU_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "f187b3c5d65de725"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-976",
+      "doc_id": "SU_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-976] (원문검증필요) S1~S16 수록 2차 인용 학술서(Åselius·Herrick·Rohwer/Monakov·Mitchell·Achkasov/Pavlovich·Platonov·Morozov·Forczyk·Abramov·Woodman·Grooss·Russell·Glantz)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-977",
+      "doc_id": "SU_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-977] (수치불일치) 소련 잠수함대 전시 최종 확인 격침 척수·톤수(구소련 ~320~350척 vs 현대 ~128~158척/32~45만 GRT), 해군항공대 전과 비중(60~65%+), 1941~45 해군 상륙작전 정확 횟수(110~114회) 및 해군보병 지상 차출 총인원(40만 vs 50만 명) 1차 원장 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-978",
+      "doc_id": "SU_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-978] (아카이브검증필요) TsVMA(러시아 중앙해군문서보관소 가치나, Fond 2·88·108) 소장 БУМС-30·БУМС-37·НМО-40·БН-43/44 교범 원문, 1941-06-21/22 준비태세 1호 발령 전문 및 1943-10 스타브카 대형함 출격 금지 지령 원문 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Red Fleet: The Soviet Navy 1917–1941 / Soviet Naval Doctrine",
+      "author": "Gunnar Åselius / Robert Waring Herrick",
+      "date": "2005 / 1968",
+      "url_or_id": "Routledge / Naval Institute Press",
+      "locator": "고전학파(제르베)·청년학파(알렉산드로프·루드리·두셰노프)·БУМС-30/37 교범 및 대숙청 해군 교리 단절 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Red Fleet: The Soviet Navy 1917–1941 / Soviet Naval Doctrine",
+        "작성 주체": "Gunnar Åselius / Robert Waring Herrick",
+        "작성일": "2005 / 1968",
+        "URL 또는 식별자": "Routledge / Naval Institute Press",
+        "페이지·표·문서번호": "고전학파(제르베)·청년학파(알렉산드로프·루드리·두셰노프)·БУМС-30/37 교범 및 대숙청 해군 교리 단절 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Stalin's Ocean-going Fleet: Soviet Naval Strategy and Shipbuilding Programmes, 1935–1953",
+      "author": "Jürgen Rohwer, Mikhail S. Monakov",
+      "date": "2001",
+      "url_or_id": "Frank Cass",
+      "locator": "1936~41 스탈린 '대양함대(Большой флот)' 급선회, 소비에츠키 소유즈급 건조 자원 왜곡 및 НМО-40 교범 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Stalin's Ocean-going Fleet: Soviet Naval Strategy and Shipbuilding Programmes, 1935–1953",
+        "작성 주체": "Jürgen Rohwer, Mikhail S. Monakov",
+        "작성일": "2001",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "1936~41 스탈린 '대양함대(Большой флот)' 급선회, 소비에츠키 소유즈급 건조 자원 왜곡 및 НМО-40 교범 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Soviet Navy at War, 1941–1945 / Накануне (쿠즈네초프 회고록)",
+      "author": "Donald Mitchell / N. G. Kuznetsov",
+      "date": "1974 / 1966",
+      "url_or_id": "Macmillan / Voenizdat",
+      "locator": "1937-12 해군인민위원부 독립, 대숙청 해군 피해(장교 ~3,000명+), 1941-06-22 쿠즈네초프 '준비태세 1호' 발령 경위 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Soviet Navy at War, 1941–1945 / Накануне (쿠즈네초프 회고록)",
+        "작성 주체": "Donald Mitchell / N. G. Kuznetsov",
+        "작성일": "1974 / 1966",
+        "URL 또는 식별자": "Macmillan / Voenizdat",
+        "페이지·표·문서번호": "1937-12 해군인민위원부 독립, 대숙청 해군 피해(장교 ~3,000명+), 1941-06-22 쿠즈네초프 '준비태세 1호' 발령 경위 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Soviet Naval Operations in the Great Patriotic War, 1941–1945",
+      "author": "V. I. Achkasov, N. B. Pavlovich",
+      "date": "1981",
+      "url_or_id": "Naval Institute Press",
+      "locator": "소련 해군 5대 전시 작전 교리, 육군 전선군 OPCON 배속, 110+회 상륙작전, 1943-10 대형함 출격 금지령 및 랜드리스 장비 도입 총람 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Soviet Naval Operations in the Great Patriotic War, 1941–1945",
+        "작성 주체": "V. I. Achkasov, N. B. Pavlovich",
+        "작성일": "1981",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "소련 해군 5대 전시 작전 교리, 육군 전선군 OPCON 배속, 110+회 상륙작전, 1943-10 대형함 출격 금지령 및 랜드리스 장비 도입 총람 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Russian Fleet, 1914–1917 & Soviet Navy in WWII / Балтийский флот",
+      "author": "René Greger / V. F. Tributs, A. V. Platonov",
+      "date": "1972 / 2004",
+      "url_or_id": "Ian Allan / Eksmo",
+      "locator": "1941-08 탈린 철수 대참사(225척 중 ~62척 침몰), 레닌그라드 함포 지원, 해군보병 40~50만 차출 및 지휘 체계 변천 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Russian Fleet, 1914–1917 & Soviet Navy in WWII / Балтийский флот",
+        "작성 주체": "René Greger / V. F. Tributs, A. V. Platonov",
+        "작성일": "1972 / 2004",
+        "URL 또는 식별자": "Ian Allan / Eksmo",
+        "페이지·표·문서번호": "1941-08 탈린 철수 대참사(225척 중 ~62척 침몰), 레닌그라드 함포 지원, 해군보병 40~50만 차출 및 지휘 체계 변천 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Soviet Submarines of World War II / Подводные лодки ВМФ СССР в ВОВ",
+      "author": "Mikhail Morozov, A. V. Platonov",
+      "date": "2005 / 2010",
+      "url_or_id": "Yauza / Eksmo",
+      "locator": "소련 잠수함 교리(고정 구역 → 자유 사냥), 발트해 S-13·L-3 작전 및 전시 잠수함 최종 격침 전과 탈냉전 아카이브 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Soviet Submarines of World War II / Подводные лодки ВМФ СССР в ВОВ",
+        "작성 주체": "Mikhail Morozov, A. V. Platonov",
+        "작성일": "2005 / 2010",
+        "URL 또는 식별자": "Yauza / Eksmo",
+        "페이지·표·문서번호": "소련 잠수함 교리(고정 구역 → 자유 사냥), 발트해 S-13·L-3 작전 및 전시 잠수함 최종 격침 전과 탈냉전 아카이브 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "War in the Black Sea 1941–1944 / Черноморский флот",
+      "author": "Robert Forczyk / G. I. Vaneev",
+      "date": "2022 / 1989",
+      "url_or_id": "Osprey / Voenizdat",
+      "locator": "1941 오데사 철수, 1941-12 케르치-페오도시야 상륙, 1943-10-06 하리코프 등 구축함 3척 격침 및 스탈린 대형함 출격 금지령 경위 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "War in the Black Sea 1941–1944 / Черноморский флот",
+        "작성 주체": "Robert Forczyk / G. I. Vaneev",
+        "작성일": "2022 / 1989",
+        "URL 또는 식별자": "Osprey / Voenizdat",
+        "페이지·표·문서번호": "1941 오데사 철수, 1941-12 케르치-페오도시야 상륙, 1943-10-06 하리코프 등 구축함 3척 격침 및 스탈린 대형함 출격 금지령 경위 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Морская пехота в Великой Отечественной войне (소련 해군보병 전사)",
+      "author": "V. A. Abramov",
+      "date": "2005",
+      "url_or_id": "Eksmo (Москва)",
+      "locator": "1941~45 해군보병·해군소총여단 40여 개 편성(40~50만 명 지상전 차출) 및 모스크바·세바스토폴·스탈린그라드·노보로시스크 교리 운용 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Морская пехота в Великой Отечественной войне (소련 해군보병 전사)",
+        "작성 주체": "V. A. Abramov",
+        "작성일": "2005",
+        "URL 또는 식별자": "Eksmo (Москва)",
+        "페이지·표·문서번호": "1941~45 해군보병·해군소총여단 40여 개 편성(40~50만 명 지상전 차출) 및 모스크바·세바스토폴·스탈린그라드·노보로시스크 교리 운용 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Arctic Convoys 1941–1945 / Северный флот в ВОВ",
+      "author": "Richard Woodman / A. G. Golovko",
+      "date": "1994 / 1960",
+      "url_or_id": "John Murray / Voenizdat",
+      "locator": "북극해 호송선단(PQ/JW ~811척) 영국-소련 합동 호위 분담, 랜드리스 소나/레이더·함정 인도 및 1944-10 리나하마리 상륙작전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Arctic Convoys 1941–1945 / Северный флот в ВОВ",
+        "작성 주체": "Richard Woodman / A. G. Golovko",
+        "작성일": "1994 / 1960",
+        "URL 또는 식별자": "John Murray / Voenizdat",
+        "페이지·표·문서번호": "북극해 호송선단(PQ/JW ~811척) 영국-소련 합동 호위 분담, 랜드리스 소나/레이더·함정 인도 및 1944-10 리나하마리 상륙작전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Soviet Amphibious Operations in World War II (1941–1945)",
+      "author": "Charles B. Atwater / E. P. Abramov",
+      "date": "1995 / 2008",
+      "url_or_id": "Naval War College / Veche",
+      "locator": "소련 해군 110여 회 연안 강습 상륙 교리(케르치·노보로시스크·문준트·사할린·쿠릴) 및 전용 상륙정 부족 극복·실패 요인 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Soviet Amphibious Operations in World War II (1941–1945)",
+        "작성 주체": "Charles B. Atwater / E. P. Abramov",
+        "작성일": "1995 / 2008",
+        "URL 또는 식별자": "Naval War College / Veche",
+        "페이지·표·문서번호": "소련 해군 110여 회 연안 강습 상륙 교리(케르치·노보로시스크·문준트·사할린·쿠릴) 및 전용 상륙정 부족 극복·실패 요인 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Soviet Naval Aviation in World War II (해군항공대 대함 타격 교리)",
+      "author": "M. Morozov / V. I. Minakov",
+      "date": "2010 / 1985",
+      "url_or_id": "Yauza / Voenizdat",
+      "locator": "지상발진 해군항공대(Il-2 저공 스킵폭격·A-20G·Pe-2·Il-4 뇌격)가 소련 해군 전체 격침 전과의 60~65% 이상을 달성한 교리·전술 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Soviet Naval Aviation in World War II (해군항공대 대함 타격 교리)",
+        "작성 주체": "M. Morozov / V. I. Minakov",
+        "작성일": "2010 / 1985",
+        "URL 또는 식별자": "Yauza / Voenizdat",
+        "페이지·표·문서번호": "지상발진 해군항공대(Il-2 저공 스킵폭격·A-20G·Pe-2·Il-4 뇌격)가 소련 해군 전체 격침 전과의 60~65% 이상을 달성한 교리·전술 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The Baltic Sea in World War II / Submarines of the Red Navy",
+      "author": "Poul Grooss / Claude Huan",
+      "date": "2017 / 1991",
+      "url_or_id": "Seaforth / Marines",
+      "locator": "1943~44 독일-핀란드 핀란드만 대잠망·기뢰 장벽('나스호른/발로스')에 의한 발트 잠수함 완전 봉쇄 및 S-13 구스틀로프 격침 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The Baltic Sea in World War II / Submarines of the Red Navy",
+        "작성 주체": "Poul Grooss / Claude Huan",
+        "작성일": "2017 / 1991",
+        "URL 또는 식별자": "Seaforth / Marines",
+        "페이지·표·문서번호": "1943~44 독일-핀란드 핀란드만 대잠망·기뢰 장벽('나스호른/발로스')에 의한 발트 잠수함 완전 봉쇄 및 S-13 구스틀로프 격침 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Речные флотилии СССР в Великой Отечественной войне (소련 하천 소함대 전사)",
+      "author": "A. B. Shirokorad",
+      "date": "2005",
+      "url_or_id": "Veche",
+      "locator": "볼가·드네프르·다뉴브·아무르 하천 소함대 장갑포정(1124/1125형)·모니터함 합동 도하 및 화력 지원 교리 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Речные флотилии СССР в Великой Отечественной войне (소련 하천 소함대 전사)",
+        "작성 주체": "A. B. Shirokorad",
+        "작성일": "2005",
+        "URL 또는 식별자": "Veche",
+        "페이지·표·문서번호": "볼가·드네프르·다뉴브·아무르 하천 소함대 장갑포정(1124/1125형)·모니터함 합동 도하 및 화력 지원 교리 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "Project Hula: Secret Soviet-American Cooperation in the War Against Japan / August Storm",
+      "author": "Richard A. Russell / David M. Glantz",
+      "date": "1997 / 2003",
+      "url_or_id": "Naval Historical Center / Frank Cass",
+      "locator": "1945년 미국 '프로젝트 훌라'(상륙정 LCI 30척·소해함·호위함 인도 및 승조원 훈련) 및 1945-08 한반도·남사할린·쿠릴 상륙작전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "Project Hula: Secret Soviet-American Cooperation in the War Against Japan / August Storm",
+        "작성 주체": "Richard A. Russell / David M. Glantz",
+        "작성일": "1997 / 2003",
+        "URL 또는 식별자": "Naval Historical Center / Frank Cass",
+        "페이지·표·문서번호": "1945년 미국 '프로젝트 훌라'(상륙정 LCI 30척·소해함·호위함 인도 및 승조원 훈련) 및 1945-08 한반도·남사할린·쿠릴 상륙작전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Tragedy of the Baltic Fleet (탈린 철수 및 발트 기뢰전)",
+      "author": "A. V. Platonov / Jürgen Rohwer",
+      "date": "2004 / 2005",
+      "url_or_id": "Eksmo / Naval Institute Press",
+      "locator": "1941-08 유민다 기뢰원 탈린 철수 참사 정밀 손실 집계 및 소련 해군 소해전 교리 한계 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Tragedy of the Baltic Fleet (탈린 철수 및 발트 기뢰전)",
+        "작성 주체": "A. V. Platonov / Jürgen Rohwer",
+        "작성일": "2004 / 2005",
+        "URL 또는 식별자": "Eksmo / Naval Institute Press",
+        "페이지·표·문서번호": "1941-08 유민다 기뢰원 탈린 철수 참사 정밀 손실 집계 및 소련 해군 소해전 교리 한계 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 중앙해군문서보관소 (ЦВМА / TsVMA — 가치나 소장 БУМС-30/37 · НМО-40 · БН-43/44 원문 및 스타브카 1943-10 대형함 출격 금지 지령)",
+      "author": "TsVMA (Гатчина)",
+      "date": "1930~1945",
+      "url_or_id": "TsVMA Fond 2 · 88 · 108 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "БУМС-30/37·НМО-40·БН-43/44 원문 조항, 1941-06-21/22 준비태세 1호 발령 전문 및 1943-10 스타브카 대형함 출격 제한 지령 원문 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1cVA5eSgKWQJw2xdv311azrnxBedzdGCxV0Xgdus6dYI/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 중앙해군문서보관소 (ЦВМА / TsVMA — 가치나 소장 БУМС-30/37 · НМО-40 · БН-43/44 원문 및 스타브카 1943-10 대형함 출격 금지 지령)",
+        "작성 주체": "TsVMA (Гатчина)",
+        "작성일": "1930~1945",
+        "URL 또는 식별자": "TsVMA Fond 2 · 88 · 108 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "БУМС-30/37·НМО-40·БН-43/44 원문 조항, 1941-06-21/22 준비태세 1호 발령 전문 및 1943-10 스타브카 대형함 출격 제한 지령 원문 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

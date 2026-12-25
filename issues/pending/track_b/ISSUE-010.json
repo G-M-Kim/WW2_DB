@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-010",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "StuG III Ausf. G·Tiger I 동맹국·중립국 공여 및 수출 수량 교차검증",
+  "detail": "핀란드(StuG III G 59대), 헝가리(Tiger I 소수 등), 루마니아, 불가리아, 이탈리아, 스페인(StuG III G 10대) 등 인도 대수·시기의 1차 사료 교차검증 미완료",
+  "method": "독일 외무부·육군병기국 인도 장부 및 수령국 공식 전사 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-010_verified.md"
+}

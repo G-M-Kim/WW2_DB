@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-150",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_22-air-doctrine",
+  "topic": "영국 본토 항공전·바르바로사 첫날·스탈린그라드 공수·보덴플라테 작전 손실 통계 편차 검증",
+  "detail": "영국전 독일 1,733~1,887기 vs RAF 1,023~1,547기, 바르바로사 첫날 소련 1,811 vs ~1,200기, 스탈린그라드 공수 90~117t/일·손실 488~495기, 보덴플라테 독일 손실 280~300기(아군 대공포 오사 비율) 편차 확인",
+  "method": "MGFA Bd. 2·4·6·7(S2)·Murray(S3)·TsAMO 및 작전상보 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-150_verified.md"
+}

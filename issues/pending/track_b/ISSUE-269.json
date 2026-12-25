@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-269",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_19-naval-bases-start",
+  "topic": "1939-09-03 개전 당일 브레스트·툴롱·비제르트·다카르·사이공·베이루트별 주둔 함정 편성표(OB) 및 해외 중유 비축량 대조",
+  "detail": "1939-09 취역 전력(전함 7·항모 1·중순양함 7·경순양함 11·잠수함 77~78척 등) 및 기지별 주둔 전대 배치를 2차 해군사 문헌 기준으로 수록; 해외 기지(디에고-수아레스·사이공·지부티·포르드프랑스) 중유 비축량 미확정",
+  "method": "SHD Marine 1939-09-03 Liste de la Flotte 및 해외 해군관구 군수 보고서 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/france/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-269_verified.md"
+}

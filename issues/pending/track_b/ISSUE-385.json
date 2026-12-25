@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-385",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_14-territory",
+  "topic": "1945 독일·오스트리아 영국 점령지(British Zone) 경계 의정서 및 동남아 SEAC 임시 진주 경계 대조",
+  "detail": "1944~45 유럽자문위원회(EAC) 의정서·포츠담 협정 독일 영국 점령지(약 97,700km²·1946 프로이센 해체)·오스트리아 영국 점령지 및 1945-09 동남아 SEAC 임시 진주(인도차이나 남부·네덜란드령 동인도) 작전 경계선 원문 미대조",
+  "method": "TNA Kew(FO 1030, S6·S7) 및 UK Military Series(S5) 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-385_verified.md"
+}

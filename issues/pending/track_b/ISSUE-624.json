@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-624",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_05-infantry-equipment_part3",
+  "topic": "30년식 총검·95식 군도·4식 도자기 수류탄·전시 소총탄·화염방사기 생산량 및 전몰자 아사·병사 비율 대조",
+  "detail": "30년식 총검(700~840만+ 정)·95식 군도(10~12만 자루), 4식 도자기 수류탄(수십만~수백만 발)·전시 소총탄(30~40억 발)·93/100식 화염방사기(2,000~3,000기) 생산량 및 일본군 전몰자 중 아사·풍토병 비율(후생성 공식 vs 후지와라 약 60%+/140만 명) 편차",
+  "method": "전국 중소 도예·민간 하청업체 분산 제작 원장 소실, 1897~1936 평시 비축분 분리 기준 및 전사·전병사 사인 분류 관행 차이 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/japan/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-624_verified.md"
+}

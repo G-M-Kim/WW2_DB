@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-780",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part1",
+  "topic": "IT_07 Part 1 수록 최고군령부·육군 지휘관 16개 항목(26명) 공식 아카이브 사진 식별자 조회",
+  "detail": "Part 1 인물표 수록 바돌리오·카발레로·암브로시오·그라치아니·로아타·메세·아오스타 공작 등 16개 항목(26명) 공식 아카이브 사진 식별자 미기입 상태",
+  "method": "AUSSME·Archivio Storico Istituto Luce·IWM·Bundesarchiv·NARA·Museo Nazionale Storico degli Alpini 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-780_verified.md"
+}

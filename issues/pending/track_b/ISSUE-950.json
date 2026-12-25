@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-950",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_12-population",
+  "topic": "1939 인구조사 조작 폭·1941.6 개전 총인구·군인 회복불능 손실·오스트아르바이터 미귀환자·레닌그라드/벨라루스 민간 손실 불일치",
+  "detail": "1939 인구조사 조작 폭(170만 vs 300만); 1941.6.22 총인구(ADKh 1억 9,670만 vs 1억 9,410만~1억 9,870만); 총 인명손실(2,660~2,700만 표준 vs 출생결손 혼입 3,800~4,100만+); 군인 회복불능 손실(크리보셰예프 866.8만 vs 확장 1,000~1,140만, 포로 사망 180만 vs 330만); 오스트아르바이터 사망(216만) 중 미귀환 난민 분리; 레닌그라드(63.2만 vs 80~100만+)·벨라루스(220만 vs 230~300만) 손실 추산 차이",
+  "method": "RGAE(Fond 1562)·GARF(ЧГК R-7021)·TsAMO RF 및 독일 WASt/BA-MA 포로 통계 1차 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/12-population.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-950_verified.md"
+}

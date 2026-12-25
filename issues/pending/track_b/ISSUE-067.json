@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-067",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_06-essential-technology_part2",
+  "topic": "V-2 미텔바우-도라 강제노동 희생자 추산 및 Fritz X·Hs 293·G7es 연합군 함정 손실 대조 검증",
+  "detail": "V-2 피격 사망 약 7,000~9,000명 vs 미텔바우-도라 강제노동 희생 약 12,000~20,000명; G7es T5 당대 과대 주장 vs 연합군 교차검증 약 30~45척 격침",
+  "method": "미텔바우-도라 기념관·전범재판 기록 및 영·미 해군 공식 손실 대조표 1차 사료 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/germany/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-067_verified.md"
+}

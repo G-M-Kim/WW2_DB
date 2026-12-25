@@ -1,0 +1,530 @@
+{
+  "doc_id": "DE_11-military-industry",
+  "seq": 11,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_11-military-industry_part1",
+      "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "7fe75b125d02f417"
+    },
+    {
+      "title": "DE_11-military-industry_part2",
+      "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "7ae72257722ff247"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-101",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S3",
+        "P1-S1",
+        "P1-S4",
+        "P1-S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-101: Part 1 수록 주요 군수기업(크루프·라인메탈·연합제강·RHG·헨셸·MAN·마우저·다임러-벤츠·마이바흐·BMW·오펠·폭스바겐·슈코다·슈타이어 등)의 정확한 연도별 생산량·매출·강제노동자 통계에 대해 USSBS 보고서(P1-S6), NMT Case 5·Case 10 판결문(P1-S3) 및 기업사 원문(P1-S1, P1-S4, P1-S5) 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-102",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-102: 체코 점령지 3대 군수기업(Škoda, BMM, Waffenwerke Brünn) 및 프랑스 자동차 3사(Renault, Peugeot, Citroën)의 1940~1944년 대독 무기·차량 납품 정확한 연도별 수량 및 독일 전체 생산 대비 점유율 1차 원사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-103",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-103: 마이바흐(Maybach) 설계 전차·반궤도 엔진의 프리드리히스하펜 본사 생산분 대 외부 면허생산분(Auto Union, Nordbau 등) 정확한 구분 수치 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-104",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S2",
+        "P2-S3",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-104: Part 2 수록 항공(6)·조선(5)·화학/전기/광학/볼베어링(6)·특수 지하복합체(2) 총 19개 항목의 정확한 연도별 생산량·매출·강제노동자 통계에 대해 USSBS 보고서(P2-S5), Budraß(P2-S2), Hayes(P2-S3), Wagner(P2-S8) 원문 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-105",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-105: 뉘른베르크 후속 군사재판 NMT Case 4(폴 재판), Case 5(플릭 재판), Case 6(IG 파르벤 재판), Case 10(크루프 재판)의 공식 판결문(US GPO Green Series) 및 1951년 존 매클로이 미 고등판무관 사면 결정서 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-106",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-106: 함부르크 블롬 운트 포스·브레멘 Deschimag·킬 게르마니아·DWK·호발츠베르케 등 대형 조선소별 U-Boot 함형별(Type II/VII/IX/XXI/XXIII) 정확한 취역 대 진수 미취역 척수 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-107",
+      "doc_id": "DE_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-107: DE_11-military-industry_part1 상단 메타데이터 블록의 '연결 파트 목록' 및 '문서 상태'를 Part 2 완결(Completed) 상태에 맞춰 후속 링크 동기화 검토 필요 (기존 Part 1 본문 무손실 보존 원칙에 따라 별도 유지하며 Master Control에서 통합 매핑 관리)"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+      "author": "Adam Tooze",
+      "date": "2006",
+      "url_or_id": "Allen Lane / Penguin",
+      "locator": "독일 4개년 계획, 슈페어 군수 기적 재평가, 철강·기갑·차량 생산 및 강제노동 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+        "작성 주체": "Adam Tooze",
+        "작성일": "2006",
+        "URL 또는 식별자": "Allen Lane / Penguin",
+        "페이지·표·문서번호": "독일 4개년 계획, 슈페어 군수 기적 재평가, 철강·기갑·차량 생산 및 강제노동 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "War and Economy in the Third Reich",
+      "author": "Richard J. Overy",
+      "date": "1994",
+      "url_or_id": "Oxford Univ. Press",
+      "locator": "독일 전시 전환, 헤르만 괴링 국영제철소(RHG)·자동차·군수 합리화 분석 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "War and Economy in the Third Reich",
+        "작성 주체": "Richard J. Overy",
+        "작성일": "1994",
+        "URL 또는 식별자": "Oxford Univ. Press",
+        "페이지·표·문서번호": "독일 전시 전환, 헤르만 괴링 국영제철소(RHG)·자동차·군수 합리화 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Arms of Krupp, 1587–1968 & Krupp im 20. Jahrhundert / Trials of War Criminals before the NMT (Case 5 Flick, Case 10 Krupp)",
+      "author": "William Manchester / Lothar Gall (편) / US GPO (NMT)",
+      "date": "1968 / 2002 / 1950~1952",
+      "url_or_id": "Little, Brown / Siedler / NMT Green Series Vol. VI, IX",
+      "locator": "크루프·플릭 강제노동 규모, Lex Krupp(1943) 및 NMT Case 5·Case 10 판결문 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Arms of Krupp, 1587–1968 & Krupp im 20. Jahrhundert / Trials of War Criminals before the NMT (Case 5 Flick, Case 10 Krupp)",
+        "작성 주체": "William Manchester / Lothar Gall (편) / US GPO (NMT)",
+        "작성일": "1968 / 2002 / 1950~1952",
+        "URL 또는 식별자": "Little, Brown / Siedler / NMT Green Series Vol. VI, IX",
+        "페이지·표·문서번호": "크루프·플릭 강제노동 규모, Lex Krupp(1943) 및 NMT Case 5·Case 10 판결문 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Zwangsarbeit unter dem Hakenkreuz (하켄크로이츠 하의 강제노동) & Hitler's Foreign Workers",
+      "author": "Mark Spoerer / Ulrich Herbert",
+      "date": "2001 / 1997",
+      "url_or_id": "DVA / Cambridge Univ. Press",
+      "locator": "크루프·다임러-벤츠·BMW·폭스바겐·슈타이어 등 주요 군수기업별 강제노동자 동원 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Zwangsarbeit unter dem Hakenkreuz (하켄크로이츠 하의 강제노동) & Hitler's Foreign Workers",
+        "작성 주체": "Mark Spoerer / Ulrich Herbert",
+        "작성일": "2001 / 1997",
+        "URL 또는 식별자": "DVA / Cambridge Univ. Press",
+        "페이지·표·문서번호": "크루프·다임러-벤츠·BMW·폭스바겐·슈타이어 등 주요 군수기업별 강제노동자 동원 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Das Volkswagenwerk und seine Arbeiter im Dritten Reich & Daimler-Benz im Dritten Reich / BMW im Nationalsozialismus",
+      "author": "Hans Mommsen & Manfred Grieger / Bernard Bellon / Constanze Werner",
+      "date": "1996 / 1990 / 2006",
+      "url_or_id": "Econ / Oxford Univ. Press / Oldenbourg",
+      "locator": "폭스바겐·다임러-벤츠(Goldfisch 지하공장)·BMW(알라흐·다하우 부속 수용소) 기업사 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Das Volkswagenwerk und seine Arbeiter im Dritten Reich & Daimler-Benz im Dritten Reich / BMW im Nationalsozialismus",
+        "작성 주체": "Hans Mommsen & Manfred Grieger / Bernard Bellon / Constanze Werner",
+        "작성일": "1996 / 1990 / 2006",
+        "URL 또는 식별자": "Econ / Oxford Univ. Press / Oldenbourg",
+        "페이지·표·문서번호": "폭스바겐·다임러-벤츠(Goldfisch 지하공장)·BMW(알라흐·다하우 부속 수용소) 기업사 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The United States Strategic Bombing Survey (USSBS): Overall Report (European War) & Motor Vehicles / Tank Industry Reports",
+      "author": "USSBS (미국 전략폭격조사단)",
+      "date": "1945-09 ~ 1947",
+      "url_or_id": "US Government Printing Office",
+      "locator": "카셀 헨셸·프리드리히스하펜 마이바흐·브란덴부르크 오펠·베를린 Alkett·플젠 슈코다 폭격 피해 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The United States Strategic Bombing Survey (USSBS): Overall Report (European War) & Motor Vehicles / Tank Industry Reports",
+        "작성 주체": "USSBS (미국 전략폭격조사단)",
+        "작성일": "1945-09 ~ 1947",
+        "URL 또는 식별자": "US Government Printing Office",
+        "페이지·표·문서번호": "카셀 헨셸·프리드리히스하펜 마이바흐·브란덴부르크 오펠·베를린 Alkett·플젠 슈코다 폭격 피해 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "General Motors and the Nazis & Rheinmetall / Škoda / MAN 전시 기업사 연구",
+      "author": "Henry Ashby Turner Jr. / Christian Leitz 외",
+      "date": "2005 / 2004",
+      "url_or_id": "Yale Univ. Press / 학술서",
+      "locator": "오펠(GM) 전시 적성관리 경위 및 체코 슈코다·BMM·프랑스 자동차 3사 대독 납품 통계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "General Motors and the Nazis & Rheinmetall / Škoda / MAN 전시 기업사 연구",
+        "작성 주체": "Henry Ashby Turner Jr. / Christian Leitz 외",
+        "작성일": "2005 / 2004",
+        "URL 또는 식별자": "Yale Univ. Press / 학술서",
+        "페이지·표·문서번호": "오펠(GM) 전시 적성관리 경위 및 체코 슈코다·BMM·프랑스 자동차 3사 대독 납품 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The Wages of Destruction & War and Economy in the Third Reich",
+      "author": "Adam Tooze / Richard J. Overy",
+      "date": "2006 / 1994",
+      "url_or_id": "Allen Lane / Oxford Univ. Press",
+      "locator": "독일 항공기·조선·화학 생산 통계, 3단계 군수경제 전환 및 1944~45년 석유·교통망 붕괴 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The Wages of Destruction & War and Economy in the Third Reich",
+        "작성 주체": "Adam Tooze / Richard J. Overy",
+        "작성일": "2006 / 1994",
+        "URL 또는 식별자": "Allen Lane / Oxford Univ. Press",
+        "페이지·표·문서번호": "독일 항공기·조선·화학 생산 통계, 3단계 군수경제 전환 및 1944~45년 석유·교통망 붕괴 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Flugzeugindustrie und Luftrüstung in Deutschland 1918–1945 (독일 항공산업과 공군 군비)",
+      "author": "Lutz Budraß",
+      "date": "1998",
+      "url_or_id": "Droste Verlag",
+      "locator": "융커스 국유화·메서슈미트·하인켈·포케-불프·Jägerstab 분산 및 항공산업 강제노동 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Flugzeugindustrie und Luftrüstung in Deutschland 1918–1945 (독일 항공산업과 공군 군비)",
+        "작성 주체": "Lutz Budraß",
+        "작성일": "1998",
+        "URL 또는 식별자": "Droste Verlag",
+        "페이지·표·문서번호": "융커스 국유화·메서슈미트·하인켈·포케-불프·Jägerstab 분산 및 항공산업 강제노동 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Industry and Ideology: IG Farben in the Nazi Era & Hellish Business / EVZ 강제노동 연구",
+      "author": "Peter Hayes / Benjamin B. Ferencz",
+      "date": "1987 / 1979",
+      "url_or_id": "Cambridge Univ. Press / Harvard Univ. Press",
+      "locator": "IG 파르벤 4개년 계획·아우슈비츠-모노비츠(Buna IV) 사망 통계 및 전후 기업 배상 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Industry and Ideology: IG Farben in the Nazi Era & Hellish Business / EVZ 강제노동 연구",
+        "작성 주체": "Peter Hayes / Benjamin B. Ferencz",
+        "작성일": "1987 / 1979",
+        "URL 또는 식별자": "Cambridge Univ. Press / Harvard Univ. Press",
+        "페이지·표·문서번호": "IG 파르벤 4개년 계획·아우슈비츠-모노비츠(Buna IV) 사망 통계 및 전후 기업 배상 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 4 Pohl, Case 5 Flick, Case 6 IG Farben, Case 10 Krupp)",
+      "author": "US Government Printing Office (NMT)",
+      "date": "1950~1953",
+      "url_or_id": "NMT Green Series Vol. V, VI, VII~VIII, IX",
+      "locator": "3대 산업재판 및 SS WVHA 폴 재판 기소장·판결문·형량 및 1951년 매클로이 사면 기록 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 4 Pohl, Case 5 Flick, Case 6 IG Farben, Case 10 Krupp)",
+        "작성 주체": "US Government Printing Office (NMT)",
+        "작성일": "1950~1953",
+        "URL 또는 식별자": "NMT Green Series Vol. V, VI, VII~VIII, IX",
+        "페이지·표·문서번호": "3대 산업재판 및 SS WVHA 폴 재판 기소장·판결문·형량 및 1951년 매클로이 사면 기록 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The United States Strategic Bombing Survey (USSBS): Aircraft Division, Oil Division, Ball Bearing Industry & Overall Reports",
+      "author": "USSBS (미국 전략폭격조사단)",
+      "date": "1945-09 ~ 1947",
+      "url_or_id": "US Government Printing Office",
+      "locator": "슈바인푸르트 볼베어링 폭격 효과, IG 파르벤 합성석유 붕괴, 함부르크·킬·브레멘 조선소 피해 통계 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The United States Strategic Bombing Survey (USSBS): Aircraft Division, Oil Division, Ball Bearing Industry & Overall Reports",
+        "작성 주체": "USSBS (미국 전략폭격조사단)",
+        "작성일": "1945-09 ~ 1947",
+        "URL 또는 식별자": "US Government Printing Office",
+        "페이지·표·문서번호": "슈바인푸르트 볼베어링 폭격 효과, IG 파르벤 합성석유 붕괴, 함부르크·킬·브레멘 조선소 피해 통계 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Siemens im Nationalsozialismus / Robert Bosch und der doppelte Widerstand / Carl Zeiss 기업사 연구",
+      "author": "Wilfried Feldenkirchen / Joachim Scholtyseck / Rolf Walter",
+      "date": "1995 / 1999 / 2000",
+      "url_or_id": "Piper / C.H. Beck / Böhlau",
+      "locator": "지멘스(라벤스브뤼크 분공장)·보슈(저항 지원과 강제노동 양면성)·차이스 예나 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Siemens im Nationalsozialismus / Robert Bosch und der doppelte Widerstand / Carl Zeiss 기업사 연구",
+        "작성 주체": "Wilfried Feldenkirchen / Joachim Scholtyseck / Rolf Walter",
+        "작성일": "1995 / 1999 / 2000",
+        "URL 또는 식별자": "Piper / C.H. Beck / Böhlau",
+        "페이지·표·문서번호": "지멘스(라벤스브뤼크 분공장)·보슈(저항 지원과 강제노동 양면성)·차이스 예나 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Die deutschen U-Boot-Werften / Blohm & Voss & Der U-Boot-Bunker Valentin",
+      "author": "Eberhard Rössler / Marc Buggeln",
+      "date": "1980년대~2000년대 / 2010",
+      "url_or_id": "Bernard & Graefe / Wallstein",
+      "locator": "블롬 운트 포스·Deschimag·게르마니아·DWK 유보트 건조 척수 및 발렌틴 벙커 강제노동 희생 통계 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Die deutschen U-Boot-Werften / Blohm & Voss & Der U-Boot-Bunker Valentin",
+        "작성 주체": "Eberhard Rössler / Marc Buggeln",
+        "작성일": "1980년대~2000년대 / 2010",
+        "URL 또는 식별자": "Bernard & Graefe / Wallstein",
+        "페이지·표·문서번호": "블롬 운트 포스·Deschimag·게르마니아·DWK 유보트 건조 척수 및 발렌틴 벙커 강제노동 희생 통계 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Produktion des Todes: Das KZ Mittelbau-Dora & Vernichtung durch Arbeit (노동을 통한 절멸)",
+      "author": "Jens-Christian Wagner / Hermann Kaienburg",
+      "date": "2001 / 1990",
+      "url_or_id": "Wallstein / Dietz",
+      "locator": "미텔베르크 GmbH(V-2/V-1 지하생산)·SS DEST/DAW·Jägerstab 지하터널(B8 Bergkristall 등) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_11-military-industry_part2",
+        "drive_url": "https://docs.google.com/document/d/1T0ZoYSGI0DzIoxJcxSQzPiXjfasq2TG4Lvg8vpvPvDw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Produktion des Todes: Das KZ Mittelbau-Dora & Vernichtung durch Arbeit (노동을 통한 절멸)",
+        "작성 주체": "Jens-Christian Wagner / Hermann Kaienburg",
+        "작성일": "2001 / 1990",
+        "URL 또는 식별자": "Wallstein / Dietz",
+        "페이지·표·문서번호": "미텔베르크 GmbH(V-2/V-1 지하생산)·SS DEST/DAW·Jägerstab 지하터널(B8 Bergkristall 등) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-100",
+      "doc_id": "DE_11-military-industry",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_11-military-industry_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZjIMmmcmHnR9UN_94l3KuLJ-tANAkOqlS8iVJKlIFE8/edit"
+      }
+    }
+  ]
+}

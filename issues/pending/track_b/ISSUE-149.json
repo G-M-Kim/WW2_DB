@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-149",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_22-air-doctrine",
+  "topic": "루프트바페 조종사 훈련 비행시간(1939→1944)·1944년 항공기 증산(약 4만 대) vs 일선 가동률 괴리 원문 대조",
+  "detail": "1939년 250~300시간 → 1944년 말 80~110시간(전투기 전환 10~30시간 미만), 1944년 생산 39,807~40,593대 vs 하반기 일선 가동 전투기 1,500~2,500기 정체 및 항공유 월별 배급량 원문 미대조",
+  "method": "USSBS(S8)·Murray(S3)·BA-MA RL 2 원문 통계표 대조로 월별 조종사 손실/보충·비전투 사고율 정밀 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-149_verified.md"
+}

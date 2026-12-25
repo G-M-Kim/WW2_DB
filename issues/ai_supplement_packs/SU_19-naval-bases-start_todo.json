@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_19-naval-bases-start",
+  "seq": 151,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/19-naval-bases-start.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_19-naval-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "a8096ac1f583275c"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-970",
+      "doc_id": "SU_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-970] (원문검증필요) S1~S16 수록 2차 인용 학술서(Achkasov/Pavlovich·Rohwer/Monakov·Kuzin·Platonov·Tributs·Reid·Grooss·Lunde·Forczyk·Golovko·Woodman·Glantz·Shirokorad)의 세부 페이지·표 번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-971",
+      "doc_id": "SU_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-971] (수치불일치) SU-NAV-15(핀스크·다뉴브·아무르 하천 기지 제원)·SU-NAV-16(벤츠필스·로크사·딕손·프로비데니야 1941-06 준공 실태)의 null 해소 가능성 검증 및 크론시타트·세바스토폴·블라디보스토크·로스탸 개별 건선거의 정확한 길이(m)·폭(m)·최대 입거 배수량(톤)·지하 유류 비축량 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-972",
+      "doc_id": "SU_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-972] (아카이브검증필요) TsVMA(러시아 중앙해군문서보관소 가치나, Fond 2·88) 소장 1941년 6월 22일 기준 전 함대 군항·해군공창 시설 실측 대장 및 해안포대 배치도 1차 사료 실물 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Soviet Naval Operations in the Great Patriotic War, 1941–1945",
+      "author": "V. I. Achkasov, N. B. Pavlovich",
+      "date": "1981",
+      "url_or_id": "Naval Institute Press",
+      "locator": "1941-06 소련 4대 함대(전함 3·순양함 7·구축함 59·잠수함 212~218척) 및 함대별 기지 배치 총람 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Soviet Naval Operations in the Great Patriotic War, 1941–1945",
+        "작성 주체": "V. I. Achkasov, N. B. Pavlovich",
+        "작성일": "1981",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "1941-06 소련 4대 함대(전함 3·순양함 7·구축함 59·잠수함 212~218척) 및 함대별 기지 배치 총람 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Stalin's Ocean-going Fleet: Soviet Naval Strategy and Shipbuilding Programmes, 1935–1953",
+      "author": "Jürgen Rohwer, Mikhail S. Monakov",
+      "date": "2001",
+      "url_or_id": "Frank Cass",
+      "locator": "대양함대 계획(1938~41), 크론시타트·세바스토폴·니콜라예프·몰로톱스크·블라디보스토크 건선거·공창 역량 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Stalin's Ocean-going Fleet: Soviet Naval Strategy and Shipbuilding Programmes, 1935–1953",
+        "작성 주체": "Jürgen Rohwer, Mikhail S. Monakov",
+        "작성일": "2001",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "대양함대 계획(1938~41), 크론시타트·세바스토폴·니콜라예프·몰로톱스크·블라디보스토크 건선거·공창 역량 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Судостроение СССР в годы Великой Отечественной войны / Корабли ВМФ СССР",
+      "author": "V. P. Kuzin / A. V. Platonov",
+      "date": "1996 / 2002",
+      "url_or_id": "Sudostroenie / Poligon",
+      "locator": "제189/190/194(레닌그라드)·제198/200(니콜라예프)·제402(몰로톱스크)·제199(콤소몰스크) 조선소 및 대형 선대/부유독 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Судостроение СССР в годы Великой Отечественной войны / Корабли ВМФ СССР",
+        "작성 주체": "V. P. Kuzin / A. V. Platonov",
+        "작성일": "1996 / 2002",
+        "URL 또는 식별자": "Sudostroenie / Poligon",
+        "페이지·표·문서번호": "제189/190/194(레닌그라드)·제198/200(니콜라예프)·제402(몰로톱스크)·제199(콤소몰스크) 조선소 및 대형 선대/부유독 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Soviet Navy at War, 1941–1945 / Red Fleet",
+      "author": "Donald Mitchell / Gunnar Åselius",
+      "date": "1974 / 2005",
+      "url_or_id": "Macmillan / Routledge",
+      "locator": "소련 해군 4대 해역 지리적 분단, 백해-발트 운하 통과 한계 및 1940~41 발트 전진 배치 취약성 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Soviet Navy at War, 1941–1945 / Red Fleet",
+        "작성 주체": "Donald Mitchell / Gunnar Åselius",
+        "작성일": "1974 / 2005",
+        "URL 또는 식별자": "Macmillan / Routledge",
+        "페이지·표·문서번호": "소련 해군 4대 해역 지리적 분단, 백해-발트 운하 통과 한계 및 1940~41 발트 전진 배치 취약성 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Балтийский флот в Великой Отечественной войне 1941–1945 (발트함대 전사)",
+      "author": "V. F. Tributs (당시 발트함대 사령관) / A. V. Platonov",
+      "date": "1985 / 2004",
+      "url_or_id": "Voenizdat / Eksmo",
+      "locator": "크론시타트(알렉세옙스키 독)·탈린 대철수(1941.8, 225척 중 ~60척 손실)·리예파야 카로스타·항코 164일 방어·오라니엔바움 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Балтийский флот в Великой Отечественной войне 1941–1945 (발트함대 전사)",
+        "작성 주체": "V. F. Tributs (당시 발트함대 사령관) / A. V. Platonov",
+        "작성일": "1985 / 2004",
+        "URL 또는 식별자": "Voenizdat / Eksmo",
+        "페이지·표·문서번호": "크론시타트(알렉세옙스키 독)·탈린 대철수(1941.8, 225척 중 ~60척 손실)·리예파야 카로스타·항코 164일 방어·오라니엔바움 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Leningrad: The Epic Siege / Кронштадтская крепость в годы ВОВ",
+      "author": "Anna Reid / L. I. Amirkhanov",
+      "date": "2011 / 2005",
+      "url_or_id": "Walker & Co. / Ostrov",
+      "locator": "크론시타트 해군공창(КМОЛЗ) 건선거 5기+, 305mm 크라스나야 고르카 요새 포대, 오라니엔바움 교두보 지원 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Leningrad: The Epic Siege / Кронштадтская крепость в годы ВОВ",
+        "작성 주체": "Anna Reid / L. I. Amirkhanov",
+        "작성일": "2011 / 2005",
+        "URL 또는 식별자": "Walker & Co. / Ostrov",
+        "페이지·표·문서번호": "크론시타트 해군공창(КМОЛЗ) 건선거 5기+, 305mm 크라스나야 고르카 요새 포대, 오라니엔바움 교두보 지원 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The Baltic Sea in World War II / Либавская военно-морская база 1941",
+      "author": "Poul Grooss / M. Morozov",
+      "date": "2017 / 2006",
+      "url_or_id": "Seaforth / Yauza",
+      "locator": "1941-06-22~29 리예파야 카로스타 군항(석조 건선거 2기·구축함 레닌 및 잠수함 5척 자침) 및 탈린·팔디스키·벤츠필스 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The Baltic Sea in World War II / Либавская военно-морская база 1941",
+        "작성 주체": "Poul Grooss / M. Morozov",
+        "작성일": "2017 / 2006",
+        "URL 또는 식별자": "Seaforth / Yauza",
+        "페이지·표·문서번호": "1941-06-22~29 리예파야 카로스타 군항(석조 건선거 2기·구축함 레닌 및 잠수함 5척 자침) 및 탈린·팔디스키·벤츠필스 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Finland in the Second World War (Hanko Naval Base 1940–1941)",
+      "author": "Henrik O. Lunde",
+      "date": "2011",
+      "url_or_id": "Casemate",
+      "locator": "1940-03 모스크바 조약 항코 반도 30년 조차, 305mm/180mm 철도포·수비대 2.5~2.8만 명 및 1941-12 철수 작전 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Finland in the Second World War (Hanko Naval Base 1940–1941)",
+        "작성 주체": "Henrik O. Lunde",
+        "작성일": "2011",
+        "URL 또는 식별자": "Casemate",
+        "페이지·표·문서번호": "1940-03 모스크바 조약 항코 반도 30년 조차, 305mm/180mm 철도포·수비대 2.5~2.8만 명 및 1941-12 철수 작전 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Черноморский флот в Великой Отечественной войне / Sevastopol 1942",
+      "author": "G. I. Vaneev / Robert Forczyk",
+      "date": "1989 / 2008",
+      "url_or_id": "Voenizdat / Osprey",
+      "locator": "세바스토폴 제201공창 건선거 3기·지하 유류/탄약고·305mm 막심 고리키 포대·니콜라예프/오데사/포티/노보로시스크 기지 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Черноморский флот в Великой Отечественной войне / Sevastopol 1942",
+        "작성 주체": "G. I. Vaneev / Robert Forczyk",
+        "작성일": "1989 / 2008",
+        "URL 또는 식별자": "Voenizdat / Osprey",
+        "페이지·표·문서번호": "세바스토폴 제201공창 건선거 3기·지하 유류/탄약고·305mm 막심 고리키 포대·니콜라예프/오데사/포티/노보로시스크 기지 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "War in the Black Sea 1941–1944",
+      "author": "Robert Forczyk",
+      "date": "2022",
+      "url_or_id": "Osprey",
+      "locator": "흑해함대 개전 전력(전함 1·순양함 5·구축함 17·잠수함 44), 1941-10 오데사 철수 및 1942-07 이후 포티·바투미 대피 운용 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "War in the Black Sea 1941–1944",
+        "작성 주체": "Robert Forczyk",
+        "작성일": "2022",
+        "URL 또는 식별자": "Osprey",
+        "페이지·표·문서번호": "흑해함대 개전 전력(전함 1·순양함 5·구축함 17·잠수함 44), 1941-10 오데사 철수 및 1942-07 이후 포티·바투미 대피 운용 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Северный флот в Великой Отечественной войне / Arctic Convoys",
+      "author": "A. G. Golovko (당시 북방함대 사령관) / Richard Woodman",
+      "date": "1960 / 1994",
+      "url_or_id": "Voenizdat / John Murray",
+      "locator": "폴랴르니·무르만스크·로스탸 제35수리공창(구축함 8·잠수함 15), 아르한겔스크·몰로톱스크·딕손 1942.8 분더란트 방어 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Северный флот в Великой Отечественной войне / Arctic Convoys",
+        "작성 주체": "A. G. Golovko (당시 북방함대 사령관) / Richard Woodman",
+        "작성일": "1960 / 1994",
+        "URL 또는 식별자": "Voenizdat / John Murray",
+        "페이지·표·문서번호": "폴랴르니·무르만스크·로스탸 제35수리공창(구축함 8·잠수함 15), 아르한겔스크·몰로톱스크·딕손 1942.8 분더란트 방어 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "The Northern Fleet in World War II (Kola Inlet & Lend-Lease Ports)",
+      "author": "M. Suprun / I. A. Kozlov",
+      "date": "1997 / 1983",
+      "url_or_id": "Arkhangelsk / Voenizdat",
+      "locator": "콜라 만 연중 부동항 인프라, 백해 동계 결빙 쇄빙 수송 및 북극 호송선단(PQ/JW) 하역·수리 능력 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "The Northern Fleet in World War II (Kola Inlet & Lend-Lease Ports)",
+        "작성 주체": "M. Suprun / I. A. Kozlov",
+        "작성일": "1997 / 1983",
+        "URL 또는 식별자": "Arkhangelsk / Voenizdat",
+        "페이지·표·문서번호": "콜라 만 연중 부동항 인프라, 백해 동계 결빙 쇄빙 수송 및 북극 호송선단(PQ/JW) 하역·수리 능력 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Тихоокеанский флот в Великой Отечественной войне / Владивостокская крепость",
+      "author": "S. E. Zakharov et al. / V. I. Kalinin",
+      "date": "1966 / 2006",
+      "url_or_id": "Voenizdat / Vladivostok",
+      "locator": "블라디보스토크 달자보드 제202공창 석조 건선거 2기·305mm 보로실로프 포대·잠수함 85~91척·소베츠카야 가반·페트로파블롭스크 제원 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Тихоокеанский флот в Великой Отечественной войне / Владивостокская крепость",
+        "작성 주체": "S. E. Zakharov et al. / V. I. Kalinin",
+        "작성일": "1966 / 2006",
+        "URL 또는 식별자": "Voenizdat / Vladivostok",
+        "페이지·표·문서번호": "블라디보스토크 달자보드 제202공창 석조 건선거 2기·305mm 보로실로프 포대·잠수함 85~91척·소베츠카야 가반·페트로파블롭스크 제원 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "The Soviet Strategic Offensive in Manchuria, 1945 (태평양함대·쿠릴/사할린 상륙)",
+      "author": "David M. Glantz",
+      "date": "2003",
+      "url_or_id": "Frank Cass",
+      "locator": "1945-08 블라디보스토크·소베츠카야 가반·페트로파블롭스크-캄차츠키 발진 한반도·남사할린·쿠릴 상륙작전 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "The Soviet Strategic Offensive in Manchuria, 1945 (태평양함대·쿠릴/사할린 상륙)",
+        "작성 주체": "David M. Glantz",
+        "작성일": "2003",
+        "URL 또는 식별자": "Frank Cass",
+        "페이지·표·문서번호": "1945-08 블라디보스토크·소베츠카야 가반·페트로파블롭스크-캄차츠키 발진 한반도·남사할린·쿠릴 상륙작전 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Речные флотилии СССР в Великой Отечественной войне / Каспийская флотилия",
+      "author": "A. B. Shirokorad / 소련 해군 전사",
+      "date": "2005 / 1978",
+      "url_or_id": "Veche / Voenizdat",
+      "locator": "바쿠 카스피 소함대(1941-08 이란 상륙·원유 호위) 및 핀스크·다뉴브·아무르 하천 소함대 기지·함정 현황 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Речные флотилии СССР в Великой Отечественной войне / Каспийская флотилия",
+        "작성 주체": "A. B. Shirokorad / 소련 해군 전사",
+        "작성일": "2005 / 1978",
+        "URL 또는 식별자": "Veche / Voenizdat",
+        "페이지·표·문서번호": "바쿠 카스피 소함대(1941-08 이란 상륙·원유 호위) 및 핀스크·다뉴브·아무르 하천 소함대 기지·함정 현황 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 중앙해군문서보관소 (ЦВМА / TsVMA — 가치나 소장 1941-06 해군기지·공창 실측 대장)",
+      "author": "TsVMA (Гатчина)",
+      "date": "1941",
+      "url_or_id": "TsVMA Fond 2 · 88 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "1941-06-22 기준 전 함대 개별 군항 건선거 치수(m)·최대 입거 톤수·안벽 길이·지하 유류 비축량 1차 원장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1H7PWWOQxCezRiLAobuOi0ARE_s8hlSH2kAB8gNvh6v8/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 중앙해군문서보관소 (ЦВМА / TsVMA — 가치나 소장 1941-06 해군기지·공창 실측 대장)",
+        "작성 주체": "TsVMA (Гатчина)",
+        "작성일": "1941",
+        "URL 또는 식별자": "TsVMA Fond 2 · 88 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "1941-06-22 기준 전 함대 개별 군항 건선거 치수(m)·최대 입거 톤수·안벽 길이·지하 유류 비축량 1차 원장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

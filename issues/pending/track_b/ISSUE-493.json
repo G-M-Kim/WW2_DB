@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-493",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part2",
+  "topic": "Part 2 미 해병대 핵심 지휘관 6개 항목(8명) 1차 사료 원문 대조",
+  "detail": "밴더그리프트·홀랜드 스미스·가이거·체스티 풀러·에드슨·칼슨·슈프·쉐퍼드의 보직 기간, 과달카날·타라와·사이판·펠렐리우·오키나와 부대 손실률 및 벅너 위원회 보고서를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "USMC 공식전사 Vol. 1~5(P2-S6) 및 MCHD 아카이브 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-493_verified.md"
+}

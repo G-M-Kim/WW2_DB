@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-136",
+  "registered_date": "2026-12-17",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_19-naval-bases-start",
+  "topic": "BA-MA RM 7(S3)·Lohmann & Hildebrand(S2)·Breyer(S5) 4대 대형 군항(킬·빌헬름스하펜·함부르크·브레머하펜) 1939-09 건선거·중유고 원문 대조",
+  "detail": "킬(9)·빌헬름스하펜(9)·함부르크(8)·브레머하펜-브레멘(7)의 1939-09-01 가동 건선거·부유독 제원(빌헬름스하펜 제3갑문 260×40m, Kaiserdock II 335m, Blohm & Voss 46,000t 부유독 등; Elbe 17·제4갑문은 1942 완공 분리) 및 지하 중유 저장 용량을 메타데이터 확인·2차 인용 상태로 수록",
+  "method": "BA-MA RM 7(SKL 전투일지) 및 Lohmann & Hildebrand(S2)·Breyer(S5)·Koop(S7) 원문 직접 열람으로 개별 독 길이·폭·부양 톤수·중유 저장량 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-136_verified.md"
+}

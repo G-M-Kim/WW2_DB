@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-604",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_04-aircraft_part1",
+  "topic": "제로센·Ki-61/Ki-100 전환 기체·Ki-84 최고속력·N1K1-J/N1K2-J·J2M·Ki-27 생산량 및 제원 대조",
+  "detail": "제로센(10,094 vs 10,449 vs 10,939대 — A6M2-N·연습전 산입 여부), Ki-61(3,078 vs 3,159대, Ki-100 전환 275대 중복 경계), Ki-84 최고속력(일본 공식 624~631 vs TAIC 130옥탄 687km/h), N1K1-J/2-J(1,422~1,435대)·J2M(476 vs 621대)·Ki-27(3,368~3,386대) 편차",
+  "method": "수상·연습 파생형 포함 기준, 엔진 미장착 전환 기체 중복 집계, 전시 저옥탄 연료 vs 전후 미군 고옥탄 시험 조건 및 1945년 공습·분산 중 미인도기 완공 판정 차이 1차 사료 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/japan/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-604_verified.md"
+}

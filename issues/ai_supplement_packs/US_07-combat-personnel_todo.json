@@ -1,0 +1,783 @@
+{
+  "doc_id": "US_07-combat-personnel",
+  "seq": 73,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "4d61095377cfad8a"
+    },
+    {
+      "title": "US_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "516ffda0ef99a52e"
+    },
+    {
+      "title": "US_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "80e0bc1acedc5e29"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-489",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-489: Part 1 수록 합동참모본부(JCS) 4명 및 유럽·지중해·태평양·CBI 미 육군 지휘관 17개 항목(26명)의 정확한 보직 취임·해임 일자, 진급일 및 작전 통계에 대한 1차 사료(CMH Green Books ETO/MTO/PTO/CBI, Pogue Marshall 전기, James MacArthur 전기) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-490",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-490: Part 1 수록 미국 JCS·육군 지휘관 21개 항목(30명)의 공식 NARA (RG 111 Signal Corps, RG 80 Navy, RG 18/342 USAAF, RG 77 MED) 및 대통령/기념 도서관 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-491",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-491: 1941-12-08 필리핀 클라크 비행장 지휘 책임, 1943-07 시칠리아 비스카리 포로 학살(73명) 군법회의 기록, 1944-05 클라크 로마 선회 작전명령 원문, 1945-04-29 다하우 보복 사건 Whitaker 감찰 보고서 원문 및 1942년 마누엘 케손의 맥아더 50만 달러 지급 공문서 1차 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-492",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-492: Part 2 수록 미 해군 지휘관 11개 항목(15명) 및 잠수함 에이스 4개 항목(5명)의 정확한 보직 취임·해임 일자, JANAC 공인 격침 척수·톤수 및 작전 통계에 대한 1차 사료(Morison 전사, NHHC 공식 전기, JANAC 1947 원표, Blair Silent Victory) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-493",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-493: Part 2 수록 미 해병대 핵심 지휘관 6개 항목(8명)의 보직 기간, 과달카날·타라와·사이판·펠렐리우·오키나와 부대 손실률 및 벅너 위원회 보고서에 대한 1차 사료(USMC 공식전사 Vol. 1~5, MCHD 아카이브) 원문 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-494",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-494: Part 2 수록 미 해군·해병대 21개 항목(28명)의 공식 NARA (RG 80 Navy, RG 127 USMC) 및 NHHC/MCHD 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-495",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-495: 1943-01 부요 마루 사건 사망자·인도인 포로 세부 명부, 1944-10 레이테만 해전 홀시-킨케이드-니미츠 교신 전문 원문, 1944-12 태풍 코브라 해군 사문위원회(Court of Inquiry) 판정 원문 및 1944-09 펠렐리우 제1해병연대 사상률(56%) 1차 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-496",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-496: Part 3 수록 미 육군항공대·해군/해병대 항공 지휘관 7개 항목(9명) 및 공중전 에이스 7개 항목(10명)의 정확한 보직 취임·해임 일자, 격추 기록 및 출격 통계에 대한 1차 사료(Craven & Cate USAAF 공식전사, USAF Historical Study No. 85, Olynyk 원표) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-497",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-497: Part 3 수록 명예훈장 대표 전투영웅·소수집단 선구자·특수부대/OSS 인물 9개 항목(14명)의 공식 훈장 표창장 원문, 1997년 Shaw University 보고서 및 2000년 제442연대 재심 보고서, 나바호 암호통신병단 공식 인원 통계(CMH·USMC 원문) 직접 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-498",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-498: Part 3 수록 23개 항목(33명)의 공식 NARA (RG 18/342 USAAF, RG 80 Navy, RG 111 Army, RG 127 USMC, RG 226 OSS) 및 USAF Museum/NHHC/CMH 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-499",
+      "doc_id": "US_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-499: 보잉턴 AVG 격추 수(26 vs 28기), 터스키기 에어맨 AFHRA 2007 보고서 피호위 손실(25~27기), 데스몬드 도스 구출 인원(50~100명), 제2차 대전 명예훈장 최종 총수(472~473명) 및 1945년 대일 소이폭격 누적 사망자 범위(24만~50만 명) 1차 원문 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "George C. Marshall (Vol. 2: Ordeal and Hope / Vol. 3: Organizer of Victory) & United States Army in World War II: Chief of Staff — Prewar Plans and Preparations / Washington Command Post",
+      "author": "Forrest C. Pogue / Mark S. Watson / Ray S. Cline (U.S. Army CMH)",
+      "date": "1950~1973",
+      "url_or_id": "Viking Press / U.S. Army CMH Green Book Series",
+      "locator": "JCS(리히·마셜·킹·아널드)·빅토리 플랜·소머벨 ASF·그로브스 MED 인사·전략 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "George C. Marshall (Vol. 2: Ordeal and Hope / Vol. 3: Organizer of Victory) & United States Army in World War II: Chief of Staff — Prewar Plans and Preparations / Washington Command Post",
+        "작성 주체": "Forrest C. Pogue / Mark S. Watson / Ray S. Cline (U.S. Army CMH)",
+        "작성일": "1950~1973",
+        "URL 또는 식별자": "Viking Press / U.S. Army CMH Green Book Series",
+        "페이지·표·문서번호": "JCS(리히·마셜·킹·아널드)·빅토리 플랜·소머벨 ASF·그로브스 MED 인사·전략 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Eisenhower: Soldier, General of the Army, President-Elect, 1890–1952 & Crusade in Europe",
+      "author": "Stephen E. Ambrose / Dwight D. Eisenhower",
+      "date": "1983 / 1948",
+      "url_or_id": "Simon & Schuster / Doubleday",
+      "locator": "SHAEF 지휘·오버로드 결단·광정면 전략·엘베강 정지·인종분리 정책 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Eisenhower: Soldier, General of the Army, President-Elect, 1890–1952 & Crusade in Europe",
+        "작성 주체": "Stephen E. Ambrose / Dwight D. Eisenhower",
+        "작성일": "1983 / 1948",
+        "URL 또는 식별자": "Simon & Schuster / Doubleday",
+        "페이지·표·문서번호": "SHAEF 지휘·오버로드 결단·광정면 전략·엘베강 정지·인종분리 정책 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Masters and Commanders: How Four Titans Won the War in the West & Warlords: An Extraordinary Re-creation of World War II",
+      "author": "Andrew Roberts / Simon Berthon & Joanna Potts",
+      "date": "2008 / 2005",
+      "url_or_id": "HarperCollins / Da Capo Press",
+      "locator": "리히·마셜·킹·아널드와 처칠·브룩 간 영미 연합참모본부(CCS) 전략 논쟁 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Masters and Commanders: How Four Titans Won the War in the West & Warlords: An Extraordinary Re-creation of World War II",
+        "작성 주체": "Andrew Roberts / Simon Berthon & Joanna Potts",
+        "작성일": "2008 / 2005",
+        "URL 또는 식별자": "HarperCollins / Da Capo Press",
+        "페이지·표·문서번호": "리히·마셜·킹·아널드와 처칠·브룩 간 영미 연합참모본부(CCS) 전략 논쟁 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "United States Army in World War II — European Theater of Operations & Mediterranean Theater of Operations (Supreme Command / Breakout and Pursuit / The Siegfried Line Campaign / Salerno to Cassino / Cassino to the Alps)",
+      "author": "Forrest C. Pogue, Martin Blumenson, Charles B. MacDonald, Ernest F. Fisher Jr. (U.S. Army CMH)",
+      "date": "1954~1977",
+      "url_or_id": "U.S. Army Center of Military History (Green Book Series)",
+      "locator": "브래들리·패튼·클라크·데버스·호지스·심슨·패치·트러스콧·콜린스·리지웨이·맥네어 작전·인사 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "United States Army in World War II — European Theater of Operations & Mediterranean Theater of Operations (Supreme Command / Breakout and Pursuit / The Siegfried Line Campaign / Salerno to Cassino / Cassino to the Alps)",
+        "작성 주체": "Forrest C. Pogue, Martin Blumenson, Charles B. MacDonald, Ernest F. Fisher Jr. (U.S. Army CMH)",
+        "작성일": "1954~1977",
+        "URL 또는 식별자": "U.S. Army Center of Military History (Green Book Series)",
+        "페이지·표·문서번호": "브래들리·패튼·클라크·데버스·호지스·심슨·패치·트러스콧·콜린스·리지웨이·맥네어 작전·인사 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The Liberation Trilogy (An Army at Dawn / The Day of Battle / The Guns at Last Light)",
+      "author": "Rick Atkinson",
+      "date": "2002 / 2007 / 2013",
+      "url_or_id": "Henry Holt and Company",
+      "locator": "북아프리카·시칠리아(비스카리/슬래핑)·이탈리아(라피도·로마)·노르망디(팔레즈·휘르트겐)·다하우 사건 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The Liberation Trilogy (An Army at Dawn / The Day of Battle / The Guns at Last Light)",
+        "작성 주체": "Rick Atkinson",
+        "작성일": "2002 / 2007 / 2013",
+        "URL 또는 식별자": "Henry Holt and Company",
+        "페이지·표·문서번호": "북아프리카·시칠리아(비스카리/슬래핑)·이탈리아(라피도·로마)·노르망디(팔레즈·휘르트겐)·다하우 사건 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Patton: A Genius for War & Bradley: A Soldier's Story",
+      "author": "Carlo D'Este / Omar N. Bradley",
+      "date": "1995 / 1951",
+      "url_or_id": "HarperCollins / Henry Holt",
+      "locator": "패튼 시칠리아 구타 사건·비스카리 연루·하멜부르크 특공대·팔레즈 정지 책임 논쟁 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Patton: A Genius for War & Bradley: A Soldier's Story",
+        "작성 주체": "Carlo D'Este / Omar N. Bradley",
+        "작성일": "1995 / 1951",
+        "URL 또는 식별자": "HarperCollins / Henry Holt",
+        "페이지·표·문서번호": "패튼 시칠리아 구타 사건·비스카리 연루·하멜부르크 특공대·팔레즈 정지 책임 논쟁 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "American Caesar: Douglas MacArthur 1880–1964 & The Years of MacArthur (Vol. 2, 1941–1945) & Okinawa: The Last Battle (CMH Green Book)",
+      "author": "William Manchester / D. Clayton James / Roy E. Appleman 외 (CMH)",
+      "date": "1975~1978 / 1948",
+      "url_or_id": "Little, Brown & Co. / Houghton Mifflin / U.S. Army CMH",
+      "locator": "맥아더 필리핀 클라크 피습·케손 50만 달러·크루거·아이켈버거·웨인라이트·버크너 오키나와 전사 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "American Caesar: Douglas MacArthur 1880–1964 & The Years of MacArthur (Vol. 2, 1941–1945) & Okinawa: The Last Battle (CMH Green Book)",
+        "작성 주체": "William Manchester / D. Clayton James / Roy E. Appleman 외 (CMH)",
+        "작성일": "1975~1978 / 1948",
+        "URL 또는 식별자": "Little, Brown & Co. / Houghton Mifflin / U.S. Army CMH",
+        "페이지·표·문서번호": "맥아더 필리핀 클라크 피습·케손 50만 달러·크루거·아이켈버거·웨인라이트·버크너 오키나와 전사 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Stilwell and the American Experience in China, 1911–45 & Stilwell's Command Problems (CMH Green Book)",
+      "author": "Barbara W. Tuchman / Charles F. Romanus & Riley Sunderland (CMH)",
+      "date": "1971 / 1956",
+      "url_or_id": "Macmillan / U.S. Army CMH",
+      "locator": "스틸웰-장제스 갈등·1944-10 해임·웨드마이어 인수·메릴의 약탈자 미치나 손실 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Stilwell and the American Experience in China, 1911–45 & Stilwell's Command Problems (CMH Green Book)",
+        "작성 주체": "Barbara W. Tuchman / Charles F. Romanus & Riley Sunderland (CMH)",
+        "작성일": "1971 / 1956",
+        "URL 또는 식별자": "Macmillan / U.S. Army CMH",
+        "페이지·표·문서번호": "스틸웰-장제스 갈등·1944-10 해임·웨드마이어 인수·메릴의 약탈자 미치나 손실 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "History of United States Naval Operations in World War II (Vol. 1~15)",
+      "author": "Samuel Eliot Morison",
+      "date": "1947~1962",
+      "url_or_id": "Little, Brown & Co. (미 해군 준공식 전사)",
+      "locator": "니미츠·스프루언스·홀시·미처·터너·킨케이드·플레처·리·올덴도르프·버크·휴잇 보직·전과 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "History of United States Naval Operations in World War II (Vol. 1~15)",
+        "작성 주체": "Samuel Eliot Morison",
+        "작성일": "1947~1962",
+        "URL 또는 식별자": "Little, Brown & Co. (미 해군 준공식 전사)",
+        "페이지·표·문서번호": "니미츠·스프루언스·홀시·미처·터너·킨케이드·플레처·리·올덴도르프·버크·휴잇 보직·전과 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Pacific War Trilogy (Pacific Crucible / The Conquering Tide / Twilight of the Gods)",
+      "author": "Ian W. Toll",
+      "date": "2011 / 2015 / 2020",
+      "url_or_id": "W. W. Norton & Company",
+      "locator": "니미츠 인사·미드웨이·과달카날·마리아나·레이테만·태풍 코브라·오키나와 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Pacific War Trilogy (Pacific Crucible / The Conquering Tide / Twilight of the Gods)",
+        "작성 주체": "Ian W. Toll",
+        "작성일": "2011 / 2015 / 2020",
+        "URL 또는 식별자": "W. W. Norton & Company",
+        "페이지·표·문서번호": "니미츠 인사·미드웨이·과달카날·마리아나·레이테만·태풍 코브라·오키나와 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Quiet Warrior (Spruance) · Bull Halsey · The Last Stand of the Tin Can Sailors · Black Shoe Carrier Admiral (Fletcher)",
+      "author": "Thomas B. Buell / E. B. Potter / James D. Hornfischer / John B. Lundstrom",
+      "date": "1974~2006",
+      "url_or_id": "Naval Institute Press / Bantam Books",
+      "locator": "스프루언스·홀시·스프라그(태피 3)·플레처(과달카날 철수 재평가)·미처 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Quiet Warrior (Spruance) · Bull Halsey · The Last Stand of the Tin Can Sailors · Black Shoe Carrier Admiral (Fletcher)",
+        "작성 주체": "Thomas B. Buell / E. B. Potter / James D. Hornfischer / John B. Lundstrom",
+        "작성일": "1974~2006",
+        "URL 또는 식별자": "Naval Institute Press / Bantam Books",
+        "페이지·표·문서번호": "스프루언스·홀시·스프라그(태피 3)·플레처(과달카날 철수 재평가)·미처 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Naval Historical Center (NHHC) Official Biographies & JANAC (Joint Army-Navy Assessment Committee) Japanese Naval and Merchant Shipping Losses During World War II",
+      "author": "Naval History and Heritage Command (NHHC) / JANAC",
+      "date": "1947 / 상시 개정",
+      "url_or_id": "U.S. Government Printing Office / NHHC Archive",
+      "locator": "JANAC 잠수함별 공인 격침 척수·톤수 및 제독 공식 보직·진급일 원표 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Naval Historical Center (NHHC) Official Biographies & JANAC (Joint Army-Navy Assessment Committee) Japanese Naval and Merchant Shipping Losses During World War II",
+        "작성 주체": "Naval History and Heritage Command (NHHC) / JANAC",
+        "작성일": "1947 / 상시 개정",
+        "URL 또는 식별자": "U.S. Government Printing Office / NHHC Archive",
+        "페이지·표·문서번호": "JANAC 잠수함별 공인 격침 척수·톤수 및 제독 공식 보직·진급일 원표 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Silent Victory: The U.S. Submarine War Against Japan & Wake of the Wahoo / Clear the Bridge! / Thunder Below!",
+      "author": "Clay Blair Jr. / Forest J. Sterling / Richard H. O'Kane / Eugene B. Fluckey",
+      "date": "1975~1992",
+      "url_or_id": "J. B. Lippincott / Presidio Press / Univ. of Illinois Press",
+      "locator": "록우드·오케인·모턴(부요 마루 사건)·플래키(사할린 열차)·딜리·스트리트 전과 및 사료 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Silent Victory: The U.S. Submarine War Against Japan & Wake of the Wahoo / Clear the Bridge! / Thunder Below!",
+        "작성 주체": "Clay Blair Jr. / Forest J. Sterling / Richard H. O'Kane / Eugene B. Fluckey",
+        "작성일": "1975~1992",
+        "URL 또는 식별자": "J. B. Lippincott / Presidio Press / Univ. of Illinois Press",
+        "페이지·표·문서번호": "록우드·오케인·모턴(부요 마루 사건)·플래키(사할린 열차)·딜리·스트리트 전과 및 사료 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "History of U.S. Marine Corps Operations in World War II (Vol. 1~5)",
+      "author": "Frank O. Hough, Verle E. Ludwig, Henry I. Shaw Jr., Benis M. Frank (USMC Historical Branch)",
+      "date": "1958~1971",
+      "url_or_id": "U.S. Marine Corps (U.S. GPO 공식전사)",
+      "locator": "밴더그리프트·홀랜드 스미스(사이판 갈등)·가이거·풀러(펠렐리우)·에드슨·칼슨·슈프·쉐퍼드 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "History of U.S. Marine Corps Operations in World War II (Vol. 1~5)",
+        "작성 주체": "Frank O. Hough, Verle E. Ludwig, Henry I. Shaw Jr., Benis M. Frank (USMC Historical Branch)",
+        "작성일": "1958~1971",
+        "URL 또는 식별자": "U.S. Marine Corps (U.S. GPO 공식전사)",
+        "페이지·표·문서번호": "밴더그리프트·홀랜드 스미스(사이판 갈등)·가이거·풀러(펠렐리우)·에드슨·칼슨·슈프·쉐퍼드 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Pacific Campaign · Marine! (Chesty Puller) · Coral and Brass (Holland Smith) · Utmost Savagery (Tarawa)",
+      "author": "Dan van der Vat / Burke Davis / Holland M. Smith / Joseph H. Alexander",
+      "date": "1949~1995",
+      "url_or_id": "Simon & Schuster / Little, Brown / Naval Institute Press",
+      "locator": "스미스 대 스미스 벅너 위원회 조사·펠렐리우 제1연대 손실·타라와 슈프 지휘 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Pacific Campaign · Marine! (Chesty Puller) · Coral and Brass (Holland Smith) · Utmost Savagery (Tarawa)",
+        "작성 주체": "Dan van der Vat / Burke Davis / Holland M. Smith / Joseph H. Alexander",
+        "작성일": "1949~1995",
+        "URL 또는 식별자": "Simon & Schuster / Little, Brown / Naval Institute Press",
+        "페이지·표·문서번호": "스미스 대 스미스 벅너 위원회 조사·펠렐리우 제1연대 손실·타라와 슈프 지휘 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "The Army Air Forces in World War II (Vol. 1~7)",
+      "author": "Wesley Frank Craven & James Lea Cate (편집)",
+      "date": "1948~1958",
+      "url_or_id": "University of Chicago Press (USAF 공식전사)",
+      "locator": "스파츠·둘리틀·르메이·케니·슈놀트·이커·케사다·티비츠/스위니 지휘 및 폭격·호위 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "The Army Air Forces in World War II (Vol. 1~7)",
+        "작성 주체": "Wesley Frank Craven & James Lea Cate (편집)",
+        "작성일": "1948~1958",
+        "URL 또는 식별자": "University of Chicago Press (USAF 공식전사)",
+        "페이지·표·문서번호": "스파츠·둘리틀·르메이·케니·슈놀트·이커·케사다·티비츠/스위니 지휘 및 폭격·호위 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "USAF Credits for the Destruction of Enemy Aircraft, World War II (USAF Historical Study No. 85) & Stars & Bars: A Tribute to the American Fighter Ace 1920–1973",
+      "author": "Albert F. Simpson Historical Research Center (USAF) / Frank Olynyk",
+      "date": "1978 / 1995",
+      "url_or_id": "USAF Air University / Grub Street",
+      "locator": "리처드 봉(40)·맥과이어(38)·맥캠벨(34)·가브레스키(28)·존슨(27)·프레디(26.83)·메이어(24)·포스(26)·보잉턴(26~28)·예거(11.5) 공인 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "USAF Credits for the Destruction of Enemy Aircraft, World War II (USAF Historical Study No. 85) & Stars & Bars: A Tribute to the American Fighter Ace 1920–1973",
+        "작성 주체": "Albert F. Simpson Historical Research Center (USAF) / Frank Olynyk",
+        "작성일": "1978 / 1995",
+        "URL 또는 식별자": "USAF Air University / Grub Street",
+        "페이지·표·문서번호": "리처드 봉(40)·맥과이어(38)·맥캠벨(34)·가브레스키(28)·존슨(27)·프레디(26.83)·메이어(24)·포스(26)·보잉턴(26~28)·예거(11.5) 공인 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Master of Airpower (Kenney) · Iron Eagle (LeMay) · Doolittle · Fighter Command · Downfall",
+      "author": "Thomas E. Griffith Jr. / Thomas M. Coffey / Carroll V. Glines / Richard B. Frank",
+      "date": "1986~1999",
+      "url_or_id": "Presidio Press / Random House / Simon & Schuster",
+      "locator": "케니·르메이 소이폭격·둘리틀 공습 및 제8항공군 자유추격 전환·티비츠/스위니 원폭 투하 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Master of Airpower (Kenney) · Iron Eagle (LeMay) · Doolittle · Fighter Command · Downfall",
+        "작성 주체": "Thomas E. Griffith Jr. / Thomas M. Coffey / Carroll V. Glines / Richard B. Frank",
+        "작성일": "1986~1999",
+        "URL 또는 식별자": "Presidio Press / Random House / Simon & Schuster",
+        "페이지·표·문서번호": "케니·르메이 소이폭격·둘리틀 공습 및 제8항공군 자유추격 전환·티비츠/스위니 원폭 투하 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Medal of Honor Recipients, 1863–1978 (U.S. Senate Committee on Veterans' Affairs) & U.S. Army Center of Military History (CMH) Medal of Honor Archive",
+      "author": "U.S. Congress / U.S. Army CMH",
+      "date": "1979 / 상시 갱신",
+      "url_or_id": "U.S. Government Printing Office / CMH 공식 아카이브",
+      "locator": "오디 머피·존 바실론·데스몬드 도스·무네모리·이노우에·베이커·폭스·전시/재심 총 수훈자 원문 표창장 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Medal of Honor Recipients, 1863–1978 (U.S. Senate Committee on Veterans' Affairs) & U.S. Army Center of Military History (CMH) Medal of Honor Archive",
+        "작성 주체": "U.S. Congress / U.S. Army CMH",
+        "작성일": "1979 / 상시 갱신",
+        "URL 또는 식별자": "U.S. Government Printing Office / CMH 공식 아카이브",
+        "페이지·표·문서번호": "오디 머피·존 바실론·데스몬드 도스·무네모리·이노우에·베이커·폭스·전시/재심 총 수훈자 원문 표창장 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "To Hell and Back · The Unlikeliest Hero (Desmond Doss) · Beyond Band of Brothers · Darby's Rangers",
+      "author": "Audie Murphy / Booton Herndon / Dick Winters & Cole Kingseed / James Altieri",
+      "date": "1949~2006",
+      "url_or_id": "Henry Holt / Pacific Press / Berkley Caliber",
+      "locator": "머피 홀츠비르 교전·도스 오키나와 구출·윈터스 브레쿠르 마뇌르·다비 치스테르나 참패 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "To Hell and Back · The Unlikeliest Hero (Desmond Doss) · Beyond Band of Brothers · Darby's Rangers",
+        "작성 주체": "Audie Murphy / Booton Herndon / Dick Winters & Cole Kingseed / James Altieri",
+        "작성일": "1949~2006",
+        "URL 또는 식별자": "Henry Holt / Pacific Press / Berkley Caliber",
+        "페이지·표·문서번호": "머피 홀츠비르 교전·도스 오키나와 구출·윈터스 브레쿠르 마뇌르·다비 치스테르나 참패 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Employment of Negro Troops (CMH Green Book) · The Tuskegee Airmen (AFHRA Study) · Nisei Soldiers Break Their Silence · Code Talker",
+      "author": "Ulysses Lee (CMH) / Daniel L. Haulman (AFHRA, 2007) / Chester Nez & Judith Avila",
+      "date": "1966 / 2007 / 2011",
+      "url_or_id": "U.S. Army CMH / Air Force Historical Research Agency / Berkley",
+      "locator": "제92사단·1997/2000 명예훈장 재심·터스키기 AFHRA 호위 손실 재검증·제442연대·나바호 암호병단 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Employment of Negro Troops (CMH Green Book) · The Tuskegee Airmen (AFHRA Study) · Nisei Soldiers Break Their Silence · Code Talker",
+        "작성 주체": "Ulysses Lee (CMH) / Daniel L. Haulman (AFHRA, 2007) / Chester Nez & Judith Avila",
+        "작성일": "1966 / 2007 / 2011",
+        "URL 또는 식별자": "U.S. Army CMH / Air Force Historical Research Agency / Berkley",
+        "페이지·표·문서번호": "제92사단·1997/2000 명예훈장 재심·터스키기 AFHRA 호위 손실 재검증·제442연대·나바호 암호병단 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Donovan and the CIA · Wild Bill Donovan: The Spymaster Who Created the OSS and Modern American Espionage",
+      "author": "Thomas F. Troy / Douglas Waller",
+      "date": "1981 / 2011",
+      "url_or_id": "CIA Center for the Study of Intelligence / Free Press",
+      "locator": "윌리엄 도너번 COI/OSS 창설·13,000명 규모·1945-09 해체 및 CIA 모태 경위 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Donovan and the CIA · Wild Bill Donovan: The Spymaster Who Created the OSS and Modern American Espionage",
+        "작성 주체": "Thomas F. Troy / Douglas Waller",
+        "작성일": "1981 / 2011",
+        "URL 또는 식별자": "CIA Center for the Study of Intelligence / Free Press",
+        "페이지·표·문서번호": "윌리엄 도너번 COI/OSS 창설·13,000명 규모·1945-09 해체 및 CIA 모태 경위 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-488",
+      "doc_id": "US_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Av-u49UCTweqnc8QoGd48mIJViWYy_h_TxRuIurqKoM/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-488",
+      "doc_id": "US_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1WE3f-Fp1lz1jZuPtye_oPSiOgoAH8EFXkoY-0E7i3cA/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-488",
+      "doc_id": "US_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1SmcxCvrfW-HcwL_m1YzkRfRT71RASlK19cN3iHRT-6o/edit"
+      }
+    }
+  ]
+}

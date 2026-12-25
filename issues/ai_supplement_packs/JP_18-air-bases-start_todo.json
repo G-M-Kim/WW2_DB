@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_18-air-bases-start",
+  "seq": 106,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/18-air-bases-start.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_18-air-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "0b0142c8bbd74210"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-694",
+      "doc_id": "JP_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-694: 일본 방위연구소 《전사총서》(陸軍航空の軍備と運用·海軍航空概史) 및 JACAR 원문 사료를 직접 열람하여 1941년 12월 8일 기준 본토 최상위 기지(요코스카·다치카와·가노야·기사라즈·다치아라이·가가미가하라·오무라)의 정확한 활주로 길이(m)·포장 재질·영구 격납고 동수·상시 배치 기수 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-695",
+      "doc_id": "JP_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-695: 대만 복합권(다카오·오카야마·타이난·헤이토·자이) 및 남부 인도차이나(사이공·투다우못·속짱·프놈펜)의 1941년 12월 8일 개전 당일 육·해군 부대별 정확한 가동 기수 및 개별 비행장 활주로 제원 1차 원표(《비도공략작전》·《말래진공작전》) 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-696",
+      "doc_id": "JP_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-696: 만주(신징·하얼빈·봉천)·한반도(평양·수원·원산)·중국 전선(난징·한커우·광둥)·하이난(싼야)의 1941년 12월 시점 관동군 제2비행집단·지나파견군 제1비행집단 정확한 편제·상시 주둔 기수 및 활주로 제원 1차 사료 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-697",
+      "doc_id": "JP_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-697: 남양군도(사이판 아슬리토·티니안·트루크 에텐·마셜 로이-나무르/타로아/워제/잘루이트·팔라우 펠렐리우) 및 북방(치토세·네무로·파라무시르)의 1941년 12월 개전 당일 실제 완공된 활주로 길이·유류 저장 용량 및 USNTMJ 비행장 보고서 원문 직접 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "戦史叢書 (전사총서) — 陸軍航空の軍備と運用(2)·海軍航空概史·比島攻略作戦·馬来進攻作戦",
+      "author": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+      "date": "1967~1976",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 일부 연계)",
+      "locator": "1941-12 개전 시점 육·해군항공대 배치표, 제11항공함대·제3/5비행집단 전개 기지 및 가용기 수 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "戦史叢書 (전사총서) — 陸軍航空の軍備と運用(2)·海軍航空概史·比島攻略作戦·馬来進攻作戦",
+        "작성 주체": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+        "작성일": "1967~1976",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 일부 연계)",
+        "페이지·표·문서번호": "1941-12 개전 시점 육·해군항공대 배치표, 제11항공함대·제3/5비행집단 전개 기지 및 가용기 수 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "陸軍飛行場一覧 · 帝国陸軍航空部隊史 & Japanese Army Air Force Units and Their Markings",
+      "author": "방위연구소 사료실 / 久米三四郎 / Ikuhiko Hata·Yasuho Izawa·Christopher Shores",
+      "date": "1941~1945 / 2002",
+      "url_or_id": "JACAR / Grub Street",
+      "locator": "다치카와·도코로자와·가가미가하라·다치아라이·만주 신징·평양·대만 헤이토 활주로 제원·격납고 수 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "陸軍飛行場一覧 · 帝国陸軍航空部隊史 & Japanese Army Air Force Units and Their Markings",
+        "작성 주체": "방위연구소 사료실 / 久米三四郎 / Ikuhiko Hata·Yasuho Izawa·Christopher Shores",
+        "작성일": "1941~1945 / 2002",
+        "URL 또는 식별자": "JACAR / Grub Street",
+        "페이지·표·문서번호": "다치카와·도코로자와·가가미가하라·다치아라이·만주 신징·평양·대만 헤이토 활주로 제원·격납고 수 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "日本海軍航空史 (전 4권) & Japanese Naval Air Force Fighter Units and Their Aces 1932–1945",
+      "author": "일본해군항공사회 / Ikuhiko Hata & Yasuho Izawa",
+      "date": "1969 / 1989",
+      "url_or_id": "時事通信社 / Naval Institute Press",
+      "locator": "요코스카·가노야·기사라즈·가스미가우라·오무라·다카오/타이난·사이판·마셜 제도 기지 제원 및 전개 편성 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "日本海軍航空史 (전 4권) & Japanese Naval Air Force Fighter Units and Their Aces 1932–1945",
+        "작성 주체": "일본해군항공사회 / Ikuhiko Hata & Yasuho Izawa",
+        "작성일": "1969 / 1989",
+        "URL 또는 식별자": "時事通信社 / Naval Institute Press",
+        "페이지·표·문서번호": "요코스카·가노야·기사라즈·가스미가우라·오무라·다카오/타이난·사이판·마셜 제도 기지 제원 및 전개 편성 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Japanese Air Power & The Air Effort Against Japan",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "일본 육·해군 이원화 비효율, 활주로 포장·공병 건설력 한계, 1941-12 조기경보 레이더 부재 및 본토 방공 취약성 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Japanese Air Power & The Air Effort Against Japan",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "일본 육·해군 이원화 비효율, 활주로 포장·공병 건설력 한계, 1941-12 조기경보 레이더 부재 및 본토 방공 취약성 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "満洲国軍航空隊·関東軍飛行集団史 및 朝鮮軍·台湾軍 비행장 배치 사료",
+      "author": "방위연구소 전사실 / 아키야마 몬조 등",
+      "date": "1960~1980년대",
+      "url_or_id": "JACAR / 朝雲新聞社",
+      "locator": "만주 제2비행집단(신징·하얼빈·봉천), 한반도(평양·수원·원산), 대만(헤이토·자이), 남부 불인(제3비행집단) 개전 전개 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "満洲国軍航空隊·関東軍飛行集団史 및 朝鮮軍·台湾軍 비행장 배치 사료",
+        "작성 주체": "방위연구소 전사실 / 아키야마 몬조 등",
+        "작성일": "1960~1980년대",
+        "URL 또는 식별자": "JACAR / 朝雲新聞社",
+        "페이지·표·문서번호": "만주 제2비행집단(신징·하얼빈·봉천), 한반도(평양·수원·원산), 대만(헤이토·자이), 남부 불인(제3비행집단) 개전 전개 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941 & Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy",
+      "author": "Mark R. Peattie / David C. Evans & Mark R. Peattie",
+      "date": "2001 / 1997",
+      "url_or_id": "Naval Institute Press",
+      "locator": "가스미가우라 셈필 사절단 기원, 제11항공함대 대만·인도차이나 개전 타격(클라크필드·말레이 해전) 및 남양군도 비밀 기지화 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941 & Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy",
+        "작성 주체": "Mark R. Peattie / David C. Evans & Mark R. Peattie",
+        "작성일": "2001 / 1997",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "가스미가우라 셈필 사절단 기원, 제11항공함대 대만·인도차이나 개전 타격(클라크필드·말레이 해전) 및 남양군도 비밀 기지화 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Airfields, Radar & Civil Engineering Reports",
+      "author": "미 해군 대일 기술사절단 (USNTMJ)",
+      "date": "1945~1946",
+      "url_or_id": "NARA / Operational Archives (NHHC)",
+      "locator": "일본 해군 비행장 포장 규격·활주로 길이·설영대 공병 장비 수준 및 1941-12 11호 전탐(가쓰우라) 초기 배치 현황 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1QF-ALXKtZQl0zHJyU_rkW2UMVSL5g2qiQpHBWYKCZk4/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Airfields, Radar & Civil Engineering Reports",
+        "작성 주체": "미 해군 대일 기술사절단 (USNTMJ)",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "NARA / Operational Archives (NHHC)",
+        "페이지·표·문서번호": "일본 해군 비행장 포장 규격·활주로 길이·설영대 공병 장비 수준 및 1941-12 11호 전탐(가쓰우라) 초기 배치 현황 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-489",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part1",
+  "topic": "Part 1 JCS 4명 및 유럽·지중해·태평양·CBI 육군 지휘관 17개 항목(26명) 1차 사료 원문 대조",
+  "detail": "리히·마셜·킹·아널드 및 아이젠하워·브래들리·패튼·클라크·데버스·호지스·심슨·패치·트러스콧·콜린스·리지웨이·테일러·개빈·맥올리프·베델 스미스·맥네어·맥아더·크루거·아이켈버거·웨인라이트·버크너·스틸웰·웨드마이어·메릴·소머벨·그로브스 보직·진급일·작전 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "CMH Green Books ETO/MTO/PTO/CBI(P1-S1, S4, S7, S8), Pogue Marshall 전기, James MacArthur 전기 원문 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-489_verified.md"
+}

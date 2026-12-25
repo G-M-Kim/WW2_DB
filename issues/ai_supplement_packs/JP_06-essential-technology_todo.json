@@ -1,0 +1,800 @@
+{
+  "doc_id": "JP_06-essential-technology",
+  "seq": 94,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/06-essential-technology.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_06-essential-technology_part1",
+      "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "7eeacfc84adb1702"
+    },
+    {
+      "title": "JP_06-essential-technology_part2",
+      "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "c17895582f6849ad"
+    },
+    {
+      "title": "JP_06-essential-technology_part3",
+      "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "4f99be63dc79b293"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-625",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S5",
+        "P1-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-625 (원문검증필요):** 미 해군 일본기술사절단 보고서 USNTMJ E-01(레이더)·E-05(쿠호)·E-10(소나/MAD)(P1-S1, NARA RG 38), 미 국가안보국 암호사 사료(P1-S5, NARA RG 457), USSBS 전자산업 보고서(P1-S6, NARA RG 243) 원문 직접 대조를 통해 암호·레이더·소나·MAD 14개 체계군 제원 및 생산 실적의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-627",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-627 (검증 대기):** Part 1 수록 암호·통신·SIGINT 5개 및 레이더·전자전·소나·MAD·쿠호 9개 체계군(총 14개 항목)의 NARA(RG 38/80/165/457)·NHHC·NSA·JACAR 공식 아카이브 사진·도면 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-628",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-628 (수치 불일치):** 해군 전탐(13호 1,000+ · 22호 300~500+ · H-6 2,000+ · 총합 5,000~7,000기), 육군 전탐(타치-6 350 · 총합 1,200~2,100기), 3식 KMX 자기탐지기(200~400기·실전 격침 대조), JN-25b 미드웨이 해독률(전체 10~15% vs 핵심 전문 85~90%) 및 22호 개4 사격통제 평가의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-629",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-629 (원문검증필요):** 미 해군 일본기술사절단 보고서 USNTMJ O-01-1·O-02·O-04·O-30·A-01·M-14(P2-S1, NARA RG 38), 미 SCAP/ALSOS 핵조사 보고서(P2-S5, NARA RG 77), USSBS 보고서(P2-S6, NARA RG 243) 및 하바롭스크 재판록/방위연구소 화학전 원자료(P2-S7) 원문 직접 대조를 통해 16개 핵심 체계의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-630",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-630 (검증 대기):** Part 2 수록 수중/유도/풍선폭탄 6개, 광학/사격통제/야금/추진 6개, 생화학/원자력 계획 4개 체계군(총 16개 항목)의 NARA(RG 38/77/80/111/153/165/331)·NHHC·NASM·JACAR 공식 아카이브 사진·도면 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-631",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-631 (수치 불일치):** 93/95식 산소어뢰 생산량(카이텐 전용분 중복 경계), 후고 풍선폭탄 도달 수(확인 285~361건 vs 추정 ~1,000발), 제731부대 세균전 희생자 범위(생체실험 3,000+ · 실전 세균전 수만~수십만 명), 오쿠노시마 화학작용제(6,600~7,500t·2,000여 회) 및 니호/F호 원폭 연구 실집행 예산의 1차 사료 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-632",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S3",
+        "S6",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-632 (원문검증필요):** 미 해군 일본기술사절단 보고서 USNTMJ S-01·X-38·A-01(P3-S1, NARA RG 38), 미 전략폭격조사단 USSBS Report No. 51(석유/화학)·No. 53(P3-S3·S6, NARA RG 243) 및 NARA RG 457 야나기 작전 ULTRA 감청 기록(P3-S8) 원문 직접 대조를 통해 공병·연료·의료·야나기 작전 통계의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-633",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-633 (검증 대기):** Part 3 수록 공병·상륙·수송 6개, 대용연료·의료·생명유지·방재 5개 체계군 및 야나기 작전 잠수함 6개 항차/군(총 17개 항목)의 NARA(RG 38/80/111/112/127/165/243/331/457)·NHHC·JACAR 공식 아카이브 사진·도면 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-634",
+      "doc_id": "JP_06-essential-technology",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-634 (수치 불일치):** 다이하쓰 계열 상륙정 총생산(3,200~6,000척+), 송근유 조유(7~7.5만 kL) 대비 정제 항공유(3,000~12,000배럴), 인조석유 1944년 정점(11~11.8만 kL vs 셰일오일·타르유 합산 경계), 전시 군용 트럭 총생산(16.5만 vs 20~24만 대) 및 U-234 산화우라늄 560kg 원장 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series E (Electronics: E-01 Japanese Radar, E-05 Death Ray, E-10 Sonar/MAD)",
+      "author": "미 해군 일본기술사절단 (USNTMJ)",
+      "date": "1945-12~1946-04",
+      "url_or_id": "NARA RG 38 / USNTMJ Index E-01, E-05, E-10, E-14",
+      "locator": "11/12/13/21/22/32호 전탐·H-6·E27 역탐·93/3식 소나·KMX·쿠호 마그네트론 전후 1차 정밀 실측 보고서",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series E (Electronics: E-01 Japanese Radar, E-05 Death Ray, E-10 Sonar/MAD)",
+        "작성 주체": "미 해군 일본기술사절단 (USNTMJ)",
+        "작성일": "1945-12~1946-04",
+        "URL 또는 식별자": "NARA RG 38 / USNTMJ Index E-01, E-05, E-10, E-14",
+        "페이지·표·문서번호": "11/12/13/21/22/32호 전탐·H-6·E27 역탐·93/3식 소나·KMX·쿠호 마그네트론 전후 1차 정밀 실측 보고서",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Combined Fleet Decoded",
+      "author": "David C. Evans & Mark R. Peattie / John Prados",
+      "date": "1997 / 1995",
+      "url_or_id": "ISBN 978-0-87021-192-8 / 978-0-679-43701-7",
+      "locator": "일본 해군 광학·야전 교리 vs 레이더/소나 투자 지연 및 JN-25 해독·함대 전자전 격차 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Combined Fleet Decoded",
+        "작성 주체": "David C. Evans & Mark R. Peattie / John Prados",
+        "작성일": "1997 / 1995",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8 / 978-0-679-43701-7",
+        "페이지·표·문서번호": "일본 해군 광학·야전 교리 vs 레이더/소나 투자 지연 및 JN-25 해독·함대 전자전 격차 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Japanese Wartime Radar & Electronics (Technical History of Radar in Japan / 戦史叢書 海軍電気兵器·陸軍電波兵器)",
+      "author": "Nakagawa Yasuzo (中川靖造, 『日本のレーダー』) / 방위연구소 전사실 (NIDS)",
+      "date": "1988 / 1975",
+      "url_or_id": "아사구모 신문사 전사총서 / 다이아몬드사",
+      "locator": "야기 안테나·오카베 마그네트론·싱가포르 뉴먼 노트 일화·육군 타치 계열·해군 전탐 생산량 정본",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Japanese Wartime Radar & Electronics (Technical History of Radar in Japan / 戦史叢書 海軍電気兵器·陸軍電波兵器)",
+        "작성 주체": "Nakagawa Yasuzo (中川靖造, 『日本のレーダー』) / 방위연구소 전사실 (NIDS)",
+        "작성일": "1988 / 1975",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 / 다이아몬드사",
+        "페이지·표·문서번호": "야기 안테나·오카베 마그네트론·싱가포르 뉴먼 노트 일화·육군 타치 계열·해군 전탐 생산량 정본",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "The Codebreakers (Rev. Ed.) & MacArthur's ULTRA: Codebreaking and the War against Japan, 1942–1945",
+      "author": "David Kahn / Edward J. Drea (Univ. Press of Kansas)",
+      "date": "1967 / 1992",
+      "url_or_id": "ISBN 978-0-684-83130-5 / 978-0-7006-0576-7",
+      "locator": "퍼플(97식 구문인자기)·JN-25b/d·육군 2468 수송암호 및 1944-01 뉴기니 시오 암호서 노획 해독사",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "The Codebreakers (Rev. Ed.) & MacArthur's ULTRA: Codebreaking and the War against Japan, 1942–1945",
+        "작성 주체": "David Kahn / Edward J. Drea (Univ. Press of Kansas)",
+        "작성일": "1967 / 1992",
+        "URL 또는 식별자": "ISBN 978-0-684-83130-5 / 978-0-7006-0576-7",
+        "페이지·표·문서번호": "퍼플(97식 구문인자기)·JN-25b/d·육군 2468 수송암호 및 1944-01 뉴기니 시오 암호서 노획 해독사",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Pearl Harbor to Guadalcanal & U.S. Cryptologic History Series IV: WWII (NSA/CSS)",
+      "author": "미국 국가안보국 역사실 (NSA/CSS) / Edwin T. Layton",
+      "date": "1985 / 1990s",
+      "url_or_id": "NSA/CSS Cryptologic History / ISBN 978-0-688-04885-3",
+      "locator": "STATION HYPO 로슈포트 팀의 미드웨이 AF 기만 해독, 야마모토 격추 및 오와다 통신대 감청 대조",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Pearl Harbor to Guadalcanal & U.S. Cryptologic History Series IV: WWII (NSA/CSS)",
+        "작성 주체": "미국 국가안보국 역사실 (NSA/CSS) / Edwin T. Layton",
+        "작성일": "1985 / 1990s",
+        "URL 또는 식별자": "NSA/CSS Cryptologic History / ISBN 978-0-688-04885-3",
+        "페이지·표·문서번호": "STATION HYPO 로슈포트 팀의 미드웨이 AF 기만 해독, 야마모토 격추 및 오와다 통신대 감청 대조",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Electronics/Communications Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / USSBS Reports",
+      "locator": "일본 전자산업(진공관·CRT·통신기·전탐) 생산 병목, 육·해군 연구 분열 및 미·일 전자전 격차",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Electronics/Communications Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Reports",
+        "페이지·표·문서번호": "일본 전자산업(진공관·CRT·통신기·전탐) 생산 병목, 육·해군 연구 분열 및 미·일 전자전 격차",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Japanese Cruisers of the Pacific War & Japanese Naval Electronics Appendices",
+      "author": "Eric Lacroix & Linton Wells II (Naval Institute Press)",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-311-3",
+      "locator": "21호·22호 개4·13호 전탐·E27 역탐·93식 청음기·3식 탐신기 함정별 장착 시기와 실측 성능표",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Japanese Cruisers of the Pacific War & Japanese Naval Electronics Appendices",
+        "작성 주체": "Eric Lacroix & Linton Wells II (Naval Institute Press)",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-311-3",
+        "페이지·표·문서번호": "21호·22호 개4·13호 전탐·E27 역탐·93식 청음기·3식 탐신기 함정별 장착 시기와 실측 성능표",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "미·영·일 전자·암호·레이더 아카이브 사진 카탈로그 (NARA RG 38·80·165·457 / NHHC / NSA / JACAR)",
+      "author": "NARA / NHHC / NSA / NIDS(JACAR)",
+      "date": "1938~1945",
+      "url_or_id": "NARA RG 38·80·165·457 / NSA / JACAR Catalog",
+      "locator": "암호/통신 5개·레이더/전자전/소나/MAD/쿠호 9개 총 14개 체계군 공식 사진·도면 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "미·영·일 전자·암호·레이더 아카이브 사진 카탈로그 (NARA RG 38·80·165·457 / NHHC / NSA / JACAR)",
+        "작성 주체": "NARA / NHHC / NSA / NIDS(JACAR)",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "NARA RG 38·80·165·457 / NSA / JACAR Catalog",
+        "페이지·표·문서번호": "암호/통신 5개·레이더/전자전/소나/MAD/쿠호 9개 총 14개 체계군 공식 사진·도면 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series O (Ordnance), Series A (Air), Series M (Metallurgy)",
+      "author": "미 해군 일본기술사절단 (USNTMJ)",
+      "date": "1945-12~1946-04",
+      "url_or_id": "NARA RG 38 / USNTMJ Index O-01-1, O-02, O-04, O-30, A-01, M-14",
+      "locator": "93/95/91식 어뢰·이고 유도탄·니콘 광학/98식 방위반·ESD 초초두랄루민·네-20 제트 전후 1차 정밀 실측 보고서",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series O (Ordnance), Series A (Air), Series M (Metallurgy)",
+        "작성 주체": "미 해군 일본기술사절단 (USNTMJ)",
+        "작성일": "1945-12~1946-04",
+        "URL 또는 식별자": "NARA RG 38 / USNTMJ Index O-01-1, O-02, O-04, O-30, A-01, M-14",
+        "페이지·표·문서번호": "93/95/91식 어뢰·이고 유도탄·니콘 광학/98식 방위반·ESD 초초두랄루민·네-20 제트 전후 1차 정밀 실측 보고서",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Japanese Cruisers of the Pacific War",
+      "author": "David C. Evans & Mark R. Peattie / Eric Lacroix & Linton Wells II",
+      "date": "1997",
+      "url_or_id": "ISBN 978-0-87021-192-8 / 978-0-87021-311-3",
+      "locator": "93식 산소어뢰 개발사·유폭 위험, 15m 광학측거의·야간쌍안경·98식 사격반 제원 및 실전 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Japanese Cruisers of the Pacific War",
+        "작성 주체": "David C. Evans & Mark R. Peattie / Eric Lacroix & Linton Wells II",
+        "작성일": "1997",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8 / 978-0-87021-311-3",
+        "페이지·표·문서번호": "93식 산소어뢰 개발사·유폭 위험, 15m 광학측거의·야간쌍안경·98식 사격반 제원 및 실전 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Science, Technology, and the Imperial Japanese Military & Japan's Secret War (Rev. Ed.)",
+      "author": "Walter E. Grunden / Robert K. Wilcox",
+      "date": "2005 / 1995",
+      "url_or_id": "Univ. Press of Kansas / ISBN 978-0-7006-1383-0",
+      "locator": "육군 니호(니시나)·해군 F호(아라카쓰) 원폭 연구, 후고 풍선폭탄, ESD 합금 및 산학군 동원 한계 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Science, Technology, and the Imperial Japanese Military & Japan's Secret War (Rev. Ed.)",
+        "작성 주체": "Walter E. Grunden / Robert K. Wilcox",
+        "작성일": "2005 / 1995",
+        "URL 또는 식별자": "Univ. Press of Kansas / ISBN 978-0-7006-1383-0",
+        "페이지·표·문서번호": "육군 니호(니시나)·해군 F호(아라카쓰) 원폭 연구, 후고 풍선폭탄, ESD 합금 및 산학군 동원 한계 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Rev. Ed.)",
+      "author": "Sheldon H. Harris (Routledge)",
+      "date": "1994 / 2002",
+      "url_or_id": "ISBN 978-0-415-93214-1",
+      "locator": "관동군 제731부대(하얼빈 핑팡)·제100부대 세균전 실전 살포·생체실험 사료 및 미군 면책 거래 검증",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Rev. Ed.)",
+        "작성 주체": "Sheldon H. Harris (Routledge)",
+        "작성일": "1994 / 2002",
+        "URL 또는 식별자": "ISBN 978-0-415-93214-1",
+        "페이지·표·문서번호": "관동군 제731부대(하얼빈 핑팡)·제100부대 세균전 실전 살포·생체실험 사료 및 미군 면책 거래 검증",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Secret Weapons and World War II: Japan in the Shadow of Big Science & SCAP/ALSOS Atomic Intelligence Reports",
+      "author": "Walter E. Grunden / US War Dept. MIS & SCAP",
+      "date": "1945~1946 / 2005",
+      "url_or_id": "NARA RG 77 / Univ. Press of Kansas",
+      "locator": "니시나 요시오 열확산탑(1945-04-13 공습 소실)·아라카쓰 초원심분리기 미완성·U-234 산화우라늄 560kg 나포 1차 사료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Secret Weapons and World War II: Japan in the Shadow of Big Science & SCAP/ALSOS Atomic Intelligence Reports",
+        "작성 주체": "Walter E. Grunden / US War Dept. MIS & SCAP",
+        "작성일": "1945~1946 / 2005",
+        "URL 또는 식별자": "NARA RG 77 / Univ. Press of Kansas",
+        "페이지·표·문서번호": "니시나 요시오 열확산탑(1945-04-13 공습 소실)·아라카쓰 초원심분리기 미완성·U-234 산화우라늄 560kg 나포 1차 사료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Ordnance/Aircraft/Naval Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / USSBS Reports",
+      "locator": "어뢰·기뢰·풍선폭탄·호마레 엔진·내열합금 병목 및 VT신관 부재의 전략적 파급 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Ordnance/Aircraft/Naval Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Reports",
+        "페이지·표·문서번호": "어뢰·기뢰·풍선폭탄·호마레 엔진·내열합금 병목 및 VT신관 부재의 전략적 파급 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "戦史叢書 陸軍軍需動員 · 오쿠노시마 독가스 사료 · 하바롭스크 전범재판 공판기록 (Materials on the Trial of Former Servicemen of the Japanese Army)",
+      "author": "일본 방위연구소 전사실 (NIDS) / 소련 외국어출판사 / 요시미 요시아키(吉見義明)",
+      "date": "1950 / 1967~2004",
+      "url_or_id": "하바롭스크 재판록(1950) / 이와나미쇼텐(毒ガス戦と日本軍)",
+      "locator": "오쿠노시마 화학무기 생산량(~7,300~7,500t)·중국 전선 2,000여 회 실전 사용 및 제731부대 우지 폭탄 증언 검증",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "戦史叢書 陸軍軍需動員 · 오쿠노시마 독가스 사료 · 하바롭스크 전범재판 공판기록 (Materials on the Trial of Former Servicemen of the Japanese Army)",
+        "작성 주체": "일본 방위연구소 전사실 (NIDS) / 소련 외국어출판사 / 요시미 요시아키(吉見義明)",
+        "작성일": "1950 / 1967~2004",
+        "URL 또는 식별자": "하바롭스크 재판록(1950) / 이와나미쇼텐(毒ガス戦と日本軍)",
+        "페이지·표·문서번호": "오쿠노시마 화학무기 생산량(~7,300~7,500t)·중국 전선 2,000여 회 실전 사용 및 제731부대 우지 폭탄 증언 검증",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Japan's World War II Balloon Bomb Attacks on North America",
+      "author": "Robert C. Mikesh (Smithsonian Institution Press)",
+      "date": "1973",
+      "url_or_id": "Smithsonian Annals of Flight No. 9",
+      "locator": "후고 풍선폭탄 ~9,300발 발사·북미 확인 도달 285~361건·핸포드 정전(1945-03-10)·오리건 블라이 민간인 6명 희생 정본",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Japan's World War II Balloon Bomb Attacks on North America",
+        "작성 주체": "Robert C. Mikesh (Smithsonian Institution Press)",
+        "작성일": "1973",
+        "URL 또는 식별자": "Smithsonian Annals of Flight No. 9",
+        "페이지·표·문서번호": "후고 풍선폭탄 ~9,300발 발사·북미 확인 도달 285~361건·핸포드 정전(1945-03-10)·오리건 블라이 민간인 6명 희생 정본",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series S (Ships: S-01), Series X (Misc: X-38 Fuels), Series A (Air)",
+      "author": "미 해군 일본기술사절단 (USNTMJ)",
+      "date": "1945-12~1946-04",
+      "url_or_id": "NARA RG 38 / USNTMJ Index S-01, X-38, A-01",
+      "locator": "다이하쓰 상륙정·함정 피해복구(다이호/미드웨이)·송근유/인조석유·항공 산소호흡기·I-29 제트 자료 전후 1차 실측 보고서",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ), Series S (Ships: S-01), Series X (Misc: X-38 Fuels), Series A (Air)",
+        "작성 주체": "미 해군 일본기술사절단 (USNTMJ)",
+        "작성일": "1945-12~1946-04",
+        "URL 또는 식별자": "NARA RG 38 / USNTMJ Index S-01, X-38, A-01",
+        "페이지·표·문서번호": "다이하쓰 상륙정·함정 피해복구(다이호/미드웨이)·송근유/인조석유·항공 산소호흡기·I-29 제트 자료 전후 1차 실측 보고서",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy & Rikugun Vol. 2",
+      "author": "David C. Evans & Mark R. Peattie / Leland Ness",
+      "date": "1997 / 2014",
+      "url_or_id": "ISBN 978-0-87021-192-8 / 978-1-909982-75-8",
+      "locator": "다이하쓰·신슈마루/아키쓰마루 웰독 상륙모함·SS기 공병차·91식 광궤견인차·군용 트럭 생산량 및 방재 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy & Rikugun Vol. 2",
+        "작성 주체": "David C. Evans & Mark R. Peattie / Leland Ness",
+        "작성일": "1997 / 2014",
+        "URL 또는 식별자": "ISBN 978-0-87021-192-8 / 978-1-909982-75-8",
+        "페이지·표·문서번호": "다이하쓰·신슈마루/아키쓰마루 웰독 상륙모함·SS기 공병차·91식 광궤견인차·군용 트럭 생산량 및 방재 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Oil/Chemical/Medical/Civilian Defense Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "NARA RG 243 / USSBS Reports No. 51, 53",
+      "locator": "송근유(200만 석 목표 vs 7~7.5만 kL 조유)·석탄액화(11~12만 kL)·군용 트럭(~16.5만 대)·비행장 중장비·의료 붕괴 1차 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy & USSBS Oil/Chemical/Medical/Civilian Defense Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Reports No. 51, 53",
+        "페이지·표·문서번호": "송근유(200만 석 목표 vs 7~7.5만 kL 조유)·석탄액화(11~12만 kL)·군용 트럭(~16.5만 대)·비행장 중장비·의료 붕괴 1차 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Axis Submarine Successes & The Yanagi Missions: Axis Submarine Blockade-Runners 1942–1945 (and IJN Submarines)",
+      "author": "Jürgen Rohwer / Carl Boyd & Akihiko Yoshida / Mark Stille",
+      "date": "1995 / 2002",
+      "url_or_id": "Naval Institute Press / ISBN 978-1-55750-077-9",
+      "locator": "야나기 작전 I-30·I-8·I-34·I-29·I-52 및 독일 U-511(Ro-500)·U-1224·U-864·U-234 항차·화물·격침 경위 정본",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Axis Submarine Successes & The Yanagi Missions: Axis Submarine Blockade-Runners 1942–1945 (and IJN Submarines)",
+        "작성 주체": "Jürgen Rohwer / Carl Boyd & Akihiko Yoshida / Mark Stille",
+        "작성일": "1995 / 2002",
+        "URL 또는 식별자": "Naval Institute Press / ISBN 978-1-55750-077-9",
+        "페이지·표·문서번호": "야나기 작전 I-30·I-8·I-34·I-29·I-52 및 독일 U-511(Ro-500)·U-1224·U-864·U-234 항차·화물·격침 경위 정본",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Secret Weapons and World War II: Japan in the Shadow of Big Science & 戦史叢書 陸軍軍需動員·海軍軍戦備",
+      "author": "Walter E. Grunden / 일본 방위연구소 전사실 (NIDS)",
+      "date": "2005 / 1969~1975",
+      "url_or_id": "Univ. Press of Kansas / 아사구모 신문사 전사총서",
+      "locator": "육·해군 R&D 분열, 마루유 육군 잠수함(38척), 고마쓰 G40 불도저(~150대), 비행장 설영 및 산학군 동원 구조 총평",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Secret Weapons and World War II: Japan in the Shadow of Big Science & 戦史叢書 陸軍軍需動員·海軍軍戦備",
+        "작성 주체": "Walter E. Grunden / 일본 방위연구소 전사실 (NIDS)",
+        "작성일": "2005 / 1969~1975",
+        "URL 또는 식별자": "Univ. Press of Kansas / 아사구모 신문사 전사총서",
+        "페이지·표·문서번호": "육·해군 R&D 분열, 마루유 육군 잠수함(38척), 고마쓰 G40 불도저(~150대), 비행장 설영 및 산학군 동원 구조 총평",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Japan's Struggle to End the War & Synthetic Oil / Pine Root Oil Production in Wartime Japan (미 육·해군 에너지 조사)",
+      "author": "USSBS Oil and Chemical Division / 사와이 미노루(沢井実)",
+      "date": "1946 / 2012",
+      "url_or_id": "USSBS Report No. 51 / 나고야대 출판회",
+      "locator": "송근유 전국 가마(3.6~4.5만 기) 동원 실태, 인조석유 7개년 계획(목표 200만 kL vs 1944 실적 11~11.8만 kL) 및 알코올 연료 검증",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Japan's Struggle to End the War & Synthetic Oil / Pine Root Oil Production in Wartime Japan (미 육·해군 에너지 조사)",
+        "작성 주체": "USSBS Oil and Chemical Division / 사와이 미노루(沢井実)",
+        "작성일": "1946 / 2012",
+        "URL 또는 식별자": "USSBS Report No. 51 / 나고야대 출판회",
+        "페이지·표·문서번호": "송근유 전국 가마(3.6~4.5만 기) 동원 실태, 인조석유 7개년 계획(목표 200만 kL vs 1944 실적 11~11.8만 kL) 및 알코올 연료 검증",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The History of Penicillin ('Hekiso') in Wartime Japan & Starvation/Disease in the IJA",
+      "author": "쓰노다 후사코(角田房子, 『碧素・日本ペニシリン物語』) / Akira Fujiwara",
+      "date": "1978 / 2001",
+      "url_or_id": "신초샤 / 아오키쇼텐",
+      "locator": "1944년 일본 헤키소(페니실린) 위원회 독자 배양 성공과 심부발효 양산 실패, 키니네 보급 붕괴 및 60%+ 비전투 사망 통계",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The History of Penicillin ('Hekiso') in Wartime Japan & Starvation/Disease in the IJA",
+        "작성 주체": "쓰노다 후사코(角田房子, 『碧素・日本ペニシリン物語』) / Akira Fujiwara",
+        "작성일": "1978 / 2001",
+        "URL 또는 식별자": "신초샤 / 아오키쇼텐",
+        "페이지·표·문서번호": "1944년 일본 헤키소(페니실린) 위원회 독자 배양 성공과 심부발효 양산 실패, 키니네 보급 붕괴 및 60%+ 비전투 사망 통계",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Hitler's U-Boat War & U-234 / I-52 ULTRA Intercepts (NARA RG 457 / NHHC / JACAR)",
+      "author": "Clay Blair / Joseph Mark Scalia / NARA · JACAR",
+      "date": "1998 / 2000",
+      "url_or_id": "Random House / Naval Institute Press / NARA RG 457",
+      "locator": "I-52 금괴 2톤 ULTRA 격침, I-29 이와야 중좌 단편 자료 전달, U-864 수은 65톤 및 U-234 산화우라늄 560kg 나포 사료",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_06-essential-technology_part3",
+        "drive_url": "https://docs.google.com/document/d/1glRwlCAnvr7IpyIpGvC1nlOTr93Ekc8IilzIF9cCZlo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Hitler's U-Boat War & U-234 / I-52 ULTRA Intercepts (NARA RG 457 / NHHC / JACAR)",
+        "작성 주체": "Clay Blair / Joseph Mark Scalia / NARA · JACAR",
+        "작성일": "1998 / 2000",
+        "URL 또는 식별자": "Random House / Naval Institute Press / NARA RG 457",
+        "페이지·표·문서번호": "I-52 금괴 2톤 ULTRA 격침, I-29 이와야 중좌 단편 자료 전달, U-864 수은 65톤 및 U-234 산화우라늄 560kg 나포 사료",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-626",
+      "doc_id": "JP_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part1",
+        "drive_url": "https://docs.google.com/document/d/1aqoXPHT0ekqT6_1ygo3GApVwq_ZD_enFiLPEmaJiJkw/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-626",
+      "doc_id": "JP_06-essential-technology",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_06-essential-technology_part2",
+        "drive_url": "https://docs.google.com/document/d/1q5IkOTCBLg2LdPhrvlygeuKpqPIEkxjnMrIR1EjwJMg/edit"
+      }
+    }
+  ]
+}

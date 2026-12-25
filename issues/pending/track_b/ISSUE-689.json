@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-689",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_16-industrial-centers-start",
+  "topic": "지방 전략 공업단지(무로란·호쿠리쿠 알루미늄·세토내해 도쿠야마/니이하마·규슈 오무타) 1941년 지리 좌표 및 품목 점유율 검증",
+  "detail": "지방 공업벨트별 1941년 기준 정밀 지리 경계 및 알루미늄(55~65%)·석탄·포신 세부 점유율 1차 통계 원표 직접 미열람",
+  "method": "《소화산업사》·《일본장기통계총람》·각 사 사사 원표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-689_verified.md"
+}

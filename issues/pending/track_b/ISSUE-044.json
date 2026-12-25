@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-044",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part2",
+  "topic": "폭격기·공격기 동맹국 공여 대수 및 Fw 200 Condor 격침 GRT 교차검증",
+  "detail": "He 111·Ju 87·Ju 88·Hs 129·Fw 190 F의 추축 동맹국·중립국 인도·면허생산 대수 및 Fw 200 단독 격침(약 36만~40만+ GRT) vs 유보트 유도 간접 기여분(100만 톤 이상) 분리 통계 미확정",
+  "method": "독일 RLM 수출·공여 장부, 동맹국 공군 공식 사료 및 대서양 전투 공식 전사 원표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-044_verified.md"
+}

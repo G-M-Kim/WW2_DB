@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-289",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part3",
+  "topic": "영국 본토 전시 전차 총 생산량·미국 랜드리스 수령량 및 Sherman Firefly 최종 개조 대수 1차 대조",
+  "detail": "영국 본토 전시 생산(25,116 vs 27,896대), 미국 수령 Sherman(17,181~17,184대)·Stuart(6,900~7,000대)·Grant/Lee(2,855~2,887대, 유상구매 Cash-and-Carry 분리 여부), Firefly 개조(2,139~2,200 vs 2,300대) 편차 확인",
+  "method": "1939-09 이전 잔여·자주포 포함 여부, 1941-03 랜드리스 이전 유상구매분 분리 및 1945-05 VE-Day 이후 완료분 귀속 차이. U.S. War Dept(1946)·TNA Kew WO 194·Postan(P3-S3) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-289_verified.md"
+}

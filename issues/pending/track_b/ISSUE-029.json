@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-029",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "중·소형 수상함정 및 위장 보조순양함군(Phase 2-2) 취역 척수 및 격침 GRT 차이",
+  "detail": "S-Boot 약 230~249척, M-Boot(35/40/43형) 약 360~380+척, R-Boot 약 300~400+척; 위장 보조순양함(HSK 1~9) 격침·나포 상선 약 130~140여 척(약 80만~85만 GRT)",
+  "method": "전전 수출함·점령지 건조분·1945년 말기 미인수함 합산 기준 및 보조순양함 부설 기뢰 간접 격침·나포선 회항 침몰·HMAS Sydney 포함 여부 차이. Gröner Vol. 2, Whitley 및 BA-MA 원장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-029_verified.md"
+}

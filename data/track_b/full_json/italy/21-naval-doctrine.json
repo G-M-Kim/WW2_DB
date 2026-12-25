@@ -1,0 +1,826 @@
+{
+  "meta": {
+    "doc_id": "IT_21-naval-doctrine",
+    "seq": 131,
+    "track": "B",
+    "country_code": "IT",
+    "country_slug": "italy",
+    "category_no": "21",
+    "category_name": "해군 교리",
+    "github_path": "italy/21-naval-doctrine.md",
+    "status": "completed",
+    "parts_merged": 1,
+    "last_modified": "2026-12-25",
+    "sha256": "71c90b881be52665",
+    "sha256_basis": "cleaned_markdown",
+    "source_count": 10,
+    "unverified_source_count": 9,
+    "discrepancy_count": 5,
+    "issue_ids": [
+      "ISSUE-848",
+      "ISSUE-849",
+      "ISSUE-850",
+      "ISSUE-851"
+    ],
+    "open_issue_count": 4,
+    "source_parts": [
+      {
+        "title": "IT_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit",
+        "doc_last_modified": "2026-12-25",
+        "sha256": "71c90b881be52665"
+      }
+    ],
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-25T15:39:49Z"
+  },
+  "title": "IT_21-naval-doctrine: 이탈리아 해군 교리 (1919~1945)",
+  "anchors": [
+    {
+      "anchor_id": "tb-it-21-1-핵심-교범-및-해양-군사-사상",
+      "level": "2",
+      "heading": "1. 핵심 교범 및 해양 군사 사상"
+    },
+    {
+      "anchor_id": "tb-it-21-1-1-핵심-공식-교범-및-전간기-전시-전략-체계",
+      "level": "3",
+      "heading": "1.1 핵심 공식 교범 및 전간기·전시 전략 체계"
+    },
+    {
+      "anchor_id": "tb-it-21-2-훈련-방식-및-지휘-체계",
+      "level": "2",
+      "heading": "2. 훈련 방식 및 지휘 체계"
+    },
+    {
+      "anchor_id": "tb-it-21-2-1-supermarina-중앙집권-통제-해-공-분절-및-암호-c-38m-노출",
+      "level": "3",
+      "heading": "2.1 Supermarina 중앙집권 통제, 해·공 분절 및 암호(C-38m) 노출"
+    },
+    {
+      "anchor_id": "tb-it-21-2-2-리보르노-해군사관학교-포술-야간전-공백-및-x-mas-특수-훈련",
+      "level": "3",
+      "heading": "2.2 리보르노 해군사관학교, 포술·야간전 공백 및 Xª MAS 특수 훈련"
+    },
+    {
+      "anchor_id": "tb-it-21-3-이론적-교리-내용-고속-포격-현존함대-호송전-잠수함전-및-비대칭-특공",
+      "level": "2",
+      "heading": "3. 이론적 교리 내용: 고속 포격 · 현존함대 · 호송전 · 잠수함전 및 비대칭 특공"
+    },
+    {
+      "anchor_id": "tb-it-21-3-1-고속-장거리-주간-포격전과-현존함대-fleet-in-being-의-역설",
+      "level": "3",
+      "heading": "3.1 고속·장거리 주간 포격전과 '현존함대(Fleet in Being)'의 역설"
+    },
+    {
+      "anchor_id": "tb-it-21-3-2-선단의-전투-battaglia-dei-convogli-강제된-주력-7dbb95",
+      "level": "3",
+      "heading": "3.2 '선단의 전투(Battaglia dei convogli)' — 강제된 주력 교리 전환 (1940-06~1943-05)"
+    },
+    {
+      "anchor_id": "tb-it-21-3-3-잠수함전-교리의-구조적-실패-지중해-고정-초계선-대-betasom-대서양-적응",
+      "level": "3",
+      "heading": "3.3 잠수함전 교리의 구조적 실패(지중해 고정 초계선) 대 BETASOM 대서양 적응"
+    },
+    {
+      "anchor_id": "tb-it-21-3-4-x-mas-비대칭-특수해전-교리-이탈리아-해군-교리의-최고-성취",
+      "level": "3",
+      "heading": "3.4 Xª MAS 비대칭 특수해전 교리 — 이탈리아 해군 교리의 최고 성취"
+    },
+    {
+      "anchor_id": "tb-it-21-4-실전-해전-검증-성공-선전-사례-대-교리-파탄-실패-사례",
+      "level": "2",
+      "heading": "4. 실전 해전 검증: 성공·선전 사례 대 교리 파탄·실패 사례"
+    },
+    {
+      "anchor_id": "tb-it-21-4-1-1940-1943년-지중해-대서양-8대-해전-및-전역-교리-검증표",
+      "level": "3",
+      "heading": "4.1 1940~1943년 지중해·대서양 8대 해전 및 전역 교리 검증표"
+    },
+    {
+      "anchor_id": "tb-it-21-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-해군-교리-비교",
+      "level": "2",
+      "heading": "5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 해군 교리 비교"
+    },
+    {
+      "anchor_id": "tb-it-21-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-남북-분화",
+      "level": "3",
+      "heading": "5.1 1940~1945 교리 검증 결산 및 1943-09 이후 남북 분화"
+    },
+    {
+      "anchor_id": "tb-it-21-5-2-주요-6대-교전국-해군-교리-핵심-비교표-it-21-완결",
+      "level": "3",
+      "heading": "5.2 주요 6대 교전국 해군 교리 핵심 비교표 (IT_21 완결)"
+    }
+  ],
+  "body_markdown": "<a id=\"tb-it-21-1-핵심-교범-및-해양-군사-사상\"></a>\n## 1. 핵심 교범 및 해양 군사 사상\n\n제2차 세계대전기 이탈리아 왕립해군(Regia Marina)의 전략 사상과 작전 교리는 영국 왕립해군의 전 지구적 SLOC 통제 교리나 미·일 해군의 태평양 항모기동함대 결전론, 독일 해군의 대서양 유보트 톤수전과 뚜렷이 구별되는 **'중앙 지중해 고속 균형함대 · 현존함대(Flotta in potenza / Fleet in Being) · 연안 및 비대칭 특공전'** 체계였다 (출처: S1, S2, S3).\n\n이탈리아 해군 교리는 1922년 워싱턴 해군군축조약에서 프랑스와 동급(미 5 : 영 5 : 일 3 : 불 1.75 : 이 1.75)의 주력함 비율을 따낸 직후, 1935년까지는 주로 **프랑스 해군(툴롱·비제르트)과의 서부 지중해 대결**을 상정해 설계되었다 (출처: S1, S2). 1935년 에티오피아 위기와 국제연맹 제재 이후 영국 지중해함대가 주적으로 급부상하자, 왕립해군은 지브롤터와 수에즈 운하라는 지중해 양대 출구를 영국에 봉쇄당한 내해(Mare Nostrum) 구조와 극심한 석유·강철 빈곤 속에서, **주력함대 전면 소모를 회피하면서 고속 전함·순양함·잠수함·MAS 어뢰정으로 중앙 지중해(시칠리아–리비아) 보급로를 방어**하는 수세적 전략으로 기울었다 (출처: S2, S3, S4). 그러나 이 교리는 ① 정규 항공모함 0척('불침항모 반도' 맹신), ② 야간 주력함 교전 회피 및 레이더 부재, ③ 공군과의 지휘 단절, ④ 해군 중유 비축 고갈이라는 4대 구조적 치명타에 직면하며 1940~1943년 지중해 해전의 주도권을 상실했다 (출처: S2, S3, S5).\n\n<a id=\"tb-it-21-1-1-핵심-공식-교범-및-전간기-전시-전략-체계\"></a>\n### 1.1 핵심 공식 교범 및 전간기·전시 전략 체계\n\n| 교범 / 사상 체계 | 공포·형성 시기 | 주도 인물·기관 | 핵심 내용 및 교리적 의의 |\n| --- | --- | --- | --- |\n| 1차 대전 아드리아해 봉쇄·MAS 특공 전통 및 베르노티 해군항공론 | 1918 ~ 1934 | 파올로 타온 디 레벨(원수), 로메오 베르노티(해군 제독·전략가) | 1차 대전 말기 MAS 어뢰정(Szent István 격침)과 유인어뢰(Viribus Unitis 폭파)의 비대칭 성공 유산을 계승. 한편 해군 사상가 로메오 베르노티는 《해양전 기초(Fondamenti di strategia navale)》에서 정규 항공모함과 해군 직속 항공대의 필수성을 역설했으나 공군성·무솔리니 반대로 좌절됨 (출처: S1, S2, S3) |\n| 《함대 전투·포술 규범》 (Norme d'impiego delle forze navali) 및 고속·장거리 포격 교리 | 1920년대 후반 ~ 1939 | 해군참모본부 (Stato Maggiore Regia Marina), 리보르노 해양전연구소 | 조약 제한 속에서 동급 프랑스·영국 함정보다 2~4노트 빠른 고속(30~35노트+) 전함·순양함으로 교전 거리를 임의 선택하고, 맑은 지중해 시계를 활용한 주간 장거리 포격전을 표준화. 반면 주력함의 야간 포격전은 극도로 위험하다며 회피하고 야간전은 구축함·어뢰정에 일임 (출처: S1, S3, S4) |\n| 카바냐리 건함·전략 노선 (1934~1940) 및 '항모 불필요론' | 1934 ~ 1940-06 | 도메니코 카바냐리 (해군차관 겸 참모총장) | 1936~1940년 신예 4만 톤급 Littorio급 전함 4척 건조와 구식 전함 4척 대개장, 잠수함 115척 대증강을 주도. \"이탈리아 반도와 도서가 불침항모\"라는 무솔리니의 정치 노선에 순응해 정규 항공모함 건조를 포기하고 대영·대불 전쟁 시 수세적 현존함대 유지에 치중 (출처: S2, S3, S4) |\n| 《작전 일반지령 제10호 (Di.G.10)》 | 1940-06-06 하달 | 도메니코 카바냐리, 해군참모본부(Supermarina) | 개전 4일 전 하달된 왕립해군 공식 개전 전략 지령. \"서부·동부 지중해에서는 공세적 행동을 자제하고 방어 태세를 유지하며, 중앙 지중해 리비아 보급로(SLOC) 확보와 잠수함·기뢰전에 집중하라\"고 명시 — 즉 개전 첫날부터 몰타 침공이나 대영 함대결전을 배제한 수세 교리 (출처: S1, S2, S5) |\n| 전시 교리 수정 — '선단의 전투(Battaglia dei convogli)'·야간전/레이더 도입·Xª MAS 고도화 | 1940-12 ~ 1943-09 | 아르투로 리카르디(참모총장), 안젤로 이아키노, 유니오 발레리오 보르게세 | 1940-11 타란토·1941-03 마타판 참패 이후 ① 북아프리카 호송선단 사수를 최우선 교리로 전환, ② 야간전 훈련 및 국산 EC-3 ter Gufo·독일 레이더 긴급 탑재, ③ Xª MAS 특수잠수·유인어뢰(Maiale) 비대칭 타격 교리 완성, ④ 뒤늦은 항모 Aquila·Sparviero 개조 착수(미완) (출처: S1, S2, S6, S7) |\n\n<a id=\"tb-it-21-2-훈련-방식-및-지휘-체계\"></a>\n## 2. 훈련 방식 및 지휘 체계\n\n왕립해군의 지휘·훈련 체계는 3군 중 가장 높은 전문성과 기술적 자부심을 보유했으나, **로마** ***Supermarina*의 극단적 중앙집권 무선 통제, 공군(*Superaereo*)과의 제도적 단절, 암호(C-38m) 해독 노출, 그리고 야간전·대잠전·손상통제 훈련의 사각지대**가 겹쳐 실전 작전 효율이 크게 제약되었다 (출처: S1, S2, S3).\n\n<a id=\"tb-it-21-2-1-supermarina-중앙집권-통제-해-공-분절-및-암호-c-38m-노출\"></a>\n### 2.1 Supermarina 중앙집권 통제, 해·공 분절 및 암호(C-38m) 노출\n\n- **로마 해군작전사령부(*Supermarina*)의 원격 미시 통제:** 1940년 6월 로마 해군성 건물에 설치된 *Supermarina*는 지중해 전 해역의 함대 출격, 변침, 호송선단 항로, 심지어 해상 교전 중 이탈 여부까지 단파 무선으로 직접 지시했다 (출처: S2, S3). 영국 지중해함대 사령관 앤드루 커닝햄 제독이 현장 판단과 공격적 주도권으로 전황을 압도한 것과 달리, 이탈리아 함대 사령관(캄피오니·이아키노)은 *Supermarina*의 \"주력함 손실 회피\" 훈령과 원격 지시에 묶여 결정적 순간마다 추격·결전을 주저했다 (출처: S2, S5).\n\n- **해군–공군(*Superaereo*) 지휘 단절과 항공모함 부재의 치명타:** 1923년 무솔리니가 왕립공군(Regia Aeronautica)을 독립시키면서 해군 독자 항공대를 폐지한 결과, 함대 직협 수상기·뇌격기·전투기 엄호까지 모두 공군 사령부(*Superaereo*)가 관할했다. 해상 함대가 영국 항모 함재기를 포착해 공군 지원을 요청하면 [함대 → 로마 *Supermarina* → 로마 *Superaereo* → 시칠리아/사르데냐 항공군 → 비행단 → 비행장]의 6단계 수직 보고선을 거쳐야 해 도착까지 **3~5시간**이 걸렸고, 심지어 출격한 아군 폭격기가 이탈리아 전함을 영국함으로 오인 폭격하는 참사(1940-07 칼라브리아 해전)까지 빚어졌다 (출처: S1, S3, S5).\n\n- **암호기 C-38m과 영국 울트라(Ultra)의 실시간 도청:** 왕립해군은 스웨덴 하겔린(Hagelin) 기계식 암호기를 개량한 **C-38m**을 리비아 호송선단 지휘 통신에 주력으로 사용했다. 1941년 초부터 영국 블레츨리 파크가 C-38m 암호를 일상적으로 해독(Ultra)하고 독일 루프트바페 에니그마까지 교차 해독하면서, 이탈리아 호송선단의 출항 시각·항로·적재 품목(연료·전차)이 영국 몰타 수상타격대(Force K)와 잠수함대에 실시간으로 노출되었다 (출처: S2, S5, S8).\n\n<a id=\"tb-it-21-2-2-리보르노-해군사관학교-포술-야간전-공백-및-x-mas-특수-훈련\"></a>\n### 2.2 리보르노 해군사관학교, 포술·야간전 공백 및 Xª MAS 특수 훈련\n\n- **정예 장교 교육 대 야간전·산포도(Dispersion) 결함:** 리보르노 왕립해군사관학교(Accademia Navale)는 이탈리아 3군 중 가장 수준 높은 과학·항해·포술 장교단을 배출했다. 그러나 전간기 탄약 절약과 \"야간에는 주력함을 회피시킨다\"는 교리 때문에 주력함 승조원의 야간 광학·조명탄 포격 훈련이 극도로 빈약했다. 더구나 주간 장거리 포격에서도 이탈리아 함포는 고속·고초속을 추구해 포신 마모가 빠르고 포탑 내 포신 간격이 너무 좁은 데다, 공장의 포탄 장약·중량 공차 관리가 허술해 **일제사격 탄착군 산포도(Dispersion)가 과도하게 벌어지는 고질적 약점**을 안고 있었다 (출처: S3, S4, S5).\n\n- **레이더·소나(ASDIC)·손상통제 격차:** 개전 시점 이탈리아 군함에는 레이더가 단 1기도 없었고(1942년 이후 소수 함정에 국산 *Gufo* 장착), 대잠 음탐기(Ecogoniometro)와 폭뢰 전술도 영국 왕립해군에 비해 크게 뒤처졌다. 다만 선체 방어와 손상통제에서는 *Littorio*급의 푸글리에세(Pugliese) 수중방어 체계와 승조원 응급복구 덕분에 *Littorio*·*Vittorio Veneto*가 수발의 어뢰를 맞고도 침몰하지 않고 귀환하는 등 일정한 저력을 보였다 (출처: S3, S4, S6).\n\n- **Xª MAS(Decima Flottiglia MAS)**는 산소 재호흡기, 수중 잠수복, 유인어뢰 *SLC(Maiale)*, 자폭정 *MTM*을 결합해 적 요새 항만 방어망을 수중 돌파하는 세계 최정상급 특수해전 훈련 체계를 확립했다 (출처: S1, S6, S7).\n\n<a id=\"tb-it-21-3-이론적-교리-내용-고속-포격-현존함대-호송전-잠수함전-및-비대칭-특공\"></a>\n## 3. 이론적 교리 내용: 고속 포격 · 현존함대 · 호송전 · 잠수함전 및 비대칭 특공\n\n<a id=\"tb-it-21-3-1-고속-장거리-주간-포격전과-현존함대-fleet-in-being-의-역설\"></a>\n### 3.1 고속·장거리 주간 포격전과 '현존함대(Fleet in Being)'의 역설\n\n이탈리아 해군 설계·전술 교리의 상징은 **고속(30~35노트+)**이었다. 1920~1930년대 건조된 *Trento*급 중순양함과 초기 *Condottieri*급 경순양함은 장갑을 대폭 깎아내서라도 압도적 속력을 확보해 교전 개시·이탈 주도권을 쥐고자 했다(후기 *Zara*급 중순양함과 *Littorio*급 전함은 중장갑과 고속을 균형 있게 결합함) (출처: S3, S4). 그러나 개전 후 영국 지중해함대가 **항공모함 함재기 뇌격(적 주력함 속력 저하 — 'Slow-down' 교리)**과 야간 레이더 기습을 결합하자, 이탈리아의 '고속 주간 포격 이탈' 전술은 마타판 곶 해전(1941-03)에서 *Vittorio Veneto*와 *Pola*가 항공어뢰에 피격되어 속력을 잃는 순간 완전히 무력화되었다 (출처: S2, S5).\n\n또한 카바냐리가 고수한 **현존함대(Flotta in potenza)** 교리는 주력 전함대를 보존하는 것만으로 영국 지중해함대를 알렉산드리아와 지브롤터에 묶어둘 수 있다는 계산이었으나, 정작 1940년 6~9월 이탈리아가 지중해에서 일시적 수적 우세를 점하고 있던 유일한 황금기에 몰타 침공을 단행하지 않고 수세에 머물면서 영국이 지중해 중앙의 불침항모 몰타를 요새화할 시간을 허용하는 전략적 대실책으로 귀결되었다 (출처: S2, S3, S5).\n\n<a id=\"tb-it-21-3-2-선단의-전투-battaglia-dei-convogli-강제된-주력-7dbb95\"></a>\n### 3.2 '선단의 전투(Battaglia dei convogli)' — 강제된 주력 교리 전환 (1940-06~1943-05)\n\n1940년 말 리비아 전선이 무너지고 독일 아프리카군단(DAK)이 파견되면서, 왕립해군의 실질적 전쟁 교리는 마한식 함대결전에서 **이탈리아 본토(나폴리·팔레르모·브린디시)–북아프리카(트리폴리·벵가지·튀니스) 간 해상보급선 사수전('선단의 전투')**으로 완전히 전환되었다 (출처: S1, S2, S5).\n\n- **대규모 호송선단 체계 및 전함 직접 호위:** 초기 소규모 분산 수송에서 1941년 말부터는 중순양함·구축함·어뢰정·심지어 신예 전함(*Littorio*·*Vittorio Veneto*·*Duilio*)까지 직접 호위(직접·원거리 엄호)에 투입하는 대규모 선단 호송 교리('M.41'·'M.42'·'M.43' 작전)로 발전했다 (출처: S1, S5).\n\n- **객관적 수송 실적 대 최종 파탄:** 영국의 울트라 암호해독, 몰타 항공대·잠수함·수상타격대(Force K)의 집요한 요격과 연료 부족 속에서도, 왕립해군은 **1940년 6월~1943년 1월 리비아행 군수 화물 약 224만 MT 중 약 193만 MT(양륙 성공률 약 86%)와 병력 약 20.6만 명 중 약 18.9만 명(약 91.6%)**을 성공적으로 수송했다 (출처: S1, S2, S5). 그러나 1942년 11월~1943년 5월 튀니지 전역 막바지에는 연합군의 압도적 제공·제해권 아래 상선 손실률이 30~50%대로 치솟고 구축함·어뢰정 호위 세력이 대거 소진되며 북아프리카 해상교량이 최종 붕괴했다 (출처: S1, S5).\n\n<a id=\"tb-it-21-3-3-잠수함전-교리의-구조적-실패-지중해-고정-초계선-대-betasom-대서양-적응\"></a>\n### 3.3 잠수함전 교리의 구조적 실패(지중해 고정 초계선) 대 BETASOM 대서양 적응\n\n| 비교 항목 | 지중해 왕립해군 잠수함대 (개전 107척 + 홍해 8척) | 대서양 보르도 파견 잠수함대 (BETASOM, 총 32척 파견) | 교리적 함의 |\n| --- | --- | --- | --- |\n| 적용 작전 교리 | 1차 대전식 고정 매복 구역(Zone fisse) — 좁은 지정 해역에 단독 정적 잠복 대기 (출처: S1, S7) | 독일 되니츠(BdU) 협력 하 광역 기동 수색 및 야간 수상 공격 부분 수용 (출처: S7) | 고정 구역 교리는 맑은 수질·항공 초계가 강한 지중해에서 연합군 대잠망의 쉬운 표적이 됨 |\n| 함정 설계·운용 약점 | 대형 사령탑(시인성 과다), 느린 잠항 속도(60~90초), 염화메틸 냉매 독가스 누출(홍해 참사) | 대서양 거친 파도 속 대형 사령탑 개조(축소) 및 원양 항속거리 활용 | 지중해용 연안/중형 잠수함의 설계 결함이 실전 생존율을 급락시킴 (출처: S3, S7) |\n| 전시 전과 및 손실 | 1940-06 개전 20일 만에 10척 손실; 전쟁 전체 지중해·홍해 상선/군함 전과 대비 약 70여 척 상실 | 연합군 상선 약 100~109척(약 59만 GRT) 격침 (독일 U보트 대비 척당 효율은 낮으나 본국 대비 고성과) | 경직된 정적 교리를 벗어나 기동 통상파괴로 전환한 BETASOM이 훨씬 높은 작전 효율을 입증 (출처: S1, S7) |\n\n<a id=\"tb-it-21-3-4-x-mas-비대칭-특수해전-교리-이탈리아-해군-교리의-최고-성취\"></a>\n### 3.4 Xª MAS 비대칭 특수해전 교리 — 이탈리아 해군 교리의 최고 성취\n\n전함·항모의 물량과 공업력에서 영국을 이길 수 없다는 냉엄한 현실을 가장 창의적으로 돌파한 교리가 바로 **Xª MAS의 항만 침투 비대칭전**이었다 (출처: S1, S6, S7). 1940년 8~10월 초기 실패(잠수함 *Iride*·*Gondar* 피격, 지브롤터 1차 실패)를 딛고 전술·장비·침투 모함(*Scirè* 및 알헤시라스 위장 상선 *Olterra*)을 정밀 개량한 결과, 1941년 3월 수다 만(*HMS York* 폐기)과 1941년 12월 알렉산드리아 항(HMS Queen Elizabeth·HMS Valiant 동시 착저)에서 단 6명의 잠수요원으로 영국 지중해함대 주력 전함 전력을 반년 이상 0으로 만든 세계 해전사상 유례없는 비대칭 교리 승리를 거두었다 (출처: S2, S6, S7).\n\n<a id=\"tb-it-21-4-실전-해전-검증-성공-선전-사례-대-교리-파탄-실패-사례\"></a>\n## 4. 실전 해전 검증: 성공·선전 사례 대 교리 파탄·실패 사례\n\n<a id=\"tb-it-21-4-1-1940-1943년-지중해-대서양-8대-해전-및-전역-교리-검증표\"></a>\n### 4.1 1940~1943년 지중해·대서양 8대 해전 및 전역 교리 검증표\n\n| 해전 / 작전명 (시기 · 해역) | 성격 | 적용 교리 및 작전 양상 | 결과 및 교리적 검증 의의 |\n| --- | --- | --- | --- |\n| 수다 만 기습 (1941-03-26 · 크레타) | 성공 | Xª MAS MTM 자폭정 6척(파조니 대위)이 야간에 영국 수다 만 3중 방어망을 돌파해 정박 중인 영국 함정 돌입 | 영국 중순양함 HMS York 대파·영구 폐기 및 노르웨이 유조선 Pericles 격침; 비대칭 연안 특공 교리의 첫 대형 성공 (출처: S1, S7) |\n| 알렉산드리아 항 기습 (1941-12-19 · 이집트) | 대성공 | 잠수함 Scirè(보르게세)가 Xª MAS 유인어뢰 SLC 3기(두란드 데 라 펜네 등 6명)를 알렉산드리아 방파제 밖까지 은밀 수송 후 수중 침투 | 영국 전함 Queen Elizabeth·Valiant 2척과 대형 유조선 Sagona·구축함 Jervis 동시 대파·착저; 1942년 상반기 중앙지중해 제해권을 일시 탈환한 이탈리아 해군 최고 교리 성과 (출처: S1, S2, S7) |\n| 제2차 시르테(1942-03) 및 '하푼·비거러스' 작전 격퇴(1942-06) | 성공 | 이아키노(전함 Littorio)와 알베르토 다 차라 제독(경순양함 Eugenio di Savoia·Montecuccoli)이 공군·잠수함과 협동해 영국 몰타 구원선단 차단 | 1942-06 판텔레리아 해전에서 영국 하푼 선단 상선 6척 중 4척 격침·동부 비거러스 선단 전면 회항 강제; 공군 협동과 적극적 수상 전술이 결합될 때의 높은 전술 역량 입증 (출처: S1, S2, S5) |\n| 리비아 호송선단전 장기 방어 (1940-06~1943-01) | 선전 | 울트라 해독·몰타 항공대 위협 속에서 대형 선단 편성·전함 원거리 엄호·야간 고속 구축함 수송으로 북아프리카 생명선 유지 | 1940-06~1943-01 리비아행 화물 약 86%·병력 약 91.6% 양륙 성공; 단 상선단 약 85%·호위함 대량 소모 및 1943 튀니지 최종 붕괴 (출처: S1, S5) |\n| 칼라브리아(푼타 스틸로) 해전 (1940-07-09 · 이오니아해) | 실패 | 캄피오니 제독이 전함 2·순양함 14척으로 영국 전함 3·항모 1척과 조우했으나, 공군 지연(3~5시간)·아군 오폭·Giulio Cesare 1발 피격 직후 연막 이탈 | 우세한 포격·수적 전력에도 Supermarina의 손실 회피 교리와 해·공 단절로 영국 커닝햄 제독에게 심리적·전략적 주도권을 내줌 (출처: S1, S2, S5) |\n| 타란토 공습 (1940-11-11 · 타란토 군항) | 대실패 | 영국 항모 Illustrious 소드피시 뇌격기 21기의 야간 기습에 레이더 0·어뢰방어망 미비(4,200m/12,800m)·천수 맹신으로 무방비 피격 | 전함 3척(Cavour 침몰, Littorio·Duilio 대파) 무력화; '항모 불필요론'과 방공 교리의 구조적 파탄을 세계 해전사에 각인(진주만 기습의 선례) (출처: S2, S3, S5) |\n| 마타판 곶 해전 (1941-03-28~29 · 동지중해) | 대실패 | 이아키노 함대가 독일 압박으로 크레타 남방 출격 중 영국 울트라 해독 + 항모 뇌격(Vittorio Veneto·Pola 피격) + 야간 레이더 기습에 완전 매복 | 야간전 회피 교리·레이더 0기 상태에서 손상된 Pola를 구원하러 간 중순양함 Zara·Fiume 및 구축함 2척이 불과 수 분 만에 영국 전함 3척에 전멸(2,300명+ 전사) (출처: S1, S2, S5) |\n| 두이스부르크 선단 참사(1941-11-09) & 중유 고갈·Roma 침몰(1943-09-09) | 교리 마비 | 1941-11 야간 레이더 부재로 영국 포스 K(경순 2·구축 2)에 상선 7척 전멸(이탈리아 중순 2척 미개입); 1942년 하반기 중유 바닥으로 주력함대 출격 정지 | 1942-08 페데스탈 작전조차 연료 부족으로 주력함대 미출격; 1943-09-09 휴전 몰타 회항 중 독일 프리츠 X 유도폭탄에 기함 Roma 침몰(베르가미니 제독 포함 1,393명 전사) (출처: S2, S5, S6) |\n\n<a id=\"tb-it-21-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-해군-교리-비교\"></a>\n## 5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 해군 교리 비교\n\n<a id=\"tb-it-21-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-남북-분화\"></a>\n### 5.1 1940~1945 교리 검증 결산 및 1943-09 이후 남북 분화\n\n제2차 세계대전 지중해 해전은 이탈리아 왕립해군이 **① 우수한 함정 설계(*Littorio*급·*Zara*급)와 정예 장교단, 세계 최고 수준의 비대칭 특공 교리(Xª MAS)**를 보유했음에도, **② 정규 항공모함 0척과 해·공 지휘 단절, ③ 레이더 0기와 야간전 회피 교리, ④ 암호(C-38m) 해독 노출 및** ***Supermarina*의 소극적 중앙통제, ⑤ 해군 중유 고갈(개전 비축 160만~166만 MT 소진)**이라는 5대 구조적 족쇄 때문에 대영 지중해함대와의 제해권 대결에서 패배했음을 명백히 입증했다 (출처: S2, S3, S5, S9).\n\n1943년 9월 8일 휴전 직후 라파엘레 데 쿠르텐(Raffaele de Courten) 해군장관의 명령에 따라 왕립해군 주력함대(Italia[구 Littorio]·Vittorio Veneto·순양함·구축함·잠수함 다수)는 독일군의 격렬한 공습(Roma 침몰)을 뚫고 몰타로 항복 회항해 연합국 공동교전 해군(Marina Cobelligerante)으로 전환되었다. 이후 종전까지 남부 왕립해군은 대서양·지중해 연합군 호송·수송·특수요원 침투 작전에 투입되었으며, 반면 북부 살로 공화국(RSI)에서는 보르게세 중령의 Xª MAS가 독자적 해군 특수전 성격을 잃고 사실상 독일군 통제 하의 육상 대파르티잔 부대로 변질되었다 (출처: S1, S2, S7).\n\n<a id=\"tb-it-21-5-2-주요-6대-교전국-해군-교리-핵심-비교표-it-21-완결\"></a>\n### 5.2 주요 6대 교전국 해군 교리 핵심 비교표 (IT_21 완결)\n\n| 비교 항목 | 독일 (DE) | 프랑스 (FR) | 영국 (GB) | 미국 (US) | 일본 (JP) | 이탈리아 (IT) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 핵심 해양 전략·작전 교리 | 원양 통상파괴 (Kreuzerkrieg) · 유보트 이리떼 톤수전 | 고속 기동함대(Force de Raid) · 지중해-대서양 균형 방호 | 해상교통로(SLOC) 통제 (코벳) + 넬슨적 공격 결전 | 다항모 기동함대 + 무제한 잠수함전 + 강습상륙 + 이동병참 | 점감요격 · 함대결전주의 + 다항모 집중기동 타격 | 중앙지중해 고속 균형함대 · 현존함대(Flotta in potenza) → 호송선단전 + Xª MAS 비대칭전 |\n| 최고 공식 교범 · 전략 계획 | M.Dv. · Z계획 · 《잠수함 병기》(되니츠) | 카스텍스 《전략이론》 · 영불 해군협정 | 《해군전쟁교범》 · 《전투지침》(1939) | 워 플랜 오렌지 · FTP 143 · FTP 167(상륙) | 《해전요무령》 · 《제국국방방침》 · 아호/쇼고 | 베르노티(좌절) · 《함대 전투규범》 · 1940-06 Di.G.10 |\n| 지휘 구조 · 암호/정보 역량 | OKM/SKL · BdU 중앙 무선지휘 (Enigma Ultra 노출) | 마탱탱 지하 무선사령부(다를랑) · 1940-06 남북 분열 | 해군본부 OIC(Ultra) + 현장 공격 주도권 (1941 해안사령부 통합) | 킹-니미츠 수직선 · 제3/5함대 교대 · Station HYPO/제10함대 | 군령부 우위 · 연합함대 자율 · JN-25 노출 · 육해 적대 | Supermarina 극단 중앙통제 · 해/공(Superaereo) 단절 · C-38m Ultra 노출 |\n| 항공모함 · 야간전 · 레이더 운용 | 항모 0 · 루프트바페 단절 · 레이더 열세 | 항모 1(Béarn) · 해군항공 유지 · 대공/대잠 미흡 | 장갑항모 7척 · 전간기 야간전·레이더 최선두 | 정규항모 대량증강 · CIC · SG/FD 레이더 · VT신관 최강 | 기동부대 6항모 · 야간 수뢰전 최강 ↔ 레이더/CIC/호위 치명 결함 | 항모 0척('불침항모' 맹신) · 야간 주력함 교전 회피 · 개전 레이더 0기 |\n| 잠수함전 및 특수/비대칭 교리 | 대서양 이리떼(Rudeltaktik) — 최고 위협 ↔ 1943-05 붕괴 | 대형 대양잠수함(Surcouf) · 보조 정찰/초계 | 지중해(몰타 10전단)·북해 추축 보급선 정밀 차단 | 태평양 무제한 잠수함전 — 일본 상선 ~55% 격침 결정타 | 함대결전 보조 정찰·군함 타격 편중 (통상파괴 경시) | 지중해 고정 매복선 실패 ↔ BETASOM 100척+ · Xª MAS 비대칭 특수전 세계 최선두 |",
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I–XXI: Dati statistici · La guerra nel Mediterraneo · I mezzi d'assalto · I sommergibili)",
+        "author": "Ufficio Storico della Marina Militare (USMM)",
+        "date": "1950~1978",
+        "url_or_id": "USMM (Roma) 공식 전사",
+        "locator": "1940-06-06 Di.G.10 원문, 리비아 호송 수송량(224만 MT·86% 양륙), BETASOM 전과·지중해 잠수함 손실·주요 해전 공식 기록 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I–XXI: Dati statistici · La guerra nel Mediterraneo · I mezzi d'assalto · I sommergibili)",
+          "작성 주체": "Ufficio Storico della Marina Militare (USMM)",
+          "작성일": "1950~1978",
+          "URL 또는 식별자": "USMM (Roma) 공식 전사",
+          "페이지·표·문서번호": "1940-06-06 Di.G.10 원문, 리비아 호송 수송량(224만 MT·86% 양륙), BETASOM 전과·지중해 잠수함 손실·주요 해전 공식 기록 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+        "author": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+        "date": "1957 / 1998 / 2009",
+        "url_or_id": "Naval Institute Press / Chatham",
+        "locator": "카바냐리 '현존함대' 교리, Supermarina 중앙통제, 해·공 단절(칼라브리아·마타판), 알렉산드리아 기습 및 1942 중유 고갈 분석 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+          "작성 주체": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+          "작성일": "1957 / 1998 / 2009",
+          "URL 또는 식별자": "Naval Institute Press / Chatham",
+          "페이지·표·문서번호": "카바냐리 '현존함대' 교리, Supermarina 중앙통제, 해·공 단절(칼라브리아·마타판), 알렉산드리아 기습 및 1942 중유 고갈 분석 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "The Italian Navy and Fascist Expansionism, 1935–1940 & Mussolini Unleashed / Hitler's Italian Allies",
+        "author": "Robert Mallett / MacGregor Knox",
+        "date": "1998 / 1982 / 2000",
+        "url_or_id": "Frank Cass / Cambridge Univ. Press",
+        "locator": "베르노티 해군항공론 좌절, 카바냐리 건함 노선, 1936~40 대영·대불 전략 계획(P.R. 12) 및 함대 교리·자원 한계 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "The Italian Navy and Fascist Expansionism, 1935–1940 & Mussolini Unleashed / Hitler's Italian Allies",
+          "작성 주체": "Robert Mallett / MacGregor Knox",
+          "작성일": "1998 / 1982 / 2000",
+          "URL 또는 식별자": "Frank Cass / Cambridge Univ. Press",
+          "페이지·표·문서번호": "베르노티 해군항공론 좌절, 카바냐리 건함 노선, 1936~40 대영·대불 전략 계획(P.R. 12) 및 함대 교리·자원 한계 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "The Littorio Class (1937–1948) & Italian Cruisers / Destroyers of World War II",
+        "author": "Erminio Bagnasco & Augusto de Toro / Maurizio Brescia / John Campbell",
+        "date": "1985~2012",
+        "url_or_id": "Seaforth / Naval Institute Press / Conway",
+        "locator": "고속·장거리 주간 포격 설계 철학, 이탈리아 함포 일제사격 산포도(Dispersion) 원인(포탄 공차·포신 간격), 푸글리에세 수중방어·Gufo 레이더 제원 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "The Littorio Class (1937–1948) & Italian Cruisers / Destroyers of World War II",
+          "작성 주체": "Erminio Bagnasco & Augusto de Toro / Maurizio Brescia / John Campbell",
+          "작성일": "1985~2012",
+          "URL 또는 식별자": "Seaforth / Naval Institute Press / Conway",
+          "페이지·표·문서번호": "고속·장거리 주간 포격 설계 철학, 이탈리아 함포 일제사격 산포도(Dispersion) 원인(포탄 공차·포신 간격), 푸글리에세 수중방어·Gufo 레이더 제원 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "The Naval War in the Mediterranean 1940–1943 & Beyond Ultra / Ultra in the Mediterranean (C-38m)",
+        "author": "Jack Greene & Alessandro Massignani / Alberto Santoni / Francesco Mattesini",
+        "date": "1981~2005",
+        "url_or_id": "Chatham / Mursia / USMM",
+        "locator": "타란토·마타판 곶·두이스부르크 선단·제2차 시르테·하푼/비거러스 해전 및 영국 블레츨리 파크 C-38m 암호 해독의 호송전 영향 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "The Naval War in the Mediterranean 1940–1943 & Beyond Ultra / Ultra in the Mediterranean (C-38m)",
+          "작성 주체": "Jack Greene & Alessandro Massignani / Alberto Santoni / Francesco Mattesini",
+          "작성일": "1981~2005",
+          "URL 또는 식별자": "Chatham / Mursia / USMM",
+          "페이지·표·문서번호": "타란토·마타판 곶·두이스부르크 선단·제2차 시르테·하푼/비거러스 해전 및 영국 블레츨리 파크 C-38m 암호 해독의 호송전 영향 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "Sea Devils: Italian Navy Commandos in World War II & La Decima MAS (1940–1945)",
+        "author": "Junio Valerio Borghese / Erminio Bagnasco & Marco Spertini / Jack Greene & Alessandro Massignani",
+        "date": "1952 / 1991 / 2004",
+        "url_or_id": "Melrose / Albertelli / Da Capo",
+        "locator": "Xª MAS 창설·훈련(테세이·토스키·보르게세), 수다 만(York)·알렉산드리아(Queen Elizabeth/Valiant)·지브롤터(Olterra) 작전 및 1943-09 RSI 육상화 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "Sea Devils: Italian Navy Commandos in World War II & La Decima MAS (1940–1945)",
+          "작성 주체": "Junio Valerio Borghese / Erminio Bagnasco & Marco Spertini / Jack Greene & Alessandro Massignani",
+          "작성일": "1952 / 1991 / 2004",
+          "URL 또는 식별자": "Melrose / Albertelli / Da Capo",
+          "페이지·표·문서번호": "Xª MAS 창설·훈련(테세이·토스키·보르게세), 수다 만(York)·알렉산드리아(Queen Elizabeth/Valiant)·지브롤터(Olterra) 작전 및 1943-09 RSI 육상화 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "Uomini sul fondo: Storia del sommergibilismo italiano & I sommergibili italiani in Atlantico (BETASOM)",
+        "author": "Giorgio Giorgerini / Erminio Bagnasco",
+        "date": "1994~2005",
+        "url_or_id": "Mondadori / Mursia",
+        "locator": "1940-06 고정 매복 구역(Zone fisse) 교리 실패(20일간 10척 손실), 염화메틸 냉매 사고, BETASOM 32척 파견·100~109척(59만 GRT) 격침 원표 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "Uomini sul fondo: Storia del sommergibilismo italiano & I sommergibili italiani in Atlantico (BETASOM)",
+          "작성 주체": "Giorgio Giorgerini / Erminio Bagnasco",
+          "작성일": "1994~2005",
+          "URL 또는 식별자": "Mondadori / Mursia",
+          "페이지·표·문서번호": "1940-06 고정 매복 구역(Zone fisse) 교리 실패(20일간 10척 손실), 염화메틸 냉매 사고, BETASOM 32척 파견·100~109척(59만 GRT) 격침 원표 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "British Intelligence in the Second World War (Vol. 1–2: Mediterranean & Italian C-38m)",
+        "author": "F. H. Hinsley 외",
+        "date": "1979~1981",
+        "url_or_id": "HMSO (London)",
+        "locator": "영국 해군 정보부(OIC) 및 블레츨리 파크의 이탈리아 해군 C-38m 암호 해독 개시 시점(1941 봄) 및 마타판·리비아 호송선단 타격 연계 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "British Intelligence in the Second World War (Vol. 1–2: Mediterranean & Italian C-38m)",
+          "작성 주체": "F. H. Hinsley 외",
+          "작성일": "1979~1981",
+          "URL 또는 식별자": "HMSO (London)",
+          "페이지·표·문서번호": "영국 해군 정보부(OIC) 및 블레츨리 파크의 이탈리아 해군 C-38m 암호 해독 개시 시점(1941 봄) 및 마타판·리비아 호송선단 타격 연계 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      },
+      {
+        "source_id": "S9",
+        "title": "WW2_Archive 프로젝트 조사 프로토콜 (WW2_Archive_PROTOCOL)",
+        "author": "WW2_Archive 프로젝트",
+        "date": "2026-12-15",
+        "url_or_id": "Google Drive 00_docs/WW2_Archive_PROTOCOL",
+        "locator": "카테고리 21(해군 교리) 필수 요건: 이론과 실제 작전 구분, 교범·사상·훈련·지휘·성공/실패 사례 및 실전 적용 검증 원칙",
+        "read_status": "원문 열람",
+        "needs_review": false,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S9",
+          "문서명 / 저작물": "WW2_Archive 프로젝트 조사 프로토콜 (WW2_Archive_PROTOCOL)",
+          "작성 주체": "WW2_Archive 프로젝트",
+          "작성일": "2026-12-15",
+          "URL 또는 식별자": "Google Drive 00_docs/WW2_Archive_PROTOCOL",
+          "페이지·표·문서번호": "카테고리 21(해군 교리) 필수 요건: 이론과 실제 작전 구분, 교범·사상·훈련·지휘·성공/실패 사례 및 실전 적용 검증 원칙",
+          "열람 상태": "원문 열람"
+        }
+      },
+      {
+        "source_id": "S10",
+        "title": "Navies in World War II & Comparative Naval Doctrine (1939–1945)",
+        "author": "Vincent P. O'Hara / Paul Kennedy / Geoffrey Till",
+        "date": "1976~2013",
+        "url_or_id": "Naval Institute Press / Routledge",
+        "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 해군 교리·항공모함·야간전·레이더·잠수함전·호송전 비교 기준 원문 대조 필요 (미확인)",
+        "read_status": "2차 인용",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "raw_columns": {
+          "ID": "S10",
+          "문서명 / 저작물": "Navies in World War II & Comparative Naval Doctrine (1939–1945)",
+          "작성 주체": "Vincent P. O'Hara / Paul Kennedy / Geoffrey Till",
+          "작성일": "1976~2013",
+          "URL 또는 식별자": "Naval Institute Press / Routledge",
+          "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 해군 교리·항공모함·야간전·레이더·잠수함전·호송전 비교 기준 원문 대조 필요 (미확인)",
+          "열람 상태": "2차 인용"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "북아프리카 리비아·튀니지 호송선단 양륙 성공률 집계 (86% vs 75~80%)",
+        "출처별 수치 / 해석": "USMM 리비아 단독 기간(1940-06~1943-01, S1·S5): 발송 화물 약 224만 MT 중 약 193만 MT 양륙(약 86%), 병력 약 91.6% 양륙 성공 vs 튀니지 최종기(1942-11~1943-05)까지 전 기간 합산 기준(S2·S5): 말기 격침률 폭증(30~50%)을 반영해 전체 평균 양륙률이 약 78~82% 수준으로 하락",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "1940-06~1943-01 리비아 보급 기간과, 연합군 완전 제해·제공권 하에서 강행된 1942-11~1943-05 튀니지 수송 기간의 합산 여부 차이"
+      },
+      {
+        "항목": "대서양 보르도 잠수함대(BETASOM) 공식 격침 전과 (100척 vs 109척 / 59만 GRT)",
+        "출처별 수치 / 해석": "이탈리아 USMM·Giorgerini 집계(S1·S7): 32척 파견, 연합군 상선 109척(약 59만 3,864 GRT) 격침 vs 영미 전후 교차검증(S2·S10): 독일 U보트와의 합동 격침 중복분 및 오인 보고를 제외한 확정 단독 격침 약 96~101척(약 55만~57만 GRT)",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "전시 잠수함 함장의 격침 보고와 전후 영국 해군본부(Admiralty) 상선 손실 원장의 1:1 교차 대조 및 독일 U보트 합동 전과 귀속 기준 차이"
+      },
+      {
+        "항목": "마타판 곶 해전(1941-03-28~29) 이탈리아군 패배의 결정적 원인 논쟁",
+        "출처별 수치 / 해석": "전통 영미 전사(S5·S8): 영국 블레츨리 파크의 울트라(Ultra) 암호해독과 함재 레이더(Type 279/284) 기술 우위를 결정적 원인으로 지목 vs 이탈리아 해군사·수정주의(Santoni·O'Hara, S2·S5): 기술 열세 못지않게 Supermarina의 모호한 정보 전달, 독일 루프트바페의 허위 보고(\"영국 전함 1척만 활동\"), 그리고 야간에 구축함 대신 중순양함 2척(Zara·Fiume)을 직접 Pola 구원에 투입한 이아키노 제독의 전술 판단 실책이 결정타였다고 분석",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "기술적·정보적 비대칭성(울트라·레이더·항모)과 작전·전술적 지휘 오류 중 어느 축에 가중치를 두는가의 사학사적 해석 차이"
+      },
+      {
+        "항목": "이탈리아 해군 함포 사격의 낮은 명중률(산포도 과다) 원인 평가",
+        "출처별 수치 / 해석": "2차 대전 직후 영미 문헌: 이탈리아 포술 장교단의 훈련 부족과 소극적 전투 의지를 원인으로 지적 vs 근대 기술사 연구(Campbell·Brescia·O'Hara, S2·S4): 칼라브리아·스파르티벤토·시르테에서 확인된 초탄 조준 정확도는 영국군과 대등했으나, 공장의 불균일한 포탄 중량·장약 공차(최대 ±1%+)와 2연장/3연장 포탑 내 포신 간격 협소에 따른 포구 후폭풍 간섭이 산포도를 비정상적으로 키운 기술·산업적 결함으로 규명",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "인적·훈련적 요인(포술 기량)과 산업 품질관리·포탑 공학 설계 결함 간의 원인 귀속 차이"
+      },
+      {
+        "항목": "이탈리아 왕립해군(Regia Marina)의 \"전투 회피·소극성\" 통념 재평가",
+        "출처별 수치 / 해석": "1940~43년 영국·독일 선전 및 전후 통속사: 이탈리아 주력함대가 싸움을 피해 항구에만 틀어박혀 있었다고 폄하 vs 현대 해군사 주류(O'Hara·Greene & Massignani·Sadkovich, S2·S5): 1940-06~1943-09 왕립해군은 해군 전사·실종 약 2만 8,000~2만 9,000명, 순양함 13척·구축함/어뢰정 80여 척·잠수함 85척 이상을 잃으며 치열히 싸웠으며, 주력함대 출격 제한의 핵심 원인은 비겁함이 아니라 1942년 중유 고갈과 항모·레이더 부재 속 Supermarina의 합리적 전력 보존 지침이었음",
+        "차이 원인 분석 (집계 기준·시기·사학사적 논쟁 등)": "전후 영미·독일 시각의 고정관념과 실제 USMM 손실 통계·중유 잔고·작전 출격 기록 기반의 실증적 재평가 차이"
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISSUE-848",
+        "doc_id": "IT_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S3"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-848:** 이탈리아 해군 전사편찬국(USMM, S1) 원문에서 1940년 6월 6일 하달된 《작전 일반지령 제10호(Di.G.10)》 및 1936~1939년 대영·대불 전략 계획(P.R. 12)의 정확한 전문 조항, 그리고 로메오 베르노티 제독의 전간기 해군항공·항모 건의 문건(S3) 원문 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-849",
+        "doc_id": "IT_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S5",
+          "S7"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-849:** 1940-06~1943-05 북아프리카(리비아 및 튀니지 분리 집계) 추축군 호송선단 총 발송/양륙 톤수·병력 및 상선/호위함 손실 원표(USMM Vol. I·S1·S5)와, 대서양 보르도 BETASOM 잠수함 32척의 확정 단독/합동 격침 톤수(109척 59.4만 GRT vs 96~101척 55~57만 GRT, S7) 정밀 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-850",
+        "doc_id": "IT_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "linked_sources": [
+          "S8",
+          "S5",
+          "S4"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-850:** 영국 블레츨리 파크의 이탈리아 해군 하겔린 C-38m 암호 해독 최초 시점(1941년 3월 vs 6월, Hinsley S8·Santoni S5)과 마타판 곶·두이스부르크 선단 참사에서의 직접 기여도, 그리고 이탈리아 국산 EC-3 ter Gufo 레이더의 1942~1943년 실전 탑재 함정 정확 목록(S4) 원사료 대조 필요."
+      },
+      {
+        "issue_id": "ISSUE-851",
+        "doc_id": "IT_21-naval-doctrine",
+        "track": "B",
+        "status": "open",
+        "doc_status": "open",
+        "master_sheet_status": "open",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+        "origin": {
+          "part_title": "IT_21-naval-doctrine",
+          "drive_url": "https://docs.google.com/document/d/1F5EvX3-VQs1BPQ8_TUsN9BrEUirWBPPvqILhorRJqzw/edit"
+        },
+        "linked_sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- **ISSUE-851:** Xª MAS의 1940~1943년 전 작전(수다 만·알렉산드리아·지브롤터·알제·몰타)별 공식 침몰·대파 연합군 군함·상선 톤수 합계 원표(S1·S6), 1943-09-09 전함 Roma 피격 전사자 정확 수치(1,393명 등), 그리고 참고 문헌 S1~S10 미확인 ISBN 확인 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [],
+    "extra_notes": []
+  },
+  "structured": {
+    "category_group": "military_doctrine",
+    "sections": [
+      {
+        "anchor_id": "tb-it-21-1-핵심-교범-및-해양-군사-사상",
+        "level": 2,
+        "heading": "1. 핵심 교범 및 해양 군사 사상",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "제2차 세계대전기 이탈리아 왕립해군(Regia Marina)의 전략 사상과 작전 교리는 영국 왕립해군의 전 지구적 SLOC 통제 교리나 미·일 해군의 태평양 항모기동함대 결전론, 독일 해군의 대서양 유보트 톤수전과 뚜렷이 구별되는 **'중앙 지중해 고속 균형함대 · 현존함대(Flotta in potenza / Fleet in Being) · 연안 및 비대칭 특공전'** 체계였다 (출처: S1, S2, S3). 이탈리아 해군 교리는 1922년 워싱턴 해군군축조약에서 프랑스와 동급(미 5 : 영 5 : 일 3 : 불 1.75 : 이 1"
+      },
+      {
+        "anchor_id": "tb-it-21-1-1-핵심-공식-교범-및-전간기-전시-전략-체계",
+        "level": 3,
+        "heading": "1.1 핵심 공식 교범 및 전간기·전시 전략 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "교범 / 사상 체계",
+              "공포·형성 시기",
+              "주도 인물·기관",
+              "핵심 내용 및 교리적 의의"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "교범 / 사상 체계": "1차 대전 아드리아해 봉쇄·MAS 특공 전통 및 베르노티 해군항공론",
+                "공포·형성 시기": "1918 ~ 1934",
+                "주도 인물·기관": "파올로 타온 디 레벨(원수), 로메오 베르노티(해군 제독·전략가)",
+                "핵심 내용 및 교리적 의의": "1차 대전 말기 MAS 어뢰정(Szent István 격침)과 유인어뢰(Viribus Unitis 폭파)의 비대칭 성공 유산을 계승. 한편 해군 사상가 로메오 베르노티는 《해양전 기초(Fondamenti di strategia navale)》에서 정규 항공모함과 해군 직속 항공대의 필수성을 역설했으나 공군성·무솔리니 반대로 좌절됨 (출처: S1, S2, S3)"
+              },
+              {
+                "교범 / 사상 체계": "《함대 전투·포술 규범》 (Norme d'impiego delle forze navali) 및 고속·장거리 포격 교리",
+                "공포·형성 시기": "1920년대 후반 ~ 1939",
+                "주도 인물·기관": "해군참모본부 (Stato Maggiore Regia Marina), 리보르노 해양전연구소",
+                "핵심 내용 및 교리적 의의": "조약 제한 속에서 동급 프랑스·영국 함정보다 2~4노트 빠른 고속(30~35노트+) 전함·순양함으로 교전 거리를 임의 선택하고, 맑은 지중해 시계를 활용한 주간 장거리 포격전을 표준화. 반면 주력함의 야간 포격전은 극도로 위험하다며 회피하고 야간전은 구축함·어뢰정에 일임 (출처: S1, S3, S4)"
+              },
+              {
+                "교범 / 사상 체계": "카바냐리 건함·전략 노선 (1934~1940) 및 '항모 불필요론'",
+                "공포·형성 시기": "1934 ~ 1940-06",
+                "주도 인물·기관": "도메니코 카바냐리 (해군차관 겸 참모총장)",
+                "핵심 내용 및 교리적 의의": "1936~1940년 신예 4만 톤급 Littorio급 전함 4척 건조와 구식 전함 4척 대개장, 잠수함 115척 대증강을 주도. \"이탈리아 반도와 도서가 불침항모\"라는 무솔리니의 정치 노선에 순응해 정규 항공모함 건조를 포기하고 대영·대불 전쟁 시 수세적 현존함대 유지에 치중 (출처: S2, S3, S4)"
+              },
+              {
+                "교범 / 사상 체계": "《작전 일반지령 제10호 (Di.G.10)》",
+                "공포·형성 시기": "1940-06-06 하달",
+                "주도 인물·기관": "도메니코 카바냐리, 해군참모본부(Supermarina)",
+                "핵심 내용 및 교리적 의의": "개전 4일 전 하달된 왕립해군 공식 개전 전략 지령. \"서부·동부 지중해에서는 공세적 행동을 자제하고 방어 태세를 유지하며, 중앙 지중해 리비아 보급로(SLOC) 확보와 잠수함·기뢰전에 집중하라\"고 명시 — 즉 개전 첫날부터 몰타 침공이나 대영 함대결전을 배제한 수세 교리 (출처: S1, S2, S5)"
+              },
+              {
+                "교범 / 사상 체계": "전시 교리 수정 — '선단의 전투(Battaglia dei convogli)'·야간전/레이더 도입·Xª MAS 고도화",
+                "공포·형성 시기": "1940-12 ~ 1943-09",
+                "주도 인물·기관": "아르투로 리카르디(참모총장), 안젤로 이아키노, 유니오 발레리오 보르게세",
+                "핵심 내용 및 교리적 의의": "1940-11 타란토·1941-03 마타판 참패 이후 ① 북아프리카 호송선단 사수를 최우선 교리로 전환, ② 야간전 훈련 및 국산 EC-3 ter Gufo·독일 레이더 긴급 탑재, ③ Xª MAS 특수잠수·유인어뢰(Maiale) 비대칭 타격 교리 완성, ④ 뒤늦은 항모 Aquila·Sparviero 개조 착수(미완) (출처: S1, S2, S6, S7)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-2-훈련-방식-및-지휘-체계",
+        "level": 2,
+        "heading": "2. 훈련 방식 및 지휘 체계",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "왕립해군의 지휘·훈련 체계는 3군 중 가장 높은 전문성과 기술적 자부심을 보유했으나, **로마** ***Supermarina*의 극단적 중앙집권 무선 통제, 공군(*Superaereo*)과의 제도적 단절, 암호(C-38m) 해독 노출, 그리고 야간전·대잠전·손상통제 훈련의 사각지대**가 겹쳐 실전 작전 효율이 크게 제약되었다 (출처: S1, S2, S3)."
+      },
+      {
+        "anchor_id": "tb-it-21-2-1-supermarina-중앙집권-통제-해-공-분절-및-암호-c-38m-노출",
+        "level": 3,
+        "heading": "2.1 Supermarina 중앙집권 통제, 해·공 분절 및 암호(C-38m) 노출",
+        "section_role": "general",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **로마 해군작전사령부(*Supermarina*)의 원격 미시 통제:** 1940년 6월 로마 해군성 건물에 설치된 *Supermarina*는 지중해 전 해역의 함대 출격, 변침, 호송선단 항로, 심지어 해상 교전 중 이탈 여부까지 단파 무선으로 직접 지시했다 (출처: S2, S3). 영국 지중해함대 사령관 앤드루 커닝햄 제독이 현장 판단과 공격적 주도권으로 전황을 압도한 것과 달리, 이탈리아 함대 사령관(캄피오니·이아키노)은 *Supermarina*의 \"주력함 손실 회피\" 훈령과 원격 지시에 묶여 결정적 순간마다 추격·결전을 "
+      },
+      {
+        "anchor_id": "tb-it-21-2-2-리보르노-해군사관학교-포술-야간전-공백-및-x-mas-특수-훈련",
+        "level": 3,
+        "heading": "2.2 리보르노 해군사관학교, 포술·야간전 공백 및 Xª MAS 특수 훈련",
+        "section_role": "command_and_training",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "- **정예 장교 교육 대 야간전·산포도(Dispersion) 결함:** 리보르노 왕립해군사관학교(Accademia Navale)는 이탈리아 3군 중 가장 수준 높은 과학·항해·포술 장교단을 배출했다. 그러나 전간기 탄약 절약과 \"야간에는 주력함을 회피시킨다\"는 교리 때문에 주력함 승조원의 야간 광학·조명탄 포격 훈련이 극도로 빈약했다. 더구나 주간 장거리 포격에서도 이탈리아 함포는 고속·고초속을 추구해 포신 마모가 빠르고 포탑 내 포신 간격이 너무 좁은 데다, 공장의 포탄 장약·중량 공차 관리가 허술해 **일제사격 탄착군 산포도("
+      },
+      {
+        "anchor_id": "tb-it-21-3-이론적-교리-내용-고속-포격-현존함대-호송전-잠수함전-및-비대칭-특공",
+        "level": 2,
+        "heading": "3. 이론적 교리 내용: 고속 포격 · 현존함대 · 호송전 · 잠수함전 및 비대칭 특공",
+        "section_role": "doctrine_theory",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-3-1-고속-장거리-주간-포격전과-현존함대-fleet-in-being-의-역설",
+        "level": 3,
+        "heading": "3.1 고속·장거리 주간 포격전과 '현존함대(Fleet in Being)'의 역설",
+        "section_role": "general",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "이탈리아 해군 설계·전술 교리의 상징은 **고속(30~35노트+)**이었다. 1920~1930년대 건조된 *Trento*급 중순양함과 초기 *Condottieri*급 경순양함은 장갑을 대폭 깎아내서라도 압도적 속력을 확보해 교전 개시·이탈 주도권을 쥐고자 했다(후기 *Zara*급 중순양함과 *Littorio*급 전함은 중장갑과 고속을 균형 있게 결합함) (출처: S3, S4). 그러나 개전 후 영국 지중해함대가 **항공모함 함재기 뇌격(적 주력함 속력 저하 — 'Slow-down' 교리)**과 야간 레이더 기습을 결합하자, 이탈리아"
+      },
+      {
+        "anchor_id": "tb-it-21-3-2-선단의-전투-battaglia-dei-convogli-강제된-주력-7dbb95",
+        "level": 3,
+        "heading": "3.2 '선단의 전투(Battaglia dei convogli)' — 강제된 주력 교리 전환 (1940-06~1943-05)",
+        "section_role": "general",
+        "prose_paragraphs": 3,
+        "tables": [],
+        "summary_excerpt": "1940년 말 리비아 전선이 무너지고 독일 아프리카군단(DAK)이 파견되면서, 왕립해군의 실질적 전쟁 교리는 마한식 함대결전에서 **이탈리아 본토(나폴리·팔레르모·브린디시)–북아프리카(트리폴리·벵가지·튀니스) 간 해상보급선 사수전('선단의 전투')**으로 완전히 전환되었다 (출처: S1, S2, S5). - **대규모 호송선단 체계 및 전함 직접 호위:** 초기 소규모 분산 수송에서 1941년 말부터는 중순양함·구축함·어뢰정·심지어 신예 전함(*Littorio*·*Vittorio Veneto*·*Duilio*)까지 직접 호위(직접·"
+      },
+      {
+        "anchor_id": "tb-it-21-3-3-잠수함전-교리의-구조적-실패-지중해-고정-초계선-대-betasom-대서양-적응",
+        "level": 3,
+        "heading": "3.3 잠수함전 교리의 구조적 실패(지중해 고정 초계선) 대 BETASOM 대서양 적응",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "비교 항목",
+              "지중해 왕립해군 잠수함대 (개전 107척 + 홍해 8척)",
+              "대서양 보르도 파견 잠수함대 (BETASOM, 총 32척 파견)",
+              "교리적 함의"
+            ],
+            "row_count": 3,
+            "rows": [
+              {
+                "비교 항목": "적용 작전 교리",
+                "지중해 왕립해군 잠수함대 (개전 107척 + 홍해 8척)": "1차 대전식 고정 매복 구역(Zone fisse) — 좁은 지정 해역에 단독 정적 잠복 대기 (출처: S1, S7)",
+                "대서양 보르도 파견 잠수함대 (BETASOM, 총 32척 파견)": "독일 되니츠(BdU) 협력 하 광역 기동 수색 및 야간 수상 공격 부분 수용 (출처: S7)",
+                "교리적 함의": "고정 구역 교리는 맑은 수질·항공 초계가 강한 지중해에서 연합군 대잠망의 쉬운 표적이 됨"
+              },
+              {
+                "비교 항목": "함정 설계·운용 약점",
+                "지중해 왕립해군 잠수함대 (개전 107척 + 홍해 8척)": "대형 사령탑(시인성 과다), 느린 잠항 속도(60~90초), 염화메틸 냉매 독가스 누출(홍해 참사)",
+                "대서양 보르도 파견 잠수함대 (BETASOM, 총 32척 파견)": "대서양 거친 파도 속 대형 사령탑 개조(축소) 및 원양 항속거리 활용",
+                "교리적 함의": "지중해용 연안/중형 잠수함의 설계 결함이 실전 생존율을 급락시킴 (출처: S3, S7)"
+              },
+              {
+                "비교 항목": "전시 전과 및 손실",
+                "지중해 왕립해군 잠수함대 (개전 107척 + 홍해 8척)": "1940-06 개전 20일 만에 10척 손실; 전쟁 전체 지중해·홍해 상선/군함 전과 대비 약 70여 척 상실",
+                "대서양 보르도 파견 잠수함대 (BETASOM, 총 32척 파견)": "연합군 상선 약 100~109척(약 59만 GRT) 격침 (독일 U보트 대비 척당 효율은 낮으나 본국 대비 고성과)",
+                "교리적 함의": "경직된 정적 교리를 벗어나 기동 통상파괴로 전환한 BETASOM이 훨씬 높은 작전 효율을 입증 (출처: S1, S7)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-3-4-x-mas-비대칭-특수해전-교리-이탈리아-해군-교리의-최고-성취",
+        "level": 3,
+        "heading": "3.4 Xª MAS 비대칭 특수해전 교리 — 이탈리아 해군 교리의 최고 성취",
+        "section_role": "general",
+        "prose_paragraphs": 1,
+        "tables": [],
+        "summary_excerpt": "전함·항모의 물량과 공업력에서 영국을 이길 수 없다는 냉엄한 현실을 가장 창의적으로 돌파한 교리가 바로 **Xª MAS의 항만 침투 비대칭전**이었다 (출처: S1, S6, S7). 1940년 8~10월 초기 실패(잠수함 *Iride*·*Gondar* 피격, 지브롤터 1차 실패)를 딛고 전술·장비·침투 모함(*Scirè* 및 알헤시라스 위장 상선 *Olterra*)을 정밀 개량한 결과, 1941년 3월 수다 만(*HMS York* 폐기)과 1941년 12월 알렉산드리아 항(HMS Queen Elizabeth·HMS Valiant 동"
+      },
+      {
+        "anchor_id": "tb-it-21-4-실전-해전-검증-성공-선전-사례-대-교리-파탄-실패-사례",
+        "level": 2,
+        "heading": "4. 실전 해전 검증: 성공·선전 사례 대 교리 파탄·실패 사례",
+        "section_role": "failure_cases",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-4-1-1940-1943년-지중해-대서양-8대-해전-및-전역-교리-검증표",
+        "level": 3,
+        "heading": "4.1 1940~1943년 지중해·대서양 8대 해전 및 전역 교리 검증표",
+        "section_role": "general",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "해전 / 작전명 (시기 · 해역)",
+              "성격",
+              "적용 교리 및 작전 양상",
+              "결과 및 교리적 검증 의의"
+            ],
+            "row_count": 8,
+            "rows": [
+              {
+                "해전 / 작전명 (시기 · 해역)": "수다 만 기습 (1941-03-26 · 크레타)",
+                "성격": "성공",
+                "적용 교리 및 작전 양상": "Xª MAS MTM 자폭정 6척(파조니 대위)이 야간에 영국 수다 만 3중 방어망을 돌파해 정박 중인 영국 함정 돌입",
+                "결과 및 교리적 검증 의의": "영국 중순양함 HMS York 대파·영구 폐기 및 노르웨이 유조선 Pericles 격침; 비대칭 연안 특공 교리의 첫 대형 성공 (출처: S1, S7)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "알렉산드리아 항 기습 (1941-12-19 · 이집트)",
+                "성격": "대성공",
+                "적용 교리 및 작전 양상": "잠수함 Scirè(보르게세)가 Xª MAS 유인어뢰 SLC 3기(두란드 데 라 펜네 등 6명)를 알렉산드리아 방파제 밖까지 은밀 수송 후 수중 침투",
+                "결과 및 교리적 검증 의의": "영국 전함 Queen Elizabeth·Valiant 2척과 대형 유조선 Sagona·구축함 Jervis 동시 대파·착저; 1942년 상반기 중앙지중해 제해권을 일시 탈환한 이탈리아 해군 최고 교리 성과 (출처: S1, S2, S7)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "제2차 시르테(1942-03) 및 '하푼·비거러스' 작전 격퇴(1942-06)",
+                "성격": "성공",
+                "적용 교리 및 작전 양상": "이아키노(전함 Littorio)와 알베르토 다 차라 제독(경순양함 Eugenio di Savoia·Montecuccoli)이 공군·잠수함과 협동해 영국 몰타 구원선단 차단",
+                "결과 및 교리적 검증 의의": "1942-06 판텔레리아 해전에서 영국 하푼 선단 상선 6척 중 4척 격침·동부 비거러스 선단 전면 회항 강제; 공군 협동과 적극적 수상 전술이 결합될 때의 높은 전술 역량 입증 (출처: S1, S2, S5)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "리비아 호송선단전 장기 방어 (1940-06~1943-01)",
+                "성격": "선전",
+                "적용 교리 및 작전 양상": "울트라 해독·몰타 항공대 위협 속에서 대형 선단 편성·전함 원거리 엄호·야간 고속 구축함 수송으로 북아프리카 생명선 유지",
+                "결과 및 교리적 검증 의의": "1940-06~1943-01 리비아행 화물 약 86%·병력 약 91.6% 양륙 성공; 단 상선단 약 85%·호위함 대량 소모 및 1943 튀니지 최종 붕괴 (출처: S1, S5)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "칼라브리아(푼타 스틸로) 해전 (1940-07-09 · 이오니아해)",
+                "성격": "실패",
+                "적용 교리 및 작전 양상": "캄피오니 제독이 전함 2·순양함 14척으로 영국 전함 3·항모 1척과 조우했으나, 공군 지연(3~5시간)·아군 오폭·Giulio Cesare 1발 피격 직후 연막 이탈",
+                "결과 및 교리적 검증 의의": "우세한 포격·수적 전력에도 Supermarina의 손실 회피 교리와 해·공 단절로 영국 커닝햄 제독에게 심리적·전략적 주도권을 내줌 (출처: S1, S2, S5)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "타란토 공습 (1940-11-11 · 타란토 군항)",
+                "성격": "대실패",
+                "적용 교리 및 작전 양상": "영국 항모 Illustrious 소드피시 뇌격기 21기의 야간 기습에 레이더 0·어뢰방어망 미비(4,200m/12,800m)·천수 맹신으로 무방비 피격",
+                "결과 및 교리적 검증 의의": "전함 3척(Cavour 침몰, Littorio·Duilio 대파) 무력화; '항모 불필요론'과 방공 교리의 구조적 파탄을 세계 해전사에 각인(진주만 기습의 선례) (출처: S2, S3, S5)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "마타판 곶 해전 (1941-03-28~29 · 동지중해)",
+                "성격": "대실패",
+                "적용 교리 및 작전 양상": "이아키노 함대가 독일 압박으로 크레타 남방 출격 중 영국 울트라 해독 + 항모 뇌격(Vittorio Veneto·Pola 피격) + 야간 레이더 기습에 완전 매복",
+                "결과 및 교리적 검증 의의": "야간전 회피 교리·레이더 0기 상태에서 손상된 Pola를 구원하러 간 중순양함 Zara·Fiume 및 구축함 2척이 불과 수 분 만에 영국 전함 3척에 전멸(2,300명+ 전사) (출처: S1, S2, S5)"
+              },
+              {
+                "해전 / 작전명 (시기 · 해역)": "두이스부르크 선단 참사(1941-11-09) & 중유 고갈·Roma 침몰(1943-09-09)",
+                "성격": "교리 마비",
+                "적용 교리 및 작전 양상": "1941-11 야간 레이더 부재로 영국 포스 K(경순 2·구축 2)에 상선 7척 전멸(이탈리아 중순 2척 미개입); 1942년 하반기 중유 바닥으로 주력함대 출격 정지",
+                "결과 및 교리적 검증 의의": "1942-08 페데스탈 작전조차 연료 부족으로 주력함대 미출격; 1943-09-09 휴전 몰타 회항 중 독일 프리츠 X 유도폭탄에 기함 Roma 침몰(베르가미니 제독 포함 1,393명 전사) (출처: S2, S5, S6)"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-5-이론-대-실전-괴리-종합-검증-및-주요-6대-교전국-해군-교리-비교",
+        "level": 2,
+        "heading": "5. 이론 대 실전 괴리 종합 검증 및 주요 6대 교전국 해군 교리 비교",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [],
+        "summary_excerpt": ""
+      },
+      {
+        "anchor_id": "tb-it-21-5-1-1940-1945-교리-검증-결산-및-1943-09-이후-남북-분화",
+        "level": 3,
+        "heading": "5.1 1940~1945 교리 검증 결산 및 1943-09 이후 남북 분화",
+        "section_role": "general",
+        "prose_paragraphs": 2,
+        "tables": [],
+        "summary_excerpt": "제2차 세계대전 지중해 해전은 이탈리아 왕립해군이 **① 우수한 함정 설계(*Littorio*급·*Zara*급)와 정예 장교단, 세계 최고 수준의 비대칭 특공 교리(Xª MAS)**를 보유했음에도, **② 정규 항공모함 0척과 해·공 지휘 단절, ③ 레이더 0기와 야간전 회피 교리, ④ 암호(C-38m) 해독 노출 및** ***Supermarina*의 소극적 중앙통제, ⑤ 해군 중유 고갈(개전 비축 160만~166만 MT 소진)**이라는 5대 구조적 족쇄 때문에 대영 지중해함대와의 제해권 대결에서 패배했음을 명백히 입증했다 (출처:"
+      },
+      {
+        "anchor_id": "tb-it-21-5-2-주요-6대-교전국-해군-교리-핵심-비교표-it-21-완결",
+        "level": 3,
+        "heading": "5.2 주요 6대 교전국 해군 교리 핵심 비교표 (IT_21 완결)",
+        "section_role": "theory_vs_practice_gap",
+        "prose_paragraphs": 0,
+        "tables": [
+          {
+            "header": [
+              "비교 항목",
+              "독일 (DE)",
+              "프랑스 (FR)",
+              "영국 (GB)",
+              "미국 (US)",
+              "일본 (JP)",
+              "이탈리아 (IT)"
+            ],
+            "row_count": 5,
+            "rows": [
+              {
+                "비교 항목": "핵심 해양 전략·작전 교리",
+                "독일 (DE)": "원양 통상파괴 (Kreuzerkrieg) · 유보트 이리떼 톤수전",
+                "프랑스 (FR)": "고속 기동함대(Force de Raid) · 지중해-대서양 균형 방호",
+                "영국 (GB)": "해상교통로(SLOC) 통제 (코벳) + 넬슨적 공격 결전",
+                "미국 (US)": "다항모 기동함대 + 무제한 잠수함전 + 강습상륙 + 이동병참",
+                "일본 (JP)": "점감요격 · 함대결전주의 + 다항모 집중기동 타격",
+                "이탈리아 (IT)": "중앙지중해 고속 균형함대 · 현존함대(Flotta in potenza) → 호송선단전 + Xª MAS 비대칭전"
+              },
+              {
+                "비교 항목": "최고 공식 교범 · 전략 계획",
+                "독일 (DE)": "M.Dv. · Z계획 · 《잠수함 병기》(되니츠)",
+                "프랑스 (FR)": "카스텍스 《전략이론》 · 영불 해군협정",
+                "영국 (GB)": "《해군전쟁교범》 · 《전투지침》(1939)",
+                "미국 (US)": "워 플랜 오렌지 · FTP 143 · FTP 167(상륙)",
+                "일본 (JP)": "《해전요무령》 · 《제국국방방침》 · 아호/쇼고",
+                "이탈리아 (IT)": "베르노티(좌절) · 《함대 전투규범》 · 1940-06 Di.G.10"
+              },
+              {
+                "비교 항목": "지휘 구조 · 암호/정보 역량",
+                "독일 (DE)": "OKM/SKL · BdU 중앙 무선지휘 (Enigma Ultra 노출)",
+                "프랑스 (FR)": "마탱탱 지하 무선사령부(다를랑) · 1940-06 남북 분열",
+                "영국 (GB)": "해군본부 OIC(Ultra) + 현장 공격 주도권 (1941 해안사령부 통합)",
+                "미국 (US)": "킹-니미츠 수직선 · 제3/5함대 교대 · Station HYPO/제10함대",
+                "일본 (JP)": "군령부 우위 · 연합함대 자율 · JN-25 노출 · 육해 적대",
+                "이탈리아 (IT)": "Supermarina 극단 중앙통제 · 해/공(Superaereo) 단절 · C-38m Ultra 노출"
+              },
+              {
+                "비교 항목": "항공모함 · 야간전 · 레이더 운용",
+                "독일 (DE)": "항모 0 · 루프트바페 단절 · 레이더 열세",
+                "프랑스 (FR)": "항모 1(Béarn) · 해군항공 유지 · 대공/대잠 미흡",
+                "영국 (GB)": "장갑항모 7척 · 전간기 야간전·레이더 최선두",
+                "미국 (US)": "정규항모 대량증강 · CIC · SG/FD 레이더 · VT신관 최강",
+                "일본 (JP)": "기동부대 6항모 · 야간 수뢰전 최강 ↔ 레이더/CIC/호위 치명 결함",
+                "이탈리아 (IT)": "항모 0척('불침항모' 맹신) · 야간 주력함 교전 회피 · 개전 레이더 0기"
+              },
+              {
+                "비교 항목": "잠수함전 및 특수/비대칭 교리",
+                "독일 (DE)": "대서양 이리떼(Rudeltaktik) — 최고 위협 ↔ 1943-05 붕괴",
+                "프랑스 (FR)": "대형 대양잠수함(Surcouf) · 보조 정찰/초계",
+                "영국 (GB)": "지중해(몰타 10전단)·북해 추축 보급선 정밀 차단",
+                "미국 (US)": "태평양 무제한 잠수함전 — 일본 상선 ~55% 격침 결정타",
+                "일본 (JP)": "함대결전 보조 정찰·군함 타격 편중 (통상파괴 경시)",
+                "이탈리아 (IT)": "지중해 고정 매복선 실패 ↔ BETASOM 100척+ · Xª MAS 비대칭 특수전 세계 최선두"
+              }
+            ]
+          }
+        ],
+        "summary_excerpt": ""
+      }
+    ],
+    "items": [],
+    "summary": {
+      "total_sections": 15,
+      "by_role": {
+        "doctrine_theory": 2,
+        "command_and_training": 3,
+        "general": 6,
+        "failure_cases": 2,
+        "theory_vs_practice_gap": 2
+      },
+      "total_tables": 4
+    }
+  }
+}

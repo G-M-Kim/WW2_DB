@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-969",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_18-air-bases-start",
+  "topic": "TsAMO RF Fond 35(1941-06 전 군관구 비행장 실측 대장) 및 GARF Fond 9401(ГУАС НКВД 비행장 건설 공정 원장) 실물 대조",
+  "detail": "TsAMO RF Fond 35 소장 1941년 6월 22일 기준 전 군관구 개별 비행장 활주로 길이(m)·포장 재질·격납고 수·유류 저장량 1차 대장 및 GARF Fond 9401 254개 신규 콘크리트 비행장 공정 보고서 실물 미열람 상태",
+  "method": "TsAMO RF·GARF 오프라인/직접 열람 후 1차 원장 문서번호 및 개별 비행장 실측 제원 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-969_verified.md"
+}

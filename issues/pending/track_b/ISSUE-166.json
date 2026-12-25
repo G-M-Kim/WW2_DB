@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-166",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_03-naval-vessels_part1",
+  "topic": "1940-07-03 메르스엘케비르(Bretagne 전사자 977 vs 1,012명) 및 1941-01-17 코창 해전(Lamotte-Picquet) 1차 전투상보 대조",
+  "detail": "메르스엘케비르 Bretagne 단독 전사자(공식 977 vs 2차 문헌 ~1,012명, 전체 1,297명) 및 코창 해전 태국 해군 피해·포탄 소모 통계의 1차 사료 교차검증 미완료",
+  "method": "SHD Marine 1차 전투상보 및 Auphan & Mordal·Masson(P1-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/france/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-166_verified.md"
+}

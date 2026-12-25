@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_16-industrial-centers-start",
+  "seq": 104,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/16-industrial-centers-start.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_16-industrial-centers-start",
+      "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "c8f160ffaaafef28"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-686",
+      "doc_id": "JP_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-686: 일본 상공성 《공업통계표》(1940~1941) 및 USSBS 도시/산업 보고서(NARA RG 243) 원표를 직접 열람하여 1941년 12월 시점 게이힌·한신·주쿄·기타큐슈 4대 공업지대의 정확한 직접 고용 인원 및 업종별 전국 점유율(%) 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-687",
+      "doc_id": "JP_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-687: 국영 군공장(구레·요코스카·사세보·마이즈루 해군공창 및 도쿄·오사카·나고야·고쿠라·인천 육군조병창)의 1941년 12월 시점 정확한 종업원 수와 1944~45년 정점 인원의 시점별 분리 원표(《전사총서》·각 공창사) 직접 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-688",
+      "doc_id": "JP_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-688: 외지·만주국 4개 공업단지(남만주 안산·푸순·봉천, 한반도 흥남·수풍·청진, 경성-인천·겸이포, 대만 가오슝)의 1941년 기준 실생산량(선철·조강·유안·알루미늄·발전량) 및 고용 인원 1차 통계(조선총독부 통계연보·만업/만철 사료) 교차 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-689",
+      "doc_id": "JP_16-industrial-centers-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-689: 지방 전략 공업단지(홋카이도 무로란·호쿠리쿠 알루미늄 벨트·세토내해 도쿠야마/니이하마·규슈 오무타)의 1941년 기준 정밀 지리 좌표 경계 및 세부 품목별 점유율 1차 사료 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Japan's Economy in War and Reconstruction & 工業統計表 (공업통계표, 쇼와 15~16년)",
+      "author": "Jerome B. Cohen / 일본 상공성(商工省)",
+      "date": "1949 / 1941~1943",
+      "url_or_id": "Univ. of Minnesota Press / 일본 통계국",
+      "locator": "1940~41년 4대 공업지대(게이힌·한신·주쿄·기타큐슈) 생산 점유율·고용 인원 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Japan's Economy in War and Reconstruction & 工業統計表 (공업통계표, 쇼와 15~16년)",
+        "작성 주체": "Jerome B. Cohen / 일본 상공성(商工省)",
+        "작성일": "1949 / 1941~1943",
+        "URL 또는 식별자": "Univ. of Minnesota Press / 일본 통계국",
+        "페이지·표·문서번호": "1940~41년 4대 공업지대(게이힌·한신·주쿄·기타큐슈) 생산 점유율·고용 인원 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Effects of Strategic Bombing on Japan's War Economy & Urban Area Reports",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "도쿄·오사카·나고야·야와타·구레·나가사키 공업지대별 개전 시점 생산 비중 및 목조 하청 취약성 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Effects of Strategic Bombing on Japan's War Economy & Urban Area Reports",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "도쿄·오사카·나고야·야와타·구레·나가사키 공업지대별 개전 시점 생산 비중 및 목조 하청 취약성 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "戦時日本経済史 / 昭和産業史 (전 3권) / 日本長期統計総覧",
+      "author": "나카무라 다카후사 / 도요케이자이 / 일본통계협회",
+      "date": "1950~2006",
+      "url_or_id": "岩波書店 / 東洋経済新報社 / e-Stat",
+      "locator": "홋카이도(무로란)·호쿠리쿠(알루미늄)·세토내해(도쿠야마·니이하마)·규슈(오무타) 단지별 생산·고용 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "戦時日本経済史 / 昭和産業史 (전 3권) / 日本長期統計総覧",
+        "작성 주체": "나카무라 다카후사 / 도요케이자이 / 일본통계협회",
+        "작성일": "1950~2006",
+        "URL 또는 식별자": "岩波書店 / 東洋経済新報社 / e-Stat",
+        "페이지·표·문서번호": "홋카이도(무로란)·호쿠리쿠(알루미늄)·세토내해(도쿠야마·니이하마)·규슈(오무타) 단지별 생산·고용 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "USSBS Japanese Aircraft Industry Report & Japanese Aircraft of the Pacific War",
+      "author": "미국 전략폭격조사단 / René J. Francillon",
+      "date": "1946 / 1979",
+      "url_or_id": "GPO / Putnam",
+      "locator": "나고야(미쓰비시·아이치)·기타칸토(나카지마 오타/고이즈미) 1941년 항공기 생산 점유율(40~45% / 20~25%) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "USSBS Japanese Aircraft Industry Report & Japanese Aircraft of the Pacific War",
+        "작성 주체": "미국 전략폭격조사단 / René J. Francillon",
+        "작성일": "1946 / 1979",
+        "URL 또는 식별자": "GPO / Putnam",
+        "페이지·표·문서번호": "나고야(미쓰비시·아이치)·기타칸토(나카지마 오타/고이즈미) 1941년 항공기 생산 점유율(40~45% / 20~25%) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "呉海軍工廠造船部沿革誌 · 佐世保/舞鶴海軍工廠史 · 大阪砲兵工廠史",
+      "author": "일본 해군·육군 공창 사료집",
+      "date": "1950~1980년대",
+      "url_or_id": "朝雲新聞社 등",
+      "locator": "구레·요코스카·사세보·마이즈루 해군공창 및 오사카·고쿠라·나고야 조병창 1941년 말 기준 고용 인원 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "呉海軍工廠造船部沿革誌 · 佐世保/舞鶴海軍工廠史 · 大阪砲兵工廠史",
+        "작성 주체": "일본 해군·육군 공창 사료집",
+        "작성일": "1950~1980년대",
+        "URL 또는 식별자": "朝雲新聞社 등",
+        "페이지·표·문서번호": "구레·요코스카·사세보·마이즈루 해군공창 및 오사카·고쿠라·나고야 조병창 1941년 말 기준 고용 인원 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 満洲重工業開発史",
+      "author": "Louise Young / 하라 아키라 등",
+      "date": "1998 / 1970~1990년대",
+      "url_or_id": "UC Press / 東京大学出版会",
+      "locator": "남만주(안산·푸순·봉천) 1941년 시점 선철·조강·셰일오일·고용 인원 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Japan's Total Empire: Manchuria and the Culture of Wartime Imperialism & 満洲重工業開発史",
+        "작성 주체": "Louise Young / 하라 아키라 등",
+        "작성일": "1998 / 1970~1990년대",
+        "URL 또는 식별자": "UC Press / 東京大学出版会",
+        "페이지·표·문서번호": "남만주(안산·푸순·봉천) 1941년 시점 선철·조강·셰일오일·고용 인원 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "朝鮮総督府統計年報 & 朝鮮窒素肥料(日窒)コンツェルン研究 · 일제강점기 공업화 통계",
+      "author": "조선총독부 / 강재언 / 한국 경제사학계",
+      "date": "1941~1943 / 1980~2000년대",
+      "url_or_id": "한국사DB / 岩波書店",
+      "locator": "흥남 콤비나트·수풍댐(1941-08 1호기 발전 개시)·청진·겸이포·경성-인천(부평 조병창) 1941년 고용·생산량 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_16-industrial-centers-start",
+        "drive_url": "https://docs.google.com/document/d/1Ne0KvOutRv3BsSTdd4nTmLdFzVfG1ufneXEH0IGU_h0/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "朝鮮総督府統計年報 & 朝鮮窒素肥料(日窒)コンツェルン研究 · 일제강점기 공업화 통계",
+        "작성 주체": "조선총독부 / 강재언 / 한국 경제사학계",
+        "작성일": "1941~1943 / 1980~2000년대",
+        "URL 또는 식별자": "한국사DB / 岩波書店",
+        "페이지·표·문서번호": "흥남 콤비나트·수풍댐(1941-08 1호기 발전 개시)·청진·겸이포·경성-인천(부평 조병창) 1941년 고용·생산량 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

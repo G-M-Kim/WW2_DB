@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-834",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_17-industrial-centers-end",
+  "topic": "1943~1945 독일 RuK 북부 설비 반출(코르닐리아노·DSSE·공작기계) 및 중·남부 고로 폭파 피해 대조",
+  "detail": "1943-09~1945-04 독일 RuK(한스 라이어스)의 북부 이탈리아 공작기계·원자재·일바 제노바 코르닐리아노 일관제철소 설비(10만 톤+)·구이도니아 DSSE 초음속 풍동 반출 정밀 통계(S6·S7) 및 1943~44년 독일군 철수 시 나폴리 바뇰리·피옴비노 고로 폭파 피해 대조",
+  "method": "Klinkhammer·Rieder·Bonelli·Osti 1차 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/italy/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-834_verified.md"
+}

@@ -1,0 +1,987 @@
+{
+  "doc_id": "DE_01-tanks",
+  "seq": 1,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/01-tanks.md",
+  "generated_at": "2026-12-25T15:39:41Z",
+  "source_parts": [
+    {
+      "title": "DE_01-tanks",
+      "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "46b34de6117142e7"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-001",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-001: 경전차군(Pz.Kpfw. I, II, 35(t), 38(t)) 세부 변형별 생산·편입량 차이 — 2026-12-20 1차 보완조사로 형별 합산 구조(Pz.I 1,493 vs 확장, Pz.II 주력 1,856 vs J/L·전용차대, 35(t) 체코 298·슬로바키아 52·불가리아 매각 26 vs 독일 실질 219, 38(t) A~D 475·E~G/S 921~936) 보강 완료. BA-MA Wa Prüf 6 월별 인수 원표 및 Panzer Tracts No. 1-1/1-2·2·18·23 인쇄 원문 직접 열람·페이지 확정은 오프라인/사람 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-002",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [
+        "S25"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-002: Phase 2-1 수록 경전차 14개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 조회 — 2026-12-20 1차 보완조사로 Bundesarchiv Digitales Bildarchiv(S25, Bild 101I·Bild 183 컬렉션) 조회 대상 명시 완료. 임의 식별자 기재 금지 원칙에 따라 실제 디지털 아카이브 카탈로그 직접 검색 및 14개 항목별 Bild ID 기입은 사람/오프라인 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-003",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-003: Pz.Kpfw. II 추축 동맹국(루마니아·불가리아·슬로바키아 등) 소수 공여·훈련 운용 내역 확인 — 2026-12-20 1차 보완조사로 동맹국 대량 정규 공여 주축이 35(t)·38(t)·III/IV임을 본문 표에 명시 보강 완료. 소수 훈련·보충 인도 대수·형별·인도일의 1차 사료(BA-MA OKW/OKH 인도 장부 및 Panzer Tracts No. 2 시리즈 원문) 대조는 오프라인/사람 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-005",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-005: 중형전차군(Pz.Kpfw. III, IV, V Panther) 세부 형별 생산량·장갑 두께·쿠르스크 초기 가동률 차이 — 2026-12-21 1차 보완조사로 표 5.1~5.3 형별 산술 합산 구조(Pz.III 신규 5,674~5,696 vs N개장·지휘차 포함 약 5,774, Pz.IV 8,519~8,553 vs 말기 추정 8,695, Panther 범위 합산 5,792~6,176·중간 5,995) 및 쿠르스크 일일 보고 집계 기준 차이 보강 완료. BA-MA Wa Prüf 6 월별 인수 원표 및 Panzer Tracts No. 3·4·5·S8 인쇄 원문 직접 열람·페이지 확정은 오프라인/사람 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-006",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [
+        "S25"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-006: Phase 2-2 수록 중형전차군 17개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 조회 — 2026-12-21 1차 보완조사로 Bundesarchiv Digitales Bildarchiv(S25, Bild 101I·Bild 183 컬렉션) 조회 범위에 중형전차 17개 항목 명시 완료. 임의 식별자 기재 금지 원칙에 따라 실제 디지털 아카이브 카탈로그 직접 검색 및 17개 항목별 Bild ID 기입은 사람/오프라인 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-007",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "hold",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [보류(사람/오프라인 검토 필요)] ISSUE-007: Pz.Kpfw. III·IV·V의 추축 동맹국(헝가리·루마니아·불가리아·핀란드·크로아티아·슬로바키아) 및 중립국(터키·스페인) 공여·수출 대수 및 인도 시기 교차검증 — 2026-12-21 1차 보완조사로 동맹국 군사 공여·중립국 수출·핀란드 구매 구분 및 스페인 20대(Ausf. G/H 형별 귀속) 대조 쟁점을 정본 표에 보강 완료. 독일 외무부·OKW/OKH 인도 장부 및 수령국 공식 전사 원문 대조는 오프라인/사람 검토 필요"
+    },
+    {
+      "issue_id": "ISSUE-008",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-008: 중전차군(Tiger I·II) 및 돌격포·돌격전차(StuG III/IV, StuH 42, Brummbär, Sturmtiger) 세부 형별 생산량·자폭 손실 비율·Tiger II 후기 장갑 취성 시험 데이터의 1차 사료(BA-MA Wa Prüf 6 월별 인수표, Panzer Tracts No. 6·8·23 및 쿠빈카 보고서 원문) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-009",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-009: Phase 2-3 수록 중전차·돌격포·돌격전차 12개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-010",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-010: StuG III Ausf. G 및 Tiger I의 추축 동맹국·중립국(핀란드 59대, 헝가리, 루마니아, 불가리아, 이탈리아, 스페인 10대 등) 공여·수출 정확한 대수 및 인도 시기의 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-011",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-011: 대전차자주포·구축전차·자주포·대공전차(Phase 2-4) 세부 생산·개조 수량(Hetzer, Jagdtiger, Wirbelwind, Marder III 등) 및 쿠르스크·서부전선 비전투 자폭 손실 비율의 1차 사료(BA-MA Wa Prüf 6 월별 인수표, Panzer Tracts No. 7·9·10·12 및 제653/654중대전차대대 전사 원문) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-012",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-012: Phase 2-4 수록 대전차자주포·구축전차·자주포·대공전차 21개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-013",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-013: Jagdpanzer 38(t) Hetzer(헝가리 약 75대, 전후 체코·스위스 G-13) 및 Marder·Jagdpanzer IV 계열의 동맹국 공여·전후 생산 이력 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-014",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-014: 노획전차(Beutepanzer — 프랑스·소련·이탈리아제) 정확한 편입·개조 수량 및 시제품(Kugelblitz·Maus·Tiger (P)) 제작·실전시험 경위의 1차 사료(Panzer Tracts No. 6-3·19·20 및 BA-MA 문서) 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-015",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-015: Phase 2-5 수록 노획전차·시제품 18개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-016",
+      "doc_id": "DE_01-tanks",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-016: 독일 2차대전 전차·돌격포·구축전차 총생산 최종 합산표의 1차 군수부(RMRuK)·육군병기국(Wa Prüf 6) 월별 원장 직접 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Panzer Tracts 시리즈 (No. 1-1/1-2 Pz.Kpfw. I, No. 2-1~2-3 Pz.Kpfw. II, No. 18 Pz.Kpfw. 35(t), No. 23 Panzer Production 등)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1997~2011 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Panzer Tracts 시리즈 (No. 1-1/1-2 Pz.Kpfw. I, No. 2-1~2-3 Pz.Kpfw. II, No. 18 Pz.Kpfw. 35(t), No. 23 Panzer Production 등)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1997~2011 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Encyclopedia of German Tanks of World War Two (Rev. Ed.)",
+      "author": "Peter Chamberlain & Hilary L. Doyle (기술편집: Thomas L. Jentz)",
+      "date": "1993 (초판 1978)",
+      "url_or_id": "Arms and Armour Press / Cassell",
+      "locator": "세부 페이지 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Encyclopedia of German Tanks of World War Two (Rev. Ed.)",
+        "작성 주체": "Peter Chamberlain & Hilary L. Doyle (기술편집: Thomas L. Jentz)",
+        "작성일": "1993 (초판 1978)",
+        "URL 또는 식별자": "Arms and Armour Press / Cassell",
+        "페이지·표·문서번호": "세부 페이지 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Militärfahrzeuge 시리즈 (Die Panzer-Kampfwagen I und II und ihre Abarten; Die Panzer-Kampfwagen 35(t) und 38(t) und ihre Abarten)",
+      "author": "Walter J. Spielberger",
+      "date": "1974~1990 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "세부 페이지 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Militärfahrzeuge 시리즈 (Die Panzer-Kampfwagen I und II und ihre Abarten; Die Panzer-Kampfwagen 35(t) und 38(t) und ihre Abarten)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1974~1990 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "세부 페이지 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Panzertruppen: The Complete Guide to the Creation & Combat Employment of Germany's Tank Force, 1933–1942 / 1943–1945 (Vol. 1~2)",
+      "author": "Thomas L. Jentz",
+      "date": "1996",
+      "url_or_id": "Schiffer Publishing",
+      "locator": "세부 페이지·배치표 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Panzertruppen: The Complete Guide to the Creation & Combat Employment of Germany's Tank Force, 1933–1942 / 1943–1945 (Vol. 1~2)",
+        "작성 주체": "Thomas L. Jentz",
+        "작성일": "1996",
+        "URL 또는 식별자": "Schiffer Publishing",
+        "페이지·표·문서번호": "세부 페이지·배치표 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 및 OKH 전차 월별 생산·인수·배치 통계",
+      "author": "독일 육군병기국 / 육군총사령부 (BA-MA 소장 원사료)",
+      "date": "1934~1945",
+      "url_or_id": "BA-MA 소장 원사료 (S1·S2·S4·S6·S10 간접 인용)",
+      "locator": "BA-MA Freiburg 소장 RH 8/RH 10 계열 등 개별 파일번호 원문 대조 보류(오프라인 사료 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 및 OKH 전차 월별 생산·인수·배치 통계",
+        "작성 주체": "독일 육군병기국 / 육군총사령부 (BA-MA 소장 원사료)",
+        "작성일": "1934~1945",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (S1·S2·S4·S6·S10 간접 인용)",
+        "페이지·표·문서번호": "BA-MA Freiburg 소장 RH 8/RH 10 계열 등 개별 파일번호 원문 대조 보류(오프라인 사료 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Panzer Tracts 중형전차 시리즈 (No. 3-1~3-4 Pz.Kpfw. III, No. 4-1~4-3 Pz.Kpfw. IV, No. 5-1~5-3 Pz.Kpfw. V Panther)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1997~2012 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Panzer Tracts 중형전차 시리즈 (No. 3-1~3-4 Pz.Kpfw. III, No. 4-1~4-3 Pz.Kpfw. IV, No. 5-1~5-3 Pz.Kpfw. V Panther)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1997~2012 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Militärfahrzeuge 중형전차 시리즈 (Der Panzer-Kampfwagen III / IV / Panther und seine Abarten)",
+      "author": "Walter J. Spielberger",
+      "date": "1974~1993 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Militärfahrzeuge 중형전차 시리즈 (Der Panzer-Kampfwagen III / IV / Panther und seine Abarten)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1974~1993 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "인쇄 단행본 세부 페이지·표 원문 대조 보류(오프라인 사료 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Germany's Panther Tank: The Quest for Combat Supremacy",
+      "author": "Thomas L. Jentz (도면: Hilary L. Doyle)",
+      "date": "1995",
+      "url_or_id": "Schiffer Military History",
+      "locator": "쿠르스크 일일 가동률(Tagesmeldungen)·생산표 원문 페이지 대조 보류(오프라인 사료 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Germany's Panther Tank: The Quest for Combat Supremacy",
+        "작성 주체": "Thomas L. Jentz (도면: Hilary L. Doyle)",
+        "작성일": "1995",
+        "URL 또는 식별자": "Schiffer Military History",
+        "페이지·표·문서번호": "쿠르스크 일일 가동률(Tagesmeldungen)·생산표 원문 페이지 대조 보류(오프라인 사료 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "전후 프랑스 육군(1947년 기술평가 보고서) 및 연합군(미 육군 병기국·영국·소련 쿠빈카) Panther·Pz.Kpfw. IV 노획 시험 평가 요약",
+      "author": "연합국·프랑스군 기술평가 기관 (2차 전문문헌 인용)",
+      "date": "1943~1947",
+      "url_or_id": "2차 문헌(S7·S8 등) 간접 인용",
+      "locator": "원문 보고서 번호 및 페이지 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "전후 프랑스 육군(1947년 기술평가 보고서) 및 연합군(미 육군 병기국·영국·소련 쿠빈카) Panther·Pz.Kpfw. IV 노획 시험 평가 요약",
+        "작성 주체": "연합국·프랑스군 기술평가 기관 (2차 전문문헌 인용)",
+        "작성일": "1943~1947",
+        "URL 또는 식별자": "2차 문헌(S7·S8 등) 간접 인용",
+        "페이지·표·문서번호": "원문 보고서 번호 및 페이지 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Panzer Tracts 중전차·돌격포·총생산 시리즈 (No. 6 Schwere Panzerkampfwagen, No. 8 Sturmgeschütz, No. 23 Panzer Production from 1933 to 1945)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1997~2011 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 페이지·표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Panzer Tracts 중전차·돌격포·총생산 시리즈 (No. 6 Schwere Panzerkampfwagen, No. 8 Sturmgeschütz, No. 23 Panzer Production from 1933 to 1945)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1997~2011 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 페이지·표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Germany's Tiger Tanks: D.W. to Tiger I / VK45.02 to Tiger II — Design, Production & Modifications (2권)",
+      "author": "Thomas L. Jentz & Hilary L. Doyle",
+      "date": "1997~2000",
+      "url_or_id": "Schiffer Publishing",
+      "locator": "생산표·크루프 포탑·장갑시험 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Germany's Tiger Tanks: D.W. to Tiger I / VK45.02 to Tiger II — Design, Production & Modifications (2권)",
+        "작성 주체": "Thomas L. Jentz & Hilary L. Doyle",
+        "작성일": "1997~2000",
+        "URL 또는 식별자": "Schiffer Publishing",
+        "페이지·표·문서번호": "생산표·크루프 포탑·장갑시험 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Sturmgeschütz & Its Variants (Militärfahrzeuge Vol. 2)",
+      "author": "Walter J. Spielberger",
+      "date": "1993 (독어판 개정 포함)",
+      "url_or_id": "Schiffer Military History / Motorbuch Verlag",
+      "locator": "세부 생산·개조표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Sturmgeschütz & Its Variants (Militärfahrzeuge Vol. 2)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1993 (독어판 개정 포함)",
+        "URL 또는 식별자": "Schiffer Military History / Motorbuch Verlag",
+        "페이지·표·문서번호": "세부 생산·개조표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Tiger I & II and Their Variants 등 Militärfahrzeuge 중전차 시리즈",
+      "author": "Walter J. Spielberger",
+      "date": "1977~1998 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "세부 제원·생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Tiger I & II and Their Variants 등 Militärfahrzeuge 중전차 시리즈",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1977~1998 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "세부 제원·생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "소련 쿠빈카(Kubinka) 시험장 및 서방 연합군 Tiger I·II 노획 기술평가·장갑 사격시험 보고서 요약",
+      "author": "소련 NIIBT 폴리곤 / 영·미 병기국 (2차 문헌 인용)",
+      "date": "1943~1945",
+      "url_or_id": "2차 문헌(S11·S13 등) 간접 인용",
+      "locator": "원문 시험 보고서 번호 및 탄도 데이터 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "소련 쿠빈카(Kubinka) 시험장 및 서방 연합군 Tiger I·II 노획 기술평가·장갑 사격시험 보고서 요약",
+        "작성 주체": "소련 NIIBT 폴리곤 / 영·미 병기국 (2차 문헌 인용)",
+        "작성일": "1943~1945",
+        "URL 또는 식별자": "2차 문헌(S11·S13 등) 간접 인용",
+        "페이지·표·문서번호": "원문 시험 보고서 번호 및 탄도 데이터 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Panzer Tracts 대전차자주포·구축전차 시리즈 (No. 7-1~7-3 Panzerjäger, No. 9~9-3 Jagdpanzer: Hetzer, Jagdpanzer IV, Jagdpanther, Jagdtiger 등)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1997~2012 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 생산·개조표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Panzer Tracts 대전차자주포·구축전차 시리즈 (No. 7-1~7-3 Panzerjäger, No. 9~9-3 Jagdpanzer: Hetzer, Jagdpanzer IV, Jagdpanther, Jagdtiger 등)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1997~2012 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 생산·개조표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "Panzer Tracts 자주포·대공전차 시리즈 (No. 10 Artillerie Selbstfahrlafetten, No. 12 & 12-1 Flak Selbstfahrlafetten and Flakpanzer)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1998~2012 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 제원·생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "Panzer Tracts 자주포·대공전차 시리즈 (No. 10 Artillerie Selbstfahrlafetten, No. 12 & 12-1 Flak Selbstfahrlafetten and Flakpanzer)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1998~2012 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 제원·생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S17",
+      "title": "Heavy Jagdpanzer / Light Jagdpanzer (Militärfahrzeuge 시리즈)",
+      "author": "Walter J. Spielberger, Hilary L. Doyle & Thomas L. Jentz",
+      "date": "1992~2007 (독·영문판 포함)",
+      "url_or_id": "Motorbuch Verlag / Schiffer Military History",
+      "locator": "Ferdinand·Jagdpanther·Jagdtiger·Hetzer 생산·전투기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S17",
+        "문서명 / 저작물": "Heavy Jagdpanzer / Light Jagdpanzer (Militärfahrzeuge 시리즈)",
+        "작성 주체": "Walter J. Spielberger, Hilary L. Doyle & Thomas L. Jentz",
+        "작성일": "1992~2007 (독·영문판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag / Schiffer Military History",
+        "페이지·표·문서번호": "Ferdinand·Jagdpanther·Jagdtiger·Hetzer 생산·전투기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S18",
+      "title": "The Combat History of Schwere Panzerjäger-Abteilung 653 / 654 (Elefant·Jagdpanther·Jagdtiger 작전 기록)",
+      "author": "Karlheinz Münch",
+      "date": "1997~2001",
+      "url_or_id": "J.J. Fedorowicz Publishing",
+      "locator": "일일 전투보고·자폭 손실표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S18",
+        "문서명 / 저작물": "The Combat History of Schwere Panzerjäger-Abteilung 653 / 654 (Elefant·Jagdpanther·Jagdtiger 작전 기록)",
+        "작성 주체": "Karlheinz Münch",
+        "작성일": "1997~2001",
+        "URL 또는 식별자": "J.J. Fedorowicz Publishing",
+        "페이지·표·문서번호": "일일 전투보고·자폭 손실표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S19",
+      "title": "Mörser Karl (60cm/54cm Karl-Gerät) 및 독일 자주포병 개발·배치 연구서",
+      "author": "Thomas L. Jentz / Walter J. Spielberger",
+      "date": "1990~2001",
+      "url_or_id": "Panzer Tracts / Motorbuch Verlag",
+      "locator": "브레스트·세바스토폴·바르샤바 사격·생산 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S19",
+        "문서명 / 저작물": "Mörser Karl (60cm/54cm Karl-Gerät) 및 독일 자주포병 개발·배치 연구서",
+        "작성 주체": "Thomas L. Jentz / Walter J. Spielberger",
+        "작성일": "1990~2001",
+        "URL 또는 식별자": "Panzer Tracts / Motorbuch Verlag",
+        "페이지·표·문서번호": "브레스트·세바스토폴·바르샤바 사격·생산 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S20",
+      "title": "Panzer Tracts No. 19-1 / 19-2: Beute-Panzerkampfwagen (노획 프랑스·영국·소련·미국제 전차)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "2007~2008",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 노획 대수·개조표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S20",
+        "문서명 / 저작물": "Panzer Tracts No. 19-1 / 19-2: Beute-Panzerkampfwagen (노획 프랑스·영국·소련·미국제 전차)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "2007~2008",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 노획 대수·개조표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S21",
+      "title": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (Militärfahrzeuge Vol. 12) 및 이탈리아제 접수 기갑차량 연구",
+      "author": "Walter J. Spielberger (이탈리아제 관련 2차 문헌 병행)",
+      "date": "1989 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "프랑스·소련·이탈리아 접수·신규생산 통계 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S21",
+        "문서명 / 저작물": "Beute-Kraftfahrzeuge und -Panzer der deutschen Wehrmacht (Militärfahrzeuge Vol. 12) 및 이탈리아제 접수 기갑차량 연구",
+        "작성 주체": "Walter J. Spielberger (이탈리아제 관련 2차 문헌 병행)",
+        "작성일": "1989 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "프랑스·소련·이탈리아 접수·신규생산 통계 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S22",
+      "title": "Panzer Tracts No. 6-3 (Schwere Panzerkampfwagen Maus and E-100) & No. 20-1 / 20-2 (Paper Panzers)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "2001~2008",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "Maus·E-Series·Löwe·Coelian 도면·시험 기록 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S22",
+        "문서명 / 저작물": "Panzer Tracts No. 6-3 (Schwere Panzerkampfwagen Maus and E-100) & No. 20-1 / 20-2 (Paper Panzers)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "2001~2008",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "Maus·E-Series·Löwe·Coelian 도면·시험 기록 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S23",
+      "title": "Spezial-Panzerfahrzeuge des deutschen Heeres (Militärfahrzeuge Vol. 8) & The Wages of Destruction (전시 군수산업 효율 분석)",
+      "author": "Walter J. Spielberger / Adam Tooze",
+      "date": "1977 / 2006",
+      "url_or_id": "Motorbuch Verlag / Allen Lane",
+      "locator": "시제품 자원 분산·슈페어 군수 합리화 통계 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S23",
+        "문서명 / 저작물": "Spezial-Panzerfahrzeuge des deutschen Heeres (Militärfahrzeuge Vol. 8) & The Wages of Destruction (전시 군수산업 효율 분석)",
+        "작성 주체": "Walter J. Spielberger / Adam Tooze",
+        "작성일": "1977 / 2006",
+        "URL 또는 식별자": "Motorbuch Verlag / Allen Lane",
+        "페이지·표·문서번호": "시제품 자원 분산·슈페어 군수 합리화 통계 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S24",
+      "title": "제2차 세계대전 주요 참전국 전차·자주포 총생산 통계 종합 (독일 군수부·BA-MA 및 영·미·소 공식 전사 2차 인용)",
+      "author": "Albert Speer 군수부 / 연합국 전후 조사단 (S2·S10·S23 간접 인용)",
+      "date": "1945~2011",
+      "url_or_id": "2차 문헌(S2·S10·S23) 간접 인용",
+      "locator": "연도별·분류별 원표 직접 열람 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S24",
+        "문서명 / 저작물": "제2차 세계대전 주요 참전국 전차·자주포 총생산 통계 종합 (독일 군수부·BA-MA 및 영·미·소 공식 전사 2차 인용)",
+        "작성 주체": "Albert Speer 군수부 / 연합국 전후 조사단 (S2·S10·S23 간접 인용)",
+        "작성일": "1945~2011",
+        "URL 또는 식별자": "2차 문헌(S2·S10·S23) 간접 인용",
+        "페이지·표·문서번호": "연도별·분류별 원표 직접 열람 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S25",
+      "title": "Bundesarchiv Digitales Bildarchiv (독일 연방기록보관소 디지털 사진 아카이브)",
+      "author": "Bundesarchiv (Bild 101I 육군 선전중대·Bild 183 등)",
+      "date": "1934~1945 (아카이브 카탈로그)",
+      "url_or_id": "https://www.bild.bundesarchiv.de/",
+      "locator": "Phase 2-1 경전차 14개 항목 및 Phase 2-2 중형전차 17개 항목 개별 Bild ID 직접 카탈로그 조회 대기(사람/오프라인 검토 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "raw_columns": {
+        "ID": "S25",
+        "문서명 / 저작물": "Bundesarchiv Digitales Bildarchiv (독일 연방기록보관소 디지털 사진 아카이브)",
+        "작성 주체": "Bundesarchiv (Bild 101I 육군 선전중대·Bild 183 등)",
+        "작성일": "1934~1945 (아카이브 카탈로그)",
+        "URL 또는 식별자": "https://www.bild.bundesarchiv.de/",
+        "페이지·표·문서번호": "Phase 2-1 경전차 14개 항목 및 Phase 2-2 중형전차 17개 항목 개별 Bild ID 직접 카탈로그 조회 대기(사람/오프라인 검토 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "DE_01-tanks",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 확인 필요",
+      "snippet": "| 독일, 루마니아·이탈리아·핀란드 등 초기 소수 인도 여부는 원문 확인 필요 | Pz.Kpfw. III 차대 기반 포병 병과 소속 보병 직협 화력지원차량."
+    },
+    {
+      "doc_id": "DE_01-tanks",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 검증 필요",
+      "snippet": "942~975대) | 독일, 슬로바키아·헝가리 등 소수 여부는 원문 검증 필요 | 신뢰성 높은 Pz.Kpfw. 38(t) 차대 전환. 최종형 Ausf. M은"
+    },
+    {
+      "doc_id": "DE_01-tanks",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 원문 검증 필요",
+      "snippet": "~ 1944-11) | 독일, 루마니아·불가리아 등 소수 여부는 원문 검증 필요 | StuG III 대체용 저실루엣(전고 1.85m) 밀폐형 구축전차. 구데리안"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-001",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-002",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-003",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-005",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-006",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-007",
+      "doc_id": "DE_01-tanks",
+      "doc_status": "open",
+      "master_sheet_status": "hold",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_01-tanks",
+        "drive_url": "https://docs.google.com/document/d/1BGVf5kC954NwjwSNdz7WkJZboANpYrIjHPAsklsCn9U/edit"
+      }
+    }
+  ]
+}

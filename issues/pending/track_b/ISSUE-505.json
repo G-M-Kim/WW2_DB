@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-505",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_08-political-personnel_part2",
+  "topic": "Part 2 연방대법원·강제수용 위헌투쟁·시민권·노동·난민 갈등 7개 항목(12명) 1차 판례·문건 원문 대조",
+  "detail": "스톤·블랙·머피·잭슨·고레마쓰·히라바야시·엔도·랜돌프·존 L. 루이스·머리·그린·브레킨리지 롱 관련 U.S. Reports 317/320/323 판결문, 1983~87 Coram Nobis 판결, 행정명령 8802호·브레킨리지 롱 1940-06-26 메모를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "U.S. Reports 공식 판례집(P2-S4), CWRIC 보고서·Irons(P2-S5), Wyman(P2-S7) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-505_verified.md"
+}

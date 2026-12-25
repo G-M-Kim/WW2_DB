@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-267",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_19-naval-bases-start",
+  "topic": "WW2_Archive_RUBRIC_FACILITIES 4.2절 '툴롱(5~6점란)' 예시 표기 대 1939-09 실측 제원(8점) 정합성 검토",
+  "detail": "RUBRIC 4.2절 예시표에는 툴롱이 5~6점란에 표기되었으나, 1939-09 실측상 422m급 Vauban 독 2기 포함 건선거 11기·최대 공창·340mm 포대·지중해 주력함대 모항(15척+ 주력함·순양함)으로 지표 A·B·C 모두 브레스트(8점)와 동급임을 확인해 8점으로 교정 판정",
+  "method": "추후 WW2_Archive_RUBRIC_FACILITIES v1.1 개정 시 툴롱 예시 위치를 7~8점란으로 보정할지 여부 최종 검토 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/france/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-267_verified.md"
+}

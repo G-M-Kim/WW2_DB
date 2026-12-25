@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-418",
+  "registered_date": "2026-12-20",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "US_01-tanks_part1",
+  "topic": "US_01-tanks 검증 항목",
+  "detail": "- [ISSUE-418] R. P. Hunnicutt 《Stuart》(P1-S1)·《Sherman》(P1-S2) 및 미 육군 병기국 공식사(CMH Pub 10-9/10-10, NARA RG 156 — P1-S6) 원문 직접 열람을 통한 M3/M5 스튜어트, M3 리/그랜트, M4 셔먼 10개 세부 형식별·제조공장별(Detroit·Fisher·Pressed Steel·ALCO·Lima 등) 월별 인수표 1차 대조 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "united-states/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-states/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-418_verified.md"
+}

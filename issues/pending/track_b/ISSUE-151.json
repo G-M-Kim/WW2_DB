@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-151",
+  "registered_date": "2026-12-17",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_22-air-doctrine",
+  "topic": "1943~44 본토 야간방공(Himmelbett→Wilde/Zahme Sau, 뉘른베르크 95~96기)·빅위크 및 Me 262 지연 논쟁 원문 검증",
+  "detail": "1943-07 함부르크 채프(Window) 이후 야간전술 전환, 1944-03-30 뉘른베르크 공습 손실, 1944-05 히틀러 Me 262 전폭기 명령 대비 Jumo 004 엔진 양산 병목 비중을 2차 인용 상태로 수록",
+  "method": "Aders·Caldwell/Muller(S6)·Price(S7)·RLM Jumo 004 월별 출고 원자료 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/germany/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-151_verified.md"
+}

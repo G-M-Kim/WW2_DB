@@ -1,0 +1,863 @@
+{
+  "doc_id": "US_02-other-armored-vehicles",
+  "seq": 68,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "US_02-other-armored-vehicles_part1",
+      "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "13c026dc88d329a0"
+    },
+    {
+      "title": "US_02-other-armored-vehicles_part2",
+      "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "6fb138b8e71d8f8d"
+    },
+    {
+      "title": "US_02-other-armored-vehicles_part3",
+      "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "f903739a68d7e80d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-430",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S6",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-430] R. P. Hunnicutt 《Half-Track》(P1-S1), 미 육군 병기국 공식사(CMH Pub 10-9/10-10, NARA RG 156 — P1-S6), 미 전쟁부 기술교범 《TM 9-2800 (1943)》·《TM 9-710》(P1-S7) 원문 직접 열람을 통한 M2/M3/M5/M9 및 반궤도 자주화기(M3 GMC·T48·T19·T30·M4/M21·M13~M17·T28E1) 제조사별·연도별 인수표 및 환원 개조 대수 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-431",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-431] 소련 붉은군대 및 영국·영연방 랜드리스 인도분(M5/M9 Half-Track, M14, M17 MGMC 1,000대, T48/SU-57 650대)의 미국 항구 선적(Shipped) 대수 대비 수령국 실도착(Delivered)·손실 대수 및 영국 M14→M5 APC 전환 정확 수량에 대한 1차 병참 기록(NARA RG 156 / IWM / 소련 GAU) 교차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-432",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-432] Part 1 수록 14개 반궤도 장갑수송·지휘·박격포·자주화기 기종군의 미국 국립문서보관소(NARA Signal Corps — RG 111 SC 시리즈) 및 USMC/Patton Museum/IWM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-434",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S7",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-434] R. P. Hunnicutt 《Armored Car》(P2-S1), Steven J. Zaloga 《Amtracs》(P2-S2), 미 육군 병기국 공식사(CMH Pub 10-9/10-10, NARA RG 156 — P2-S7) 및 미 전쟁부 기술교범 《TM 9-2800》·《TM 9-743》·《TM 9-775》(P2-S8) 원문 직접 열람을 통한 M3A1 Scout Car(20,894 vs 20,918대)·M8 Greyhound(8,523 vs 8,634대)·LVT-4(8,348 vs 8,351대)·M6 GMC 환원 대수의 제조사별 월별 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-435",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-435] 1944년 12월 벌지 전투 생비트 구역 미 제87기병수색대대 M8 그레이하운드의 독일 전차 후면 격파 보고서(NARA RG 407)와 대치 독일 부대 전투일지 교차 대조, 및 영국군 수령 T18E2 Boarhound 30대(북아프리카 8대 전개)의 실제 교전 기록(UK TNA WO 169 / IWM) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-436",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-436] Part 2 수록 14개 장륜 장갑·정찰·구축전차 및 수륙양용 LVT/DUKW 기종군의 미국 국립문서보관소(NARA Signal Corps — RG 111 SC 시리즈)·USMC Archives·IWM·Patton Museum 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-437",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S2",
+        "P3-S4",
+        "P3-S6",
+        "P3-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-437] R. P. Hunnicutt 《Half-Track》(P3-S1)·《Bradley》(P3-S2), David Doyle 《Standard Catalog》(P3-S4), 미 육군 병기국 공식사(CMH Pub 10-9/10-10, NARA RG 156 — P3-S6) 및 미 전쟁부 교범 《TM 9-2800 (1947)》(P3-S7) 원문 직접 열람을 통한 M4/M5/M6 고속견인차(M4 5,552 vs 5,811·M5 5,290 vs 5,889), M29/M29C Weasel(15,039 vs 15,124), T16 Universal Carrier(13,893대), M31/M33~M35 개조 대수 및 M26/M26A1 Dragon Wagon 월별 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-438",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-438] 미 육군 공병단(Corps of Engineers, NARA RG 77) 및 미 해군 건설대대(Seabees, NHHC) 병참 원자료 조회를 통한 제2차 세계대전 전시 장갑 불도저(Armored D7/D8·HD-7/HD-10) 장갑 키트 총생산·전구별 실배치 수량 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-439",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-439] Part 3 수록 17개 궤도식 구난·다목적·고속견인·특수차량 및 시제품(M31·M39·M33~M35·M4~M6·M29·T16·M26 Dragon Wagon·M38 Wolfhound·T55E1·M44 등)의 미국 국립문서보관소(NARA Signal Corps RG 111 / RG 156)·Aberdeen Proving Ground·Patton Museum·IWM 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-430",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-433 해결 마감 기록] US_02-other-armored-vehicles 3부 물리적 분할(Part 1 반궤도 14개 기종군 · Part 2 장륜 및 비포탑 LVT/DUKW 14개 기종군 · Part 3 궤도 구난/견인/특수차 9개 + 시제품 8개 + 총괄 결산 및 4대국 비교 최종 평가, 합산 약 49,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-433을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-430~432, 434~439에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-431",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-433 해결 마감 기록] US_02-other-armored-vehicles 3부 물리적 분할(Part 1 반궤도 14개 기종군 · Part 2 장륜 및 비포탑 LVT/DUKW 14개 기종군 · Part 3 궤도 구난/견인/특수차 9개 + 시제품 8개 + 총괄 결산 및 4대국 비교 최종 평가, 합산 약 49,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-433을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-430~432, 434~439에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-432",
+      "doc_id": "US_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-433 해결 마감 기록] US_02-other-armored-vehicles 3부 물리적 분할(Part 1 반궤도 14개 기종군 · Part 2 장륜 및 비포탑 LVT/DUKW 14개 기종군 · Part 3 궤도 구난/견인/특수차 9개 + 시제품 8개 + 총괄 결산 및 4대국 비교 최종 평가, 합산 약 49,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-433을 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-430~432, 434~439에서 지속 추적)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Half-Track: A History of American Semi-Tracked Vehicles",
+      "author": "R. P. Hunnicutt",
+      "date": "2001",
+      "url_or_id": "Presidio Press / Echo Point, ISBN 978-0-89141-742-2 (M2/M3/M5/M9·M3 GMC·T48·T19·T30·M4/M21·M13~M17 공장별 생산량·제원·53,813대 총괄 정본)",
+      "locator": "원문 생산 총괄표·세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Half-Track: A History of American Semi-Tracked Vehicles",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "2001",
+        "URL 또는 식별자": "Presidio Press / Echo Point, ISBN 978-0-89141-742-2 (M2/M3/M5/M9·M3 GMC·T48·T19·T30·M4/M21·M13~M17 공장별 생산량·제원·53,813대 총괄 정본)",
+        "페이지·표·문서번호": "원문 생산 총괄표·세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (미국 반궤도·자주화기·영국/소련 랜드리스 제원·수량)",
+      "locator": "원문 반궤도·자주포 장 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (미국 반궤도·자주화기·영국/소련 랜드리스 제원·수량)",
+        "페이지·표·문서번호": "원문 반궤도·자주포 장 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "M3 Infantry Half-Track 1940–73 (New Vanguard 11)",
+      "author": "Steven J. Zaloga",
+      "date": "1994",
+      "url_or_id": "Osprey Publishing, ISBN 978-1-85532-467-1 (M2/M3/M5/M9 설계·FHA vs RHA 장갑·Sd.Kfz. 251 비교·전선 운용)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "M3 Infantry Half-Track 1940–73 (New Vanguard 11)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "1994",
+        "URL 또는 식별자": "Osprey Publishing, ISBN 978-1-85532-467-1 (M2/M3/M5/M9 설계·FHA vs RHA 장갑·Sd.Kfz. 251 비교·전선 운용)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "U.S. Tank Destroyers in Combat 1941–1945 & M10 and M36 Tank Destroyers 1942–53",
+      "author": "Steven J. Zaloga",
+      "date": "1996 / 2002",
+      "url_or_id": "Concord / Osprey Publishing (M3 75mm GMC 필리핀·북아프리카·해병대 실전, T48/SU-57 소련 운용)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "U.S. Tank Destroyers in Combat 1941–1945 & M10 and M36 Tank Destroyers 1942–53",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "1996 / 2002",
+        "URL 또는 식별자": "Concord / Osprey Publishing (M3 75mm GMC 필리핀·북아프리카·해병대 실전, T48/SU-57 소련 운용)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & U.S. Half-Tracks in Action",
+      "author": "David Doyle / Jim Mesko",
+      "date": "2003 / 1996",
+      "url_or_id": "Krause Publications (ISBN 978-0-87349-508-0) / Squadron-Signal Publications (세부 파생형·M13~M17·M4/M21·M15 Special 제원)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & U.S. Half-Tracks in Action",
+        "작성 주체": "David Doyle / Jim Mesko",
+        "작성일": "2003 / 1996",
+        "URL 또는 식별자": "Krause Publications (ISBN 978-0-87349-508-0) / Squadron-Signal Publications (세부 파생형·M13~M17·M4/M21·M15 Special 제원)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+      "author": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+      "date": "1955 / 1960",
+      "url_or_id": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 월별 인수·랜드리스 선적 통계)",
+      "locator": "공식사 부록표·NARA 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+        "작성 주체": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+        "작성일": "1955 / 1960",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 월별 인수·랜드리스 선적 통계)",
+        "페이지·표·문서번호": "공식사 부록표·NARA 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01) & TM 9-710 / TM 9-710A Basic Half-Track Vehicles",
+      "author": "U.S. War Department",
+      "date": "1943~1944",
+      "url_or_id": "War Department Technical Manual TM 9-2800 / TM 9-710 (White·Autocar·Diamond T) / TM 9-707 (IHC M5/M9) 공식 제원 교범",
+      "locator": "원문 교범 페이지·도표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01) & TM 9-710 / TM 9-710A Basic Half-Track Vehicles",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1943~1944",
+        "URL 또는 식별자": "War Department Technical Manual TM 9-2800 / TM 9-710 (White·Autocar·Diamond T) / TM 9-707 (IHC M5/M9) 공식 제원 교범",
+        "페이지·표·문서번호": "원문 교범 페이지·도표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Seek, Strike, and Destroy: U.S. Army Tank Destroyer Doctrine in World War II (Leavenworth Papers No. 12)",
+      "author": "Christopher M. Gabel",
+      "date": "1985",
+      "url_or_id": "Combat Studies Institute, U.S. Army Command and General Staff College (CGSC — 초기 반궤도 M3 GMC 교리·북아프리카 전투 평가)",
+      "locator": "원문 Ch. 2~4 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Seek, Strike, and Destroy: U.S. Army Tank Destroyer Doctrine in World War II (Leavenworth Papers No. 12)",
+        "작성 주체": "Christopher M. Gabel",
+        "작성일": "1985",
+        "URL 또는 식별자": "Combat Studies Institute, U.S. Army Command and General Staff College (CGSC — 초기 반궤도 M3 GMC 교리·북아프리카 전투 평가)",
+        "페이지·표·문서번호": "원문 Ch. 2~4 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Armored Car: A History of American Wheeled Combat Vehicles",
+      "author": "R. P. Hunnicutt",
+      "date": "2002",
+      "url_or_id": "Presidio Press / Echo Point, ISBN 978-0-89141-777-4 (M1·M3A1 Scout Car·M6 GMC·M8/M20 Greyhound·T17E1 Staghound·T17·T18E2 공장별 생산·제원 정본)",
+      "locator": "원문 생산 총괄표·세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Armored Car: A History of American Wheeled Combat Vehicles",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "2002",
+        "URL 또는 식별자": "Presidio Press / Echo Point, ISBN 978-0-89141-777-4 (M1·M3A1 Scout Car·M6 GMC·M8/M20 Greyhound·T17E1 Staghound·T17·T18E2 공장별 생산·제원 정본)",
+        "페이지·표·문서번호": "원문 생산 총괄표·세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Amtracs: US Amphibious Assault Vehicles (New Vanguard 30) & Stuart: A History of the American Light Tank (LVT 계보 장)",
+      "author": "Steven J. Zaloga / R. P. Hunnicutt",
+      "date": "1999 / 1992",
+      "url_or_id": "Osprey Publishing (ISBN 978-1-85532-850-1) / Presidio Press (LVT-1~4·LVT(A)-2 15,950대 생산량·타라와·사이판·오키나와·유럽 Buffalo IV 운용)",
+      "locator": "원문 세부 페이지·표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Amtracs: US Amphibious Assault Vehicles (New Vanguard 30) & Stuart: A History of the American Light Tank (LVT 계보 장)",
+        "작성 주체": "Steven J. Zaloga / R. P. Hunnicutt",
+        "작성일": "1999 / 1992",
+        "URL 또는 식별자": "Osprey Publishing (ISBN 978-1-85532-850-1) / Presidio Press (LVT-1~4·LVT(A)-2 15,950대 생산량·타라와·사이판·오키나와·유럽 Buffalo IV 운용)",
+        "페이지·표·문서번호": "원문 세부 페이지·표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (영연방 랜드리스 M3A1·M8·T17E1·T18E2·LVT Buffalo 제원 및 수량)",
+      "locator": "원문 장갑차·수륙양용차 장 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (영연방 랜드리스 M3A1·M8·T17E1·T18E2·LVT Buffalo 제원 및 수량)",
+        "페이지·표·문서번호": "원문 장갑차·수륙양용차 장 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "M8 Greyhound Armored Car 1941–91 (New Vanguard 53)",
+      "author": "Steven J. Zaloga",
+      "date": "2002",
+      "url_or_id": "Osprey Publishing, ISBN 978-1-84176-468-9 (M8/M20 개발·기병수색대 교리·지뢰 취약성·벌지 전투 생비트 교전 검증)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "M8 Greyhound Armored Car 1941–91 (New Vanguard 53)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2002",
+        "URL 또는 식별자": "Osprey Publishing, ISBN 978-1-84176-468-9 (M8/M20 개발·기병수색대 교리·지뢰 취약성·벌지 전투 생비트 교전 검증)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Staghound Armored Car 1942–62 (New Vanguard 159)",
+      "author": "Steven J. Zaloga",
+      "date": "2009",
+      "url_or_id": "Osprey Publishing, ISBN 978-1-84603-392-6 (T17E1/E2/E3 Staghound·T17 Deerhound·T18E2 Boarhound 설계·영연방 실전·Mk III 개조)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Staghound Armored Car 1942–62 (New Vanguard 159)",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "2009",
+        "URL 또는 식별자": "Osprey Publishing, ISBN 978-1-84603-392-6 (T17E1/E2/E3 Staghound·T17 Deerhound·T18E2 Boarhound 설계·영연방 실전·Mk III 개조)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & DUKW: GMC's Famous 2½-Ton Amphibious Truck",
+      "author": "David Doyle",
+      "date": "2003 / 2011",
+      "url_or_id": "Krause Publications (ISBN 978-0-87349-508-0) / Squadron-Signal Publications (M1·M6 GMC·M20·LVT-1~4·DUKW 21,147대 세부 제원)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & DUKW: GMC's Famous 2½-Ton Amphibious Truck",
+        "작성 주체": "David Doyle",
+        "작성일": "2003 / 2011",
+        "URL 또는 식별자": "Krause Publications (ISBN 978-0-87349-508-0) / Squadron-Signal Publications (M1·M6 GMC·M20·LVT-1~4·DUKW 21,147대 세부 제원)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+      "author": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+      "date": "1955 / 1960",
+      "url_or_id": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 장륜 장갑차·LVT·DUKW 월별 인수 및 랜드리스 선적 통계)",
+      "locator": "공식사 부록표·NARA 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+        "작성 주체": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+        "작성일": "1955 / 1960",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 장륜 장갑차·LVT·DUKW 월별 인수 및 랜드리스 선적 통계)",
+        "페이지·표·문서번호": "공식사 부록표·NARA 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01), TM 9-743 (M8/M20), TM 9-705 (M3A1 Scout Car) & TM 9-775 (LVT-2/4)",
+      "author": "U.S. War Department",
+      "date": "1943~1945",
+      "url_or_id": "War Department Technical Manuals (미 전쟁부 공식 기갑·수륙양용차량 제원·장갑·적재량 교범)",
+      "locator": "원문 교범 페이지·도표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01), TM 9-743 (M8/M20), TM 9-705 (M3A1 Scout Car) & TM 9-775 (LVT-2/4)",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1943~1945",
+        "URL 또는 식별자": "War Department Technical Manuals (미 전쟁부 공식 기갑·수륙양용차량 제원·장갑·적재량 교범)",
+        "페이지·표·문서번호": "원문 교범 페이지·도표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Half-Track: A History of American Semi-Tracked Vehicles & Sherman: A History of the American Medium Tank (ARV·Prime Mover 장)",
+      "author": "R. P. Hunnicutt",
+      "date": "2001 / 1978",
+      "url_or_id": "Presidio Press / Echo Point, ISBN 978-0-89141-742-2 / 978-0-89141-080-5 (반궤도 53,813대 총괄·T10E1/M3A2 시제·M31 ARV 805대·M33~35 개조)",
+      "locator": "원문 생산 총괄표·세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Half-Track: A History of American Semi-Tracked Vehicles & Sherman: A History of the American Medium Tank (ARV·Prime Mover 장)",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "2001 / 1978",
+        "URL 또는 식별자": "Presidio Press / Echo Point, ISBN 978-0-89141-742-2 / 978-0-89141-080-5 (반궤도 53,813대 총괄·T10E1/M3A2 시제·M31 ARV 805대·M33~35 개조)",
+        "페이지·표·문서번호": "원문 생산 총괄표·세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Armored Car: A History of American Wheeled Combat Vehicles & Bradley: A History of American Fighting and Support Vehicles",
+      "author": "R. P. Hunnicutt",
+      "date": "2002 / 1999",
+      "url_or_id": "Presidio Press / Echo Point, ISBN 978-0-89141-777-4 / 978-0-89141-694-4 (M38 Wolfhound·T27·T19·T55E1·M39 AUV 640대·M44 27인승 APC 시제)",
+      "locator": "원문 세부 페이지·제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Armored Car: A History of American Wheeled Combat Vehicles & Bradley: A History of American Fighting and Support Vehicles",
+        "작성 주체": "R. P. Hunnicutt",
+        "작성일": "2002 / 1999",
+        "URL 또는 식별자": "Presidio Press / Echo Point, ISBN 978-0-89141-777-4 / 978-0-89141-694-4 (M38 Wolfhound·T27·T19·T55E1·M39 AUV 640대·M44 27인승 APC 시제)",
+        "페이지·표·문서번호": "원문 세부 페이지·제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+      "author": "Peter Chamberlain & Chris Ellis",
+      "date": "1969 (개정 2000)",
+      "url_or_id": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (T16 Universal Carrier 13,893대·영연방 랜드리스·시제품 비교)",
+      "locator": "원문 캐리어·지원차량 장 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "British and American Tanks of World War Two: The Complete Illustrated History of British, American and Commonwealth Tanks, 1939–1945",
+        "작성 주체": "Peter Chamberlain & Chris Ellis",
+        "작성일": "1969 (개정 2000)",
+        "URL 또는 식별자": "Cassell / Silverdale Books, ISBN 978-0-304-35529-7 (T16 Universal Carrier 13,893대·영연방 랜드리스·시제품 비교)",
+        "페이지·표·문서번호": "원문 캐리어·지원차량 장 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & M26 Dragon Wagon / M4-M6 High-Speed Tractors",
+      "author": "David Doyle",
+      "date": "2003 / 2008",
+      "url_or_id": "Krause Publications, ISBN 978-0-87349-508-0 / Squadron-Signal (M4/M5/M6 고속견인차 12,676대·M29 Weasel 15,124대·M26 Dragon Wagon 1,372대)",
+      "locator": "원문 세부 페이지·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Standard Catalog of U.S. Military Vehicles (2nd Ed.) & M26 Dragon Wagon / M4-M6 High-Speed Tractors",
+        "작성 주체": "David Doyle",
+        "작성일": "2003 / 2008",
+        "URL 또는 식별자": "Krause Publications, ISBN 978-0-87349-508-0 / Squadron-Signal (M4/M5/M6 고속견인차 12,676대·M29 Weasel 15,124대·M26 Dragon Wagon 1,372대)",
+        "페이지·표·문서번호": "원문 세부 페이지·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "U.S. Tank Destroyers in Combat 1941–1945, Amtracs (NV 30) & Armored Champion",
+      "author": "Steven J. Zaloga",
+      "date": "1996 / 1999 / 2015",
+      "url_or_id": "Concord / Osprey / Stackpole (T55E1·M39 AUV·M44 APC·LVT(A)-3·4대국 기갑지원 비교 평가)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "U.S. Tank Destroyers in Combat 1941–1945, Amtracs (NV 30) & Armored Champion",
+        "작성 주체": "Steven J. Zaloga",
+        "작성일": "1996 / 1999 / 2015",
+        "URL 또는 식별자": "Concord / Osprey / Stackpole (T55E1·M39 AUV·M44 APC·LVT(A)-3·4대국 기갑지원 비교 평가)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+      "author": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+      "date": "1955 / 1960",
+      "url_or_id": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 비전차 기갑·고속견인차·랜드리스 총괄 통계)",
+      "locator": "공식사 부록표·NARA 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply / Planning Munitions for War (U.S. Army in WWII — Green Books) & NARA RG 156 Records",
+        "작성 주체": "Constance McLaughlin Green, Harry C. Thomson & Lida Mayo (CMH / NARA)",
+        "작성일": "1955 / 1960",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH Pub 10-9 / 10-10) / NARA RG 156 (미 육군 병기국 비전차 기갑·고속견인차·랜드리스 총괄 통계)",
+        "페이지·표·문서번호": "공식사 부록표·NARA 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01 / 1947 개정판), TM 9-785 (M4), TM 9-786 (M5), TM 9-788 (M6), TM 9-772 (M29 Weasel) & TM 9-767 (M26)",
+      "author": "U.S. War Department",
+      "date": "1943~1947",
+      "url_or_id": "War Department Technical Manuals (미 전쟁부 공식 궤도견인차·구난차·위즐·전차수송트랙터 제원 교범)",
+      "locator": "원문 교범 페이지·도표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "TM 9-2800 Standard Military Motor Vehicles (1943-09-01 / 1947 개정판), TM 9-785 (M4), TM 9-786 (M5), TM 9-788 (M6), TM 9-772 (M29 Weasel) & TM 9-767 (M26)",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1943~1947",
+        "URL 또는 식별자": "War Department Technical Manuals (미 전쟁부 공식 궤도견인차·구난차·위즐·전차수송트랙터 제원 교범)",
+        "페이지·표·문서번호": "원문 교범 페이지·도표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Tanks Are a Mighty Fine Thing / Armoured Warfare & U.S. Army Armored School Historical Studies (Fort Knox)",
+      "author": "Wesley W. Stout / U.S. Army Armored School (NARA RG 407)",
+      "date": "1946 / 1945~1949",
+      "url_or_id": "Chrysler Corp. / Fort Knox Armored School (전후 미 육군 반궤도차 평가·완전궤도 밀폐 APC[M39/M44] 교리 전환 보고서)",
+      "locator": "원문 보고서 번호·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Tanks Are a Mighty Fine Thing / Armoured Warfare & U.S. Army Armored School Historical Studies (Fort Knox)",
+        "작성 주체": "Wesley W. Stout / U.S. Army Armored School (NARA RG 407)",
+        "작성일": "1946 / 1945~1949",
+        "URL 또는 식별자": "Chrysler Corp. / Fort Knox Armored School (전후 미 육군 반궤도차 평가·완전궤도 밀폐 APC[M39/M44] 교리 전환 보고서)",
+        "페이지·표·문서번호": "원문 보고서 번호·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-433",
+      "doc_id": "US_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part1",
+        "drive_url": "https://docs.google.com/document/d/1rdlNHXTue68lfODKPosg5Y6vSOF77AutvhD301yZOx8/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-433",
+      "doc_id": "US_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part2",
+        "drive_url": "https://docs.google.com/document/d/16g_znHI7mGbb_OpIoNs2BP386u6SZGWKFwFZxjsRbpE/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-433",
+      "doc_id": "US_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_02-other-armored-vehicles_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZS3q_k8LBm4FlVz9VyVUKsP5Vfiq4TOZhiw7ZdSQVgU/edit"
+      }
+    }
+  ]
+}

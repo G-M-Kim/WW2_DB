@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_22-air-doctrine",
+  "seq": 110,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/22-air-doctrine.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_22-air-doctrine",
+      "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "6e70dddd24709373"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-710",
+      "doc_id": "JP_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-710: 일본 방위연구소 《전사총서》(陸軍航空の軍備と運用·海軍航空概史) 및 JACAR 원문으로 1940-05 《항공작전강요》 조항 원문과 1920년대~1941-11 《육해군 항공협정/중앙협정》의 공역·지휘 분담 규정 1차 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-711",
+      "doc_id": "JP_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-711: USSBS 《Japanese Air Power》(NARA RG 243) 및 USNTMJ 항공·통신·레이더 보고서 원문을 직접 열람하여 1941~1945년 연도별 육·해군 조종사 양성 인원·평균 비행시간·항공유 소비량·무전기 가동률 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-712",
+      "doc_id": "JP_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-712: 방위연구소 《전사총서》(오키나와 방면 육·해군 항공작전)와 미 해군 공식전사·Richard Frank(1999) 원표를 교차 대조하여 신풍·육군 특공대 전체 출격기수(2,500~3,300기+), 전몰자 수(3,848~4,000명+), 미군 함종별 격침·손상 척수(34~47척) 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-713",
+      "doc_id": "JP_22-air-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-713: 1945년 8월 15일 종전 시점 본토 결전(결호작전)용으로 은닉 보존된 육·해군 작전기·특공기(5,350기 vs 10,000~12,700기)의 기종별·가동률별 1차 대본영 및 GHQ 접수 원표 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "戦史叢書 (전사총서) — 陸軍航空の軍備と運用(1)~(3)·海軍航空概史·本土防空作戦·沖縄方面海軍/陸軍航空作戦",
+      "author": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+      "date": "1967~1978",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+      "locator": "《항공작전강요》(1940)·육해군 항공협정·충칭 101/102호 작전·기쿠스이 특공작전·제343항공대 기록 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "戦史叢書 (전사총서) — 陸軍航空の軍備と運用(1)~(3)·海軍航空概史·本土防空作戦·沖縄方面海軍/陸軍航空作戦",
+        "작성 주체": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+        "작성일": "1967~1978",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "《항공작전강요》(1940)·육해군 항공협정·충칭 101/102호 작전·기쿠스이 특공작전·제343항공대 기록 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "U.S. Strategic Bombing Survey (USSBS) — Japanese Air Power & The Air Effort Against Japan",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946~1947",
+      "url_or_id": "U.S. Government Printing Office (NARA RG 243)",
+      "locator": "육·해군 이원화 낭비, 조종사 비행시간 급락(50~100시간), 총 항공기 생산량(69,888~76,320기), 본토 방공 실패 및 특공 명중률 분석 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "U.S. Strategic Bombing Survey (USSBS) — Japanese Air Power & The Air Effort Against Japan",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946~1947",
+        "URL 또는 식별자": "U.S. Government Printing Office (NARA RG 243)",
+        "페이지·표·문서번호": "육·해군 이원화 낭비, 조종사 비행시간 급락(50~100시간), 총 항공기 생산량(69,888~76,320기), 본토 방공 실패 및 특공 명중률 분석 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+      "author": "Mark R. Peattie",
+      "date": "2001",
+      "url_or_id": "Naval Institute Press",
+      "locator": "해군 항공주병론·도양폭격·충칭 전략폭격·비산 공중전(1940-09-13)·예과련 정예 양성 및 제로센 경량 교리 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+        "작성 주체": "Mark R. Peattie",
+        "작성일": "2001",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "해군 항공주병론·도양폭격·충칭 전략폭격·비산 공중전(1940-09-13)·예과련 정예 양성 및 제로센 경량 교리 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Japanese Naval Air Force Fighter Units and Their Aces 1932–1945 & Japanese Army Air Force Units and Their Markings",
+      "author": "Ikuhiko Hata, Yasuho Izawa & Christopher Shores",
+      "date": "1989 / 2002",
+      "url_or_id": "Naval Institute Press / Grub Street",
+      "locator": "3기 쇼타이 편대·선회전 전술·라바울/뉴기니 소모전·제343항공대(1945-03-19 마쓰야마 상공전 주장 대 실손실) 교차 검증 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Japanese Naval Air Force Fighter Units and Their Aces 1932–1945 & Japanese Army Air Force Units and Their Markings",
+        "작성 주체": "Ikuhiko Hata, Yasuho Izawa & Christopher Shores",
+        "작성일": "1989 / 2002",
+        "URL 또는 식별자": "Naval Institute Press / Grub Street",
+        "페이지·표·문서번호": "3기 쇼타이 편대·선회전 전술·라바울/뉴기니 소모전·제343항공대(1945-03-19 마쓰야마 상공전 주장 대 실손실) 교차 검증 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Divine Wind: Japan's Kamikaze Force in World War II & Downfall: The End of the Imperial Japanese Empire",
+      "author": "Rikihei Inoguchi·Tadashi Nakajima / Richard B. Frank",
+      "date": "1958 / 1999",
+      "url_or_id": "Naval Institute Press / Random House",
+      "locator": "1944-10 신풍특공 창설, 오키나와 기쿠스이 1~10호 출격기수·전몰자 수(3,800~4,000명+)·미군 격침 척수(34~47척) 및 1945-08 본토 보존 특공기 수 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Divine Wind: Japan's Kamikaze Force in World War II & Downfall: The End of the Imperial Japanese Empire",
+        "작성 주체": "Rikihei Inoguchi·Tadashi Nakajima / Richard B. Frank",
+        "작성일": "1958 / 1999",
+        "URL 또는 식별자": "Naval Institute Press / Random House",
+        "페이지·표·문서번호": "1944-10 신풍특공 창설, 오키나와 기쿠스이 1~10호 출격기수·전몰자 수(3,800~4,000명+)·미군 격침 척수(34~47척) 및 1945-08 본토 보존 특공기 수 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Aircraft, Radar & Communications Reports",
+      "author": "미 해군 대일 기술사절단 (USNTMJ)",
+      "date": "1945~1946",
+      "url_or_id": "NARA / Operational Archives (NHHC)",
+      "locator": "일본 항공 무전기(96식 공1호 등) 신뢰성 결함, 터보과급기·고고도 요격 실패, 방탄/자봉탱크 도입 지연 및 전탐 관제 실태 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Reports of the U.S. Naval Technical Mission to Japan (USNTMJ) — Aircraft, Radar & Communications Reports",
+        "작성 주체": "미 해군 대일 기술사절단 (USNTMJ)",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "NARA / Operational Archives (NHHC)",
+        "페이지·표·문서번호": "일본 항공 무전기(96식 공1호 등) 신뢰성 결함, 터보과급기·고고도 요격 실패, 방탄/자봉탱크 도입 지연 및 전탐 관제 실태 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Japan's Imperial Army (IJAAS 장) & Fire in the Sky: The Air War in the South Pacific",
+      "author": "Edward J. Drea / Eric M. Bergerud",
+      "date": "2009 / 2000",
+      "url_or_id": "Univ. Press of Kansas / Westview Press",
+      "locator": "육군항공대 항공격멸전 교리, 남태평양(과달카날·라바울·뉴기니) 공중전·공지합동 한계 및 미 제5항공군(케니) 대비 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_22-air-doctrine",
+        "drive_url": "https://docs.google.com/document/d/16IE5810cUXdNCJdgeUxaHyPIJnWReaRjLZFZGFzeuSE/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Japan's Imperial Army (IJAAS 장) & Fire in the Sky: The Air War in the South Pacific",
+        "작성 주체": "Edward J. Drea / Eric M. Bergerud",
+        "작성일": "2009 / 2000",
+        "URL 또는 식별자": "Univ. Press of Kansas / Westview Press",
+        "페이지·표·문서번호": "육군항공대 항공격멸전 교리, 남태평양(과달카날·라바울·뉴기니) 공중전·공지합동 한계 및 미 제5항공군(케니) 대비 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

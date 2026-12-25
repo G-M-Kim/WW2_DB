@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-708",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "JP_21-naval-doctrine",
+  "topic": "전시 일본 상선단 총손실 톤수(811만~880만+ G/T) 및 일본 잠수함 통상파괴 실적 대조",
+  "detail": "JANAC(1947, 500 G/T 이상) 2,346척·811만~862만 G/T(미 잠수함 55~60%, 약 478만~532만 G/T) vs 일본 해운총국/오이 아쓰시(소형선 포함 840만~880만+ G/T), 및 일본 잠수함 상선 격침(184척·90~100만 G/T vs 200척+) 편차 대조 필요",
+  "method": "JANAC 공식 보고서(1947-02) 원표 및 《전사총서: 해상호위전》 원표 직접 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-708_verified.md"
+}

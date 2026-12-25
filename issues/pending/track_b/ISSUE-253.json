@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-253",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_15-resources",
+  "topic": "1940~1945년 인도차이나 천연고무·텅스텐 대일 인도량 및 뉴칼레도니아 크롬광·니켈 대연합군 인도 세부 통계 검증",
+  "detail": "인도차이나 고무 생산 연 6.5만~7.6만 톤 중 대일 인도 3.0만~4.5만 톤(1944 해상 봉쇄 급감); 뉴칼레도니아 크롬광 원광 4.7만~6.7만 톤(Cr2O3 함량 환산 차이) 및 텅스텐 정광 대 순금속 단위 혼용",
+  "method": "도쿄 협정(1941-05) 할당량·현지 수매량·실선적량 격차 및 광물 품위 환산 기준 차이. ANOM·U.S. Foreign Economic Administration(FEA) 1차 무역기록 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/france/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-253_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-011",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "대전차자주포·구축전차·자주포·대공전차(Phase 2-4) 생산·개조량 및 자폭 손실 비율 검증",
+  "detail": "Marder I 170 vs 204대, Marder III 1,561~1,750+대, Hetzer 2,584~2,827대, Jagdpanzer IV 계열 1,977~2,018대, Jagdpanther 392~415대, Ferdinand 90 vs 91대, Jagdtiger 70~88대, Wirbelwind 86~105대",
+  "method": "신규 생산 vs 구형 차대 개조(Umbau)·파생형 합산 기준 및 1945년 3~5월 기록 유실 구간 차이. BA-MA Wa Prüf 6 월별 인수표, Panzer Tracts No. 7·9·10·12 및 제653/654중대전차대대 전사 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-011_verified.md"
+}

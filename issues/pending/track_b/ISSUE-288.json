@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-288",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_01-tanks_part2",
+  "topic": "캐나다 MLW 생산 대장(Ram Kangaroo·Badger·Sexton) 및 호주 Sentinel AC I/III/IV 시험 제원 1차 대조",
+  "detail": "캐나다 Ram(1,949대)·Grizzly(188대)·Sexton I/II(2,150대) 및 Kangaroo/Badger 개조 수량, 호주 Sentinel AC I(65대)·AC III/IV 시제기 제원을 2차 문헌(P2-S7·P2-S8) 기준으로 수록",
+  "method": "Library and Archives Canada(LAC) MLW 공장 대장 및 Australian War Memorial(AWM) 원문 시험 보고서 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-288_verified.md"
+}

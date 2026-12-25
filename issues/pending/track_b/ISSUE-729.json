@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-729",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_02-other-armored-vehicles_part2",
+  "topic": "Breda 52 90/53·Fiat 665NM·Breda 61/Fiat 727 생산량, 리비아 공창 개조 건트럭 수량 및 해군 장갑열차 편성·손실 대조",
+  "detail": "Breda 52 90/53 약 90대 완성 vs 120대 발주; Fiat 665NM Scudato 약 110대 vs 150대 및 S37 약 150대 휴전 전후 구분; Breda 61 199대(휴전 전) vs 250대(독일 통제 포함) 및 Fiat 727 소수시험 약 8대; 리비아 공창 개조 100/17 su 3Ro(14 vs 30대) 및 65/17 su Morris CS8(24~30대); 해군 Treni Armati 약 12편성별 주포 구성·1943.7 시칠리아 교전 손실 대조",
+  "method": "USSME·USMM 공식 전사, 브레다/피아트 공장 납품 대장, 독일 WaA 1943~45년 인수표 및 북아프리카 제12자동차공창 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/italy/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-729_verified.md"
+}

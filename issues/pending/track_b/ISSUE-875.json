@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-875",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_02-other-armored-vehicles_part2",
+  "topic": "SU_02-other-armored-vehicles_part2 수록 카츄샤·장갑열차·랜드리스·시제품 22개 기종군 공식 사진 식별자 조회",
+  "detail": "본 Part 2 수록 카츄샤 3개군(BM-8-24/36/48, BM-13/13N, BM-31-12), 장갑열차 5개군(BP-35, NKPS-42, BP-43, MBV-2, PZO/D-2), 랜드리스 6개군(M3A1 스카웃카, M2/3/5/9 반궤도, SU-57, M17, M15A1, 유니버설 캐리어), 시제품 8개군(PB-4/7, BAD-2, BA-30, LB-62, BA-64D/E/Z, B-3, TB-42, ASD-400)의 공식 아카이브 사진 식별자(RGAKFD·TsAMO·쿠빈카·NARA·IWM) 원문 카탈로그 조회",
+  "method": "RGAKFD·TsAMO·쿠빈카·NARA·IWM 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-875_verified.md"
+}

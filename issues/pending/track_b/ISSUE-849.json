@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-849",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_21-naval-doctrine",
+  "topic": "1940~43 북아프리카(리비아·튀니지) 호송선단 양륙률(86% vs 78~82%) 및 BETASOM 확정 격침 톤수 대조",
+  "detail": "1940-06~1943-05 북아프리카(리비아 및 튀니지 분리 집계) 추축군 호송선단 총 발송/양륙 톤수·병력 및 상선/호위함 손실 원표(USMM Vol. I·S1·S5)와, 대서양 보르도 BETASOM 잠수함 32척의 확정 단독/합동 격침 톤수(109척 59.4만 GRT vs 96~101척 55~57만 GRT, S7) 정밀 대조",
+  "method": "USMM Vol. I(S1)·Giorgerini(S7)·영국 해군본부 상선 손실 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-849_verified.md"
+}

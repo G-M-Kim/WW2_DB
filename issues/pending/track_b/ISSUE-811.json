@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-811",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_11-military-industry_part2",
+  "topic": "IT_11 Part 2 수록 주요 조선소·제철소·화학/전력/광학/전자 공장 공식 아카이브 사진 식별자 조회",
+  "detail": "Part 2 수록 CRDA San Marco/Monfalcone·La Spezia/Taranto Arsenale·Whitehead Fiume·ILVA Bagnoli/Piombino/Cornigliano·Cogne Aosta·Montecatini Porto Marghera/Bolzano·ANIC Bari/Livorno·Pirelli Bicocca·SNIA Torviscosa·Officine Galileo Firenze·Ducati Borgo Panigale 공장 공식 아카이브 사진 식별자 미기입 상태",
+  "method": "Archivio Storico Istituto Luce·Fondazione Fincantieri·USMM·Fondazione Pirelli·Archivio Storico ENI·Archivio Storico Intesa Sanpaolo/IRI·Archivio Storico Ducati·IWM·NARA 원문 카탈로그 조회 및 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/italy/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-811_verified.md"
+}

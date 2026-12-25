@@ -1,0 +1,705 @@
+{
+  "doc_id": "IT_09-scientific-personnel",
+  "seq": 119,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "2080a17691bd2a38"
+    },
+    {
+      "title": "IT_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "298d8522f99f2a9c"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-795",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-795:** Part 1 수록 학자·연구자 18개 항목(33명: 페르미·세그레·폰테코르보·아말디·라세티·마요라나·로시·오키알리니·콘베르시·판치니·피치오니·위크·페레티·코르비노·페르시코·볼테라·레비-치비타·카스텔누오보·엔리케스·마르코니·발라우리·사코·티베리오·카라라·베키아키·피코네·카초폴리·로 수르도·베르나르디니·나타·파우세르·파르라바노·M. G. 레비)의 정확한 생몰일·재직/해임 일자, 1931년 파시스트 충성서약 거부 교수 12인 공식 문서(ACS), 1938년 인종법 추방 정교수(96~99명) 원명부, 1941년 아말디·위크·페레티 우라늄 연구 중단 경위 및 CNR 연간 예산 원표(Israel/Nastasi·Goetz·Maiocchi·Amaldi 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-796",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-796:** RIEC EC-3/ter 'Gufo'·EC-4 'Folaga' 및 육군 루이지 사코 RA-RI 레이더 최종 발주/탑재 통계, 브루노 폰테코르보 1950년 망명 관련 전시 기밀 유출 의혹(Close·MI5 문서 대조), 나타(Buna-S 합성고무)·파우세르(암모니아·ANIC 수소화 항공유) 1938~45년 전시 생산량 원표, 1947년 CPP 실험 *Physical Review* Vol. 71 원문 및 P1-S1~S12 도서 ISBN 직접 열람·확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-797",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-797:** Part 1 수록 이탈리아 학자·연구자 18개 항목(33명)의 공식 초상화 아카이브 사진 식별자(Museo Enrico Fermi, Archivio Storico Sapienza, Accademia dei Lincei, CNR, USMM, AUSSME, IENGF-INRIM, Fondazione Marconi, Politecnico di Milano, INFN, CERN, LANL, NARA) 원문 카탈로그 조회 및 기입 필요."
+    },
+    {
+      "issue_id": "ISSUE-798",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-798: Part 2 수록 항공·추진·조선·광학·소화기 공학자(카스톨디·가브리엘리·로사텔리·마르케티·차파타·팔라비치노·롱기·캄피니·스티파·G. A./L. 크로코·페리·다스카니오·페냐·카시라기·푸글리에세·로타·마렌고니·스코티·론키·자코사) 및 생명과학·의학·인종선언서 인물(주세페 레비·레비-몬탈치니·루리아·둘베코·마로타·보베·체를레티·비니·제멜리·미시롤리·펜데·란드라·비스코)의 정확한 재직/개발 연표, 1940-11 푸글리에세 타란토 복귀 공문서(USMM), 1943 구이도니아 풍동 코헬(Kochel) 반출 및 안토니오 페리 OSS 접촉 기록, 1938-07-14 '인종 선언서' 10인 원명부 및 전후 숙청 판결 원문(P2-S1~S10 원문 페이지) 직접 열람·대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-799",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-799: 1934-10-23 Macchi M.C.72 세계속도기록(709.209 km/h) FAI 원문, Re.2005 휴전 전 정확 출고 기수(37 vs 48기), 1944~46년 폰티노 습지 독일군 침수 관련 말라리아 발병·DDT 방제 공식 통계(ISS·Snowden 원표), 알프레도 스코티 정확한 몰년 및 P2-S1~S10 참고 문헌 미확인 ISBN 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-800",
+      "doc_id": "IT_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-800: Part 2 수록 이탈리아 공학자·의학자·대조군 17개 항목(34명)의 공식 초상화 아카이브 사진 식별자(USAM, USMM, AUSSME, ACS, CNR-INSEAN, CNR-INO, ISS, Centro Storico Fiat, Fondazione Piaggio, Archivio Storico Beretta, Fondazione EBRI, Accademia dei Lincei, CDEC, NASA Langley, MIT Museum, Nobel Archive, Archivio Storico Istituto Luce) 원문 카탈로그 조회 및 기입 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "The Pope of Physics: Enrico Fermi and the Birth of the Atomic Age & Enrico Fermi, Physicist",
+      "author": "Gino Segrè & Bettina Hoerlin / Emilio Segrè",
+      "date": "1970 / 2016",
+      "url_or_id": "Henry Holt / Univ. of Chicago Press (ISBN 원문 대조 필요)",
+      "locator": "비아 파니스페르나 그룹(페르미·세그레·아말디·라세티·폰테코르보·마요라나), 코르비노 후원 및 1938 인종법 망명 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "The Pope of Physics: Enrico Fermi and the Birth of the Atomic Age & Enrico Fermi, Physicist",
+        "작성 주체": "Gino Segrè & Bettina Hoerlin / Emilio Segrè",
+        "작성일": "1970 / 2016",
+        "URL 또는 식별자": "Henry Holt / Univ. of Chicago Press (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "비아 파니스페르나 그룹(페르미·세그레·아말디·라세티·폰테코르보·마요라나), 코르비노 후원 및 1938 인종법 망명 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Atoms in the Family / Half-Life (Bruno Pontecorvo) / Moments in the Life of a Scientist (Bruno Rossi)",
+      "author": "Laura Fermi / Frank Close / Bruno Rossi",
+      "date": "1954 / 1990 / 2015",
+      "url_or_id": "Univ. of Chicago Press / Basic Books / Cambridge Univ. Press",
+      "locator": "아말디의 전시 우주선 연구 전환, 라세티 맨해튼 거부, 마요라나 1938 실종, 폰테코르보 소련 망명, 로시(MIT Rad Lab·로스앨러모스)·오키알리니 행적 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Atoms in the Family / Half-Life (Bruno Pontecorvo) / Moments in the Life of a Scientist (Bruno Rossi)",
+        "작성 주체": "Laura Fermi / Frank Close / Bruno Rossi",
+        "작성일": "1954 / 1990 / 2015",
+        "URL 또는 식별자": "Univ. of Chicago Press / Basic Books / Cambridge Univ. Press",
+        "페이지·표·문서번호": "아말디의 전시 우주선 연구 전환, 라세티 맨해튼 거부, 마요라나 1938 실종, 폰테코르보 소련 망명, 로시(MIT Rad Lab·로스앨러모스)·오키알리니 행적 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "I ragazzi di via Panisperna / Il fascismo e la scienza: Le leggi razziali e l'espulsione degli scienziati",
+      "author": "Giovanni Battimelli / Giorgio Israel & Pietro Nastasi",
+      "date": "1998 / 2000s",
+      "url_or_id": "Bollati Boringhieri / Il Mulino",
+      "locator": "1931년 대학 교수 충성서약 거부 12인 및 1938년 반유대 인종법으로 추방된 물리·수학·화학 교수(약 96~99명 정교수) 원명부 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "I ragazzi di via Panisperna / Il fascismo e la scienza: Le leggi razziali e l'espulsione degli scienziati",
+        "작성 주체": "Giovanni Battimelli / Giorgio Israel & Pietro Nastasi",
+        "작성일": "1998 / 2000s",
+        "URL 또는 식별자": "Bollati Boringhieri / Il Mulino",
+        "페이지·표·문서번호": "1931년 대학 교수 충성서약 거부 12인 및 1938년 반유대 인종법으로 추방된 물리·수학·화학 교수(약 96~99명 정교수) 원명부 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Il giuramento rifiutato: I docenti universitari e il regime fascista & Italian Algebraic Geometry / Mathematics 연구",
+      "author": "Helmut Goetz / Angelo Guerraggio & Pietro Nastasi",
+      "date": "1993 / 2006",
+      "url_or_id": "La Nuova Italia / Springer",
+      "locator": "볼테라(1931 거부), 레비-치비타·카스텔누오보·엔리케스(1938 추방 및 로마 비밀대학), 베니아미노 세그레·지노 파노 망명, 피코네·카초폴리 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Il giuramento rifiutato: I docenti universitari e il regime fascista & Italian Algebraic Geometry / Mathematics 연구",
+        "작성 주체": "Helmut Goetz / Angelo Guerraggio & Pietro Nastasi",
+        "작성일": "1993 / 2006",
+        "URL 또는 식별자": "La Nuova Italia / Springer",
+        "페이지·표·문서번호": "볼테라(1931 거부), 레비-치비타·카스텔누오보·엔리케스(1938 추방 및 로마 비밀대학), 베니아미노 세그레·지노 파노 망명, 피코네·카초폴리 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Storia della scienza e della tecnologia nell'Italia fascista & Scienza e potere: Il CNR nel periodo fascista",
+      "author": "Roberto Maiocchi / Giovanni Paoloni / Raffaella Simili",
+      "date": "1999~2006",
+      "url_or_id": "Laterza / Il Mulino / Boringhieri",
+      "locator": "CNR(볼테라·마르코니·바돌리오 총재기) 예산·권한 한계, 자급자족 화학(파르라바노·파우세르·나타) 및 M. G. 레비 추방 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Storia della scienza e della tecnologia nell'Italia fascista & Scienza e potere: Il CNR nel periodo fascista",
+        "작성 주체": "Roberto Maiocchi / Giovanni Paoloni / Raffaella Simili",
+        "작성일": "1999~2006",
+        "URL 또는 식별자": "Laterza / Il Mulino / Boringhieri",
+        "페이지·표·문서번호": "CNR(볼테라·마르코니·바돌리오 총재기) 예산·권한 한계, 자급자족 화학(파르라바노·파우세르·나타) 및 M. G. 레비 추방 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Marconi: The Man Who Networked the World & La Marina Italiana nella Seconda Guerra Mondiale (RIEC 레이더 기록)",
+      "author": "Marc Raboy / Ufficio Storico Marina Militare (USMM) / Gaspare Galati",
+      "date": "2010s / 2016",
+      "url_or_id": "Oxford Univ. Press / USMM / Springer (ISBN 원문 대조 필요)",
+      "locator": "마르코니 1933~35 극초단파 반사 탐지 시연, 발라우리 IENGF/RIEC, 티베리오 1936 레이더 방정식, 카라라 'microonde' 명명 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Marconi: The Man Who Networked the World & La Marina Italiana nella Seconda Guerra Mondiale (RIEC 레이더 기록)",
+        "작성 주체": "Marc Raboy / Ufficio Storico Marina Militare (USMM) / Gaspare Galati",
+        "작성일": "2010s / 2016",
+        "URL 또는 식별자": "Oxford Univ. Press / USMM / Springer (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "마르코니 1933~35 극초단파 반사 탐지 시연, 발라우리 IENGF/RIEC, 티베리오 1936 레이더 방정식, 카라라 'microonde' 명명 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Il radar italiano (EC-1~EC-3/ter Gufo·EC-4 Folaga·RA-RI) & Francesco Vecchiacchi 전기 연구",
+      "author": "Alberto Santoni / Piero Baroni / Gaspare Galati",
+      "date": "1990s~2016",
+      "url_or_id": "Mursia / Springer / Politecnico di Milano",
+      "locator": "Gufo·Folaga 실전 배치 척수, 카바냐리 해군의 예산 외면, 베키아키·Magneti Marelli·Safar 양산 병목 및 육군 RA-RI 레이더 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Il radar italiano (EC-1~EC-3/ter Gufo·EC-4 Folaga·RA-RI) & Francesco Vecchiacchi 전기 연구",
+        "작성 주체": "Alberto Santoni / Piero Baroni / Gaspare Galati",
+        "작성일": "1990s~2016",
+        "URL 또는 식별자": "Mursia / Springer / Politecnico di Milano",
+        "페이지·표·문서번호": "Gufo·Folaga 실전 배치 척수, 카바냐리 해군의 예산 외면, 베키아키·Magneti Marelli·Safar 양산 병목 및 육군 RA-RI 레이더 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "The Making of the Atomic Bomb & Critical Assembly (Los Alamos Technical History)",
+      "author": "Richard Rhodes / Lillian Hoddeson 외",
+      "date": "1986 / 1993",
+      "url_or_id": "Simon & Schuster / Cambridge Univ. Press",
+      "locator": "페르미 CP-1, 세그레 Pu-240 자발핵분열 실험, 로시 RaLa 검출 실험 등 이탈리아계 망명 과학자의 맨해튼 기여 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "The Making of the Atomic Bomb & Critical Assembly (Los Alamos Technical History)",
+        "작성 주체": "Richard Rhodes / Lillian Hoddeson 외",
+        "작성일": "1986 / 1993",
+        "URL 또는 식별자": "Simon & Schuster / Cambridge Univ. Press",
+        "페이지·표·문서번호": "페르미 CP-1, 세그레 Pu-240 자발핵분열 실험, 로시 RaLa 검출 실험 등 이탈리아계 망명 과학자의 맨해튼 기여 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Mauro Picone e l'Istituto per le Applicazioni del Calcolo (IAC) & Renato Caccioppoli 전기 연구",
+      "author": "Angelo Guerraggio / Piero Nastasi / Aldo Guida",
+      "date": "1990s~2010s",
+      "url_or_id": "Bollati Boringhieri / CNR / Adelphi",
+      "locator": "IAC 전시 탄도·플러터 계산 통계, 카초폴리 1938-05 나폴리 체포·정신병원 수용 경위 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Mauro Picone e l'Istituto per le Applicazioni del Calcolo (IAC) & Renato Caccioppoli 전기 연구",
+        "작성 주체": "Angelo Guerraggio / Piero Nastasi / Aldo Guida",
+        "작성일": "1990s~2010s",
+        "URL 또는 식별자": "Bollati Boringhieri / CNR / Adelphi",
+        "페이지·표·문서번호": "IAC 전시 탄도·플러터 계산 통계, 카초폴리 1938-05 나폴리 체포·정신병원 수용 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Storia dell'industria chimica italiana / Giulio Natta, Giacomo Fauser & Mario Giacomo Levi 연구",
+      "author": "Vera Zamagni / Ferruccio Trifirò / Archivio Montecatini-Donegani",
+      "date": "1990s~2010s",
+      "url_or_id": "Il Mulino / Oxford Univ. Press / Springer",
+      "locator": "나타 1938~45 합성고무(Buna-S) 파일럿, 파우세르–몬테카티니 암모니아·ANIC 수소화 항공유 공정 및 M. G. 레비 연료연구소 추방 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Storia dell'industria chimica italiana / Giulio Natta, Giacomo Fauser & Mario Giacomo Levi 연구",
+        "작성 주체": "Vera Zamagni / Ferruccio Trifirò / Archivio Montecatini-Donegani",
+        "작성일": "1990s~2010s",
+        "URL 또는 식별자": "Il Mulino / Oxford Univ. Press / Springer",
+        "페이지·표·문서번호": "나타 1938~45 합성고무(Buna-S) 파일럿, 파우세르–몬테카티니 암모니아·ANIC 수소화 항공유 공정 및 M. G. 레비 연료연구소 추방 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "20th Century Physics: Essays and Recollections (Edoardo Amaldi) & The Conversi–Pancini–Piccioni Experiment (1943–1947)",
+      "author": "Edoardo Amaldi / Marcello Conversi · Ettore Pancini · Oreste Piccioni / Gianni Battimelli",
+      "date": "1947 / 1998",
+      "url_or_id": "Physical Review (Vol. 71, p. 209) / World Scientific",
+      "locator": "1941년 아말디·위크·페레티 우라늄 연구 중단 결정, 1943~46년 로마 리체오 비르질리오 지하실 CPP 실험 원문 및 판치니 저항 경력 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "20th Century Physics: Essays and Recollections (Edoardo Amaldi) & The Conversi–Pancini–Piccioni Experiment (1943–1947)",
+        "작성 주체": "Edoardo Amaldi / Marcello Conversi · Ettore Pancini · Oreste Piccioni / Gianni Battimelli",
+        "작성일": "1947 / 1998",
+        "URL 또는 식별자": "Physical Review (Vol. 71, p. 209) / World Scientific",
+        "페이지·표·문서번호": "1941년 아말디·위크·페레티 우라늄 연구 중단 결정, 1943~46년 로마 리체오 비르질리오 지하실 CPP 실험 원문 및 판치니 저항 경력 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "Manuale di crittografia (Luigi Sacco) & La crittografia e la radiotecnica militare italiana (IENGF·육군 공병통신 사료)",
+      "author": "Luigi Sacco / Paolo Bonavoglia / AUSSME / IENGF (INRIM)",
+      "date": "1936 / 2000s~2010s",
+      "url_or_id": "Istituto Poligrafico dello Stato / AUSSME / INRIM",
+      "locator": "루이지 사코 암호학 교본, 하겔린 C-35/C-38m 심사 기록, 육군 RA-RI 레이더 보고서 및 발라우리 IENGF 창설 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "Manuale di crittografia (Luigi Sacco) & La crittografia e la radiotecnica militare italiana (IENGF·육군 공병통신 사료)",
+        "작성 주체": "Luigi Sacco / Paolo Bonavoglia / AUSSME / IENGF (INRIM)",
+        "작성일": "1936 / 2000s~2010s",
+        "URL 또는 식별자": "Istituto Poligrafico dello Stato / AUSSME / INRIM",
+        "페이지·표·문서번호": "루이지 사코 암호학 교본, 하겔린 C-35/C-38m 심사 기록, 육군 RA-RI 레이더 보고서 및 발라우리 IENGF 창설 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Italian Civil and Military Aircraft 1930–1945 & Dimensione Cielo / Ali d'Italia 시리즈",
+      "author": "Jonathan W. Thompson / Emilio Brotzu · Giancarlo Garello · Gregory Alegi",
+      "date": "1963 / 1971~2000s",
+      "url_or_id": "Aero Publishers / Edizioni Bizzarri / La Bancarella Aeronautica",
+      "locator": "카스톨디(M.C.72·MC.200~205V), 가브리엘리(G.50·G.55), 로사텔리(CR.42·BR.20), 마르케티(SM.79~82), 차파타(CANT), 팔라비치노, 롱기(Re.2005), 캄피니·스티파, 페냐·카시라기 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Italian Civil and Military Aircraft 1930–1945 & Dimensione Cielo / Ali d'Italia 시리즈",
+        "작성 주체": "Jonathan W. Thompson / Emilio Brotzu · Giancarlo Garello · Gregory Alegi",
+        "작성일": "1963 / 1971~2000s",
+        "URL 또는 식별자": "Aero Publishers / Edizioni Bizzarri / La Bancarella Aeronautica",
+        "페이지·표·문서번호": "카스톨디(M.C.72·MC.200~205V), 가브리엘리(G.50·G.55), 로사텔리(CR.42·BR.20), 마르케티(SM.79~82), 차파타(CANT), 팔라비치노, 롱기(Re.2005), 캄피니·스티파, 페냐·카시라기 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Storia dell'Aviazione Italiana / Giuseppe Gabrielli · Mario Castoldi · Corradino D'Ascanio 전기 연구",
+      "author": "Giuseppe Ciampaglia / Gregory Alegi / Paolo Ferrari",
+      "date": "1990s~2010s",
+      "url_or_id": "IBN Editore / FrancoAngeli / USAM",
+      "locator": "마키·피아트·피아조(P.1001 프로펠러·P.108B·베스파) 설계 일지, 1934-10-23 M.C.72 709.209 km/h 기록, 1950 가브리엘리–폰 카르만 논문 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Storia dell'Aviazione Italiana / Giuseppe Gabrielli · Mario Castoldi · Corradino D'Ascanio 전기 연구",
+        "작성 주체": "Giuseppe Ciampaglia / Gregory Alegi / Paolo Ferrari",
+        "작성일": "1990s~2010s",
+        "URL 또는 식별자": "IBN Editore / FrancoAngeli / USAM",
+        "페이지·표·문서번호": "마키·피아트·피아조(P.1001 프로펠러·P.108B·베스파) 설계 일지, 1934-10-23 M.C.72 709.209 km/h 기록, 1950 가브리엘리–폰 카르만 논문 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Guidonia: La città dell'aria (DSSE 초음속 풍동사) & Antonio Ferri / Gaetano Arturo Crocco 연구",
+      "author": "Filippo Graziani / Giuseppe Ciampaglia / NASA Langley History",
+      "date": "1990s~2010s",
+      "url_or_id": "USAM / AIAA / NASA",
+      "locator": "G. A. 크로코·L. 크로코 1927~32 로켓 연소실 시험, 1935 구이도니아 마하 2.7 풍동, 1943 독일군 코헬(Kochel) 반출 및 안토니오 페리 파르티잔·OSS·NACA 이주 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Guidonia: La città dell'aria (DSSE 초음속 풍동사) & Antonio Ferri / Gaetano Arturo Crocco 연구",
+        "작성 주체": "Filippo Graziani / Giuseppe Ciampaglia / NASA Langley History",
+        "작성일": "1990s~2010s",
+        "URL 또는 식별자": "USAM / AIAA / NASA",
+        "페이지·표·문서번호": "G. A. 크로코·L. 크로코 1927~32 로켓 연소실 시험, 1935 구이도니아 마하 2.7 풍동, 1943 독일군 코헬(Kochel) 반출 및 안토니오 페리 파르티잔·OSS·NACA 이주 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Storia della scienza e della tecnologia nell'Italia fascista & L'Istituto Nazionale di Ottica / CNR 연구",
+      "author": "Roberto Maiocchi / Vasco Ronchi / Ufficio Storico Marina Militare (USMM)",
+      "date": "1970s~2006",
+      "url_or_id": "Laterza / Fondazione Giorgio Ronchi / USMM",
+      "locator": "론키 INO 광학 국산화, 자코사 피아트 회고록(I miei 40 anni di progettazione alla Fiat), 마렌고니 베레타 MAB 38, 스코티 20/70, 로타 로마 선형수조(INSEAN) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Storia della scienza e della tecnologia nell'Italia fascista & L'Istituto Nazionale di Ottica / CNR 연구",
+        "작성 주체": "Roberto Maiocchi / Vasco Ronchi / Ufficio Storico Marina Militare (USMM)",
+        "작성일": "1970s~2006",
+        "URL 또는 식별자": "Laterza / Fondazione Giorgio Ronchi / USMM",
+        "페이지·표·문서번호": "론키 INO 광학 국산화, 자코사 피아트 회고록(I miei 40 anni di progettazione alla Fiat), 마렌고니 베레타 MAB 38, 스코티 20/70, 로타 로마 선형수조(INSEAN) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Le navi da battaglia classe Littorio & Umberto Pugliese 평전 / 1940-11 타란토 전함 인양 기록",
+      "author": "Erminio Bagnasco & Augusto de Toro / Ufficio Storico Marina Militare (USMM)",
+      "date": "2008 / 2011",
+      "url_or_id": "Ermanno Albertelli / Seaforth Publishing (ISBN 원문 대조 필요)",
+      "locator": "푸글리에세 어뢰방어원통 구조·성능 평가, 1938 인종법 퇴역 및 1940-11 타란토 공습 직후 인양 복귀 조건·1943 독일군 체포 기록 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Le navi da battaglia classe Littorio & Umberto Pugliese 평전 / 1940-11 타란토 전함 인양 기록",
+        "작성 주체": "Erminio Bagnasco & Augusto de Toro / Ufficio Storico Marina Militare (USMM)",
+        "작성일": "2008 / 2011",
+        "URL 또는 식별자": "Ermanno Albertelli / Seaforth Publishing (ISBN 원문 대조 필요)",
+        "페이지·표·문서번호": "푸글리에세 어뢰방어원통 구조·성능 평가, 1938 인종법 퇴역 및 1940-11 타란토 공습 직후 인양 복귀 조건·1943 독일군 체포 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "In Praise of Imperfection (자서전) / A Slot Machine, A Broken Test Tube / Giuseppe Levi 평전",
+      "author": "Rita Levi-Montalcini / Salvador E. Luria / Andrea Grignolio & Fabio De Sio",
+      "date": "1984 / 1988 / 2009",
+      "url_or_id": "Basic Books / Harper & Row / FrancoAngeli",
+      "locator": "주세페 레비 반파시즘·1938 추방·벨기에 망명, 레비-몬탈치니 침실 실험실·피렌체 난민수용소, 루리아 1943 변동실험, 둘베코 돈강 군의관·토리노 CLN 저항 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "In Praise of Imperfection (자서전) / A Slot Machine, A Broken Test Tube / Giuseppe Levi 평전",
+        "작성 주체": "Rita Levi-Montalcini / Salvador E. Luria / Andrea Grignolio & Fabio De Sio",
+        "작성일": "1984 / 1988 / 2009",
+        "URL 또는 식별자": "Basic Books / Harper & Row / FrancoAngeli",
+        "페이지·표·문서번호": "주세페 레비 반파시즘·1938 추방·벨기에 망명, 레비-몬탈치니 침실 실험실·피렌체 난민수용소, 루리아 1943 변동실험, 둘베코 돈강 군의관·토리노 CLN 저항 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Nobel Prize Official Biographies (Luria 1969 · Dulbecco 1975 · Levi-Montalcini 1986 · Bovet 1957)",
+      "author": "The Nobel Foundation",
+      "date": "1957~1986",
+      "url_or_id": "NobelPrize.org 공식 전기 아카이브",
+      "locator": "4인 이탈리아(귀화 포함) 노벨 생리의학상 수상자의 전시 연구·망명·저항 이력 교차 확인 (세부 문서번호 원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Nobel Prize Official Biographies (Luria 1969 · Dulbecco 1975 · Levi-Montalcini 1986 · Bovet 1957)",
+        "작성 주체": "The Nobel Foundation",
+        "작성일": "1957~1986",
+        "URL 또는 식별자": "NobelPrize.org 공식 전기 아카이브",
+        "페이지·표·문서번호": "4인 이탈리아(귀화 포함) 노벨 생리의학상 수상자의 전시 연구·망명·저항 이력 교차 확인 (세부 문서번호 원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "L'Istituto Superiore di Sanità (ISS) nella storia d'Italia / Ugo Cerletti & Alberto Missiroli 연구",
+      "author": "Domenico Marotta / Gilberto Corbellini / Frank M. Snowden (The Conquest of Malaria)",
+      "date": "1990s~2006",
+      "url_or_id": "Laterza / Yale Univ. Press (ISBN 978-0-300-10899-6)",
+      "locator": "마로타 ISS 점령기 은신 보호·체인/보베 영입, 1938-04 체를레티·비니 최초 ECT 임상, 1943~46 폰티노 습지 독일군 침수 및 미시롤리 DDT 박멸 작전 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "L'Istituto Superiore di Sanità (ISS) nella storia d'Italia / Ugo Cerletti & Alberto Missiroli 연구",
+        "작성 주체": "Domenico Marotta / Gilberto Corbellini / Frank M. Snowden (The Conquest of Malaria)",
+        "작성일": "1990s~2006",
+        "URL 또는 식별자": "Laterza / Yale Univ. Press (ISBN 978-0-300-10899-6)",
+        "페이지·표·문서번호": "마로타 ISS 점령기 은신 보호·체인/보베 영입, 1938-04 체를레티·비니 최초 ECT 임상, 1943~46 폰티노 습지 독일군 침수 및 미시롤리 DDT 박멸 작전 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Scienza italiana e razzismo fascista & Il Manifesto della razza (1938) 연구",
+      "author": "Roberto Maiocchi / Giorgio Israel & Pietro Nastasi / Francesco Cassata",
+      "date": "1999~2011",
+      "url_or_id": "La Nuova Italia / Il Mulino / Einaudi",
+      "locator": "1938-07-14 '인종 선언서' 10인 서명자 명단, 란드라 초안 작성, 펜데·비스코 인종국 갈등, 제멜리 1938~39 반유대 발언 및 전후 숙청/복권 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Scienza italiana e razzismo fascista & Il Manifesto della razza (1938) 연구",
+        "작성 주체": "Roberto Maiocchi / Giorgio Israel & Pietro Nastasi / Francesco Cassata",
+        "작성일": "1999~2011",
+        "URL 또는 식별자": "La Nuova Italia / Il Mulino / Einaudi",
+        "페이지·표·문서번호": "1938-07-14 '인종 선언서' 10인 서명자 명단, 란드라 초안 작성, 펜데·비스코 인종국 갈등, 제멜리 1938~39 반유대 발언 및 전후 숙청/복권 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Gli ebrei nell'Italia fascista & La difesa della razza 학술 부역자 청산 연구",
+      "author": "Michele Sarfatti / Giorgio Fabre / Hans Woller",
+      "date": "1997~2006",
+      "url_or_id": "Einaudi / Bollati Boringhieri / Il Mulino",
+      "locator": "인종 선언서 서명 학자들의 1945~48년 전후 숙청 조사·사면 복권 판결 및 이탈리아 대학가 인종법 청산 실태 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1VgUTiTQkdGrwlqHHr90MmS5uuSlBwW_SAQa_vHKf1xs/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Gli ebrei nell'Italia fascista & La difesa della razza 학술 부역자 청산 연구",
+        "작성 주체": "Michele Sarfatti / Giorgio Fabre / Hans Woller",
+        "작성일": "1997~2006",
+        "URL 또는 식별자": "Einaudi / Bollati Boringhieri / Il Mulino",
+        "페이지·표·문서번호": "인종 선언서 서명 학자들의 1945~48년 전후 숙청 조사·사면 복권 판결 및 이탈리아 대학가 인종법 청산 실태 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-794",
+      "doc_id": "IT_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1vnNDoztlV6z1N3pUl20V81OsIKz7y7RW1EHMgqZs5vU/edit"
+      }
+    }
+  ]
+}

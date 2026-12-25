@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-111",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_12-population",
+  "topic": "동부 피난·추방 및 공습 민간인 사망자(1958 통계청 vs 현대 재추정) 원사료 대조",
+  "detail": "동부 피난·추방 사망자 구 통계청 200~225만 vs 연방기록관(1974)·Haar(2006) 50~60만; 공습 사망자 59~63.5만 vs 35~50만(드레스덴 2.5만)",
+  "method": "독일 연방통계청(1958), 연방기록관(1974), Ingo Haar(2006), 드레스덴 역사위원회(2010) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/12-population.md",
+  "canonical_md_path": "content/track_b_countries/germany/12-population.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-111_verified.md"
+}

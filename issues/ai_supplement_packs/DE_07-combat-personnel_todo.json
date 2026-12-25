@@ -1,0 +1,878 @@
+{
+  "doc_id": "DE_07-combat-personnel",
+  "seq": 7,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "7baad269b239d11c"
+    },
+    {
+      "title": "DE_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "77d5c89606bcf6fb"
+    },
+    {
+      "title": "DE_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "1cdf1a7315d933b1"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-072",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-072: Part 1 수록 OKW·육군 주요 지휘관 19개 항목의 정확한 보직 취임·해임 일자, 하사금(Dotationen) 수령 내역 및 IMT/NMT Case 7·12·함부르크 재판 판결문 원문(BA-MA 인사기록, IMT/NMT 원판결문, Barnett·Wette·Melvin 원문 페이지) 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-073",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-073: Part 1 수록 독일 OKW·육군 지휘관 19개 항목(23명)의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-074",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-074: 1940년 됭케르크 정지 명령 A집단군 전투일지(KTB) 원문, 1941년 라이헤나우 명령·만슈타인 명령·호트 명령 원문 아카이브 식별자 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-075",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-075: Part 2 해군·공군 지휘관 및 에이스 23개 항목(28명)의 정확한 보직 일자, 유보트 격침 톤수(GRT) 및 공중전 격추 대 연합·소련군 실제 손실 기록 대조 원표(IMT/NMT Case 2·12 원판결문, Blair·Busch/Röll·Bergström·von Lingen 원문 페이지) 직접 열람·확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-076",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-076: Part 2 수록 독일 해군·공군 지휘관 및 에이스 23개 항목(28명)의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-077",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-077: 한스-울리히 루델의 전차 519대 격파 주장과 소련군 항공 피격 전차 손실 1차 통계 대조, 및 1945년 발트해 한니발 작전(되니츠 지휘) 철수 인원 정확한 원사료 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-072",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-073",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-074",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-075",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-076",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-077",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-078",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-079",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-080",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-071 [해결 2026-12-16]: DE_07-combat-personnel 3부 물리적 분할(Part 1~3) 전 구간 집필 및 DE_07 1차 정본 완결 (개별 사료·사진 ID 검증은 ISSUE-072~080에서 계속 추적)"
+    },
+    {
+      "issue_id": "ISSUE-078",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-078: Part 3 무장친위대 지휘관 및 특수작전·기갑·저격 에이스 12개 항목(16명)의 정확한 보직 일자, IMT 범죄조직 판결문, 다하우(말메디·스코르체니)·캐나다(마이어)·프랑스(비트리히) 전범재판 기록 원문(NARA/UK TNA, Stein·Westemeier·Reynolds·Parker 원문 페이지) 직접 열람·대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-079",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-079: Part 3 수록 무장친위대 지휘관 및 특수작전·기갑·저격 에이스 12개 항목(16명)의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-080",
+      "doc_id": "DE_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-080: 독일 전차 에이스(크니스펠·카리우스·비트만·바르크만) 및 저격 에이스(헤체나워·알러베르거) 전과 주장치의 1차 부대 전투일지(KTB)·연합국/소련군 손실 원표 교차 검증 및 독일 야전원수·대제독 28명 전체 전후 처우 통계 정밀 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Hitler's Generals / Inside Hitler's High Command / Field Marshals of the Wehrmacht",
+      "author": "Correlli Barnett (편집) / Geoffrey P. Megargee / Samuel W. Mitcham",
+      "date": "1989~2000",
+      "url_or_id": "Weidenfeld & Nicolson / Univ. Press of Kansas",
+      "locator": "OKW·OKH·육군 원수 보직 기간·지휘 경력·해임 사유 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Hitler's Generals / Inside Hitler's High Command / Field Marshals of the Wehrmacht",
+        "작성 주체": "Correlli Barnett (편집) / Geoffrey P. Megargee / Samuel W. Mitcham",
+        "작성일": "1989~2000",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Univ. Press of Kansas",
+        "페이지·표·문서번호": "OKW·OKH·육군 원수 보직 기간·지휘 경력·해임 사유 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Wehrmacht: History, Myth, Reality & Hitler's Army: Soldiers, Nazis, and War in the Third Reich",
+      "author": "Wolfram Wette / Omer Bartov",
+      "date": "1991 / 2006",
+      "url_or_id": "Harvard Univ. Press / Oxford Univ. Press",
+      "locator": "'깨끗한 국방군' 신화 해체, 라이헤나우·만슈타인·호트·회프너 명령 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Wehrmacht: History, Myth, Reality & Hitler's Army: Soldiers, Nazis, and War in the Third Reich",
+        "작성 주체": "Wolfram Wette / Omer Bartov",
+        "작성일": "1991 / 2006",
+        "URL 또는 식별자": "Harvard Univ. Press / Oxford Univ. Press",
+        "페이지·표·문서번호": "'깨끗한 국방군' 신화 해체, 라이헤나우·만슈타인·호트·회프너 명령 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Myth of the Eastern Front: The Nazi-Soviet War in American Popular Culture",
+      "author": "Ronald Smelser & Edward J. Davies II",
+      "date": "2008",
+      "url_or_id": "Cambridge University Press",
+      "locator": "할더 US Army Historical Division 집필단 활동 및 만슈타인·구데리안 회고록 왜곡 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Myth of the Eastern Front: The Nazi-Soviet War in American Popular Culture",
+        "작성 주체": "Ronald Smelser & Edward J. Davies II",
+        "작성일": "2008",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "할더 US Army Historical Division 집필단 활동 및 만슈타인·구데리안 회고록 왜곡 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Trial of the Major War Criminals (IMT, Blue Series) & Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 7 Hostages / Case 12 High Command)",
+      "author": "국제군사재판소(IMT) / 미 군사재판소(NMT)",
+      "date": "1946~1949",
+      "url_or_id": "US Government Printing Office (2차 문헌 간접 인용)",
+      "locator": "카이텔·요들 판결문, 레프·퀴흘러·호트·바이흐스 기소·판결 원문 번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Trial of the Major War Criminals (IMT, Blue Series) & Trials of War Criminals before the Nuernberg Military Tribunals (NMT Case 7 Hostages / Case 12 High Command)",
+        "작성 주체": "국제군사재판소(IMT) / 미 군사재판소(NMT)",
+        "작성일": "1946~1949",
+        "URL 또는 식별자": "US Government Printing Office (2차 문헌 간접 인용)",
+        "페이지·표·문서번호": "카이텔·요들 판결문, 레프·퀴흘러·호트·바이흐스 기소·판결 원문 번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Manstein: Hitler's Greatest General / Knight's Cross: A Life of Field Marshal Erwin Rommel / Guderian 연구서",
+      "author": "Mungo Melvin / David Fraser / Russell Hart / Marcel Stein",
+      "date": "1993~2010",
+      "url_or_id": "Weidenfeld & Nicolson / HarperCollins / Helion",
+      "locator": "만슈타인·롬멜·구데리안 작전술 및 영국 함부르크 만슈타인 재판 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Manstein: Hitler's Greatest General / Knight's Cross: A Life of Field Marshal Erwin Rommel / Guderian 연구서",
+        "작성 주체": "Mungo Melvin / David Fraser / Russell Hart / Marcel Stein",
+        "작성일": "1993~2010",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / HarperCollins / Helion",
+        "페이지·표·문서번호": "만슈타인·롬멜·구데리안 작전술 및 영국 함부르크 만슈타인 재판 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Hitler's Bribes (Bestechung der Generale / Dotationen) & 7·20 반히틀러 군부 저항 연구 (The History of the German Resistance)",
+      "author": "Gerd R. Ueberschär & Winfried Vogel / Peter Hoffmann",
+      "date": "1996~1999",
+      "url_or_id": "Fischer Verlag / McGill-Queen's Univ. Press",
+      "locator": "장성 하사금(Dotationen) 액수·수령자 명단 및 7·20 비츨레벤·회프너·롬멜·클루게 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Hitler's Bribes (Bestechung der Generale / Dotationen) & 7·20 반히틀러 군부 저항 연구 (The History of the German Resistance)",
+        "작성 주체": "Gerd R. Ueberschär & Winfried Vogel / Peter Hoffmann",
+        "작성일": "1996~1999",
+        "URL 또는 식별자": "Fischer Verlag / McGill-Queen's Univ. Press",
+        "페이지·표·문서번호": "장성 하사금(Dotationen) 액수·수령자 명단 및 7·20 비츨레벤·회프너·롬멜·클루게 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Verlorene Siege (잃어버린 승리) / Erinnerungen eines Soldaten (기갑지휘관의 회상) — 1차 회고록 비판적 대조 대상",
+      "author": "Erich von Manstein / Heinz Guderian",
+      "date": "1950 / 1955",
+      "url_or_id": "Athenäum / Vowinckel (비판적 2차 사료 경유 대조)",
+      "locator": "1차 자기변호 회고록과 BA-MA 전시 명령 원문 간 괴리 교차 검증 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Verlorene Siege (잃어버린 승리) / Erinnerungen eines Soldaten (기갑지휘관의 회상) — 1차 회고록 비판적 대조 대상",
+        "작성 주체": "Erich von Manstein / Heinz Guderian",
+        "작성일": "1950 / 1955",
+        "URL 또는 식별자": "Athenäum / Vowinckel (비판적 2차 사료 경유 대조)",
+        "페이지·표·문서번호": "1차 자기변호 회고록과 BA-MA 전시 명령 원문 간 괴리 교차 검증 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Dönitz and the Wolf Packs / Grand Admiral Karl Dönitz & Erich Raeder 전기·해군사 연구",
+      "author": "Bernard Edwards / Peter Padfield / Keith W. Bird",
+      "date": "1984~2006",
+      "url_or_id": "Cassell / Naval Institute Press",
+      "locator": "레더 Z계획·베저위붕, 되니츠 라코니아 명령·한니발 작전·IMT 판결 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Dönitz and the Wolf Packs / Grand Admiral Karl Dönitz & Erich Raeder 전기·해군사 연구",
+        "작성 주체": "Bernard Edwards / Peter Padfield / Keith W. Bird",
+        "작성일": "1984~2006",
+        "URL 또는 식별자": "Cassell / Naval Institute Press",
+        "페이지·표·문서번호": "레더 Z계획·베저위붕, 되니츠 라코니아 명령·한니발 작전·IMT 판결 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Hitler's U-Boat War (Vol. 1~2) & U-Boat Commanders / Laconia Incident 연구",
+      "author": "Clay Blair / Rainer Busch & Hans-Joachim Röll / Maurus Reinkowski 등",
+      "date": "1996~2000",
+      "url_or_id": "Random House / Naval Institute Press",
+      "locator": "크레치머·뤼트·프린·셰프케·톱프 격침 톤수 교차검증 및 U-156 라코니아 사건 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Hitler's U-Boat War (Vol. 1~2) & U-Boat Commanders / Laconia Incident 연구",
+        "작성 주체": "Clay Blair / Rainer Busch & Hans-Joachim Röll / Maurus Reinkowski 등",
+        "작성일": "1996~2000",
+        "URL 또는 식별자": "Random House / Naval Institute Press",
+        "페이지·표·문서번호": "크레치머·뤼트·프린·셰프케·톱프 격침 톤수 교차검증 및 U-156 라코니아 사건 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Trial of the Major War Criminals (IMT — 레더·되니츠 부문) & NMT Case 2 (Milch) / Case 12 (Sperrle) / 영국 베네치아 케셀링 재판 기록",
+      "author": "IMT / NMT / 영국 군사법정",
+      "date": "1946~1949",
+      "url_or_id": "US GPO / UK TNA (2차 문헌 간접 인용)",
+      "locator": "레더·되니츠·밀히·케셀링·슈투덴트 기소장·판결문 번호 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Trial of the Major War Criminals (IMT — 레더·되니츠 부문) & NMT Case 2 (Milch) / Case 12 (Sperrle) / 영국 베네치아 케셀링 재판 기록",
+        "작성 주체": "IMT / NMT / 영국 군사법정",
+        "작성일": "1946~1949",
+        "URL 또는 식별자": "US GPO / UK TNA (2차 문헌 간접 인용)",
+        "페이지·표·문서번호": "레더·되니츠·밀히·케셀링·슈투덴트 기소장·판결문 번호 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Strategy for Defeat: The Luftwaffe 1933–1945 & Hitler's Luftwaffe Commanders",
+      "author": "Williamson Murray / Samuel W. Mitcham / James S. Corum",
+      "date": "1983~2008",
+      "url_or_id": "Air University Press / Osprey / Univ. Press of Kansas",
+      "locator": "케셀링·리히트호펜·예쇼네크·그라임·갈란트·묄더스 지휘 이력 및 교리 분석 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Strategy for Defeat: The Luftwaffe 1933–1945 & Hitler's Luftwaffe Commanders",
+        "작성 주체": "Williamson Murray / Samuel W. Mitcham / James S. Corum",
+        "작성일": "1983~2008",
+        "URL 또는 식별자": "Air University Press / Osprey / Univ. Press of Kansas",
+        "페이지·표·문서번호": "케셀링·리히트호펜·예쇼네크·그라임·갈란트·묄더스 지휘 이력 및 교리 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Smiling Albert: Kesselring / Wolfram von Richthofen / Kurt Student 및 이탈리아·크레타 전쟁범죄 연구",
+      "author": "Kerstin von Lingen / James S. Corum / Antoon De Baets 등",
+      "date": "2004~2009",
+      "url_or_id": "Univ. Press of Kansas / Cambridge Univ. Press",
+      "locator": "아르데아티네 동굴 학살·마르차보토·콘도마리 학살·게르니카 폭격 명령 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Smiling Albert: Kesselring / Wolfram von Richthofen / Kurt Student 및 이탈리아·크레타 전쟁범죄 연구",
+        "작성 주체": "Kerstin von Lingen / James S. Corum / Antoon De Baets 등",
+        "작성일": "2004~2009",
+        "URL 또는 식별자": "Univ. Press of Kansas / Cambridge Univ. Press",
+        "페이지·표·문서번호": "아르데아티네 동굴 학살·마르차보토·콘도마리 학살·게르니카 폭격 명령 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Luftwaffe Fighter Aces / Black Cross/Red Star (Vol. 1~5) / Hartmann·Marseille·Rudel·Schnaufer 검증 연구",
+      "author": "Christer Bergström / Raymond F. Toliver & Trevor J. Constable / Dmitriy Khazanov / Sönke Neitzel",
+      "date": "1970~2015",
+      "url_or_id": "Pacifica / Osprey / Ian Allan",
+      "locator": "하르트만·마르세유·루델·슈나우퍼 격추·격파 주장 대 연합·소련군 실제 손실 기록 대조 원표 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Luftwaffe Fighter Aces / Black Cross/Red Star (Vol. 1~5) / Hartmann·Marseille·Rudel·Schnaufer 검증 연구",
+        "작성 주체": "Christer Bergström / Raymond F. Toliver & Trevor J. Constable / Dmitriy Khazanov / Sönke Neitzel",
+        "작성일": "1970~2015",
+        "URL 또는 식별자": "Pacifica / Osprey / Ian Allan",
+        "페이지·표·문서번호": "하르트만·마르세유·루델·슈나우퍼 격추·격파 주장 대 연합·소련군 실제 손실 기록 대조 원표 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Die Ersten und die Letzten (최초와 최후) / Stuka Pilot — 1차 회고록 비판적 대조 대상",
+      "author": "Adolf Galland / Hans-Ulrich Rudel",
+      "date": "1950 / 1953",
+      "url_or_id": "Schneekluth / Dürer-Verlag (비판적 2차 사료 경유 대조)",
+      "locator": "회고록 내 자기정당화·루델 전과 과장 및 신나치 성향 비판 교차 검증 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Die Ersten und die Letzten (최초와 최후) / Stuka Pilot — 1차 회고록 비판적 대조 대상",
+        "작성 주체": "Adolf Galland / Hans-Ulrich Rudel",
+        "작성일": "1950 / 1953",
+        "URL 또는 식별자": "Schneekluth / Dürer-Verlag (비판적 2차 사료 경유 대조)",
+        "페이지·표·문서번호": "회고록 내 자기정당화·루델 전과 과장 및 신나치 성향 비판 교차 검증 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "The Waffen-SS: Hitler's Elite Guard at War, 1939–1945 & Hitler's Elite: The SS 1939–45 / HIAG 연구",
+      "author": "George H. Stein / Bernd Wegner / Karsten Wilke",
+      "date": "1966~2011",
+      "url_or_id": "Cornell Univ. Press / Schöningh",
+      "locator": "하우서·슈타이너·아이케·무장친위대-수용소 순환 인사 및 전후 HIAG 활동 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "The Waffen-SS: Hitler's Elite Guard at War, 1939–1945 & Hitler's Elite: The SS 1939–45 / HIAG 연구",
+        "작성 주체": "George H. Stein / Bernd Wegner / Karsten Wilke",
+        "작성일": "1966~2011",
+        "URL 또는 식별자": "Cornell Univ. Press / Schöningh",
+        "페이지·표·문서번호": "하우서·슈타이너·아이케·무장친위대-수용소 순환 인사 및 전후 HIAG 활동 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Trial of the Major War Criminals (IMT — SS 범죄조직 판결 부문) & 미 다하우 군사재판(Malmedy Massacre Trial, US vs. Valentin Bersin et al.) 기록",
+      "author": "IMT / 미 육군 군사법정(Dachau)",
+      "date": "1946~1949",
+      "url_or_id": "US GPO / NARA (2차 문헌 간접 인용)",
+      "locator": "SS 범죄조직 판결문, 디트리히·파이퍼 말메디 재판 기록, 스코르체니 판결문 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Trial of the Major War Criminals (IMT — SS 범죄조직 판결 부문) & 미 다하우 군사재판(Malmedy Massacre Trial, US vs. Valentin Bersin et al.) 기록",
+        "작성 주체": "IMT / 미 육군 군사법정(Dachau)",
+        "작성일": "1946~1949",
+        "URL 또는 식별자": "US GPO / NARA (2차 문헌 간접 인용)",
+        "페이지·표·문서번호": "SS 범죄조직 판결문, 디트리히·파이퍼 말메디 재판 기록, 스코르체니 판결문 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The Devil's Adjutant: Jochen Peiper, Panzer Leader / Kurt Meyer & Abbaye d'Ardenne / Malmedy Massacre 연구",
+      "author": "Michael Reynolds / Jens Westemeier / Danny S. Parker / Howard Margolian",
+      "date": "1995~2014",
+      "url_or_id": "Spellmount / Schöningh / Da Capo / Univ. of Toronto Press",
+      "locator": "파이퍼 보베스·말메디 학살, 마이어 아르덴 수도원 포로 학살 재판 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The Devil's Adjutant: Jochen Peiper, Panzer Leader / Kurt Meyer & Abbaye d'Ardenne / Malmedy Massacre 연구",
+        "작성 주체": "Michael Reynolds / Jens Westemeier / Danny S. Parker / Howard Margolian",
+        "작성일": "1995~2014",
+        "URL 또는 식별자": "Spellmount / Schöningh / Da Capo / Univ. of Toronto Press",
+        "페이지·표·문서번호": "파이퍼 보베스·말메디 학살, 마이어 아르덴 수도원 포로 학살 재판 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Tigers in the Mud (진흙 속의 호랑이 — 비판적 대조) & Villers-Bocage / Wittmann·Knispel·Barkmann 기갑전 교차검증 연구",
+      "author": "Otto Carius / Daniel Taylor / Niklas Zetterling / Steven J. Zaloga / Franz Kurowski(주의 필요)",
+      "date": "1960~2015",
+      "url_or_id": "Stackpole / After the Battle / Osprey",
+      "locator": "비트만 빌레르-보카주·1944-08-08 격파 주체, 크니스펠 168대, 바르크만 코너 실제 손실 대조 원표 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Tigers in the Mud (진흙 속의 호랑이 — 비판적 대조) & Villers-Bocage / Wittmann·Knispel·Barkmann 기갑전 교차검증 연구",
+        "작성 주체": "Otto Carius / Daniel Taylor / Niklas Zetterling / Steven J. Zaloga / Franz Kurowski(주의 필요)",
+        "작성일": "1960~2015",
+        "URL 또는 식별자": "Stackpole / After the Battle / Osprey",
+        "페이지·표·문서번호": "비트만 빌레르-보카주·1944-08-08 격파 주체, 크니스펠 168대, 바르크만 코너 실제 손실 대조 원표 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Otto Skorzeny: The Devil's Disciple & Gran Sasso Raid (Operation Eiche) 연구",
+      "author": "Stuart Smith / Oscar González López / Annussek",
+      "date": "2005~2018",
+      "url_or_id": "Osprey / Da Capo",
+      "locator": "그란사소 작전 공수부대(모르스) 대 스코르체니 실제 역할 비중 및 전후 행적 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Otto Skorzeny: The Devil's Disciple & Gran Sasso Raid (Operation Eiche) 연구",
+        "작성 주체": "Stuart Smith / Oscar González López / Annussek",
+        "작성일": "2005~2018",
+        "URL 또는 식별자": "Osprey / Da Capo",
+        "페이지·표·문서번호": "그란사소 작전 공수부대(모르스) 대 스코르체니 실제 역할 비중 및 전후 행적 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Sniper on the Eastern Front (알러베르거 구술 — 비판적 대조) & German Snipers of WWII 연구",
+      "author": "Albrecht Wacker / Peter R. Senich / Martin Pegler",
+      "date": "1982~2006",
+      "url_or_id": "Pen & Sword / Paladin Press / Osprey",
+      "locator": "헤체나워 345명·알러베르거 257명 공인 근거 및 1차 사료 부재 한계 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Sniper on the Eastern Front (알러베르거 구술 — 비판적 대조) & German Snipers of WWII 연구",
+        "작성 주체": "Albrecht Wacker / Peter R. Senich / Martin Pegler",
+        "작성일": "1982~2006",
+        "URL 또는 식별자": "Pen & Sword / Paladin Press / Osprey",
+        "페이지·표·문서번호": "헤체나워 345명·알러베르거 257명 공인 근거 및 1차 사료 부재 한계 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Myth of the Eastern Front & Cold War Amnesties (1950년대 전범 조기 석방 연구)",
+      "author": "Ronald Smelser & Edward J. Davies II / Norbert Frei",
+      "date": "2002 / 2008",
+      "url_or_id": "Columbia Univ. Press / Cambridge Univ. Press",
+      "locator": "1950년대 서독 재무장·냉전 정치와 전범 장성(만슈타인·케셀링·디트리히·파이퍼·마이어) 조기 석방 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Myth of the Eastern Front & Cold War Amnesties (1950년대 전범 조기 석방 연구)",
+        "작성 주체": "Ronald Smelser & Edward J. Davies II / Norbert Frei",
+        "작성일": "2002 / 2008",
+        "URL 또는 식별자": "Columbia Univ. Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "1950년대 서독 재무장·냉전 정치와 전범 장성(만슈타인·케셀링·디트리히·파이퍼·마이어) 조기 석방 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-071",
+      "doc_id": "DE_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1R0ZEbPLCnq82S_NDQvGrFDOzWqrsiR89r38uQHv089U/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-071",
+      "doc_id": "DE_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1-RrtBiE9he3DNzuq0aZ4-IrrfbuSAIJRx5kW7seQ2d8/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-071",
+      "doc_id": "DE_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1TsBg6u5VcCASa56NpI0jTi_mM0Qg9ZqQKcBQH2xZdVw/edit"
+      }
+    }
+  ]
+}

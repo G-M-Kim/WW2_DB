@@ -1,0 +1,243 @@
+{
+  "doc_id": "US_15-resources",
+  "seq": 81,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/15-resources.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "51549fc43a5981bc"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-540",
+      "doc_id": "US_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-540: 미 광무국 《Minerals Yearbook》(1939~1946, S1) 원문 표 직접 열람으로 1939~1945년 연도별 원유·조강·철광석·보크사이트·알루미늄·마그네슘·크롬·텅스텐·몰리브덴·구리 생산 및 수입 원표(쇼트톤/롱톤/배럴 구분) 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-541",
+      "doc_id": "US_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-541: PAW 공식사(S3) 및 바루크 고무위원회 보고서(S4) 원문 대조로 빅 인치/리틀 빅 인치 정확한 연장·일일 수송량, 100옥탄 항공유 연도별 증산표(4만→51~58만 bbl/일), 1942-01-01 천연고무 비축량(53만 vs 63만 롱톤) 및 DPC 51개 GR-S 공장 투자액(7억 달러) 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-542",
+      "doc_id": "US_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-542: 1942~1945년 소련 역랜드리스 대미 크롬광(약 30만t)·망간광(약 3.2만t) 인도 원표(FEA 보고서, S5), 이베리아(포르투갈·스페인) 텅스텐 선매 계약액 및 M-2 몰리브덴 고속도강 전환 비율 1차 사료 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-543",
+      "doc_id": "US_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "linked_sources": [
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-543: 미 재무부 연방 은괴 14,700톤 오크리지 Y-12 대여·회수(99.97%) 공식 회계 기록, 에드가 상지에 신콜로브웨 우라늄 1,200톤 매입 문건(S6) 및 텍사스시티 롱혼 주석 제련소 전시 생산량 원표 확인 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Minerals Yearbook (1939–1946 Annual Volumes) & Historical Statistics of the United States",
+      "author": "U.S. Bureau of Mines / U.S. Bureau of the Census",
+      "date": "1940~1948 / 1975",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "원유(12.6→17.1억 bbl)·조강(8,964만t)·철광석(1.05억 롱톤)·아칸소 보크사이트(623만 롱톤)·알루미늄(92만t)·크롬·텅스텐·몰리브덴 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Minerals Yearbook (1939–1946 Annual Volumes) & Historical Statistics of the United States",
+        "작성 주체": "U.S. Bureau of Mines / U.S. Bureau of the Census",
+        "작성일": "1940~1948 / 1975",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "원유(12.6→17.1억 bbl)·조강(8,964만t)·철광석(1.05억 롱톤)·아칸소 보크사이트(623만 롱톤)·알루미늄(92만t)·크롬·텅스텐·몰리브덴 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements",
+      "author": "Civilian Production Administration (CPA) / War Production Board",
+      "date": "1947 / 1945-10",
+      "url_or_id": "U.S. Government Printing Office",
+      "locator": "CMP 통제물자계획·DPC 51개 합성고무/알루미늄/롱혼 주석제련소·수 운하 방어·농업 생산(+35~37%)·은괴 14,700톤 대여 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Industrial Mobilization for War (WPB Official History, Vol. I) & Wartime Production Achievements",
+        "작성 주체": "Civilian Production Administration (CPA) / War Production Board",
+        "작성일": "1947 / 1945-10",
+        "URL 또는 식별자": "U.S. Government Printing Office",
+        "페이지·표·문서번호": "CMP 통제물자계획·DPC 51개 합성고무/알루미늄/롱혼 주석제련소·수 운하 방어·농업 생산(+35~37%)·은괴 14,700톤 대여 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "A History of the Petroleum Administration for War, 1941–1945 & The Prize: The Epic Quest for Oil, Money, and Power",
+      "author": "John W. Frey & H. Chandler Ide (PAW) / Daniel Yergin",
+      "date": "1946 / 1991",
+      "url_or_id": "U.S. GPO / Simon & Schuster",
+      "locator": "빅 인치(2,018km)·리틀 빅 인치(2,374km)·100옥탄 항공유(4만→51~58만 bbl/일)·연합국 석유 70억 bbl 중 미국 60억 bbl 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "A History of the Petroleum Administration for War, 1941–1945 & The Prize: The Epic Quest for Oil, Money, and Power",
+        "작성 주체": "John W. Frey & H. Chandler Ide (PAW) / Daniel Yergin",
+        "작성일": "1946 / 1991",
+        "URL 또는 식별자": "U.S. GPO / Simon & Schuster",
+        "페이지·표·문서번호": "빅 인치(2,018km)·리틀 빅 인치(2,374km)·100옥탄 항공유(4만→51~58만 bbl/일)·연합국 석유 70억 bbl 중 미국 60억 bbl 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Report of the Rubber Survey Committee (Baruch Report, Sept. 10, 1942) & Synthetic Rubber: A Project That Had to Succeed",
+      "author": "Bernard M. Baruch 외 / Vernon Herbert & Attilio Bisio",
+      "date": "1942-09 / 1985",
+      "url_or_id": "U.S. GPO / Greenwood Press",
+      "locator": "개전 천연고무 비축(53~63만 롱톤)·DPC 7억 달러 51개 공장·GR-S 생산(1941 8,000→1945 82만 롱톤) 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Report of the Rubber Survey Committee (Baruch Report, Sept. 10, 1942) & Synthetic Rubber: A Project That Had to Succeed",
+        "작성 주체": "Bernard M. Baruch 외 / Vernon Herbert & Attilio Bisio",
+        "작성일": "1942-09 / 1985",
+        "URL 또는 식별자": "U.S. GPO / Greenwood Press",
+        "페이지·표·문서번호": "개전 천연고무 비축(53~63만 롱톤)·DPC 7억 달러 51개 공장·GR-S 생산(1941 8,000→1945 82만 롱톤) 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "War, Economy and Society, 1939–1945 & The Economics of World War II & Reverse Lend-Lease Reports",
+      "author": "Alan S. Milward / Mark Harrison (편집) / U.S. FEA",
+      "date": "1977 / 1998 / 1945",
+      "url_or_id": "Univ. of California / Cambridge Univ. Press / GPO",
+      "locator": "소련 역랜드리스 크롬 30만t·망간 3.2만t, 이베리아 텅스텐 선매전쟁, M-2 몰리브덴 고속도강 전환, 4대국 자원 비교 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "War, Economy and Society, 1939–1945 & The Economics of World War II & Reverse Lend-Lease Reports",
+        "작성 주체": "Alan S. Milward / Mark Harrison (편집) / U.S. FEA",
+        "작성일": "1977 / 1998 / 1945",
+        "URL 또는 식별자": "Univ. of California / Cambridge Univ. Press / GPO",
+        "페이지·표·문서번호": "소련 역랜드리스 크롬 30만t·망간 3.2만t, 이베리아 텅스텐 선매전쟁, M-2 몰리브덴 고속도강 전환, 4대국 자원 비교 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "The New World, 1939–1946 (AEC Vol. I) & The Making of the Atomic Bomb",
+      "author": "Richard G. Hewlett & Oscar E. Anderson / Richard Rhodes",
+      "date": "1962 / 1986",
+      "url_or_id": "Penn State Univ. Press / Simon & Schuster",
+      "locator": "에드가 상지에 신콜로브웨 우라늄 1,200톤 스태튼아일랜드 반입·캐나다 엘도라도·재무부 은괴 14,700톤 Y-12 대여(99.97% 회수) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1CBAtiVfRRekMohr0Xa4xcEGnjFYde6qGfmBZzyjG-9s/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "The New World, 1939–1946 (AEC Vol. I) & The Making of the Atomic Bomb",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson / Richard Rhodes",
+        "작성일": "1962 / 1986",
+        "URL 또는 식별자": "Penn State Univ. Press / Simon & Schuster",
+        "페이지·표·문서번호": "에드가 상지에 신콜로브웨 우라늄 1,200톤 스태튼아일랜드 반입·캐나다 엘도라도·재무부 은괴 14,700톤 Y-12 대여(99.97% 회수) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

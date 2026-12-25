@@ -1,0 +1,810 @@
+{
+  "doc_id": "GB_07-combat-personnel",
+  "seq": 51,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "GB_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "a69a35ffa39ebe98"
+    },
+    {
+      "title": "GB_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "424cda3c229d9b21"
+    },
+    {
+      "title": "GB_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "e698cc43477b00f7"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-340",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-340] 영국 공식 정사(HMSO Grand Strategy · UK Military Series, P1-S1·P1-S2) 및 TNA Kew(CAB 79 COS 회의록 · WO 205 제21집단군, P1-S8) 원문 대조를 통한 14인 직책 정확한 임면 일자, 컴패스 작전 노획품/포로 정확 통계(13만 vs 13만 3,298명), 싱가포르 항복 정확 인원(8만~8만 5,000 vs 전역 13만) 및 굿우드 작전 영국 전차 완파·손상 분리 통계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-341",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-341] Part 1 수록 14명(최고지휘부 4명 · 육군 지휘관 10명)의 Imperial War Museums(IWM) 및 National Portrait Gallery(NPG) 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-342",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-342] 1940-05-25 고트 자작의 북부 전환 철수 명령 원문(TNA Kew WO 197), 1942-02-15 퍼시벌 싱가포르 항복 문서 및 1944-05~07 몽고메리 캉·굿우드 작전명령서 원문(TNA Kew WO 205) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-343",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-343] 영국 공식 정사(Roskill The War at Sea, Webster & Frankland 전략폭격 정사, P2-S1) 및 TNA Kew(ADM 199 · AIR 14 · AIR 16, P2-S8) 원문 대조를 통한 파운드 PQ-17 해산 명령 전문, 워커 제2지원전단 공식 U-Boot 격침 목록(17 vs 20 vs 22척), 완클린 HMS Upholder 최종 인정 톤수 및 존슨/베이더 건카메라 공인 격추수 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-344",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-344] Part 2 수록 16명(왕립해군 RN 8명 · 왕립공군 RAF 8명)의 Imperial War Museums(IWM)·National Portrait Gallery(NPG)·National Maritime Museum·RAF Museum 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-345",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "linked_sources": [
+        "P2-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-345] 1940-05-16 휴 다우딩의 프랑스 추가 파병 반대 각서 원문(TNA Kew AIR 16), 1944-11~1945-01 포털-해리스 간 정유시설 대 도시폭격 서신 원문(P2-S7), 및 1944-09-19 가이 깁슨 모스키토 추락 사고조사 보고서(TNA Kew AIR 27) 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-346",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S6",
+        "P3-S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-346]** 영국 공식 정사(HMSO, P3-S1)·캐나다(Stacey)·호주(Long)·뉴질랜드 공식 정사(P3-S6) 및 TNA Kew(DEFE 2 COHQ / WO 218 SAS·Commandos, P3-S8) 원문 대조를 통한 디에프 기습 정확 사상·포로표, SAS 북아프리카 추축국 항공기 실파괴 검증치, 아른험 제1공수사단·폴란드여단 분리 손실표 및 벌링 공식 격추수(31 vs 31.33기) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-347",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-347]** Part 3 수록 15인(마운트배튼·스털링·패디 메인·윈게이트·호바트·어쿼트·프로스트·프라이버그·크레라·시몬즈·블레이미·모스헤드·벌링·업햄·잭 처칠)의 Imperial War Museums(IWM)·NPG·AWM·LAC·Archives NZ 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-348",
+      "doc_id": "GB_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **[ISSUE-348]** 1945년 패디 메인 빅토리아 십자훈장(VC) 상신 및 DSO 4차 하향 조정 공문(TNA Kew WO 373), 1941·1942년 찰스 업햄 VC & Bar 영국 관보(London Gazette) 공적조서 원문, 1944-02 프라이버그 몬테 카시노 폭격 요청 전문 및 1940-05 잭 처칠 레피네트 장궁 실전 기록 원문 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Grand Strategy (Vols. II–VI, History of the Second World War: UK Military Series)",
+      "author": "J. R. M. Butler, J. M. A. Gwyer, Michael Howard, John Ehrman",
+      "date": "1956 ~ 1976",
+      "url_or_id": "HMSO (영국 공식 전시 대전략 정사)",
+      "locator": "원문 COS 회의록·처칠-브룩 전략 조율·전구별 지휘권 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Grand Strategy (Vols. II–VI, History of the Second World War: UK Military Series)",
+        "작성 주체": "J. R. M. Butler, J. M. A. Gwyer, Michael Howard, John Ehrman",
+        "작성일": "1956 ~ 1976",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 대전략 정사)",
+        "페이지·표·문서번호": "원문 COS 회의록·처칠-브룩 전략 조율·전구별 지휘권 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Mediterranean and Middle East / Victory in the West / The War Against Japan (UK Military Series 공식 정사)",
+      "author": "I. S. O. Playfair, L. F. Ellis, S. Woodburn Kirby",
+      "date": "1954 ~ 1969",
+      "url_or_id": "HMSO (영국 공식 작전 정사)",
+      "locator": "원문 덩케르크·엘알라메인·싱가포르·버마·노르망디 지휘 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Mediterranean and Middle East / Victory in the West / The War Against Japan (UK Military Series 공식 정사)",
+        "작성 주체": "I. S. O. Playfair, L. F. Ellis, S. Woodburn Kirby",
+        "작성일": "1954 ~ 1969",
+        "URL 또는 식별자": "HMSO (영국 공식 작전 정사)",
+        "페이지·표·문서번호": "원문 덩케르크·엘알라메인·싱가포르·버마·노르망디 지휘 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "War Diaries 1939–1945: Field Marshal Lord Alanbrooke (앨런 브룩 전시 일기 완역본)",
+      "author": "Alan Brooke (Alex Danchev & Daniel Todman Eds.)",
+      "date": "2001",
+      "url_or_id": "Weidenfeld & Nicolson, ISBN 978-0-297-60731-1",
+      "locator": "원문 1940-05 덩케르크·1941~45 처칠/아이젠하워 전략 갈등 일자별 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "War Diaries 1939–1945: Field Marshal Lord Alanbrooke (앨런 브룩 전시 일기 완역본)",
+        "작성 주체": "Alan Brooke (Alex Danchev & Daniel Todman Eds.)",
+        "작성일": "2001",
+        "URL 또는 식별자": "Weidenfeld & Nicolson, ISBN 978-0-297-60731-1",
+        "페이지·표·문서번호": "원문 1940-05 덩케르크·1941~45 처칠/아이젠하워 전략 갈등 일자별 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Field Marshal Sir John Dill: The Life and Letters / The Memoirs of General the Lord Ismay",
+      "author": "Alex Danchev / Hastings Ismay",
+      "date": "1960 / 1986",
+      "url_or_id": "Heinemann / Collins",
+      "locator": "원문 딜-마셜 CCS 협력·알링턴 안장 및 이스메이 COS 참모 체계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Field Marshal Sir John Dill: The Life and Letters / The Memoirs of General the Lord Ismay",
+        "작성 주체": "Alex Danchev / Hastings Ismay",
+        "작성일": "1960 / 1986",
+        "URL 또는 식별자": "Heinemann / Collins",
+        "페이지·표·문서번호": "원문 딜-마셜 CCS 협력·알링턴 안장 및 이스메이 COS 참모 체계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Churchill's Generals (고트·웨이벨·오킨렉·오코너·커닝햄·알렉산더·슬림·몽고메리 비교 평전)",
+      "author": "John Keegan (Ed.)",
+      "date": "1991",
+      "url_or_id": "Weidenfeld & Nicolson / Grove Press",
+      "locator": "원문 각 지휘관별 전술 성향·경질 경위·컴패스/크루세이더 평가 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Churchill's Generals (고트·웨이벨·오킨렉·오코너·커닝햄·알렉산더·슬림·몽고메리 비교 평전)",
+        "작성 주체": "John Keegan (Ed.)",
+        "작성일": "1991",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Grove Press",
+        "페이지·표·문서번호": "원문 각 지휘관별 전술 성향·경질 경위·컴패스/크루세이더 평가 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Monty (3 Vols.) / Montgomery: Master of the Battlefield / The Battle for Normandy (몽고메리·뎀프시·호록스)",
+      "author": "Nigel Hamilton / Carlo D'Este / Antony Beevor",
+      "date": "1981 ~ 2009",
+      "url_or_id": "Hamish Hamilton / Collins / Viking",
+      "locator": "원문 캉 작전명령·마켓 가든·스헬데 지연·제1차 엘알라메인 논쟁 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Monty (3 Vols.) / Montgomery: Master of the Battlefield / The Battle for Normandy (몽고메리·뎀프시·호록스)",
+        "작성 주체": "Nigel Hamilton / Carlo D'Este / Antony Beevor",
+        "작성일": "1981 ~ 2009",
+        "URL 또는 식별자": "Hamish Hamilton / Collins / Viking",
+        "페이지·표·문서번호": "원문 캉 작전명령·마켓 가든·스헬데 지연·제1차 엘알라메인 논쟁 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Defeat into Victory (슬림 자서전 1차 회고록) & Slim: Master of War",
+      "author": "William Slim / Robert Lyman",
+      "date": "1956 / 2004",
+      "url_or_id": "Cassell / Constable",
+      "locator": "원문 1942 버마 철수·1944 어드민 박스/임팔-코히마·1945 메이크틸라 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Defeat into Victory (슬림 자서전 1차 회고록) & Slim: Master of War",
+        "작성 주체": "William Slim / Robert Lyman",
+        "작성일": "1956 / 2004",
+        "URL 또는 식별자": "Cassell / Constable",
+        "페이지·표·문서번호": "원문 1942 버마 철수·1944 어드민 박스/임팔-코히마·1945 메이크틸라 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "The National Archives (TNA Kew CAB 79 COS 회의록 / WO 106 / WO 197 / WO 203 / WO 205) & Imperial War Museums (IWM) / NPG",
+      "author": "UK War Cabinet / War Office / IWM / NPG",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew CAB 79 · WO 106 · WO 205 · IWM · NPG",
+      "locator": "원문 작전일지·지휘관 공식 보고서 및 초상화 사진 카탈로그 ID 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew CAB 79 COS 회의록 / WO 106 / WO 197 / WO 203 / WO 205) & Imperial War Museums (IWM) / NPG",
+        "작성 주체": "UK War Cabinet / War Office / IWM / NPG",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew CAB 79 · WO 106 · WO 205 · IWM · NPG",
+        "페이지·표·문서번호": "원문 작전일지·지휘관 공식 보고서 및 초상화 사진 카탈로그 ID 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "The War at Sea 1939–1945 (Vols. I–III) & The Strategic Air Offensive Against Germany 1939–1945 (Vols. I–IV)",
+      "author": "S. W. Roskill / Charles Webster & Noble Frankland",
+      "date": "1954 ~ 1961",
+      "url_or_id": "HMSO (UK Military Series 공식 해·공군 정사)",
+      "locator": "원문 PQ-17·타란토·비스마르크·노스케이프·대서양·전략폭격 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vols. I–III) & The Strategic Air Offensive Against Germany 1939–1945 (Vols. I–IV)",
+        "작성 주체": "S. W. Roskill / Charles Webster & Noble Frankland",
+        "작성일": "1954 ~ 1961",
+        "URL 또는 식별자": "HMSO (UK Military Series 공식 해·공군 정사)",
+        "페이지·표·문서번호": "원문 PQ-17·타란토·비스마르크·노스케이프·대서양·전략폭격 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Royal Air Force 1939–1945 (Vols. I–III) & Grand Strategy (UK Military Series)",
+      "author": "Denis Richards & Hilary St. George Saunders",
+      "date": "1953 ~ 1954",
+      "url_or_id": "HMSO (영국 공군성 공식 준정사)",
+      "locator": "원문 본토항공전·몰타·사막항공군·노르망디 교통망 차단 계획 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Royal Air Force 1939–1945 (Vols. I–III) & Grand Strategy (UK Military Series)",
+        "작성 주체": "Denis Richards & Hilary St. George Saunders",
+        "작성일": "1953 ~ 1954",
+        "URL 또는 식별자": "HMSO (영국 공군성 공식 준정사)",
+        "페이지·표·문서번호": "원문 본토항공전·몰타·사막항공군·노르망디 교통망 차단 계획 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Churchill's Admirals / First Sea Lord (Dudley Pound) / A Sailor's Odyssey (Cunningham 자서전)",
+      "author": "Stephen Roskill / Robin Brodhurst / Andrew Cunningham",
+      "date": "1951 ~ 2000",
+      "url_or_id": "Collins / Leo Cooper / Hutchinson",
+      "locator": "원문 파운드 PQ-17·커닝햄 크레타 명언·토비 항명·프레이저·서머빌 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Churchill's Admirals / First Sea Lord (Dudley Pound) / A Sailor's Odyssey (Cunningham 자서전)",
+        "작성 주체": "Stephen Roskill / Robin Brodhurst / Andrew Cunningham",
+        "작성일": "1951 ~ 2000",
+        "URL 또는 식별자": "Collins / Leo Cooper / Hutchinson",
+        "페이지·표·문서번호": "원문 파운드 PQ-17·커닝햄 크레타 명언·토비 항명·프레이저·서머빌 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Cunningham: The Greatest Admiral since Nelson / Admiral Sir James Somerville",
+      "author": "John Winton / Michael Simpson",
+      "date": "1995 ~ 1998",
+      "url_or_id": "John Murray / Navy Records Society",
+      "locator": "원문 타란토·마타판 곶·메르스엘케비르·실론 해전 전문 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Cunningham: The Greatest Admiral since Nelson / Admiral Sir James Somerville",
+        "작성 주체": "John Winton / Michael Simpson",
+        "작성일": "1995 ~ 1998",
+        "URL 또는 식별자": "John Murray / Navy Records Society",
+        "페이지·표·문서번호": "원문 타란토·마타판 곶·메르스엘케비르·실론 해전 전문 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Walker's Groups in the Western Approaches / Max Horton and the Western Approaches / Upholder (Wanklyn)",
+      "author": "D. E. G. Wemyss / W. S. Chalmers / John Wingate",
+      "date": "1948 ~ 1991",
+      "url_or_id": "Liverpool Daily Post / Hodder & Stoughton / Leo Cooper",
+      "locator": "원문 워커 U-Boot 격침수·1944-02 6척·완클린 24회 초계·격침 톤수 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Walker's Groups in the Western Approaches / Max Horton and the Western Approaches / Upholder (Wanklyn)",
+        "작성 주체": "D. E. G. Wemyss / W. S. Chalmers / John Wingate",
+        "작성일": "1948 ~ 1991",
+        "URL 또는 식별자": "Liverpool Daily Post / Hodder & Stoughton / Leo Cooper",
+        "페이지·표·문서번호": "원문 워커 U-Boot 격침수·1944-02 6척·완클린 24회 초계·격침 톤수 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Narrow Margin / Dowding and the Victory Which Hitler Lost / Keith Park / With Prejudice (Tedder 자서전)",
+      "author": "Derek Wood & Derek Dempster / Vincent Orange / Arthur Tedder",
+      "date": "1961 ~ 2008",
+      "url_or_id": "Hutchinson / Cassell / Grub Street",
+      "locator": "원문 1940-05-16 다우딩 서한·빅 윙 논쟁·파크 몰타·테더 교통망 계획 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Narrow Margin / Dowding and the Victory Which Hitler Lost / Keith Park / With Prejudice (Tedder 자서전)",
+        "작성 주체": "Derek Wood & Derek Dempster / Vincent Orange / Arthur Tedder",
+        "작성일": "1961 ~ 2008",
+        "URL 또는 식별자": "Hutchinson / Cassell / Grub Street",
+        "페이지·표·문서번호": "원문 1940-05-16 다우딩 서한·빅 윙 논쟁·파크 몰타·테더 교통망 계획 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Bomber Harris: His Life and Times / Portal of Hungerford / Enemy Coast Ahead (Gibson)",
+      "author": "Henry Probert / Denis Richards / Guy Gibson",
+      "date": "1946 ~ 2001",
+      "url_or_id": "Greenhill Books / Heinemann / Michael Joseph",
+      "locator": "원문 포털-해리스 1944~45 정유 서신·드레스덴·폭격기 55,573명 전사·깁슨 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Bomber Harris: His Life and Times / Portal of Hungerford / Enemy Coast Ahead (Gibson)",
+        "작성 주체": "Henry Probert / Denis Richards / Guy Gibson",
+        "작성일": "1946 ~ 2001",
+        "URL 또는 식별자": "Greenhill Books / Heinemann / Michael Joseph",
+        "페이지·표·문서번호": "원문 포털-해리스 1944~45 정유 서신·드레스덴·폭격기 55,573명 전사·깁슨 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Aces High (영연방 전투기 에이스 정사) / Wing Leader (Johnson) / Reach for the Sky (Bader) & TNA Kew (ADM 199 · AIR 14 · AIR 16) / IWM",
+      "author": "Christopher Shores & Clive Williams / J. E. Johnson / Paul Brickhill / TNA Kew",
+      "date": "1954 ~ 1994",
+      "url_or_id": "Grub Street / Chatto & Windus / Collins · TNA Kew ADM·AIR · IWM",
+      "locator": "원문 존슨 34+7기·베이더 20+4기·깁슨 1944-09 추락 보고서 및 초상화 ID 조회 필요",
+      "read_status": "2차 인용 / 메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Aces High (영연방 전투기 에이스 정사) / Wing Leader (Johnson) / Reach for the Sky (Bader) & TNA Kew (ADM 199 · AIR 14 · AIR 16) / IWM",
+        "작성 주체": "Christopher Shores & Clive Williams / J. E. Johnson / Paul Brickhill / TNA Kew",
+        "작성일": "1954 ~ 1994",
+        "URL 또는 식별자": "Grub Street / Chatto & Windus / Collins · TNA Kew ADM·AIR · IWM",
+        "페이지·표·문서번호": "원문 존슨 34+7기·베이더 20+4기·깁슨 1944-09 추락 보고서 및 초상화 ID 조회 필요",
+        "열람 상태": "2차 인용 / 메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Grand Strategy / Victory in the West / The War Against Japan / The Mediterranean and Middle East (UK Military Series 공식 정사)",
+      "author": "J. R. M. Butler, L. F. Ellis, S. Woodburn Kirby, I. S. O. Playfair",
+      "date": "1954 ~ 1976",
+      "url_or_id": "HMSO (영국 공식 전시 정사)",
+      "locator": "원문 디에프·SEAC·아른험·크레타·카시노·스헬데·토브룩 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Grand Strategy / Victory in the West / The War Against Japan / The Mediterranean and Middle East (UK Military Series 공식 정사)",
+        "작성 주체": "J. R. M. Butler, L. F. Ellis, S. Woodburn Kirby, I. S. O. Playfair",
+        "작성일": "1954 ~ 1976",
+        "URL 또는 식별자": "HMSO (영국 공식 전시 정사)",
+        "페이지·표·문서번호": "원문 디에프·SEAC·아른험·크레타·카시노·스헬데·토브룩 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Churchill's Generals & Combined Operations: The Official Story of the Commandos",
+      "author": "John Keegan (Ed.) / Hilary St. George Saunders",
+      "date": "1943 / 1991",
+      "url_or_id": "Weidenfeld & Nicolson / HMSO",
+      "locator": "원문 호바트·윈게이트·프라이버그·모스헤드·연합작전본부 평가 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Churchill's Generals & Combined Operations: The Official Story of the Commandos",
+        "작성 주체": "John Keegan (Ed.) / Hilary St. George Saunders",
+        "작성일": "1943 / 1991",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / HMSO",
+        "페이지·표·문서번호": "원문 호바트·윈게이트·프라이버그·모스헤드·연합작전본부 평가 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Mountbatten: The Official Biography & Dieppe 1942: Echoes of Disaster",
+      "author": "Philip Ziegler / Brian Loring Villa",
+      "date": "1985 / 1989",
+      "url_or_id": "Collins / Oxford Univ. Press",
+      "locator": "원문 마운트배튼 COHQ·디에프 무단 부활 논란·SEAC 항복 접수 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Mountbatten: The Official Biography & Dieppe 1942: Echoes of Disaster",
+        "작성 주체": "Philip Ziegler / Brian Loring Villa",
+        "작성일": "1985 / 1989",
+        "URL 또는 식별자": "Collins / Oxford Univ. Press",
+        "페이지·표·문서번호": "원문 마운트배튼 COHQ·디에프 무단 부활 논란·SEAC 항복 접수 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Rogue Heroes (SAS 공식 아카이브 기반사) / The Phantom Major (Stirling) / Rogue Warrior of the SAS (Paddy Mayne)",
+      "author": "Ben Macintyre / Virginia Cowles / Hamish Ross",
+      "date": "1958 ~ 2016",
+      "url_or_id": "Viking / Collins / Sutton",
+      "locator": "원문 스털링 1941 창설·SAS 항공기 파괴수·메인 타미미/VC 상신 취소 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Rogue Heroes (SAS 공식 아카이브 기반사) / The Phantom Major (Stirling) / Rogue Warrior of the SAS (Paddy Mayne)",
+        "작성 주체": "Ben Macintyre / Virginia Cowles / Hamish Ross",
+        "작성일": "1958 ~ 2016",
+        "URL 또는 식별자": "Viking / Collins / Sutton",
+        "페이지·표·문서번호": "원문 스털링 1941 창설·SAS 항공기 파괴수·메인 타미미/VC 상신 취소 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Orde Wingate / Hobart's 79th Armoured Division / Arnhem (Urquhart & Frost) / A Bridge Too Far",
+      "author": "Trevor Royle / Kenneth Macksey / Antony Beevor / Cornelius Ryan",
+      "date": "1974 ~ 2018",
+      "url_or_id": "Weidenfeld & Nicolson / Viking / Simon & Schuster",
+      "locator": "원문 친디트 손실·호바트 복권·아른험 제1공수사단 사상·프로스트 80시간 사수 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Orde Wingate / Hobart's 79th Armoured Division / Arnhem (Urquhart & Frost) / A Bridge Too Far",
+        "작성 주체": "Trevor Royle / Kenneth Macksey / Antony Beevor / Cornelius Ryan",
+        "작성일": "1974 ~ 2018",
+        "URL 또는 식별자": "Weidenfeld & Nicolson / Viking / Simon & Schuster",
+        "페이지·표·문서번호": "원문 친디트 손실·호바트 복권·아른험 제1공수사단 사상·프로스트 80시간 사수 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Official History of New Zealand / Official History of the Canadian Army (C. P. Stacey) / Australia in the War of 1939–1945 (Gavin Long)",
+      "author": "N. C. Phillips, C. P. Stacey, Gavin Long, David Horner",
+      "date": "1952 ~ 1998",
+      "url_or_id": "NZ War History Branch / Queen's Printer Canada / AWM",
+      "locator": "원문 프라이버그·크레라/시몬즈 캉거루·스헬데·블레이미/모스헤드 토브룩 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Official History of New Zealand / Official History of the Canadian Army (C. P. Stacey) / Australia in the War of 1939–1945 (Gavin Long)",
+        "작성 주체": "N. C. Phillips, C. P. Stacey, Gavin Long, David Horner",
+        "작성일": "1952 ~ 1998",
+        "URL 또는 식별자": "NZ War History Branch / Queen's Printer Canada / AWM",
+        "페이지·표·문서번호": "원문 프라이버그·크레라/시몬즈 캉거루·스헬데·블레이미/모스헤드 토브룩 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Aces High (Beurling) / Mark of the Lion (Charles Upham VC & Bar) / Fighting Jack Churchill",
+      "author": "Christopher Shores & Clive Williams / Kenneth Sandford / Robert King-Clark",
+      "date": "1962 ~ 2014",
+      "url_or_id": "Grub Street / Hutchinson / Pen & Sword",
+      "locator": "원문 벌링 31기·업햄 크레타/루웨이사트 VC·잭 처칠 레피네트 장궁/살레르노 42명 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Aces High (Beurling) / Mark of the Lion (Charles Upham VC & Bar) / Fighting Jack Churchill",
+        "작성 주체": "Christopher Shores & Clive Williams / Kenneth Sandford / Robert King-Clark",
+        "작성일": "1962 ~ 2014",
+        "URL 또는 식별자": "Grub Street / Hutchinson / Pen & Sword",
+        "페이지·표·문서번호": "원문 벌링 31기·업햄 크레타/루웨이사트 VC·잭 처칠 레피네트 장궁/살레르노 42명 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "The National Archives (TNA Kew DEFE 2 COHQ / WO 218 SAS·Commandos / WO 171 / WO 205) & IWM / AWM / LAC / Archives NZ",
+      "author": "UK War Office / COHQ / IWM / AWM / LAC / Archives NZ",
+      "date": "1939 ~ 1945",
+      "url_or_id": "TNA Kew DEFE 2 · WO 218 · IWM · AWM · LAC · Archives NZ",
+      "locator": "원문 작전보고서·VC 서훈 공적조서(London Gazette) 및 초상화 카탈로그 ID 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "The National Archives (TNA Kew DEFE 2 COHQ / WO 218 SAS·Commandos / WO 171 / WO 205) & IWM / AWM / LAC / Archives NZ",
+        "작성 주체": "UK War Office / COHQ / IWM / AWM / LAC / Archives NZ",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "TNA Kew DEFE 2 · WO 218 · IWM · AWM · LAC · Archives NZ",
+        "페이지·표·문서번호": "원문 작전보고서·VC 서훈 공적조서(London Gazette) 및 초상화 카탈로그 ID 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-339",
+      "doc_id": "GB_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1veelRhLb1Suv7QA0WqQCJVbg89T-O8Jx1vAighmxMd8/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-339",
+      "doc_id": "GB_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1S33SlDrRGgcHDMfnQsGAFzdoB8DBSD9QbtrUEu91_Ck/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-339",
+      "doc_id": "GB_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1M1BHzhFt1bR3cHa1KVdTDaRoBLVZB7-Y8M60SWC5iK0/edit"
+      }
+    }
+  ]
+}

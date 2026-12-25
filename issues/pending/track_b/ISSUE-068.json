@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-068",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_06-essential-technology_part3",
+  "topic": "Part 3 합성석유·합성고무·Tabun/Sarin 비축량·Pervitin 배포량·V-3/Wasserfall/X-4 시험 수량 차이",
+  "detail": "합성석유 정점 연간 약 570만~650만 톤(항공유 약 90~95%, 1944-05~09 90% 이상 급감), Buna 약 11만~11.8만 톤(1943), Tabun 약 12,000톤·Sarin 약 0.5~10톤, Pervitin 1940년 약 3,500만 정, V-3 포격 약 183발, Wasserfall 시험 35~50회, X-4 탄체 약 1,300기",
+  "method": "콜타르·벤졸 혼합연료 포함 기준, Sarin 시험생산 vs 미완성 공장 계획량, Wasserfall 무유도 시험 포함 여부 및 X-4 미장착 탄체 분리 기준 차이. USSBS Oil Division 보고서, IG Farben·BA-MA 원장, Hayes·Walker·Hogg 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/germany/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-068_verified.md"
+}

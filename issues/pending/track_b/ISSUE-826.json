@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-826",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_15-resources",
+  "topic": "1940~1943 알프스 철도 독일 석탄 월별 인도량 및 1943~1945 독일 RuK 북부 자원 수탈 총계 대조",
+  "detail": "1940-03 독·이 석탄협정(월 100만 MT 약정) 대비 1940~1943년 알프스 횡단(브레네로·고타르트·타르비시오) 월별 독일 석탄 실제 인도 실적(Raspin, S6), 그리고 1943-09~1945-04 북부 이탈리아 독일 RuK(한스 라이어스)의 보크사이트·알루미늄(OZAV 볼차노 분리 집계 편차)·수은·유황·기계 설비 대독 반출 총계 대조",
+  "method": "Raspin(S6)·Klinkhammer·Scherner(S8) 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/italy/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-826_verified.md"
+}

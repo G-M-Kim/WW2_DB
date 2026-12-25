@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-526",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_11-military-industry_part2",
+  "topic": "Part 2 전기·전자·화학·석유·맨해튼 복합체 4개 군 생산·계약 통계 1차 원문 대조",
+  "detail": "레이시온 마그네트론 80% 독점 양산, 듀폰 핸포드 1달러(실수령 67센트) 계약 및 화약 45억 파운드+, 100옥탄 항공유 일일 51~58만 배럴, GR-S 합성고무 82만 롱톤 vs 92만 쇼트톤 수치를 메타데이터 확인 상태로 수록",
+  "method": "AEC 공식사 Hewlett & Anderson(P2-S5), Baxter OSRD 공식사 및 CPA WPB 공식사(P2-S1) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/united-states/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-526_verified.md"
+}

@@ -1,0 +1,547 @@
+{
+  "doc_id": "DE_02-other-armored-vehicles",
+  "seq": 2,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/02-other-armored-vehicles.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_02-other-armored-vehicles",
+      "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "552ae61fe8555dbf"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-017",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-017: 장륜 정찰장갑차군(Sd.Kfz. 221~223, 260/261, 231~234, 263) 세부 형별 생산량 및 6-Rad 과대추정 반증 근거의 1차 사료(BA-MA Wa Prüf 6 월별 인수표 및 Panzer Tracts No. 13~13-3 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-018",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-018: Phase 2-1 수록 장륜 정찰장갑차 15개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-019",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-019: Sd.Kfz. 221/222/223의 중화민국 수출 정확한 대수·형별 구성 및 불가리아 등 추축 동맹국 소수 공여 내역 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-021",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-021: 반궤도 장갑병력수송차군(Sd.Kfz. 250·252·253 및 Sd.Kfz. 251 Ausf. A~D) 총생산량 및 세부 파생형(250/8·9, 251/9·16·17·20·21·22·23) 개조·인수 수량의 1차 사료(BA-MA Wa Prüf 6 월별 인수표 및 Panzer Tracts No. 15-1~15-3 원문 표) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-022",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-022: Phase 2-2 수록 반궤도 장갑병력수송차군 24개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-023",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-023: Sd.Kfz. 250/251의 추축 동맹국(헝가리·루마니아·불가리아·크로아티아 등) 공여 내역 및 전후 체코 OT-810 전환 이력 1차 사료 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-024",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-024: 비전차 장갑 화력반궤도(Panzerwerfer 42, sWS 장갑형, Sd.Kfz. 6~10 장갑캡), 장갑열차(BP 42/44), 원격폭파차(Borgward IV·Goliath), 노획 개조(Baukommando Becker·AB 43) 세부 생산·편입 수량의 1차 사료(Panzer Tracts No. 12·14·19·22 및 BA-MA 원장) 직접 열람·페이지 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-025",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-025: Phase 2-3 수록 장갑 화력반궤도·특수 장갑차·노획차·시제품 20개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-026",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-026: 독일 비전차 기갑장비(DE_02) 전체 생산량 합산 및 연합군(미국 M2/M3·M8, 영국 Universal Carrier) 비교 통계의 1차 원표 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Panzer Tracts 시리즈 (No. 13 Panzerspaehwagen: Armored Cars Sd.Kfz. 3 to Sd.Kfz. 263; No. 13-1 Leichter Panzerspaehwagen; No. 13-2 Schwerer Panzerspaehwagen; No. 13-3 Schwerer Panzerspaehwagen Sd.Kfz. 234)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "2001~2011 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 페이지·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Panzer Tracts 시리즈 (No. 13 Panzerspaehwagen: Armored Cars Sd.Kfz. 3 to Sd.Kfz. 263; No. 13-1 Leichter Panzerspaehwagen; No. 13-2 Schwerer Panzerspaehwagen; No. 13-3 Schwerer Panzerspaehwagen Sd.Kfz. 234)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "2001~2011 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 페이지·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Encyclopedia of German Tanks of World War Two (Rev. Ed.) — 장륜 장갑차 및 비전차 기갑차량 부문",
+      "author": "Peter Chamberlain & Hilary L. Doyle (기술편집: Thomas L. Jentz)",
+      "date": "1993 (초판 1978)",
+      "url_or_id": "Arms and Armour Press / Cassell",
+      "locator": "세부 페이지 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Encyclopedia of German Tanks of World War Two (Rev. Ed.) — 장륜 장갑차 및 비전차 기갑차량 부문",
+        "작성 주체": "Peter Chamberlain & Hilary L. Doyle (기술편집: Thomas L. Jentz)",
+        "작성일": "1993 (초판 1978)",
+        "URL 또는 식별자": "Arms and Armour Press / Cassell",
+        "페이지·표·문서번호": "세부 페이지 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Militärfahrzeuge 시리즈 Vol. 4: Die gepanzerten Radfahrzeuge des deutschen Heeres 1905–1945 (Armored Cars)",
+      "author": "Walter J. Spielberger",
+      "date": "1974~1990 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "세부 제원·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Militärfahrzeuge 시리즈 Vol. 4: Die gepanzerten Radfahrzeuge des deutschen Heeres 1905–1945 (Armored Cars)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1974~1990 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "세부 제원·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 장륜 장갑차 월별 생산·인수 통계 및 기갑정찰대대 편제표(KStN)",
+      "author": "독일 육군병기국 / 육군총사령부 (BA-MA 소장 원사료)",
+      "date": "1932~1945",
+      "url_or_id": "BA-MA 소장 원사료 (S1·S2·S3 간접 인용)",
+      "locator": "개별 파일번호 및 KStN 번호 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 장륜 장갑차 월별 생산·인수 통계 및 기갑정찰대대 편제표(KStN)",
+        "작성 주체": "독일 육군병기국 / 육군총사령부 (BA-MA 소장 원사료)",
+        "작성일": "1932~1945",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (S1·S2·S3 간접 인용)",
+        "페이지·표·문서번호": "개별 파일번호 및 KStN 번호 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "제2차 세계대전 주요 참전국 장륜 장갑차(독일 Sd.Kfz. 221~234 vs 미국 M8·소련 BA-64) 생산량 비교 2차 문헌 종합",
+      "author": "Peter Chamberlain, Hilary L. Doyle, Thomas L. Jentz 등",
+      "date": "1993~2011",
+      "url_or_id": "S1·S2·S3 간접 인용",
+      "locator": "비교 통계 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "제2차 세계대전 주요 참전국 장륜 장갑차(독일 Sd.Kfz. 221~234 vs 미국 M8·소련 BA-64) 생산량 비교 2차 문헌 종합",
+        "작성 주체": "Peter Chamberlain, Hilary L. Doyle, Thomas L. Jentz 등",
+        "작성일": "1993~2011",
+        "URL 또는 식별자": "S1·S2·S3 간접 인용",
+        "페이지·표·문서번호": "비교 통계 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Panzer Tracts 시리즈 (No. 15-1 Leichter Schuetzenpanzerwagen Sd.Kfz. 250; No. 15-2 & 15-3 Mittlerer Schuetzenpanzerwagen Sd.Kfz. 251)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "2005~2008 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 페이지·생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Panzer Tracts 시리즈 (No. 15-1 Leichter Schuetzenpanzerwagen Sd.Kfz. 250; No. 15-2 & 15-3 Mittlerer Schuetzenpanzerwagen Sd.Kfz. 251)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "2005~2008 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 페이지·생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Militärfahrzeuge 시리즈 Vol. 15: Die Halbkettenfahrzeuge des deutschen Heeres 1909–1945 (Half-Tracks)",
+      "author": "Walter J. Spielberger",
+      "date": "1989 (개정판 포함)",
+      "url_or_id": "Motorbuch Verlag (Stuttgart)",
+      "locator": "세부 제원·파생형 생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Militärfahrzeuge 시리즈 Vol. 15: Die Halbkettenfahrzeuge des deutschen Heeres 1909–1945 (Half-Tracks)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989 (개정판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag (Stuttgart)",
+        "페이지·표·문서번호": "세부 제원·파생형 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Panzertruppen: The Complete Guide to the Creation & Combat Employment of Germany's Tank Force, 1933–1942 / 1943–1945 (Vol. 1~2) — 기갑척탄병·정찰대대 편제(KStN) 부문",
+      "author": "Thomas L. Jentz",
+      "date": "1996",
+      "url_or_id": "Schiffer Publishing",
+      "locator": "기갑척탄병 반궤도 편제비율 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Panzertruppen: The Complete Guide to the Creation & Combat Employment of Germany's Tank Force, 1933–1942 / 1943–1945 (Vol. 1~2) — 기갑척탄병·정찰대대 편제(KStN) 부문",
+        "작성 주체": "Thomas L. Jentz",
+        "작성일": "1996",
+        "URL 또는 식별자": "Schiffer Publishing",
+        "페이지·표·문서번호": "기갑척탄병 반궤도 편제비율 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 반궤도 장갑차(Sd.Kfz. 250~253) 월별 생산·인수 통계 및 미국 M3 하프트랙 생산 비교 2차 문헌 종합",
+      "author": "독일 육군병기국 / 연합국 전후 조사단 (S2·S6·S7 간접 인용)",
+      "date": "1939~2008",
+      "url_or_id": "BA-MA 소장 원사료 (S2·S6·S7 간접 인용)",
+      "locator": "연도별·형별 인수 원표 직접 열람 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "독일 육군병기국(Heereswaffenamt, Wa Prüf 6) 반궤도 장갑차(Sd.Kfz. 250~253) 월별 생산·인수 통계 및 미국 M3 하프트랙 생산 비교 2차 문헌 종합",
+        "작성 주체": "독일 육군병기국 / 연합국 전후 조사단 (S2·S6·S7 간접 인용)",
+        "작성일": "1939~2008",
+        "URL 또는 식별자": "BA-MA 소장 원사료 (S2·S6·S7 간접 인용)",
+        "페이지·표·문서번호": "연도별·형별 인수 원표 직접 열람 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Panzer Tracts 반궤도 화력차량 시리즈 (No. 12 & 12-1 Flak Selbstfahrlafetten; No. 22-1~22-5 반궤도 견인차·sWS·Panzerwerfer 관련)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1998~2012 (시리즈 순차 간행)",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "Sd.Kfz. 4/1·sWS·6~10 장갑형 생산표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Panzer Tracts 반궤도 화력차량 시리즈 (No. 12 & 12-1 Flak Selbstfahrlafetten; No. 22-1~22-5 반궤도 견인차·sWS·Panzerwerfer 관련)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1998~2012 (시리즈 순차 간행)",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "Sd.Kfz. 4/1·sWS·6~10 장갑형 생산표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Militärfahrzeuge 시리즈 (Half-Tracked Vehicles of the German Army & Maultier/sWS/Panzerwerfer 관련)",
+      "author": "Walter J. Spielberger",
+      "date": "1989~2008 (독·영문판 포함)",
+      "url_or_id": "Motorbuch Verlag / Schiffer Military History",
+      "locator": "Panzerwerfer 42·sWS·8.8cm Flak 반궤도 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Militärfahrzeuge 시리즈 (Half-Tracked Vehicles of the German Army & Maultier/sWS/Panzerwerfer 관련)",
+        "작성 주체": "Walter J. Spielberger",
+        "작성일": "1989~2008 (독·영문판 포함)",
+        "URL 또는 식별자": "Motorbuch Verlag / Schiffer Military History",
+        "페이지·표·문서번호": "Panzerwerfer 42·sWS·8.8cm Flak 반궤도 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Panzer Tracts No. 14: Gepanzerte Pionier-Fahrzeuge (Goliath, Borgward IV, Springer, Räumer-S 등 특수 공병·폭파 장갑차)",
+      "author": "Thomas L. Jentz & Hilary Louis Doyle",
+      "date": "1998",
+      "url_or_id": "Panzer Tracts (Boyds, MD)",
+      "locator": "세부 생산·시험표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Panzer Tracts No. 14: Gepanzerte Pionier-Fahrzeuge (Goliath, Borgward IV, Springer, Räumer-S 등 특수 공병·폭파 장갑차)",
+        "작성 주체": "Thomas L. Jentz & Hilary Louis Doyle",
+        "작성일": "1998",
+        "URL 또는 식별자": "Panzer Tracts (Boyds, MD)",
+        "페이지·표·문서번호": "세부 생산·시험표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "German Armored Trains in World War II (Vol. 1~2)",
+      "author": "Wolfgang Sawodny",
+      "date": "1989~2003 (독·영문판 포함)",
+      "url_or_id": "Schiffer Military History",
+      "locator": "BP 42·BP 44 편성표·장갑 제원 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "German Armored Trains in World War II (Vol. 1~2)",
+        "작성 주체": "Wolfgang Sawodny",
+        "작성일": "1989~2003 (독·영문판 포함)",
+        "URL 또는 식별자": "Schiffer Military History",
+        "페이지·표·문서번호": "BP 42·BP 44 편성표·장갑 제원 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "Panzer Tracts No. 19-1 / 19-2 (Beute-Panzerkampfwagen) 및 Baukommando Becker·이탈리아 AB 41/43 노획 장갑차 연구",
+      "author": "Thomas L. Jentz, Hilary L. Doyle, Werner Regenberg, Walter J. Spielberger",
+      "date": "1989~2008",
+      "url_or_id": "Panzer Tracts / Motorbuch Verlag",
+      "locator": "프랑스·이탈리아·소련·영국 노획 비전차 장갑차 수량 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "Panzer Tracts No. 19-1 / 19-2 (Beute-Panzerkampfwagen) 및 Baukommando Becker·이탈리아 AB 41/43 노획 장갑차 연구",
+        "작성 주체": "Thomas L. Jentz, Hilary L. Doyle, Werner Regenberg, Walter J. Spielberger",
+        "작성일": "1989~2008",
+        "URL 또는 식별자": "Panzer Tracts / Motorbuch Verlag",
+        "페이지·표·문서번호": "프랑스·이탈리아·소련·영국 노획 비전차 장갑차 수량 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "제2차 세계대전 주요 참전국 비전차 기갑장비(독일 SPW·장갑차 vs 미국 M2/M3·M8, 영국 Universal Carrier) 생산 통계 종합",
+      "author": "독일 군수부(BA-MA) / 연합국 전후 조사단 (S1·S2·S6·S10 간접 인용)",
+      "date": "1945~2012",
+      "url_or_id": "2차 문헌(S1·S2·S6·S10) 간접 인용",
+      "locator": "연도별·분류별 비교 원표 직접 열람 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "제2차 세계대전 주요 참전국 비전차 기갑장비(독일 SPW·장갑차 vs 미국 M2/M3·M8, 영국 Universal Carrier) 생산 통계 종합",
+        "작성 주체": "독일 군수부(BA-MA) / 연합국 전후 조사단 (S1·S2·S6·S10 간접 인용)",
+        "작성일": "1945~2012",
+        "URL 또는 식별자": "2차 문헌(S1·S2·S6·S10) 간접 인용",
+        "페이지·표·문서번호": "연도별·분류별 비교 원표 직접 열람 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-020",
+      "doc_id": "DE_02-other-armored-vehicles",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_02-other-armored-vehicles",
+        "drive_url": "https://docs.google.com/document/d/1jPZFT-2n3wHcj7s76wR4tuBuG17ZWrUNhAZhLIzfeCY/edit"
+      }
+    }
+  ]
+}

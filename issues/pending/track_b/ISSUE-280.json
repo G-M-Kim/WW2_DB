@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-280",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_22-air-doctrine",
+  "topic": "1940년 5~6월 프랑스 공군 독일기 격추 수(공인 주장 680~730기+ vs 독일 루프트바페 총 손실 1,280~1,400기+ 대조)",
+  "detail": "1940-06 당대 프랑스 공군 공인 격추 약 680~730기+(미확인 포함 900~1,000기) vs 서부전역 독일 루프트바페 전체 손실 1,280~1,400기+(RAF·대공포·비전투 합산) 간 중복 보고(Overclaiming) 및 귀속 편차",
+  "method": "공중전 중복 보고, RAF·지상 대공포(DCA) 공동 격추 귀속, 독일 파손율(10~60%) 집계 기준 차이. Ehrengardt(S6)·Cornwell(S7) 일자별 손실 대조표 원문 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-280_verified.md"
+}

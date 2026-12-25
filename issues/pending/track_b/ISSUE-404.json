@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-404",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_19-naval-bases-start",
+  "topic": "65,000t 대형 부유독(AFD 8) 몰타->알렉산드리아 이동 일자 및 싱가포르·홍콩·트링코말리 중유·해안포 원문 대조",
+  "detail": "AFD 8 부유독의 1939-08/09~1940 이동·가동 시점에 따른 문헌별 몰타/알렉산드리아 귀속 편차; 싱가포르 중유 비축량(100~125만t)·15인치 5문 탄약 구성 및 홍콩·트링코말리 1939-09 원문 통계 대조 필요",
+  "method": "Playfair(S6) 및 Kirby(S7) 공식 전사 부록·지도 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-404_verified.md"
+}

@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-25T15:39:41Z",
+  "input_dir": "_inputs\\track_b_raw\\02_track_b_countries",
+  "control_dir": "_inputs\\control",
+  "allow_partial": false,
+  "strict_duplicates": false,
+  "master_sheet_sync": {
+    "enabled": true,
+    "synced": true,
+    "active_sheet": "WW2_Archive_MASTER_CONTROL",
+    "archive_sheets": [
+      "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24"
+    ],
+    "by_sheet_counts": {
+      "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22": 1104,
+      "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24": 486,
+      "WW2_Archive_MASTER_CONTROL": 389
+    },
+    "total_unique_issues": 1879,
+    "overridden_by_active": 40,
+    "errors": []
+  },
+  "summary": {
+    "indexed_docs": 154,
+    "total_docx_scanned": 271,
+    "matched_docs": 154,
+    "matched_parts": 267,
+    "missing_docs_count": 0,
+    "gap_part_docs_count": 0,
+    "empty_files_count": 0,
+    "excluded_drive_duplicates_count": 4,
+    "hard_errors_count": 0,
+    "warnings_count": 4,
+    "passed": true
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "EXCLUDED_DRIVE_COPY",
+      "reason": "drive_zip_copy_suffix",
+      "country": "germany",
+      "file": "DE_08-political-personnel_part2(1).docx",
+      "primary_stem": "DE_08-political-personnel_part2",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\germany\\DE_08-political-personnel_part2(1).docx",
+      "bytes": 675147
+    },
+    {
+      "code": "EXCLUDED_UNUSED_DUPLICATE",
+      "reason": "explicit_unused_prefix",
+      "country": "japan",
+      "file": "_DUPLICATE_UNUSED_JP_11-military-industry_part2.docx",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\_DUPLICATE_UNUSED_JP_11-military-industry_part2.docx",
+      "bytes": 670319
+    },
+    {
+      "code": "EXCLUDED_DRIVE_COPY",
+      "reason": "drive_zip_copy_suffix",
+      "country": "japan",
+      "file": "JP_07-combat-personnel_part3(1).docx",
+      "primary_stem": "JP_07-combat-personnel_part3",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\JP_07-combat-personnel_part3(1).docx",
+      "bytes": 675424
+    },
+    {
+      "code": "EXCLUDED_DRIVE_COPY",
+      "reason": "drive_zip_copy_suffix",
+      "country": "japan",
+      "file": "JP_12-population(1).docx",
+      "primary_stem": "JP_12-population",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\JP_12-population(1).docx",
+      "bytes": 666837
+    }
+  ],
+  "excluded_drive_duplicates": [
+    {
+      "reason": "drive_zip_copy_suffix",
+      "country": "germany",
+      "file": "DE_08-political-personnel_part2(1).docx",
+      "primary_stem": "DE_08-political-personnel_part2",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\germany\\DE_08-political-personnel_part2(1).docx",
+      "bytes": 675147
+    },
+    {
+      "reason": "explicit_unused_prefix",
+      "country": "japan",
+      "file": "_DUPLICATE_UNUSED_JP_11-military-industry_part2.docx",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\_DUPLICATE_UNUSED_JP_11-military-industry_part2.docx",
+      "bytes": 670319
+    },
+    {
+      "reason": "drive_zip_copy_suffix",
+      "country": "japan",
+      "file": "JP_07-combat-personnel_part3(1).docx",
+      "primary_stem": "JP_07-combat-personnel_part3",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\JP_07-combat-personnel_part3(1).docx",
+      "bytes": 675424
+    },
+    {
+      "reason": "drive_zip_copy_suffix",
+      "country": "japan",
+      "file": "JP_12-population(1).docx",
+      "primary_stem": "JP_12-population",
+      "path": "_inputs\\track_b_raw\\02_track_b_countries\\japan\\JP_12-population(1).docx",
+      "bytes": 666837
+    }
+  ],
+  "missing_docs": [],
+  "gap_part_docs": [],
+  "empty_files": []
+}

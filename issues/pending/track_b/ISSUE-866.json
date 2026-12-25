@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-866",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part4",
+  "topic": "TsAMO·NKTPT SAU 출고 원장, 미/영 랜드리스 선적 원장(NARA/TNA WO 193) 및 참고 문헌 P4-S1~P4-S12 대조",
+  "detail": "러시아 중앙국방문서보관소(TsAMO, P4-S1), 인민전차공업위원회(NKTPT) SAU 출고 원장(Svirin P4-S4·Kolomiets P4-S3), 미 육군성·영국 전쟁성 랜드리스 공식 선적 원장(NARA / UK TNA WO 193, P4-S7) 원문 대조 및 참고 문헌 P4-S1~P4-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·NARA·UK TNA WO 193·Svirin·Kolomiets 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-866_verified.md"
+}

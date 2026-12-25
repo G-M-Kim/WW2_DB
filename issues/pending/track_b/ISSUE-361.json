@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-361",
+  "registered_date": "2026-12-19",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_09-scientific-personnel_part2",
+  "topic": "GB_09-scientific-personnel 검증 항목",
+  "detail": "- [ISSUE-361] Part 2 수록 22인(채드윅·프리슈·파이얼스·올리펀트·콕크로프트·사이먼·페니·푹스·휘틀·후커·미첼·캠·반즈 월리스·실링·베일리·플레밍·플로리·체인·히틀리·매킨도·자넷 본·휘트비)의 Imperial War Museums(IWM)·NPG·Royal Society·Science Museum London·Wellcome Collection·AWM 공식 초상화 사진 카탈로그 ID 원문 조회 후 초상화 아카이브 식별자 항목 보완 필요(원문 미열람 원칙에 따라 임의 기재 배제).",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "united-kingdom/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-361_verified.md"
+}

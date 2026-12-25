@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-333",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part2",
+  "topic": "롤스로이스 멀린 순수 전시 생산량·헤지호그/스퀴드 대잠 격침 판정 및 Grand Slam 실전 투하 발수 1차 대조",
+  "detail": "멀린 총생산(전시 149,000~160,000 vs 전후 포함 168,040대, 미국 패커드 55,523대 포함), 헤지호그(대서양 U-Boot ~47척 vs 태평양 미 해군 합산 50척+)·스퀴드(50회 공격 17척/34% vs 16~18척 편차), Grand Slam 실전 투하(41 vs 42발) 편차 확인",
+  "method": "전후 민간/군용 생산분·미 해군 태평양 전과 합산 및 비상투기 1발 산입 기준 차이. TNA Kew AVIA 15/ADM 259·Hooker(P2-S3)·Hackmann(P2-S5) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-333_verified.md"
+}

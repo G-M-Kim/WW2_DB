@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-234",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_11-military-industry_part1",
+  "topic": "1940~44년 프랑스 자동차 4사(르노·시트로엥·푸조·베를리에) 대독 차량 인도 대수, 1942-03 빌랑쿠르 폭격 사망자 및 1943-11 푸조 SOE 사보타주 1차 대조",
+  "detail": "르노 32,000~34,000대 및 프랑스 전체 자동차 대독 인도 9만~11만 대(75~85%) 집계 기준(신조 vs 수리·징발), 1942-03-03 RAF 빌랑쿠르 폭격 민간인 사망 367~400명 대 600~623명 편차, 1943-11-05 푸조 소쇼 SOE 사보타주 피해 보고서 검증 필요",
+  "method": "Archives nationales AJ 40·3 W, 영국 SOE/RAF 작전 보고서 및 불로뉴-빌랑쿠르 시청 1차 기록 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/france/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-234_verified.md"
+}

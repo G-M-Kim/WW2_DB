@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-750",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_04-aircraft_part2",
+  "topic": "IT_04-aircraft_part2 수록 전 폭격·뇌격·공격기 공식 아카이브 사진 식별자 조회",
+  "detail": "SM.79-I/II/bis, CANT Z.1007bis/ter, SM.84, Fiat BR.20/BR.20M, Piaggio P.108B, P.108A 시제기, CANT Z.1018, Breda Ba.65, Breda Ba.88, SM.85, Caproni Ca.310/311/313/314 공식 아카이브 사진 식별자 일괄 미확인 상태 (2026-12-24 기존 결번 시트 복원) | [2026-12-24 1차 보완감사 반영] 2.3·3.3·4.3절 제원표 10개 기종군(14개 세부 형식, P.108A MM.24318·Ca.310/311 포함)의 공식 아카이브 조회 범위 확장 정비 완료(누락 소장처 Archivio Storico Istituto Luce, CRDA·Fincantieri, Fondazione Piaggio, Centro Storico Fiat, Archivio Breda·Fondazione ISEC, SIAI-Marchetti·Volandia, 스웨덴 Flygvapenmuseum[B 16·S 16·T 16], Museo Gianni Caproni 및 Bundesarchiv Bild 101I·IWM 컬렉션 보강).",
+  "method": "외부 아카이브 카탈로그(USAM·Istituto Luce·Bundesarchiv·IWM 및 제작사 아카이브) 원문 직접 조회가 제한된 환경에서 사진 식별자를 추정·날조할 수 없으므로, 확인 가능한 소장처·조회 범위만 정본에 보강한 뒤 실제 카탈로그 번호 매핑은 오프라인/직접 열람 확인 시까지 보류 전환.",
+  "raw_status": "보류(사람/오프라인 검토 필요)",
+  "status": "hold",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/italy/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-750_verified.md"
+}

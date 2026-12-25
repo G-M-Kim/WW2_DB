@@ -1,0 +1,799 @@
+{
+  "doc_id": "JP_05-infantry-equipment",
+  "seq": 93,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "92d96b6157d9ce69"
+    },
+    {
+      "title": "JP_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "08e85f3d0512c370"
+    },
+    {
+      "title": "JP_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit",
+      "doc_last_modified": "2026-12-21",
+      "sha256": "6c33bac9a1f3007e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-615",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S5",
+        "P1-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-615 (원문검증필요):** 미 육군성 TM-E 30-480(P1-S4), 일본 방위연구소 전사총서 『陸軍軍需動員』(P1-S5, 제10·33권), USSBS Report No. 53(P1-S6, NARA RG 243) 원문 직접 대조를 통해 권총·소총·기관단총 16개 기종군 제원 및 조병창별 연도별 생산 원표의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-616",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-616 (검증 대기):** Part 1 수록 권총 5개, 소총·기병총·저격총·공수총 8개, 기관단총 3개 기종군(총 16개 항목)의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-617",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-617 (수치 불일치):** 38식(300~340만 정)·99식(350~380만 정) 총생산량, 100식 기관단총 생산량 편차(일련번호 분석 10,000~11,500정 vs 구 문헌 24,000~27,000정), 14년식(27.9~28.2만 정)·94식(7.0~7.2만 정)·베식(3,000~6,000정) 및 4식 자동소총 시제 수량(100~250정)의 1차 조병창 원장 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-619",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S5",
+        "P2-S6",
+        "P2-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "**- ISSUE-619 (원문검증필요):** 미 육군성 TM-E 30-480(P2-S1), 일본 방위연구소 전사총서 『陸軍軍需動員』(P2-S5, 제10·33권), USSBS Report No. 53(P2-S6, NARA RG 243) 및 미 군사정보부 Intelligence Bulletin(P2-S4) 원문 직접 대조를 통해 기관총·박격포·보병포·대전차화기 20개 기종군 제원 및 관통력 원표의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-620",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "**- ISSUE-620 (검증 대기):** Part 2 수록 경·중기관총 7개, 척탄통·박격포·보병포 7개, 보병 대전차화기 6개 기종군(총 20개 항목)의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-621",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "**- ISSUE-621 (수치 불일치):** 92식 중기관총(4.0~4.5만)·96/99식 경기관총(4.1만/5.3만)·1식 중기관총(3,200~3,500정), 89식 중척탄통(10~12만+ 문), 92식 보병포(2,800~3,000+ 문)·97식 81mm(3,500~4,500+ 문), 1식 47mm 속사포(2,300문·500m 관통력 55~75mm) 및 시제 4식 70mm 분진포(약 3,500문·4.7만 발)의 1차 조병창 원장 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-622",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "linked_sources": [
+        "P3-S1",
+        "P3-S5",
+        "P3-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-622 (원문검증필요):** 미 육군성 TM-E 30-480(P3-S1), 일본 방위연구소 전사총서 『陸軍軍需動員』(P3-S5, 제10·33권), USSBS Report No. 53(P3-S6, NARA RG 243) 원문 직접 대조를 통해 수류탄·지뢰·화염방사기·피복/장구류·전시 총생산 결산표의 열람 상태를 원문 열람 수준으로 검증할 필요 있음."
+    },
+    {
+      "issue_id": "ISSUE-623",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-623 (검증 대기):** Part 3 수록 수류탄·지뢰·화염방사기·방독면 7개, 도검·철모·피복·장구류·전투식량·통신 7개, 노획화기 3개 군(총 17개 항목)의 NARA(RG 111/127)·IWM·JACAR 공식 아카이브 사진 식별자(카탈로그 ID) 원문 조회 및 기입 필요(열람 상태 날조 금지 원칙상 임의 기재 배제)."
+    },
+    {
+      "issue_id": "ISSUE-624",
+      "doc_id": "JP_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-624 (수치 불일치):** 30년식 총검(700~840만+ 정)·95식 군도(10~12만 자루), 4식 도자기 수류탄·전시 소총탄(30~40억 발) 및 93/100식 화염방사기(2,000~3,000기) 생산량, 일본군 전몰자 중 아사·풍토병 비율(후생성 공식 vs 후지와라 약 60%+)의 1차 사료 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Military Rifles of Japan (5th Ed.)",
+      "author": "Fred L. Honeycutt Jr. & F. Patt Anthony (Julin Books)",
+      "date": "1996 / 2006",
+      "url_or_id": "ISBN 978-0-9623208-7-3",
+      "locator": "전권 (38식·44식·97식·99식·2식 테라·이식·4식 자동소총 조병창별 생산량·변천 정본)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Military Rifles of Japan (5th Ed.)",
+        "작성 주체": "Fred L. Honeycutt Jr. & F. Patt Anthony (Julin Books)",
+        "작성일": "1996 / 2006",
+        "URL 또는 식별자": "ISBN 978-0-9623208-7-3",
+        "페이지·표·문서번호": "전권 (38식·44식·97식·99식·2식 테라·이식·4식 자동소총 조병창별 생산량·변천 정본)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Japanese Military Cartridge Handguns 1893–1945 (Rev. Ed.)",
+      "author": "Harry L. Derby III & James D. Brown (Schiffer Military History)",
+      "date": "2003",
+      "url_or_id": "ISBN 978-0-7643-1780-4",
+      "locator": "26년식·남부 대형/소형·14년식·94식·하마다식·스기우라식 제원·일련번호별 생산 집계",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Japanese Military Cartridge Handguns 1893–1945 (Rev. Ed.)",
+        "작성 주체": "Harry L. Derby III & James D. Brown (Schiffer Military History)",
+        "작성일": "2003",
+        "URL 또는 식별자": "ISBN 978-0-7643-1780-4",
+        "페이지·표·문서번호": "26년식·남부 대형/소형·14년식·94식·하마다식·스기우라식 제원·일련번호별 생산 집계",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Japanese Type 100 Submachine Gun & Bergmann/SIG in IJN Service",
+      "author": "Robert G. Segel (Small Arms Defense Journal) / Frank Iannamico",
+      "date": "2009~2014",
+      "url_or_id": "Small Arms Review / SADJ Archives",
+      "locator": "100식 전기형·공수형·1944 후기형 생산량 편차 및 해군 베식(SIG M1920) 도입 기록",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Japanese Type 100 Submachine Gun & Bergmann/SIG in IJN Service",
+        "작성 주체": "Robert G. Segel (Small Arms Defense Journal) / Frank Iannamico",
+        "작성일": "2009~2014",
+        "URL 또는 식별자": "Small Arms Review / SADJ Archives",
+        "페이지·표·문서번호": "100식 전기형·공수형·1944 후기형 생산량 편차 및 해군 베식(SIG M1920) 도입 기록",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480) & Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2",
+      "author": "미 육군성 (US War Department) / Leland Ness (Helion & Co.)",
+      "date": "1944-09 / 2014",
+      "url_or_id": "US War Dept. TM-E 30-480 / ISBN 978-1-909982-75-8",
+      "locator": "일본 보병 개인소화기 전 기종 제원·6.5/7.7mm 3중 탄약 체계·분대 편제 및 전후 실측 평가",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480) & Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2",
+        "작성 주체": "미 육군성 (US War Department) / Leland Ness (Helion & Co.)",
+        "작성일": "1944-09 / 2014",
+        "URL 또는 식별자": "US War Dept. TM-E 30-480 / ISBN 978-1-909982-75-8",
+        "페이지·표·문서번호": "일본 보병 개인소화기 전 기종 제원·6.5/7.7mm 3중 탄약 체계·분대 편제 및 전후 실측 평가",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部·조병창 생산 기록 (전사총서 육군군수동원)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1967~1970",
+      "url_or_id": "아사구모 신문사 전사총서 제10권·제33권",
+      "locator": "고쿠라·나고야·진센·봉천 조병창별 소총·권총·기관단총 연도별 생산 및 말기 간소화 원자료",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部·조병창 생산 기록 (전사총서 육군군수동원)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1967~1970",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제10권·제33권",
+        "페이지·표·문서번호": "고쿠라·나고야·진센·봉천 조병창별 소총·권총·기관단총 연도별 생산 및 말기 간소화 원자료",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Over-all Economic Effects Division)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "NARA RG 243 / USSBS Report No. 53",
+      "locator": "전시 병기·탄약 생산 병목, 1944~45년 육군 조병창 강재·공작기계 고갈 및 본토결전 화기 부족 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Over-all Economic Effects Division)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Report No. 53",
+        "페이지·표·문서번호": "전시 병기·탄약 생산 병목, 1944~45년 육군 조병창 강재·공작기계 고갈 및 본토결전 화기 부족 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Japanese Infantry Weapons of World War II (Osprey Weapon / Men-at-Arms Series)",
+      "author": "Gordon L. Rottman (Osprey Publishing)",
+      "date": "2005 / 2013",
+      "url_or_id": "ISBN 978-1-84176-870-0 / 978-1-78096-143-9",
+      "locator": "38식·99식·100식·14년식·94식 실전 운용, 정글 저격전 및 미군 M1 개런드/카빈 화력 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Japanese Infantry Weapons of World War II (Osprey Weapon / Men-at-Arms Series)",
+        "작성 주체": "Gordon L. Rottman (Osprey Publishing)",
+        "작성일": "2005 / 2013",
+        "URL 또는 식별자": "ISBN 978-1-84176-870-0 / 978-1-78096-143-9",
+        "페이지·표·문서번호": "38식·99식·100식·14년식·94식 실전 운용, 정글 저격전 및 미군 M1 개런드/카빈 화력 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "미·영·일 보병화기 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+      "author": "NARA / IWM / NIDS(JACAR)",
+      "date": "1906~1945",
+      "url_or_id": "NARA RG 111·127 / IWM / JACAR Catalog",
+      "locator": "권총 5·소총/저격총/공수총 8·기관단총 3 총 16개 기종군 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "미·영·일 보병화기 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+        "작성 주체": "NARA / IWM / NIDS(JACAR)",
+        "작성일": "1906~1945",
+        "URL 또는 식별자": "NARA RG 111·127 / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "권총 5·소총/저격총/공수총 8·기관단총 3 총 16개 기종군 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미 육군성 (US War Department)",
+      "date": "1944-09",
+      "url_or_id": "US War Dept. TM-E 30-480 (NARA RG 165)",
+      "locator": "Chapter IX: Weapons (일본 경·중기관총·89식 척탄통·박격포·92식 보병포·94/1식 대전차포·자돌폭뢰 제원 정본)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미 육군성 (US War Department)",
+        "작성일": "1944-09",
+        "URL 또는 식별자": "US War Dept. TM-E 30-480 (NARA RG 165)",
+        "페이지·표·문서번호": "Chapter IX: Weapons (일본 경·중기관총·89식 척탄통·박격포·92식 보병포·94/1식 대전차포·자돌폭뢰 제원 정본)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2: Weapons of the Imperial Japanese Army & Navy Ground Forces",
+      "author": "Leland Ness (Helion & Company)",
+      "date": "2014",
+      "url_or_id": "ISBN 978-1-909982-75-8",
+      "locator": "전권 (기관총·척탄통·박격포·보병포·속사포·시제 4식 분진포 연도별 생산량 및 관통력 원표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2: Weapons of the Imperial Japanese Army & Navy Ground Forces",
+        "작성 주체": "Leland Ness (Helion & Company)",
+        "작성일": "2014",
+        "URL 또는 식별자": "ISBN 978-1-909982-75-8",
+        "페이지·표·문서번호": "전권 (기관총·척탄통·박격포·보병포·속사포·시제 4식 분진포 연도별 생산량 및 관통력 원표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Japanese Infantry Weapons & Machine Guns (The Machine Gun, Vol. I–IV / Osprey Weapon Series)",
+      "author": "George M. Chinn (US Navy Bureau of Ordnance) / Gordon L. Rottman",
+      "date": "1951 / 2005 / 2013",
+      "url_or_id": "US GPO / ISBN 978-1-84176-870-0",
+      "locator": "11년식·96식·99식·3년식·92식·1식 기관총 기구 분석(보탄판·급유기·1차 추출) 및 실전 평가",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Japanese Infantry Weapons & Machine Guns (The Machine Gun, Vol. I–IV / Osprey Weapon Series)",
+        "작성 주체": "George M. Chinn (US Navy Bureau of Ordnance) / Gordon L. Rottman",
+        "작성일": "1951 / 2005 / 2013",
+        "URL 또는 식별자": "US GPO / ISBN 978-1-84176-870-0",
+        "페이지·표·문서번호": "11년식·96식·99식·3년식·92식·1식 기관총 기구 분석(보탄판·급유기·1차 추출) 및 실전 평가",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Japanese Infantry Tactics of World War II & US Intelligence Bulletin Reports (1942–1945)",
+      "author": "Gordon L. Rottman / US Military Intelligence Service (MIS)",
+      "date": "1942~1945 / 2005",
+      "url_or_id": "MIS Intelligence Bulletin Vol. I–III / Osprey",
+      "locator": "89식 중척탄통('니모터') 오해 사례, 92식 보병포·1식 47mm 오키나와 M4 격파 및 자돌폭뢰 실전 보고",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Japanese Infantry Tactics of World War II & US Intelligence Bulletin Reports (1942–1945)",
+        "작성 주체": "Gordon L. Rottman / US Military Intelligence Service (MIS)",
+        "작성일": "1942~1945 / 2005",
+        "URL 또는 식별자": "MIS Intelligence Bulletin Vol. I–III / Osprey",
+        "페이지·표·문서번호": "89식 중척탄통('니모터') 오해 사례, 92식 보병포·1식 47mm 오키나와 M4 격파 및 자돌폭뢰 실전 보고",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部 조병창 생산 원자료 (전사총서 육군군수동원)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1967~1970",
+      "url_or_id": "아사구모 신문사 전사총서 제10권·제33권",
+      "locator": "오사카·고쿠라·나고야 조병창별 기관총·척탄통·보병포·속사포·시제 4식 분진포 생산 통계",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部 조병창 생산 원자료 (전사총서 육군군수동원)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1967~1970",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제10권·제33권",
+        "페이지·표·문서번호": "오사카·고쿠라·나고야 조병창별 기관총·척탄통·보병포·속사포·시제 4식 분진포 생산 통계",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "NARA RG 243 / USSBS Report No. 53",
+      "locator": "육군 포병·대전차화기·포탄 생산 병목, 본토결전 급조 대전차체계 및 미·일 화력 격차 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Report No. 53",
+        "페이지·표·문서번호": "육군 포병·대전차화기·포탄 생산 병목, 본토결전 급조 대전차체계 및 미·일 화력 격차 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Japanese Artillery: Weapons and Tactics (and Anti-Tank Guns of WWII)",
+      "author": "Donald B. McLean / Ian V. Hogg",
+      "date": "1973 / 1977",
+      "url_or_id": "Normount Technical / Jane's",
+      "locator": "92식 70mm 보병포·94식 75mm 산포·97식 81mm·98식 320mm 구포·94식 37mm·1식 47mm 탄도·관통력 대조",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Japanese Artillery: Weapons and Tactics (and Anti-Tank Guns of WWII)",
+        "작성 주체": "Donald B. McLean / Ian V. Hogg",
+        "작성일": "1973 / 1977",
+        "URL 또는 식별자": "Normount Technical / Jane's",
+        "페이지·표·문서번호": "92식 70mm 보병포·94식 75mm 산포·97식 81mm·98식 320mm 구포·94식 37mm·1식 47mm 탄도·관통력 대조",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "미·영·일 보병 지원·대전차화기 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+      "author": "NARA / IWM / NIDS(JACAR)",
+      "date": "1914~1945",
+      "url_or_id": "NARA RG 111·127 / IWM / JACAR Catalog",
+      "locator": "기관총 7·척탄통/박격포/보병포 7·대전차화기 6 총 20개 기종군 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "미·영·일 보병 지원·대전차화기 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+        "작성 주체": "NARA / IWM / NIDS(JACAR)",
+        "작성일": "1914~1945",
+        "URL 또는 식별자": "NARA RG 111·127 / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "기관총 7·척탄통/박격포/보병포 7·대전차화기 6 총 20개 기종군 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Handbook on Japanese Military Forces (TM-E 30-480)",
+      "author": "미 육군성 (US War Department)",
+      "date": "1944-09",
+      "url_or_id": "US War Dept. TM-E 30-480 (NARA RG 165)",
+      "locator": "Chapter IX–X (수류탄·지뢰·파갑폭뢰·화염방사기·방독면·총검·군도·철모·피복·장구류·전투식량·통신 정본)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Handbook on Japanese Military Forces (TM-E 30-480)",
+        "작성 주체": "미 육군성 (US War Department)",
+        "작성일": "1944-09",
+        "URL 또는 식별자": "US War Dept. TM-E 30-480 (NARA RG 165)",
+        "페이지·표·문서번호": "Chapter IX–X (수류탄·지뢰·파갑폭뢰·화염방사기·방독면·총검·군도·철모·피복·장구류·전투식량·통신 정본)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2: Weapons of the Imperial Japanese Army & Navy Ground Forces",
+      "author": "Leland Ness (Helion & Company)",
+      "date": "2014",
+      "url_or_id": "ISBN 978-1-909982-75-8",
+      "locator": "전권 (수류탄·지뢰·화염방사기·화학기재·노획화기 및 전시 보병화기·탄약 누적 총생산 결산표)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Rikugun: Guide to Japanese Ground Forces 1937–1945, Vol. 2: Weapons of the Imperial Japanese Army & Navy Ground Forces",
+        "작성 주체": "Leland Ness (Helion & Company)",
+        "작성일": "2014",
+        "URL 또는 식별자": "ISBN 978-1-909982-75-8",
+        "페이지·표·문서번호": "전권 (수류탄·지뢰·화염방사기·화학기재·노획화기 및 전시 보병화기·탄약 누적 총생산 결산표)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Imperial Japanese Army and Navy Uniforms and Equipment & Japanese Infantryman 1937–45",
+      "author": "Tadao Nakata / Gordon L. Rottman (Osprey Warrior / Men-at-Arms)",
+      "date": "1998 / 2005",
+      "url_or_id": "ISBN 978-1-84176-818-2",
+      "locator": "98식/3식 군복·90식 철모·30년식 총검·94/95/98식 군도·99식 배낭·지하타비·전투식량 상세",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Imperial Japanese Army and Navy Uniforms and Equipment & Japanese Infantryman 1937–45",
+        "작성 주체": "Tadao Nakata / Gordon L. Rottman (Osprey Warrior / Men-at-Arms)",
+        "작성일": "1998 / 2005",
+        "URL 또는 식별자": "ISBN 978-1-84176-818-2",
+        "페이지·표·문서번호": "98식/3식 군복·90식 철모·30년식 총검·94/95/98식 군도·99식 배낭·지하타비·전투식량 상세",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Japanese Infantry Weapons of World War II & US Military Intelligence Service (MIS) Bulletins",
+      "author": "Gordon L. Rottman / US War Dept. MIS",
+      "date": "1942~1945 / 2005",
+      "url_or_id": "MIS Intelligence Bulletin / ISBN 978-1-84176-870-0",
+      "locator": "91/97/99/4식 수류탄·93/3식 도자기 지뢰·99식 자석지뢰·93/100식 화염방사기·노획화기 및 전후 아시아 확산",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Japanese Infantry Weapons of World War II & US Military Intelligence Service (MIS) Bulletins",
+        "작성 주체": "Gordon L. Rottman / US War Dept. MIS",
+        "작성일": "1942~1945 / 2005",
+        "URL 또는 식별자": "MIS Intelligence Bulletin / ISBN 978-1-84176-870-0",
+        "페이지·표·문서번호": "91/97/99/4식 수류탄·93/3식 도자기 지뢰·99식 자석지뢰·93/100식 화염방사기·노획화기 및 전후 아시아 확산",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部·피복/량말본창 기록 (전사총서 육군군수동원)",
+      "author": "일본 방위청 방위연구소 전사실 (NIDS)",
+      "date": "1967~1970",
+      "url_or_id": "아사구모 신문사 전사총서 제10권·제33권",
+      "locator": "소총·기관총·수류탄·총검·탄약 전시 총생산 원자료, 대용자재 전환 및 중국 전선 화학기재 운용 기록",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "戦史叢書 陸軍軍需動員 및 陸軍兵器行政本部·피복/량말본창 기록 (전사총서 육군군수동원)",
+        "작성 주체": "일본 방위청 방위연구소 전사실 (NIDS)",
+        "작성일": "1967~1970",
+        "URL 또는 식별자": "아사구모 신문사 전사총서 제10권·제33권",
+        "페이지·표·문서번호": "소총·기관총·수류탄·총검·탄약 전시 총생산 원자료, 대용자재 전환 및 중국 전선 화학기재 운용 기록",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+      "author": "미국 전략폭격조사단 (USSBS)",
+      "date": "1946",
+      "url_or_id": "NARA RG 243 / USSBS Report No. 53",
+      "locator": "전시 강철·화약·면화·고무 고갈, 본토결전 급조장비(도자기 수류탄·죽창) 및 보병 화력·보급 붕괴 분석",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Effects of Strategic Bombing on Japan's War Economy (USSBS Report No. 53)",
+        "작성 주체": "미국 전략폭격조사단 (USSBS)",
+        "작성일": "1946",
+        "URL 또는 식별자": "NARA RG 243 / USSBS Report No. 53",
+        "페이지·표·문서번호": "전시 강철·화약·면화·고무 고갈, 본토결전 급조장비(도자기 수류탄·죽창) 및 보병 화력·보급 붕괴 분석",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Pacific War (and Starvation & Disease Casualties of the Imperial Japanese Army)",
+      "author": "Akira Fujiwara (藤原彰, 『餓死した英霊たち』) / John W. Dower",
+      "date": "2001 / 1986",
+      "url_or_id": "아오키쇼텐 / Pantheon Books",
+      "locator": "태평양전쟁 일본군 전몰자 약 210~230만 명 중 아사·풍토병 사망 비율 약 60%+(약 140만 명 추정) 분석",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Pacific War (and Starvation & Disease Casualties of the Imperial Japanese Army)",
+        "작성 주체": "Akira Fujiwara (藤原彰, 『餓死した英霊たち』) / John W. Dower",
+        "작성일": "2001 / 1986",
+        "URL 또는 식별자": "아오키쇼텐 / Pantheon Books",
+        "페이지·표·문서번호": "태평양전쟁 일본군 전몰자 약 210~230만 명 중 아사·풍토병 사망 비율 약 60%+(약 140만 명 추정) 분석",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "미·영·일 보병장비 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+      "author": "NARA / IWM / NIDS(JACAR)",
+      "date": "1931~1945",
+      "url_or_id": "NARA RG 111·127 / IWM / JACAR Catalog",
+      "locator": "수류탄·지뢰·화염방사기 7·도검/철모/피복/장구류 7·노획화기 3개 군 공식 사진 카탈로그",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1e4cY8eVHi3wzj95Ub1OUBuZt96nt7MBof64OSzu-4uo/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "미·영·일 보병장비 아카이브 사진 카탈로그 (NARA RG 111·127 / IWM / JACAR)",
+        "작성 주체": "NARA / IWM / NIDS(JACAR)",
+        "작성일": "1931~1945",
+        "URL 또는 식별자": "NARA RG 111·127 / IWM / JACAR Catalog",
+        "페이지·표·문서번호": "수류탄·지뢰·화염방사기 7·도검/철모/피복/장구류 7·노획화기 3개 군 공식 사진 카탈로그",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-618",
+      "doc_id": "JP_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/154mvm9_6Es77KwXCjxc11QqM1QfyJ1SkLZdLFzuIMMk/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-618",
+      "doc_id": "JP_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1PGihyjwo71jBntzm38Z9JkiTATyc0ZLpqrJui2faAmY/edit"
+      }
+    }
+  ]
+}

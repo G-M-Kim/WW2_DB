@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-353",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_08-political-personnel_part2",
+  "topic": "베버리지 보고서·1945 영미 차관·규정 18B 구금·1942 Quit India 통계 1차 공문서 원문 대조",
+  "detail": "베버리지 보고서 판매량(60만~63.5만 부), 1945 영·미 금융협정(신규 37.5억 vs 총채무 44억 달러), 규정 18B BUF 구금(740~800여 명) 및 1942 Quit India 공식 구금(6만~10만)·사망(1,028~2,500명+) 수치를 2차 인용 상태로 수록",
+  "method": "영국 공식 정사(HMSO UK Civil Series, P2-S1)·영연방/인도 정사 및 TNA Kew(T 247·MAF 83·HS 8·KV 2) 원문 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-353_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-013",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_01-tanks",
+  "topic": "Hetzer(헝가리·스위스 G-13) 및 Marder 계열 동맹국 공여·전후 생산 이력 교차검증",
+  "detail": "Jagdpanzer 38(t) Hetzer 헝가리 인도(약 75대), 전후 체코 ST-I·스위스 G-13 생산량 및 Marder·Jagdpanzer IV 동맹국 소수 공여 내역의 1차 사료 교차검증 미완료",
+  "method": "독일 육군병기국 인도 장부 및 헝가리·체코·스위스 공식 병기 사료 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/germany/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-013_verified.md"
+}

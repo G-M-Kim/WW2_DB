@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-702",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_20-army-doctrine",
+  "topic": "1909~1941 일본 육군 핵심 공식 교범 원문 조항 및 개정 차분 1차 대조",
+  "detail": "1909/1928/1940 《보병조전》, 1928 《통수강령》(극비본), 1938-09-24 《작전요무령》, 1941-01-08 《전진훈》 일본어 원문에서 정신력·병참 삭제·독단전행·포로 금지 조항의 정확한 원문 호수 및 개정 차분 대조 필요",
+  "method": "JACAR·방위연구소 사료실 원문 직접 열람 후 조항·페이지 확정 및 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-702_verified.md"
+}

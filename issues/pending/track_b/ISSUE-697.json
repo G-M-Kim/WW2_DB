@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-697",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_18-air-bases-start",
+  "topic": "남양군도(사이판·트루크·마셜·팔라우) 및 북방(치토세·파라무시르) 1941-12 활주로 완공도·유류 용량 대조",
+  "detail": "1941-12-08 개전 당일 사이판 아슬리토·트루크 에텐·마셜 로이-나무르/타로아/워제/잘루이트·팔라우 펠렐리우·치토세/파라무시르의 실제 완공 활주로 길이·유류 저장 용량 및 USNTMJ 비행장 보고서 원문 직접 대조 필요",
+  "method": "USNTMJ 비행장/공병 보고서(NARA/NHHC) 및 해군 《중부태평양방면 해군작전》 원표 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-697_verified.md"
+}

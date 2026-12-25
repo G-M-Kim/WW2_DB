@@ -1,0 +1,234 @@
+{
+  "doc_id": "US_13-historical-place-names",
+  "seq": 79,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/13-historical-place-names.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_13-historical-place-names",
+      "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "0140fd709cbb29da"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-532",
+      "doc_id": "US_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-532: 본 문서 수록 본토 비밀·군사·수용소 거점 14개 항목의 정확한 설립·개명·폐쇄 관보 일자 및 좌표(USGS GNIS, NPS, 1947년 Hoover Dam 복원 공법, 2023/2025년 미 육군 기지 개명 공고) 1차 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-533",
+      "doc_id": "US_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-533: 알래스카·하와이 준주(10개 항목) 및 필리핀·괌·파나마·1940년 대서양 99년 조차기지(12개 항목)의 당시 공식 지도 철자·관할 경계(뉴펀들랜드 1949 캐나다 편입, 파나마 운하지대 1979/1999 반환, 그린란드 Bluie 암호기지 일람) 1차 공문서 확인 필요"
+    },
+    {
+      "issue_id": "ISSUE-534",
+      "doc_id": "US_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-534: 태평양 전구(POA·SWPA) 도서 14개 항목의 1941~1945년 일본 남양청 공식 일본어 지명·점령지 강제 개명(오미야지마·오토리시마·아쓰타지마·나루카미지마)과 미 해군 수로국(Hydrographic Office) 1942~45년 해도 원표 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-535",
+      "doc_id": "US_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-535: 전시 암호명·특수 군사지리 8개 항목(The Hump 공수 65만 톤·손실 590기+, Ledo Road 1,736km, Red Ball Express 5,958대·41.2만 톤, Shangri-La→Camp David 1953 개명 기록)의 1차 CMH/NHHC 원문 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "U.S. Board on Geographic Names (BGN) Gazetteer & USGS Geographic Names Information System (GNIS) & National Park Service (NPS) Historic Sites",
+      "author": "U.S. Department of the Interior / USGS / NPS",
+      "date": "상시 갱신",
+      "url_or_id": "USGS GNIS / NPS 공식 아카이브",
+      "locator": "Oak Ridge·Hanford·Los Alamos·Boulder/Hoover Dam·Muroc/Edwards·WRA 10개 수용소·알래스카/하와이 승격 관보 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "U.S. Board on Geographic Names (BGN) Gazetteer & USGS Geographic Names Information System (GNIS) & National Park Service (NPS) Historic Sites",
+        "작성 주체": "U.S. Department of the Interior / USGS / NPS",
+        "작성일": "상시 갱신",
+        "URL 또는 식별자": "USGS GNIS / NPS 공식 아카이브",
+        "페이지·표·문서번호": "Oak Ridge·Hanford·Los Alamos·Boulder/Hoover Dam·Muroc/Edwards·WRA 10개 수용소·알래스카/하와이 승격 관보 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The New World, 1939–1946 (AEC Vol. I) & Personal Justice Denied (CWRIC Report)",
+      "author": "Richard G. Hewlett & Oscar E. Anderson / U.S. Congress CWRIC",
+      "date": "1962 / 1982",
+      "url_or_id": "Penn State Univ. Press / U.S. GPO",
+      "locator": "Site X/W/Y·P.O. Box 1663·Trinity Site·Wendover Site K·WRA 10대 수용소 명칭·소재지 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The New World, 1939–1946 (AEC Vol. I) & Personal Justice Denied (CWRIC Report)",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson / U.S. Congress CWRIC",
+        "작성일": "1962 / 1982",
+        "URL 또는 식별자": "Penn State Univ. Press / U.S. GPO",
+        "페이지·표·문서번호": "Site X/W/Y·P.O. Box 1663·Trinity Site·Wendover Site K·WRA 10대 수용소 명칭·소재지 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "History of United States Naval Operations in World War II (Vol. 1~15) & U.S. Army in World War II: The War in the Pacific (CMH Green Books)",
+      "author": "Samuel Eliot Morison / U.S. Army Center of Military History",
+      "date": "1947~1962",
+      "url_or_id": "Little, Brown / U.S. Army CMH",
+      "locator": "알류샨·하와이·필리핀·괌·길버트/마셜/마리아나/캐롤라인/팔라우/이오지마/오키나와·솔로몬/뉴기니·대서양 조차기지 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "History of United States Naval Operations in World War II (Vol. 1~15) & U.S. Army in World War II: The War in the Pacific (CMH Green Books)",
+        "작성 주체": "Samuel Eliot Morison / U.S. Army Center of Military History",
+        "작성일": "1947~1962",
+        "URL 또는 식별자": "Little, Brown / U.S. Army CMH",
+        "페이지·표·문서번호": "알류샨·하와이·필리핀·괌·길버트/마셜/마리아나/캐롤라인/팔라우/이오지마/오키나와·솔로몬/뉴기니·대서양 조차기지 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Pacific Islands Yearbook / U.S. Navy Hydrographic Office Sailing Directions & UN Trusteeship Council (TTPI) Records",
+      "author": "U.S. Navy Hydrographic Office / United Nations",
+      "date": "1942~1947 / 1947~1994",
+      "url_or_id": "U.S. GPO / UN Archives",
+      "locator": "일본 위임통치령·점령지 강제 개명(오미야지마·오토리시마·아쓰타지마) 및 현대 국명·철자 전환(Chuuk·Enewetak·Pohnpei·Hagåtña·Jayapura·Iō-tō) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Pacific Islands Yearbook / U.S. Navy Hydrographic Office Sailing Directions & UN Trusteeship Council (TTPI) Records",
+        "작성 주체": "U.S. Navy Hydrographic Office / United Nations",
+        "작성일": "1942~1947 / 1947~1994",
+        "URL 또는 식별자": "U.S. GPO / UN Archives",
+        "페이지·표·문서번호": "일본 위임통치령·점령지 강제 개명(오미야지마·오토리시마·아쓰타지마) 및 현대 국명·철자 전환(Chuuk·Enewetak·Pohnpei·Hagåtña·Jayapura·Iō-tō) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "World War II Military Installations & Bases (U.S. Army CMH / AFHRA / Naming Commission Final Report to Congress)",
+      "author": "U.S. Army CMH / AFHRA / DoD Naming Commission",
+      "date": "1945~2022",
+      "url_or_id": "U.S. Department of Defense / GPO",
+      "locator": "본토 육·해·공 기지 개명 이력(Muroc→Edwards, Fort Bragg/Benning/Hood 2023 개명·2025 재조정, Camp Shanks·Brooklyn Navy Yard) 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "World War II Military Installations & Bases (U.S. Army CMH / AFHRA / Naming Commission Final Report to Congress)",
+        "작성 주체": "U.S. Army CMH / AFHRA / DoD Naming Commission",
+        "작성일": "1945~2022",
+        "URL 또는 식별자": "U.S. Department of Defense / GPO",
+        "페이지·표·문서번호": "본토 육·해·공 기지 개명 이력(Muroc→Edwards, Fort Bragg/Benning/Hood 2023 개명·2025 재조정, Camp Shanks·Brooklyn Navy Yard) 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Dictionary of American Naval Fighting Ships (DANFS) & Code Names of World War II",
+      "author": "Naval History and Heritage Command (NHHC) / Christopher Chant",
+      "date": "상시 / 1986",
+      "url_or_id": "NHHC / Routledge",
+      "locator": "The Slot·Ironbottom Sound·The Hump·Red Ball Express·Omaha/Utah·Shangri-La(캠프 데이비드)·Station HYPO/NEGAT 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1yud-bxaBi-dfLr-ByyweO_jCxO9BRyXX2GN7dY9TBgs/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Dictionary of American Naval Fighting Ships (DANFS) & Code Names of World War II",
+        "작성 주체": "Naval History and Heritage Command (NHHC) / Christopher Chant",
+        "작성일": "상시 / 1986",
+        "URL 또는 식별자": "NHHC / Routledge",
+        "페이지·표·문서번호": "The Slot·Ironbottom Sound·The Hump·Red Ball Express·Omaha/Utah·Shangri-La(캠프 데이비드)·Station HYPO/NEGAT 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

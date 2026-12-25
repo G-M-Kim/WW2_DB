@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-904",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_05-infantry-equipment_part2",
+  "topic": "PTRD/PTRS 개별 출고 대 총계(471,500정)·DP/DPM 보병형·맥심 전시량·박격포 구경별(351,800문)·ZiS-3 견인형(48,016문) 대조",
+  "detail": "PTRD-41(28.1만 vs 37.7만)·PTRS-41(6.3만 vs 19만) 개별 출고 대 NKV 총계(471,500정) 정합, DP/DPM 보병형 단독 생산량(52만 vs 60만), 맥심 M1910 전시 생산량(18만 vs 25만), 박격포 구경별(50·82·120mm) 정확 전시 출고 대 NKMV 총계(351,800문) 및 ZiS-3 견인형(48,016문) 원표 대조",
+  "method": "코브로프·툴라·이젭스크·제92공장 NKV/NKMV 출고 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-904_verified.md"
+}

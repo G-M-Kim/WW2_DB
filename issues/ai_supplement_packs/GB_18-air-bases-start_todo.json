@@ -1,0 +1,337 @@
+{
+  "doc_id": "GB_18-air-bases-start",
+  "seq": 62,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/18-air-bases-start.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_18-air-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "9d15ed90499e2a9a"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-398",
+      "doc_id": "GB_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "linked_sources": [
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-398] 영국 국립문서보관소(TNA Kew: AIR 2 / AIR 27 / AIR 28 — S4) 및 1939년 9월 Air Force List 원문 직접 열람을 통한 본토·해외 20개 공군기지별 1939-09-03 당일 정확한 주둔 비행대대 목록, 가동 기체 수(I.E./I.R.) 및 지하 유류·폭탄 저장 용량 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-399",
+      "doc_id": "GB_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-399] Action Stations 시리즈(S5) 및 Falconer/Francis(S6) 원문 대조를 통한 밀든홀·스캠프턴·마럼·호닝턴·비긴힐·혼처치·노솔트·탠미어·덕스퍼드의 1939-09 기준 정확한 잔디 활주 지반 치수(야드/미터), Type A/C 격납고 동수 및 콘크리트 활주로 최초 부설 연월 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-400",
+      "doc_id": "GB_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "linked_sources": [
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-400] Playfair(S10) 및 Kirby(S10) 공식 전사 원문 부록 대조를 통한 이집트(헬리오폴리스·아부 수에이르·이스마일리아·아부키르), 이라크(하바니야), 몰타(할파르·칼라프라나), 아덴(코르막사르), 싱가포르(셀레타·텡가·셈바왕)의 1939-09 정확한 수용 정원·주둔 대대 및 정비창 규모 1차 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-401",
+      "doc_id": "GB_18-air-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-401] 1939-09 시점 null 처리된 21번(미착공·건설 초기 전시 Class A 콘크리트 기지군)과 22번(영연방 자치령 RCAF/RAAF/RNZAF/SAAF 평시 기지, 인도 북서변경 분산장, 지브롤터 North Front 경마장 간이장)의 1차 아카이브(TNA AIR 2 / ADM 199 / 자치령 공군사) 검증 및 GB_19-naval-bases-start(포츠머스·스캐퍼플로·몰타·지브롤터·싱가포르 해군기지)와의 시설 경계 최종 정합 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Royal Air Force 1939–1945 (Vol. I: The Fight at Odds, 1939–1941)",
+      "author": "Denis Richards (Air Historical Branch, Air Ministry)",
+      "date": "1953",
+      "url_or_id": "HMSO (London — 개전 시점 RAF 본토·해외 편제 및 일선 전력 공식 전사)",
+      "locator": "원문 세부 부록·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Royal Air Force 1939–1945 (Vol. I: The Fight at Odds, 1939–1941)",
+        "작성 주체": "Denis Richards (Air Historical Branch, Air Ministry)",
+        "작성일": "1953",
+        "URL 또는 식별자": "HMSO (London — 개전 시점 RAF 본토·해외 편제 및 일선 전력 공식 전사)",
+        "페이지·표·문서번호": "원문 세부 부록·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Royal Air Force in the World War (Vol. I: 1919–1940) & The Defence of the United Kingdom (Basil Collier, 1957)",
+      "author": "Norman Macmillan / Basil Collier (UK Military Series)",
+      "date": "1942 / 1957",
+      "url_or_id": "George G. Harrap / HMSO (London — 1939-09 전투기·폭격기·해안사령부 배치표)",
+      "locator": "원문 세부 표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Royal Air Force in the World War (Vol. I: 1919–1940) & The Defence of the United Kingdom (Basil Collier, 1957)",
+        "작성 주체": "Norman Macmillan / Basil Collier (UK Military Series)",
+        "작성일": "1942 / 1957",
+        "URL 또는 식별자": "George G. Harrap / HMSO (London — 1939-09 전투기·폭격기·해안사령부 배치표)",
+        "페이지·표·문서번호": "원문 세부 표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Fighter Command (및 Battle of Britain: Air Ministry Account / The Narrow Margin, Derek Wood & Derek Dempster)",
+      "author": "Peter Wykeham / Derek Wood & Derek Dempster)",
+      "date": "1960 / 1961",
+      "url_or_id": "Putnam / Hutchinson (다우딩 시스템·체인 홈 레이더·제11/12군 섹터 기지)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Fighter Command (및 Battle of Britain: Air Ministry Account / The Narrow Margin, Derek Wood & Derek Dempster)",
+        "작성 주체": "Peter Wykeham / Derek Wood & Derek Dempster)",
+        "작성일": "1960 / 1961",
+        "URL 또는 식별자": "Putnam / Hutchinson (다우딩 시스템·체인 홈 레이더·제11/12군 섹터 기지)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Air Ministry Operations Record Books (ORB) & RAF Station Plans / Air Force List (September 1939)",
+      "author": "Air Ministry (The National Archives, TNA Kew)",
+      "date": "1939-09",
+      "url_or_id": "TNA Kew AIR 2 / AIR 27 / AIR 28 / AIR 29 문서군 (기지별 주둔 대대·인프라 원자료)",
+      "locator": "아카이브 파일·문서번호 원문 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Air Ministry Operations Record Books (ORB) & RAF Station Plans / Air Force List (September 1939)",
+        "작성 주체": "Air Ministry (The National Archives, TNA Kew)",
+        "작성일": "1939-09",
+        "URL 또는 식별자": "TNA Kew AIR 2 / AIR 27 / AIR 28 / AIR 29 문서군 (기지별 주둔 대대·인프라 원자료)",
+        "페이지·표·문서번호": "아카이브 파일·문서번호 원문 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Action Stations (Vol. 1–10: Military Airfields of Great Britain)",
+      "author": "Michael J. F. Bowyer, Bruce Barrymore Halpenny, Ken Delve 등",
+      "date": "1979 ~ 1987 (개정 1990)",
+      "url_or_id": "Patrick Stephens Ltd (영국 본토 전 권역 RAF 기지별 활주로·격납고·개설 연혁 사전)",
+      "locator": "원문 권·항목별 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Action Stations (Vol. 1–10: Military Airfields of Great Britain)",
+        "작성 주체": "Michael J. F. Bowyer, Bruce Barrymore Halpenny, Ken Delve 등",
+        "작성일": "1979 ~ 1987 (개정 1990)",
+        "URL 또는 식별자": "Patrick Stephens Ltd (영국 본토 전 권역 RAF 기지별 활주로·격납고·개설 연혁 사전)",
+        "페이지·표·문서번호": "원문 권·항목별 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "RAF Airfields of World War 2 & British Military Airfields: Then and Now",
+      "author": "Jonathan Falconer / Paul Francis (Airfield Research Group)",
+      "date": "1992 / 1996",
+      "url_or_id": "Ian Allan / Historic England (1934~39 확장기 Type C 격납고·잔디 vs Class A 콘크리트 규격)",
+      "locator": "원문 세부 표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "RAF Airfields of World War 2 & British Military Airfields: Then and Now",
+        "작성 주체": "Jonathan Falconer / Paul Francis (Airfield Research Group)",
+        "작성일": "1992 / 1996",
+        "URL 또는 식별자": "Ian Allan / Historic England (1934~39 확장기 Type C 격납고·잔디 vs Class A 콘크리트 규격)",
+        "페이지·표·문서번호": "원문 세부 표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Coastal Command 1939–1945 & Fleet Air Arm 1939–1945",
+      "author": "Air Ministry / Owen Thetford & Ray Sturtivant",
+      "date": "1942 / 1991",
+      "url_or_id": "HMSO / Arms & Armour Press (해안사령부 비행정·육상기지 및 RNAS 리온솔렌트 이관)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Coastal Command 1939–1945 & Fleet Air Arm 1939–1945",
+        "작성 주체": "Air Ministry / Owen Thetford & Ray Sturtivant",
+        "작성일": "1942 / 1991",
+        "URL 또는 식별자": "HMSO / Arms & Armour Press (해안사령부 비행정·육상기지 및 RNAS 리온솔렌트 이관)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Fleet Air Arm Airfields & Admiralty Air Division Records (May–September 1939)",
+      "author": "Admiralty / Naval Historical Branch (TNA Kew ADM 1 / ADM 199)",
+      "date": "1939",
+      "url_or_id": "TNA Kew ADM 1 / ADM 199 (1939-05-24 FAA 해군 완전 이관 및 초기 RNAS 목록)",
+      "locator": "아카이브 문서번호 원문 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Fleet Air Arm Airfields & Admiralty Air Division Records (May–September 1939)",
+        "작성 주체": "Admiralty / Naval Historical Branch (TNA Kew ADM 1 / ADM 199)",
+        "작성일": "1939",
+        "URL 또는 식별자": "TNA Kew ADM 1 / ADM 199 (1939-05-24 FAA 해군 완전 이관 및 초기 RNAS 목록)",
+        "페이지·표·문서번호": "아카이브 문서번호 원문 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Factories and Plant & Industry and Air Power (1935–1941) — 비행장 건설 및 RAE 판버러·콘크리트 활주로 전환",
+      "author": "William Hornby / Sebastian Ritchie",
+      "date": "1958 / 1997",
+      "url_or_id": "HMSO / Frank Cass (1939-09 잔디 지반 한계 및 1940~44 Class A 건설 통계)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Factories and Plant & Industry and Air Power (1935–1941) — 비행장 건설 및 RAE 판버러·콘크리트 활주로 전환",
+        "작성 주체": "William Hornby / Sebastian Ritchie",
+        "작성일": "1958 / 1997",
+        "URL 또는 식별자": "HMSO / Frank Cass (1939-09 잔디 지반 한계 및 1940~44 Class A 건설 통계)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "The Mediterranean and Middle East (Vol. I, I. S. O. Playfair, 1954) & The War Against Japan (Vol. I, S. W. Kirby, 1957)",
+      "author": "Cabinet Office Historical Section (UK Military Series)",
+      "date": "1954 / 1957",
+      "url_or_id": "HMSO (London — 이집트·몰타·이라크 하바니야·아덴·싱가포르 셀레타 개전 시점 기지 제원)",
+      "locator": "원문 세부 부록·지도·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_18-air-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1u4qN2qCBZ0I-2fFEAYGM5BBc7lK5rhIHMNK3_EwXaJg/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "The Mediterranean and Middle East (Vol. I, I. S. O. Playfair, 1954) & The War Against Japan (Vol. I, S. W. Kirby, 1957)",
+        "작성 주체": "Cabinet Office Historical Section (UK Military Series)",
+        "작성일": "1954 / 1957",
+        "URL 또는 식별자": "HMSO (London — 이집트·몰타·이라크 하바니야·아덴·싱가포르 셀레타 개전 시점 기지 제원)",
+        "페이지·표·문서번호": "원문 세부 부록·지도·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

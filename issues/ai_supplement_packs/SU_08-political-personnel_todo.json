@@ -1,0 +1,1171 @@
+{
+  "doc_id": "SU_08-political-personnel",
+  "seq": 140,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/08-political-personnel.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_08-political-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "077e97cee77175e8"
+    },
+    {
+      "title": "SU_08-political-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "4e06aa4a276ba593"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-930",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12",
+        "P1-S13",
+        "P1-S14",
+        "P1-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-930] (원문검증필요) P1-S1~S15 수록 2차 인용 학술서(Kotkin·Khlevniuk·Montefiore·Service·Roberts·Gorlizki·Barber/Harrison·Watson·Knight·Taubman·Snyder·Polian·Zemskov) 및 RGASPI Fond 644(GKO 결의집)·스탈린 방문자 일지(Chernobaev)의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-931",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-931] (수치불일치) 1941.6 스탈린 크렘린 방문자 일지 원문 시간표, 카틴 학살 셸레핀 보고서(21,857명) 대 베리야 메모(25,700명), 전시 소수민족 강제이주 민족별 사망률(GARF), 1941 대동방 소개 기업 수(1,523 vs 2,593), 전시 굴라그 사망자(GARF 원장 대 빈사 퇴소자 누락분) 1차 아카이브 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-932",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-932] (아카이브검증필요) Part 1 수록 최고지도부·GKO·정치국 핵심 12명(스탈린·몰로토프·베리야·말렌코프·미코얀·카가노비치·보즈네센스키·칼리닌·즈다노프·흐루쇼프·불가닌·시체르바코프) 전원의 RGAKFD·RGASPI·GARF·NARA 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    },
+    {
+      "issue_id": "ISSUE-933",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12",
+        "P2-S13",
+        "P2-S14",
+        "P2-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-933] (원문검증필요) P2-S1~S15 수록 2차 인용 학술서(Phillips·Gorodetsky·Vaksberg·Barber/Harrison·Slepyan·Birstein·Sudoplatov·Banac·Porter·Holloway) 및 GARF/RGASPI 고위직 원장(Ivkin)의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-934",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-934] (수치불일치) 소련 전시 군용기·전차 생산 집계 기간/범위(12.5만 vs 15.7만), 1942.5 케르치 반도 손실(176,566명 vs 독일 포로 17만 주장), ЦШПД 파르티잔 상시/누적 병력(25~28만 vs 100만), 스메르시 무선 역공작 건수 및 수도플라토프 '부서 S' 핵첩보 1차 아카이브(RGASPI·GARF·FSB·SVR) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-935",
+      "doc_id": "SU_08-political-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-935] (아카이브검증필요) Part 2 수록 전시 외교관 5명 및 군수경제·공안·정치총국·정보·파르티잔·코민테른 수뇌 10명(총 15명) 전원의 RGAKFD·RGASPI·NARA·IWM·Bundesarchiv·스웨덴 국립아카이브 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Stalin: Waiting for Hitler, 1929–1941",
+      "author": "Stephen Kotkin",
+      "date": "2017",
+      "url_or_id": "Penguin Press",
+      "locator": "대숙청·독소불가침조약·1941 개전 직전 스탈린·몰로토프·베리야 의사결정 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Stalin: Waiting for Hitler, 1929–1941",
+        "작성 주체": "Stephen Kotkin",
+        "작성일": "2017",
+        "URL 또는 식별자": "Penguin Press",
+        "페이지·표·문서번호": "대숙청·독소불가침조약·1941 개전 직전 스탈린·몰로토프·베리야 의사결정 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "Stalin: New Biography of a Dictator",
+      "author": "Oleg V. Khlevniuk",
+      "date": "2015",
+      "url_or_id": "Yale University Press",
+      "locator": "1941.6 스탈린 다차 은둔·GKO 창설·전시 크렘린 권력 동학 아카이브 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "Stalin: New Biography of a Dictator",
+        "작성 주체": "Oleg V. Khlevniuk",
+        "작성일": "2015",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "1941.6 스탈린 다차 은둔·GKO 창설·전시 크렘린 권력 동학 아카이브 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Stalin: The Court of the Red Tsar",
+      "author": "Simon Sebag Montefiore",
+      "date": "2003",
+      "url_or_id": "Weidenfeld & Nicolson",
+      "locator": "몰로토프·베리야·말렌코프·미코얀·카가노비치·칼리닌·즈다노프·시체르바코프 정치국 내부사 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Stalin: The Court of the Red Tsar",
+        "작성 주체": "Simon Sebag Montefiore",
+        "작성일": "2003",
+        "URL 또는 식별자": "Weidenfeld & Nicolson",
+        "페이지·표·문서번호": "몰로토프·베리야·말렌코프·미코얀·카가노비치·칼리닌·즈다노프·시체르바코프 정치국 내부사 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Stalin: A Biography",
+      "author": "Robert Service",
+      "date": "2004",
+      "url_or_id": "Macmillan / Harvard Univ. Press",
+      "locator": "스탈린 전시 통치·애국주의 전환·대외 회담 종합 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Stalin: A Biography",
+        "작성 주체": "Robert Service",
+        "작성일": "2004",
+        "URL 또는 식별자": "Macmillan / Harvard Univ. Press",
+        "페이지·표·문서번호": "스탈린 전시 통치·애국주의 전환·대외 회담 종합 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Stalin's Wars: From World War to Cold War, 1939–1953",
+      "author": "Geoffrey Roberts",
+      "date": "2006",
+      "url_or_id": "Yale University Press",
+      "locator": "스탈린의 전시 전략 학습 과정·테헤란/얄타/포츠담 외교 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Stalin's Wars: From World War to Cold War, 1939–1953",
+        "작성 주체": "Geoffrey Roberts",
+        "작성일": "2006",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "스탈린의 전시 전략 학습 과정·테헤란/얄타/포츠담 외교 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Cold Peace: Stalin and the Soviet Ruling Circle, 1945–1953",
+      "author": "Yoram Gorlizki, Oleg Khlevniuk",
+      "date": "2004",
+      "url_or_id": "Oxford University Press",
+      "locator": "GKO 해체·보즈네센스키 레닌그라드 사건·말렌코프/베리야/즈다노프 권력 암투 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Cold Peace: Stalin and the Soviet Ruling Circle, 1945–1953",
+        "작성 주체": "Yoram Gorlizki, Oleg Khlevniuk",
+        "작성일": "2004",
+        "URL 또는 식별자": "Oxford University Press",
+        "페이지·표·문서번호": "GKO 해체·보즈네센스키 레닌그라드 사건·말렌코프/베리야/즈다노프 권력 암투 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "The Soviet Home Front, 1941–1945: A Social and Economic History of the USSR in World War II",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991",
+      "url_or_id": "Longman",
+      "locator": "대동방 산업 소개·보즈네센스키 계획경제·미코얀 랜드리스/배급·카가노비치 철도 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945: A Social and Economic History of the USSR in World War II",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991",
+        "URL 또는 식별자": "Longman",
+        "페이지·표·문서번호": "대동방 산업 소개·보즈네센스키 계획경제·미코얀 랜드리스/배급·카가노비치 철도 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Molotov: A Biography",
+      "author": "Derek Watson",
+      "date": "2005",
+      "url_or_id": "Palgrave Macmillan",
+      "locator": "몰로토프 독소조약·1942 런던/워싱턴 방문·GKO 부의장 활동 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Molotov: A Biography",
+        "작성 주체": "Derek Watson",
+        "작성일": "2005",
+        "URL 또는 식별자": "Palgrave Macmillan",
+        "페이지·표·문서번호": "몰로토프 독소조약·1942 런던/워싱턴 방문·GKO 부의장 활동 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Beria: Stalin's First Lieutenant",
+      "author": "Amy Knight",
+      "date": "1993",
+      "url_or_id": "Princeton University Press",
+      "locator": "베리야 NKVD·굴라그·카프카스·민족 강제이주·1945 핵계획 특별위원회 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Beria: Stalin's First Lieutenant",
+        "작성 주체": "Amy Knight",
+        "작성일": "1993",
+        "URL 또는 식별자": "Princeton University Press",
+        "페이지·표·문서번호": "베리야 NKVD·굴라그·카프카스·민족 강제이주·1945 핵계획 특별위원회 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Khrushchev: The Man and His Era",
+      "author": "William Taubman",
+      "date": "2003",
+      "url_or_id": "W. W. Norton",
+      "locator": "흐루쇼프 우크라이나·하르코프·스탈린그라드·1956 비밀연설 전기 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Khrushchev: The Man and His Era",
+        "작성 주체": "William Taubman",
+        "작성일": "2003",
+        "URL 또는 식별자": "W. W. Norton",
+        "페이지·표·문서번호": "흐루쇼프 우크라이나·하르코프·스탈린그라드·1956 비밀연설 전기 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "Bloodlands: Europe Between Hitler and Stalin / Katyn: A Crime Without Punishment",
+      "author": "Timothy Snyder / Anna M. Cienciala et al.",
+      "date": "2010 / 2007",
+      "url_or_id": "Basic Books / Yale Univ. Press",
+      "locator": "1940-03-05 베리야 메모 제794/Б호·카틴 학살 정치국 서명자 및 희생자 1차 문서 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "Bloodlands: Europe Between Hitler and Stalin / Katyn: A Crime Without Punishment",
+        "작성 주체": "Timothy Snyder / Anna M. Cienciala et al.",
+        "작성일": "2010 / 2007",
+        "URL 또는 식별자": "Basic Books / Yale Univ. Press",
+        "페이지·표·문서번호": "1940-03-05 베리야 메모 제794/Б호·카틴 학살 정치국 서명자 및 희생자 1차 문서 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "Государственный Комитет Обороны СССР: Постановления и деятельность 1941–1945 гг. (RGASPI Fond 644)",
+      "author": "러시아 국립사회정치사아카이브 (РГАСПИ / RGASPI)",
+      "date": "1941~1945 (2015 간행)",
+      "url_or_id": "RGASPI Fond 644 (9,971건 GKO 결의 목록)",
+      "locator": "GKO 구성원 변동·부문별 전권 배분·핵계획 특별위 결의 제9887сс/оп호 원문 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "Государственный Комитет Обороны СССР: Постановления и деятельность 1941–1945 гг. (RGASPI Fond 644)",
+        "작성 주체": "러시아 국립사회정치사아카이브 (РГАСПИ / RGASPI)",
+        "작성일": "1941~1945 (2015 간행)",
+        "URL 또는 식별자": "RGASPI Fond 644 (9,971건 GKO 결의 목록)",
+        "페이지·표·문서번호": "GKO 구성원 변동·부문별 전권 배분·핵계획 특별위 결의 제9887сс/оп호 원문 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S13",
+      "title": "На приёме у Сталина: Тетради (журналы) записей лиц, принятых И. В. Сталиным (1924–1953 гг.)",
+      "author": "A. A. Chernobaev (ed.) / AP RF",
+      "date": "2008",
+      "url_or_id": "Novyi Khronograf (Москва)",
+      "locator": "1941-06-22~30 크렘린 집무실 방문자 일지 원문(스탈린 공황설 검증 핵심 1차 사료)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S13",
+        "문서명 / 저작물": "На приёме у Сталина: Тетради (журналы) записей лиц, принятых И. В. Сталиным (1924–1953 гг.)",
+        "작성 주체": "A. A. Chernobaev (ed.) / AP RF",
+        "작성일": "2008",
+        "URL 또는 식별자": "Novyi Khronograf (Москва)",
+        "페이지·표·문서번호": "1941-06-22~30 크렘린 집무실 방문자 일지 원문(스탈린 공황설 검증 핵심 1차 사료)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S14",
+      "title": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+      "author": "Pavel Polian",
+      "date": "2004",
+      "url_or_id": "Central European University Press",
+      "locator": "1941~1944 전시 소수민족 강제이주 인원·이동 경로·초기 사망률 GARF 통계 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S14",
+        "문서명 / 저작물": "Against Their Will: The History and Geography of Forced Migrations in the USSR",
+        "작성 주체": "Pavel Polian",
+        "작성일": "2004",
+        "URL 또는 식별자": "Central European University Press",
+        "페이지·표·문서번호": "1941~1944 전시 소수민족 강제이주 인원·이동 경로·초기 사망률 GARF 통계 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S15",
+      "title": "Victims of the Soviet Penal System in the Pre-War Years / GARF GULAG 통계 연구",
+      "author": "J. Arch Getty, Gábor T. Rittersporn, Viktor N. Zemskov",
+      "date": "1993",
+      "url_or_id": "American Historical Review, Vol. 98, No. 4",
+      "locator": "전시 굴라그(GULAG) 수감자·전선 징집·사망자 GARF 1차 원장 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S15",
+        "문서명 / 저작물": "Victims of the Soviet Penal System in the Pre-War Years / GARF GULAG 통계 연구",
+        "작성 주체": "J. Arch Getty, Gábor T. Rittersporn, Viktor N. Zemskov",
+        "작성일": "1993",
+        "URL 또는 식별자": "American Historical Review, Vol. 98, No. 4",
+        "페이지·표·문서번호": "전시 굴라그(GULAG) 수감자·전선 징집·사망자 GARF 1차 원장 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGASPI · NARA 소장 정치국 초상화 컬렉션",
+      "author": "RGAKFD / RGASPI / NARA",
+      "date": "1938~1945",
+      "url_or_id": "RGAKFD·RGASPI·NARA 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 1 수록 최고지도부·정치국원 12명 공식 초상화 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGASPI · NARA 소장 정치국 초상화 컬렉션",
+        "작성 주체": "RGAKFD / RGASPI / NARA",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "RGAKFD·RGASPI·NARA 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 1 수록 최고지도부·정치국원 12명 공식 초상화 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Stalin: New Biography of a Dictator / Cold Peace (2 Vols.)",
+      "author": "Oleg V. Khlevniuk / Yoram Gorlizki",
+      "date": "2004 / 2015",
+      "url_or_id": "Yale Univ. Press / Oxford Univ. Press",
+      "locator": "데카노조프·반니코프 체포/석방·메흘리스·샤후린/아바쿠모프 전후 숙청 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Stalin: New Biography of a Dictator / Cold Peace (2 Vols.)",
+        "작성 주체": "Oleg V. Khlevniuk / Yoram Gorlizki",
+        "작성일": "2004 / 2015",
+        "URL 또는 식별자": "Yale Univ. Press / Oxford Univ. Press",
+        "페이지·표·문서번호": "데카노조프·반니코프 체포/석방·메흘리스·샤후린/아바쿠모프 전후 숙청 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Stalin's Wars: From World War to Cold War, 1939–1953 / Russia's War",
+      "author": "Geoffrey Roberts / Richard Overy",
+      "date": "2006 / 1997",
+      "url_or_id": "Yale Univ. Press / Penguin",
+      "locator": "리트비노프·마이스키·그로미코·비신스키·데카노조프·콜론타이 전시 외교 종합 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Stalin's Wars: From World War to Cold War, 1939–1953 / Russia's War",
+        "작성 주체": "Geoffrey Roberts / Richard Overy",
+        "작성일": "2006 / 1997",
+        "URL 또는 식별자": "Yale Univ. Press / Penguin",
+        "페이지·표·문서번호": "리트비노프·마이스키·그로미코·비신스키·데카노조프·콜론타이 전시 외교 종합 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Maxim Litvinov: A Biography / Between Two Worlds",
+      "author": "Hugh D. Phillips",
+      "date": "1992",
+      "url_or_id": "Greenwood Press",
+      "locator": "리트비노프 1939 해임·1941~43 주미대사 활동·1946 호테렛 인터뷰 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Maxim Litvinov: A Biography / Between Two Worlds",
+        "작성 주체": "Hugh D. Phillips",
+        "작성일": "1992",
+        "URL 또는 식별자": "Greenwood Press",
+        "페이지·표·문서번호": "리트비노프 1939 해임·1941~43 주미대사 활동·1946 호테렛 인터뷰 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The Maisky Diaries: Red Ambassador to the Court of St James's, 1932–1943",
+      "author": "Gabriel Gorodetsky (ed.)",
+      "date": "2015",
+      "url_or_id": "Yale University Press",
+      "locator": "마이스키 런던 11년 일기 원문 발췌·시코르스키 협정·영소 동맹 교섭 내막 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The Maisky Diaries: Red Ambassador to the Court of St James's, 1932–1943",
+        "작성 주체": "Gabriel Gorodetsky (ed.)",
+        "작성일": "2015",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "마이스키 런던 11년 일기 원문 발췌·시코르스키 협정·영소 동맹 교섭 내막 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Vyshinsky: Stalin's Prosecutor / The Great Terror",
+      "author": "Arkady Vaksberg / Robert Conquest",
+      "date": "1990 / 1990",
+      "url_or_id": "Grove Weidenfeld / Oxford Univ. Press",
+      "locator": "비신스키 모스크바 재판·라트비아/루마니아 개입·뉘른베르크 카틴 은폐 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Vyshinsky: Stalin's Prosecutor / The Great Terror",
+        "작성 주체": "Arkady Vaksberg / Robert Conquest",
+        "작성일": "1990 / 1990",
+        "URL 또는 식별자": "Grove Weidenfeld / Oxford Univ. Press",
+        "페이지·표·문서번호": "비신스키 모스크바 재판·라트비아/루마니아 개입·뉘른베르크 카틴 은폐 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Soviet Home Front, 1941–1945 / Accounting for War",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991 / 1996",
+      "url_or_id": "Longman / Cambridge Univ. Press",
+      "locator": "우스티노프(무기)·반니코프(탄약)·말리셰프(전차)·샤후린(항공) 전시 군수 총생산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Accounting for War",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991 / 1996",
+        "URL 또는 식별자": "Longman / Cambridge Univ. Press",
+        "페이지·표·문서번호": "우스티노프(무기)·반니코프(탄약)·말리셰프(전차)·샤후린(항공) 전시 군수 총생산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Stalin's Guerrillas: Soviet Partisans in World War II",
+      "author": "Kenneth Slepyan",
+      "date": "2006",
+      "url_or_id": "University Press of Kansas",
+      "locator": "포노마렌코 중앙파르티잔운동본부(ЦШПД)·레일 전쟁·콘서트 작전·AK 충돌 아카이브 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Stalin's Guerrillas: Soviet Partisans in World War II",
+        "작성 주체": "Kenneth Slepyan",
+        "작성일": "2006",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "포노마렌코 중앙파르티잔운동본부(ЦШПД)·레일 전쟁·콘서트 작전·AK 충돌 아카이브 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "When Titans Clashed / Лев Мехлис: Тени вождя",
+      "author": "David M. Glantz, Jonathan M. House / Yu. V. Rubtsov",
+      "date": "1995 / 1999",
+      "url_or_id": "Univ. Press of Kansas / Veche",
+      "locator": "메흘리스 총정치국장·1942.5 케르치 반도 참패 책임·스탈린 질책 전문 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "When Titans Clashed / Лев Мехлис: Тени вождя",
+        "작성 주체": "David M. Glantz, Jonathan M. House / Yu. V. Rubtsov",
+        "작성일": "1995 / 1999",
+        "URL 또는 식별자": "Univ. Press of Kansas / Veche",
+        "페이지·표·문서번호": "메흘리스 총정치국장·1942.5 케르치 반도 참패 책임·스탈린 질책 전문 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "SMERSH: Stalin's Secret Weapon",
+      "author": "Vadim J. Birstein",
+      "date": "2011",
+      "url_or_id": "Biteback Publishing",
+      "locator": "아바쿠모프 스메르시 창설·180건+ 무선 역공작·포로 여과·발렌베리 사건·1954 처형 아카이브 연구 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "SMERSH: Stalin's Secret Weapon",
+        "작성 주체": "Vadim J. Birstein",
+        "작성일": "2011",
+        "URL 또는 식별자": "Biteback Publishing",
+        "페이지·표·문서번호": "아바쿠모프 스메르시 창설·180건+ 무선 역공작·포로 여과·발렌베리 사건·1954 처형 아카이브 연구 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Special Tasks: The Memoirs of an Unwanted Witness — A Soviet Spymaster",
+      "author": "Pavel Sudoplatov, Anatoli Sudoplatov (with Jerrold & Leona Schecter)",
+      "date": "1994",
+      "url_or_id": "Little, Brown and Company",
+      "locator": "수도플라토프 NKVD 제4국·모나스티르/베레지노 기만작전·'부서 S' 핵첩보 회고 (서방 핵과학자 진술 비판적 검토 병기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Special Tasks: The Memoirs of an Unwanted Witness — A Soviet Spymaster",
+        "작성 주체": "Pavel Sudoplatov, Anatoli Sudoplatov (with Jerrold & Leona Schecter)",
+        "작성일": "1994",
+        "URL 또는 식별자": "Little, Brown and Company",
+        "페이지·표·문서번호": "수도플라토프 NKVD 제4국·모나스티르/베레지노 기만작전·'부서 S' 핵첩보 회고 (서방 핵과학자 진술 비판적 검토 병기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "The Diary of Georgi Dimitrov, 1933–1949",
+      "author": "Ivo Banac (ed.)",
+      "date": "2003",
+      "url_or_id": "Yale University Press",
+      "locator": "디미트로프 코민테른 일기 원전·1939~41 노선 전환·1943 코민테른 해산·동유럽 전략 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "The Diary of Georgi Dimitrov, 1933–1949",
+        "작성 주체": "Ivo Banac (ed.)",
+        "작성일": "2003",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "디미트로프 코민테른 일기 원전·1939~41 노선 전환·1943 코민테른 해산·동유럽 전략 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "Alexandra Kollontai: A Biography / Дипломатические дневники 1922–1940",
+      "author": "Cathy Porter / A. M. Kollontai",
+      "date": "1980 / 2001",
+      "url_or_id": "Virago / Academia",
+      "locator": "콜론타이 주스웨덴 공사/대사·1940 겨울전쟁 중재·1944 파시키비 휴전 교섭 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "Alexandra Kollontai: A Biography / Дипломатические дневники 1922–1940",
+        "작성 주체": "Cathy Porter / A. M. Kollontai",
+        "작성일": "1980 / 2001",
+        "URL 또는 식별자": "Virago / Academia",
+        "페이지·표·문서번호": "콜론타이 주스웨덴 공사/대사·1940 겨울전쟁 중재·1944 파시키비 휴전 교섭 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S13",
+      "title": "Stalin and the Bomb: The Soviet Union and Atomic Energy, 1939–1956",
+      "author": "David Holloway",
+      "date": "1994",
+      "url_or_id": "Yale University Press",
+      "locator": "반니코프 제1총국(ПГУ) 및 수도플라토프 '부서 S' 핵첩보 평가·서방 물리학자 논란 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S13",
+        "문서명 / 저작물": "Stalin and the Bomb: The Soviet Union and Atomic Energy, 1939–1956",
+        "작성 주체": "David Holloway",
+        "작성일": "1994",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "반니코프 제1총국(ПГУ) 및 수도플라토프 '부서 S' 핵첩보 평가·서방 물리학자 논란 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S14",
+      "title": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+      "author": "G. F. Krivosheev (ed.)",
+      "date": "1993 / 1997",
+      "url_or_id": "Voenizdat / Greenhill Books",
+      "locator": "1942.5 케르치 반도 크림 전선군 공식 손실 통계(176,566명) 원문 대조 대상",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S14",
+        "문서명 / 저작물": "Гриф секретности снят (Soviet Casualties and Combat Losses in the Twentieth Century)",
+        "작성 주체": "G. F. Krivosheev (ed.)",
+        "작성일": "1993 / 1997",
+        "URL 또는 식별자": "Voenizdat / Greenhill Books",
+        "페이지·표·문서번호": "1942.5 케르치 반도 크림 전선군 공식 손실 통계(176,566명) 원문 대조 대상",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S15",
+      "title": "Государственная власть СССР. Высшие органы власти и управления и их руководители (1923–1991)",
+      "author": "V. I. Ivkin (ed.) / GARF·RGASPI",
+      "date": "1999",
+      "url_or_id": "ROSSPEN (Москва)",
+      "locator": "Part 2 수록 15명 공식 인민위원·대사·국장 임면 일자·서훈·복권 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S15",
+        "문서명 / 저작물": "Государственная власть СССР. Высшие органы власти и управления и их руководители (1923–1991)",
+        "작성 주체": "V. I. Ivkin (ed.) / GARF·RGASPI",
+        "작성일": "1999",
+        "URL 또는 식별자": "ROSSPEN (Москва)",
+        "페이지·표·문서번호": "Part 2 수록 15명 공식 인민위원·대사·국장 임면 일자·서훈·복권 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGASPI · NARA · IWM 초상화 컬렉션",
+      "author": "RGAKFD / RGASPI / NARA / IWM / BArch",
+      "date": "1935~1945",
+      "url_or_id": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 2 수록 15명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGASPI · NARA · IWM 초상화 컬렉션",
+        "작성 주체": "RGAKFD / RGASPI / NARA / IWM / BArch",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 2 수록 15명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "이브 식별자: 미확인 (RGAKFD / RGASPI / GARF 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S6], [P1-S7], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S3], [P1-S11], [P"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S1], [P1-S2], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "별자: 미확인 (RGAKFD / TsAMO RF / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "별자: 미확인 (RGAKFD / TsAMO RF / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-932)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S6], [P2-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S1], [P2-S6], [P2"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S6], [P2-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGASPI 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S1], [P2-S6], [P2"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": "아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / 벨라루스 국립아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S7], [P2-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "상화 아카이브 식별자: 미확인 (RGAKFD / TsAMO RF 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S1], [P2-S8]\n\n##"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": "아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / FSB 중앙아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S1], [P2-S9], [P2"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / SVR·FSB 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S10], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / RGASPI 코민테른 아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S11]\n\n## 3.10 알렉산"
+    },
+    {
+      "doc_id": "SU_08-political-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_08-political-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1jJbO3B9ygpUGpnUdzANAFv02t5OBIPYUrvbPBgOGofQ/edit"
+      },
+      "kind": "primary_source_check",
+      "match": "아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / 스웨덴 국립아카이브 대조 필요 — ISSUE-935)\n\n- 출처 식별: [P2-S2], [P2-S12]\n\n#"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-929",
+      "doc_id": "SU_08-political-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_08-political-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Dlw6NGlmh9mPXCiHZ3-QjDKw-psKzQz4eZtWovFBLzQ/edit"
+      }
+    }
+  ]
+}

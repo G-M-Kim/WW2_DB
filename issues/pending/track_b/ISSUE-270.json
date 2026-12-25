@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-270",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_20-army-doctrine",
+  "topic": "프랑스 육군 공식 교범 IGU 1921·1936(S1) 원문 조항 번호 및 페이지 대조",
+  "detail": "1921-10-06 임시교범 및 1936-08-12 개정 교범의 '방법론적 전투(Bataille conduite)'·연속 전선·독립 기갑돌파 부정 조항을 메타데이터·2차 학술 인용(S2·S3) 기준으로 수록",
+  "method": "SHD Vincennes 소장 Charles-Lavauzelle 공식 교범 원문 직접 열람으로 조항 번호·인용 페이지 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-270_verified.md"
+}

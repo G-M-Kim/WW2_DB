@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-408",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_20-army-doctrine",
+  "topic": "1940~1944년 배틀 스쿨 수료 인원·WOSB 장교 선발 합격률·우편 검열 사기 지수 및 1944년 보병 인력 고갈 추이 대조",
+  "detail": "1942년 북아프리카 사기 저하 vs 1944년 노르망디 사기 관리·제59보병사단 해체 등 보병 보충 인력 고갈 및 배틀 스쿨/WOSB 정량 통계 2차 인용 수록",
+  "method": "Timothy Harrison Place(S6) 및 Jonathan Fennell(S7) 원문 통계표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/20-army-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/20-army-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-408_verified.md"
+}

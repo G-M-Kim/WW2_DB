@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-491",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_07-combat-personnel_part1",
+  "topic": "팔레즈 포위망·클라크 로마 선회·필리핀 클라크 비행장·비스카리/다하우 보복 사건 사료 교차검증",
+  "detail": "팔레즈 탈출 독일군 2~5만 명 및 정지 책임 대립(브래들리 vs 패튼), 1941-12-08 필리핀 FEAF 지상 피격 책임(맥아더 vs 브레레턴), 1943-07 비스카리 포로 학살 73명, 1945-04-29 다하우 SS 보복 사살 35~50명(Whitaker 보고서) vs 100명+ 주장, 1942년 케손 50만 달러 공문서",
+  "method": "전후 장성 회고록 간 책임 공방 및 목격담 과장을 1차 작전명령서·군법회의 기록·Whitaker 감찰 보고서 원문 대조로 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-491_verified.md"
+}

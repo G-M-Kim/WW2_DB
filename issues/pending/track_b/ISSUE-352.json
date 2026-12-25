@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-352",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_08-political-personnel_part1",
+  "topic": "1940-05 전시내각 평화논쟁·1942 크립스 사절단·1943 벵골 기근·1945 소련 포로 송환 원문 대조",
+  "detail": "1940-05-25~28 핼리팩스 평화타진 전시내각 회의록(CAB 65/13), 1942-03~04 크립스 인도 독립 각서, 1943년 벵골 대기근 선박 배정 내각 회의록 및 1945년 이든 소련 포로 송환(킬홀 작전) 외무부 지침 원문 미대조",
+  "method": "TNA Kew(CAB 65/13·CAB 66·FO 371·PREM 4) 1차 공문서 원문 직접 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-352_verified.md"
+}

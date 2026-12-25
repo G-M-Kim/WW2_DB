@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-115",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_13-historical-place-names",
+  "topic": "동부전선 점령지(오스트란트·우크라이나 제국판무관부·폴란드 총독부) 단명 독일화 지명 교차 정비",
+  "detail": "Lemberg↔Lviv, Reval↔Tallinn, Dorpat↔Tartu, Hegewald 등 비본토 동부 점령지 내 독일화 지명 수록 경계를 DE_14-territory 및 SU_13-historical-place-names와 교차 정비 대기",
+  "method": "DE_14-territory 및 SU_13 작성 시 점령지 지명 경계·상호 참조 동기화 수행",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/germany/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-115_verified.md"
+}

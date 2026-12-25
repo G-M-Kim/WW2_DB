@@ -1,0 +1,335 @@
+{
+  "doc_id": "DE_14-territory",
+  "seq": 14,
+  "track": "B",
+  "country_slug": "germany",
+  "github_path": "germany/14-territory.md",
+  "generated_at": "2026-12-25T15:39:42Z",
+  "source_parts": [
+    {
+      "title": "DE_14-territory",
+      "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit",
+      "doc_last_modified": "2026-12-16",
+      "sha256": "59564a685ee90865"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-116",
+      "doc_id": "DE_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-116] S1(Statistisches Jahrbuch für das Deutsche Reich 1938~1942) 및 S2(Reichsgesetzblatt 1938~1941) 원문 직접 열람을 통한 호수·발령 쪽수·행정구역별 면적 소수점 단위 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-117",
+      "doc_id": "DE_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-117] 오스트란트 국가판무관부(RKO) 및 동부전선 국방군 후방 작전지역의 월별 민정-군정 경계 이관(1941-07 ~ 1943-12)에 따른 시점별 정확한 km² 변동치 MGFA 원문(S5 Bd. 5/1·5/2) 페이지 단위 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-118",
+      "doc_id": "DE_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-118] 1943-09 이후 북이탈리아 OZAK(류블랴나 주·이스트리아 경계) 및 그리스 구 이탈리아 점령지 인수 직후 독일군 직접 관할 면적의 세부 행정구역별 합산 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-119",
+      "doc_id": "DE_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-119] 1945년 포츠담 협정 직후 오데르-나이세 선 서안 슈체친(Stettin) 일대 경계 확정(1945-09 슈베린 협정 등) 및 자르(Saar) 1946~1947년 프랑스 군정 경계 조정 전후의 정확한 면적 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Statistisches Jahrbuch für das Deutsche Reich (1938, 1939/40, 1941/42)",
+      "author": "Statistisches Reichsamt (독일 제국통계청)",
+      "date": "1938 ~ 1942",
+      "url_or_id": "Reichsamt 공식 연감 (Gebietseinteilung 및 Volkszählung 1939-05-17 편)",
+      "locator": "원문 세부 페이지·표 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Statistisches Jahrbuch für das Deutsche Reich (1938, 1939/40, 1941/42)",
+        "작성 주체": "Statistisches Reichsamt (독일 제국통계청)",
+        "작성일": "1938 ~ 1942",
+        "URL 또는 식별자": "Reichsamt 공식 연감 (Gebietseinteilung 및 Volkszählung 1939-05-17 편)",
+        "페이지·표·문서번호": "원문 세부 페이지·표 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Reichsgesetzblatt (RGBl.), Teil I (1938~1941 합병·보호령·포고령)",
+      "author": "독일 제국 내무부",
+      "date": "1938 ~ 1941",
+      "url_or_id": "RGBl. 1938 I (오스트리아·주데텐), 1939 I (보호령·메멜·동부합병·총독부), 1940 I (오이펜-말메디)",
+      "locator": "원문 호수·정확한 쪽수 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Reichsgesetzblatt (RGBl.), Teil I (1938~1941 합병·보호령·포고령)",
+        "작성 주체": "독일 제국 내무부",
+        "작성일": "1938 ~ 1941",
+        "URL 또는 식별자": "RGBl. 1938 I (오스트리아·주데텐), 1939 I (보호령·메멜·동부합병·총독부), 1940 I (오이펜-말메디)",
+        "페이지·표·문서번호": "원문 호수·정확한 쪽수 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Trial of the Major War Criminals before the International Military Tribunal (Blue Series)",
+      "author": "국제군사재판소 (IMT, 뉘른베르크)",
+      "date": "1947 ~ 1949",
+      "url_or_id": "IMT Blue Series (점령지 통치·합병 증거문서군)",
+      "locator": "원문 권·문서번호 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Trial of the Major War Criminals before the International Military Tribunal (Blue Series)",
+        "작성 주체": "국제군사재판소 (IMT, 뉘른베르크)",
+        "작성일": "1947 ~ 1949",
+        "URL 또는 식별자": "IMT Blue Series (점령지 통치·합병 증거문서군)",
+        "페이지·표·문서번호": "원문 권·문서번호 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Convention (IV) respecting the Laws and Customs of War on Land (헤이그 육전규칙, 제42~56조)",
+      "author": "제2차 헤이그 평화회의",
+      "date": "1907-10-18",
+      "url_or_id": "ICRC International Humanitarian Law Treaties Database",
+      "locator": "Annex, Section III, Articles 42-56",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Convention (IV) respecting the Laws and Customs of War on Land (헤이그 육전규칙, 제42~56조)",
+        "작성 주체": "제2차 헤이그 평화회의",
+        "작성일": "1907-10-18",
+        "URL 또는 식별자": "ICRC International Humanitarian Law Treaties Database",
+        "페이지·표·문서번호": "Annex, Section III, Articles 42-56",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/1 & 5/2: Organisation und Mobilisierung des deutschen Machtbereichs",
+      "author": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+      "date": "1988 / 1999",
+      "url_or_id": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06232-3 / 3-421-06499-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Das Deutsche Reich und der Zweite Weltkrieg, Bd. 5/1 & 5/2: Organisation und Mobilisierung des deutschen Machtbereichs",
+        "작성 주체": "Militärgeschichtliches Forschungsamt (MGFA — Bernhard R. Kroener, Rolf-Dieter Müller, Hans Umbreit)",
+        "작성일": "1988 / 1999",
+        "URL 또는 식별자": "Deutsche Verlags-Anstalt (DVA), ISBN 3-421-06232-3 / 3-421-06499-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Hitler's Empire: How the Nazis Ruled Europe",
+      "author": "Mark Mazower",
+      "date": "2008",
+      "url_or_id": "Penguin Press, ISBN 978-1-59420-188-2",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Hitler's Empire: How the Nazis Ruled Europe",
+        "작성 주체": "Mark Mazower",
+        "작성일": "2008",
+        "URL 또는 식별자": "Penguin Press, ISBN 978-1-59420-188-2",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "A World at Arms: A Global History of World War II",
+      "author": "Gerhard L. Weinberg",
+      "date": "1994 (2nd ed. 2005)",
+      "url_or_id": "Cambridge University Press, ISBN 978-0-521-61826-7",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "A World at Arms: A Global History of World War II",
+        "작성 주체": "Gerhard L. Weinberg",
+        "작성일": "1994 (2nd ed. 2005)",
+        "URL 또는 식별자": "Cambridge University Press, ISBN 978-0-521-61826-7",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Third Reich in Power / The Third Reich at War",
+      "author": "Richard J. Evans",
+      "date": "2005 / 2008",
+      "url_or_id": "Penguin Press, ISBN 978-1-59420-074-8 / 978-1-59420-206-3",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Third Reich in Power / The Third Reich at War",
+        "작성 주체": "Richard J. Evans",
+        "작성일": "2005 / 2008",
+        "URL 또는 식별자": "Penguin Press, ISBN 978-1-59420-074-8 / 978-1-59420-206-3",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Declaration Regarding the Defeat of Germany (베를린 선언) 및 Protocol of the Proceedings of the Berlin (Potsdam) Conference",
+      "author": "미·영·소·프 4대 연합국 / 포츠담 회담 3국",
+      "date": "1945-06-05 / 1945-08-02",
+      "url_or_id": "Foreign Relations of the United States (FRUS): Conference of Berlin (Potsdam) 1945, Vol. II",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Declaration Regarding the Defeat of Germany (베를린 선언) 및 Protocol of the Proceedings of the Berlin (Potsdam) Conference",
+        "작성 주체": "미·영·소·프 4대 연합국 / 포츠담 회담 3국",
+        "작성일": "1945-06-05 / 1945-08-02",
+        "URL 또는 식별자": "Foreign Relations of the United States (FRUS): Conference of Berlin (Potsdam) 1945, Vol. II",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Protocol between the Governments of the United States, the United Kingdom, and the Soviet Union on the Zones of Occupation in Germany (런던 의정서 및 개정안)",
+      "author": "유럽자문위원회 (EAC)",
+      "date": "1944-09-12 / 1944-11-14 / 1945-07-26",
+      "url_or_id": "UNTS / FRUS 1944~1945",
+      "locator": "원문 문서번호·페이지 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "DE_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1VCobdDUxpgVXzYdbfygPDnC08l8wAhboRjlesJaLfqQ/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Protocol between the Governments of the United States, the United Kingdom, and the Soviet Union on the Zones of Occupation in Germany (런던 의정서 및 개정안)",
+        "작성 주체": "유럽자문위원회 (EAC)",
+        "작성일": "1944-09-12 / 1944-11-14 / 1945-07-26",
+        "URL 또는 식별자": "UNTS / FRUS 1944~1945",
+        "페이지·표·문서번호": "원문 문서번호·페이지 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

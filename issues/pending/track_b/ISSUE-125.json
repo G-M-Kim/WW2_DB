@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-125",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_16-industrial-centers-start",
+  "topic": "USSBS(S1)·Wagenführ(S3) 1939-09 개전 시점 권역별 전략품목 생산 비중(%) 1차 대조",
+  "detail": "루르(석탄 65~70%·조강 60~70%), 자르(조강 10~11%), 서부 상실레지아(석탄 13~14%), 보헤미아-모라비아(조강 7~9%), 슈바인푸르트(볼베어링 45~55%) 등 점유율을 2차 인용 상태로 수록",
+  "method": "USSBS Report No. 3 및 지역별·산업별 부록 보고서·DIW(S3) 원문 통계표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-125_verified.md"
+}

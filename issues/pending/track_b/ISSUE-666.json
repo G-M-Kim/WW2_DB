@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-666",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_11-military-industry_part1",
+  "topic": "Part 1 핵심 산업 통계 편차(나카지마 엔진 36,400 vs 46,000기, 전시 트럭 연도별 생산 원표, 1944-12 도난카이 지진 대 B-29 폭격 손실 분리) 교차검증",
+  "detail": "나카지마 엔진 총생산(36,400 vs 46,000기), 전시 항공기 총계(69,888 vs 76,320기), 전시 트럭(1941 정점 4.2~4.65만 대 vs 1944 2.1만 대), 도난카이 지진 vs B-29 폭격 손실 비중 편차",
+  "method": "집계 시작 시점·시제/부품 포함 기준 및 USSBS·《전사총서》 1차 통계 원표 직접 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/japan/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-666_verified.md"
+}

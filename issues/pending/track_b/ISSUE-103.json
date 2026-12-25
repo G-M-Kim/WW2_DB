@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-103",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_11-military-industry_part1",
+  "topic": "마이바흐(Maybach) 설계 전차·반궤도 엔진 본사 생산분 대 외부 면허생산분 정밀 구분",
+  "detail": "1939~45년 마이바흐 설계 엔진 총 약 14만 기 이상 중 프리드리히스하펜 본사 생산분 대 1944-04 폭격 이후 Auto Union·Nordbau·Krupp 외부 면허생산분 정확한 수량 구분 미확인",
+  "method": "HWA Wa Prüf 6 엔진 인수표 및 USSBS Motor Vehicles/Tank Industry Report 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/germany/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-103_verified.md"
+}

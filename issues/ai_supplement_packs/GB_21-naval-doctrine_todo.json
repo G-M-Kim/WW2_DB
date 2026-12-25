@@ -1,0 +1,315 @@
+{
+  "doc_id": "GB_21-naval-doctrine",
+  "seq": 65,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "211058adefed9cc1"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-410",
+      "doc_id": "GB_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "linked_sources": [
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-410] 영국 국립문서보관소(TNA Kew: ADM 186 / ADM 239 — S2)의 1925/1930년대 《Naval War Manual》(CB 973) 및 1931·1939년 《Fighting Instructions》 원문 직접 열람을 통한 야간전·분함대 전술·항모 감속 교리 원문 조항 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-411",
+      "doc_id": "GB_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "linked_sources": [
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-411] Patrick Beesly(S6) 및 TNA ADM 223(OIC 문서군) 원문 대조를 통한 1941~1943년 OIC 잠수함 추적실의 Ultra 우회항로(Evasive Routing) 성공률 통계 및 1942-07-04 PQ-17 해산 명령 당시 전문 발송 시각·OIC 상황평가 원문 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-412",
+      "doc_id": "GB_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "linked_sources": [
+        "S8",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-412] Malcolm Llewellyn-Jones(S8)·Marc Milner(S5) 및 해군성 작전연구단(DNOR, TNA ADM 219) 원문 대조를 통한 패트릭 블래킷의 '대형 호송선단(60~100척) 피격률 감소' 수학 보고서 원문 수치 및 리버풀 WATU 수료 인원·토버모리(HMS Western Isles) 훈련 척수 1차 확인 필요."
+    },
+    {
+      "issue_id": "ISSUE-413",
+      "doc_id": "GB_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "linked_sources": [
+        "S9"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-413] David Hobbs(S9) 및 TNA ADM 199(영국 태평양함대 TF 57 작전보고서) 원문 대조를 통한 1945년 오키나와 사키시마 작전 중 장갑항모 4척의 가미카제 피격 후 비행갑판 복구 소요 시간(분/시간), Fleet Train 원양 해상보급 연료·탄약 톤수 정밀 통계 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The War at Sea 1939–1945 (Vol. I–III, History of the Second World War, UK Military Series)",
+      "author": "S. W. Roskill (Cabinet Office Historical Section)",
+      "date": "1954 ~ 1961",
+      "url_or_id": "HMSO (London — 왕립해군 제2차 대전 전략·교리·작전 공식 전사)",
+      "locator": "원문 권·장·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The War at Sea 1939–1945 (Vol. I–III, History of the Second World War, UK Military Series)",
+        "작성 주체": "S. W. Roskill (Cabinet Office Historical Section)",
+        "작성일": "1954 ~ 1961",
+        "URL 또는 식별자": "HMSO (London — 왕립해군 제2차 대전 전략·교리·작전 공식 전사)",
+        "페이지·표·문서번호": "원문 권·장·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Naval War Manual (CB 973 / BR 1806) & Fighting Instructions (1931 / 1939) & Admiralty Naval Staff Appreciation / CAFOs",
+      "author": "Admiralty (The National Archives, TNA Kew)",
+      "date": "1925 ~ 1945",
+      "url_or_id": "TNA Kew ADM 1 / ADM 116 / ADM 186 / ADM 199 / ADM 239 문서군",
+      "locator": "원문 교범 조항·아카이브 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Naval War Manual (CB 973 / BR 1806) & Fighting Instructions (1931 / 1939) & Admiralty Naval Staff Appreciation / CAFOs",
+        "작성 주체": "Admiralty (The National Archives, TNA Kew)",
+        "작성일": "1925 ~ 1945",
+        "URL 또는 식별자": "TNA Kew ADM 1 / ADM 116 / ADM 186 / ADM 199 / ADM 239 문서군",
+        "페이지·표·문서번호": "원문 교범 조항·아카이브 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Engage the Enemy More Closely: The Royal Navy in the Second World War",
+      "author": "Correlli Barnett",
+      "date": "1991",
+      "url_or_id": "Hodder & Stoughton / W. W. Norton, ISBN 978-0-393-02918-5",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Engage the Enemy More Closely: The Royal Navy in the Second World War",
+        "작성 주체": "Correlli Barnett",
+        "작성일": "1991",
+        "URL 또는 식별자": "Hodder & Stoughton / W. W. Norton, ISBN 978-0-393-02918-5",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Rules of the Game: Jutland and British Naval Command (Andrew Gordon, 1996) & Old Friends, New Enemies (Arthur Marder, 1981)",
+      "author": "Andrew Gordon / Arthur J. Marder",
+      "date": "1996 / 1981",
+      "url_or_id": "John Murray / Oxford University Press (유틀란트 유산·지휘 철학·싱가포르 전략)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Rules of the Game: Jutland and British Naval Command (Andrew Gordon, 1996) & Old Friends, New Enemies (Arthur Marder, 1981)",
+        "작성 주체": "Andrew Gordon / Arthur J. Marder",
+        "작성일": "1996 / 1981",
+        "URL 또는 식별자": "John Murray / Oxford University Press (유틀란트 유산·지휘 철학·싱가포르 전략)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Battle of the Atlantic (및 North Atlantic Run, 1985)",
+      "author": "Marc Milner",
+      "date": "2003 (개정 2011)",
+      "url_or_id": "Tempus / History Press, ISBN 978-0-7524-6187-8 (호송 교리·지원전단·OR·Black May)",
+      "locator": "원문 세부 통계표·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Battle of the Atlantic (및 North Atlantic Run, 1985)",
+        "작성 주체": "Marc Milner",
+        "작성일": "2003 (개정 2011)",
+        "URL 또는 식별자": "Tempus / History Press, ISBN 978-0-7524-6187-8 (호송 교리·지원전단·OR·Black May)",
+        "페이지·표·문서번호": "원문 세부 통계표·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Very Special Intelligence: The Story of the Admiralty's Operational Intelligence Centre 1939–1945",
+      "author": "Patrick Beesly",
+      "date": "1977",
+      "url_or_id": "Hamish Hamilton (OIC 잠수함 추적실·Ultra 우회항로·PQ-17 지휘 분석)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Very Special Intelligence: The Story of the Admiralty's Operational Intelligence Centre 1939–1945",
+        "작성 주체": "Patrick Beesly",
+        "작성일": "1977",
+        "URL 또는 식별자": "Hamish Hamilton (OIC 잠수함 추적실·Ultra 우회항로·PQ-17 지휘 분석)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Air Power and the Royal Navy 1914–1945 (Geoffrey Till, 1979) & The Royal Navy and the Capital Ship in the Interwar Period (Joseph Moretz, 2002)",
+      "author": "Geoffrey Till / Joseph Moretz",
+      "date": "1979 / 2002",
+      "url_or_id": "Jane's Publishing / Frank Cass (장갑항모·FAA 이중관할·야간전·감속 교리)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Air Power and the Royal Navy 1914–1945 (Geoffrey Till, 1979) & The Royal Navy and the Capital Ship in the Interwar Period (Joseph Moretz, 2002)",
+        "작성 주체": "Geoffrey Till / Joseph Moretz",
+        "작성일": "1979 / 2002",
+        "URL 또는 식별자": "Jane's Publishing / Frank Cass (장갑항모·FAA 이중관할·야간전·감속 교리)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "The Royal Navy and Anti-Submarine Warfare 1917–49 (Malcolm Llewellyn-Jones, 2006) & A Game of Birds and Wolves (Simon Parkes, 2019 — WATU)",
+      "author": "Malcolm Llewellyn-Jones / Simon Parkes",
+      "date": "2006 / 2019",
+      "url_or_id": "Routledge / Hodder & Stoughton (ASDIC·WATU 워게임·토버모리 훈련)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "The Royal Navy and Anti-Submarine Warfare 1917–49 (Malcolm Llewellyn-Jones, 2006) & A Game of Birds and Wolves (Simon Parkes, 2019 — WATU)",
+        "작성 주체": "Malcolm Llewellyn-Jones / Simon Parkes",
+        "작성일": "2006 / 2019",
+        "URL 또는 식별자": "Routledge / Hodder & Stoughton (ASDIC·WATU 워게임·토버모리 훈련)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "The British Pacific Fleet: The Royal Navy's Most Powerful Strike Force",
+      "author": "David Hobbs",
+      "date": "2011",
+      "url_or_id": "Seaforth Publishing, ISBN 978-1-84832-048-2 (TF 57·Fleet Train 원양보급·장갑항모 가미카제 방어)",
+      "locator": "원문 세부 페이지·작전표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1ZRicj2mc6I3hibkntiglppn4eEjAd3TCFC0sGPR3Ja0/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "The British Pacific Fleet: The Royal Navy's Most Powerful Strike Force",
+        "작성 주체": "David Hobbs",
+        "작성일": "2011",
+        "URL 또는 식별자": "Seaforth Publishing, ISBN 978-1-84832-048-2 (TF 57·Fleet Train 원양보급·장갑항모 가미카제 방어)",
+        "페이지·표·문서번호": "원문 세부 페이지·작전표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

@@ -1,0 +1,474 @@
+{
+  "doc_id": "SU_11-military-industry",
+  "seq": 143,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/11-military-industry.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_11-military-industry",
+      "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "165267cbaa46f987"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-946",
+      "doc_id": "SU_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-946] (원문검증필요) S1~S16 수록 2차 인용 학술서(Barber/Harrison·Samuelson·Zaloga·Svirin·Shirokorad·Hardesty·Mukhin·Gordon·Bolotin·Rohwer·Kotkin·Overy·Weeks) 및 RGASPI Fond 644·RGAE 4대 군수인민위원회 원장의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-947",
+      "doc_id": "SU_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-947] (수치불일치) 1941~42 대동방 소개 기업·인원(1,523 vs 2,593 / 1,000만 vs 1,600만+), 제183공장 T-34 단독 출고(25,266 vs 25,914), 제92공장 화포 10만 문 세부 기종별 분해, 랜드리스 병목 품목별 정확한 점유율 및 베지먠라그·노동군 강제노동 투입 인원 1차 아카이브(RGAE·GARF) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-948",
+      "doc_id": "SU_11-military-industry",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-948] (아카이브검증필요) 수록 16개 핵심 국영 군수 거점(제183·ЧКЗ·УЗТМ·СТЗ·ГАЗ·제18·제21·제153·제22·제92·제172·이제프스크·뱌츠키예폴랴니·조선소·ММК/КМК)의 RGAKFD·기업 아카이브 공식 전시 생산라인 사진 식별자 및 촬영일 조회 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "The Soviet Home Front, 1941–1945: A Social and Economic History of the USSR in World War II",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991",
+      "url_or_id": "Longman",
+      "locator": "소련 국유 군수체계·1941 대동방 소개(1,523/2,593개)·GDP 대비 전시 군사비 비중 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945: A Social and Economic History of the USSR in World War II",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991",
+        "URL 또는 식별자": "Longman",
+        "페이지·표·문서번호": "소련 국유 군수체계·1941 대동방 소개(1,523/2,593개)·GDP 대비 전시 군사비 비중 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+      "author": "Mark Harrison",
+      "date": "1996",
+      "url_or_id": "Cambridge University Press",
+      "locator": "전시 군수 총생산 통계·ГАЗ/ЗИС·이제프스크·랜드리스 보완 비중 계량경제 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Accounting for War: Soviet Production, Employment, and the Defence Burden, 1940–1945",
+        "작성 주체": "Mark Harrison",
+        "작성일": "1996",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "전시 군수 총생산 통계·ГАЗ/ЗИС·이제프스크·랜드리스 보완 비중 계량경제 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 7: USSR)",
+      "author": "Mark Harrison (ed.)",
+      "date": "1998",
+      "url_or_id": "Cambridge University Press",
+      "locator": "7대 참전국 전시 GDP·군수생산·노동생산성 비교 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Economics of World War II: Six Great Powers in International Comparison (Ch. 7: USSR)",
+        "작성 주체": "Mark Harrison (ed.)",
+        "작성일": "1998",
+        "URL 또는 식별자": "Cambridge University Press",
+        "페이지·표·문서번호": "7대 참전국 전시 GDP·군수생산·노동생산성 비교 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Tankograd: The Formation of a Soviet Company Town / Soviet Tanks and Combat Vehicles",
+      "author": "Lennart Samuelson / Steven J. Zaloga, James Grandsen",
+      "date": "2011 / 1984",
+      "url_or_id": "Palgrave Macmillan / Arms and Armour",
+      "locator": "제183(우랄바곤)·ЧКЗ(탄코그라드)·УЗТМ·СТЗ·제112·제174 공장별 전차·자주포 출고 원장 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Tankograd: The Formation of a Soviet Company Town / Soviet Tanks and Combat Vehicles",
+        "작성 주체": "Lennart Samuelson / Steven J. Zaloga, James Grandsen",
+        "작성일": "2011 / 1984",
+        "URL 또는 식별자": "Palgrave Macmillan / Arms and Armour",
+        "페이지·표·문서번호": "제183(우랄바곤)·ЧКЗ(탄코그라드)·УЗТМ·СТЗ·제112·제174 공장별 전차·자주포 출고 원장 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Броневой щит Сталина / Танкоград (소련 전차산업사)",
+      "author": "M. N. Svirin / V. N. Komarov",
+      "date": "2006 / 2005",
+      "url_or_id": "Yauza / Chelyabinsk",
+      "locator": "제183·ЧКЗ·УЗТМ·СТЗ·ГАЗ 공장 소개 화차 수, T-34 제작 공수 단축(8,000→3,700인시) 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Броневой щит Сталина / Танкоград (소련 전차산업사)",
+        "작성 주체": "M. N. Svirin / V. N. Komarov",
+        "작성일": "2006 / 2005",
+        "URL 또는 식별자": "Yauza / Chelyabinsk",
+        "페이지·표·문서번호": "제183·ЧКЗ·УЗТМ·СТЗ·ГАЗ 공장 소개 화차 수, T-34 제작 공수 단축(8,000→3,700인시) 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Оружие победы / Энциклопедия отечественной артиллерии",
+      "author": "V. G. Grabin / A. B. Shirokorad",
+      "date": "1989 / 2000",
+      "url_or_id": "Politizdat / Harvest",
+      "locator": "고리키 제92공장 10만 문+·페름 제172공장 48,600문·제9공장·카츄샤 공장 생산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Оружие победы / Энциклопедия отечественной артиллерии",
+        "작성 주체": "V. G. Grabin / A. B. Shirokorad",
+        "작성일": "1989 / 2000",
+        "URL 또는 식별자": "Politizdat / Harvest",
+        "페이지·표·문서번호": "고리키 제92공장 10만 문+·페름 제172공장 48,600문·제9공장·카츄샤 공장 생산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Red Phoenix Rising / История отечественной авиапромышленности",
+      "author": "Von Hardesty, Ilya Grinberg / M. Yu. Mukhin",
+      "date": "2012 / 2006",
+      "url_or_id": "Univ. Press of Kansas / ROSSPEN",
+      "locator": "쿠이비셰프 제1/18·고리키 제21·노보시비르스크 제153·사라토프 제292·카잔 제22·엔진 제19/24/26 출고 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Red Phoenix Rising / История отечественной авиапромышленности",
+        "작성 주체": "Von Hardesty, Ilya Grinberg / M. Yu. Mukhin",
+        "작성일": "2012 / 2006",
+        "URL 또는 식별자": "Univ. Press of Kansas / ROSSPEN",
+        "페이지·표·문서번호": "쿠이비셰프 제1/18·고리키 제21·노보시비르스크 제153·사라토프 제292·카잔 제22·엔진 제19/24/26 출고 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Soviet Combat Aircraft of the Second World War (2 Vols.) / Ilyushin Il-2",
+      "author": "Yefim Gordon, Dmitriy Khazanov",
+      "date": "1998 / 2010",
+      "url_or_id": "Midland / Crowood",
+      "locator": "Il-2(제1·18·30공장 분담)·Yak·La·Pe-2·Tu-2·Li-2 공장별 생산량 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Soviet Combat Aircraft of the Second World War (2 Vols.) / Ilyushin Il-2",
+        "작성 주체": "Yefim Gordon, Dmitriy Khazanov",
+        "작성일": "1998 / 2010",
+        "URL 또는 식별자": "Midland / Crowood",
+        "페이지·표·문서번호": "Il-2(제1·18·30공장 분담)·Yak·La·Pe-2·Tu-2·Li-2 공장별 생산량 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Оружие Победы (소련 무기·소화기 산업사)",
+      "author": "V. N. Novikov (ed., 전 무기인민위 차관) / D. N. Bolotin",
+      "date": "1985 / 1995",
+      "url_or_id": "Mashinostroenie / Poligon",
+      "locator": "이제프스크 제74/622(1,110만 정+)·툴라·코브로프 제2·뱌츠키예폴랴니 제367공장 전시 생산 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Оружие Победы (소련 무기·소화기 산업사)",
+        "작성 주체": "V. N. Novikov (ed., 전 무기인민위 차관) / D. N. Bolotin",
+        "작성일": "1985 / 1995",
+        "URL 또는 식별자": "Mashinostroenie / Poligon",
+        "페이지·표·문서번호": "이제프스크 제74/622(1,110만 정+)·툴라·코브로프 제2·뱌츠키예폴랴니 제367공장 전시 생산 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Ижевский оружейный завод в годы Великой Отечественной войны",
+      "author": "우드무르티야 국립아카이브·이제프스크 시사",
+      "date": "2005",
+      "url_or_id": "Izhevsk",
+      "locator": "이제프스크 제74·제622공장 분리 경위 및 일일 12,000정 소총 출고 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Ижевский оружейный завод в годы Великой Отечественной войны",
+        "작성 주체": "우드무르티야 국립아카이브·이제프스크 시사",
+        "작성일": "2005",
+        "URL 또는 식별자": "Izhevsk",
+        "페이지·표·문서번호": "이제프스크 제74·제622공장 분리 경위 및 일일 12,000정 소총 출고 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Stalin's Ocean-going Fleet / Судостроение СССР в годы ВОВ",
+      "author": "Jürgen Rohwer, Mikhail Monakov / V. P. Kuzin",
+      "date": "2001 / 1996",
+      "url_or_id": "Frank Cass / Sudostroenie",
+      "locator": "레닌그라드 제189/190/194·니콜라예프 상실·몰로톱스크 제402·콤소몰스크 제199 전시 건조·수리 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Stalin's Ocean-going Fleet / Судостроение СССР в годы ВОВ",
+        "작성 주체": "Jürgen Rohwer, Mikhail Monakov / V. P. Kuzin",
+        "작성일": "2001 / 1996",
+        "URL 또는 식별자": "Frank Cass / Sudostroenie",
+        "페이지·표·문서번호": "레닌그라드 제189/190/194·니콜라예프 상실·몰로톱스크 제402·콤소몰스크 제199 전시 건조·수리 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "Magnetic Mountain: Stalinism as a Civilization / ММК в годы войны",
+      "author": "Stephen Kotkin / V. N. Eliseeva",
+      "date": "1995 / 2005",
+      "url_or_id": "Univ. of California Press / Magnitogorsk",
+      "locator": "마그니토고르스크(ММК) 평로 장갑강 용해·쿠즈네츠크(КМК) 전시 전차 절반·포탄 1/3 강철 공급 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "Magnetic Mountain: Stalinism as a Civilization / ММК в годы войны",
+        "작성 주체": "Stephen Kotkin / V. N. Eliseeva",
+        "작성일": "1995 / 2005",
+        "URL 또는 식별자": "Univ. of California Press / Magnitogorsk",
+        "페이지·표·문서번호": "마그니토고르스크(ММК) 평로 장갑강 용해·쿠즈네츠크(КМК) 전시 전차 절반·포탄 1/3 강철 공급 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "Why the Allies Won / Wages of Destruction",
+      "author": "Richard Overy / Adam Tooze",
+      "date": "1995 / 2006",
+      "url_or_id": "Jonathan Cape / Allen Lane",
+      "locator": "소련 vs 나치 독일 전시 군수 총생산량(전차·항공기·화포) 및 생산성 비교 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "Why the Allies Won / Wages of Destruction",
+        "작성 주체": "Richard Overy / Adam Tooze",
+        "작성일": "1995 / 2006",
+        "URL 또는 식별자": "Jonathan Cape / Allen Lane",
+        "페이지·표·문서번호": "소련 vs 나치 독일 전시 군수 총생산량(전차·항공기·화포) 및 생산성 비교 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II",
+      "author": "Albert L. Weeks",
+      "date": "2004",
+      "url_or_id": "Lexington Books",
+      "locator": "미·영 랜드리스 110억 달러·트럭 40만+·기관차 1,900·알루미늄 32.8만 톤·폭약·식량 세부 인도 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "Russia's Life-Saver: Lend-Lease Aid to the U.S.S.R. in World War II",
+        "작성 주체": "Albert L. Weeks",
+        "작성일": "2004",
+        "URL 또는 식별자": "Lexington Books",
+        "페이지·표·문서번호": "미·영 랜드리스 110억 달러·트럭 40만+·기관차 1,900·알루미늄 32.8만 톤·폭약·식량 세부 인도 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "Государственный Комитет Обороны СССР (RGASPI Fond 644) & RGAE 군수인민위 원장",
+      "author": "RGASPI / RGAE (러시아 국립경제아카이브)",
+      "date": "1941~1945",
+      "url_or_id": "RGASPI Fond 644 · RGAE (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "4대 군수인민위원회 공장 소개 결의 및 연도별 공장 출고 1차 원장 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "Государственный Комитет Обороны СССР (RGASPI Fond 644) & RGAE 군수인민위 원장",
+        "작성 주체": "RGASPI / RGAE (러시아 국립경제아카이브)",
+        "작성일": "1941~1945",
+        "URL 또는 식별자": "RGASPI Fond 644 · RGAE (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "4대 군수인민위원회 공장 소개 결의 및 연도별 공장 출고 1차 원장 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · 우랄바곤·ММК 기업 아카이브",
+      "author": "RGAKFD / UVZ / MMK",
+      "date": "1941~1945",
+      "url_or_id": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "탄코그라드·우랄바곤자보드·베지먠카·이제프스크·ММК 전시 생산라인 공식 사진 식별자 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_11-military-industry",
+        "drive_url": "https://docs.google.com/document/d/1jkoqj3noi3xVA6e4j6N6HYlrR2tHUsNhuot7SGRgUzU/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · 우랄바곤·ММК 기업 아카이브",
+        "작성 주체": "RGAKFD / UVZ / MMK",
+        "작성일": "1941~1945",
+        "URL 또는 식별자": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "탄코그라드·우랄바곤자보드·베지먠카·이제프스크·ММК 전시 생산라인 공식 사진 식별자 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

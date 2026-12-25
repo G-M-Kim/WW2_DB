@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-037",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "독일 해군(Kriegsmarine) 전 함종 총 취역·총 손실 및 연합국 해군 건조량 비교 종합표 교차검증",
+  "detail": "독일 전함 4·항모 0·순양함 12·구축함 40·어뢰정 48·U-Boot 1,150~1,162척 등 총 취역·손실 규모와 미·영 연합국 해군 비교 통계 원표 대조 미완료",
+  "method": "OKM·BA-MA 건조 원장 및 Roskill·Morison·Gröner 공식 비교 원표 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-037_verified.md"
+}

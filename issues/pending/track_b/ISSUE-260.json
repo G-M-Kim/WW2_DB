@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-260",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "FR_17-industrial-centers-end",
+  "topic": "1945-05 시점 null 유지 항목(해외 식민지 공업거점군 및 이수아르 SCAL·리모주 분산 신설 거점) 독립 가동률·고용 검증",
+  "detail": "북아프리카·뉴칼레도니아(연합군 합류 가동) 대 인도차이나(1945-03 일본 쿠데타·폭격 마비) 양극화 및 전시 부분 가동된 이수아르 SCAL·리모주 분산공장의 1945-05 독립 가동률·고용 1차 통계 미확정으로 RUBRIC null 유지",
+  "method": "ANOM/CAOM·SHD·INSEE 1차 아카이브 확인 후 점수 확정 또는 null 유지 최종 판정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/france/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-260_verified.md"
+}

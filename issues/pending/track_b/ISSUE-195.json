@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-195",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_05-infantry-equipment_part3",
+  "topic": "비르 하케임 지뢰(약 5만 발)·재건군 미 랜드리스 장구류/SCR 무전기 및 SOE/OSS FFI 공수 투하·실회수 총량 대조",
+  "detail": "비르 하케임 영국 지뢰 약 50,000발 매설, 재건군 8~11개 사단 M1 철모·SCR-300/536·M9A1·화염방사기 인도 통계, 및 FFI 공수 수류탄(60~70만+발)·폭약 수백 톤의 투하(Dropped) vs 실회수(Recovered) 기준 편차",
+  "method": "영국 SOE(UK TNA HS 6)·미국 OSS·BCRA 개별 기록 및 NARA Lend-Lease·SHD 1차 원장 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/france/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-195_verified.md"
+}

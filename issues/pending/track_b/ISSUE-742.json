@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-742",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part4",
+  "topic": "이탈리아 잠수함 총 보유·상실 척수, BETASOM·에이스 격침 톤수, 독일 접수 총수 및 Regia Marina 총 전사자 대조",
+  "detail": "이탈리아 잠수함 개전 보유(113~117척)·휴전 전 상실(85~88척) vs 전 기간 상실(110~120척+) 및 Flutto급 1차 정확 취역 수(8 vs 9척); BETASOM 격침 톤수(560,000 vs 593,864 GRT) 및 Da Vinci(17척 116k~120.2k GRT)·Tazzoli(18척 93k~96.6k GRT) 보정치; 1943.9 독일 접수 함정 총수(전투함 100~150 vs 소형정·보조선 포함 300~500척+); Regia Marina 총 전사자(24,000 vs 28,900명) 대조",
+  "method": "USMM Vol. XII·Vol. XXI 공식 통계, 로이드 선명록, 영국 해군성 손실 대장 및 독일 크릭스마리네 인수 기록 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-742_verified.md"
+}

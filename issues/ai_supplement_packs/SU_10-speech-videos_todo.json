@@ -1,0 +1,751 @@
+{
+  "doc_id": "SU_10-speech-videos",
+  "seq": 142,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/10-speech-videos.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_10-speech-videos",
+      "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "1afcc945d6a2ab21"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-943",
+      "doc_id": "SU_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-943] (원문검증필요) S1~S16 수록 2차 인용 학술서(Khlevniuk·Roberts·Hicks·Kenez·Lovell·Braithwaite·Watson·Leyda·Reid·Dobbs·Beevor·Dobrenko) 및 스탈린 전시 연설집(1946 5판)·RGAKFD 복원 보고서의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-944",
+      "doc_id": "SU_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-944] (수치불일치) 1941-11-07 크렘린 세트 재촬영 정확한 날짜(11월 중순 설)·1941-06-22 레비탄 1950년대 재녹음 정확한 일자 및 1945-05-09 승전 포고 원본 잔존 여부·1945-06-24 『승전의 열병식』 원본 67분 흑백판 대 19분 컬러판 및 탈스탈린화 삭제 컷 목록 1차 아카이브 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-945",
+      "doc_id": "SU_10-speech-videos",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-945] (아카이브검증필요 — 사람 검토 필수) SU_10-speech-videos 수록 11건 전체의 실제 영상·음성 파형 직접 시청·청취 검증 및 RGAKFD·고스텔레라디오폰드·ЦГАКФФД СПб·NARA·IWM·British Pathé 공식 카탈로그 릴 번호·음반 식별자·진위 4분류 최종 확정 필요 (현재 전 항목 '메타데이터 기반(사람 검토 필요)' 상태 유지)"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Stalin: New Biography of a Dictator / Stalin's Wars",
+      "author": "Oleg V. Khlevniuk / Geoffrey Roberts",
+      "date": "2015 / 2006",
+      "url_or_id": "Yale University Press",
+      "locator": "1939.8 몰로토프·1941.6.22·1941.7.3·1941.11.6~7·1945.5.9·1945.9.2 연설 맥락 및 정치사 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Stalin: New Biography of a Dictator / Stalin's Wars",
+        "작성 주체": "Oleg V. Khlevniuk / Geoffrey Roberts",
+        "작성일": "2015 / 2006",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "1939.8 몰로토프·1941.6.22·1941.7.3·1941.11.6~7·1945.5.9·1945.9.2 연설 맥락 및 정치사 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Filming the War: Soviet Frontline Cameramen / Cinema and Soviet Society",
+      "author": "Jeremy Hicks / Peter Kenez",
+      "date": "2012 / 2001",
+      "url_or_id": "I.B. Tauris / Bloomsbury",
+      "locator": "소련 전선 촬영반(ЦСДФ)·1941.11.7 크렘린 세트 재촬영·『모스크바』·『스탈린그라드』·『승전의 열병식』 컬러필름 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Filming the War: Soviet Frontline Cameramen / Cinema and Soviet Society",
+        "작성 주체": "Jeremy Hicks / Peter Kenez",
+        "작성일": "2012 / 2001",
+        "URL 또는 식별자": "I.B. Tauris / Bloomsbury",
+        "페이지·표·문서번호": "소련 전선 촬영반(ЦСДФ)·1941.11.7 크렘린 세트 재촬영·『모스크바』·『스탈린그라드』·『승전의 열병식』 컬러필름 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Radio in the Soviet Union / Говорит Москва: Юрий Левитан",
+      "author": "Stephen Lovell / N. M. Shcherbakova",
+      "date": "2015 / 2014",
+      "url_or_id": "Oxford Univ. Press / Gosteleradiofond",
+      "locator": "1941.6.22 레비탄 생방송 미보존·1950년대 재녹음 경위·1941.7.3 스탈린 음성 특성·레닌그라드 라디오 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Radio in the Soviet Union / Говорит Москва: Юрий Левитан",
+        "작성 주체": "Stephen Lovell / N. M. Shcherbakova",
+        "작성일": "2015 / 2014",
+        "URL 또는 식별자": "Oxford Univ. Press / Gosteleradiofond",
+        "페이지·표·문서번호": "1941.6.22 레비탄 생방송 미보존·1950년대 재녹음 경위·1941.7.3 스탈린 음성 특성·레닌그라드 라디오 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "О Великой Отечественной войне Советского Союза (조국전쟁 연설집)",
+      "author": "I. V. Stalin / Gospolitizdat",
+      "date": "1946 (5판)",
+      "url_or_id": "소련 국립정치도서출판사 (Москва)",
+      "locator": "1941.7.3·1941.11.6·1941.11.7·1945.5.9·1945.9.2 스탈린 공식 연설 텍스트 정본 (세부 페이지 원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "О Великой Отечественной войне Советского Союза (조국전쟁 연설집)",
+        "작성 주체": "I. V. Stalin / Gospolitizdat",
+        "작성일": "1946 (5판)",
+        "URL 또는 식별자": "소련 국립정치도서출판사 (Москва)",
+        "페이지·표·문서번호": "1941.7.3·1941.11.6·1941.11.7·1945.5.9·1945.9.2 스탈린 공식 연설 텍스트 정본 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Moscow 1941: A City and Its People at War / 7 ноября 1941 года",
+      "author": "Rodric Braithwaite / V. I. Fomin",
+      "date": "2006 / 2011",
+      "url_or_id": "Profile Books / RGAKFD 연구",
+      "locator": "1941-11-06 마야콥스카야 역 유성 촬영 및 1941-11-07 붉은 광장 동시녹음 실패·크렘린 세트 재촬영 증언 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Moscow 1941: A City and Its People at War / 7 ноября 1941 года",
+        "작성 주체": "Rodric Braithwaite / V. I. Fomin",
+        "작성일": "2006 / 2011",
+        "URL 또는 식별자": "Profile Books / RGAKFD 연구",
+        "페이지·표·문서번호": "1941-11-06 마야콥스카야 역 유성 촬영 및 1941-11-07 붉은 광장 동시녹음 실패·크렘린 세트 재촬영 증언 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Molotov: A Biography / Советско-германские документы 1939–1941",
+      "author": "Derek Watson / AVP RF",
+      "date": "2005 / 1992",
+      "url_or_id": "Palgrave Macmillan / Москва",
+      "locator": "1939-08-31 최고소비에트 비준 연설 및 1941-06-22 12:15 개전 라디오 성명 텍스트 검증 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Molotov: A Biography / Советско-германские документы 1939–1941",
+        "작성 주체": "Derek Watson / AVP RF",
+        "작성일": "2005 / 1992",
+        "URL 또는 식별자": "Palgrave Macmillan / Москва",
+        "페이지·표·문서번호": "1939-08-31 최고소비에트 비준 연설 및 1941-06-22 12:15 개전 라디오 성명 텍스트 검증 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Moscow Strikes Back (1942) & Stalingrad (1943) 기록영화 아카이브 연구",
+      "author": "Leonid Varlamov, Ilya Kopalin / Jay Leyda (Kino)",
+      "date": "1942~1943 / 1983",
+      "url_or_id": "ЦСДФ / Princeton Univ. Press",
+      "locator": "전시 장편 기록영화 제작·편집 방식, 1942 아카데미상 수상 및 스탈린그라드 전선 촬영 기사단 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Moscow Strikes Back (1942) & Stalingrad (1943) 기록영화 아카이브 연구",
+        "작성 주체": "Leonid Varlamov, Ilya Kopalin / Jay Leyda (Kino)",
+        "작성일": "1942~1943 / 1983",
+        "URL 또는 식별자": "ЦСДФ / Princeton Univ. Press",
+        "페이지·표·문서번호": "전시 장편 기록영화 제작·편집 방식, 1942 아카데미상 수상 및 스탈린그라드 전선 촬영 기사단 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Leningrad: The Epic Siege of World War II, 1941–1944 / Symphony for the City of the Dead",
+      "author": "Anna Reid / M. T. Anderson",
+      "date": "2011 / 2015",
+      "url_or_id": "Walker & Co. / Candlewick",
+      "locator": "올가 베르골츠 라디오 방송·메트로놈 송출·1942-08-09 쇼스타코비치 제7교향곡 초연 및 방송 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Leningrad: The Epic Siege of World War II, 1941–1944 / Symphony for the City of the Dead",
+        "작성 주체": "Anna Reid / M. T. Anderson",
+        "작성일": "2011 / 2015",
+        "URL 또는 식별자": "Walker & Co. / Candlewick",
+        "페이지·표·문서번호": "올가 베르골츠 라디오 방송·메트로놈 송출·1942-08-09 쇼스타코비치 제7교향곡 초연 및 방송 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Six Months in 1945 / Yalta: The Price of Peace",
+      "author": "Michael Dobbs / S. M. Plokhy",
+      "date": "2012 / 2010",
+      "url_or_id": "Knopf / Viking",
+      "locator": "테헤란 '스탈린그라드의 검' 증정식 및 1945.2 얄타 리바디아 궁전 3거두 합동 촬영 기록 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Six Months in 1945 / Yalta: The Price of Peace",
+        "작성 주체": "Michael Dobbs / S. M. Plokhy",
+        "작성일": "2012 / 2010",
+        "URL 또는 식별자": "Knopf / Viking",
+        "페이지·표·문서번호": "테헤란 '스탈린그라드의 검' 증정식 및 1945.2 얄타 리바디아 궁전 3거두 합동 촬영 기록 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Berlin: The Downfall 1945 / Воспоминания и размышления (주코프 회고록)",
+      "author": "Antony Beevor / G. K. Zhukov",
+      "date": "2002 / 1969",
+      "url_or_id": "Viking / APN",
+      "locator": "1945-05-08 베를린 카를스호르스트 항복 서명식 진행·촬영 및 1945-05-09 승전 발표 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Berlin: The Downfall 1945 / Воспоминания и размышления (주코프 회고록)",
+        "작성 주체": "Antony Beevor / G. K. Zhukov",
+        "작성일": "2002 / 1969",
+        "URL 또는 식별자": "Viking / APN",
+        "페이지·표·문서번호": "1945-05-08 베를린 카를스호르스트 항복 서명식 진행·촬영 및 1945-05-09 승전 발표 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S11",
+      "title": "Парад Победы 24 июня 1945 года: Кинохроника и реставрация",
+      "author": "RGAKFD / A. M. Sokovnin",
+      "date": "2005 / 2020",
+      "url_or_id": "러시아 국립 기록영화·사진 아카이브 (Красногорск)",
+      "locator": "1945-06-24 대승전 열병식 노획 Agfacolor 컬러 필름 촬영·1956 이후 스탈린 컷 검열 삭제 및 디지털 복원 이력 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S11",
+        "문서명 / 저작물": "Парад Победы 24 июня 1945 года: Кинохроника и реставрация",
+        "작성 주체": "RGAKFD / A. M. Sokovnin",
+        "작성일": "2005 / 2020",
+        "URL 또는 식별자": "러시아 국립 기록영화·사진 아카이브 (Красногорск)",
+        "페이지·표·문서번호": "1945-06-24 대승전 열병식 노획 Agfacolor 컬러 필름 촬영·1956 이후 스탈린 컷 검열 삭제 및 디지털 복원 이력 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S12",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 공식 카탈로그",
+      "author": "RGAKFD (Krasnogorsk)",
+      "date": "1939~1945",
+      "url_or_id": "RGAKFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "수록 11건 소련 공식 뉴스릴·장편 다큐멘터리 원본 릴 번호·러닝타임·무성/유성 구분 직접 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S12",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) 공식 카탈로그",
+        "작성 주체": "RGAKFD (Krasnogorsk)",
+        "작성일": "1939~1945",
+        "URL 또는 식별자": "RGAKFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "수록 11건 소련 공식 뉴스릴·장편 다큐멘터리 원본 릴 번호·러닝타임·무성/유성 구분 직접 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S13",
+      "title": "러시아 국립 TV·라디오 기금 (Гостелерадиофонд / Gosteleradiofond) 음향 아카이브",
+      "author": "Gosteleradiofond (Москва)",
+      "date": "1939~1955",
+      "url_or_id": "Gosteleradiofond 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "몰로토프·스탈린·레비탄·베르골츠·주코프 원본 음반 및 1950년대 재녹음본 마스터 ID 분리 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S13",
+        "문서명 / 저작물": "러시아 국립 TV·라디오 기금 (Гостелерадиофонд / Gosteleradiofond) 음향 아카이브",
+        "작성 주체": "Gosteleradiofond (Москва)",
+        "작성일": "1939~1955",
+        "URL 또는 식별자": "Gosteleradiofond 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "몰로토프·스탈린·레비탄·베르골츠·주코프 원본 음반 및 1950년대 재녹음본 마스터 ID 분리 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S14",
+      "title": "상트페테르부르크 국립 중앙기록영화·사진·음향 아카이브 (ЦГАКФФД СПб)",
+      "author": "TsGAKFFD SPb",
+      "date": "1941~1944",
+      "url_or_id": "TsGAKFFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "레닌그라드 봉쇄 라디오 방송·올가 베르골츠·1942-08-09 제7교향곡 초연 실황 음향 잔존 여부 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S14",
+        "문서명 / 저작물": "상트페테르부르크 국립 중앙기록영화·사진·음향 아카이브 (ЦГАКФФД СПб)",
+        "작성 주체": "TsGAKFFD SPb",
+        "작성일": "1941~1944",
+        "URL 또는 식별자": "TsGAKFFD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "레닌그라드 봉쇄 라디오 방송·올가 베르골츠·1942-08-09 제7교향곡 초연 실황 음향 잔존 여부 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S15",
+      "title": "미국 국립문서기록관리청(NARA) 및 영국 제국전쟁박물관(IWM) 소련 관련 합동 필름 컬렉션",
+      "author": "NARA / IWM / British Pathé",
+      "date": "1941~1945",
+      "url_or_id": "NARA(RG 111·208) / IWM Film Catalogue (미열람 — 직접 조회 필요)",
+      "locator": "테헤란·얄타 회담 미·영 촬영본, 카를스호르스트 항복 서명식 및 Moscow Strikes Back 영미 배포본 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S15",
+        "문서명 / 저작물": "미국 국립문서기록관리청(NARA) 및 영국 제국전쟁박물관(IWM) 소련 관련 합동 필름 컬렉션",
+        "작성 주체": "NARA / IWM / British Pathé",
+        "작성일": "1941~1945",
+        "URL 또는 식별자": "NARA(RG 111·208) / IWM Film Catalogue (미열람 — 직접 조회 필요)",
+        "페이지·표·문서번호": "테헤란·얄타 회담 미·영 촬영본, 카를스호르스트 항복 서명식 및 Moscow Strikes Back 영미 배포본 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S16",
+      "title": "Stalinist Cinema and the Production of History (전후 스탈린 극영화 재연 연구)",
+      "author": "Evgeny Dobrenko",
+      "date": "2008",
+      "url_or_id": "Edinburgh University Press",
+      "locator": "치아우렐리 『맹세』(1946)·『베를린 함락』(1949) 등 스탈린 개인숭배 극영화 장면의 기록영상 오인 유통 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "raw_columns": {
+        "ID": "S16",
+        "문서명 / 저작물": "Stalinist Cinema and the Production of History (전후 스탈린 극영화 재연 연구)",
+        "작성 주체": "Evgeny Dobrenko",
+        "작성일": "2008",
+        "URL 또는 식별자": "Edinburgh University Press",
+        "페이지·표·문서번호": "치아우렐리 『맹세』(1946)·『베를린 함락』(1949) 등 스탈린 개인숭배 극영화 장면의 기록영상 오인 유통 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "대조할 수 없는 모든 항목에는 **검증 상태: 메타데이터 기반(사람 검토 필요)** 태그를 명시한다 [S1, S2]:\n\n- **① 실제 당대 영상:** 해당"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S6]\n\n## 2.2 몰로토프의"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S3], [S4], [S6]\n\n#"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "4, ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S2], [S3], [S4]\n\n## 2.4 스탈린의 \""
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S3], [S4], [S5]\n\n#"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S5], [S7]\n\n## 2.6"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "4, ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S5], [S7]\n\n## 2.7"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S2], [S3], [S8]\n\n## 2.8 스탈린그라드"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S7]\n\n## 2.9 테헤란(19"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S9]\n\n## 2.10 베를린 독"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "— ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S3], [S4], [S10]"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "4, ISSUE-945)\n\n- 검증 상태: **메타데이터 기반(사람 검토 필요)**\n\n- 출처 식별: [S1], [S2], [S3], [S4], [S11]"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "10-31 연설과 온라인 오인 혼재 주의 | 메타데이터 기반(사람 검토 필요) |\n| 2 | 1941-06-22 | 몰로토프 바르바로사 개전 라디오 연설 |"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "영상 부재(시민 청취 뉴스릴에 음성 결합) | 메타데이터 기반(사람 검토 필요) |\n| 3 | 1941-06-22 | 유리 레비탄 소빈포름뷰로 개전 방송 |"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "방송 원본 녹음 미보존(대표적 진위 함정) | 메타데이터 기반(사람 검토 필요) |\n| 4 | 1941-07-03 | 스탈린 \"형제자매 여러분\" 총력전 연설"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "숨소리 포함 원본 음성(당일 동영상 없음) | 메타데이터 기반(사람 검토 필요) |\n| 5 | 1941-11-06 | 스탈린 마야콥스카야 지하철역 혁명 기념"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "달리 실제 현장 동시 촬영·녹음 성공 원본 | 메타데이터 기반(사람 검토 필요) |\n| 6 | 1941-11-07 | 스탈린 붉은 광장 열병식 연설 (\"위대한"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "내 세트 재촬영 후 합성(최대 진위 함정) | 메타데이터 기반(사람 검토 필요) |\n| 7 | 1941-09~44-01 | 레닌그라드 봉쇄 라디오(베르골츠·쇼"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "초연 온라인 영상 다수는 전후 음반 합성 | 메타데이터 기반(사람 검토 필요) |\n| 8 | 1943-01~02 | 스탈린그라드 해방 집회·파울루스 항복 기"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "컷의 전투 직후 보충 연출 여부 구별 필요 | 메타데이터 기반(사람 검토 필요) |\n| 9 | 1943-11 / 45-02 | 테헤란·얄타 3거두 회담 공식"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "의 검' 증정식·얄타 정원 합동 촬영 진본 | 메타데이터 기반(사람 검토 필요) |\n| 10 | 1945-05-08~09 | 베를린 항복 서명식(주코프)·스탈"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "진본 vs 레비탄 승전 포고 재녹음 구분 | 메타데이터 기반(사람 검토 필요) |\n| 11 | 1945-06-24 / 09-02 | 붉은 광장 대승전 열병식"
+    },
+    {
+      "doc_id": "SU_10-speech-videos",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_10-speech-videos",
+        "drive_url": "https://docs.google.com/document/d/1dqt1ilLa53STgv7pvxE4PbLQSDEyImU80ADq8KgJ13c/edit"
+      },
+      "kind": "manual_review",
+      "match": "사람 검토 필요",
+      "snippet": "편집본 vs 2004/2020 복원본 구분 | 메타데이터 기반(사람 검토 필요) |\n\n# 4. 제2차 세계대전 7대 참전국 10-speech-videos 최종"
+    }
+  ],
+  "sync_mismatches": []
+}

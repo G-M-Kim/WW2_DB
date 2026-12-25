@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-664",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_11-military-industry_part1",
+  "topic": "Part 1 수록 11개 기업군(미쓰비시·나카지마·가와사키·가와니시·아이치·히타치·도시바·NEC·이스즈·토요타·닛산·고베제강·JSW·일본광학) 연도별 생산·종업원 수 1차 사료 원문 대조",
+  "detail": "USSBS 보고서(NARA RG 243), Cohen 원서, 지주회사정리위원회 1951 백서, 각 사 사사 원문 페이지 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문(NARA·HCLC·사사) 대조 후 페이지·정밀 수치 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/japan/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-664_verified.md"
+}

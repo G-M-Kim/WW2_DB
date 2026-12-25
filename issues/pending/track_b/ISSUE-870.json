@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-870",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_02-other-armored-vehicles_part1",
+  "topic": "TsAMO·이조르스키/비크사/GAZ 공장 출고 원장, NKL 에어로사니 원표 및 참고 문헌 P1-S1~S12 대조",
+  "detail": "러시아 중앙국방문서보관소(TsAMO, P1-S1), 이조르스키·비크사·GAZ 공장 출고 원장(Kolomiets P1-S4·Svirin P1-S5) 및 임업인민위원회(NKL) 에어로사니 생산 원표(P1-S7) 원문 대조 및 참고 문헌 P1-S1~P1-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·Kolomiets·Svirin·Kinnear 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-870_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-867",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_01-tanks_part4",
+  "topic": "소련 전시 총생산(102,000 vs 105,800 vs 119,000)·SAU 총생산(21,000~22,500 vs 24,500~26,300)·랜드리스 선적/도착(12,700 vs 10,450~11,900) 대조",
+  "detail": "소련 전시 총생산량(102,000 vs 105,800 vs 119,000대), SAU 총생산(전시 21,000~22,500 vs 연말 누적 24,500~26,300대: SU-76M·SU-100·ISU-152 마감 기준 통일), 랜드리스 전차 선적 대 도착(12,460~12,700 vs 10,450~11,900대) 세부 선단별 격침 내역 대조",
+  "method": "TsAMO(Krivosheev)·NKTPT(Svirin)·미/영 랜드리스 공식 선적 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-867_verified.md"
+}

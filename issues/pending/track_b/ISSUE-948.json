@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-948",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_11-military-industry",
+  "topic": "SU_11-military-industry 수록 16개 핵심 국영 군수 거점 공식 전시 생산라인 아카이브 사진 식별자 조회",
+  "detail": "제183공장(우랄바곤자보드), ЧКЗ(탄코그라드), УЗТМ, СТЗ, ГАЗ, 쿠이비셰프 베지먠카 제1/18, 고리키 제21, 노보시비르스크 제153, 카잔 제22, 고리키 제92, 페름 제172, 이제프스크, 뱌츠키예폴랴니 제367, 조선소군, ММК/КМК 등 16개 핵심 국영 군수 거점 공식 전시 사진 식별자 미확인 상태",
+  "method": "RGAKFD(러시아 국립 기록영화·사진 아카이브)·UVZ·MMK·각 지역 국립아카이브 공식 카탈로그 직접 조회 후 정확한 식별자 및 촬영일 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-948_verified.md"
+}

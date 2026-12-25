@@ -1,0 +1,786 @@
+{
+  "doc_id": "JP_07-combat-personnel",
+  "seq": 95,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/07-combat-personnel.md",
+  "generated_at": "2026-12-25T15:39:47Z",
+  "source_parts": [
+    {
+      "title": "JP_07-combat-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "39c6c486ff26abfe"
+    },
+    {
+      "title": "JP_07-combat-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "bd629a5fc10be84f"
+    },
+    {
+      "title": "JP_07-combat-personnel_part3",
+      "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit",
+      "doc_last_modified": "2026-12-22",
+      "sha256": "1b8dd361a480d4fa"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-636",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-636: Part 1 수록 대본영 육군부·제국 육군 주요 지휘관 21개 항목(27명)의 정확한 보직 취임·해임 일자, 사후 추서 기준 및 판결문 원문(방위연구소 《전사총서》, 하타 이쿠히코 《일본 육해군 종합사전》, IMTFE 원판결문, In re Yamashita 원문) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-637",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-637: Part 1 수록 일본 육군 주요 지휘관 21개 항목(27명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL 근대일본인의 초상, JACAR 아시아역사자료센터, NARA·IWM·AWM 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-638",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-638: Part 1 주요 전역·전쟁범죄(난징 대학살, 싱가포르 화교 숙청, 바탄 죽음의 행진, 임팔 작전 손실, 오키나와 민간인 희생)의 1차 사료 원표 및 도쿄재판·마닐라 재판·하바롭스크 재판 공판 기록 세부 수치 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-639",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-639: Part 2 수록 대본영 해군부·연합함대 주요 지휘관 22개 항목(29명)의 정확한 보직 취임·해임 일자, 사후 추서 기준 및 1차 사료·판결문 원문(방위연구소 《전사총서》, 《전조록》, 하타 이쿠히코 《일본 육해군 종합사전》, IMTFE·도요다 소에무 GHQ 재판 기록, USSBS 심문록) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-640",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-640: Part 2 수록 일본 해군 주요 지휘관 22개 항목(29명)의 공식 아카이브 초상 사진 식별자(국립국회도서관 NDL 근대일본인의 초상, JACAR 아시아역사자료센터, NARA·NHHC·IWM 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-641",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-641: Part 2 주요 해전·지휘 논쟁(진주만 제3차 공격 사료, 미드웨이 비행갑판 운용 기록, 사보섬 철수 전보, 레이테만 구리타 반전 명령 전문·USSBS 진술, 야마토 천1호 작전 승조원 전사·생환 최종 집계)의 1차 사료 원문 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-642",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-642: Part 3 수록 항공 에이스·잠수함장·기습/특공·특수전 인물 20개 항목(28명)의 정확한 생몰년월일, 소속 부대 이동일 및 1차 사료·전투상보 원문(하타·이자와 원서, 《전사총서》, 맥베이 군법회의 NARA RG 125, 731부대 면책 NARA RG 153/331) 직접 열람·페이지 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-643",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-643: Part 3 수록 인물 20개 항목(28명)의 공식 아카이브 초상·사진 식별자(국립국회도서관 NDL, JACAR, NARA·NHHC·IWM·AWM 카탈로그 ID) 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-644",
+      "doc_id": "JP_07-combat-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-644: Part 3 주요 격추·손실 수치 편차(니시자와·이와모토·사카이·시노하라·아나부키 격추 기록 대 연합군·소련 1차 손실 원표, 카미카제 총출격/격침 함종별 원표, 731부대 야전 세균전 희생 규모)의 1차 아카이브 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "戦史叢書 (Senshi Sōsho — 대본영 육군부·남방진공·임팔·이오지마·오키나와·지나파견군 편)",
+      "author": "일본 방위청 방위연수소 전사실",
+      "date": "1966~1980",
+      "url_or_id": "朝雲新聞社 (Chōun Shimbunsha) 전 102권 (JACAR 디지털 아카이브 연계)",
+      "locator": "각 전역별 공식 작전 경과·부대 편제·사령관 보직 원문 권호·페이지 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "戦史叢書 (Senshi Sōsho — 대본영 육군부·남방진공·임팔·이오지마·오키나와·지나파견군 편)",
+        "작성 주체": "일본 방위청 방위연수소 전사실",
+        "작성일": "1966~1980",
+        "URL 또는 식별자": "朝雲新聞社 (Chōun Shimbunsha) 전 102권 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "각 전역별 공식 작전 경과·부대 편제·사령관 보직 원문 권호·페이지 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "杉山メモ (스기야마 메모) 및 대본영 육군부 기밀전쟁일지",
+      "author": "대본영 참모본부 편 (하라쇼보 복간)",
+      "date": "1940~1944 (1967 간행)",
+      "url_or_id": "原書房 (Hara Shobō)",
+      "locator": "1941년 개전 논의·어전회의·스기야마-천황 문답 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "杉山メモ (스기야마 메모) 및 대본영 육군부 기밀전쟁일지",
+        "작성 주체": "대본영 참모본부 편 (하라쇼보 복간)",
+        "작성일": "1940~1944 (1967 간행)",
+        "URL 또는 식별자": "原書房 (Hara Shobō)",
+        "페이지·표·문서번호": "1941년 개전 논의·어전회의·스기야마-천황 문답 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Tokyo War Crimes Trial (극동국제군사재판소 판결문 및 속기록)",
+      "author": "극동국제군사재판소 (IMTFE)",
+      "date": "1946~1948",
+      "url_or_id": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+      "locator": "우메즈·하타·마쓰이(소인 제55항)·이타가키·도이하라·기무라 판결 원문 페이지 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Tokyo War Crimes Trial (극동국제군사재판소 판결문 및 속기록)",
+        "작성 주체": "극동국제군사재판소 (IMTFE)",
+        "작성일": "1946~1948",
+        "URL 또는 식별자": "R. John Pritchard & Sonia Magbanua Zaide 편찬본 (Garland Publishing)",
+        "페이지·표·문서번호": "우메즈·하타·마쓰이(소인 제55항)·이타가키·도이하라·기무라 판결 원문 페이지 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "In re Yamashita, 327 U.S. 1 (1946) 및 마닐라 미 군사위원회 재판 기록(야마시타 도모유키·혼마 마사하루)",
+      "author": "미 연방대법원 / 미 육군 서태평양군 법무감실",
+      "date": "1945~1946",
+      "url_or_id": "U.S. Reports Vol. 327, p. 1 / NARA RG 153·RG 331 (2차 문헌 경유)",
+      "locator": "야마시타 기준 다수의견·머피/러틀리지 소수의견 및 혼마 바탄 재판 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "In re Yamashita, 327 U.S. 1 (1946) 및 마닐라 미 군사위원회 재판 기록(야마시타 도모유키·혼마 마사하루)",
+        "작성 주체": "미 연방대법원 / 미 육군 서태평양군 법무감실",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "U.S. Reports Vol. 327, p. 1 / NARA RG 153·RG 331 (2차 문헌 경유)",
+        "페이지·표·문서번호": "야마시타 기준 다수의견·머피/러틀리지 소수의견 및 혼마 바탄 재판 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Materials on the Trial of Former Servicemen of the Japanese Army Charged with Manufacturing and Employing Bacteriological Weapons (하바롭스크 전범재판 공판기록)",
+      "author": "소련 외국문출판사 (Foreign Languages Publishing House)",
+      "date": "1950",
+      "url_or_id": "Moscow, 1950 (하바롭스크 군사법정 1949-12 공판)",
+      "locator": "야마다 오토조 관동군 총사령관 심문·판결 원문 페이지 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Materials on the Trial of Former Servicemen of the Japanese Army Charged with Manufacturing and Employing Bacteriological Weapons (하바롭스크 전범재판 공판기록)",
+        "작성 주체": "소련 외국문출판사 (Foreign Languages Publishing House)",
+        "작성일": "1950",
+        "URL 또는 식별자": "Moscow, 1950 (하바롭스크 군사법정 1949-12 공판)",
+        "페이지·표·문서번호": "야마다 오토조 관동군 총사령관 심문·판결 원문 페이지 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Japan's Imperial Army: Its Rise and Fall, 1853–1945",
+      "author": "Edward J. Drea",
+      "date": "2009",
+      "url_or_id": "University Press of Kansas",
+      "locator": "제국 육군 통수권·하극상·파벌·만주~오키나와 작전사 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Japan's Imperial Army: Its Rise and Fall, 1853–1945",
+        "작성 주체": "Edward J. Drea",
+        "작성일": "2009",
+        "URL 또는 식별자": "University Press of Kansas",
+        "페이지·표·문서번호": "제국 육군 통수권·하극상·파벌·만주~오키나와 작전사 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Downfall: The End of the Imperial Japanese Empire / Embracing Defeat / Retribution",
+      "author": "Richard B. Frank / John W. Dower / Max Hastings",
+      "date": "1999 / 1999 / 2007",
+      "url_or_id": "Random House / W. W. Norton / Knopf",
+      "locator": "아나미·우메즈 종전 결정, 오키나와·이오지마 피해, 전후 면책·도쿄재판 정치사 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Downfall: The End of the Imperial Japanese Empire / Embracing Defeat / Retribution",
+        "작성 주체": "Richard B. Frank / John W. Dower / Max Hastings",
+        "작성일": "1999 / 1999 / 2007",
+        "URL 또는 식별자": "Random House / W. W. Norton / Knopf",
+        "페이지·표·문서번호": "아나미·우메즈 종전 결정, 오키나와·이오지마 피해, 전후 면책·도쿄재판 정치사 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "餓死した英霊たち (아사한 영령들) / 日本陸海軍総合事典 (일본 육해군 종합사전)",
+      "author": "후지와라 아키라 (藤原彰) / 하타 이쿠히코 (秦郁彦)",
+      "date": "2001 / 2005(제2판)",
+      "url_or_id": "青木書店 / 東京大学出版会",
+      "locator": "일본군 아사·병사 비율 추산 및 육군 장성 정확한 생몰년·보직 이력 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "餓死した英霊たち (아사한 영령들) / 日本陸海軍総合事典 (일본 육해군 종합사전)",
+        "작성 주체": "후지와라 아키라 (藤原彰) / 하타 이쿠히코 (秦郁彦)",
+        "작성일": "2001 / 2005(제2판)",
+        "URL 또는 식별자": "青木書店 / 東京大学出版会",
+        "페이지·표·문서번호": "일본군 아사·병사 비율 추산 및 육군 장성 정확한 생몰년·보직 이력 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "戦史叢書 (Senshi Sōsho — 대본영 해군부·연합함대·하와이작전·미드웨이·솔로몬·마리아나·레이테·오키나와 해군작전 편)",
+      "author": "일본 방위청 방위연수소 전사실",
+      "date": "1967~1980",
+      "url_or_id": "朝雲新聞社 (Chōun Shimbunsha) 전 102권 (JACAR 디지털 아카이브 연계)",
+      "locator": "각 해전 공식 전투상보·함대 편제·사령장관 보직 원문 권호·페이지 직접 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "戦史叢書 (Senshi Sōsho — 대본영 해군부·연합함대·하와이작전·미드웨이·솔로몬·마리아나·레이테·오키나와 해군작전 편)",
+        "작성 주체": "일본 방위청 방위연수소 전사실",
+        "작성일": "1967~1980",
+        "URL 또는 식별자": "朝雲新聞社 (Chōun Shimbunsha) 전 102권 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "각 해전 공식 전투상보·함대 편제·사령장관 보직 원문 권호·페이지 직접 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "戦藻録 (전조록 — 우가키 마토메 연합함대 참모장 진중일기)",
+      "author": "우가키 마토메 (宇垣纏) / 영문판 Fading Victory (Donald M. Goldstein & Katherine V. Dillon 편)",
+      "date": "1941~1945 (1952 간행 / 1991 영문판)",
+      "url_or_id": "原書房 / University of Pittsburgh Press",
+      "locator": "미드웨이·과달카날·야마모토 격추·레이테·오키나와 특공 일자별 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "戦藻録 (전조록 — 우가키 마토메 연합함대 참모장 진중일기)",
+        "작성 주체": "우가키 마토메 (宇垣纏) / 영문판 Fading Victory (Donald M. Goldstein & Katherine V. Dillon 편)",
+        "작성일": "1941~1945 (1952 간행 / 1991 영문판)",
+        "URL 또는 식별자": "原書房 / University of Pittsburgh Press",
+        "페이지·표·문서번호": "미드웨이·과달카날·야마모토 격추·레이테·오키나와 특공 일자별 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Sunburst: The Rise of Japanese Naval Air Power",
+      "author": "David C. Evans & Mark R. Peattie / Mark R. Peattie",
+      "date": "1997 / 2001",
+      "url_or_id": "Naval Institute Press",
+      "locator": "조약파·함대파 분열, 점감요격 교리, 제1항공함대 창설 및 야마모토·오자와·이노우에 평가 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941 & Sunburst: The Rise of Japanese Naval Air Power",
+        "작성 주체": "David C. Evans & Mark R. Peattie / Mark R. Peattie",
+        "작성일": "1997 / 2001",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "조약파·함대파 분열, 점감요격 교리, 제1항공함대 창설 및 야마모토·오자와·이노우에 평가 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Shattered Sword: The Untold Story of the Battle of Midway",
+      "author": "Jonathan Parshall & Anthony Tully",
+      "date": "2005",
+      "url_or_id": "Potomac Books",
+      "locator": "미드웨이 해전 나구모·야마구치·겐다·구사카 의사결정 및 '운명의 5분' 재검증 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Shattered Sword: The Untold Story of the Battle of Midway",
+        "작성 주체": "Jonathan Parshall & Anthony Tully",
+        "작성일": "2005",
+        "URL 또는 식별자": "Potomac Books",
+        "페이지·표·문서번호": "미드웨이 해전 나구모·야마구치·겐다·구사카 의사결정 및 '운명의 5분' 재검증 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "昭和海軍秘史 / 日本海軍の戦略発想 / 海軍反省会 (해군반성회 기록)",
+      "author": "아가와 히로유키 / 치하야 마사타카 / 도다카 가즈시게(편)",
+      "date": "1979~2013",
+      "url_or_id": "PHP연구소 / 中公文庫 등",
+      "locator": "오이카와·요나이·이노우에 개전/종전 논의, 조약파 '평화파 해군' 신화 비판 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "昭和海軍秘史 / 日本海軍の戦略発想 / 海軍反省会 (해군반성회 기록)",
+        "작성 주체": "아가와 히로유키 / 치하야 마사타카 / 도다카 가즈시게(편)",
+        "작성일": "1979~2013",
+        "URL 또는 식별자": "PHP연구소 / 中公文庫 등",
+        "페이지·표·문서번호": "오이카와·요나이·이노우에 개전/종전 논의, 조약파 '평화파 해군' 신화 비판 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "History of United States Naval Operations in World War II (Vol. 3~14) & The Two-Ocean War",
+      "author": "Samuel Eliot Morison",
+      "date": "1947~1962",
+      "url_or_id": "Little, Brown and Company",
+      "locator": "사보섬(미카와)·타사파롱가(다나카)·과달카날(곤도)·마리아나(오자와)·레이테만(구리타·니시무라) 미 해군 공식전사 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "History of United States Naval Operations in World War II (Vol. 3~14) & The Two-Ocean War",
+        "작성 주체": "Samuel Eliot Morison",
+        "작성일": "1947~1962",
+        "URL 또는 식별자": "Little, Brown and Company",
+        "페이지·표·문서번호": "사보섬(미카와)·타사파롱가(다나카)·과달카날(곤도)·마리아나(오자와)·레이테만(구리타·니시무라) 미 해군 공식전사 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "The Tokyo War Crimes Trial (IMTFE) & United States v. Soemu Toyoda (GHQ Military Tribunal Record, 1948~1949)",
+      "author": "극동국제군사재판소(IMTFE) / 연합군 최고사령부(GHQ) 군사법정",
+      "date": "1946~1949",
+      "url_or_id": "Garland Publishing / NARA RG 331 (2차 문헌 경유)",
+      "locator": "나가노·시마다 판결 및 도요다 소에무 무죄 판결문·마닐라 이와부치 지휘계통 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "The Tokyo War Crimes Trial (IMTFE) & United States v. Soemu Toyoda (GHQ Military Tribunal Record, 1948~1949)",
+        "작성 주체": "극동국제군사재판소(IMTFE) / 연합군 최고사령부(GHQ) 군사법정",
+        "작성일": "1946~1949",
+        "URL 또는 식별자": "Garland Publishing / NARA RG 331 (2차 문헌 경유)",
+        "페이지·표·문서번호": "나가노·시마다 판결 및 도요다 소에무 무죄 판결문·마닐라 이와부치 지휘계통 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "日本陸海軍総合事典 (일본 육해군 종합사전) 및 USSBS Interrogations of Japanese Officials",
+      "author": "하타 이쿠히코 (秦郁彦) / 미 전략폭격조사단(USSBS)",
+      "date": "1946 / 2005(제2판)",
+      "url_or_id": "東京大学出版会 / U.S. Government Printing Office (NAVAER / USSBS)",
+      "locator": "오자와·구리타·도요다·이노우에·요나이 전후 USSBS 심문록 및 정확한 생몰년·보직일 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "日本陸海軍総合事典 (일본 육해군 종합사전) 및 USSBS Interrogations of Japanese Officials",
+        "작성 주체": "하타 이쿠히코 (秦郁彦) / 미 전략폭격조사단(USSBS)",
+        "작성일": "1946 / 2005(제2판)",
+        "URL 또는 식별자": "東京大学出版会 / U.S. Government Printing Office (NAVAER / USSBS)",
+        "페이지·표·문서번호": "오자와·구리타·도요다·이노우에·요나이 전후 USSBS 심문록 및 정확한 생몰년·보직일 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "Japanese Naval Aces and Fighter Units in World War II (원제: 日本海軍戦闘機隊)",
+      "author": "하타 이쿠히코 (秦郁彦) & 이자와 야스호 (伊沢保穂)",
+      "date": "1989 (영문 증보판)",
+      "url_or_id": "Naval Institute Press",
+      "locator": "니시자와·이와모토·사카이·스기타·무토·사사이·오타·간노 검증 격추 수 및 전투상보 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "Japanese Naval Aces and Fighter Units in World War II (원제: 日本海軍戦闘機隊)",
+        "작성 주체": "하타 이쿠히코 (秦郁彦) & 이자와 야스호 (伊沢保穂)",
+        "작성일": "1989 (영문 증보판)",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "니시자와·이와모토·사카이·스기타·무토·사사이·오타·간노 검증 격추 수 및 전투상보 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Japanese Army Air Force Aces, 1937–45 (및 日本陸軍戦闘機隊)",
+      "author": "헨리 사카이다 (Henry Sakaida) / 하타 이쿠히코·이자와 야스호",
+      "date": "1997 / 2002",
+      "url_or_id": "Osprey Publishing / 大日本絵画",
+      "locator": "시노하라·아나부키·가토·구로에·고바야시·우에보·히노키 격추 기록 및 부대 이력 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Japanese Army Air Force Aces, 1937–45 (및 日本陸軍戦闘機隊)",
+        "작성 주체": "헨리 사카이다 (Henry Sakaida) / 하타 이쿠히코·이자와 야스호",
+        "작성일": "1997 / 2002",
+        "URL 또는 식별자": "Osprey Publishing / 大日本絵画",
+        "페이지·표·문서번호": "시노하라·아나부키·가토·구로에·고바야시·우에보·히노키 격추 기록 및 부대 이력 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "戦史叢書 (Senshi Sōsho — 육·해군 항공작전, 잠수함사, 레이테·오키나와 특공작전 편)",
+      "author": "일본 방위청 방위연수소 전사실",
+      "date": "1968~1980",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+      "locator": "제343항공대·제6항공군·제4항공군·제6함대 잠수함(이-19·이-58·이-168) 전투상보 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "戦史叢書 (Senshi Sōsho — 육·해군 항공작전, 잠수함사, 레이테·오키나와 특공작전 편)",
+        "작성 주체": "일본 방위청 방위연수소 전사실",
+        "작성일": "1968~1980",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "제343항공대·제6항공군·제4항공군·제6함대 잠수함(이-19·이-58·이-168) 전투상보 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "Bloody Shambles / Air War for Burma / Nomonhan: Japan Against Russia, 1939",
+      "author": "Christopher Shores, Brian Cull & Yasuho Izawa / Alvin D. Coox",
+      "date": "1992~2005 / 1985",
+      "url_or_id": "Grub Street / Stanford University Press",
+      "locator": "일본 육·해군 에이스 격추 보고와 영·미·소 실제 손실 기록 1:1 교차 대조(Overclaiming) 원문 페이지 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "Bloody Shambles / Air War for Burma / Nomonhan: Japan Against Russia, 1939",
+        "작성 주체": "Christopher Shores, Brian Cull & Yasuho Izawa / Alvin D. Coox",
+        "작성일": "1992~2005 / 1985",
+        "URL 또는 식별자": "Grub Street / Stanford University Press",
+        "페이지·표·문서번호": "일본 육·해군 에이스 격추 보고와 영·미·소 실제 손실 기록 1:1 교차 대조(Overclaiming) 원문 페이지 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Samurai! (대공의 사무라이) / Midway: The Battle That Doomed Japan — 1차 회고록 비판적 대조 대상",
+      "author": "사카이 사부로(Martin Caidin 공저) / 후치다 미쓰오·오쿠미야 마사타케",
+      "date": "1957 / 1955(영문)",
+      "url_or_id": "E. P. Dutton / Naval Institute Press",
+      "locator": "회고록 서술과 1차 전투상보·현대 연구(Parshall & Tully, P2-S4) 간 오류·과장 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Samurai! (대공의 사무라이) / Midway: The Battle That Doomed Japan — 1차 회고록 비판적 대조 대상",
+        "작성 주체": "사카이 사부로(Martin Caidin 공저) / 후치다 미쓰오·오쿠미야 마사타케",
+        "작성일": "1957 / 1955(영문)",
+        "URL 또는 식별자": "E. P. Dutton / Naval Institute Press",
+        "페이지·표·문서번호": "회고록 서술과 1차 전투상보·현대 연구(Parshall & Tully, P2-S4) 간 오류·과장 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "Sunk: The Story of the Japanese Submarine Fleet, 1941–1945 (원제: 伊号58帰投せり) 및 USS Indianapolis 군법회의 기록",
+      "author": "하시모토 모치쓰라 (橋本以行) / 미 해군성 법무감실(JAG)",
+      "date": "1954 / 1945-12",
+      "url_or_id": "Henry Holt / NARA RG 125 (2차 문헌 경유)",
+      "locator": "이-58호 인디애나폴리스 격침 경위 및 맥베이 함장 군법회의 하시모토 증언록 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "Sunk: The Story of the Japanese Submarine Fleet, 1941–1945 (원제: 伊号58帰投せり) 및 USS Indianapolis 군법회의 기록",
+        "작성 주체": "하시모토 모치쓰라 (橋本以行) / 미 해군성 법무감실(JAG)",
+        "작성일": "1954 / 1945-12",
+        "URL 또는 식별자": "Henry Holt / NARA RG 125 (2차 문헌 경유)",
+        "페이지·표·문서번호": "이-58호 인디애나폴리스 격침 경위 및 맥베이 함장 군법회의 하시모토 증언록 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "Kamikaze, Cherry Blossoms, and Nationalisms / In the Shadow of the Rising Sun / No Surrender",
+      "author": "오누키 에미코 (Emiko Ohnuki-Tierney) / Richard O'Neill / 오노다 히로오",
+      "date": "2002 / 1981 / 1974",
+      "url_or_id": "Univ. of Chicago Press / Naval Institute Press",
+      "locator": "세키 유키오 출격 전 증언, 카미카제 총출격·손실 통계, 오노다·요코이 잔류 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "Kamikaze, Cherry Blossoms, and Nationalisms / In the Shadow of the Rising Sun / No Surrender",
+        "작성 주체": "오누키 에미코 (Emiko Ohnuki-Tierney) / Richard O'Neill / 오노다 히로오",
+        "작성일": "2002 / 1981 / 1974",
+        "URL 또는 식별자": "Univ. of Chicago Press / Naval Institute Press",
+        "페이지·표·문서번호": "세키 유키오 출격 전 증언, 카미카제 총출격·손실 통계, 오노다·요코이 잔류 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S8",
+      "title": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up",
+      "author": "Sheldon H. Harris",
+      "date": "1994 (2002 개정판)",
+      "url_or_id": "Routledge",
+      "locator": "이시이 시로 731부대 생체실험·세균전 실전 투입 및 미 육군 포트 데트릭 면책 거래 원문(NARA RG 153/331) 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part3",
+        "drive_url": "https://docs.google.com/document/d/1VDOgXLzMhGpnLUjSfpwQRqvQqVuBuCsEzyeAdU66ntY/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S8",
+        "문서명 / 저작물": "Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up",
+        "작성 주체": "Sheldon H. Harris",
+        "작성일": "1994 (2002 개정판)",
+        "URL 또는 식별자": "Routledge",
+        "페이지·표·문서번호": "이시이 시로 731부대 생체실험·세균전 실전 투입 및 미 육군 포트 데트릭 면책 거래 원문(NARA RG 153/331) 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-635",
+      "doc_id": "JP_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1ZBvyjV9ayXYL0f5_ZSFqdGHin4qsjPMPHe6LStBYIeU/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-635",
+      "doc_id": "JP_07-combat-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_07-combat-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1fw-HAisJOouHgtaE4Kfw4PTxNQRYDrCy_1Y4bK25adw/edit"
+      }
+    }
+  ]
+}

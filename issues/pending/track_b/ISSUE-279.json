@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-279",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_22-air-doctrine",
+  "topic": "1940-05-10 일선 가용기(1,200~1,400기) 대 총 보유·EAA 체류기(3,500~4,000기+) 및 6주 전역 출격·손실 통계 대조",
+  "detail": "북동부 일선 즉각 가용 현대기(1,200~1,400기) vs 보급창(EAA) 미완성 체류기·구식기 포함 총 보유량(3,500~4,000기+) 및 6주간 전투·지상·사고 손실 약 800~900기+·전사 약 580~600명대 통계 편차 확인",
+  "method": "프로펠러·무전기·기관포 미장착 EAA 대기기 포함 여부 및 전투/비전투 손실 집계 기준 차이. Facon(S2)·Chadeau(S3)·Cornwell(S7) 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/france/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-279_verified.md"
+}

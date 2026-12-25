@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-316",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_04-aircraft_part3",
+  "topic": "영국 본토 순수 전시 항공기 생산량·Seafire/Sea Hurricane 중복·미국 공여 총량 및 RAF·영연방 총 전사자 1차 대조",
+  "detail": "영국 본토 전시 생산(131,549 vs 영연방 합산 ~151,000대+·글라이더 포함 여부), Seafire(2,408~2,556대)/Sea Hurricane(~800대) 신조·개조 중복, 미국제 수령(현금구매+랜드리스 26,000~29,000대), RAF 단독 전사(70,253명) 대 영연방·FAA 중복 제거 합산(10~11만 명+) 편차 확인",
+  "method": "자치령 생산·개조 중복·Cash-and-Carry 분리 및 영연방 파견 승무원 중복 제거 기준 차이. TNA Kew AVIA 10/AIR 22·Postan(P3-S2)·Sturtivant(P3-S3) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-316_verified.md"
+}

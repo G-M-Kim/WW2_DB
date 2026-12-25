@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-403",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_19-naval-bases-start",
+  "topic": "1939-09-03 스캐퍼 플로·로사이스·포틀랜드·알렉산드리아 주둔 함정 척수 및 스캐퍼 플로 동부 해협 방어 미완성 기록 대조",
+  "detail": "스캐퍼 플로는 RUBRIC 9~10점 명시 모항이나 1939-09 고정 건선거 0기·동부 커크 해협 폐쇄선 미완성(1939-10-14 Royal Oak 피격); 개전 당일 기지별 정확한 함정 정박 척수 원문 미대조",
+  "method": "Roskill The War at Sea Vol. I(S1) 부록 및 TNA ADM 199 스캐퍼 플로 조사위원회 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-403_verified.md"
+}

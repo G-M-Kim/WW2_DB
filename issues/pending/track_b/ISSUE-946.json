@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-946",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_11-military-industry",
+  "topic": "SU_11-military-industry 소련 전시경제·군수산업 전문서 및 RGASPI Fond 644·RGAE 원장 원문 대조",
+  "detail": "S1~S3(Barber/Harrison), S4~S5(Samuelson·Zaloga·Svirin·Komarov), S6(Grabin·Shirokorad), S7~S8(Hardesty·Mukhin·Gordon), S9~S10(Novikov·Bolotin·이제프스크 아카이브), S11(Rohwer·Kuzin), S12(Kotkin·Eliseeva), S13(Overy·Tooze), S14(Weeks), S15(RGASPI Fond 644·RGAE 군수인민위 원장) 등 2차 인용·메타데이터 확인 항목 원문 대조 대기",
+  "method": "오프라인 1차 아카이브(RGASPI·RGAE·GARF) 및 인쇄 단행본 실물 열람 후 세부 페이지·문서번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-946_verified.md"
+}

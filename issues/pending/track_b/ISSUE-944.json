@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-944",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_10-speech-videos",
+  "topic": "1941.11.7 크렘린 세트 재촬영 일자·1941.6.22 레비탄 재녹음 일자·1941.11.6 선전 사상자·1945.6.24 컬러판 검열 삭제 이력 대조",
+  "detail": "1941-11-07 붉은 광장 연설 동시녹음 실패 후 크렘린 세트 재촬영 정확한 일자; 1941-06-22 레비탄 개전 방송의 1950년대 재녹음 일자 및 1945-05-09 승전 포고 원본 잔존 여부; 1941-11-06 스탈린 발표 손실(독일 450만/소련 174.8만 vs 실제 독일 ~68~75만/소련 회복불능 ~280~300만+); 1945-06-24 『승전의 열병식』 원본 67분 흑백판 대 18~19분 노획 Agfacolor 컬러판 및 1956 탈스탈린화 삭제 컷 목록; 1942-08-09 레닌그라드 제7교향곡 초연 실황 음원 잔존 범위",
+  "method": "RGAKFD·고스텔레라디오폰드·ЦГАКФФД СПб 1차 마스터 대장 및 TsAMO/BA-MA 손실 통계 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-944_verified.md"
+}

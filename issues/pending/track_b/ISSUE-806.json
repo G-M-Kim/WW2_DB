@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-806",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_11-military-industry_part1",
+  "topic": "이탈리아 육상·항공 11개 군수기업군 연도별 출고·고용·매출 원표 및 연합군 폭격 피해 세부 일지 대조",
+  "detail": "Part 1 수록 11개 기업군(FIAT·Ansaldo·Breda·OTO/Terni·Lancia/Alfa Romeo/Isotta Fraschini·Beretta/육군조병창·Caproni/Reggiane·SIAI-Marchetti·Macchi/Piaggio·CANT/IMAM·중소 항공군)의 연도별(1940~1945) 공장별 출고 대수·최성기 고용·매출 원표 및 연합군 폭격 피해(토리노 미라피오리·테르니 1943-08-11·레조 에밀리아 1944-01·바레세 1944-04·폰테데라) 일지 대조",
+  "method": "Castronovo·USSME·USAM·USSBS 및 P1-S1~S10 참고 문헌 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/italy/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-806_verified.md"
+}

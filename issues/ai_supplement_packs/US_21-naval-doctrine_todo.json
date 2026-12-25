@@ -1,0 +1,245 @@
+{
+  "doc_id": "US_21-naval-doctrine",
+  "seq": 87,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "2310c3981111145d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-564",
+      "doc_id": "US_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-564: War Plan Orange(1938 최종안)·Rainbow 5 및 FTP 143(1934/1940)·FTP 167(1938) 원문 문서(S1, S6) 직접 열람으로 조항별 공식 명칭·발행일·6대 상륙 요소 원문 문구 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-565",
+      "doc_id": "US_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "linked_sources": [
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-565: 1947년 JANAC 공식 보고서(S3) 원문 표 대조로 미 잠수함이 격침한 일본 상선·군함 정확한 척수·총톤수(500 GRT 이상 기준) 및 Mark 14 어뢰 3중 결함(심도/자기/접촉) 단계별 공식 시정 일자 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-566",
+      "doc_id": "US_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "linked_sources": [
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-566: 미 해군 제10함대 창설 명령(1943-05-20)·F-21 추적실 기록 및 1943-07 육군항공대 B-24 대잠초계기 해군 이관 합의 원문(S5)과 HYPO JN-25B 해독 비율 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-567",
+      "doc_id": "US_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "linked_sources": [
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-567: 레이테만 해전 시 제3/제7함대 통신 전문 원문(\"WHERE IS RPT WHERE IS TASK FORCE THIRTY FOUR\" 등, S2) 및 타라와/사이판/오키나와 사전 함포사격 일수·포탄 소모량·LVT 투입 수(S4, S6) 1차 사료 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "War Plan Orange: The U.S. Strategy to Defeat Japan, 1897–1945",
+      "author": "Edward S. Miller",
+      "date": "1991",
+      "url_or_id": "Naval Institute Press (Annapolis)",
+      "locator": "돌파파(Thrusters) 대 신중파(Cautionaries) 논쟁·Rainbow 5 전환·Fleet Problems I~XXI 연혁 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "War Plan Orange: The U.S. Strategy to Defeat Japan, 1897–1945",
+        "작성 주체": "Edward S. Miller",
+        "작성일": "1991",
+        "URL 또는 식별자": "Naval Institute Press (Annapolis)",
+        "페이지·표·문서번호": "돌파파(Thrusters) 대 신중파(Cautionaries) 논쟁·Rainbow 5 전환·Fleet Problems I~XXI 연혁 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "History of United States Naval Operations in World War II (Vol. 1–15)",
+      "author": "Samuel Eliot Morison",
+      "date": "1947~1962",
+      "url_or_id": "Little, Brown and Company",
+      "locator": "FTP 143·산호해/미드웨이/과달카날/필리핀해/레이테만 해전 및 제3·5함대 교대 지휘 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "History of United States Naval Operations in World War II (Vol. 1–15)",
+        "작성 주체": "Samuel Eliot Morison",
+        "작성일": "1947~1962",
+        "URL 또는 식별자": "Little, Brown and Company",
+        "페이지·표·문서번호": "FTP 143·산호해/미드웨이/과달카날/필리핀해/레이테만 해전 및 제3·5함대 교대 지휘 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Japanese Army and Navy Losses / JANAC Report (1947) & Silent Victory: The U.S. Submarine War Against Japan",
+      "author": "Joint Army-Navy Assessment Committee / Clay Blair Jr.",
+      "date": "1947-02 / 1975",
+      "url_or_id": "U.S. GPO / Lippincott",
+      "locator": "1941-12-07 무제한 잠수함전 명령, Mark 14/Mk 6 3중 결함 시정(1943-09), 일본 상선 격침 톤수 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Japanese Army and Navy Losses / JANAC Report (1947) & Silent Victory: The U.S. Submarine War Against Japan",
+        "작성 주체": "Joint Army-Navy Assessment Committee / Clay Blair Jr.",
+        "작성일": "1947-02 / 1975",
+        "URL 또는 식별자": "U.S. GPO / Lippincott",
+        "페이지·표·문서번호": "1941-12-07 무제한 잠수함전 명령, Mark 14/Mk 6 3중 결함 시정(1943-09), 일본 상선 격침 톤수 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Fleet Tactics and Naval Operations & Six Frigates / The Pacific War Strategy & Service Squadron Ten",
+      "author": "Wayne P. Hughes Jr. / Worrall Reed Carter",
+      "date": "1986~2018 / 1953",
+      "url_or_id": "Naval Institute Press / U.S. GPO",
+      "locator": "TF 38/58 원형 방어진·CIC 정착·손상통제(요크타운/프랭클린)·제10지원전대(UNREP) 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Fleet Tactics and Naval Operations & Six Frigates / The Pacific War Strategy & Service Squadron Ten",
+        "작성 주체": "Wayne P. Hughes Jr. / Worrall Reed Carter",
+        "작성일": "1986~2018 / 1953",
+        "URL 또는 식별자": "Naval Institute Press / U.S. GPO",
+        "페이지·표·문서번호": "TF 38/58 원형 방어진·CIC 정착·손상통제(요크타운/프랭클린)·제10지원전대(UNREP) 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Tenth Fleet & The Battle of the Atlantic & Combined Fleet Decoded",
+      "author": "Paul B. Ryan / Ladislas Farago / John Prados",
+      "date": "1962~1995",
+      "url_or_id": "Naval Institute Press / Random House",
+      "locator": "1943-05-20 제10함대 창설·F-21 추적실·1943-07 B-24 이관 합의·HYPO JN-25B 해독 기록 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Tenth Fleet & The Battle of the Atlantic & Combined Fleet Decoded",
+        "작성 주체": "Paul B. Ryan / Ladislas Farago / John Prados",
+        "작성일": "1962~1995",
+        "URL 또는 식별자": "Naval Institute Press / Random House",
+        "페이지·표·문서번호": "1943-05-20 제10함대 창설·F-21 추적실·1943-07 B-24 이관 합의·HYPO JN-25B 해독 기록 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "FTP 167: Landing Operations Doctrine & Marines in World War II (Historical Monograph Series)",
+      "author": "U.S. Navy / U.S. Marine Corps (HQMC)",
+      "date": "1938 / 1947~1968",
+      "url_or_id": "U.S. GPO / Historical Branch USMC",
+      "locator": "FTP 167 6대 요소·타라와(1943-11) 교훈(사전포격/UDT/LVT/AGC)·사이판/오키나와 수정 과정 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/134spWPw6c4EipQiQDM-cb7TMxADN-Sk7ScpZ_UEpGgM/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "FTP 167: Landing Operations Doctrine & Marines in World War II (Historical Monograph Series)",
+        "작성 주체": "U.S. Navy / U.S. Marine Corps (HQMC)",
+        "작성일": "1938 / 1947~1968",
+        "URL 또는 식별자": "U.S. GPO / Historical Branch USMC",
+        "페이지·표·문서번호": "FTP 167 6대 요소·타라와(1943-11) 교훈(사전포격/UDT/LVT/AGC)·사이판/오키나와 수정 과정 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

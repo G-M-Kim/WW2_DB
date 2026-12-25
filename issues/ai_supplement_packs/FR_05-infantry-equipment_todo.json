@@ -1,0 +1,714 @@
+{
+  "doc_id": "FR_05-infantry-equipment",
+  "seq": 27,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "87c26009bcf83d38"
+    },
+    {
+      "title": "FR_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "8a6139f8b8e42c5a"
+    },
+    {
+      "title": "FR_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit",
+      "doc_last_modified": "2026-12-18",
+      "sha256": "fb5b76d92077a5cc"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-186",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-186: Part 1 프랑스 자국산·긴급확보 개인 소화기군(Mle 1892, Ruby, MAB D/Unique 17, Mle 1935A/S, Lebel 1886/93·R35, Berthier 1892/1907-15/M16·M34, MAS-36, RSC 1917/18, MAS-38, STA 1924, EMP-35, Thompson M1928)의 1940-05-10 일선 배치량 및 휴전 전/점령기/전후 생산 구분에 대한 1차 사료(SHD Châtellerault/Vincennes MAS 생산 원장·Jean Huon·Stéphane Ferrard) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-187",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-187: Part 1 수록 프랑스 개인 소화기 및 FFL/FFI 공여 화기 20개 기종군 항목의 공식 아카이브 사진 식별자(ECPAD, SHD, IWM, NARA, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-188",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-188: 1940~1945년 자유프랑스(FFL)·재건 프랑스군(CEF·제1군·2e DB)에 공여된 미·영 개인 소화기(Lee-Enfield, M1903, M1917, M1 Garand, M1 Carbine, Thompson M1A1, M3, M1911A1) 및 SOE/OSS/BCRA의 프랑스 레지스탕스(FFI) Sten·FP-45 공수 투하 총량에 대한 NARA Lend-Lease·UK TNA HS 6 1차 원장 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-190",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-190: Part 2 프랑스 자국산 보병 지원화기군(FM 24/29, Chauchat Mle 1915, Hotchkiss Mle 1914, MAC 31 Reibel, Hotchkiss 13.2mm, Brandt 50/60/81mm 박격포, 37mm TRP, 25mm SA 34/37, 47mm SA 37, 25mm CA 대공포)의 1940-05-10 정확한 사단별 배치량·생산량·장갑 관통력 원표에 대한 1차 사료(SHD Vincennes/Châtellerault·Ferrard·Huon) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-191",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-191: Part 2 수록 프랑스 자국산 및 FFL/재건군 공여 보병 지원화기 20개 기종군 항목의 공식 아카이브 사진 식별자(ECPAD, SHD, IWM, NARA, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-192",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-192: 1940~1945년 자유프랑스(FFL)·재건 프랑스군(CEF·제1군·2e DB)·레지스탕스(FFI)에 공여·공수된 미·영 지원화기(Bren, Vickers, BAR, M1919/M1917, M2HB, M1/M2 박격포, Boys, PIAT, Bazooka, 2/6파운더, 57mm M1, Bofors 40mm)의 정확한 인도·손실 통계 및 비르 하케임 전과(75mm 대전차 격파·40mm 대공 격추) 1차 원장(NARA Lend-Lease·UK TNA·SHD) 교차 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-193",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-193: Part 3 프랑스 자국산 수류탄·총류탄(F1, OF 37, VB)·지뢰(Mle 1935/36/39)·화염방사기(Schilt)·개인 장구류(Adrian Mle 26, ANP 31, ER 40/17 무전기) 및 시제품(MAS-40, MAS-36 CR39, Brandt 120mm·성형작약 연구)의 정확한 1940-05-10 보유·생산량과 독일 노획(Beutewaffen) 수량에 대한 1차 사료(SHD Vincennes/Châtellerault·Ferrard·Huon·OKH D 50) 직접 열람·페이지 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-194",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-194: Part 3 수록 수류탄·지뢰·화염방사기·장구류 16개 항목 및 시제품 8개 항목의 공식 아카이브 사진 식별자(ECPAD, SHD, IWM, NARA, Bundesarchiv 카탈로그 ID) 원문 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-195",
+      "doc_id": "FR_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-195: 1940~1945년 비르 하케임 지뢰지대(약 50,000발), 재건 프랑스군 미 랜드리스 개인 장구류·SCR-300/536 무전기·M9A1 총류탄·화염방사기 인도 통계, 그리고 SOE/OSS/BCRA의 프랑스 레지스탕스(FFI) 공수 투하·실회수 물자 총량(수류탄·폭약·소화기)에 대한 UK TNA HS 6·NARA Lend-Lease·SHD 1차 원장 교차 검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Proud Promise: French Autoloading Rifles 1898–1979 / Les Armes Françaises en 1914–1918 & 1939–1945 (MAS-36·MAS-38·Mle 1935A/S·RSC·MAS-40 총람)",
+      "author": "Jean Huon",
+      "date": "1995~2006",
+      "url_or_id": "Collector Grade Publications / Crépin-Leblond",
+      "locator": "MAS-36·MAS-38·Mle 1935A/S 휴전 전/점령기/전후 생산표 원문 페이지 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Proud Promise: French Autoloading Rifles 1898–1979 / Les Armes Françaises en 1914–1918 & 1939–1945 (MAS-36·MAS-38·Mle 1935A/S·RSC·MAS-40 총람)",
+        "작성 주체": "Jean Huon",
+        "작성일": "1995~2006",
+        "URL 또는 식별자": "Collector Grade Publications / Crépin-Leblond",
+        "페이지·표·문서번호": "MAS-36·MAS-38·Mle 1935A/S 휴전 전/점령기/전후 생산표 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "France 1940: L'armement terrestre (1940년 프랑스 육군 보병 개인화기·탄약 배치 총람)",
+      "author": "Stéphane Ferrard",
+      "date": "1998",
+      "url_or_id": "E.T.A.I. (Boulogne-Billancourt)",
+      "locator": "1940-05-10 Berthier·Lebel·MAS-36·EMP-35·Thompson 일선 보유표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "France 1940: L'armement terrestre (1940년 프랑스 육군 보병 개인화기·탄약 배치 총람)",
+        "작성 주체": "Stéphane Ferrard",
+        "작성일": "1998",
+        "URL 또는 식별자": "E.T.A.I. (Boulogne-Billancourt)",
+        "페이지·표·문서번호": "1940-05-10 Berthier·Lebel·MAS-36·EMP-35·Thompson 일선 보유표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Military Small Arms of the 20th Century (7th Ed. — France 부문)",
+      "author": "Ian V. Hogg & John Weeks",
+      "date": "2000",
+      "url_or_id": "Krause Publications",
+      "locator": "Lebel·Berthier·MAS-36·MAS-38·Mle 1935A/S·Ruby 기술 제원표 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Military Small Arms of the 20th Century (7th Ed. — France 부문)",
+        "작성 주체": "Ian V. Hogg & John Weeks",
+        "작성일": "2000",
+        "URL 또는 식별자": "Krause Publications",
+        "페이지·표·문서번호": "Lebel·Berthier·MAS-36·MAS-38·Mle 1935A/S·Ruby 기술 제원표 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Les Pistolets Automatiques Français (Mle 1935A/S·MAB D·Unique 17·Ruby 및 독일 점령기 생산)",
+      "author": "Jean Huon & Ed Buffaloe / Marc-Antoine Caranta",
+      "date": "1995~2008",
+      "url_or_id": "Crépin-Leblond / Histoire & Collections",
+      "locator": "1935A 10,700정·점령기 23,850정·1935S 1,404정·MAB D 독일 납품 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Les Pistolets Automatiques Français (Mle 1935A/S·MAB D·Unique 17·Ruby 및 독일 점령기 생산)",
+        "작성 주체": "Jean Huon & Ed Buffaloe / Marc-Antoine Caranta",
+        "작성일": "1995~2008",
+        "URL 또는 식별자": "Crépin-Leblond / Histoire & Collections",
+        "페이지·표·문서번호": "1935A 10,700정·점령기 23,850정·1935S 1,404정·MAB D 독일 납품 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "The French Army 1939–45 (Vol. 1: The Army of 1939–40 & Vichy / Vol. 2: The Free French & Fighting French)",
+      "author": "Ian Sumner & François Vauvillier",
+      "date": "1998",
+      "url_or_id": "Osprey Publishing (Men-at-Arms 315 / 318)",
+      "locator": "1940 보병 분대 탄약 이원화 및 1943~45 미·영 재무장 편제 대조 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "The French Army 1939–45 (Vol. 1: The Army of 1939–40 & Vichy / Vol. 2: The Free French & Fighting French)",
+        "작성 주체": "Ian Sumner & François Vauvillier",
+        "작성일": "1998",
+        "URL 또는 식별자": "Osprey Publishing (Men-at-Arms 315 / 318)",
+        "페이지·표·문서번호": "1940 보병 분대 탄약 이원화 및 1943~45 미·영 재무장 편제 대조 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "미국 무기대여(Lend-Lease) 재건 프랑스 육군 소화기 인도 기록 및 영국 SOE/BCRA 프랑스 레지스탕스 공수 무장 통계",
+      "author": "US War Department (NARA) / UK TNA HS 6 (SOE France) / SHD Vincennes",
+      "date": "1942~1946",
+      "url_or_id": "NARA · UK TNA · SHD 소장 원사료 (P1-S5·S7 간접 인용)",
+      "locator": "M1 Garand·M1 Carbine·M1903·M1917·Sten 공수 투하 정밀 원장 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "미국 무기대여(Lend-Lease) 재건 프랑스 육군 소화기 인도 기록 및 영국 SOE/BCRA 프랑스 레지스탕스 공수 무장 통계",
+        "작성 주체": "US War Department (NARA) / UK TNA HS 6 (SOE France) / SHD Vincennes",
+        "작성일": "1942~1946",
+        "URL 또는 식별자": "NARA · UK TNA · SHD 소장 원사료 (P1-S5·S7 간접 인용)",
+        "페이지·표·문서번호": "M1 Garand·M1 Carbine·M1903·M1917·Sten 공수 투하 정밀 원장 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "생테티엔 국영조병창(MAS) 생산 원장 및 프랑스 육군성 병기국(Direction de l'Infanterie / DEFA) 문서",
+      "author": "Service Historique de la Défense (SHD Châtellerault / Vincennes)",
+      "date": "1935~1945",
+      "url_or_id": "SHD 병기 아카이브 (P1-S1·S2 간접 인용)",
+      "locator": "개별 카르통·일련번호(Serial Number) 범위 및 1940-06 휴전 전 인수표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "생테티엔 국영조병창(MAS) 생산 원장 및 프랑스 육군성 병기국(Direction de l'Infanterie / DEFA) 문서",
+        "작성 주체": "Service Historique de la Défense (SHD Châtellerault / Vincennes)",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "SHD 병기 아카이브 (P1-S1·S2 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통·일련번호(Serial Number) 범위 및 1940-06 휴전 전 인수표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "France 1940: L'armement terrestre (1940년 프랑스 육군 기관총·박격포·대전차포·대공포 보유·제원 총람)",
+      "author": "Stéphane Ferrard",
+      "date": "1998",
+      "url_or_id": "E.T.A.I. (Boulogne-Billancourt)",
+      "locator": "FM 24/29·Hotchkiss Mle 1914·Brandt 50/60/81mm·25mm/47mm SA 37·25mm CA 1940-05-10 보유표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "France 1940: L'armement terrestre (1940년 프랑스 육군 기관총·박격포·대전차포·대공포 보유·제원 총람)",
+        "작성 주체": "Stéphane Ferrard",
+        "작성일": "1998",
+        "URL 또는 식별자": "E.T.A.I. (Boulogne-Billancourt)",
+        "페이지·표·문서번호": "FM 24/29·Hotchkiss Mle 1914·Brandt 50/60/81mm·25mm/47mm SA 37·25mm CA 1940-05-10 보유표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "Les Mitrailleuses Françaises / Le Fusil-Mitrailleur Modèle 1924 M29 (FM 24/29·MAC 31·Hotchkiss 1914·13.2mm 연구)",
+      "author": "Jean Huon",
+      "date": "1995~2007",
+      "url_or_id": "Crépin-Leblond / Histoire & Collections",
+      "locator": "FM 24/29 휴전 전 생산량(187,000~200,000정)·MAC 31·Hotchkiss 보유표 원문 페이지 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "Les Mitrailleuses Françaises / Le Fusil-Mitrailleur Modèle 1924 M29 (FM 24/29·MAC 31·Hotchkiss 1914·13.2mm 연구)",
+        "작성 주체": "Jean Huon",
+        "작성일": "1995~2007",
+        "URL 또는 식별자": "Crépin-Leblond / Histoire & Collections",
+        "페이지·표·문서번호": "FM 24/29 휴전 전 생산량(187,000~200,000정)·MAC 31·Hotchkiss 보유표 원문 페이지 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Encyclopedia of Infantry Weapons of World War II / Artillery of World War II (Brandt 박격포·25mm/47mm 대전차포·미국 M1/M2 면허 부문)",
+      "author": "Ian V. Hogg",
+      "date": "1977~2002",
+      "url_or_id": "Arms & Armour / Greenhill Books",
+      "locator": "Brandt 60/81mm·25mm Hotchkiss·47mm APX SA 37·75mm Mle 1897 관통·제원표 원문 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Encyclopedia of Infantry Weapons of World War II / Artillery of World War II (Brandt 박격포·25mm/47mm 대전차포·미국 M1/M2 면허 부문)",
+        "작성 주체": "Ian V. Hogg",
+        "작성일": "1977~2002",
+        "URL 또는 식별자": "Arms & Armour / Greenhill Books",
+        "페이지·표·문서번호": "Brandt 60/81mm·25mm Hotchkiss·47mm APX SA 37·75mm Mle 1897 관통·제원표 원문 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "The French Army 1939–45 (Vol. 1: 1939–40 & Vichy / Vol. 2: Free French & Fighting French)",
+      "author": "Ian Sumner & François Vauvillier",
+      "date": "1998",
+      "url_or_id": "Osprey Publishing (Men-at-Arms 315 / 318)",
+      "locator": "1940 보병사단 지원화기 편제(52~58문 25mm·CDAC 47mm)·비르 하케임 및 1943~45 미·영 재무장 편제 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "The French Army 1939–45 (Vol. 1: 1939–40 & Vichy / Vol. 2: Free French & Fighting French)",
+        "작성 주체": "Ian Sumner & François Vauvillier",
+        "작성일": "1998",
+        "URL 또는 식별자": "Osprey Publishing (Men-at-Arms 315 / 318)",
+        "페이지·표·문서번호": "1940 보병사단 지원화기 편제(52~58문 25mm·CDAC 47mm)·비르 하케임 및 1943~45 미·영 재무장 편제 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Blitzkrieg-Legende / Case Red & France 1940: German Armor vs French Anti-Tank Defense",
+      "author": "Karl-Heinz Frieser / Steven J. Zaloga / Robert Forczyk",
+      "date": "1995~2017",
+      "url_or_id": "R. Oldenbourg / Osprey",
+      "locator": "1940-05~06 독일 전차 손실 대비 프랑스 25mm/47mm SA 37·75mm 대전차 효용성 및 대공포 부족 분석 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Blitzkrieg-Legende / Case Red & France 1940: German Armor vs French Anti-Tank Defense",
+        "작성 주체": "Karl-Heinz Frieser / Steven J. Zaloga / Robert Forczyk",
+        "작성일": "1995~2017",
+        "URL 또는 식별자": "R. Oldenbourg / Osprey",
+        "페이지·표·문서번호": "1940-05~06 독일 전차 손실 대비 프랑스 25mm/47mm SA 37·75mm 대전차 효용성 및 대공포 부족 분석 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "프랑스 육군성 병기국(DEFA / Direction de l'Artillerie & de l'Infanterie) 1940-05-10 장비 현황표 및 조병창(MAC·APX) 원장",
+      "author": "Service Historique de la Défense (SHD Vincennes / Châtellerault)",
+      "date": "1935~1945",
+      "url_or_id": "SHD 육군·병기 아카이브 (P2-S1·S2 간접 인용)",
+      "locator": "개별 카르통(Carton) 문서번호 및 1940-05-10 사단별 실배치 현황 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "프랑스 육군성 병기국(DEFA / Direction de l'Artillerie & de l'Infanterie) 1940-05-10 장비 현황표 및 조병창(MAC·APX) 원장",
+        "작성 주체": "Service Historique de la Défense (SHD Vincennes / Châtellerault)",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "SHD 육군·병기 아카이브 (P2-S1·S2 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통(Carton) 문서번호 및 1940-05-10 사단별 실배치 현황 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "미국 무기대여(Lend-Lease) 재건 프랑스 육군 지원화기 인도 원장 및 영국 SOE/중동사령부(비르 하케임) 보급 기록",
+      "author": "US War Department (NARA) / UK TNA WO & HS 6 / SHD Vincennes",
+      "date": "1941~1946",
+      "url_or_id": "NARA · UK TNA · SHD 소장 원사료 (P2-S4 간접 인용)",
+      "locator": "Bren·M1919·M2HB·M1/M2 박격포·Bazooka·57mm M1·Bofors 40mm 공여·공수 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "미국 무기대여(Lend-Lease) 재건 프랑스 육군 지원화기 인도 원장 및 영국 SOE/중동사령부(비르 하케임) 보급 기록",
+        "작성 주체": "US War Department (NARA) / UK TNA WO & HS 6 / SHD Vincennes",
+        "작성일": "1941~1946",
+        "URL 또는 식별자": "NARA · UK TNA · SHD 소장 원사료 (P2-S4 간접 인용)",
+        "페이지·표·문서번호": "Bren·M1919·M2HB·M1/M2 박격포·Bazooka·57mm M1·Bofors 40mm 공여·공수 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "France 1940: L'armement terrestre (수류탄·VB 총류탄·지뢰·화염방사기·통신장비·개인장구류 총람)",
+      "author": "Stéphane Ferrard",
+      "date": "1998",
+      "url_or_id": "E.T.A.I. (Boulogne-Billancourt)",
+      "locator": "F1·OF 37·VB·Mle 1936/39 지뢰·ER 40/17 무전기·1940-05-10 보유표 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "France 1940: L'armement terrestre (수류탄·VB 총류탄·지뢰·화염방사기·통신장비·개인장구류 총람)",
+        "작성 주체": "Stéphane Ferrard",
+        "작성일": "1998",
+        "URL 또는 식별자": "E.T.A.I. (Boulogne-Billancourt)",
+        "페이지·표·문서번호": "F1·OF 37·VB·Mle 1936/39 지뢰·ER 40/17 무전기·1940-05-10 보유표 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "Proud Promise: French Autoloading Rifles 1898–1979 / Les Armes Françaises en 1939–1945 (MAS-40·MAS-36 CR39·SE-MAS 1935·점령기 생산 연구)",
+      "author": "Jean Huon",
+      "date": "1995~2006",
+      "url_or_id": "Collector Grade Publications / Crépin-Leblond",
+      "locator": "MAS-40 시제(50정 내외)·CR39·E.T.V.S.·점령기 독일 납품표 원문 페이지 확인 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "Proud Promise: French Autoloading Rifles 1898–1979 / Les Armes Françaises en 1939–1945 (MAS-40·MAS-36 CR39·SE-MAS 1935·점령기 생산 연구)",
+        "작성 주체": "Jean Huon",
+        "작성일": "1995~2006",
+        "URL 또는 식별자": "Collector Grade Publications / Crépin-Leblond",
+        "페이지·표·문서번호": "MAS-40 시제(50정 내외)·CR39·E.T.V.S.·점령기 독일 납품표 원문 페이지 확인 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "Les Grenades, Mines et Lance-flammes de l'Armée Française / 독일 노획 Beutewaffen 분류집(Kennblätter fremden Geräts D 50/1~12)",
+      "author": "Patrice Delhomme / Oberkommando des Heeres (Heereswaffenamt)",
+      "date": "1941~2005",
+      "url_or_id": "Histoire & Collections / BA-MA 원사료(간접 인용)",
+      "locator": "F1·OF 37·Mle 1936 지뢰·Schilt 화염방사기 제원 및 독일 노획 제식번호 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "Les Grenades, Mines et Lance-flammes de l'Armée Française / 독일 노획 Beutewaffen 분류집(Kennblätter fremden Geräts D 50/1~12)",
+        "작성 주체": "Patrice Delhomme / Oberkommando des Heeres (Heereswaffenamt)",
+        "작성일": "1941~2005",
+        "URL 또는 식별자": "Histoire & Collections / BA-MA 원사료(간접 인용)",
+        "페이지·표·문서번호": "F1·OF 37·Mle 1936 지뢰·Schilt 화염방사기 제원 및 독일 노획 제식번호 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "The French Army 1939–45 (Vol. 1: 1939–40 & Vichy / Vol. 2: Free French & Fighting French)",
+      "author": "Ian Sumner & François Vauvillier",
+      "date": "1998",
+      "url_or_id": "Osprey Publishing (Men-at-Arms 315 / 318)",
+      "locator": "Adrian Mle 26·ANP 31·Capote/Havresac Mle 35 군장·비르 하케임 지뢰 5만 발·1943~45 미·영 피복/M1 철모·SCR 무전기 전환 원문 확인 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "The French Army 1939–45 (Vol. 1: 1939–40 & Vichy / Vol. 2: Free French & Fighting French)",
+        "작성 주체": "Ian Sumner & François Vauvillier",
+        "작성일": "1998",
+        "URL 또는 식별자": "Osprey Publishing (Men-at-Arms 315 / 318)",
+        "페이지·표·문서번호": "Adrian Mle 26·ANP 31·Capote/Havresac Mle 35 군장·비르 하케임 지뢰 5만 발·1943~45 미·영 피복/M1 철모·SCR 무전기 전환 원문 확인 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "Strange Victory: Hitler's Conquest of France / The Seeds of Disaster (1940 프랑스 보병 유선통신 의존 및 지휘 마비 분석)",
+      "author": "Ernest R. May / Robert A. Doughty",
+      "date": "1985~2000",
+      "url_or_id": "Hill and Wang / Archon Books",
+      "locator": "보병 ER 무전기 부족·TM 32 유선망 절단·지휘통신 마비 사례 원문 페이지 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "Strange Victory: Hitler's Conquest of France / The Seeds of Disaster (1940 프랑스 보병 유선통신 의존 및 지휘 마비 분석)",
+        "작성 주체": "Ernest R. May / Robert A. Doughty",
+        "작성일": "1985~2000",
+        "URL 또는 식별자": "Hill and Wang / Archon Books",
+        "페이지·표·문서번호": "보병 ER 무전기 부족·TM 32 유선망 절단·지휘통신 마비 사례 원문 페이지 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "SOE in France (Official History) / L'Armement de la Résistance (FFI 공수 수류탄·폭약·Plan Vert 사보타주 통계)",
+      "author": "M. R. D. Foot / Jean-François Muracciole",
+      "date": "1966~2004",
+      "url_or_id": "HMSO (London) / Perrin",
+      "locator": "영국 SOE·미국 OSS·BCRA 프랑스 본토 공수 투하 수류탄(60~70만+발)·폭약·Sten·Bren 총량 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "SOE in France (Official History) / L'Armement de la Résistance (FFI 공수 수류탄·폭약·Plan Vert 사보타주 통계)",
+        "작성 주체": "M. R. D. Foot / Jean-François Muracciole",
+        "작성일": "1966~2004",
+        "URL 또는 식별자": "HMSO (London) / Perrin",
+        "페이지·표·문서번호": "영국 SOE·미국 OSS·BCRA 프랑스 본토 공수 투하 수류탄(60~70만+발)·폭약·Sten·Bren 총량 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "프랑스 육군성 병기국(DEFA)·조병창(MAS/MAC) 아카이브(SHD Vincennes/Châtellerault) 및 미국 NARA Lend-Lease·영국 UK TNA HS 6 원장",
+      "author": "SHD Vincennes / NARA / UK TNA",
+      "date": "1935~1946",
+      "url_or_id": "SHD · NARA · UK TNA 소장 원사료 (P3-S1·S2·S6 간접 인용)",
+      "locator": "개별 카르통·문서번호 및 Brandt 성형작약 연구 반출 경위·랜드리스 총량 원표 직접 열람 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1ZWEK-4ROhBkAsTghWUQQ-dAdk-1HJiSddSTbimveiWM/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "프랑스 육군성 병기국(DEFA)·조병창(MAS/MAC) 아카이브(SHD Vincennes/Châtellerault) 및 미국 NARA Lend-Lease·영국 UK TNA HS 6 원장",
+        "작성 주체": "SHD Vincennes / NARA / UK TNA",
+        "작성일": "1935~1946",
+        "URL 또는 식별자": "SHD · NARA · UK TNA 소장 원사료 (P3-S1·S2·S6 간접 인용)",
+        "페이지·표·문서번호": "개별 카르통·문서번호 및 Brandt 성형작약 연구 반출 경위·랜드리스 총량 원표 직접 열람 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-189",
+      "doc_id": "FR_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1CENGs-qxEPYODD1UlP1VYfxj-RR2Sx4NaR0OPAtJUR8/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-189",
+      "doc_id": "FR_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/1RMzIeshgKEu6_QjisREZQMkq98e51XB98tBEgE4EUtY/edit"
+      }
+    }
+  ]
+}

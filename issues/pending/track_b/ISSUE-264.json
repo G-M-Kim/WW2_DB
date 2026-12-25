@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-264",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_18-air-bases-start",
+  "topic": "SHD Marine(S7)·ARDHAN(S6) 1939-09 해군항공기지(BAN 베르·랑베옥-풀미크·이에르·생라파엘·카루바 등) 수용 정원·설비 제원 대조",
+  "detail": "주요 4대 BAN 권역(베르 6점, 랑베옥-풀미크·이에르/생라파엘·카루바 각 5점)의 수용 기체 수(30~70기)·경사로·격납고 제원을 2차 인용 상태로 수록",
+  "method": "SHD Marine Vincennes Série TT/BB 원문 및 ARDHAN 편찬사 통계표 직접 대조(보조 BAN 우르탱·케르케빌·아르주 포함 검토) 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/france/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-264_verified.md"
+}

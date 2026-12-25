@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-769",
+  "registered_date": "2026-12-24",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_06-essential-technology_part1",
+  "topic": "IT_06 Part 1 수록 13개 체계 공식 아카이브 사진 식별자 조회",
+  "detail": "Part 1 제원표 수록 암호·SIGINT·통신·레이더·수중음향탐지·초기 EW 13개 체계 항목의 공식 아카이브 사진 식별자 미기입 상태",
+  "method": "USMM·USAM·AUSSME·Istituto Luce·IWM·Bundesarchiv 원문 사진 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/italy/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-769_verified.md"
+}

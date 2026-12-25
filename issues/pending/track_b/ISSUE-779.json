@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-779",
+  "registered_date": "2026-12-24",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part1",
+  "topic": "카발레로 사망 경위, 예카티트 12·ARMIR·니콜라예프카·케팔로니아 희생자 수치 대조",
+  "detail": "우고 카발레로 1943-09-14 프라스카티 사망 경위(자살 vs 독일군 암살 의혹), 1937 예카티트 12 학살 희생자(3,000 vs 19,200~30,000명), ARMIR 동부전선 손실(7.5만~8.5만 명) 및 니콜라예프카 탈출 인원(단독 vs 추축군 합산 약 4만 명), 1943-09 케팔로니아 아퀴 사단 전사(1,200~1,300)·처형(4,500~5,100)·익사(약 3,000) 세부 분류 대조",
+  "method": "AUSSME·BA-MA 1차 원장, 케셀링 참모부 검시 기록 및 Rochat·Del Boca·Schreiber 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-779_verified.md"
+}

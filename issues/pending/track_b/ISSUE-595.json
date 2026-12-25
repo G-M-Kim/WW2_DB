@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-595",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_03-naval-vessels_part2",
+  "topic": "모가미·묘코·타카오급 조약 공칭 vs 실제 배수량, 초카이 침몰 원인, 구축함·타치바나급 완공 경계 및 야전 명중 어뢰 수량 대조",
+  "detail": "모가미(공칭 8,500 vs 실제 12,400t)·묘코/타카오(공칭 10,000 vs 실제 13,000~13,400t), 초카이 사마르 해전(5인치 어뢰 유폭 vs 항공폭탄 직격), 1·2등 구축함 총척수(169 vs 190~198척) 및 타치바나급 완공(14 vs 18척), 사보섬·타사파롱가 명중 어뢰 수량 편차",
+  "method": "군축조약 한도 은폐·제4함대 사건 후 선체 보강, 사마르 혼전 생존자 극소, 말기 미인도함 완공 판정 기준 및 야전 중복 명중 판독 차이 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/japan/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-595_verified.md"
+}

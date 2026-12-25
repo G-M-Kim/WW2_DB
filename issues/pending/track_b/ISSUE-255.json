@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-255",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "FR_16-industrial-centers-start",
+  "topic": "Frankenstein(S2)·Crémieux-Brilhac(S3)·Margairaz(S4)·Chadeau(S6) 1939-09 권역별 전략품목 생산 비중(%) 1차 대조",
+  "detail": "파리 수도권(기갑·차량 65~75%, 항공엔진 70~80%, 기체 45~55%), 노르-파드칼레(석탄 60~65%, 조강 18~20%), 로렌(철광석 93~95%, 조강 65~70%), 센 하류(정유 40~45%), 알프스(알루미늄 70~80%) 등 점유율을 2차 인용 상태로 수록",
+  "method": "해당 4종 핵심 학술서 원문 통계표·페이지 직접 열람 및 SGF 공식 연감 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/france/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-255_verified.md"
+}

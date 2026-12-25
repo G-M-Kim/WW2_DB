@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-662",
+  "registered_date": "2026-12-22",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_10-speech-videos",
+  "topic": "1945-08-15 옥음방송 2015년 궁내청 복원 원반 5장 제원·재생 길이 및 1947-12-31 도쿄재판 도조 발언 타임코드 확인",
+  "detail": "옥음방송 재생 시간(약 4분 20~40초 / 2015 복원본 약 4분 30초 vs 기존 NHK 복사본 속도 저하)·원반 5장 구성(1·2차 녹음 및 예비반) 및 도쿄재판 도조 천황 발언 NARA RG 111 필름 타임코드 미확인",
+  "method": "1945년 재복사 회전수 편차 및 미 육군 통신대 35mm 공판 필름 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/japan/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-662_verified.md"
+}

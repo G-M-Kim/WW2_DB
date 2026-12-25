@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-793",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브ID미확인",
+  "track": "조사 B",
+  "related_doc": "IT_08-political-personnel_part2",
+  "topic": "IT_08 Part 2 수록 북부 RSI·남부 CLN/반파시스트 정당·바티칸 인물 18개 항목(29명) 공식 초상화 아카이브 식별자 조회",
+  "detail": "Part 2 인물표 수록 파볼리니·메차소마·바라쿠·피센티·베키니·타르키·펠레그리니 잠피에트로·마촐리니·안푸소·아우디시오·보노미·데 가스페리·톨리아티·넨니·파리·롱고·크로체·스포르차·루소·스피넬리·페르티니·사라가트·에이나우디·그람시·로셀리 형제·교황 비오 12세·말리오네·몬티니 등 18개 항목(29명) 공식 초상화 아카이브 사진 식별자 미기입 상태",
+  "method": "ACS·Archivio Storico Istituto Luce·INSMLI·Fondazione Gramsci·Fondazione De Gasperi·Quirinale·Camera dei Deputati·Senato della Repubblica·Archivio Apostolico Vaticano·Bundesarchiv·IWM 원문 카탈로그 조회 및 식별자 기입 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-793_verified.md"
+}

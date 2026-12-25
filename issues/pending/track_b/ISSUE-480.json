@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-480",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part2",
+  "topic": "Part 2 정밀조준·사통·VT 근접신관·유도/수중/소이병기 7개군 1차 사료 원문 대조",
+  "detail": "Norden Bombsight+C-1, Sperry S-1/B-29 GE CFC, Mk 37 GFCS/Ford Mk 1A, TDC/Mk 14/Mk 18/Mk 24 Fido, VT 근접신관, ASM-N-2 Bat/VB-1 Azon, Napalm M47/M69의 생산·제원·작전 통계를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "OSRD 공식사(P2-S2), Baldwin(P2-S3), Friedman(P2-S4), Blair(P2-S5), McFarland(P2-S6), CWS Green Book(P2-S7) 원문 직접 열람으로 페이지·표 번호 확정 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-480_verified.md"
+}

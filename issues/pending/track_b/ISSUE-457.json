@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-457",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part2",
+  "topic": "USAAF Statistical Digest(P2-S4)·Swanborough(P2-S1)·모노그래프(P2-S3/S6) 미국 폭격기·공격기 공장별 생산량 원문 대조",
+  "detail": "B-24(18,482 vs PB4Y-2 포함 19,221기, 포드 6,792+1,893 키트)·B-29(VJ-Day 3,760 vs 최종 3,970기)·B-25(9,816 vs 9,984기)·A-26(2,452 vs 2,503기)·Vengeance(1,528 vs 1,931기) 공장별 인수 수치를 2차 인용·메타데이터 상태로 수록",
+  "method": "USAAF Statistical Digest(1945-12) 및 Swanborough·Blue·Wolf 원문 생산표 직접 열람으로 공장별·형식별 인수 수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-457_verified.md"
+}

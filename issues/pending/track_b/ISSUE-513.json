@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-513",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_09-scientific-personnel_part2",
+  "topic": "Part 2 항공·로켓·무기·전시의학·전략화학 연구자 8개 항목(14명) 1차 사료 원문 대조",
+  "detail": "폰 카르만·고다드·켈리 존슨·시코르스키·개런드·암스트롱·콘·드루·모이어·레이퍼·피저·바흐만·후드리·캐러더스의 보직·생산 수치(M1 개런드 546만 정, 피오리아 페니실린 월 6,500억 단위, 바흐만 RDX 일일 340톤, 1941 드루 사임 문건, 피저 1942 네이팜 실험 기록)를 메타데이터 확인 및 2차 인용 상태로 수록",
+  "method": "NLM 드루 자료·Lax(P2-S6), Neer·Hermes(P2-S7), von Kármán·Hatcher(P2-S5) 원문 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-states/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-513_verified.md"
+}

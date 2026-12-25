@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-684",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_15-resources",
+  "topic": "조선 상동·달성 중석(텅스텐), 홋카이도 크롬철광, 남방 고무 본토 반입 및 '야나기 작전' 희소 광물 수송 원표 대조",
+  "detail": "조선산 중석 연 수천 MT급 정광, 크롬 품위별 채굴량, 남방 천연고무(연 3~6만 MT) 및 대독 잠수함 교역 적재량 1차 원표 직접 미열람",
+  "method": "《조선광업사》·《쇼와산업사》·USNTMJ 광물 보고서 직접 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/japan/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-684_verified.md"
+}

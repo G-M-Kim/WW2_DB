@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-956",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_14-territory",
+  "topic": "1939·1941·1946 소련 총면적 내수면 편차·추축국 최대 점령지 구역별 면적·발트 접경지/폴란드 반환 면적 대조",
+  "detail": "소련 총면적(1939.8 2,117.6만 vs 2,127만 / 1945~47 2,227만 vs 2,240.2만 km², 내수면·극지도서 재측량 차이); 추축국 최대 점령지(1941 말 150~160만 vs 1942.11 190~193만 km²) 및 RKO·RKU·후방군정·루마니아·핀란드별 세부 면적 합산; 발트 3국(아브레네·페초리) RSFSR 이관 면적 및 1945.8 폴란드 반환 면적(1.7만 vs 2.2만 km²); 남쿠릴 4개 도서 법적 해석 분쟁",
+  "method": "소련 ЦСУ 지리통계 원장·GARF 경계 법령·AVP RF 1945 국경 조약 부속 지도 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-956_verified.md"
+}

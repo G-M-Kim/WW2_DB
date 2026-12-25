@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-360",
+  "registered_date": "2026-12-19",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_09-scientific-personnel_part2",
+  "topic": "GB_09-scientific-personnel 검증 항목",
+  "detail": "- [ISSUE-360] 영국 원자력청 공식 정사(Gowing, P2-S3)·HMSO 정사(P2-S1)·Lax(P2-S7) 및 TNA Kew(CAB 126 · AB 1 · AVIA 15 · WO 222, P2-S8) 원문 대조를 통한 1940-03 프리슈-파이얼스 각서 원문 수치, 1941-07 MAUD 보고서 채드윅 초안, 1945-09-05 캐나다 ZEEP 초임계 기록 및 매킨도 기니피그 클럽 649명·ABTS 170만 파인트 통계 1차 검증 필요.",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "united-kingdom/09-scientific-personnel.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/09-scientific-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-360_verified.md"
+}

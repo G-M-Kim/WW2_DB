@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-668",
+  "registered_date": "2026-12-22",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "JP_11-military-industry_part2",
+  "topic": "Part 2 수록 탄광·조선소·공창(미쓰이 미이케·미쓰비시 하시마/다카시마·후루카와·히타치조선·인천/평양 조병창·오쿠노시마 독가스 공장) 강제노무 및 피해 통계 원표 검증",
+  "detail": "조선인 노무동원(본토 약 70~78만 명), 중국인 강제연행(38,935명·사망 6,830명), 연합군 포로 탄광/조선소 투입 및 오쿠노시마 독가스 생산 원표 1차 대조 필요",
+  "method": "1946년 일본 외무성 화인 노무자 보고서·한국 국무총리실 진상규명위 보고서·연합군 전범재판 기록 교차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/japan/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-668_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-981",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_22-air-doctrine",
+  "topic": "TsAMO RF(Fond 35 소련 공군본부) БУИА/БУША/БУБА-40·БУИА-43 교범 원문, 명령 제0081호 및 항공군별 일일 손실 대장 대조",
+  "detail": "TsAMO RF Fond 35 소장 БУИА-40·БУША-40·БУБА-40·БУИА-43 원문 조항, 1942-05-05 국방인민위원회 명령 제0081호(항공군 창설) 원문 및 각 항공군 일일 출격·손실·격추 대장 실물 미열람 상태",
+  "method": "TsAMO RF 오프라인/직접 열람 후 1차 원문 조항 번호 및 명령서 식별자 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-981_verified.md"
+}

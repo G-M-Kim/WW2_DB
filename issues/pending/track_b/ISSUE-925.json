@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-925",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_07-combat-personnel_part2",
+  "topic": "SU_07-combat-personnel_part2 수록 야전군·전차군·병과 총사령관·초기 비극/배신·파르티잔 지휘관 20명 공식 초상화 아카이브 사진 식별자 조회",
+  "detail": "추이코프, 카투코프, 리발코, 로트미스트로프, 보그다노프, 레류셴코, 크랍첸코, 바토프, 베르자린, V.I. 쿠즈네초프, 보로노프, 페도렌코, 도바토르, 플리예프, 파블로프, 키르포노스, 블라소프, 코프파크, 표도로프, 베르시고라 등 20명 전원의 공식 초상화 아카이브 사진 식별자 미확인 상태",
+  "method": "RGAKFD·TsAMO RF·Bundesarchiv(베르자린 베를린 점령기·블라소프 대독 협력기)·우크라이나 국립사료관 공식 카탈로그 직접 조회 후 정확한 식별자 및 촬영일 매핑 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-925_verified.md"
+}

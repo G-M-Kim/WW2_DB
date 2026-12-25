@@ -1,0 +1,327 @@
+{
+  "doc_id": "IT_19-naval-bases-start",
+  "seq": 129,
+  "track": "B",
+  "country_slug": "italy",
+  "github_path": "italy/19-naval-bases-start.md",
+  "generated_at": "2026-12-25T15:39:49Z",
+  "source_parts": [
+    {
+      "title": "IT_19-naval-bases-start",
+      "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "1e8306b908ddb75e"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-840",
+      "doc_id": "IT_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S4",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-840:** 이탈리아 해군 전사편찬국(USMM, S1·S4) 및 영국 해군본부 지리핸드북(Admiralty NID B.R. 517, S8) 원문에서 타란토(프린치페 디 나폴리 독 + 부유독 GO 1)·라스페치아(석조독 6기)·나폴리(바치노 그란데)·제노바(제4호 독)·베네치아(제3호 독)·트리에스테·팔레르모·메시나·리보르노의 정확한 건선거 유효 길이·폭·수심 원표 직접 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-841",
+      "doc_id": "IT_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-841:** 1940-06-10 개전 당일 왕립해군 4대 해군관구(라스페치아·나폴리·타란토·베네치아) 및 6대 자치/해외 사령부(시칠리아·사르데냐·리비아·에게해·AOI·알바니아)별 주둔 함정 전투서열(전함 4·중순 7·경순 12·구축 59·어뢰정 67~69·잠수함 115척 정확 배속, S1·S2) 원표 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-842",
+      "doc_id": "IT_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-842:** 1940년 6월~11월 타란토 군항(마르 그란데/마르 피콜로)의 어뢰방어망 실제 설치 연장(4,200m vs 계획 12,800m)·조색기구·대공포대 배치 원표 및 각 주요 군항별 지하/지상 중유 저장 용량(총 비축 ~160만~166만 MT 세부 배분, S4·S5) 1차 사료 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-843",
+      "doc_id": "IT_19-naval-bases-start",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- **ISSUE-843:** 에게해 레로스(포르토 라고)·동아프리카 마사와·알바니아 블로러(사세노 섬)·리비아 토브루크(*San Giorgio* 고정 방공포대 배치)의 1940-06 부유독 리프팅 용량·해안포 구경 원표(S5·S7) 및 참고 문헌 S1~S10 미확인 ISBN·출판 메타데이터 확인 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I: Dati statistici / Vol. II: La guerra nel Mediterraneo)",
+      "author": "Ufficio Storico della Marina Militare (USMM)",
+      "date": "1950~1972",
+      "url_or_id": "USMM (Roma) 공식 전사",
+      "locator": "1940-06-10 취역 전력(전함 4·중순 7·경순 12·구축 59·어뢰정 67~69·잠수함 113~115), 4대 해군관구·6대 자치사령부 배치 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "La Marina Italiana nella Seconda Guerra Mondiale (Vol. I: Dati statistici / Vol. II: La guerra nel Mediterraneo)",
+        "작성 주체": "Ufficio Storico della Marina Militare (USMM)",
+        "작성일": "1950~1972",
+        "URL 또는 식별자": "USMM (Roma) 공식 전사",
+        "페이지·표·문서번호": "1940-06-10 취역 전력(전함 4·중순 7·경순 12·구축 59·어뢰정 67~69·잠수함 113~115), 4대 해군관구·6대 자치사령부 배치 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+      "author": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+      "date": "1957 / 1998 / 2009",
+      "url_or_id": "Naval Institute Press / Chatham",
+      "locator": "타란토·라스페치아·아우구스타·트리폴리·토브루크 작전 운용, 1940-06 해군 중유 비축(160만~166만 MT) 및 1940-11-11 타란토 공습 방어 실태 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Italian Navy in World War II & Struggle for the Middle Sea: The Great Navies at War in the Mediterranean 1940–1945",
+        "작성 주체": "Marc'Antonio Bragadin / Vincent P. O'Hara / Jack Greene & Alessandro Massignani",
+        "작성일": "1957 / 1998 / 2009",
+        "URL 또는 식별자": "Naval Institute Press / Chatham",
+        "페이지·표·문서번호": "타란토·라스페치아·아우구스타·트리폴리·토브루크 작전 운용, 1940-06 해군 중유 비축(160만~166만 MT) 및 1940-11-11 타란토 공습 방어 실태 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Littorio Class: Italy's Last and Largest Battleships 1937–1948 & Le navi da battaglia italiane",
+      "author": "Erminio Bagnasco & Augusto de Toro / Giorgio Giorgerini",
+      "date": "2011 / 1990s",
+      "url_or_id": "Seaforth Publishing / Mursia / Mondadori",
+      "locator": "Littorio·Vittorio Veneto·Roma·Impero 건조·취역 일정 및 타란토(프린치페 디 나폴리)·나폴리(바치노 그란데)·제노바 4호·베네치아 3호 건선거 치수 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Littorio Class: Italy's Last and Largest Battleships 1937–1948 & Le navi da battaglia italiane",
+        "작성 주체": "Erminio Bagnasco & Augusto de Toro / Giorgio Giorgerini",
+        "작성일": "2011 / 1990s",
+        "URL 또는 식별자": "Seaforth Publishing / Mursia / Mondadori",
+        "페이지·표·문서번호": "Littorio·Vittorio Veneto·Roma·Impero 건조·취역 일정 및 타란토(프린치페 디 나폴리)·나폴리(바치노 그란데)·제노바 4호·베네치아 3호 건선거 치수 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Gli Arsenali della Regia Marina (La Spezia · Taranto · Venezia · Castellammare · Pola) & I bacini di carenaggio italiani",
+      "author": "Ufficio Storico Marina Militare (USMM) / Gino Galuppini / Franco Bargoni",
+      "date": "1980s~2000s",
+      "url_or_id": "USMM / Albertelli",
+      "locator": "타란토·라스페치아(석조독 6기, 215m급)·나폴리(335~349m)·제노바(270~280m)·베네치아(250m)·팔레르모(172m)·메시나(150m)·리보르노(138m) 건선거 실측 제원 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Gli Arsenali della Regia Marina (La Spezia · Taranto · Venezia · Castellammare · Pola) & I bacini di carenaggio italiani",
+        "작성 주체": "Ufficio Storico Marina Militare (USMM) / Gino Galuppini / Franco Bargoni",
+        "작성일": "1980s~2000s",
+        "URL 또는 식별자": "USMM / Albertelli",
+        "페이지·표·문서번호": "타란토·라스페치아(석조독 6기, 215m급)·나폴리(335~349m)·제노바(270~280m)·베네치아(250m)·팔레르모(172m)·메시나(150m)·리보르노(138m) 건선거 실측 제원 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Taranto 1940 (The Fleet Air Arm's Precursor to Pearl Harbor) & Le basi navali italiane nel Mediterraneo e Mar Rosso",
+      "author": "Thomas P. Lowry & John Wellham / Alberto Santoni / Francesco Mattesini",
+      "date": "1995~2005",
+      "url_or_id": "USMM / Mursia / Stackpole",
+      "locator": "1940-11 타란토 어뢰방어망(12,800m 계획 대 4,200m 설치)·조색기구·마르 그란데 수심(12m), 아우구스타·라 마달레나·레로스·마사와·판텔레리아 방어 제원 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Taranto 1940 (The Fleet Air Arm's Precursor to Pearl Harbor) & Le basi navali italiane nel Mediterraneo e Mar Rosso",
+        "작성 주체": "Thomas P. Lowry & John Wellham / Alberto Santoni / Francesco Mattesini",
+        "작성일": "1995~2005",
+        "URL 또는 식별자": "USMM / Mursia / Stackpole",
+        "페이지·표·문서번호": "1940-11 타란토 어뢰방어망(12,800m 계획 대 4,200m 설치)·조색기구·마르 그란데 수심(12m), 아우구스타·라 마달레나·레로스·마사와·판텔레리아 방어 제원 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Storia dell'Ansaldo · I cantieri navali italiani (CRDA · OTO · Navalmeccanica · Franco Tosi · Quarnaro · CNR)",
+      "author": "Giorgio Mori / Valerio Castronovo / Paolo Fragiacomo",
+      "date": "1990s~2012",
+      "url_or_id": "Laterza / FrancoAngeli / Il Mulino",
+      "locator": "제노바 Ansaldo·트리에스테/몬팔코네 CRDA·라스페치아/리보르노 OTO·나폴리/카스텔람마레 Navalmeccanica·피우메 Whitehead/Quarnaro 조선·독 제원 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Storia dell'Ansaldo · I cantieri navali italiani (CRDA · OTO · Navalmeccanica · Franco Tosi · Quarnaro · CNR)",
+        "작성 주체": "Giorgio Mori / Valerio Castronovo / Paolo Fragiacomo",
+        "작성일": "1990s~2012",
+        "URL 또는 식별자": "Laterza / FrancoAngeli / Il Mulino",
+        "페이지·표·문서번호": "제노바 Ansaldo·트리에스테/몬팔코네 CRDA·라스페치아/리보르노 OTO·나폴리/카스텔람마레 Navalmeccanica·피우메 Whitehead/Quarnaro 조선·독 제원 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "I sommergibili italiani in Atlantico (BETASOM) · La guerra nel Mar Rosso (Massaua) & L'Egeo italiano (Lero)",
+      "author": "Giorgio Giorgerini / Erminio Bagnasco / Marco Cuzzi / Alberto Rosselli",
+      "date": "1990s~2005",
+      "url_or_id": "Mursia / Albertelli / Bollati Boringhieri",
+      "locator": "마사와 홍해 전대(구축함 7·잠수함 8) 및 4척 희망봉 탈출, 레로스 포르토 라고(구축함 4·잠수함 8), 1940-09 보르도 BETASOM 개설 경위 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "I sommergibili italiani in Atlantico (BETASOM) · La guerra nel Mar Rosso (Massaua) & L'Egeo italiano (Lero)",
+        "작성 주체": "Giorgio Giorgerini / Erminio Bagnasco / Marco Cuzzi / Alberto Rosselli",
+        "작성일": "1990s~2005",
+        "URL 또는 식별자": "Mursia / Albertelli / Bollati Boringhieri",
+        "페이지·표·문서번호": "마사와 홍해 전대(구축함 7·잠수함 8) 및 4척 희망봉 탈출, 레로스 포르토 라고(구축함 4·잠수함 8), 1940-09 보르도 BETASOM 개설 경위 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Naval Intelligence Division (NID) — Italy: Geographical Handbook Series (Vol. I–IV, Ports & Harbours)",
+      "author": "영국 해군본부 정보국 (Admiralty NID)",
+      "date": "1944~1945",
+      "url_or_id": "HMSO (B.R. 517 Series)",
+      "locator": "이탈리아 본토·시칠리아·사르데냐 주요 군항·상항의 건선거 치수·안벽 길이·수심·크레인·유류 저장량 영측 정보 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Naval Intelligence Division (NID) — Italy: Geographical Handbook Series (Vol. I–IV, Ports & Harbours)",
+        "작성 주체": "영국 해군본부 정보국 (Admiralty NID)",
+        "작성일": "1944~1945",
+        "URL 또는 식별자": "HMSO (B.R. 517 Series)",
+        "페이지·표·문서번호": "이탈리아 본토·시칠리아·사르데냐 주요 군항·상항의 건선거 치수·안벽 길이·수심·크레인·유류 저장량 영측 정보 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S10",
+      "title": "Conway's All the World's Fighting Ships 1922–1946 & Navies of World War II (Comparative Fleet & Base Reference)",
+      "author": "Roger Chesneau (편집) / Vincent P. O'Hara",
+      "date": "1980 / 2013",
+      "url_or_id": "Conway Maritime Press / Naval Institute Press",
+      "locator": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 주력함·항모·순양함·잠수함 및 대형 건선거 비교 표준 수치 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "IT_19-naval-bases-start",
+        "drive_url": "https://docs.google.com/document/d/1kizrC0Kr-rApMlAvwessrp3jZ4fDMGV6Gq3oS0-5yQw/edit"
+      },
+      "raw_columns": {
+        "ID": "S10",
+        "문서명 / 저작물": "Conway's All the World's Fighting Ships 1922–1946 & Navies of World War II (Comparative Fleet & Base Reference)",
+        "작성 주체": "Roger Chesneau (편집) / Vincent P. O'Hara",
+        "작성일": "1980 / 2013",
+        "URL 또는 식별자": "Conway Maritime Press / Naval Institute Press",
+        "페이지·표·문서번호": "6대 교전국(DE·FR·GB·US·JP·IT) 개전 시점 주력함·항모·순양함·잠수함 및 대형 건선거 비교 표준 수치 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

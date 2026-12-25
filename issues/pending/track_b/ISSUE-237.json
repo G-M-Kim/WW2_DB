@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-237",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_11-military-industry_part2",
+  "topic": "1940~44년 프랑스 항공기(3,500~4,000기)·엔진(9,000~11,000기)·Ju 52(320~370기) 대독 인도, 페시네 알루미늄/보크사이트 톤수 및 Francolor/경제숙청 환수액 1차 대조",
+  "detail": "대독 인도 항공기·엔진의 신조 대 수리·압수 구분 원표, 아미오 Ju 52(321~376기) 및 전후 숙청 처분, 페시네·위진 연도별 대독 인도량(약 40~50%+), 독일 점령지 전체 수탈 비중(38~42%)·GDP 이전률(35~45%) 및 1941-11 Francolor 협정 원문 검증 필요",
+  "method": "Archives nationales AJ 40·3 W·경제숙청위원회(Comités de confiscation des profits illicites) 최종 환수액 원표 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/11-military-industry.md",
+  "canonical_md_path": "content/track_b_countries/france/11-military-industry.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-237_verified.md"
+}

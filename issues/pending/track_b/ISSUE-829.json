@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-829",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_16-industrial-centers-start",
+  "topic": "Fabbriguerra 지정 군수 보조공장 목록 및 1940-06 핵심 기업별 고용·생산능력 원표 대조",
+  "detail": "전시생산차관부(Fabbriguerra) 지정 '군수 보조공장(Stabilimenti ausiliari)' 전체 목록 및 1940년 6월 개전 시점 기준 FIAT 미라피오리·RIV 빌라르 페로사·Ansaldo·Breda·OTO·CRDA·Terni·BPD 콜레페로의 공장별 상시 고용·월간 생산능력 원표 대조",
+  "method": "Castronovo·Minniti·USMM 1차 원표(S2·S4·S5) 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-829_verified.md"
+}

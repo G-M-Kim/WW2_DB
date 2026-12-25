@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-646",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_08-political-personnel_part1",
+  "topic": "Part 1 수록 천황·궁중 중신·전시 내각총리대신·외교관 20개 항목(27명) 취임/사임일·어전회의·판결문 1차 사료 원문 대조",
+  "detail": "《기도 고이치 일기》, 《쇼와 천황 독백록》, 《쇼와 천황 실록》, IMTFE 판결문, 마루야마·빅스·버트우·프랭크 원서 페이지 직접 미열람",
+  "method": "원문 열람 날조 금지 원칙 준수; 오프라인/디지털 원문(JACAR·NARA·원서) 대조 후 페이지·식별자 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/japan/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-646_verified.md"
+}

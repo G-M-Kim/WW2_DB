@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-027",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_03-naval-vessels",
+  "topic": "대형 수상전투함군(Phase 2-1) 공칭 vs 기준·만재 배수량 및 항속거리 차이",
+  "detail": "Bismarck 공칭 35,000t vs 기준 41,700~42,900t(만재 50,300~52,600t), Scharnhorst 공칭 26,000t vs 기준 31,500~32,100t, Deutschland급 공칭 10,000t vs 기준 10,600~12,100t(항속 10,000~19,000해리), Hipper급 공칭 10,000t vs 기준 14,050~14,800t",
+  "method": "베르사유·영독 해군협정 한도 은폐용 공칭 톤수 축소 공표, 전시 대공포 증설에 따른 시기별 배수량 증가 및 순항속도별 항속 기준 차이. BA-MA RM 20 제원 원장 및 Gröner Vol. 1·Koop & Schmolke 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/germany/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-027_verified.md"
+}

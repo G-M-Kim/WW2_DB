@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-711",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_22-air-doctrine",
+  "topic": "1941~1945 일본 육·해군 조종사 양성·평균 비행시간·항공유·무전기 가동률 원표 대조",
+  "detail": "USSBS 《Japanese Air Power》(NARA RG 243) 및 USNTMJ 항공·통신·레이더 보고서 원문으로 연도별 조종사 양성 인원·평균 비행시간(1944 100~150시간 → 1945 50~80시간 미만)·총 항공기 생산량(69,888 vs 76,320기)·96식 공1호 무전기 가동률 원표 대조 필요",
+  "method": "USSBS 및 USNTMJ(NARA/NHHC) 원표 직접 열람 교차 대조",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/japan/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-711_verified.md"
+}

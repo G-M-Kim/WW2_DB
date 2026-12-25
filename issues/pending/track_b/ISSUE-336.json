@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-336",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part3",
+  "topic": "Mulberry B·PLUTO·FIDO·ABTS 1차 공문서 및 정사 통계 원문 대조",
+  "detail": "Mulberry B 400만 톤·250만 명·50만 대 대 오마하 해변 직접 양륙 실적, PLUTO 누적 1억 7,200만(VE-Day) vs 1억 8,000만 갤런(1945-07), FIDO 2,486~2,500여 기 착륙 지원 및 ABTS 민간 헌혈 170만 파인트+ 수치를 2차 인용 상태로 수록",
+  "method": "TNA Kew(WO 219·POWE 33·WO 222·WO 291), Hartcup(P3-S2), Searle(P3-S3) 원문 통계표 직접 열람 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-336_verified.md"
+}

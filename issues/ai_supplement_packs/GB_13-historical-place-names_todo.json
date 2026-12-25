@@ -1,0 +1,267 @@
+{
+  "doc_id": "GB_13-historical-place-names",
+  "seq": 57,
+  "track": "B",
+  "country_slug": "united-kingdom",
+  "github_path": "united-kingdom/13-historical-place-names.md",
+  "generated_at": "2026-12-25T15:39:45Z",
+  "source_parts": [
+    {
+      "title": "GB_13-historical-place-names",
+      "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "1f9463ccf4015e05"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-378",
+      "doc_id": "GB_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "linked_sources": [
+        "S1",
+        "S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-378] 영국 국립스코틀랜드도서관(NLS) Ordnance Survey 1939~1945년 군용 개정 지도(S1) 및 A Vision of Britain(S2) 원문 대조를 통한 1939~1945년 영국 본토 전통 주 경계(미들섹스·요크셔 3라이딩·몬머스셔)와 1974년 대개편 전후 주요 군수·공군기지 소속 주 변동 사항 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-379",
+      "doc_id": "GB_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "linked_sources": [
+        "S3",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-379] UK India Office Records(British Library IOR) 및 Colonial Office List(1939~1946, S3·S7) 원문 대조를 통한 영국령 인도 560여 번왕국·직할주 공식 명칭과 남아시아·동남아·아프리카 38개 주요 지명의 탈식민지화 공식 개명 연도(1947~2018) 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-380",
+      "doc_id": "GB_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-380] 1940-05-31 영국 본토 도로 표지판 철거령(Removal of Direction Signs Order) 관보 원문 및 1943~44년 단계적 복구 명령(TNA Kew HO / WO 199, S5·S7), 그리고 GHQ Line·Taunton Stop Line 콘크리트 토치카 총 건설 수량(20,000 vs 28,000기) 원문 보고서 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-381",
+      "doc_id": "GB_13-historical-place-names",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-381] 1940~45년 독일 점령 채널제도(Festung Kanalinseln) 내 올더니(Alderney) 섬 나치 강제수용소(Lager Sylt 등 4개 수용소) 공식 지명·희생자 기록 및 1944년 영국 본토 PLUTO(Bambi·Dumbo)·멀베리(Selsey·Dungeness→Port Winston) 세부 좌표·원문 기록(TNA Kew WO 199 / CAB 106) 교차검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Bartholomew's Survey Gazetteer of the British Isles & Ordnance Survey (OS) War Revision Maps (1939–1945)",
+      "author": "John Bartholomew / Ordnance Survey",
+      "date": "1939 ~ 1945",
+      "url_or_id": "Ordnance Survey / National Library of Scotland Map Archive",
+      "locator": "1939~45년 영국 본토 전통 주 경계(미들섹스·요크셔 3라이딩·랭커셔)·전시 지명 대조 필요",
+      "read_status": "메타데이터 확인 / 2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Bartholomew's Survey Gazetteer of the British Isles & Ordnance Survey (OS) War Revision Maps (1939–1945)",
+        "작성 주체": "John Bartholomew / Ordnance Survey",
+        "작성일": "1939 ~ 1945",
+        "URL 또는 식별자": "Ordnance Survey / National Library of Scotland Map Archive",
+        "페이지·표·문서번호": "1939~45년 영국 본토 전통 주 경계(미들섹스·요크셔 3라이딩·랭커셔)·전시 지명 대조 필요",
+        "열람 상태": "메타데이터 확인 / 2차 인용"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Local Government Act 1963 (Greater London) & Local Government Act 1972 (1974 시행) / A Vision of Britain through Time",
+      "author": "UK Parliament / University of Portsmouth",
+      "date": "1963 / 1972 / 2004~",
+      "url_or_id": "legislation.gov.uk / visionofbritain.org.uk",
+      "locator": "1965·1974년 영국 주 경계 개편·밀턴킨스(1967) 블레츨리 편입 연혁 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Local Government Act 1963 (Greater London) & Local Government Act 1972 (1974 시행) / A Vision of Britain through Time",
+        "작성 주체": "UK Parliament / University of Portsmouth",
+        "작성일": "1963 / 1972 / 2004~",
+        "URL 또는 식별자": "legislation.gov.uk / visionofbritain.org.uk",
+        "페이지·표·문서번호": "1965·1974년 영국 주 경계 개편·밀턴킨스(1967) 블레츨리 편입 연혁 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "The Statesman's Year-Book (1939–1946) & Colonial Office List / India Office List",
+      "author": "Macmillan / UK Colonial Office & India Office",
+      "date": "1939 ~ 1946",
+      "url_or_id": "HMSO / Macmillan",
+      "locator": "1939~45년 인도·버마·말라야·실론·아프리카·중동 공식 행정지명·지위 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "The Statesman's Year-Book (1939–1946) & Colonial Office List / India Office List",
+        "작성 주체": "Macmillan / UK Colonial Office & India Office",
+        "작성일": "1939 ~ 1946",
+        "URL 또는 식별자": "HMSO / Macmillan",
+        "페이지·표·문서번호": "1939~45년 인도·버마·말라야·실론·아프리카·중동 공식 행정지명·지위 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Imperial Gazetteer of India / Oxford History of the British Empire (Vol. IV: The Twentieth Century)",
+      "author": "Judith M. Brown & Wm. Roger Louis (Eds.)",
+      "date": "1999",
+      "url_or_id": "Oxford University Press",
+      "locator": "남아시아·동남아·아프리카 탈식민지화 국호·도시명 개명 연도(1947~2018) 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Imperial Gazetteer of India / Oxford History of the British Empire (Vol. IV: The Twentieth Century)",
+        "작성 주체": "Judith M. Brown & Wm. Roger Louis (Eds.)",
+        "작성일": "1999",
+        "URL 또는 식별자": "Oxford University Press",
+        "페이지·표·문서번호": "남아시아·동남아·아프리카 탈식민지화 국호·도시명 개명 연도(1947~2018) 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Invasion 1940 / Defence of Britain Project (Council for British Archaeology) / The Model Occupation (Channel Islands)",
+      "author": "Peter Fleming / Bernard Lowry / Madeleine Bunting",
+      "date": "1957 ~ 2004",
+      "url_or_id": "Rupert Hart-Davis / CBA / HarperCollins",
+      "locator": "1940-05-31 표지판 철거령·GHQ/톤턴 방어선·토치카 28,000기·채널제도 올더니 수용소 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Invasion 1940 / Defence of Britain Project (Council for British Archaeology) / The Model Occupation (Channel Islands)",
+        "작성 주체": "Peter Fleming / Bernard Lowry / Madeleine Bunting",
+        "작성일": "1957 ~ 2004",
+        "URL 또는 식별자": "Rupert Hart-Davis / CBA / HarperCollins",
+        "페이지·표·문서번호": "1940-05-31 표지판 철거령·GHQ/톤턴 방어선·토치카 28,000기·채널제도 올더니 수용소 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "History of the Second World War: UK Military Series (Grand Strategy / Victory in the West / War Against Japan / War at Sea)",
+      "author": "J. R. M. Butler, L. F. Ellis, S. Woodburn Kirby, S. W. Roskill",
+      "date": "1954 ~ 1976",
+      "url_or_id": "HMSO (영국 공식 군사정사)",
+      "locator": "타코라디 항공로·트리니티/트링코말리/캔디 SEAC·멀베리/PLUTO·독일 영국 점령지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "History of the Second World War: UK Military Series (Grand Strategy / Victory in the West / War Against Japan / War at Sea)",
+        "작성 주체": "J. R. M. Butler, L. F. Ellis, S. Woodburn Kirby, S. W. Roskill",
+        "작성일": "1954 ~ 1976",
+        "URL 또는 식별자": "HMSO (영국 공식 군사정사)",
+        "페이지·표·문서번호": "타코라디 항공로·트리니티/트링코말리/캔디 SEAC·멀베리/PLUTO·독일 영국 점령지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "The National Archives (TNA Kew WO 199 Home Forces / CO 323 / IOR India Office Records / FO 371)",
+      "author": "War Office / Colonial Office / India Office",
+      "date": "1939 ~ 1946",
+      "url_or_id": "TNA Kew WO 199 · CO 323 · British Library IOR",
+      "locator": "원문 방어선 배치도·식민지 지명 공문·일본군 점령지 복구 포고령 원문 직접 조회 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "GB_13-historical-place-names",
+        "drive_url": "https://docs.google.com/document/d/1_WJyZGbjhKES3MKNwUdIgfSM79GJaL3SN9yUHSvfzpw/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "The National Archives (TNA Kew WO 199 Home Forces / CO 323 / IOR India Office Records / FO 371)",
+        "작성 주체": "War Office / Colonial Office / India Office",
+        "작성일": "1939 ~ 1946",
+        "URL 또는 식별자": "TNA Kew WO 199 · CO 323 · British Library IOR",
+        "페이지·표·문서번호": "원문 방어선 배치도·식민지 지명 공문·일본군 점령지 복구 포고령 원문 직접 조회 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

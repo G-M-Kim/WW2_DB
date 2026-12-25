@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-382",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_14-territory",
+  "topic": "1939년 대영제국 6대 법적 지위별 정확 면적 및 남극 영유권 주장지 집계 범위 대조",
+  "detail": "1939년 대영제국·영연방 총면적(남극 제외 약 3,300만~3,550만 km² vs 남극 포함 약 4,100만~4,300만 km² vs 주권 자치령 제외 약 1,200만~1,450만 km²) 및 6대 법적 지위별 면적을 2차 인용 상태로 수록",
+  "method": "UK Board of Trade Statistical Abstract for the British Empire(S1) 및 Colonial/Dominions Office List(S7) 원문 대조 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-382_verified.md"
+}

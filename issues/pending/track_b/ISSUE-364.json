@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-364",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_10-speech-videos",
+  "topic": "처칠 1940 하원 연설 Hansard 속기록 대 1949 Decca 사후 재녹음 문구 차이 정밀 대조",
+  "detail": "1940-05-13(Vol. 360)·1940-06-04(Vol. 361)·1940-06-18·1940-08-20(Vol. 364) 하원 속기록과 1949년 Decca 처칠 사후 재녹음 음원 간 문구 축약·변형 여부 및 1940-06-18 BBC 당일 생방송 원고 대조 미완료",
+  "method": "UK Parliament Hansard 원문(S8) 및 Toye(S2)·Reynolds(S3)·BBC Sound Archive 원문 비교 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-364_verified.md"
+}

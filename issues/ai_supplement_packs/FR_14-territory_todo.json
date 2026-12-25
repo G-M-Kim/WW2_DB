@@ -1,0 +1,316 @@
+{
+  "doc_id": "FR_14-territory",
+  "seq": 36,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/14-territory.md",
+  "generated_at": "2026-12-25T15:39:43Z",
+  "source_parts": [
+    {
+      "title": "FR_14-territory",
+      "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "88e9834ea3557663"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-246",
+      "doc_id": "FR_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "linked_sources": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-246] (원문검증필요) SGF 1936~1939 통계연보(S1), 1940 대독·대이탈리아 휴전협정 원문(S2, S3), 1945 베를린 선언 및 1947 파리 강화조약 원문(S4), 핵심 학술서(S5~S9)의 직접 열람을 통해 정확한 조항·부속서·인용 페이지 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-247",
+      "doc_id": "FR_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-247] (수치 불일치) 1939년 프랑스 식민지 제국 총면적(약 1,230만 vs 1,285만 km²) 및 사하라(알제리 남부·AOF·AEF)·1939-06 터키 할양 하타이(Hatay, 약 4,700 km²)·1941-05 태국 할양지(6.5만~6.9만 km²) 세부 실측 면적의 SGF/ANOM 1차 통계 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-248",
+      "doc_id": "FR_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-248] (수치 불일치) 1940-06~1943-09 프랑스 본토 6~7대 분할 구역(파리 MBF 점령지·동부 유보구역·북부 금지구역·알자스-모젤·비시 자유지대·이탈리아 1/2단계 점령지)의 데파르트망별 정확한 분할 면적 및 경계선의 SHD/Archives nationales 원문 지도 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-249",
+      "doc_id": "FR_14-territory",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-249] (검증 대기) 1945년 프랑스 대독·대오스트리아 점령지구(자르 보호령 분리 전후·서베를린 2개 구·빈 4개 구) 및 1947년 파리 강화조약 알프스 5개 할양지(약 708 km²)의 공식 측량 수치와 1945-05 발레다오스타 위기 외교문서 원문 대조 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Annuaire statistique de la France 및 Annuaire statistique des colonies françaises (1936~1939 본토·식민지 면적 총괄)",
+      "author": "프랑스 일반통계국 (SGF) / 식민지부",
+      "date": "1937~1939",
+      "url_or_id": "Imprimerie nationale (Paris), SGF 공식 통계연보",
+      "locator": "본토 90개 주(550,986 km²) 및 식민지·보호령·위임통치령별 면적 총괄표 (세부 페이지 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Annuaire statistique de la France 및 Annuaire statistique des colonies françaises (1936~1939 본토·식민지 면적 총괄)",
+        "작성 주체": "프랑스 일반통계국 (SGF) / 식민지부",
+        "작성일": "1937~1939",
+        "URL 또는 식별자": "Imprimerie nationale (Paris), SGF 공식 통계연보",
+        "페이지·표·문서번호": "본토 90개 주(550,986 km²) 및 식민지·보호령·위임통치령별 면적 총괄표 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Convention d'armistice franco-allemande du 22 juin 1940 (콩피에뉴 대독 휴전협정)",
+      "author": "프랑스·독일 휴전대표단",
+      "date": "1940-06-22",
+      "url_or_id": "Journal officiel / Archives nationales (Rethondes)",
+      "locator": "제2조 점령지·휴전분할선(Ligne de démarcation) 경계 규정 및 부속 지도 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Convention d'armistice franco-allemande du 22 juin 1940 (콩피에뉴 대독 휴전협정)",
+        "작성 주체": "프랑스·독일 휴전대표단",
+        "작성일": "1940-06-22",
+        "URL 또는 식별자": "Journal officiel / Archives nationales (Rethondes)",
+        "페이지·표·문서번호": "제2조 점령지·휴전분할선(Ligne de démarcation) 경계 규정 및 부속 지도 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Convention d'armistice franco-italienne du 24 juin 1940 (빌라 인치사 대이탈리아 휴전협정)",
+      "author": "프랑스·이탈리아 휴전대표단",
+      "date": "1940-06-24",
+      "url_or_id": "Archives diplomatiques / Villa Incisa (Rome)",
+      "locator": "제2~3조 이탈리아 점령지 및 50km 비무장지대 경계 규정 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Convention d'armistice franco-italienne du 24 juin 1940 (빌라 인치사 대이탈리아 휴전협정)",
+        "작성 주체": "프랑스·이탈리아 휴전대표단",
+        "작성일": "1940-06-24",
+        "URL 또는 식별자": "Archives diplomatiques / Villa Incisa (Rome)",
+        "페이지·표·문서번호": "제2~3조 이탈리아 점령지 및 50km 비무장지대 경계 규정 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Treaty of Peace with Italy (1947-02-10 파리 강화조약) 및 Declaration Regarding the Defeat of Germany (1945-06-05 베를린 선언)",
+      "author": "연합국·이탈리아 / 미·소·영·불 4대국",
+      "date": "1945-06-05 / 1947-02-10",
+      "url_or_id": "UN Treaty Series Vol. 49 (파리 강화조약) / EAC 공식 선언문",
+      "locator": "1947 조약 제2조·부속서 II(알프스 5개 국경 할양지) 및 1945 독일·오스트리아 점령지구 획정 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Treaty of Peace with Italy (1947-02-10 파리 강화조약) 및 Declaration Regarding the Defeat of Germany (1945-06-05 베를린 선언)",
+        "작성 주체": "연합국·이탈리아 / 미·소·영·불 4대국",
+        "작성일": "1945-06-05 / 1947-02-10",
+        "URL 또는 식별자": "UN Treaty Series Vol. 49 (파리 강화조약) / EAC 공식 선언문",
+        "페이지·표·문서번호": "1947 조약 제2조·부속서 II(알프스 5개 국경 할양지) 및 1945 독일·오스트리아 점령지구 획정 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944",
+      "author": "Robert O. Paxton",
+      "date": "1972 (개정 2001)",
+      "url_or_id": "Columbia University Press, ISBN 978-0-231-12469-0",
+      "locator": "1940~1944년 본토 분할 관할(점령지·자유지대·북부금지구역·알자스-모젤)·안톤 작전 분석 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944",
+        "작성 주체": "Robert O. Paxton",
+        "작성일": "1972 (개정 2001)",
+        "URL 또는 식별자": "Columbia University Press, ISBN 978-0-231-12469-0",
+        "페이지·표·문서번호": "1940~1944년 본토 분할 관할(점령지·자유지대·북부금지구역·알자스-모젤)·안톤 작전 분석 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "France: The Dark Years, 1940–1944",
+      "author": "Julian Jackson",
+      "date": "2001",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820706-1",
+      "locator": "휴전 분할선 1,200km·이탈리아 점령지 확대·코르시카 해방·알자스 해방·대서양 포켓 항복 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "France: The Dark Years, 1940–1944",
+        "작성 주체": "Julian Jackson",
+        "작성일": "2001",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820706-1",
+        "페이지·표·문서번호": "휴전 분할선 1,200km·이탈리아 점령지 확대·코르시카 해방·알자스 해방·대서양 포켓 항복 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "France, Soldiers and Africa 및 L'Empire colonial français (전시 제국 행정·영토 연구)",
+      "author": "Anthony Clayton / Jacques Frémeaux",
+      "date": "1988 / 2006",
+      "url_or_id": "Brassey's / Éditions CNRS",
+      "locator": "북아프리카·AOF·마다가스카르·레반트·인도차이나(1941 태국 할양) 영토 변동 및 군사 관할 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "France, Soldiers and Africa 및 L'Empire colonial français (전시 제국 행정·영토 연구)",
+        "작성 주체": "Anthony Clayton / Jacques Frémeaux",
+        "작성일": "1988 / 2006",
+        "URL 또는 식별자": "Brassey's / Éditions CNRS",
+        "페이지·표·문서번호": "북아프리카·AOF·마다가스카르·레반트·인도차이나(1941 태국 할양) 영토 변동 및 군사 관할 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Free French Africa in World War II 및 Vichy in the Tropics",
+      "author": "Eric T. Jennings",
+      "date": "2001 / 2015",
+      "url_or_id": "Stanford University Press / Cambridge University Press",
+      "locator": "AEF·카메룬·태평양·인도차이나(명호작전·광저우완)·카리브해 영토 합류·변동 연대기 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Free French Africa in World War II 및 Vichy in the Tropics",
+        "작성 주체": "Eric T. Jennings",
+        "작성일": "2001 / 2015",
+        "URL 또는 식별자": "Stanford University Press / Cambridge University Press",
+        "페이지·표·문서번호": "AEF·카메룬·태평양·인도차이나(명호작전·광저우완)·카리브해 영토 합류·변동 연대기 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "La France en Allemagne (1945–1955) 및 L'Abîme 1939–1944 / 전후 외교사",
+      "author": "Corine Defrance / Jean-Baptiste Duroselle",
+      "date": "1982 / 1990s",
+      "url_or_id": "Imprimerie nationale / CNRS Éditions",
+      "locator": "1945년 대독·대오스트리아 점령지구, 자르 보호령 분리, 발레다오스타 철회 및 1947 탕드·라 브리그 편입 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_14-territory",
+        "drive_url": "https://docs.google.com/document/d/1xoLLAEtRs0Lvq2PlgQsSjWQvOi1Z4f6A6SU4ssVPT70/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "La France en Allemagne (1945–1955) 및 L'Abîme 1939–1944 / 전후 외교사",
+        "작성 주체": "Corine Defrance / Jean-Baptiste Duroselle",
+        "작성일": "1982 / 1990s",
+        "URL 또는 식별자": "Imprimerie nationale / CNRS Éditions",
+        "페이지·표·문서번호": "1945년 대독·대오스트리아 점령지구, 자르 보호령 분리, 발레다오스타 철회 및 1947 탕드·라 브리그 편입 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

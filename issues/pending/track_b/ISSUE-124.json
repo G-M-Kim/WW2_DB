@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-124",
+  "registered_date": "2026-12-16",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_16-industrial-centers-start",
+  "topic": "1939-05-17 독일 제국 사업체·직업 인구조사(S2) 공업단지별 직접 고용 인력 1차 대조",
+  "detail": "20개 공업단지의 고용 인력(루르 100만+, 베를린 50~60만, 중부독일 30만+ 등)을 2차 학술 문헌 및 메타데이터 기준으로 수록; 전체 공업·수공업(Industrie und Handwerk) 대비 군수·기초소재 직접 공장 노동자 간 20~35% 편차 확인",
+  "method": "Statistisches Reichsamt Arbeitsstättenzählung 1939 원문 통계표 직접 열람으로 단지별·업종별 고용 인력 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-124_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-825",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_15-resources",
+  "topic": "1939-08 '몰리브덴 목록', 개전 3군 석유 비축량 및 루마니아·알바니아 데볼리 석유 도착량 원표 대조",
+  "detail": "카를로 파바그로사 Perché perdemmo la guerra(1946)의 1939-08-26 '몰리브덴 목록' 전 품목 원문 수량, 1940-06 개전 시점 육·해·공 3군별 석유(해군 160만~166만 vs 총합 180만~250만 MT)·고무·합금철 비축 원표, 1940~1943년 루마니아 석유 및 알바니아 데볼리 원유(12만~16만 vs 20만 MT) 연도별 실제 도착량 대조",
+  "method": "Favagrossa(S2)·USMM(S5) 1차 원표 직접 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/15-resources.md",
+  "canonical_md_path": "content/track_b_countries/italy/15-resources.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-825_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-326",
+  "registered_date": "2026-12-19",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "GB_05-infantry-equipment_part3",
+  "topic": "No. 74 Sticky Bomb·No. 76 SIP·Lifebuoy·Polish 지뢰탐지기 및 보병 무전기(WS No. 38/18/22/48/68) 최종 생산 통계 1차 대조",
+  "detail": "No. 74 Sticky Bomb(200 vs 250만 발), No. 76 SIP 소이병(500 vs 600만 병+), Lifebuoy(7,000기+), Polish Mine Detector(10만 기+), 보병 무전기(WS No. 38 ~19.2만·No. 18 ~8.5만·No. 22 ~4만 등) 및 영국 본토 vs 영연방·미국 계약 총량 편차 확인",
+  "method": "MD1 비상 발주분·폐기 불량재고 포함 여부 및 자치령/미국 계약분 집계 기준 차이. TNA Kew SUPP 4/WO 185/HS 7·Postan(P3-S2)·Meulstee(P3-S6) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-326_verified.md"
+}

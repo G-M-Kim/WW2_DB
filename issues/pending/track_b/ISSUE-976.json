@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-976",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_21-naval-doctrine",
+  "topic": "SU_21-naval-doctrine 소련 해군 교리·전사 핵심 학술서(Åselius·Herrick·Rohwer/Monakov·Achkasov·Platonov·Morozov·Forczyk·Woodman·Russell·Glantz) 원문 대조",
+  "detail": "S1(Åselius/Herrick), S2(Rohwer/Monakov), S3(Mitchell/Kuznetsov), S4(Achkasov/Pavlovich), S5(Greger/Tributs/Platonov), S6(Morozov/Platonov), S7(Forczyk/Vaneev), S8(V.A. Abramov), S9(Woodman/Golovko), S10(Atwater/E.P. Abramov), S11(Morozov/Minakov), S12(Grooss/Huan), S13(Shirokorad), S14(Russell/Glantz), S15(Platonov/Rohwer) 등 2차 인용 학술서 세부 페이지·표 번호·ISBN 원문 대조 대기",
+  "method": "오프라인 인쇄 단행본·해군 전사 실물 열람 후 세부 페이지·표 번호·ISBN 확정 및 열람 상태 갱신 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/21-naval-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/21-naval-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-976_verified.md"
+}

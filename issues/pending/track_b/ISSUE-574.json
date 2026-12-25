@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-574",
+  "registered_date": "2026-12-21",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "JP_01-tanks_part1",
+  "topic": "95식 하고·94식·97식 테케·2식 케토 생산량 및 파생형 포함 기준·전투 손실 대조",
+  "detail": "95식 하고 2,300 vs 2,375대, 94식 823 vs 843대, 97식 테케 557 vs 593~616대, 2식 케토 29 vs 34대, 일본 전체 전차 1931~45 6,400~6,515대 vs 1940~45 4,500~4,800대 편차",
+  "method": "화학·소독·관측 파생형 및 태국 수출분·개조차 집계 기준 차이 및 종전 시 문서 소각 공백; 노몬한·슬림강·사이판·슈무슈섬 기갑 손실 원문 통계 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "japan/01-tanks.md",
+  "canonical_md_path": "content/track_b_countries/japan/01-tanks.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-574_verified.md"
+}

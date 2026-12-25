@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-453",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_04-aircraft_part1",
+  "topic": "USAAF Statistical Digest(P1-S4)·Swanborough(P1-S1)·Francillon(P1-S3) 미국 전투기 공장별·형식별 생산량 원문 대조",
+  "detail": "P-47(15,636 vs 15,683기)·P-51(15,486 vs 15,586기, A-36 500기 포함)·F4F/FM(FM-1 USN 839 + RN Martlet V 312 = 1,151기)·F4U 종전 시점 인도량(11,200~11,400 vs 총 12,571기)을 2차 인용·메타데이터 상태로 수록",
+  "method": "USAAF Statistical Digest(1945-12) 및 Swanborough/Francillon 원문 생산표 직접 열람으로 공장별·연도별 인수 수치 교차검증 후 열람 상태 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/united-states/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-453_verified.md"
+}

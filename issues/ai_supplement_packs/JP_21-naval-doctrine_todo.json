@@ -1,0 +1,258 @@
+{
+  "doc_id": "JP_21-naval-doctrine",
+  "seq": 109,
+  "track": "B",
+  "country_slug": "japan",
+  "github_path": "japan/21-naval-doctrine.md",
+  "generated_at": "2026-12-25T15:39:48Z",
+  "source_parts": [
+    {
+      "title": "JP_21-naval-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit",
+      "doc_last_modified": "2026-12-23",
+      "sha256": "e9ecfb2e57b1d389"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-706",
+      "doc_id": "JP_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-706: 일본 해군 최상위 교범 《해전요무령》(1928·1934·1940 개정판) 및 《제국국방방침·용병강령》(1936 개정판) 1차 원문(방위연구소 사료실·JACAR)을 직접 열람하여 점감요격작전 단계별 비율 목표와 항공 선제타격 조항의 정확한 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-707",
+      "doc_id": "JP_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-707: 미드웨이 해전 일본 제1항공함대 전투상보(JACAR 원문)와 파셜·털리(2005)의 비행갑판 시간대별 재구성 원표를 교차 대조하여 무장 전환·직위 전투기(CAP) 이착함 및 손상통제 실패 경과의 1차 사료 검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-708",
+      "doc_id": "JP_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-708: JANAC 공식 보고서(1947-02) 원표와 오이 아쓰시 《해상호위전》·《전사총서: 해상호위전》 원표를 직접 대조하여 1941~1945년 원인별(잠수함·항공기·기뢰·수상함) 일본 상선 손실 척수·총톤수 및 일본 잠수함 격침 실적(184척 vs 200척) 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-709",
+      "doc_id": "JP_21-naval-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-709: USNTMJ 일본 해군 기술 보고서(손상통제·전탐·대잠 음탐기) 및 방위연구소 《전사총서》 원문으로 1942-07 제3함대 윤형진 개편·1943-11 해상호위총사령부 창설 시점 가용 호위 전력(해방함·항공기)의 정밀 원표 대조 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "戦史叢書 (전사총서) — 大本営海軍部・聯合艦隊(1)~(7)·海上護衛戦·ミッドウェー海戦·マリアナ沖海戦·海軍捷号作戦",
+      "author": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+      "date": "1968~1976",
+      "url_or_id": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+      "locator": "《해전요무령》(1934/1940)·《제국국방방침》(1936)·1943-11 해상호위총사령부 편성 및 아호/쇼고/덴고 작전 원표 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "戦史叢書 (전사총서) — 大本営海軍部・聯合艦隊(1)~(7)·海上護衛戦·ミッドウェー海戦·マリアナ沖海戦·海軍捷号作戦",
+        "작성 주체": "일본 방위청 방위연수소 전사실 (현 방위연구소)",
+        "작성일": "1968~1976",
+        "URL 또는 식별자": "朝雲新聞社 (JACAR 디지털 아카이브 연계)",
+        "페이지·표·문서번호": "《해전요무령》(1934/1940)·《제국국방방침》(1936)·1943-11 해상호위총사령부 편성 및 아호/쇼고/덴고 작전 원표 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+      "author": "David C. Evans & Mark R. Peattie",
+      "date": "1997",
+      "url_or_id": "Naval Institute Press",
+      "locator": "점감요격작전·개함우월주의·군령부조례 개정(1933)·야간 수뢰전·잠수함 함대수반 교리 및 대잠 호위 경시 분석 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Kaigun: Strategy, Tactics, and Technology in the Imperial Japanese Navy, 1887–1941",
+        "작성 주체": "David C. Evans & Mark R. Peattie",
+        "작성일": "1997",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "점감요격작전·개함우월주의·군령부조례 개정(1933)·야간 수뢰전·잠수함 함대수반 교리 및 대잠 호위 경시 분석 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Shattered Sword: The Untold Story of the Battle of Midway",
+      "author": "Jonathan Parshall & Anthony Tully",
+      "date": "2005",
+      "url_or_id": "Potomac Books",
+      "locator": "미드웨이 해전 일본 항모 운용 교리·1단 색적·무장 전환 실태·'운명의 5분' 통설 반박 및 일본 해군 손상통제(Damage Control) 구조 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Shattered Sword: The Untold Story of the Battle of Midway",
+        "작성 주체": "Jonathan Parshall & Anthony Tully",
+        "작성일": "2005",
+        "URL 또는 식별자": "Potomac Books",
+        "페이지·표·문서번호": "미드웨이 해전 일본 항모 운용 교리·1단 색적·무장 전환 실태·'운명의 5분' 통설 반박 및 일본 해군 손상통제(Damage Control) 구조 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+      "author": "Mark R. Peattie",
+      "date": "2001",
+      "url_or_id": "Naval Institute Press",
+      "locator": "항공주병론 대두, 제1항공함대 6척 집중 운용 교리 수립, 소수 정예 조종사 양성·순환 부재 및 진주만·말레이 해전 분석 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "Sunburst: The Rise of Japanese Naval Air Power, 1909–1941",
+        "작성 주체": "Mark R. Peattie",
+        "작성일": "2001",
+        "URL 또는 식별자": "Naval Institute Press",
+        "페이지·표·문서번호": "항공주병론 대두, 제1항공함대 6척 집중 운용 교리 수립, 소수 정예 조종사 양성·순환 부재 및 진주만·말레이 해전 분석 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "海上護衛戦 (해상호위전) & U.S. Strategic Bombing Survey (USSBS) — The War Against Japanese Transportation",
+      "author": "오이 아쓰시 (大井篤) / USSBS",
+      "date": "1953 / 1947",
+      "url_or_id": "朝日新聞社 (角川文庫) / U.S. GPO",
+      "locator": "일본 해군 대잠 호위 교리 방기 실상, 제1해상호위대·해상호위총사령부(1943-11) 전력 및 1941~45 상선 손실 총톤수(약 800~880만 G/T) 원표 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "海上護衛戦 (해상호위전) & U.S. Strategic Bombing Survey (USSBS) — The War Against Japanese Transportation",
+        "작성 주체": "오이 아쓰시 (大井篤) / USSBS",
+        "작성일": "1953 / 1947",
+        "URL 또는 식별자": "朝日新聞社 (角川文庫) / U.S. GPO",
+        "페이지·표·문서번호": "일본 해군 대잠 호위 교리 방기 실상, 제1해상호위대·해상호위총사령부(1943-11) 전력 및 1941~45 상선 손실 총톤수(약 800~880만 G/T) 원표 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "Japanese Naval and Merchant Shipping Losses During World War II by All Causes (JANAC) & Silent Victory",
+      "author": "Joint Army-Navy Assessment Committee / Clay Blair Jr.",
+      "date": "1947-02 / 1975",
+      "url_or_id": "U.S. GPO / Lippincott",
+      "locator": "미 잠수함 대일 상선 격침 실적(약 530만 G/T, 전체 상선 손실의 약 55~60%) 및 일본 잠수함 통상파괴 실적(약 184척, ~90~100만 G/T)·잠수함 손실(~128~130척) 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "Japanese Naval and Merchant Shipping Losses During World War II by All Causes (JANAC) & Silent Victory",
+        "작성 주체": "Joint Army-Navy Assessment Committee / Clay Blair Jr.",
+        "작성일": "1947-02 / 1975",
+        "URL 또는 식별자": "U.S. GPO / Lippincott",
+        "페이지·표·문서번호": "미 잠수함 대일 상선 격침 실적(약 530만 G/T, 전체 상선 손실의 약 55~60%) 및 일본 잠수함 통상파괴 실적(약 184척, ~90~100만 G/T)·잠수함 손실(~128~130척) 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "History of United States Naval Operations in World War II (Vol. III~XIV) & Reports of the U.S. Naval Technical Mission to Japan (USNTMJ)",
+      "author": "Samuel Eliot Morison / USNTMJ",
+      "date": "1948~1960 / 1945~1946",
+      "url_or_id": "Little, Brown / NARA (NHHC)",
+      "locator": "사보섬·타사파롱가·솔로몬 야간전(SG 레이더 역전)·필리핀해(마리아나)·레이테만·덴고 작전 및 일본 전탐·손상통제 기술 보고서 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "JP_21-naval-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1TVAVZtk235O8S5Pj-k4rP7-OBwsSowSew-jPZTPFerA/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "History of United States Naval Operations in World War II (Vol. III~XIV) & Reports of the U.S. Naval Technical Mission to Japan (USNTMJ)",
+        "작성 주체": "Samuel Eliot Morison / USNTMJ",
+        "작성일": "1948~1960 / 1945~1946",
+        "URL 또는 식별자": "Little, Brown / NARA (NHHC)",
+        "페이지·표·문서번호": "사보섬·타사파롱가·솔로몬 야간전(SG 레이더 역전)·필리핀해(마리아나)·레이테만·덴고 작전 및 일본 전탐·손상통제 기술 보고서 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

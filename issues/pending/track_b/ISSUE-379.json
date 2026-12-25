@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-379",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_13-historical-place-names",
+  "topic": "영국령 인도·동남아·아프리카 38개 식민지·도시 공식 지명 및 탈식민지화 개명 연도 대조",
+  "detail": "영국령 인도 560여 번왕국·직할주 공식 명칭과 캘커타→콜카타, 봄베이→뭄바이, 랑군→양곤, 골드코스트→가나, 남로디지아→짐바브웨 등 38개 주요 지명의 탈식민지화 개명 연도(1947~2018)를 2차 인용 상태로 수록",
+  "method": "British Library India Office Records(IOR) 및 UK Colonial Office List(1939~46, S3·S7) 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/13-historical-place-names.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/13-historical-place-names.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-379_verified.md"
+}

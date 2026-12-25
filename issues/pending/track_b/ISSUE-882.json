@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-882",
+  "registered_date": "2026-12-25",
+  "issue_type": "아카이브검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_03-naval-vessels_part2",
+  "topic": "SU_03-naval-vessels_part2 수록 구축함 8개 함급·경비/호위/소해·어뢰정·하천함정 13개 계열 공식 사진 식별자 조회",
+  "detail": "본 Part 2 수록 향도구축함·구축함 8개 함급(레닌그라드급·타슈켄트·노빅급·Pr.7·Pr.7U·오그네보이·오피트니·타운급), 경비/호위/소해정 5개 계열(우라간급·야스트레브·타코마급·푸가스급·Admirable/YMS), 어뢰정/구잠정 4개 계열(G-5·D-3·Pr.123·랜드리스 PT·MO-4/SC), 하천전력 4개 계열(Pr.1124·Pr.1125·Pr.161·SB-37/하산급)의 공식 아카이브 사진 식별자(RGAVMF·TsVMM·NARA·IWM·Bundesarchiv) 원문 카탈로그 조회",
+  "method": "RGAVMF·TsVMM·NARA·IWM·Bundesarchiv 공식 카탈로그 직접 조회 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-882_verified.md"
+}

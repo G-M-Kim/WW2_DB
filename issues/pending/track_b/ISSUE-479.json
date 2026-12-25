@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-479",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_06-essential-technology_part1",
+  "topic": "Desch Bombe(120~121대)·SIGABA(10,000+대)·SCR-584 V-1 요격률·H2X 폭격 정확도 통계 편차",
+  "detail": "Desch Bombe 120 vs 121대(육군 SSA 별도 합산 여부), SIGABA 약 10,000 vs 10,000~15,000대, SCR-584 생산 1,500 vs 1,700기 및 Diver Belt 요격률 79% vs 전체 평균 50~60%대, H2X 운상 폭격 1,000ft 탄착률 0.2~5% 미만(USSBS vs 제8공군 보고)",
+  "method": "집계 시점·계약/실가동 기준·USSBS 대 공군 작전보고서 척도 차이를 1차 원문 통계표(P1-S1, S4, S5, S7) 직접 대조해 확정 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-states/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-479_verified.md"
+}

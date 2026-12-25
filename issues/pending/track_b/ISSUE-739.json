@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-739",
+  "registered_date": "2026-12-23",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_03-naval-vessels_part3",
+  "topic": "Gabbiano급·Ariete급 휴전 전후 완성 척수, 1차 대전 구형 구축함 현역 수, Soldati급 레이더 장착일 및 Upholder 격침 판정 대조",
+  "detail": "Gabbiano급 휴전 전 취역(28 vs 29척) 및 독일 완성(15 vs 20척) 정확 대수; Ariete급 독일 TA 완성 수(13 vs 14~15척); 1차 대전 구형 어뢰정급 구축함(Indomito~Generali급) 1940년 현역 정확 척수; Soldati급 함별 레이더(De.Te./EC-3 Gufo) 장착 일자 및 1942년 Pegaso의 영국 잠수함 Upholder 격침 판정(기뢰 vs 폭뢰 학계 논쟁) 대조",
+  "method": "USMM·UK TNA 공식 전투상보, 조선소 건함 기록 및 독일 크릭스마리네 TA/UJ 인수 대장 1차 사료 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "italy/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/italy/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-739_verified.md"
+}

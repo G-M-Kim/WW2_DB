@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-552",
+  "registered_date": "2026-12-20",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "US_18-air-bases-start",
+  "topic": "AFHRA Air Force Bases 및 USAAF Statistical Digest(22개 가동 기지 활주로·격납고·정원) 원표 대조",
+  "detail": "1941-12 기준 USAAF 총보유 10,000~12,000기(전투 3,300~4,000·즉시 가용 1,150~1,200기), 병력 27.5~35.4만 명 및 본토·해외 22개 가동 기지별 활주로 길이·포장 재질·격납고 동수·비행대대 정원을 메타데이터 확인 상태로 수록",
+  "method": "AFHRA Air Force Bases Vol. I–II(Mueller, 1989) 및 USAAF Statistical Digest(1945-12, S1) 원문 표 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-states/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-552_verified.md"
+}

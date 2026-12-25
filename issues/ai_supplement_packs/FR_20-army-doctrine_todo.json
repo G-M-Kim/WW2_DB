@@ -1,0 +1,295 @@
+{
+  "doc_id": "FR_20-army-doctrine",
+  "seq": 42,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/20-army-doctrine.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_20-army-doctrine",
+      "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "f6ab2bd5d2bf1c82"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-270",
+      "doc_id": "FR_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "linked_sources": [
+        "S1"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-270] 프랑스 육군 공식 교범 《Instruction sur l'emploi tactique des grandes unités》(1921·1936, S1) 원문 직접 열람을 통한 '방법론적 전투(Bataille conduite)'·독립 기갑운용 부정 조항·연속 전선 규정의 정확한 조항 번호 및 원문 인용 페이지 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-271",
+      "doc_id": "FR_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "linked_sources": [
+        "S7",
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-271] SHAT/SHD 공식 사단 전사 총서(GUF, S7) 및 Doughty(S2·S4)·Frieser(S5) 원문 대조를 통한 1940-05-10 프랑스 육군 현역/A급/B급 사단 정확한 편성 수, 3개 DLM·4개 DCR 및 약 40여 개 독립 BCC 대대별 전차·무전기 장착률(%) 1차 통계 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-272",
+      "doc_id": "FR_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5",
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-272] 1940년 5~6월 프랑스 육군 직접 전사자 최신 SHD 집계(약 5.8~6.5만 명) 대 전통 집계(약 9만 명) 및 안뉘·스톤느·베이강 고슴도치 방어선(1940-06-05~09) 구간 독일군 전차 손실 수치에 대한 1차 사료 교차검증 필요(S4·S5·S8)."
+    },
+    {
+      "issue_id": "ISSUE-273",
+      "doc_id": "FR_20-army-doctrine",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "linked_sources": [
+        "S8"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-273] 1943~1945년 북아프리카 재건 프랑스 육군(CEF·프랑스 제1군·제2기갑사단)의 미군 야전교범(FM 100-5) 및 전투단(Combat Command) 편제 도입 과정과 기존 프랑스 교범 잔존 요소의 결합 양상에 대한 SHD 1차 훈련 지침 원문 대조 필요(S8)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Instruction sur l'emploi tactique des grandes unités (12 août 1936) 및 Instruction provisoire (6 octobre 1921)",
+      "author": "Ministère de la Guerre / État-Major de l'Armée (프랑스 육군성 참모본부)",
+      "date": "1921 / 1936",
+      "url_or_id": "Charles-Lavauzelle 공식 교범 간행본 (SHD Vincennes 소장)",
+      "locator": "원문 조항·페이지 번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Instruction sur l'emploi tactique des grandes unités (12 août 1936) 및 Instruction provisoire (6 octobre 1921)",
+        "작성 주체": "Ministère de la Guerre / État-Major de l'Armée (프랑스 육군성 참모본부)",
+        "작성일": "1921 / 1936",
+        "URL 또는 식별자": "Charles-Lavauzelle 공식 교범 간행본 (SHD Vincennes 소장)",
+        "페이지·표·문서번호": "원문 조항·페이지 번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "The Seeds of Disaster: The Development of French Army Doctrine 1919–1939",
+      "author": "Robert A. Doughty",
+      "date": "1985",
+      "url_or_id": "Archon Books / Stackpole Books, ISBN 978-0-8117-1460-0",
+      "locator": "원문 세부 장·페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "The Seeds of Disaster: The Development of French Army Doctrine 1919–1939",
+        "작성 주체": "Robert A. Doughty",
+        "작성일": "1985",
+        "URL 또는 식별자": "Archon Books / Stackpole Books, ISBN 978-0-8117-1460-0",
+        "페이지·표·문서번호": "원문 세부 장·페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Arming Against Hitler: France and the Limits of Military Planning",
+      "author": "Eugenia C. Kiesling",
+      "date": "1996",
+      "url_or_id": "University Press of Kansas, ISBN 978-0-7006-0764-8",
+      "locator": "원문 세부 페이지·동원/훈련 통계 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Arming Against Hitler: France and the Limits of Military Planning",
+        "작성 주체": "Eugenia C. Kiesling",
+        "작성일": "1996",
+        "URL 또는 식별자": "University Press of Kansas, ISBN 978-0-7006-0764-8",
+        "페이지·표·문서번호": "원문 세부 페이지·동원/훈련 통계 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The Breaking Point: Sedan and the Fall of France, 1940 (및 To Lose a Battle: France 1940, Alistair Horne)",
+      "author": "Robert A. Doughty",
+      "date": "1990",
+      "url_or_id": "Archon Books / Stackpole Books, ISBN 978-0-8117-1459-4",
+      "locator": "원문 세부 페이지·스당 전투 분석 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The Breaking Point: Sedan and the Fall of France, 1940 (및 To Lose a Battle: France 1940, Alistair Horne)",
+        "작성 주체": "Robert A. Doughty",
+        "작성일": "1990",
+        "URL 또는 식별자": "Archon Books / Stackpole Books, ISBN 978-0-8117-1459-4",
+        "페이지·표·문서번호": "원문 세부 페이지·스당 전투 분석 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "The Blitzkrieg Legend: The 1940 Campaign in the West (Blitzkrieg-Legende)",
+      "author": "Karl-Heinz Frieser (MGFA)",
+      "date": "1995 (영역 2005)",
+      "url_or_id": "Naval Institute Press, ISBN 978-1-59114-294-2",
+      "locator": "원문 세부 페이지·전차/기동 비교표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "The Blitzkrieg Legend: The 1940 Campaign in the West (Blitzkrieg-Legende)",
+        "작성 주체": "Karl-Heinz Frieser (MGFA)",
+        "작성일": "1995 (영역 2005)",
+        "URL 또는 식별자": "Naval Institute Press, ISBN 978-1-59114-294-2",
+        "페이지·표·문서번호": "원문 세부 페이지·전차/기동 비교표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "L'Étrange Défaite (이상한 패배 — 1940년 현역 정보장교 1차 증언 및 분석) / Strange Victory (Ernest R. May, 2000)",
+      "author": "Marc Bloch (마르크 블로크) / Ernest R. May",
+      "date": "1940 (간행 1946) / 2000",
+      "url_or_id": "Gallimard / Hill and Wang (ISBN 978-0-8090-8854-6)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "L'Étrange Défaite (이상한 패배 — 1940년 현역 정보장교 1차 증언 및 분석) / Strange Victory (Ernest R. May, 2000)",
+        "작성 주체": "Marc Bloch (마르크 블로크) / Ernest R. May",
+        "작성일": "1940 (간행 1946) / 2000",
+        "URL 또는 식별자": "Gallimard / Hill and Wang (ISBN 978-0-8090-8854-6)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "Les Forces terrestres françaises en 1939–1940 (GUF — Les Grandes Unités Françaises, Historiques succincts)",
+      "author": "Service historique de l'Armée de terre (SHAT / SHD Vincennes)",
+      "date": "1967 ~ 1980",
+      "url_or_id": "Imprimerie nationale (프랑스 육군 공식 사단 전사 총서)",
+      "locator": "원문 권·사단 편제표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "Les Forces terrestres françaises en 1939–1940 (GUF — Les Grandes Unités Françaises, Historiques succincts)",
+        "작성 주체": "Service historique de l'Armée de terre (SHAT / SHD Vincennes)",
+        "작성일": "1967 ~ 1980",
+        "URL 또는 식별자": "Imprimerie nationale (프랑스 육군 공식 사단 전사 총서)",
+        "페이지·표·문서번호": "원문 권·사단 편제표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "Histoire de l'Armée française / The French Army in World War II (알프스 방어·FFL 비르하케임·1943~45 재건군 교리 전환)",
+      "author": "Anthony Clayton / Jean Delmas / Olivier Wieviorka",
+      "date": "1988 ~ 2015",
+      "url_or_id": "Osprey / PUF / Perrin (Histoire militaire de la France)",
+      "locator": "원문 세부 페이지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_20-army-doctrine",
+        "drive_url": "https://docs.google.com/document/d/1mj96I_5PgFN1RozeG4RKD49LtylZVBqYAMYVfxVr-To/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "Histoire de l'Armée française / The French Army in World War II (알프스 방어·FFL 비르하케임·1943~45 재건군 교리 전환)",
+        "작성 주체": "Anthony Clayton / Jean Delmas / Olivier Wieviorka",
+        "작성일": "1988 ~ 2015",
+        "URL 또는 식별자": "Osprey / PUF / Perrin (Histoire militaire de la France)",
+        "페이지·표·문서번호": "원문 세부 페이지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

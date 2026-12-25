@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-050",
+  "registered_date": "2026-12-16",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part4",
+  "topic": "DE_04-aircraft 검증 항목",
+  "detail": "- ISSUE-050: 독일 공군(Luftwaffe) 1939~1945년 전 기종 총생산량(약 113,000~119,000+대) 및 연합국(미국·소련·영국) 비교 종합 결산표의 1차 RLM·USSBS 원표 교차 검증 필요",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-050_verified.md"
+}

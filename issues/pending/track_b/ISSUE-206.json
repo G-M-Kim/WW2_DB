@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-206",
+  "registered_date": "2026-12-18",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "FR_07-combat-personnel_part1",
+  "topic": "스톤 전투 피에르 비요트 전과, 알프스군 사상자, 이탈리아 마로키나테 피해 규모 및 1944년 제1군 백인화 1차 명령서 대조",
+  "detail": "1940-05-16 'Eure'호 13대 격파 vs 독일 제8전차연대 KTB 완파 편차, 1940-06 알프스군 병력/사상자 집계 범위, 1944 마로키나테 군법회의 160~360여 건 vs 이탈리아 전후 조사 수천~2만여 건, 1944 가을 백인화 1.5~2만 명 교체 명령서·동기 논쟁",
+  "method": "독일 제8전차연대 KTB, SHD 알프스군/CEF/제1군 JMO 및 이탈리아 의회 조사 기록 1차 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "france/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/france/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-206_verified.md"
+}

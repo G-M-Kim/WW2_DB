@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-129",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_17-industrial-centers-end",
+  "topic": "1945년 5월 독일 공업 파괴율(건물 40~80%) vs 고정자본 잔존율(75~85%) 및 최종 군수생산지수 통계 공백 대조",
+  "detail": "도시 건물 파괴율 40~80% vs 고정자본(기계·설비) 잔존율 1944 정점 대비 80~85%(1936 대비 110%+); Wagenführ 1945-03 군수지수 145 vs 1945-04~05 실질 인도량 0~10% 미만 편차",
+  "method": "Wagenführ(S2) 부록표 및 Abelshauser(S4) 원문 대조로 1936·1939·1944·1945 고정자본 스톡 지수 및 점령지대별 해체율(Demontage 30~45% vs 소련 집계) 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/17-industrial-centers-end.md",
+  "canonical_md_path": "content/track_b_countries/germany/17-industrial-centers-end.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-129_verified.md"
+}

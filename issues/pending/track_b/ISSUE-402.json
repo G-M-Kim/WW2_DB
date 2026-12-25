@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-402",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_19-naval-bases-start",
+  "topic": "TNA Kew(ADM 1/116/199)·Jane's 1939 부록 원문 대조를 통한 영국 본토·해외 주요 건선거 치수·개수 및 중유 비축량 검증",
+  "detail": "포츠머스(14기+)·데번포트(10기+)·채텀(9기)·로사이스(3기 초대형)·지브롤터(4기, No. 1 독 1939~40 연장)·몰타(6기)·싱가포르(305m 조지 6세 독+50,000t 부유독)의 정확한 길이·폭·수심·이중 수문 독 집계 기준 2차 인용 수록",
+  "method": "TNA Kew ADM 1 / ADM 116 / ADM 199 및 Jane's Fighting Ships 1939(S5) 부록 원문 직접 열람 후 열람 상태 및 정밀 치수 갱신",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-402_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-694",
+  "registered_date": "2026-12-23",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_18-air-bases-start",
+  "topic": "1941-12-08 일본 본토 최상위 육·해군 공군기지 활주로·격납고·상시 기수 1차 원표 대조",
+  "detail": "방위연구소 《전사총서》(陸軍航空の軍備と運用·海軍航空概史) 및 JACAR 원문으로 요코스카·다치카와·가노야·기사라즈·다치아라이·가가미가하라·오무라 기지의 1941-12 기준 활주로 길이(1,200~1,600m)·포장 재질·영구 격납고 동수·상시 배치 기수 대조 필요",
+  "method": "《전사총서》 및 JACAR 1차 원표 직접 열람 후 1941-12 기준 제원과 1943~45 확장 제원 분리 확정",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/japan/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-694_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-906",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "SU_05-infantry-equipment_part3",
+  "topic": "TsAMO·NKBP·미 전쟁부 랜드리스 보병 보급 원장, Bolotin·Krivosheev·Weeks·Monetchikov 및 참고 문헌 P3-S1~S12 대조",
+  "detail": "러시아 중앙국방문서보관소(TsAMO)·탄약인민위원회(NKBP)·미국 전쟁부 랜드리스 보병 보급 원장(Bolotin P3-S1 · Krivosheev P3-S3 · Weeks P3-S10 · Monetchikov P3-S11) 원문 대조 및 참고 문헌 P3-S1~P3-S12 세부 페이지·ISBN 확인",
+  "method": "TsAMO·NKBP·US War Dept·Bolotin·Krivosheev·Weeks·Monetchikov 원문 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/05-infantry-equipment.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/05-infantry-equipment.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-906_verified.md"
+}

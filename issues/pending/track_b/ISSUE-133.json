@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-133",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_18-air-bases-start",
+  "topic": "1939-09-01 루프트바페 개전 총 항공기·가용기 수 및 Luftflotte 1~4 비행대대(Gruppe)별 기지 배치 대조",
+  "detail": "개전 보유기 약 4,093기(가용 3,646기, S1·S2) vs 훈련·예비 포함 4,300기+(S4), 정규 Fliegerhorst 약 150~180개소 vs 임시 착륙장 합산 350~400개소+ 편차 확인",
+  "method": "MGFA Bd. 2(S2) 및 루프트바페 1939-09-01 전투서열(Kriegsgliederung) 원문 대조로 각 비행대대 주둔 기지·보유/가용 대수 정밀 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/18-air-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/18-air-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-133_verified.md"
+}

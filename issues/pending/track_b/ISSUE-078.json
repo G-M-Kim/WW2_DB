@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-078",
+  "registered_date": "2026-12-16",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "DE_07-combat-personnel_part3",
+  "topic": "Part 3 무장친위대 지휘관·특전·에이스 보직 일자 및 IMT·다하우·캐나다·프랑스 전범재판 판결문 원문 대조",
+  "detail": "Part 3 수록 12개 항목(16명)의 정확한 보직 일자, IMT SS 범죄조직 판결문, 다하우(디트리히·파이퍼 말메디 재판·스코르체니)·캐나다(마이어 아르덴 수도원)·프랑스(비트리히 님 처형) 재판 원문 직접 열람 미완료",
+  "method": "NARA/UK TNA 소장 전범재판 기록 및 Stein·Westemeier·Reynolds·Parker 원문 페이지 직접 열람 교차 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/germany/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-078_verified.md"
+}

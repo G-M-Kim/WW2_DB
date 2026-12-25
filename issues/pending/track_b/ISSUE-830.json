@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-830",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "IT_16-industrial-centers-start",
+  "topic": "1940-06 미완공 신설 거점(SAIGS·포밀리아노·코르닐리아노) 착공일·초도 출하일·투자액 대조",
+  "detail": "1940년 6월 개전 시점 기준 미완공·가동 전 거점군(SAIGS 페라라·테르니 합성고무 공장, Alfa Romeo 포밀리아노 다르코 신공장, Ilva 제노바 코르닐리아노 '오스카 시니갈리아' 일관제철소)의 착공일·초도 완제품 출하일·설비 투자액 대조",
+  "method": "기업사·IRI 연차보고서(S4·S6·S7) 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/16-industrial-centers-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/16-industrial-centers-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-830_verified.md"
+}

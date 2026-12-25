@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-335",
+  "registered_date": "2026-12-19",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "GB_06-essential-technology_part2",
+  "topic": "1941-10 휘틀 W.2B 대미 전달 협정·1939-11 슈베리네스 자기기뢰 해체 보고서 및 AORG 17파운더 APDS 분산 시험 원문 대조",
+  "detail": "1941-10 Power Jets W.2B 미국 GE 전달 경위, 1939-11-23 존 오브리 소령 슈베리네스 독일 자기기뢰 해체 및 4,000척 소자 보고서, 1944년 영국 AORG 17파운더 APDS 장거리 명중 분산 시험 결과를 2차 문헌(P2-S4·P2-S5·P2-S7) 기준으로 수록",
+  "method": "TNA Kew AVIA 15·ADM 199·WO 291(AORG) 원문 기술·작전 보고서 직접 열람 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/06-essential-technology.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/06-essential-technology.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-335_verified.md"
+}

@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-137",
+  "registered_date": "2026-12-17",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_19-naval-bases-start",
+  "topic": "1939-09-01 크릭스마리네 유보트 가동 척수 및 중급 군항(스비네뮌데·필라우·쿠크스하펜·브룬스뷔텔코크·헬골란트) 주둔 전대·해안포대 검증",
+  "detail": "개전 보유 U-Boot 57척 중 가동 46~49척·대서양 원양형 22~26척 편차 및 5개 중급 작전 군항의 개전 당일 주둔 구축함·어뢰정·소해정 전투서열·해안포 구경/문수 1차 대조 미완료",
+  "method": "SKL 전투일지(S3)·Lohmann & Hildebrand(S2)·Fröhle & Kühn(S6) 원문 표 대조로 개전 당일 기지별 배치 전대 및 포대 제원 정밀 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/germany/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-137_verified.md"
+}

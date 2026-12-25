@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-451",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_03-naval-vessels_part4",
+  "topic": "NHHC 공식 통계(P4-S5) 및 Lenton·NHHC 랜드리스 총괄표(P4-S8) 기준 전시 현역·손실(157/696/700+)·랜드리스 총계 대조",
+  "detail": "종전일 현역 6,768척(전투함 ~1,166~1,200척 vs 소형정 포함 수만 척), 전시 침몰 696척(주요 전투함 157척 vs 개전 전 Reuben James·CTL 포함 700~710+척) 및 구축함-기지 협정 50척·Murmansk 임시 대여 포함 여부에 따른 랜드리스 총계 편차 존재",
+  "method": "NHHC 공식 Active Ship Force Levels·Ship Losses 명부 및 Lend-Lease/Project Hula 원문 회계표 대조를 통한 1차 수치 검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/03-naval-vessels.md",
+  "canonical_md_path": "content/track_b_countries/united-states/03-naval-vessels.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-451_verified.md"
+}

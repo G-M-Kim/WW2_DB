@@ -1,0 +1,554 @@
+{
+  "doc_id": "US_09-scientific-personnel",
+  "seq": 75,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "68f091a6df6ca2d3"
+    },
+    {
+      "title": "US_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "17ed3ae545cbab5f"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-509",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-509: Part 1 수록 OSRD/NDRC 수뇌부 4개 항목(6명) 및 맨해튼 프로젝트 핵심 과학자 13개 항목(19명)의 정확한 보직 취임·해임 일자, 연구계약 규모 및 공식 문건에 대한 1차 사료(OSRD 공식사 Baxter, AEC 공식사 Hewlett & Anderson, Hoddeson Critical Assembly, Bush 1945 보고서) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-510",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-510: Part 1 수록 미국 과학행정가·핵과학자 17개 항목(25명)의 공식 NARA (RG 227 OSRD, RG 77 MED) 및 LANL/MIT/Berkeley/Chicago/Columbia/Library of Congress 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-511",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-511: 1945-06-11 프랑크 보고서·1945-06-16 과학자 패널 의견서·1945-07-17 실라르드 청원서(70명 vs 150+명) 원문 식별자, 1944년 우젠슝 제논-135 박사논문 참조 경위 1차 사료 및 2022-12-16 미 에너지부(DOE) 오펜하이머 보안인가 무효화 결정문 원문 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-512",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-512: Part 2 수록 레이더·전자전·근접신관·암호·컴퓨팅·수학 연구자 10개 항목(14명)의 정확한 보직·예산·생산량(MIT Rad Lab 15억 달러, VT 신관 2,200만 개, 데슈 해군 봄브 121대, ENIAC 17,468관)에 대한 1차 사료(OSRD 공식사 Baxter, Buderi, Fagone, McCartney) 원문 직접 열람 및 페이지·표 번호 확정 필요"
+    },
+    {
+      "issue_id": "ISSUE-513",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-513: Part 2 수록 항공·로켓·무기·전시의학·전략화학 연구자 8개 항목(14명)의 보직·생산 수치(M1 개런드 546만 정, 피오리아 페니실린 월 6,500억 단위, 바흐만 홀스턴 RDX 일일 340톤, 1941 드루 사임 문건, 피저 1942 네이팜 실험 기록) 1차 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-514",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-514: Part 2 수록 18개 항목(28명)의 공식 NARA (RG 227 OSRD, RG 457 NSA, RG 111/80) 및 MIT Museum/JHU APL/Stanford/NSA/NHHC/NLM/Caltech/USDA 아카이브 초상화 사진 식별자 원문 카탈로그 조회 및 기입 필요"
+    },
+    {
+      "issue_id": "ISSUE-515",
+      "doc_id": "US_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- ISSUE-515: 모이어 페니실린 단독 특허 원문 및 영미 분쟁 기록, 1973년 Honeywell v. Sperry Rand ENIAC 특허 무효 판결문, 1950년 찰스 드루 사망 알라맨스 병원 1차 기록(NLM) 및 페이퍼클립 JIOA 이식 인원(500~700명 vs 1,600명) 원표 교차검증 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Scientists Against Time (OSRD 공식사) & Endless Frontier: Vannevar Bush, Engineer of the American Century",
+      "author": "James Phinney Baxter III / G. Pascal Zachary",
+      "date": "1946 / 1997",
+      "url_or_id": "Little, Brown & Co. / Free Press",
+      "locator": "부시·코넌트·칼 콤프턴·톨먼·루미스·주엣 NDRC/OSRD 조직 및 계약 규모 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Scientists Against Time (OSRD 공식사) & Endless Frontier: Vannevar Bush, Engineer of the American Century",
+        "작성 주체": "James Phinney Baxter III / G. Pascal Zachary",
+        "작성일": "1946 / 1997",
+        "URL 또는 식별자": "Little, Brown & Co. / Free Press",
+        "페이지·표·문서번호": "부시·코넌트·칼 콤프턴·톨먼·루미스·주엣 NDRC/OSRD 조직 및 계약 규모 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Making of the Atomic Bomb & Dark Sun: The Making of the Hydrogen Bomb",
+      "author": "Richard Rhodes",
+      "date": "1986 / 1995",
+      "url_or_id": "Simon & Schuster (New York)",
+      "locator": "아인슈타인-실라르드 편지·CP-1·로스앨러모스·세그레 Pu-240·네더마이어/키스티아코프스키·푹스/홀 간첩 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Making of the Atomic Bomb & Dark Sun: The Making of the Hydrogen Bomb",
+        "작성 주체": "Richard Rhodes",
+        "작성일": "1986 / 1995",
+        "URL 또는 식별자": "Simon & Schuster (New York)",
+        "페이지·표·문서번호": "아인슈타인-실라르드 편지·CP-1·로스앨러모스·세그레 Pu-240·네더마이어/키스티아코프스키·푹스/홀 간첩 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The New World, 1939–1946 (AEC 공식사 Vol. I) & Critical Assembly: A Technical History of Los Alamos during the Oppenheimer Years",
+      "author": "Richard G. Hewlett & Oscar E. Anderson Jr. / Lillian Hoddeson 외",
+      "date": "1962 / 1993",
+      "url_or_id": "Penn State Univ. Press / Cambridge Univ. Press",
+      "locator": "오펜하이머·페르미·로런스·콤프턴·베테·폰 노이만·텔러·위그너·유리·시보그·파인만·윌슨 공식 기술사 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The New World, 1939–1946 (AEC 공식사 Vol. I) & Critical Assembly: A Technical History of Los Alamos during the Oppenheimer Years",
+        "작성 주체": "Richard G. Hewlett & Oscar E. Anderson Jr. / Lillian Hoddeson 외",
+        "작성일": "1962 / 1993",
+        "URL 또는 식별자": "Penn State Univ. Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "오펜하이머·페르미·로런스·콤프턴·베테·폰 노이만·텔러·위그너·유리·시보그·파인만·윌슨 공식 기술사 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "Science, The Endless Frontier (대통령 보고서) & James B. Conant: Harvard to Hiroshima and the Making of the Nuclear Age",
+      "author": "Vannevar Bush / James G. Hershberg",
+      "date": "1945-07 / 1993",
+      "url_or_id": "U.S. Government Printing Office / Knopf",
+      "locator": "부시 1945 보고서·코넌트 MPC/임시위원회 및 전후 수소폭탄 반대 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "Science, The Endless Frontier (대통령 보고서) & James B. Conant: Harvard to Hiroshima and the Making of the Nuclear Age",
+        "작성 주체": "Vannevar Bush / James G. Hershberg",
+        "작성일": "1945-07 / 1993",
+        "URL 또는 식별자": "U.S. Government Printing Office / Knopf",
+        "페이지·표·문서번호": "부시 1945 보고서·코넌트 MPC/임시위원회 및 전후 수소폭탄 반대 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer & In the Matter of J. Robert Oppenheimer (AEC 청문회 녹취록)",
+      "author": "Kai Bird & Martin J. Sherwin / U.S. AEC",
+      "date": "2005 / 1954",
+      "url_or_id": "Knopf / U.S. GPO (2022 DOE 복권 결정문 연계)",
+      "locator": "오펜하이머 로스앨러모스 리더십·1954년 청문회(텔러·베테·로런스 증언)·2022-12 에너지부 무효화 결정 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer & In the Matter of J. Robert Oppenheimer (AEC 청문회 녹취록)",
+        "작성 주체": "Kai Bird & Martin J. Sherwin / U.S. AEC",
+        "작성일": "2005 / 1954",
+        "URL 또는 식별자": "Knopf / U.S. GPO (2022 DOE 복권 결정문 연계)",
+        "페이지·표·문서번호": "오펜하이머 로스앨러모스 리더십·1954년 청문회(텔러·베테·로런스 증언)·2022-12 에너지부 무효화 결정 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "A Peril and a Hope: The Scientists' Movement in America, 1945–47 & The Franck Report (1945-06-11) / Szilard Petition (1945-07)",
+      "author": "Alice Kimball Smith / Met Lab Committee on Social and Political Implications",
+      "date": "1965 / 1945",
+      "url_or_id": "Univ. of Chicago Press / Manhattan District Files",
+      "locator": "프랑크 보고서·실라르드 청원서(70명 서명)·임시위원회 과학자 패널 4인 의견서 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "A Peril and a Hope: The Scientists' Movement in America, 1945–47 & The Franck Report (1945-06-11) / Szilard Petition (1945-07)",
+        "작성 주체": "Alice Kimball Smith / Met Lab Committee on Social and Political Implications",
+        "작성일": "1965 / 1945",
+        "URL 또는 식별자": "Univ. of Chicago Press / Manhattan District Files",
+        "페이지·표·문서번호": "프랑크 보고서·실라르드 청원서(70명 서명)·임시위원회 과학자 패널 4인 의견서 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Hitler's Gift: The True Story of the Scientists Expelled by the Nazi Regime & Chien-Shiung Wu: Pioneering Nuclear Physicist",
+      "author": "Jean Medawar & David Pyke / Richard Cooperman · Chiang Tsai-Chien",
+      "date": "2000 / 2014",
+      "url_or_id": "Arcade Publishing / World Scientific",
+      "locator": "망명 과학자 기여·우젠슝 1944년 제논-135 논문 및 K-25 연구·1957 노벨상 배제 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Hitler's Gift: The True Story of the Scientists Expelled by the Nazi Regime & Chien-Shiung Wu: Pioneering Nuclear Physicist",
+        "작성 주체": "Jean Medawar & David Pyke / Richard Cooperman · Chiang Tsai-Chien",
+        "작성일": "2000 / 2014",
+        "URL 또는 식별자": "Arcade Publishing / World Scientific",
+        "페이지·표·문서번호": "망명 과학자 기여·우젠슝 1944년 제논-135 논문 및 K-25 연구·1957 노벨상 배제 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Tuxedo Park: A Wall Street Tycoon and the Secret Palace of Science That Changed the Course of World War II & The Man from the Future (von Neumann)",
+      "author": "Jennet Conant / Ananyo Bhattacharya",
+      "date": "2002 / 2021",
+      "url_or_id": "Simon & Schuster / W. W. Norton",
+      "locator": "루미스 턱시도파크·티자드 마그네트론 시연·폰 노이만 내폭·마하 스템·EDVAC 초안 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Tuxedo Park: A Wall Street Tycoon and the Secret Palace of Science That Changed the Course of World War II & The Man from the Future (von Neumann)",
+        "작성 주체": "Jennet Conant / Ananyo Bhattacharya",
+        "작성일": "2002 / 2021",
+        "URL 또는 식별자": "Simon & Schuster / W. W. Norton",
+        "페이지·표·문서번호": "루미스 턱시도파크·티자드 마그네트론 시연·폰 노이만 내폭·마하 스템·EDVAC 초안 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Scientists Against Time (OSRD 공식사) & Organizing Science for War",
+      "author": "James Phinney Baxter III / Irvin Stewart",
+      "date": "1946 / 1948",
+      "url_or_id": "Little, Brown & Co. (Boston)",
+      "locator": "MIT Rad Lab·JHU APL VT 신관·Harvard RRL·CMR 혈액/페니실린·NDRC 폭발물/네이팜 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Scientists Against Time (OSRD 공식사) & Organizing Science for War",
+        "작성 주체": "James Phinney Baxter III / Irvin Stewart",
+        "작성일": "1946 / 1948",
+        "URL 또는 식별자": "Little, Brown & Co. (Boston)",
+        "페이지·표·문서번호": "MIT Rad Lab·JHU APL VT 신관·Harvard RRL·CMR 혈액/페니실린·NDRC 폭발물/네이팜 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Invention That Changed the World (MIT Rad Lab) & Deadly Fuze (Merle Tuve) & Fred Terman at Stanford",
+      "author": "Robert Buderi / Ralph B. Baldwin / C. Stewart Gillmor",
+      "date": "1980~2004",
+      "url_or_id": "Simon & Schuster / Presidio Press / Stanford Univ. Press",
+      "locator": "듀브리지·라비·앨버레즈 GCA/EBW·투브 2,200만 VT 신관·터먼 RRL 및 실리콘밸리 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Invention That Changed the World (MIT Rad Lab) & Deadly Fuze (Merle Tuve) & Fred Terman at Stanford",
+        "작성 주체": "Robert Buderi / Ralph B. Baldwin / C. Stewart Gillmor",
+        "작성일": "1980~2004",
+        "URL 또는 식별자": "Simon & Schuster / Presidio Press / Stanford Univ. Press",
+        "페이지·표·문서번호": "듀브리지·라비·앨버레즈 GCA/EBW·투브 2,200만 VT 신관·터먼 RRL 및 실리콘밸리 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Woman Who Smashed Codes (Elizebeth Friedman) & The Codebreakers & Dayton's Codebreakers (Joseph Desch)",
+      "author": "Jason Fagone / David Kahn / Jim DeBrosse & Colin Burke",
+      "date": "1967~2017",
+      "url_or_id": "Dey Street Books / Macmillan / Univ. Press of Kansas",
+      "locator": "윌리엄 PURPLE/SIGABA·엘리자베스 남미 에니그마 4,000건·데슈 미 해군 봄브 121대 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Woman Who Smashed Codes (Elizebeth Friedman) & The Codebreakers & Dayton's Codebreakers (Joseph Desch)",
+        "작성 주체": "Jason Fagone / David Kahn / Jim DeBrosse & Colin Burke",
+        "작성일": "1967~2017",
+        "URL 또는 식별자": "Dey Street Books / Macmillan / Univ. Press of Kansas",
+        "페이지·표·문서번호": "윌리엄 PURPLE/SIGABA·엘리자베스 남미 에니그마 4,000건·데슈 미 해군 봄브 121대 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "ENIAC: The Triumphs and Tragedies of the World's First Computer & Grace Hopper and the Invention of the Information Age & A Mind at Play (Shannon)",
+      "author": "Scott McCartney / Kurt W. Beyer / Jimmy Soni & Rob Goodman",
+      "date": "1999~2017",
+      "url_or_id": "Walker & Co. / MIT Press / Simon & Schuster",
+      "locator": "에이컨 Mark I·호퍼·에커트/모클리 ENIAC(17,468관)·1973 특허 무효·섀넌 1945 암호이론·위너 1947 반란 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "ENIAC: The Triumphs and Tragedies of the World's First Computer & Grace Hopper and the Invention of the Information Age & A Mind at Play (Shannon)",
+        "작성 주체": "Scott McCartney / Kurt W. Beyer / Jimmy Soni & Rob Goodman",
+        "작성일": "1999~2017",
+        "URL 또는 식별자": "Walker & Co. / MIT Press / Simon & Schuster",
+        "페이지·표·문서번호": "에이컨 Mark I·호퍼·에커트/모클리 ENIAC(17,468관)·1973 특허 무효·섀넌 1945 암호이론·위너 1947 반란 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "The Wind and Beyond (von Kármán) · Skunk Works (Kelly Johnson) · Hatcher's Book of the Garand · Empire of the Air (Armstrong)",
+      "author": "Theodore von Kármán / Ben R. Rich / Julian S. Hatcher / Tom Lewis",
+      "date": "1948~1994",
+      "url_or_id": "Little, Brown / Stackpole / HarperCollins",
+      "locator": "폰 카르만 JPL/SAG·고다드 JATO·존슨 143일 XP-80·시코르스키 R-4·개런드 546만 정·암스트롱 FM 무료 개방 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "The Wind and Beyond (von Kármán) · Skunk Works (Kelly Johnson) · Hatcher's Book of the Garand · Empire of the Air (Armstrong)",
+        "작성 주체": "Theodore von Kármán / Ben R. Rich / Julian S. Hatcher / Tom Lewis",
+        "작성일": "1948~1994",
+        "URL 또는 식별자": "Little, Brown / Stackpole / HarperCollins",
+        "페이지·표·문서번호": "폰 카르만 JPL/SAG·고다드 JATO·존슨 143일 XP-80·시코르스키 R-4·개런드 546만 정·암스트롱 FM 무료 개방 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Charles Richard Drew (Biographical Profile, NLM) & The Mold in Dr. Florey's Coat (Penicillin) & Blood on the Tracks (Cohn)",
+      "author": "U.S. National Library of Medicine (NLM) / Eric Lax / Douglas Starr",
+      "date": "1998~2004",
+      "url_or_id": "NIH NLM / Henry Holt / Knopf",
+      "locator": "콘 알부민·드루 혈액은행 사임 및 1950 사망 기록·모이어 옥수수 침지액 특허 논란·레이퍼 NRRL 1951 멜론 균주 원문 대조 필요 (미확인)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Charles Richard Drew (Biographical Profile, NLM) & The Mold in Dr. Florey's Coat (Penicillin) & Blood on the Tracks (Cohn)",
+        "작성 주체": "U.S. National Library of Medicine (NLM) / Eric Lax / Douglas Starr",
+        "작성일": "1998~2004",
+        "URL 또는 식별자": "NIH NLM / Henry Holt / Knopf",
+        "페이지·표·문서번호": "콘 알부민·드루 혈액은행 사임 및 1950 사망 기록·모이어 옥수수 침지액 특허 논란·레이퍼 NRRL 1951 멜론 균주 원문 대조 필요 (미확인)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Napalm: An American Biography & Enough for One Lifetime (Carothers) & Synthetic Rubber / Aviation Fuel History",
+      "author": "Robert M. Neer / Matthew E. Hermes / Peter J. T. Morris",
+      "date": "1989~2013",
+      "url_or_id": "Harvard Univ. Press / Chemical Heritage Foundation",
+      "locator": "피저 1942 네이팜 발명·바흐만 RDX 연속공정·후드리 접촉분해 100옥탄·캐러더스 나일론/네오프렌 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Napalm: An American Biography & Enough for One Lifetime (Carothers) & Synthetic Rubber / Aviation Fuel History",
+        "작성 주체": "Robert M. Neer / Matthew E. Hermes / Peter J. T. Morris",
+        "작성일": "1989~2013",
+        "URL 또는 식별자": "Harvard Univ. Press / Chemical Heritage Foundation",
+        "페이지·표·문서번호": "피저 1942 네이팜 발명·바흐만 RDX 연속공정·후드리 접촉분해 100옥탄·캐러더스 나일론/네오프렌 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Operation Paperclip: The Secret Intelligence Program that Brought Nazi Scientists to America & Paperclip Conspiracy",
+      "author": "Annie Jacobsen / Tom Bower",
+      "date": "2014 / 1987",
+      "url_or_id": "Little, Brown & Co.",
+      "locator": "페이퍼클립 독일 과학자 약 1,600명(가족 포함 3,000+) 이식·JIOA 나치 전력 세탁·루돌프 1984 시민권 포기 원문 대조 필요 (미확인)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Operation Paperclip: The Secret Intelligence Program that Brought Nazi Scientists to America & Paperclip Conspiracy",
+        "작성 주체": "Annie Jacobsen / Tom Bower",
+        "작성일": "2014 / 1987",
+        "URL 또는 식별자": "Little, Brown & Co.",
+        "페이지·표·문서번호": "페이퍼클립 독일 과학자 약 1,600명(가족 포함 3,000+) 이식·JIOA 나치 전력 세탁·루돌프 1984 시민권 포기 원문 대조 필요 (미확인)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-508",
+      "doc_id": "US_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1Uv1j6QVfjnPLclLGXD4T0J38kPv2lWIayEyQfrUH1eE/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-508",
+      "doc_id": "US_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1_JOWR6yByWfc89cm95W7DhoJyo3422LkB2e7Q6bFtkg/edit"
+      }
+    }
+  ]
+}

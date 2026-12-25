@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-680",
+  "registered_date": "2026-12-22",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "JP_14-territory",
+  "topic": "카이로 선언·얄타 대일 비밀협정·포츠담 선언 제8항·SCAPIN-677·샌프란시스코 평화조약 제2~3조 공식 원문 대조",
+  "detail": "5대 국제문서의 영토 포기·분리 조항 공식 영문 텍스트 및 UN Treaty Series Vol. 136·NARA RG 331 세부 페이지 직접 미열람",
+  "method": "공식 조약집·NARA 원문 직접 열람 후 조항·페이지 식별자 보강 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24",
+  "github_path": "japan/14-territory.md",
+  "canonical_md_path": "content/track_b_countries/japan/14-territory.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-680_verified.md"
+}

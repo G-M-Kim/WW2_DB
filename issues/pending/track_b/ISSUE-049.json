@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-049",
+  "registered_date": "2026-12-16",
+  "issue_type": "문서검증필요",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part4",
+  "topic": "DE_04-aircraft 검증 항목",
+  "detail": "- ISSUE-049: Part 4 수록 제트·로켓기, 노획기, 시제품 15개 항목의 공식 Bundesarchiv(BArch Bild) 아카이브 사진 식별자 원문 카탈로그 조회 및 기입 필요",
+  "method": "1차 사료 및 공식 아카이브 원문 대조 필요",
+  "raw_status": "open",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "document_only",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-049_verified.md"
+}

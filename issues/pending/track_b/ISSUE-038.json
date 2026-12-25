@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-038",
+  "registered_date": "2026-12-16",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "DE_04-aircraft_part1",
+  "topic": "주간·중·야간전투기군(Part 1) 세부 형별 생산량 및 재생(Reparatur) 분리 기준 차이",
+  "detail": "Bf 109 약 33,000~33,984대(일부 34,800+대), Fw 190 약 20,000~20,051대(A 13,291·D 1,700~1,805·F/G 4,900~5,000), Ta 152 43~69대, He 219 268~294대, Bf 110 6,050~6,170대, Me 210 350~550대, Me 410 1,160~1,189대, Ju 88C/R/G 약 3,964대",
+  "method": "1945년 봄 공장 미인수 출고분·손상기 재생(Reparatur) 중복 계상·동맹국 면허생산(헝가리·루마니아) 포함 및 폭격기→야간전투기 개조(Umbau) 분리 기준 차이. BA-MA RL 3 RLM 인수 원장, USSBS 보고서, Green·Nowarra 원문 표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "germany/04-aircraft.md",
+  "canonical_md_path": "content/track_b_countries/germany/04-aircraft.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-038_verified.md"
+}

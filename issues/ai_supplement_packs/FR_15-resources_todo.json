@@ -1,0 +1,316 @@
+{
+  "doc_id": "FR_15-resources",
+  "seq": 37,
+  "track": "B",
+  "country_slug": "france",
+  "github_path": "france/15-resources.md",
+  "generated_at": "2026-12-25T15:39:44Z",
+  "source_parts": [
+    {
+      "title": "FR_15-resources",
+      "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit",
+      "doc_last_modified": "2026-12-19",
+      "sha256": "36ddc047e144d7fd"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-250",
+      "doc_id": "FR_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "linked_sources": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-250] (원문검증필요) 프랑스 공식 광공업 통계연보(S1), 국제연맹 통계연감(S2), 미 광무국 Minerals Yearbook(S3) 및 핵심 학술서(S4~S9)의 원문 직접 열람을 통해 6대 전략자원의 연도별(1936~1945) 정확한 표 번호·페이지 및 정광/금속 환산 기준 교차검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-251",
+      "doc_id": "FR_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-251] (수치 불일치) 1940~1944년 로렌 철광석·조강 생산량에서 87개 주(비시 행정통계)와 합병지 모젤 주(독일 통계) 분리·합산 수치 및 독일 전시경제 내 프랑스 철광석·알루미늄 반출 순비중의 BA-MA/Archives nationales 1차 통계 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-252",
+      "doc_id": "FR_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-252] (검증 대기) 1939년 9월 개전 시점 프랑스 본토 6대 전략자원(특히 석유·고무·크롬·텅스텐)의 군용 대 민간용 정확한 전략 비축량(톤)과 1940년 6월 휴전 직후 독일군 노획·징발 재고량의 1차 군수부(Raoul Dautry) 기록 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-253",
+      "doc_id": "FR_15-resources",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-253] (검증 대기) 1940~1945년 프랑스령 인도차이나 천연고무·텅스텐의 연도별 대일 협정 할당량 대 실제 선적량, 그리고 1940~1945년 뉴칼레도니아 크롬광·니켈의 대미·대영 연합군 인도 세부 통계(ANOM / U.S. FEA 기록) 원문 검증 필요."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "S1",
+      "title": "Annuaire statistique de la France 및 Statistique de l'industrie minérale (1937~1946)",
+      "author": "프랑스 일반통계국 (SGF) / INSEE / 광산국 (Direction des Mines)",
+      "date": "1938~1948",
+      "url_or_id": "Imprimerie nationale (Paris), 프랑스 공식 광공업 통계연보",
+      "locator": "철광석·조강·석탄·보크사이트·알루미늄·페셸브론 석유 연도별 생산표 (세부 페이지 원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S1",
+        "문서명 / 저작물": "Annuaire statistique de la France 및 Statistique de l'industrie minérale (1937~1946)",
+        "작성 주체": "프랑스 일반통계국 (SGF) / INSEE / 광산국 (Direction des Mines)",
+        "작성일": "1938~1948",
+        "URL 또는 식별자": "Imprimerie nationale (Paris), 프랑스 공식 광공업 통계연보",
+        "페이지·표·문서번호": "철광석·조강·석탄·보크사이트·알루미늄·페셸브론 석유 연도별 생산표 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S2",
+      "title": "Statistical Year-Book of the League of Nations (1938/39 ~ 1942/44)",
+      "author": "국제연맹 경제정보국 (League of Nations)",
+      "date": "1939~1945",
+      "url_or_id": "League of Nations Publications (Geneva)",
+      "locator": "프랑스 본토·식민지 광물·금속·천연고무·석유 국제 비교 통계표 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S2",
+        "문서명 / 저작물": "Statistical Year-Book of the League of Nations (1938/39 ~ 1942/44)",
+        "작성 주체": "국제연맹 경제정보국 (League of Nations)",
+        "작성일": "1939~1945",
+        "URL 또는 식별자": "League of Nations Publications (Geneva)",
+        "페이지·표·문서번호": "프랑스 본토·식민지 광물·금속·천연고무·석유 국제 비교 통계표 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S3",
+      "title": "Minerals Yearbook (1939 ~ 1946 Editions)",
+      "author": "미국 광무국 (U.S. Bureau of Mines)",
+      "date": "1940~1948",
+      "url_or_id": "U.S. Government Printing Office (Washington, D.C.)",
+      "locator": "France / New Caledonia / French Indochina 크롬·니켈·텅스텐·보크사이트·인광석 장 (원문 대조 대기)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S3",
+        "문서명 / 저작물": "Minerals Yearbook (1939 ~ 1946 Editions)",
+        "작성 주체": "미국 광무국 (U.S. Bureau of Mines)",
+        "작성일": "1940~1948",
+        "URL 또는 식별자": "U.S. Government Printing Office (Washington, D.C.)",
+        "페이지·표·문서번호": "France / New Caledonia / French Indochina 크롬·니켈·텅스텐·보크사이트·인광석 장 (원문 대조 대기)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "S4",
+      "title": "The New Order and the French Economy",
+      "author": "Alan S. Milward",
+      "date": "1970",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-821483-0",
+      "locator": "1940~1944년 독일의 프랑스 철광석·석탄·보크사이트·알루미늄·고무·석유 수탈 및 점령비 분석 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S4",
+        "문서명 / 저작물": "The New Order and the French Economy",
+        "작성 주체": "Alan S. Milward",
+        "작성일": "1970",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-821483-0",
+        "페이지·표·문서번호": "1940~1944년 독일의 프랑스 철광석·석탄·보크사이트·알루미늄·고무·석유 수탈 및 점령비 분석 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S5",
+      "title": "Vichy France: Old Guard and New Order, 1940–1944",
+      "author": "Robert O. Paxton",
+      "date": "1972 (개정 2001)",
+      "url_or_id": "Columbia University Press, ISBN 978-0-231-12469-0",
+      "locator": "비시 정권 경제협력·독일-비시 알루미늄 협정·북아프리카 자원 반출·에너지 결핍 분석 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S5",
+        "문서명 / 저작물": "Vichy France: Old Guard and New Order, 1940–1944",
+        "작성 주체": "Robert O. Paxton",
+        "작성일": "1972 (개정 2001)",
+        "URL 또는 식별자": "Columbia University Press, ISBN 978-0-231-12469-0",
+        "페이지·표·문서번호": "비시 정권 경제협력·독일-비시 알루미늄 협정·북아프리카 자원 반출·에너지 결핍 분석 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S6",
+      "title": "France: The Dark Years, 1940–1944",
+      "author": "Julian Jackson",
+      "date": "2001",
+      "url_or_id": "Oxford University Press, ISBN 978-0-19-820706-1",
+      "locator": "점령기 본토 연료·고무 기근, 가조젠(Gazogène) 전환 및 경제 통제 실태 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S6",
+        "문서명 / 저작물": "France: The Dark Years, 1940–1944",
+        "작성 주체": "Julian Jackson",
+        "작성일": "2001",
+        "URL 또는 식별자": "Oxford University Press, ISBN 978-0-19-820706-1",
+        "페이지·표·문서번호": "점령기 본토 연료·고무 기근, 가조젠(Gazogène) 전환 및 경제 통제 실태 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S7",
+      "title": "La Sidérurgie française / L'Aluminium français (페시네·철강 전시사 연구)",
+      "author": "Philippe Mioche / Ivan Grinberg / Ludovic Cailluet",
+      "date": "1990s~2000s",
+      "url_or_id": "Presses universitaires / Institut pour l'histoire de l'aluminium",
+      "locator": "1938~1945년 로렌 철강(87주 vs 90주) 및 페시네·위진 알루미늄 대독 반출 통계 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S7",
+        "문서명 / 저작물": "La Sidérurgie française / L'Aluminium français (페시네·철강 전시사 연구)",
+        "작성 주체": "Philippe Mioche / Ivan Grinberg / Ludovic Cailluet",
+        "작성일": "1990s~2000s",
+        "URL 또는 식별자": "Presses universitaires / Institut pour l'histoire de l'aluminium",
+        "페이지·표·문서번호": "1938~1945년 로렌 철강(87주 vs 90주) 및 페시네·위진 알루미늄 대독 반출 통계 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S8",
+      "title": "La France et le pétrole (및 The Prize)",
+      "author": "André Nouschi / Daniel Yergin",
+      "date": "1990 / 2001",
+      "url_or_id": "Éditions Picard / Simon & Schuster",
+      "locator": "1928 석유법·CFP 이라크 원유 루트·1939 비축량·1940~1944 본토 석유 소비 붕괴 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S8",
+        "문서명 / 저작물": "La France et le pétrole (및 The Prize)",
+        "작성 주체": "André Nouschi / Daniel Yergin",
+        "작성일": "1990 / 2001",
+        "URL 또는 식별자": "Éditions Picard / Simon & Schuster",
+        "페이지·표·문서번호": "1928 석유법·CFP 이라크 원유 루트·1939 비축량·1940~1944 본토 석유 소비 붕괴 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "S9",
+      "title": "Vichy in the Tropics / Free French Africa in World War II / The French Empire at War",
+      "author": "Eric T. Jennings / Martin Thomas",
+      "date": "1998 / 2001 / 2015",
+      "url_or_id": "Manchester Univ. Press / Stanford Univ. Press / Cambridge Univ. Press",
+      "locator": "1941 도쿄 경제협정(인도차이나 고무 대일 공급) 및 뉴칼레도니아 크롬·니켈 연합군 전환 (세부 페이지 원문 대조 대기)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "FR_15-resources",
+        "drive_url": "https://docs.google.com/document/d/1uLVqmUT9Pcjy5eLO0JyiAppfKd-ruEQGHV8E1K16im4/edit"
+      },
+      "raw_columns": {
+        "ID": "S9",
+        "문서명 / 저작물": "Vichy in the Tropics / Free French Africa in World War II / The French Empire at War",
+        "작성 주체": "Eric T. Jennings / Martin Thomas",
+        "작성일": "1998 / 2001 / 2015",
+        "URL 또는 식별자": "Manchester Univ. Press / Stanford Univ. Press / Cambridge Univ. Press",
+        "페이지·표·문서번호": "1941 도쿄 경제협정(인도차이나 고무 대일 공급) 및 뉴칼레도니아 크롬·니켈 연합군 전환 (세부 페이지 원문 대조 대기)",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": []
+}

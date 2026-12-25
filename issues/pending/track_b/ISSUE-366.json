@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-366",
+  "registered_date": "2026-12-19",
+  "issue_type": "검증 대기",
+  "track": "조사 B",
+  "related_doc": "GB_10-speech-videos",
+  "topic": "1938 헤스턴 공항 vs 다우닝가 창문 릴 및 1945 VE-Day 방송·발코니 필름 원문 대조",
+  "detail": "1938-09-30 체임벌린 헤스턴 공항 유성 뉴스릴과 다우닝가 10번지 창문('Peace for our time') 촬영본의 원본 릴 구분, 1945-05-08 VE-Day 15:00 다우닝가 BBC 방송과 화이트홀 보건부 발코니 군중 연설 원본 필름·음원 동기화 기록 미대조",
+  "method": "IWM Film Archive·British Pathé·British Movietone 원본 릴 메타데이터 및 Aldgate(S1)·Chapman(S4) 원문 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-kingdom/10-speech-videos.md",
+  "canonical_md_path": "content/track_b_countries/united-kingdom/10-speech-videos.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-366_verified.md"
+}

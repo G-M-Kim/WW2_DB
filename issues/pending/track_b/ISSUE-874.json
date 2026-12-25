@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-874",
+  "registered_date": "2026-12-25",
+  "issue_type": "수치불일치",
+  "track": "조사 B",
+  "related_doc": "SU_02-other-armored-vehicles_part2",
+  "topic": "카츄샤 BM 계열(10,000 vs 11,007)·BM-13N(1,845 vs 3,374)·BM-8-24(400 vs 1,300)·장갑열차·랜드리스 도착 대조",
+  "detail": "카츄샤 BM 계열 전시 총생산(10,000 vs 11,007문) 및 스튜드베이커 BM-13N 정확 탑재량(1,845 vs 3,374문)·BM-8-24 전차 차체형 수량(370~400 vs 1,300문), 장갑열차 RKKA/NKVD/PVO 구분 총편성 수량(150 vs 200개+), 랜드리스 비전차 기갑차량 선적 대 도착(8,828 vs 7,757~8,400대) 교차검증",
+  "method": "GAU·NKPS·TsAMO·미/영 랜드리스 공식 원장 교차검증 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "soviet-union/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/soviet-union/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-874_verified.md"
+}

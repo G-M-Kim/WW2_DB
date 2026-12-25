@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-784",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_07-combat-personnel_part3",
+  "topic": "이탈리아 공군 지휘관·에이스 단독/공동 격추 대장 및 발보 토브루크 오사 사격 일지 원문 대조",
+  "detail": "Part 3 수록 공군 지휘관·에이스(발보·바예·프리콜로·푸지에르·산달리·피아첸티니·보토·보노미·마르티놀리[22+14]·루키니[21~22+52 vs 26]·페룰리[21~22]·보르도니 비슬레리[19]·고리니[19·1958 MOVM]·마리오 비신티니[16~17]·아드리아노 비스콘티[10 vs 26]·드라고[15~17]·부스카글리아·파조니·체니)의 단독 vs 공동 격추 최종 대장 및 1940-06-28 San Giorgio 사격 일지 대조",
+  "method": "USAM 공식 기록·MOVM 서훈 대장 및 Massimello/Apostolo·Dunning·Segrè 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/07-combat-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/07-combat-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-784_verified.md"
+}

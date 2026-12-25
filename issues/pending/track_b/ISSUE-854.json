@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-854",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_22-air-doctrine",
+  "topic": "1940~43 왕립공군 조종사 양성 인원·항공유 소비 원표 및 1942~43 독일 공여 레이더 배치·방공 요격률 대조",
+  "detail": "1940-06~1943-09 왕립공군 전체 조종사 양성 인원·항공유(87옥탄 vs 100옥탄) 연간 소비 원표 및 1942~1943년 독일 공여 Freya·Würzburg 레이더 배치 거점과 본토 방공 요격률 원표 대조",
+  "method": "Rochat(S5)·Gioannini & Massobrio·Della Volpe(S7) 1차 통계 원표 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/22-air-doctrine.md",
+  "canonical_md_path": "content/track_b_countries/italy/22-air-doctrine.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-854_verified.md"
+}

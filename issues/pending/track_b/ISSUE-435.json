@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-435",
+  "registered_date": "2026-12-20",
+  "issue_type": "수치 불일치",
+  "track": "조사 B",
+  "related_doc": "US_02-other-armored-vehicles_part2",
+  "topic": "벌지 전투 생비트 M8 그레이하운드 '티거 격파' 표적 식별 및 T18E2 보어하운드 북아프리카 실전 여부 검증",
+  "detail": "1944-12-18 생비트 미 제87기병수색대대 M8 후면 격파 표적(당대 보고 티거 vs 현대 검증 4호 전차/돌격포 가능성) 및 영국 수령 T18E2 30대(북아프리카 8대 전개)의 대규모 실전 교전 기록 유무 편차",
+  "method": "NARA RG 407 제87기병수색대대 전투보고서·독일 대치 부대 전투일지 및 UK TNA WO 169 제8군 기갑차연대 기록 원문 대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+  "github_path": "united-states/02-other-armored-vehicles.md",
+  "canonical_md_path": "content/track_b_countries/united-states/02-other-armored-vehicles.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-435_verified.md"
+}

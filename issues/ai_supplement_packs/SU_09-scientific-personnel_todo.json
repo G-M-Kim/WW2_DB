@@ -1,0 +1,1291 @@
+{
+  "doc_id": "SU_09-scientific-personnel",
+  "seq": 141,
+  "track": "B",
+  "country_slug": "soviet-union",
+  "github_path": "soviet-union/09-scientific-personnel.md",
+  "generated_at": "2026-12-25T15:39:50Z",
+  "source_parts": [
+    {
+      "title": "SU_09-scientific-personnel_part1",
+      "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "e272c92854fc6657"
+    },
+    {
+      "title": "SU_09-scientific-personnel_part2",
+      "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit",
+      "doc_last_modified": "2026-12-25",
+      "sha256": "389948223ee6d7ae"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-937",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "linked_sources": [
+        "P1-S1",
+        "P1-S2",
+        "P1-S3",
+        "P1-S4",
+        "P1-S5",
+        "P1-S6",
+        "P1-S7",
+        "P1-S8",
+        "P1-S9",
+        "P1-S10",
+        "P1-S11",
+        "P1-S12",
+        "P1-S13",
+        "P1-S14",
+        "P1-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-937] (원문검증필요) P1-S1~S15 수록 2차 인용 학술서(Graham·Krementsov·Barber/Harrison·Zaloga·Michulec·Shirokorad·Bolotin·Hardesty·Gordon·Duffy/Kandalov·Kerber)·회고록(그라빈·야코블레프) 및 RGANTD/TsAMO 설계국 원장의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-938",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-938] (수치불일치) T-34/Il-2/ZiS-3/PPSh-41/PPS-43 전시 vs 전후 누적 생산량 분리, 그라빈 ZiS-3 독자 양산 경위 1차 제92공장 일보, 1939년 폴리카르포프 I-200(MiG) 이관 НКАП 명령서 원문 및 Gu-82 대 La-5 시험 보고서 1차 아카이브(RGANTD·TsAMO) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-939",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-939] (아카이브검증필요) Part 1 수록 지상 병기 및 항공기 핵심 설계자 15명(코시킨·모로조프·코틴·그라빈·페트로프·데그탸료프·슈파긴·토카레프·수다예프·야코블레프·일류신·투폴레프·라보치킨·페틀랴코프·폴리카르포프) 전원의 RGAKFD·RGANTD·TsAMO RF 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    },
+    {
+      "issue_id": "ISSUE-940",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "linked_sources": [
+        "P2-S1",
+        "P2-S2",
+        "P2-S3",
+        "P2-S4",
+        "P2-S5",
+        "P2-S6",
+        "P2-S7",
+        "P2-S8",
+        "P2-S9",
+        "P2-S10",
+        "P2-S11",
+        "P2-S12",
+        "P2-S13",
+        "P2-S14",
+        "P2-S15"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-940] (원문검증필요) P2-S1~S15 수록 2차 인용 학술서(Graham·Holloway·Harford·Chertok·Boag·Siddiqi·Lobanov·Shiryaev·Conis)·회고록(파톤·크릴로프)·『소련 원자력 프로젝트 문서집』(Ryabev) 및 소련 군사의학 전사 35권의 세부 페이지·문서번호·ISBN 원문 대조 필요"
+    },
+    {
+      "issue_id": "ISSUE-941",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-941] (수치불일치) 예르몰예바 크루스토진 대 랜드리스 페니실린 전선 보급량 분리, 부르덴코 야전외과 전상자 복귀율(72.3% 중 전투복귀 대 비전투 전환 분리), 1943~45 소련 핵계획 해외 첩보 문서 입수 시점, 고옥탄 항공유 자급 대 랜드리스 비중(40~57%) 1차 아카이브(RGASPI·GARF·RGANTD·TsAMO) 교차검증 필요"
+    },
+    {
+      "issue_id": "ISSUE-942",
+      "doc_id": "SU_09-scientific-personnel",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-942] (아카이브검증필요) Part 2 수록 기초·응용 과학자 14개 항목(17명: 쿠르차토프·요페·카피차·하리톤·플료로프·코롤료프·글루시코·랑게마크·클레이묘노프·파톤·콜모고로프·베르그·크릴로프·알렉산드로프·젤린스키·부르덴코·예르몰예바) 전원의 RGAKFD·RAS·RGANTD·TsVMA 공식 초상화 사진 카탈로그 식별자 및 촬영일 조회 필요"
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "Science in Russia and the Soviet Union: A Short History / Stalinist Science",
+      "author": "Loren R. Graham / Nikolai Krementsov",
+      "date": "1993 / 1997",
+      "url_or_id": "Cambridge Univ. Press / Princeton Univ. Press",
+      "locator": "소련 전시 R&D 체제·과학아카데미·설계국(ОКБ)·샤라시카 구조 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "Science in Russia and the Soviet Union: A Short History / Stalinist Science",
+        "작성 주체": "Loren R. Graham / Nikolai Krementsov",
+        "작성일": "1993 / 1997",
+        "URL 또는 식별자": "Cambridge Univ. Press / Princeton Univ. Press",
+        "페이지·표·문서번호": "소련 전시 R&D 체제·과학아카데미·설계국(ОКБ)·샤라시카 구조 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The Soviet Home Front, 1941–1945 / Accounting for War",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991 / 1996",
+      "url_or_id": "Longman / Cambridge Univ. Press",
+      "locator": "전시 대량생산 단순화·T-34 제작 공수 단축·화포/항공기 총생산량 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Accounting for War",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991 / 1996",
+        "URL 또는 식별자": "Longman / Cambridge Univ. Press",
+        "페이지·표·문서번호": "전시 대량생산 단순화·T-34 제작 공수 단축·화포/항공기 총생산량 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "Soviet Tanks and Combat Vehicles of World War Two / T-34 Medium Tank 1941–45",
+      "author": "Steven J. Zaloga, James Grandsen",
+      "date": "1984 / 1994",
+      "url_or_id": "Arms and Armour Press / Osprey Publishing",
+      "locator": "코시킨·모로조프(T-34/T-34-85)·코틴(KV/IS/ISU) 설계 계보 및 생산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "Soviet Tanks and Combat Vehicles of World War Two / T-34 Medium Tank 1941–45",
+        "작성 주체": "Steven J. Zaloga, James Grandsen",
+        "작성일": "1984 / 1994",
+        "URL 또는 식별자": "Arms and Armour Press / Osprey Publishing",
+        "페이지·표·문서번호": "코시킨·모로조프(T-34/T-34-85)·코틴(KV/IS/ISU) 설계 계보 및 생산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "T-34: Mythical Weapon / Т-34. Жизнь, смерть и бессмертие",
+      "author": "Robert Michulec, Mirosław Zientarzewski / M. Svirin",
+      "date": "2006 / 2006",
+      "url_or_id": "Airconnection / Yauza",
+      "locator": "코시킨 1940 모스크바 시연 주행·초기 T-34 결함·T-34M/T-43 취소 경위 비교 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "T-34: Mythical Weapon / Т-34. Жизнь, смерть и бессмертие",
+        "작성 주체": "Robert Michulec, Mirosław Zientarzewski / M. Svirin",
+        "작성일": "2006 / 2006",
+        "URL 또는 식별자": "Airconnection / Yauza",
+        "페이지·표·문서번호": "코시킨 1940 모스크바 시연 주행·초기 T-34 결함·T-34M/T-43 취소 경위 비교 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "Оружие победы (승리의 무기) / Энциклопедия отечественной артиллерии",
+      "author": "Vasily G. Grabin (В. Г. Грабин) / A. B. Shirokorad",
+      "date": "1989 / 2000",
+      "url_or_id": "Politizdat / Harvest",
+      "locator": "그라빈(ZiS-3·F-34·BS-3) 회고록 및 페트로프(M-30·ML-20·D-5T·D-25T·D-10) 화포 제원·생산 대조 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "Оружие победы (승리의 무기) / Энциклопедия отечественной артиллерии",
+        "작성 주체": "Vasily G. Grabin (В. Г. Грабин) / A. B. Shirokorad",
+        "작성일": "1989 / 2000",
+        "URL 또는 식별자": "Politizdat / Harvest",
+        "페이지·표·문서번호": "그라빈(ZiS-3·F-34·BS-3) 회고록 및 페트로프(M-30·ML-20·D-5T·D-25T·D-10) 화포 제원·생산 대조 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "Small Arms of the World / Оружие Победы (소련 소화기 편)",
+      "author": "Edward C. Ezell / D. N. Bolotin",
+      "date": "1983 / 1995",
+      "url_or_id": "Stackpole Books / Poligon",
+      "locator": "데그탸료프(DP-27·PTRD-41)·슈파긴(PPSh-41)·토카레프(TT-33·SVT-40)·수다예프(PPS-43) 설계·생산량 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "Small Arms of the World / Оружие Победы (소련 소화기 편)",
+        "작성 주체": "Edward C. Ezell / D. N. Bolotin",
+        "작성일": "1983 / 1995",
+        "URL 또는 식별자": "Stackpole Books / Poligon",
+        "페이지·표·문서번호": "데그탸료프(DP-27·PTRD-41)·슈파긴(PPSh-41)·토카레프(TT-33·SVT-40)·수다예프(PPS-43) 설계·생산량 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "Red Phoenix Rising: The Soviet Air Force in World War II / Soviet Combat Aircraft of the Second World War",
+      "author": "Von Hardesty, Ilya Grinberg / Yefim Gordon, Dmitriy Khazanov",
+      "date": "1998 / 2012",
+      "url_or_id": "Midland Publishing / Univ. Press of Kansas",
+      "locator": "야코블레프·일류신·투폴레프·라보치킨·페틀랴코프·폴리카르포프 설계국 경쟁 및 전시 기체 생산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "Red Phoenix Rising: The Soviet Air Force in World War II / Soviet Combat Aircraft of the Second World War",
+        "작성 주체": "Von Hardesty, Ilya Grinberg / Yefim Gordon, Dmitriy Khazanov",
+        "작성일": "1998 / 2012",
+        "URL 또는 식별자": "Midland Publishing / Univ. Press of Kansas",
+        "페이지·표·문서번호": "야코블레프·일류신·투폴레프·라보치킨·페틀랴코프·폴리카르포프 설계국 경쟁 및 전시 기체 생산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S8",
+      "title": "Цель жизни (삶의 목표) / Ла-5 против ФВ-190",
+      "author": "Aleksandr S. Yakovlev (А. С. Яковлев) / M. Maslov",
+      "date": "1966 / 2008",
+      "url_or_id": "Politizdat / Yauza",
+      "locator": "야코블레프 회고록·폴리카르포프 I-200(MiG) 이관 경위·라보치킨 대 구드코프(Gu-82) 논쟁 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S8",
+        "문서명 / 저작물": "Цель жизни (삶의 목표) / Ла-5 против ФВ-190",
+        "작성 주체": "Aleksandr S. Yakovlev (А. С. Яковлев) / M. Maslov",
+        "작성일": "1966 / 2008",
+        "URL 또는 식별자": "Politizdat / Yauza",
+        "페이지·표·문서번호": "야코블레프 회고록·폴리카르포프 I-200(MiG) 이관 경위·라보치킨 대 구드코프(Gu-82) 논쟁 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S9",
+      "title": "Ilyushin Il-2 and Il-10 Shturmovik",
+      "author": "Yefim Gordon, Sergey Komissarov",
+      "date": "2010",
+      "url_or_id": "Crowood Press",
+      "locator": "일류신 Il-2 장갑 욕조 설계·단좌/복좌 전환 경위·36,183기 생산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S9",
+        "문서명 / 저작물": "Ilyushin Il-2 and Il-10 Shturmovik",
+        "작성 주체": "Yefim Gordon, Sergey Komissarov",
+        "작성일": "2010",
+        "URL 또는 식별자": "Crowood Press",
+        "페이지·표·문서번호": "일류신 Il-2 장갑 욕조 설계·단좌/복좌 전환 경위·36,183기 생산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S10",
+      "title": "Tupolev: The Man and His Aircraft / Туполев (ЖЗЛ)",
+      "author": "Paul Duffy, Andrei Kandalov / M. B. Saukke",
+      "date": "1996 / 2007",
+      "url_or_id": "SAE International / Molodaya Gvardiya",
+      "locator": "투폴레프·페틀랴코프 대숙청 체포·NKVD ЦКБ-29 샤라시카 Tu-2/Pe-2 설계 및 복권 경위 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S10",
+        "문서명 / 저작물": "Tupolev: The Man and His Aircraft / Туполев (ЖЗЛ)",
+        "작성 주체": "Paul Duffy, Andrei Kandalov / M. B. Saukke",
+        "작성일": "1996 / 2007",
+        "URL 또는 식별자": "SAE International / Molodaya Gvardiya",
+        "페이지·표·문서번호": "투폴레프·페틀랴코프 대숙청 체포·NKVD ЦКБ-29 샤라시카 Tu-2/Pe-2 설계 및 복권 경위 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S11",
+      "title": "Stalin's Aviation Gulag / The First Soviet Cosmonaut Team (샤라시카 연구)",
+      "author": "Leonid Kerber (L. L. Kerber, 투폴레프 동료 수감자 회고)",
+      "date": "1996",
+      "url_or_id": "Smithsonian Institution Press",
+      "locator": "ЦКБ-29 샤라시카 내부 운영 실상·투폴레프·페틀랴코프·코롤료프 수감 연구 증언 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S11",
+        "문서명 / 저작물": "Stalin's Aviation Gulag / The First Soviet Cosmonaut Team (샤라시카 연구)",
+        "작성 주체": "Leonid Kerber (L. L. Kerber, 투폴레프 동료 수감자 회고)",
+        "작성일": "1996",
+        "URL 또는 식별자": "Smithsonian Institution Press",
+        "페이지·표·문서번호": "ЦКБ-29 샤라시카 내부 운영 실상·투폴레프·페틀랴코프·코롤료프 수감 연구 증언 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S12",
+      "title": "러시아 국립 과학기술문서 아카이브 (РГАНТД / RGANTD) 및 TsAMO RF 설계국 원장",
+      "author": "RGANTD (Москва/Самара) / TsAMO RF",
+      "date": "1938~1945",
+      "url_or_id": "RGANTD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 1 수록 15명 설계국(ОКБ) 제식 승인 일자·시제기 시험 보고서 원문 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S12",
+        "문서명 / 저작물": "러시아 국립 과학기술문서 아카이브 (РГАНТД / RGANTD) 및 TsAMO RF 설계국 원장",
+        "작성 주체": "RGANTD (Москва/Самара) / TsAMO RF",
+        "작성일": "1938~1945",
+        "URL 또는 식별자": "RGANTD 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 1 수록 15명 설계국(ОКБ) 제식 승인 일자·시제기 시험 보고서 원문 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S13",
+      "title": "История конструкций самолётов в СССР 1938–1950 гг. (소련 항공기 설계사 1938–1950)",
+      "author": "V. B. Shavrov (В. Б. Шавров)",
+      "date": "1978 / 1988",
+      "url_or_id": "Mashinostroenie (Москва)",
+      "locator": "야코블레프·일류신·투폴레프·라보치킨·페틀랴코프·폴리카르포프 전시 설계 및 생산 통계 표준서 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S13",
+        "문서명 / 저작물": "История конструкций самолётов в СССР 1938–1950 гг. (소련 항공기 설계사 1938–1950)",
+        "작성 주체": "V. B. Shavrov (В. Б. Шавров)",
+        "작성일": "1978 / 1988",
+        "URL 또는 식별자": "Mashinostroenie (Москва)",
+        "페이지·표·문서번호": "야코블레프·일류신·투폴레프·라보치킨·페틀랴코프·폴리카르포프 전시 설계 및 생산 통계 표준서 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S14",
+      "title": "Броневой щит Сталина / Стальной кулак Сталина (소련 전차 설계사)",
+      "author": "Mikhail N. Svirin (М. Н. Свирин)",
+      "date": "2006~2007",
+      "url_or_id": "Yauza / Eksmo",
+      "locator": "코시킨·모로조프·코틴 전차·자주포 TsAMO 1차 설계 문서 기반 연구 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S14",
+        "문서명 / 저작물": "Броневой щит Сталина / Стальной кулак Сталина (소련 전차 설계사)",
+        "작성 주체": "Mikhail N. Svirin (М. Н. Свирин)",
+        "작성일": "2006~2007",
+        "URL 또는 식별자": "Yauza / Eksmo",
+        "페이지·표·문서번호": "코시킨·모로조프·코틴 전차·자주포 TsAMO 1차 설계 문서 기반 연구 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S15",
+      "title": "Герои Социалистического Труда / Великая Отечественная война 1941–1945: Энциклопедия",
+      "author": "소련·러시아 국방부 및 백과사전 편찬위원회",
+      "date": "1985 / 2015",
+      "url_or_id": "Sovetskaya Entsiklopediya / Kuchkovo Pole",
+      "locator": "Part 1 수록 15명 공식 생몰년·보직·사회주의 노동영웅·스탈린상 수훈·복권 일자 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S15",
+        "문서명 / 저작물": "Герои Социалистического Труда / Великая Отечественная война 1941–1945: Энциклопедия",
+        "작성 주체": "소련·러시아 국방부 및 백과사전 편찬위원회",
+        "작성일": "1985 / 2015",
+        "URL 또는 식별자": "Sovetskaya Entsiklopediya / Kuchkovo Pole",
+        "페이지·표·문서번호": "Part 1 수록 15명 공식 생몰년·보직·사회주의 노동영웅·스탈린상 수훈·복권 일자 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGANTD 초상화 컬렉션",
+      "author": "RGAKFD / RGANTD / TsAMO RF",
+      "date": "1935~1945",
+      "url_or_id": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 1 수록 15명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RGANTD 초상화 컬렉션",
+        "작성 주체": "RGAKFD / RGANTD / TsAMO RF",
+        "작성일": "1935~1945",
+        "URL 또는 식별자": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 1 수록 15명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "Science in Russia and the Soviet Union: A Short History / Stalinist Science",
+      "author": "Loren R. Graham / Nikolai Krementsov",
+      "date": "1993 / 1997",
+      "url_or_id": "Cambridge Univ. Press / Princeton Univ. Press",
+      "locator": "소련 과학아카데미 전시 소개·요페·카피차·콜모고로프·젤린스키·베르그 총괄 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "Science in Russia and the Soviet Union: A Short History / Stalinist Science",
+        "작성 주체": "Loren R. Graham / Nikolai Krementsov",
+        "작성일": "1993 / 1997",
+        "URL 또는 식별자": "Cambridge Univ. Press / Princeton Univ. Press",
+        "페이지·표·문서번호": "소련 과학아카데미 전시 소개·요페·카피차·콜모고로프·젤린스키·베르그 총괄 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Soviet Home Front, 1941–1945 / Accounting for War",
+      "author": "John Barber, Mark Harrison",
+      "date": "1991 / 1996",
+      "url_or_id": "Longman / Cambridge Univ. Press",
+      "locator": "파톤 자동용접·젤린스키/랜드리스 항공유 비중·전시 과학기술 동원 경제 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Soviet Home Front, 1941–1945 / Accounting for War",
+        "작성 주체": "John Barber, Mark Harrison",
+        "작성일": "1991 / 1996",
+        "URL 또는 식별자": "Longman / Cambridge Univ. Press",
+        "페이지·표·문서번호": "파톤 자동용접·젤린스키/랜드리스 항공유 비중·전시 과학기술 동원 경제 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "Stalin and the Bomb: The Soviet Union and Atomic Energy, 1939–1956",
+      "author": "David Holloway",
+      "date": "1994",
+      "url_or_id": "Yale University Press",
+      "locator": "쿠르차토프·요페·하리톤·플료로프 1942 핵서한·카피차 대 베리야·알렉산드로프 핵/소자 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "Stalin and the Bomb: The Soviet Union and Atomic Energy, 1939–1956",
+        "작성 주체": "David Holloway",
+        "작성일": "1994",
+        "URL 또는 식별자": "Yale University Press",
+        "페이지·표·문서번호": "쿠르차토프·요페·하리톤·플료로프 1942 핵서한·카피차 대 베리야·알렉산드로프 핵/소자 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "Атомный проект СССР: Документы и материалы (소련 원자력 프로젝트 1차 문서집, Т. 1–2)",
+      "author": "L. D. Ryabev (ed.) / 러시아 연방원자력부·RGASPI",
+      "date": "1998~2002",
+      "url_or_id": "Nauka / Fizmatlit",
+      "locator": "1942-04 플료로프 서한·1943-02-11 GKO 제2실험실 설립 결의·1945-08-20 특별위 결의 원문 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "Атомный проект СССР: Документы и материалы (소련 원자력 프로젝트 1차 문서집, Т. 1–2)",
+        "작성 주체": "L. D. Ryabev (ed.) / 러시아 연방원자력부·RGASPI",
+        "작성일": "1998~2002",
+        "URL 또는 식별자": "Nauka / Fizmatlit",
+        "페이지·표·문서번호": "1942-04 플료로프 서한·1943-02-11 GKO 제2실험실 설립 결의·1945-08-20 특별위 결의 원문 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "Korolev: How One Man Masterminded the Soviet Drive to Beat America to the Moon / Rockets and People",
+      "author": "James Harford / Boris Chertok",
+      "date": "1997 / 2005",
+      "url_or_id": "John Wiley & Sons / NASA History Series",
+      "locator": "코롤료프·글루시코 대숙청·콜리마·카잔 샤라시카 RD-1 시험 및 1945 독일 V-2 조사 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "Korolev: How One Man Masterminded the Soviet Drive to Beat America to the Moon / Rockets and People",
+        "작성 주체": "James Harford / Boris Chertok",
+        "작성일": "1997 / 2005",
+        "URL 또는 식별자": "John Wiley & Sons / NASA History Series",
+        "페이지·표·문서번호": "코롤료프·글루시코 대숙청·콜리마·카잔 샤라시카 RD-1 시험 및 1945 독일 V-2 조사 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "Kapitza in Cambridge and Moscow: Life and Letters of a Russian Physicist",
+      "author": "J. W. Boag, P. E. Rubinin, D. Shoenberg (eds.)",
+      "date": "1990",
+      "url_or_id": "North-Holland",
+      "locator": "카피차 1934 강제 억류·터보팽창기 액체산소·1945 베리야 비판 서한 원문 번역 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "Kapitza in Cambridge and Moscow: Life and Letters of a Russian Physicist",
+        "작성 주체": "J. W. Boag, P. E. Rubinin, D. Shoenberg (eds.)",
+        "작성일": "1990",
+        "URL 또는 식별자": "North-Holland",
+        "페이지·표·문서번호": "카피차 1934 강제 억류·터보팽창기 액체산소·1945 베리야 비판 서한 원문 번역 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Challenge to Apollo: The Soviet Union and the Space Race, 1945–1974 (Ch. 1: RNII & 카츄샤)",
+      "author": "Asif A. Siddiqi",
+      "date": "2000",
+      "url_or_id": "NASA SP-2000-4408",
+      "locator": "랑게마크·클레이묘노프 RNII RS-82/132 개발·1938 총살·코롤료프/글루시코 갈등 아카이브 연구 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Challenge to Apollo: The Soviet Union and the Space Race, 1945–1974 (Ch. 1: RNII & 카츄샤)",
+        "작성 주체": "Asif A. Siddiqi",
+        "작성일": "2000",
+        "URL 또는 식별자": "NASA SP-2000-4408",
+        "페이지·표·문서번호": "랑게마크·클레이묘노프 RNII RS-82/132 개발·1938 총살·코롤료프/글루시코 갈등 아카이브 연구 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S8",
+      "title": "Воспоминания (회고록) / Патон: Автоматическая сварка танков",
+      "author": "Yevgeny O. Paton (Е. О. Патон)",
+      "date": "1955 / 1962",
+      "url_or_id": "Goslitizdat / Naukova Dumka",
+      "locator": "니즈니타길 제183공장 T-34 자동 서브머지드 아크 용접 도입 및 플럭스 개선 회고 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S8",
+        "문서명 / 저작물": "Воспоминания (회고록) / Патон: Автоматическая сварка танков",
+        "작성 주체": "Yevgeny O. Paton (Е. О. Патон)",
+        "작성일": "1955 / 1962",
+        "URL 또는 식별자": "Goslitizdat / Naukova Dumka",
+        "페이지·표·문서번호": "니즈니타길 제183공장 T-34 자동 서브머지드 아크 용접 도입 및 플럭스 개선 회고 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S9",
+      "title": "Советская радиолокация в годы Великой Отечественной войны / Аксель Берг",
+      "author": "M. M. Lobanov / Yu. N. Yerofeyev",
+      "date": "1982 / 2007",
+      "url_or_id": "Voenizdat / Molodaya Gvardiya",
+      "locator": "베르그 대숙청 투옥/복권·1943-07-04 GKO 레이더위원회·RUS-2/SON-2/그네이스-2 양산 통계 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S9",
+        "문서명 / 저작물": "Советская радиолокация в годы Великой Отечественной войны / Аксель Берг",
+        "작성 주체": "M. M. Lobanov / Yu. N. Yerofeyev",
+        "작성일": "1982 / 2007",
+        "URL 또는 식별자": "Voenizdat / Molodaya Gvardiya",
+        "페이지·표·문서번호": "베르그 대숙청 투옥/복권·1943-07-04 GKO 레이더위원회·RUS-2/SON-2/그네이스-2 양산 통계 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S10",
+      "title": "Kolmogorov in Perspective / Колмогоров и военная баллистика",
+      "author": "American Mathematical Society / A. N. Shiryaev",
+      "date": "2000 / 2003",
+      "url_or_id": "AMS / Fizmatlit",
+      "locator": "콜모고로프 1941~45 확률 탄도학·인위적 분산 교범·방공/포병/품질관리 기여 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S10",
+        "문서명 / 저작물": "Kolmogorov in Perspective / Колмогоров и военная баллистика",
+        "작성 주체": "American Mathematical Society / A. N. Shiryaev",
+        "작성일": "2000 / 2003",
+        "URL 또는 식별자": "AMS / Fizmatlit",
+        "페이지·표·문서번호": "콜모고로프 1941~45 확률 탄도학·인위적 분산 교범·방공/포병/품질관리 기여 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S11",
+      "title": "Мои воспоминания / Размагничивание кораблей ВМФ в годы ВОВ",
+      "author": "Aleksei N. Krylov (А. Н. Крылов) / V. D. Tkachenko",
+      "date": "1945 / 2004",
+      "url_or_id": "AN SSSR / Nauka",
+      "locator": "크릴로프 비침수성·나침반 보정 및 알렉산드로프·쿠르차토프 함정 자기 소자 작전 성과 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S11",
+        "문서명 / 저작물": "Мои воспоминания / Размагничивание кораблей ВМФ в годы ВОВ",
+        "작성 주체": "Aleksei N. Krylov (А. Н. Крылов) / V. D. Tkachenko",
+        "작성일": "1945 / 2004",
+        "URL 또는 식별자": "AN SSSR / Nauka",
+        "페이지·표·문서번호": "크릴로프 비침수성·나침반 보정 및 알렉산드로프·쿠르차토프 함정 자기 소자 작전 성과 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S12",
+      "title": "Николай Дмитриевич Зелинский (학술 전기) / 소련 전시 석유화학·항공유 연구",
+      "author": "A. N. Nesmeyanov / Yu. K. Yuryev",
+      "date": "1961",
+      "url_or_id": "AN SSSR",
+      "locator": "젤린스키 활성탄 방독면·촉매 개질 고옥탄 항공유·톨루엔 합성 전시 기여 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S12",
+        "문서명 / 저작물": "Николай Дмитриевич Зелинский (학술 전기) / 소련 전시 석유화학·항공유 연구",
+        "작성 주체": "A. N. Nesmeyanov / Yu. K. Yuryev",
+        "작성일": "1961",
+        "URL 또는 식별자": "AN SSSR",
+        "페이지·표·문서번호": "젤린스키 활성탄 방독면·촉매 개질 고옥탄 항공유·톨루엔 합성 전시 기여 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S13",
+      "title": "Опыт советской медицины в Великой Отечественной войне 1941–1945 гг. (35권) / Katyn: A Crime Without Punishment",
+      "author": "E. I. Smirnov (ed.) / Anna M. Cienciala et al.",
+      "date": "1951~1955 / 2007",
+      "url_or_id": "Medgiz / Yale Univ. Press",
+      "locator": "부르덴코 단계적 야전외과·전상자 복귀율 공식 통계 및 1944 부르덴코 위원회 카틴 조작 검토 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S13",
+        "문서명 / 저작물": "Опыт советской медицины в Великой Отечественной войне 1941–1945 гг. (35권) / Katyn: A Crime Without Punishment",
+        "작성 주체": "E. I. Smirnov (ed.) / Anna M. Cienciala et al.",
+        "작성일": "1951~1955 / 2007",
+        "URL 또는 식별자": "Medgiz / Yale Univ. Press",
+        "페이지·표·문서번호": "부르덴코 단계적 야전외과·전상자 복귀율 공식 통계 및 1944 부르덴코 위원회 카틴 조작 검토 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S14",
+      "title": "Soviet Penicillin: Zinaida Yermolyeva and Krustozin / Холера в Сталинграде",
+      "author": "Elena Conis / M. S. Shoyfet / T. I. Ulyankina",
+      "date": "2005 / 2012",
+      "url_or_id": "Russian Academy of Sciences / Medical History",
+      "locator": "예르몰예바 1942 스탈린그라드 박테리오파지 방역·크루스토진 분리·1944 플로리 비교 시험 분석 (세부 페이지 원문 대조 필요)",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S14",
+        "문서명 / 저작물": "Soviet Penicillin: Zinaida Yermolyeva and Krustozin / Холера в Сталинграде",
+        "작성 주체": "Elena Conis / M. S. Shoyfet / T. I. Ulyankina",
+        "작성일": "2005 / 2012",
+        "URL 또는 식별자": "Russian Academy of Sciences / Medical History",
+        "페이지·표·문서번호": "예르몰예바 1942 스탈린그라드 박테리오파지 방역·크루스토진 분리·1944 플로리 비교 시험 분석 (세부 페이지 원문 대조 필요)",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S15",
+      "title": "Герои Социалистического Труда / Российская академия наук: Персональный состав",
+      "author": "러시아 과학아카데미 (РАН) / RGANTD",
+      "date": "1999 / 2015",
+      "url_or_id": "Nauka / RGANTD",
+      "locator": "Part 2 수록 14개 항목(17명) 공식 생몰년·보직·사회주의 노동영웅·스탈린상·복권 일자 원장 (원문 대조 필요)",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S15",
+        "문서명 / 저작물": "Герои Социалистического Труда / Российская академия наук: Персональный состав",
+        "작성 주체": "러시아 과학아카데미 (РАН) / RGANTD",
+        "작성일": "1999 / 2015",
+        "URL 또는 식별자": "Nauka / RGANTD",
+        "페이지·표·문서번호": "Part 2 수록 14개 항목(17명) 공식 생몰년·보직·사회주의 노동영웅·스탈린상·복권 일자 원장 (원문 대조 필요)",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S16",
+      "title": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RAS · RGANTD 초상화 컬렉션",
+      "author": "RGAKFD / RAS / RGANTD / TsVMA",
+      "date": "1930~1945",
+      "url_or_id": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+      "locator": "Part 2 수록 과학자 17명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S16",
+        "문서명 / 저작물": "러시아 국립 기록영화·사진 아카이브 (РГАКФД / RGAKFD) · RAS · RGANTD 초상화 컬렉션",
+        "작성 주체": "RGAKFD / RAS / RGANTD / TsVMA",
+        "작성일": "1930~1945",
+        "URL 또는 식별자": "공식 아카이브 카탈로그 (미열람 — 오프라인/직접 조회 필요)",
+        "페이지·표·문서번호": "Part 2 수록 과학자 17명 공식 초상화 사진 식별자 및 촬영일 대조 대상",
+        "열람 상태": "메타데이터 확인"
+      }
+    }
+  ],
+  "inline_flags": [
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S3], [P1-S4]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S2], [P1-S3], [P1"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S3], [P1-S4], [P1"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S3], [P1-S5], [P1"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S3], [P1-S5], [P1"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S6], [P1-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S6], [P1-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S6], [P1-S15]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S6], [P1-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S8]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S9]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S10]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S8]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S10], [P"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-939)\n\n- 출처 식별: [P1-S7], [P1-S8]\n\n# 4"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "화 아카이브 식별자: 미확인 (RGAKFD / 쿠르차토프 연구소 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S3], [P2-S4]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S3], [P2"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S3], [P2"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / VNIIEF·JINR 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S3], [P2-S4]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S5], [P2-S7]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S5], [P2-S7]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "초상화 아카이브 식별자: 미확인 (RGAKFD / RGANTD 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S7], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "식별자: 미확인 (RGAKFD / 우크라이나 파톤 전기용접연구소 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S2], [P2-S8]\n\n##"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S10], [P"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / TsVMA / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S9], [P2"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / TsVMA / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S3], [P2"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "- 초상화 아카이브 식별자: 미확인 (RGAKFD / RAS 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S1], [P2-S2], [P2"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "카이브 식별자: 미확인 (RGAKFD / 부르덴코 신경외과연구소 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S13], [P2-S15]\n\n#"
+    },
+    {
+      "doc_id": "SU_09-scientific-personnel",
+      "event_id": null,
+      "anchor": null,
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part2",
+        "drive_url": "https://docs.google.com/document/d/1UEL6y0zZ6ZM9jJT-Ak4enHbVMWRQ2SqLqCmyk1uMCp8/edit"
+      },
+      "kind": "primary_source_check",
+      "match": " 아카이브 대조 필요",
+      "snippet": "아카이브 식별자: 미확인 (RGAKFD / 러시아 의학아카데미 아카이브 대조 필요 — ISSUE-942)\n\n- 출처 식별: [P2-S13], [P2-S14]\n\n#"
+    }
+  ],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-936",
+      "doc_id": "SU_09-scientific-personnel",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL",
+      "origin": {
+        "part_title": "SU_09-scientific-personnel_part1",
+        "drive_url": "https://docs.google.com/document/d/1aNds0fF3bjUAS4BjhWTRMSArloFHz_bZdUzZb-UPBvs/edit"
+      }
+    }
+  ]
+}

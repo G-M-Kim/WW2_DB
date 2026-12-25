@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-788",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_08-political-personnel_part1",
+  "topic": "이탈리아 왕실·파시스트 최고권력층·각료 보직 일자·대평의회 의사록·베로나/전후 재판 원문 대조",
+  "detail": "Part 1 수록 18개 항목(29명)의 정확한 각료 취임·해임 일자, 1943-07-25 파시스트 대평의회 최종 의사록, 1944-01 베로나 재판 판결문(치아노·데 보노 등) 및 1945~1947년 이탈리아 전후 고등법원/특별중죄법원 판결(그란디·보타이·페데르초니·알피에리·바스티아니니·부파리니 귀디) 원문 대조",
+  "method": "ACS(중앙국가기록원)·ASMAE(DDI 9차 시리즈)·De Felice·Sarfatti·Franzinelli 원문 페이지 직접 열람·대조 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/08-political-personnel.md",
+  "canonical_md_path": "content/track_b_countries/italy/08-political-personnel.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-788_verified.md"
+}

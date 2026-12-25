@@ -1,0 +1,803 @@
+{
+  "doc_id": "US_05-infantry-equipment",
+  "seq": 71,
+  "track": "B",
+  "country_slug": "united-states",
+  "github_path": "united-states/05-infantry-equipment.md",
+  "generated_at": "2026-12-25T15:39:46Z",
+  "source_parts": [
+    {
+      "title": "US_05-infantry-equipment_part1",
+      "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "419e912b79a24815"
+    },
+    {
+      "title": "US_05-infantry-equipment_part2",
+      "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "dd8b1e03235da051"
+    },
+    {
+      "title": "US_05-infantry-equipment_part3",
+      "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit",
+      "doc_last_modified": "2026-12-20",
+      "sha256": "48d0c3cbe675da1d"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "ISSUE-466",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "linked_sources": [
+        "P1-S4",
+        "P1-S3",
+        "P1-S1",
+        "P1-S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-466] NARA RG 156 미 육군 병기국 소화기 조달 원장(P1-S4), Thomson & Mayo CMH 공식전사(P1-S3), Canfield/Ruth 모노그래프(P1-S1, P1-S2) 원문 직접 열람을 통한 M1 카빈(611만 vs 622만 정)·M1 개런드(404만 정)·M1911A1(188만 vs 192만 정)·톰슨(138.7만 vs 150만 정)·M3/M3A1(62.2만 정)·전투산탄총(~20만+정) 제조사별 최종 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-467",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "linked_sources": [
+        "P1-S6",
+        "P1-S4",
+        "P1-S7"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-467] War Department 교범 TM 9-1275/1276/1295/215/217(P1-S6) 및 NARA RG 156/RG 226 OSS 기록(P1-S4, P1-S7) 원문 대조를 통한 대영(톰슨 50만+·S&W 빅토리 35만+·M1 카빈 20만)·대소(톰슨 137,729정·M1911A1 12,997정) 랜드리스 실수령 수치와 FP-45(100만 정 중 실투하량)·HDM·UD M42 OSS 보급 내역 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-468",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-468] Part 1 수록 11개 미국 개인 소화기군(M1911A1·M1917/Victory·M1903/1917·M1 Garand·M1/M2/M3 Carbine·M1903A4/M1C/Johnson·Thompson·M3/M3A1·Reising/UD M42·전투산탄총·FP-45/HDM)의 NARA RG 156 / RG 226·Springfield Armory NHS·Rock Island Arsenal·USMC Archives 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-470",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "linked_sources": [
+        "P2-S4",
+        "P2-S3",
+        "P2-S2"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-470] NARA RG 156 병기국 원장(P2-S4), Thomson & Mayo CMH 공식전사(P2-S3), Goldsmith/Ballou 모노그래프(P2-S2) 원문 직접 열람을 통한 BAR(20.8만 vs 개장 포함 30만+)·M1919(43.9만)·M1917A1(5.3만 vs 10.8만)·M2 .50(전체 198만 vs 지상 M2HB 37~40만)·60mm(5.5만 vs 6.5만)·81mm(2.7만~2.9만)·4.2인치(8,000~8,390문)·바주카(476,628기)·M3 37mm(18,702문)·M1 57mm(15,637문) 최종 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-471",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "linked_sources": [
+        "P2-S5",
+        "P2-S4",
+        "P2-S6"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-471] War Department 교범 FM 23-55/65/85/90/75(P2-S5), CWS 공식전사(P2-S4), Rottman/Zaloga(P2-S6) 원문 대조를 통한 M6A1/M6A3 바주카 경사장갑 실측 관통력, M1 57mm 영국제 APDS·HE 탄약 도입 시점, M18 57mm/M20 75mm 무반동총 1945년 유럽·오키나와 초기 배치 수량 및 대영(57mm 4,242문)·대소(바주카 3,000+·57mm 400문) 랜드리스 수치 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-472",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-472] Part 2 수록 12개 미국 보병 지원화기군(BAR·M1919A4/A6·M1917A1·M2HB .50·Johnson LMG/Stinger·M2 60mm·M1 81mm·M2 4.2인치·Bazooka·M18/M20 무반동총·M3 37mm·M1 57mm)의 NARA RG 156 / RG 175·Rock Island Arsenal·Watervliet Arsenal·USMC Archives 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-473",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [
+        "P3-S2",
+        "P3-S3",
+        "P3-S6",
+        "P3-S7",
+        "P3-S4"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-473] CMH 병참대·병기국·통신대·화학전부대 공식전사(P3-S2, P3-S3, P3-S6, P3-S7) 및 NARA RG 156/RG 92/RG 175 원장(P3-S4) 원문 직접 열람을 통한 Mk 2 수류탄(5,000만~5,500만 vs 전체 8,700만)·M1/M6 지뢰(1,600만+)·화염방사기(M1/M1A1 14,000 + M2-2 24,500)·M1 철모(2,236만 3,015개)·SCR-300(5만)/SCR-536(13만)·소화기 탄약 415억 발 최종 인수표 1차 대조 필요."
+    },
+    {
+      "issue_id": "ISSUE-474",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [
+        "P3-S5",
+        "P3-S2",
+        "P3-S3"
+      ],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-474] War Department 교범 FM 23-30/FM 5-31/TM 3-376A(P3-S5) 및 CMH 공식전사(P3-S2, P3-S3) 원문 대조를 통한 M9A1 총류탄 실측 관통력(50~100mm), 1944~45년 겨울 유럽전선 참호족·동상 환자 통계(45,000~56,000명), T20/T24/T44/M2 Hyde/3.5인치 바주카 시제 수량 및 미국 전체 기관총 268만 정·소화기 1,636~1,736만 정 총괄 집계 1차 검증 필요."
+    },
+    {
+      "issue_id": "ISSUE-475",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-475] Part 3 수록 폭발물·장구·통신·시제기 16개 기종군(Mk 2/M15·M7/M9A1·M1/M6/M2 지뢰·M2-2 화염방사기·방갈로어/C2·M1 철모·M1943 피복·C/K-레이션·SCR-300/536·KA-BAR/M1 총검·T20/T26/M2 Hyde/T24/T44/3.5인치 바주카)의 NARA RG 92 / RG 111 / RG 156 / RG 175·Springfield Armory NHS·Army Signal Museum 공식 아카이브 사진 식별자 조회·보완 필요."
+    },
+    {
+      "issue_id": "ISSUE-466",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-469 해결 마감 기록] US_05-infantry-equipment 3부 물리적 분할(Part 1 전체 목록·개인 소화기 11개 기종군 · Part 2 분대·중대·대대 지원화기 12개 기종군 · Part 3 폭발물·화염방사기 5개 + 전투장구/피복/식량/무전기 5개 + 시제품/미양산 6개 + 전시 총생산/랜드리스 결산 + 4대국 비교 최종 종합 평가, 합산 약 53,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-469를 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-466~468, 470~475에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-467",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-469 해결 마감 기록] US_05-infantry-equipment 3부 물리적 분할(Part 1 전체 목록·개인 소화기 11개 기종군 · Part 2 분대·중대·대대 지원화기 12개 기종군 · Part 3 폭발물·화염방사기 5개 + 전투장구/피복/식량/무전기 5개 + 시제품/미양산 6개 + 전시 총생산/랜드리스 결산 + 4대국 비교 최종 종합 평가, 합산 약 53,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-469를 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-466~468, 470~475에서 지속 추적)."
+    },
+    {
+      "issue_id": "ISSUE-468",
+      "doc_id": "US_05-infantry-equipment",
+      "track": "B",
+      "status": "open",
+      "doc_status": "open",
+      "master_sheet_status": "open",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "linked_sources": [],
+      "linked_events": [],
+      "link_method": "none",
+      "raw_text": "- [ISSUE-469 해결 마감 기록] US_05-infantry-equipment 3부 물리적 분할(Part 1 전체 목록·개인 소화기 11개 기종군 · Part 2 분대·중대·대대 지원화기 12개 기종군 · Part 3 폭발물·화염방사기 5개 + 전투장구/피복/식량/무전기 5개 + 시제품/미양산 6개 + 전시 총생산/랜드리스 결산 + 4대국 비교 최종 종합 평가, 합산 약 53,500자) 전 구간 완결로 분할 진행 이슈 ISSUE-469를 해결 처리한다(개별 1차 사료·사진 ID 검증은 ISSUE-466~468, 470~475에서 지속 추적)."
+    }
+  ],
+  "sources_needing_review": [
+    {
+      "source_id": "P1-S1",
+      "title": "U.S. Infantry Weapons of World War II & Small Arms of the World",
+      "author": "Bruce N. Canfield / Edward C. Ezell",
+      "date": "1994 (개정 2016) / 1983",
+      "url_or_id": "Andrew Mowbray Publishing / Stackpole Books (M1 개런드·M1 카빈·M1911A1·M1903·톰슨·M3·레이징·산탄총·FP-45 제원·생산 정본)",
+      "locator": "원문 각 소화기 장·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S1",
+        "문서명 / 저작물": "U.S. Infantry Weapons of World War II & Small Arms of the World",
+        "작성 주체": "Bruce N. Canfield / Edward C. Ezell",
+        "작성일": "1994 (개정 2016) / 1983",
+        "URL 또는 식별자": "Andrew Mowbray Publishing / Stackpole Books (M1 개런드·M1 카빈·M1911A1·M1903·톰슨·M3·레이징·산탄총·FP-45 제원·생산 정본)",
+        "페이지·표·문서번호": "원문 각 소화기 장·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S2",
+      "title": "The U.S. M1 Garand / War Baby! (The U.S. Caliber .30 Carbine) / American Submachine Guns",
+      "author": "Bruce N. Canfield / Larry L. Ruth / Frank Iannamico",
+      "date": "1992~2013",
+      "url_or_id": "Mowbray / Collector Grade Publications (M1 404만·M1 카빈 611만 10개 제조사·톰슨 138.7만·M3 62.2만·레이징 정밀 실증)",
+      "locator": "원문 공장별 시리얼·생산 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S2",
+        "문서명 / 저작물": "The U.S. M1 Garand / War Baby! (The U.S. Caliber .30 Carbine) / American Submachine Guns",
+        "작성 주체": "Bruce N. Canfield / Larry L. Ruth / Frank Iannamico",
+        "작성일": "1992~2013",
+        "URL 또는 식별자": "Mowbray / Collector Grade Publications (M1 404만·M1 카빈 611만 10개 제조사·톰슨 138.7만·M3 62.2만·레이징 정밀 실증)",
+        "페이지·표·문서번호": "원문 공장별 시리얼·생산 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S3",
+      "title": "The Ordnance Department: Procurement and Supply & Planning Munitions for War (U.S. Army in WWII — Official History)",
+      "author": "Harry C. Thomson & Lida Mayo / Constance McLaughlin Green",
+      "date": "1960 / 1955",
+      "url_or_id": "U.S. Army Center of Military History (CMH — 병기국 소화기 조달 총량, 레밍턴 랜드·GM 인랜드·가이드 램프 민수전환 공식 전사)",
+      "locator": "원문 Ch. 8–10 소화기 조달표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S3",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply & Planning Munitions for War (U.S. Army in WWII — Official History)",
+        "작성 주체": "Harry C. Thomson & Lida Mayo / Constance McLaughlin Green",
+        "작성일": "1960 / 1955",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH — 병기국 소화기 조달 총량, 레밍턴 랜드·GM 인랜드·가이드 램프 민수전환 공식 전사)",
+        "페이지·표·문서번호": "원문 Ch. 8–10 소화기 조달표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S4",
+      "title": "U.S. Army Ordnance Department Small Arms Procurement & Lend-Lease Records (NARA RG 156)",
+      "author": "U.S. Army Ordnance Department (NARA)",
+      "date": "1945~1946",
+      "url_or_id": "NARA RG 156 (1940~1945년 월별·제조사별 소화기 인수 원장 및 영·소·불·중 랜드리스 공여 공식 집계)",
+      "locator": "RG 156 요약 통계·인수표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S4",
+        "문서명 / 저작물": "U.S. Army Ordnance Department Small Arms Procurement & Lend-Lease Records (NARA RG 156)",
+        "작성 주체": "U.S. Army Ordnance Department (NARA)",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "NARA RG 156 (1940~1945년 월별·제조사별 소화기 인수 원장 및 영·소·불·중 랜드리스 공여 공식 집계)",
+        "페이지·표·문서번호": "RG 156 요약 통계·인수표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S5",
+      "title": "U.S. Combat Shotguns / U.S. Marine Corps Small Arms of WWII / Sniper Rifles of WWII",
+      "author": "Bruce N. Canfield / Peter R. Senich",
+      "date": "1988~2007",
+      "url_or_id": "Mowbray / Paladin Press (M1897/M12/M37 황동탄피 M19·M1903A4 Weaver 330C·USMC M1903A1 Unertl 8x·M1C·M1941 Johnson 실전 기록)",
+      "locator": "원문 세부 장·전투 일지 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S5",
+        "문서명 / 저작물": "U.S. Combat Shotguns / U.S. Marine Corps Small Arms of WWII / Sniper Rifles of WWII",
+        "작성 주체": "Bruce N. Canfield / Peter R. Senich",
+        "작성일": "1988~2007",
+        "URL 또는 식별자": "Mowbray / Paladin Press (M1897/M12/M37 황동탄피 M19·M1903A4 Weaver 330C·USMC M1903A1 Unertl 8x·M1C·M1941 Johnson 실전 기록)",
+        "페이지·표·문서번호": "원문 세부 장·전투 일지 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P1-S6",
+      "title": "War Department Technical Manuals (TM 9-1275 M1 Rifle · TM 9-1276 M1 Carbine · TM 9-1295 M1911A1 · TM 9-215 Thompson · TM 9-217 M3 SMG)",
+      "author": "U.S. War Department",
+      "date": "1942~1945",
+      "url_or_id": "War Department Official Field & Technical Manuals (제식 소화기 구경·중량·발사속도·분해결합·유효사거리 1차 공인 교범)",
+      "locator": "각 TM 제1장 제원표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S6",
+        "문서명 / 저작물": "War Department Technical Manuals (TM 9-1275 M1 Rifle · TM 9-1276 M1 Carbine · TM 9-1295 M1911A1 · TM 9-215 Thompson · TM 9-217 M3 SMG)",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1942~1945",
+        "URL 또는 식별자": "War Department Official Field & Technical Manuals (제식 소화기 구경·중량·발사속도·분해결합·유효사거리 1차 공인 교범)",
+        "페이지·표·문서번호": "각 TM 제1장 제원표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P1-S7",
+      "title": "OSS Weapons & The Liberator Pistol (FP-45) / Lend-Lease Small Arms to USSR",
+      "author": "John Brunner / Ralph Hagan / NARA RG 226",
+      "date": "1995~2005",
+      "url_or_id": "Phillips / NARA RG 226 OSS Archives (FP-45 100만 정 11주 생산·단가 2.10달러, High Standard HDM 2,600정, UD M42 15,000정, 대소 톰슨 137,729정)",
+      "locator": "OSS 병기 목록·RG 226 문서번호 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      },
+      "raw_columns": {
+        "ID": "P1-S7",
+        "문서명 / 저작물": "OSS Weapons & The Liberator Pistol (FP-45) / Lend-Lease Small Arms to USSR",
+        "작성 주체": "John Brunner / Ralph Hagan / NARA RG 226",
+        "작성일": "1995~2005",
+        "URL 또는 식별자": "Phillips / NARA RG 226 OSS Archives (FP-45 100만 정 11주 생산·단가 2.10달러, High Standard HDM 2,600정, UD M42 15,000정, 대소 톰슨 137,729정)",
+        "페이지·표·문서번호": "OSS 병기 목록·RG 226 문서번호 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S1",
+      "title": "U.S. Infantry Weapons of World War II & Infantry Weapons of WWII",
+      "author": "Bruce N. Canfield / Ian V. Hogg & John Weeks",
+      "date": "1994 (개정 2016) / 1977",
+      "url_or_id": "Andrew Mowbray Publishing / Arms & Armour Press (BAR·M1919·M1917A1·M2HB·60/81/4.2인치 박격포·바주카·M18/M20 무반동총·37/57mm 대전차포 정본)",
+      "locator": "원문 각 지원화기 장·제원표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S1",
+        "문서명 / 저작물": "U.S. Infantry Weapons of World War II & Infantry Weapons of WWII",
+        "작성 주체": "Bruce N. Canfield / Ian V. Hogg & John Weeks",
+        "작성일": "1994 (개정 2016) / 1977",
+        "URL 또는 식별자": "Andrew Mowbray Publishing / Arms & Armour Press (BAR·M1919·M1917A1·M2HB·60/81/4.2인치 박격포·바주카·M18/M20 무반동총·37/57mm 대전차포 정본)",
+        "페이지·표·문서번호": "원문 각 지원화기 장·제원표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S2",
+      "title": "The Browning Machine Gun (Vols. I–IV) & Rock in a Hard Place: The Browning Automatic Rifle",
+      "author": "Dolf L. Goldsmith / James L. Ballou",
+      "date": "2005~2010 / 2000",
+      "url_or_id": "Collector Grade Publications (M1918A2 BAR 20.8만·M1919A4/A6 43.9만·M1917A1 5.3만·M2HB .50 198만+정 설계·공장별 생산·실전 정본)",
+      "locator": "원문 공장별 생산 부록 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S2",
+        "문서명 / 저작물": "The Browning Machine Gun (Vols. I–IV) & Rock in a Hard Place: The Browning Automatic Rifle",
+        "작성 주체": "Dolf L. Goldsmith / James L. Ballou",
+        "작성일": "2005~2010 / 2000",
+        "URL 또는 식별자": "Collector Grade Publications (M1918A2 BAR 20.8만·M1919A4/A6 43.9만·M1917A1 5.3만·M2HB .50 198만+정 설계·공장별 생산·실전 정본)",
+        "페이지·표·문서번호": "원문 공장별 생산 부록 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S3",
+      "title": "The Ordnance Department: Procurement and Supply & On Beachhead and Battlefront (U.S. Army in WWII — Official History)",
+      "author": "Harry C. Thomson & Lida Mayo / Lida Mayo",
+      "date": "1960 / 1968",
+      "url_or_id": "U.S. Army Center of Military History (CMH — 기관총·박격포·바주카 47.6만 기·37/57mm 대전차포·M18/M20 무반동총 공식 조달 및 전장 평가)",
+      "locator": "원문 Ch. 9–12 지원화기 조달표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S3",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply & On Beachhead and Battlefront (U.S. Army in WWII — Official History)",
+        "작성 주체": "Harry C. Thomson & Lida Mayo / Lida Mayo",
+        "작성일": "1960 / 1968",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH — 기관총·박격포·바주카 47.6만 기·37/57mm 대전차포·M18/M20 무반동총 공식 조달 및 전장 평가)",
+        "페이지·표·문서번호": "원문 Ch. 9–12 지원화기 조달표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S4",
+      "title": "U.S. Army Ordnance Department Procurement Records (NARA RG 156) & Chemical Warfare Service History (NARA RG 175)",
+      "author": "U.S. Army Ordnance / Brooks E. Kleber & Dale Birdsell",
+      "date": "1945 / 1966",
+      "url_or_id": "NARA RG 156·RG 175 / CMH 《The Chemical Warfare Service: Chemicals in Combat》(M2 4.2인치 화학박격포 8,000+문·25개 대대 실전·M1 57mm 15,637문·M3 37mm 18,702문)",
+      "locator": "RG 156 요약표·CWS 전사 부록 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S4",
+        "문서명 / 저작물": "U.S. Army Ordnance Department Procurement Records (NARA RG 156) & Chemical Warfare Service History (NARA RG 175)",
+        "작성 주체": "U.S. Army Ordnance / Brooks E. Kleber & Dale Birdsell",
+        "작성일": "1945 / 1966",
+        "URL 또는 식별자": "NARA RG 156·RG 175 / CMH 《The Chemical Warfare Service: Chemicals in Combat》(M2 4.2인치 화학박격포 8,000+문·25개 대대 실전·M1 57mm 15,637문·M3 37mm 18,702문)",
+        "페이지·표·문서번호": "RG 156 요약표·CWS 전사 부록 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S5",
+      "title": "War Department Technical & Field Manuals (TM 9-1211 BAR · FM 23-55 M1919/M1917 · FM 23-65 M2HB · FM 23-85 60mm · FM 23-90 81mm · FM 23-30/32 Bazooka · FM 23-75 57mm)",
+      "author": "U.S. War Department",
+      "date": "1942~1945",
+      "url_or_id": "War Department Official Manuals (각 지원화기 중량·사거리·발사속도·관통력·운용 인원 1차 공인 교범)",
+      "locator": "각 FM/TM 제1장 제원·탄도표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S5",
+        "문서명 / 저작물": "War Department Technical & Field Manuals (TM 9-1211 BAR · FM 23-55 M1919/M1917 · FM 23-65 M2HB · FM 23-85 60mm · FM 23-90 81mm · FM 23-30/32 Bazooka · FM 23-75 57mm)",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1942~1945",
+        "URL 또는 식별자": "War Department Official Manuals (각 지원화기 중량·사거리·발사속도·관통력·운용 인원 1차 공인 교범)",
+        "페이지·표·문서번호": "각 FM/TM 제1장 제원·탄도표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P2-S6",
+      "title": "The Bazooka (Osprey Weapon Series) & American Anti-Tank Weapons of WWII",
+      "author": "Gordon L. Rottman / Steven J. Zaloga",
+      "date": "2012 / 2005",
+      "url_or_id": "Osprey Publishing (M1/M1A1/M9/M9A1 바주카 476,628기·M6A1/M6A3 관통력·M18 57mm/M20 75mm 무반동총 1945 유럽·오키나와 실전 평가)",
+      "locator": "원문 관통력·생산표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S6",
+        "문서명 / 저작물": "The Bazooka (Osprey Weapon Series) & American Anti-Tank Weapons of WWII",
+        "작성 주체": "Gordon L. Rottman / Steven J. Zaloga",
+        "작성일": "2012 / 2005",
+        "URL 또는 식별자": "Osprey Publishing (M1/M1A1/M9/M9A1 바주카 476,628기·M6A1/M6A3 관통력·M18 57mm/M20 75mm 무반동총 1945 유럽·오키나와 실전 평가)",
+        "페이지·표·문서번호": "원문 관통력·생산표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P2-S7",
+      "title": "Johnson's Rifles and Machine Guns & U.S. Marine Corps Small Arms of WWII",
+      "author": "Bruce N. Canfield / USMC Historical Division",
+      "date": "2002 / 1998",
+      "url_or_id": "Andrew Mowbray Publishing (M1941/M1944 Johnson LMG 5,000~9,500정 FSSF·해병공수 실전 및 이오지마 AN/M2 'Stinger' 6정 개조 기록)",
+      "locator": "원문 특수화기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      },
+      "raw_columns": {
+        "ID": "P2-S7",
+        "문서명 / 저작물": "Johnson's Rifles and Machine Guns & U.S. Marine Corps Small Arms of WWII",
+        "작성 주체": "Bruce N. Canfield / USMC Historical Division",
+        "작성일": "2002 / 1998",
+        "URL 또는 식별자": "Andrew Mowbray Publishing (M1941/M1944 Johnson LMG 5,000~9,500정 FSSF·해병공수 실전 및 이오지마 AN/M2 'Stinger' 6정 개조 기록)",
+        "페이지·표·문서번호": "원문 특수화기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S1",
+      "title": "U.S. Infantry Weapons of World War II & GI: The US Infantryman in World War II",
+      "author": "Bruce N. Canfield / Robert Sterling Rush",
+      "date": "1994 (개정 2016) / 2003",
+      "url_or_id": "Andrew Mowbray Publishing / Osprey (Mk 2·M7/M9A1·지뢰·M2-2 화염방사기·M1 철모·M1943 피복·T20/T24/T44/슈퍼바주카 시제 정본)",
+      "locator": "원문 폭발물·장구·시제기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S1",
+        "문서명 / 저작물": "U.S. Infantry Weapons of World War II & GI: The US Infantryman in World War II",
+        "작성 주체": "Bruce N. Canfield / Robert Sterling Rush",
+        "작성일": "1994 (개정 2016) / 2003",
+        "URL 또는 식별자": "Andrew Mowbray Publishing / Osprey (Mk 2·M7/M9A1·지뢰·M2-2 화염방사기·M1 철모·M1943 피복·T20/T24/T44/슈퍼바주카 시제 정본)",
+        "페이지·표·문서번호": "원문 폭발물·장구·시제기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S2",
+      "title": "The Quartermaster Corps: Organization, Supply, and Services (Vols. I–II — U.S. Army in WWII Official History)",
+      "author": "Erna Risch & Chester L. Kieffer",
+      "date": "1953~1955",
+      "url_or_id": "U.S. Army Center of Military History (CMH — M1 철모 2,236만 개, M1943 다층 피복, C/K/D/10-in-1 전투식량 개발·보급 및 1944 겨울 방한화 지연 공식 전사)",
+      "locator": "원문 피복·식량·철모 조달표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S2",
+        "문서명 / 저작물": "The Quartermaster Corps: Organization, Supply, and Services (Vols. I–II — U.S. Army in WWII Official History)",
+        "작성 주체": "Erna Risch & Chester L. Kieffer",
+        "작성일": "1953~1955",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH — M1 철모 2,236만 개, M1943 다층 피복, C/K/D/10-in-1 전투식량 개발·보급 및 1944 겨울 방한화 지연 공식 전사)",
+        "페이지·표·문서번호": "원문 피복·식량·철모 조달표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S3",
+      "title": "The Ordnance Department: Procurement and Supply & Planning Munitions for War (U.S. Army in WWII Official History)",
+      "author": "Harry C. Thomson & Lida Mayo / Constance McLaughlin Green",
+      "date": "1960 / 1955",
+      "url_or_id": "U.S. Army Center of Military History (CMH — 전체 기관총 ~268만 정, 수류탄 8,700만 발, 소화기 탄약 415억 발, M2 Hyde·T20·T24·3.5인치 바주카 개발 기록)",
+      "locator": "원문 Ch. 8–12 총괄 통계표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S3",
+        "문서명 / 저작물": "The Ordnance Department: Procurement and Supply & Planning Munitions for War (U.S. Army in WWII Official History)",
+        "작성 주체": "Harry C. Thomson & Lida Mayo / Constance McLaughlin Green",
+        "작성일": "1960 / 1955",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH — 전체 기관총 ~268만 정, 수류탄 8,700만 발, 소화기 탄약 415억 발, M2 Hyde·T20·T24·3.5인치 바주카 개발 기록)",
+        "페이지·표·문서번호": "원문 Ch. 8–12 총괄 통계표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S4",
+      "title": "U.S. Army Ordnance (NARA RG 156) & Quartermaster (NARA RG 92) Procurement & Lend-Lease Records",
+      "author": "U.S. War Department (NARA)",
+      "date": "1945~1946",
+      "url_or_id": "NARA RG 156 · RG 92 (전시 소화기·탄약·지뢰·수류탄·철모·군화·식량 총조달 및 연합국 랜드리스 공식 원장)",
+      "locator": "RG 156·92 요약 통계표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S4",
+        "문서명 / 저작물": "U.S. Army Ordnance (NARA RG 156) & Quartermaster (NARA RG 92) Procurement & Lend-Lease Records",
+        "작성 주체": "U.S. War Department (NARA)",
+        "작성일": "1945~1946",
+        "URL 또는 식별자": "NARA RG 156 · RG 92 (전시 소화기·탄약·지뢰·수류탄·철모·군화·식량 총조달 및 연합국 랜드리스 공식 원장)",
+        "페이지·표·문서번호": "RG 156·92 요약 통계표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S5",
+      "title": "War Department Field & Technical Manuals (FM 23-30 Hand & Rifle Grenades · FM 5-31 Land Mines · TM 3-376A Portable Flamethrower M2-2 · FM 5-25 Explosives)",
+      "author": "U.S. War Department",
+      "date": "1943~1945",
+      "url_or_id": "War Department Official Manuals (Mk 2·M9A1 관통력·M1A1/M6/M2 지뢰·M2-2 네이팜 사거리/중량·방갈로어/C2 폭약 1차 공인 교범)",
+      "locator": "각 FM/TM 제원·운용표 대조 필요",
+      "read_status": "메타데이터 확인",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S5",
+        "문서명 / 저작물": "War Department Field & Technical Manuals (FM 23-30 Hand & Rifle Grenades · FM 5-31 Land Mines · TM 3-376A Portable Flamethrower M2-2 · FM 5-25 Explosives)",
+        "작성 주체": "U.S. War Department",
+        "작성일": "1943~1945",
+        "URL 또는 식별자": "War Department Official Manuals (Mk 2·M9A1 관통력·M1A1/M6/M2 지뢰·M2-2 네이팜 사거리/중량·방갈로어/C2 폭약 1차 공인 교범)",
+        "페이지·표·문서번호": "각 FM/TM 제원·운용표 대조 필요",
+        "열람 상태": "메타데이터 확인"
+      }
+    },
+    {
+      "source_id": "P3-S6",
+      "title": "The Signal Corps: The Outcome (Mid-1943 Through 1945 — U.S. Army in WWII Official History)",
+      "author": "George Raynor Thompson & Dixie R. Harris",
+      "date": "1966",
+      "url_or_id": "U.S. Army Center of Military History (CMH — 갈빈/모토로라 SCR-300 워키토키 5만 대·SCR-536 핸디토키 13만 대 개발·양산·유럽/태평양 실전 운용 공식 전사)",
+      "locator": "원문 전술무전기 장·조달표 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S6",
+        "문서명 / 저작물": "The Signal Corps: The Outcome (Mid-1943 Through 1945 — U.S. Army in WWII Official History)",
+        "작성 주체": "George Raynor Thompson & Dixie R. Harris",
+        "작성일": "1966",
+        "URL 또는 식별자": "U.S. Army Center of Military History (CMH — 갈빈/모토로라 SCR-300 워키토키 5만 대·SCR-536 핸디토키 13만 대 개발·양산·유럽/태평양 실전 운용 공식 전사)",
+        "페이지·표·문서번호": "원문 전술무전기 장·조달표 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    },
+    {
+      "source_id": "P3-S7",
+      "title": "The Chemical Warfare Service: Chemicals in Combat (U.S. Army in WWII Official History — NARA RG 175)",
+      "author": "Brooks E. Kleber & Dale Birdsell",
+      "date": "1966",
+      "url_or_id": "U.S. Army Center of Military History / NARA RG 175 (M1/M1A1 14,000기·M2-2 24,500기 휴대용 화염방사기, 네이팜 점성연료 및 타라와·이오지마·오키나와 실전 기록)",
+      "locator": "원문 Ch. 15–16 화염방사기 장 대조 필요",
+      "read_status": "2차 인용",
+      "needs_review": true,
+      "used_by_events": [],
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      },
+      "raw_columns": {
+        "ID": "P3-S7",
+        "문서명 / 저작물": "The Chemical Warfare Service: Chemicals in Combat (U.S. Army in WWII Official History — NARA RG 175)",
+        "작성 주체": "Brooks E. Kleber & Dale Birdsell",
+        "작성일": "1966",
+        "URL 또는 식별자": "U.S. Army Center of Military History / NARA RG 175 (M1/M1A1 14,000기·M2-2 24,500기 휴대용 화염방사기, 네이팜 점성연료 및 타라와·이오지마·오키나와 실전 기록)",
+        "페이지·표·문서번호": "원문 Ch. 15–16 화염방사기 장 대조 필요",
+        "열람 상태": "2차 인용"
+      }
+    }
+  ],
+  "inline_flags": [],
+  "sync_mismatches": [
+    {
+      "issue_id": "ISSUE-469",
+      "doc_id": "US_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part1",
+        "drive_url": "https://docs.google.com/document/d/1OU-U1v2m4_hmU-WGjs3XF9uWD3LiGhRh_-6I4DLbzPM/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-469",
+      "doc_id": "US_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part2",
+        "drive_url": "https://docs.google.com/document/d/17f3dFxhtlXV_W4s35EGkCSK8coFMers6BtdBnMwXoME/edit"
+      }
+    },
+    {
+      "issue_id": "ISSUE-469",
+      "doc_id": "US_05-infantry-equipment",
+      "doc_status": "open",
+      "master_sheet_status": "resolved",
+      "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+      "origin": {
+        "part_title": "US_05-infantry-equipment_part3",
+        "drive_url": "https://docs.google.com/document/d/1P392WqVnvRLOjug7On52cAqWvmNK0RjOfBjDIrMTcsg/edit"
+      }
+    }
+  ]
+}

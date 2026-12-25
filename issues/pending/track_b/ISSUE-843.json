@@ -1,0 +1,17 @@
+{
+  "issue_id": "ISSUE-843",
+  "registered_date": "2026-12-25",
+  "issue_type": "원문검증필요",
+  "track": "조사 B",
+  "related_doc": "IT_19-naval-bases-start",
+  "topic": "레로스·마사와·블로러(사세노)·토브루크 부유독·해안포 제원 및 참고 문헌 ISBN 확인",
+  "detail": "에게해 레로스(포르토 라고)·동아프리카 마사와·알바니아 블로러(사세노 섬)·리비아 토브루크(San Giorgio 고정 방공포대 배치)의 1940-06 부유독 리프팅 용량·해안포 구경 원표(S5·S7) 및 참고 문헌 S1~S10 미확인 ISBN·출판 메타데이터 확인",
+  "method": "Giorgerini·Bagnasco·Cuzzi·Rosselli(S5·S7) 및 출판 카탈로그 직접 확인 필요",
+  "raw_status": "미해결",
+  "status": "open",
+  "resolved_date": "",
+  "source_sheet": "WW2_Archive_MASTER_CONTROL",
+  "github_path": "italy/19-naval-bases-start.md",
+  "canonical_md_path": "content/track_b_countries/italy/19-naval-bases-start.md",
+  "supplement_target_path": "content/supplements/track_b/ISSUE-843_verified.md"
+}
