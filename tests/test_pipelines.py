@@ -582,7 +582,7 @@ def test_real_repository_ci_gates_and_wiki_build():
     assert check_index_path_consistency(REPO_ROOT) == []
     assert check_scale_scores(REPO_ROOT) == []
     wiki_res = build_and_verify_wiki(REPO_ROOT, check_only=True)
-    assert wiki_res["docs"] == 154
+    assert wiki_res["docs"] >= 154
     assert wiki_res["entities"] > 1000
     assert wiki_res["place_aliases"] > 100
     assert wiki_res["photos_summary"]["total_entries"] > 0

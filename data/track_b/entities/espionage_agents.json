@@ -1,0 +1,3064 @@
+{
+  "schema_version": "1.0.0",
+  "entity_group": "espionage_agents",
+  "category_no": "23",
+  "category_slug": "23-espionage-agents",
+  "generated_at": "2026-12-27T14:57:00Z",
+  "source_file": "WW2_주요_스파이_국가별_총람.xlsx",
+  "total_count": 64,
+  "summary": {
+    "by_country": {
+      "germany": 9,
+      "france": 7,
+      "united-kingdom": 10,
+      "united-states": 10,
+      "japan": 7,
+      "italy": 5,
+      "soviet-union": 10,
+      "other-countries": 6
+    },
+    "by_camp": {
+      "연합국": 43,
+      "추축국": 21
+    },
+    "by_type": {
+      "단일 요원": 35,
+      "첩보 지휘관": 19,
+      "삼중스파이": 1,
+      "이중스파이": 9
+    }
+  },
+  "entities": [
+    {
+      "entity_id": "TB-DE-23-001",
+      "seq": 1,
+      "anchor_id": "tb-de-23-001",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-001",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "일예사 바즈나",
+      "name_original": "Elyesa Bazna",
+      "latin_name": "Elyesa Bazna",
+      "codenames": [
+        "Cicero",
+        "(키케로)"
+      ],
+      "birth_nationality": "알바니아 / 터키",
+      "affiliation_agency": "독일 SD (RSHA 해외정보국)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1944",
+      "start_year": 1943,
+      "end_year": 1944,
+      "theaters": [
+        "터키 (앙카라)"
+      ],
+      "operations": [
+        "중립국 터키 앙카라 주재 영국 대사 휴 내치불-허거슨 경의 개인 집사로 근무하며 대사관 금고의 일급기밀 문서를 야간에 촬영.",
+        "모스크바·카이로·테헤란 회담 회의록, 발칸 반도 전략, 오버로드 작전(코드명) 등 기밀을 독일 대사관에 판매.",
+        "그러나 독일 본부가 영국의 역공작(함정)을 의심하고 베른의 프리츠 콜베를 통해 유출 사실이 연합국에 역탐지되면서 전략적 활용에 한계."
+      ],
+      "outcome": "독일 측으로부터 보수로 받은 30만 파운드 대부분이 독일의 위조지폐('베른하르트 작전' 위폐)로 밝혀져 전후 파산. 1970년 뮌헨에서 빈곤 속에 별세.",
+      "aliases": [
+        "일예사 바즈나",
+        "Elyesa Bazna",
+        "Cicero",
+        "(키케로)",
+        "SD",
+        "RSHA",
+        "오버로드 작전"
+      ],
+      "photo_search_keywords": [
+        "Elyesa Bazna World War II",
+        "Elyesa Bazna portrait",
+        "Elyesa Bazna"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-002",
+      "seq": 2,
+      "anchor_id": "tb-de-23-002",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-002",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "프리츠 주베르 뒤켄",
+      "name_original": "Fritz Joubert Duquesne",
+      "latin_name": "Fritz Joubert Duquesne",
+      "codenames": [
+        "Dunn"
+      ],
+      "birth_nationality": "남아프리카 (보어계)",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1938~1941",
+      "start_year": 1938,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (뉴욕)"
+      ],
+      "operations": [
+        "제1차 세계대전 당시에도 독일 간첩으로 활동한 베테랑으로, 1930년대 후반 미국 내 최대 독일 첩보망 '뒤켄 스파이단(33명)'을 지휘.",
+        "미군의 노든(Norden) 폭격조준기, 신형 폭격기 설계도, 대서양 연합국 수송선단 항로 및 선박 사보타주 정보 수집을 기도."
+      ],
+      "outcome": "FBI 이중스파이 윌리엄 시볼드의 함정에 걸려 1941년 6월 조직원 33명 전원 체포. 징역 18년 선고 후 1954년 건강 악화로 석방, 1956년 별세.",
+      "aliases": [
+        "프리츠 주베르 뒤켄",
+        "Fritz Joubert Duquesne",
+        "Dunn",
+        "Abwehr"
+      ],
+      "photo_search_keywords": [
+        "Fritz Joubert Duquesne World War II",
+        "Fritz Joubert Duquesne portrait",
+        "Fritz Joubert Duquesne"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-003",
+      "seq": 3,
+      "anchor_id": "tb-de-23-003",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-003",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "요하네스 에플러",
+      "name_original": "Johannes Eppler",
+      "latin_name": "Johannes Eppler",
+      "codenames": [
+        "Kondor",
+        "(가명: Hussein Gaffer)"
+      ],
+      "birth_nationality": "독일 (이집트 출생)",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942",
+      "start_year": 1942,
+      "end_year": 1942,
+      "theaters": [
+        "리비아",
+        "이집트 (카이로)"
+      ],
+      "operations": [
+        "살람 작전(Operation Salam)을 통해 리비아 사막을 횡단해 영국령 이집트 카이로에 잠입(콘도르 작전).",
+        "무용수 헤크메트 파미와 이집트 민족주의자(훗날 대통령 안와르 사다트 포함)와 접촉해 영국 제8군 동향과 롬멜 아프리카 군단을 위한 첩보 수집을 시도했으나 방만한 생활과 무전기 고장·영국군 해독으로 조기 발각."
+      ],
+      "outcome": "1942년 7월 카이로에서 영국군에 체포되어 종전까지 수감. 켄 폴릿의 소설 《레베카의 열쇠》 실제 모델. 1999년 별세.",
+      "aliases": [
+        "요하네스 에플러",
+        "Johannes Eppler",
+        "Kondor",
+        "(가명: Hussein Gaffer)",
+        "Abwehr",
+        "Operation Salam",
+        "살람 작전",
+        "콘도르 작전"
+      ],
+      "photo_search_keywords": [
+        "Johannes Eppler World War II",
+        "Johannes Eppler portrait",
+        "Johannes Eppler"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-004",
+      "seq": 4,
+      "anchor_id": "tb-de-23-004",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-004",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "라슬로 알마시",
+      "name_original": "László Almásy",
+      "latin_name": "László Almásy",
+      "codenames": [],
+      "birth_nationality": "헝가리",
+      "affiliation_agency": "독일 압베어 (독일 공군 배속)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1942",
+      "start_year": 1941,
+      "end_year": 1942,
+      "theaters": [
+        "북아프리카 (리비아·이집트 사막)"
+      ],
+      "operations": [
+        "사하라 사막 탐험가 출신으로, 1942년 5~6월 압베어의 '살람 작전(Operation Salam)'을 직접 지휘.",
+        "영국군 트럭으로 위장한 차량으로 리비아에서 이집트 아시우트까지 사막 약 2,000km 이상을 횡단해 요하네스 에플러 등 첩보원 2명을 침투시키고 무사 귀환(롬멜로부터 철십자훈장 수훈)."
+      ],
+      "outcome": "영화·소설 《잉글리시 페이션트》의 모티브가 된 실존 인물. 전후 헝가리 인민법원에서 무죄 선고 후 이집트 사막연구소 초대 소장으로 임명되었으나 1951년 별세.",
+      "aliases": [
+        "라슬로 알마시",
+        "László Almásy",
+        "Operation Salam",
+        "살람 작전"
+      ],
+      "photo_search_keywords": [
+        "László Almásy World War II",
+        "László Almásy portrait",
+        "László Almásy"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-005",
+      "seq": 5,
+      "anchor_id": "tb-de-23-005",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-005",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "발터 셸렌베르크",
+      "name_original": "Walter Schellenberg",
+      "latin_name": "Walter Schellenberg",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 SD / RSHA (제6국 해외정보국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "독일",
+        "네덜란드",
+        "유럽 전역"
+      ],
+      "operations": [
+        "1939년 11월 네덜란드 국경에서 영국 MI6 요원 2명을 유인 납치한 '벤로 사건(Venlo Incident)'을 지휘.",
+        "베를린 고급 사교장 도청 공작('살롱 키티'), 터키 '키케로 작전', 소련 후방 공작(체펠린 작전) 등을 총괄.",
+        "1944년 압베어 해체 후 독일 해외정보기구를 통합 장악."
+      ],
+      "outcome": "종전 직전 힘러의 대서방 단독 강화 공작에 관여. 뉘른베르크 후속 재판(외무부 재판)에서 징역 6년 선고 후 1950년 병보석, 1952년 이탈리아에서 별세.",
+      "aliases": [
+        "발터 셸렌베르크",
+        "Walter Schellenberg",
+        "SD",
+        "RSHA",
+        "MI6",
+        "키케로 작전",
+        "체펠린 작전"
+      ],
+      "photo_search_keywords": [
+        "Walter Schellenberg World War II",
+        "Walter Schellenberg portrait",
+        "Walter Schellenberg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-006",
+      "seq": 6,
+      "anchor_id": "tb-de-23-006",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-006",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "헤르만 기스커스",
+      "name_original": "Hermann Giskes",
+      "latin_name": "Hermann Giskes",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (네덜란드 방첩과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1942~1944",
+      "start_year": 1942,
+      "end_year": 1944,
+      "theaters": [
+        "네덜란드 (헤이그)"
+      ],
+      "operations": [
+        "제2차 세계대전 독일 최고의 방첩 성공 사례로 꼽히는 '북극 작전(Operation Nordpol / 영국명 Englandspiel)'을 주도.",
+        "체포한 영국 SOE 무전사를 역이용해 약 20개월간 런던 SOE 본부를 완벽히 속이며 침투한 연합군 요원 50여 명과 막대한 무기·폭약 투하 물자를 고스란히 생포·노획."
+      ],
+      "outcome": "종전 후 연합군에 체포되어 심문을 받았으나 전쟁범죄 혐의 없이 1947년 석방. 전후 서독 겔렌 조직(BND 전신)에서 활동 후 1977년 별세.",
+      "aliases": [
+        "헤르만 기스커스",
+        "Hermann Giskes",
+        "Operation Nordpol",
+        "SOE",
+        "북극 작전"
+      ],
+      "photo_search_keywords": [
+        "Hermann Giskes World War II",
+        "Hermann Giskes portrait",
+        "Hermann Giskes"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-007",
+      "seq": 7,
+      "anchor_id": "tb-de-23-007",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-007",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "게오르크 요한 다슈",
+      "name_original": "George John Dasch",
+      "latin_name": "George John Dasch",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (Abwehr II)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942",
+      "start_year": 1942,
+      "end_year": 1942,
+      "theaters": [
+        "미국 (뉴욕",
+        "워싱턴 D.C.)"
+      ],
+      "operations": [
+        "1942년 6월 독일 U보트를 타고 미국 롱아일랜드와 플로리다 해안에 상륙해 알루미늄 공장·수력발전소·철도 파괴를 노린 '파스토리우스 작전(Operation Pastorius)' 1조 조장.",
+        "그러나 상륙 직후 나치 체제에 대한 환멸로 동료 에른스트 부르거와 함께 FBI에 자진 신고해 공작원 8명 전원이 체포됨."
+      ],
+      "outcome": "군사재판에서 8명 모두 사형을 선고받았으나 수사 협조 공로로 다슈(30년형)와 부르거(종신형)만 감형(나머지 6명 처형). 1948년 사면 후 독일 추방, 1992년 별세.",
+      "aliases": [
+        "게오르크 요한 다슈",
+        "George John Dasch",
+        "Abwehr",
+        "Operation Pastorius",
+        "파스토리우스 작전"
+      ],
+      "photo_search_keywords": [
+        "George John Dasch World War II",
+        "George John Dasch portrait",
+        "George John Dasch"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-008",
+      "seq": 8,
+      "anchor_id": "tb-de-23-008",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-008",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "빌헬름 카나리스",
+      "name_original": "Wilhelm Canaris",
+      "latin_name": "Wilhelm Canaris",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (국방군 정보국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1935~1944",
+      "start_year": 1935,
+      "end_year": 1944,
+      "theaters": [
+        "독일 (베를린)",
+        "스페인",
+        "이탈리아"
+      ],
+      "operations": [
+        "독일 국방군 군사정보국(Abwehr) 국장으로 유럽·북아프리카·미주 첩보망을 총괄.",
+        "동시에 열렬한 반히틀러 세력의 비호자로서 스페인의 추축국 참전을 은밀히 저지하고, 할리나 시만스카 등을 통해 연합국 측에 나치 내부 동향과 군사 계획을 직간접적으로 전달."
+      ],
+      "outcome": "1944년 2월 압베어 부진과 SS와의 권력 투쟁으로 해임. 7월 20일 히틀러 암살 미수 사건 연루가 밝혀져 1945년 4월 9일 플로센뷔르크 수용소에서 교수형.",
+      "aliases": [
+        "빌헬름 카나리스",
+        "Wilhelm Canaris",
+        "Abwehr"
+      ],
+      "photo_search_keywords": [
+        "Wilhelm Canaris World War II",
+        "Wilhelm Canaris portrait",
+        "Wilhelm Canaris"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-009",
+      "seq": 9,
+      "anchor_id": "tb-de-23-009",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-009",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "베라 에릭센",
+      "name_original": "Vera Eriksen / Vera von Schalburg",
+      "latin_name": "Vera von Schalburg",
+      "codenames": [],
+      "birth_nationality": "러시아계 독일인",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940",
+      "start_year": 1940,
+      "end_year": 1940,
+      "theaters": [
+        "영국 (스코틀랜드)"
+      ],
+      "operations": [
+        "독일의 영국 본토 상륙 준비(바다사자 작전) 일환인 '레나 작전(Operation Lena)'에 투입되어 1940년 9월 수상비행기로 스코틀랜드 해안에 상륙.",
+        "상륙 당일 어설픈 위장(영국 화폐·배급표 오류, 독일 억양)으로 즉각 체포됨."
+      ],
+      "outcome": "함께 상륙한 남성 요원 2명은 처형되었으나 베라 에릭센은 처형 기록 없이 영국 당국에 의해 억류 후 종전 뒤 행적이 비공개 처리됨(일각의 MI5 협조설은 미확인).",
+      "aliases": [
+        "베라 에릭센",
+        "Vera Eriksen / Vera von Schalburg",
+        "Vera Eriksen",
+        "Vera von Schalburg",
+        "Abwehr",
+        "Operation Lena",
+        "바다사자 작전",
+        "레나 작전"
+      ],
+      "photo_search_keywords": [
+        "Vera von Schalburg World War II",
+        "Vera von Schalburg portrait",
+        "Vera von Schalburg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-001",
+      "seq": 1,
+      "anchor_id": "tb-fr-23-001",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-001",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "마리-마들렌 푸르카드",
+      "name_original": "Marie-Madeleine Fourcade",
+      "latin_name": "Marie-Madeleine Fourcade",
+      "codenames": [
+        "Hérisson",
+        "(고슴도치)"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "알리앙스 첩보망 (Alliance / 영국 MI6 연계)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 전역",
+        "영국"
+      ],
+      "operations": [
+        "3,000여 명 규모의 프랑스 최대 지하 첩보망 '알리앙스(독일명 노아의 방주)'를 이끈 유일한 여성 총책임자.",
+        "1944년 노르망디 해안 독일군 방어 진지를 정밀하게 기록한 길이 17m 규모의 지도를 확보해 연합군에 전달.",
+        "독일 페네뮌데 기지의 V-1·V-2 로켓 개발 정보와 독일 잠수함 기지 동향 보고."
+      ],
+      "outcome": "게슈타포에 두 차례 체포되었으나 탈출에 성공해 생존. 전후 생존 저항군·유가족 지원 및 클라우스 바르비 전범 재판 증언. 1989년 별세.",
+      "aliases": [
+        "마리-마들렌 푸르카드",
+        "Marie-Madeleine Fourcade",
+        "Hérisson",
+        "(고슴도치)",
+        "MI6"
+      ],
+      "photo_search_keywords": [
+        "Marie-Madeleine Fourcade World War II",
+        "Marie-Madeleine Fourcade portrait",
+        "Marie-Madeleine Fourcade"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-002",
+      "seq": 2,
+      "anchor_id": "tb-fr-23-002",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-002",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "조세핀 베이커",
+      "name_original": "Josephine Baker",
+      "latin_name": "Josephine Baker",
+      "codenames": [],
+      "birth_nationality": "미국 출생 (프랑스 귀화)",
+      "affiliation_agency": "프랑스 제2국 / 자유프랑스 정보부",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스",
+        "포르투갈",
+        "모로코"
+      ],
+      "operations": [
+        "세계적 가수·무용수 신분을 활용해 파리 주재 이탈리아·일본 대사관 파티에 참석해 외교관들로부터 추축국 기밀을 수집.",
+        "독일군 상륙정 배치·비행장·항만 정보를 보이지 않는 잉크로 악보에 적거나 속옷에 숨겨 국경 검문을 통과(팬들의 사인 요청으로 검문 무력화).",
+        "북아프리카 모로코에서 해안·조수·방어 정보를 수집해 1942년 토치 작전(Operation Torch)을 지원."
+      ],
+      "outcome": "프랑스 레지옹 도뇌르 및 크루아 드 게르 수훈. 1975년 별세. 2021년 흑인 여성 최초로 프랑스 국가 영웅 묘지 '팡테옹(Panthéon)'에 안장.",
+      "aliases": [
+        "조세핀 베이커",
+        "Josephine Baker",
+        "Operation Torch",
+        "토치 작전"
+      ],
+      "photo_search_keywords": [
+        "Josephine Baker World War II",
+        "Josephine Baker portrait",
+        "Josephine Baker"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-003",
+      "seq": 3,
+      "anchor_id": "tb-fr-23-003",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-003",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "질베르 르노",
+      "name_original": "Gilbert Renault",
+      "latin_name": "Gilbert Renault",
+      "codenames": [
+        "Rémy"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA (CND 첩보망)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (점령지 전역)",
+        "영국"
+      ],
+      "operations": [
+        "드골의 자유프랑스 정보국(BCRA) 산하 핵심 첩보 조직 '노트르담 동맹(Confrérie Notre-Dame, CND)'을 창설.",
+        "브륀발(Bruneval) 독일 레이더 기지 기습 작전 정보 제공, 독일 전함 샤른호르스트·그나이제나우 이동 추적.",
+        "노르망디 대서양 방벽(Atlantic Wall) 독일군 요새 배치도를 입수해 런던에 전달."
+      ],
+      "outcome": "프랑스 해방 훈장(Compagnon de la Libération) 수훈. 전후 저항운동 회고록 다수 집필. 1984년 별세.",
+      "aliases": [
+        "질베르 르노",
+        "Gilbert Renault",
+        "Rémy",
+        "BCRA",
+        "CND",
+        "기습 작전"
+      ],
+      "photo_search_keywords": [
+        "Gilbert Renault World War II",
+        "Gilbert Renault portrait",
+        "Gilbert Renault"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-004",
+      "seq": 4,
+      "anchor_id": "tb-fr-23-004",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-004",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "장 물랭",
+      "name_original": "Jean Moulin",
+      "latin_name": "Jean Moulin",
+      "codenames": [
+        "Max",
+        "Rex"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 / 전국저항평의회(CNR)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1943",
+      "start_year": 1941,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 (리옹",
+        "남부·북부 전역)"
+      ],
+      "operations": [
+        "1942년 1월 런던에서 드골의 특명을 받고 낙하산으로 프랑스에 잠입해 분열되어 있던 좌·우파 지하 저항·첩보 조직을 '전국저항평의회(CNR)'로 통합.",
+        "자유프랑스 본부(BCRA)와 프랑스 본토 저항망 간의 무선 통신·자금·무기 보급 체계를 구축."
+      ],
+      "outcome": "1943년 6월 리옹 근교 칼뤼르에서 밀고로 게슈타포(클라우스 바르비)에 체포되어 모진 고문 끝에도 침묵을 지키다 독일 이송 중 순국. 1964년 팡테옹 이장.",
+      "aliases": [
+        "장 물랭",
+        "Jean Moulin",
+        "Max",
+        "Rex",
+        "CNR",
+        "BCRA"
+      ],
+      "photo_search_keywords": [
+        "Jean Moulin World War II",
+        "Jean Moulin portrait",
+        "Jean Moulin"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-005",
+      "seq": 5,
+      "anchor_id": "tb-fr-23-005",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-005",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "앙드레 드와브랭",
+      "name_original": "André Dewavrin",
+      "latin_name": "André Dewavrin",
+      "codenames": [
+        "Colonel Passy"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA (중앙정보행동국 국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (런던)",
+        "프랑스"
+      ],
+      "operations": [
+        "1940년 샤를 드골의 지시로 자유프랑스 정보기관 BCRA(중앙정보행동국)를 창설하고 종전까지 핵심 지휘관으로 활동.",
+        "본토에 수백 개의 첩보·사보타주·탈출 네트워크를 구축하고 영국 MI6·SOE와의 연합 공작 조율.",
+        "1943년 직접 프랑스에 잠입해 '아르케부즈-브뤼마르' 임무를 수행하고 북부 저항 조직을 통합."
+      ],
+      "outcome": "프랑스 해방 훈장 및 레지옹 도뇌르 수훈. 종전 후 DGER(현 DGSE 전신) 국장 역임. 1998년 별세.",
+      "aliases": [
+        "앙드레 드와브랭",
+        "André Dewavrin",
+        "Colonel Passy",
+        "BCRA",
+        "MI6"
+      ],
+      "photo_search_keywords": [
+        "André Dewavrin World War II",
+        "André Dewavrin portrait",
+        "André Dewavrin"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-006",
+      "seq": 6,
+      "anchor_id": "tb-fr-23-006",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-006",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "마틸드 카레",
+      "name_original": "Mathilde Carré",
+      "latin_name": "Mathilde Carré",
+      "codenames": [
+        "La Chatte",
+        "(암고양이)"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "인터알리에 → 독일 압베어 → 영국 MI5",
+      "spy_type": "삼중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1942",
+      "start_year": 1940,
+      "end_year": 1942,
+      "theaters": [
+        "프랑스 (파리)",
+        "영국"
+      ],
+      "operations": [
+        "로만 체르니아프스키와 함께 프랑스 초기 저항 첩보망 '인터알리에'를 운영하며 큰 활약을 보임.",
+        "1941년 11월 독일 압베어(후고 블라이허)에 체포되자 생존을 위해 즉각 변절, 조직원 수십 명을 밀고하고 독일 측의 역무전 공작에 가담.",
+        "이후 영국으로 건너가 MI5에 자수하며 다시 이중·삼중 공작을 시도했으나 영국이 신뢰하지 않고 구금."
+      ],
+      "outcome": "종전 후 프랑스로 송환되어 1949년 반역죄로 사형 선고 후 종신형 감형. 1954년 석방 후 회고록을 남기고 2007년 별세.",
+      "aliases": [
+        "마틸드 카레",
+        "Mathilde Carré",
+        "La Chatte",
+        "(암고양이)",
+        "MI5"
+      ],
+      "photo_search_keywords": [
+        "Mathilde Carré World War II",
+        "Mathilde Carré portrait",
+        "Mathilde Carré"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-007",
+      "seq": 7,
+      "anchor_id": "tb-fr-23-007",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-007",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "피에르 브로솔레트",
+      "name_original": "Pierre Brossolette",
+      "latin_name": "Pierre Brossolette",
+      "codenames": [
+        "Pedro",
+        "Brumaire"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1944",
+      "start_year": 1941,
+      "end_year": 1944,
+      "theaters": [
+        "프랑스",
+        "영국"
+      ],
+      "operations": [
+        "언론인·교수 출신으로 파리 CND 첩보망에서 활동한 뒤 런던 BCRA 부국장급 핵심 요원으로 발탁.",
+        "1943년 앙드레 드와브랭(파시 대령)과 함께 '아르케부즈-브뤼마르(Arquebuse-Brumaire)' 임무로 프랑스 북부에 잠입해 파괴된 레지스탕스 첩보·통신망을 재건."
+      ],
+      "outcome": "1944년 2월 영국 귀환선 난파로 체포되어 파리 게슈타포 본부에서 고문을 받다 기밀 누설을 막기 위해 5층 창문에서 투신 자결. 2015년 팡테옹 이장.",
+      "aliases": [
+        "피에르 브로솔레트",
+        "Pierre Brossolette",
+        "Pedro",
+        "Brumaire",
+        "BCRA",
+        "CND"
+      ],
+      "photo_search_keywords": [
+        "Pierre Brossolette World War II",
+        "Pierre Brossolette portrait",
+        "Pierre Brossolette"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-001",
+      "seq": 1,
+      "anchor_id": "tb-gb-23-001",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-001",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "후안 푸홀 가르시아",
+      "name_original": "Juan Pujol García",
+      "latin_name": "Juan Pujol García",
+      "codenames": [
+        "Garbo (영국)",
+        "Arabel (독일)"
+      ],
+      "birth_nationality": "스페인",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "스페인",
+        "포르투갈",
+        "영국"
+      ],
+      "operations": [
+        "포티튜드 작전(Operation Fortitude): 가공의 첩보망(요원 27명)을 꾸며 연합군 주력이 파드칼레(Pas-de-Calais)로 상륙한다고 독일군을 기만.",
+        "노르망디 상륙(D-Day) 이후에도 독일 기갑사단의 이동을 지연시켜 상륙 교두보 확보에 결정적 기여."
+      ],
+      "outcome": "종전 후 양국에서 모두 훈장 수훈(영국 MBE, 독일 철십자훈장). 1949년 사망 위장 후 베네수엘라에서 은거하다 1988년 별세.",
+      "aliases": [
+        "후안 푸홀 가르시아",
+        "Juan Pujol García",
+        "Garbo (영국)",
+        "Garbo",
+        "Arabel (독일)",
+        "Arabel",
+        "MI5",
+        "Operation Fortitude",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Juan Pujol García World War II",
+        "Juan Pujol García portrait",
+        "Juan Pujol García"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-002",
+      "seq": 2,
+      "anchor_id": "tb-gb-23-002",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-002",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "두슈코 포포프",
+      "name_original": "Duško Popov",
+      "latin_name": "Duško Popov",
+      "codenames": [
+        "Tricycle (영국)",
+        "Ivan (독일)"
+      ],
+      "birth_nationality": "유고슬라비아 (세르비아)",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "리스본",
+        "영국",
+        "미국"
+      ],
+      "operations": [
+        "더블 크로스 시스템(Double Cross System) 핵심 요원으로 활동하며 포티튜드 작전 기만 정보 제공.",
+        "1941년 8월 독일 압베어가 하와이 진주만 관련 질의서를 건넨 사실을 미 FBI에 보고하며 진주만 공습 가능성을 사전 경고(당시 FBI는 미반영)."
+      ],
+      "outcome": "영국 대영제국 훈장(OBE) 수훈. 이언 플레밍의 '제임스 본드' 모델 중 한 명으로 알려짐. 1981년 프랑스에서 별세.",
+      "aliases": [
+        "두슈코 포포프",
+        "Duško Popov",
+        "Tricycle (영국)",
+        "Tricycle",
+        "Ivan (독일)",
+        "Ivan",
+        "MI5",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Duško Popov World War II",
+        "Duško Popov portrait",
+        "Duško Popov"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-003",
+      "seq": 3,
+      "anchor_id": "tb-gb-23-003",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-003",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "에디 채프먼",
+      "name_original": "Eddie Chapman",
+      "latin_name": "Eddie Chapman",
+      "codenames": [
+        "Zigzag (영국)",
+        "Fritz (독일)"
+      ],
+      "birth_nationality": "영국",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1942~1945",
+      "start_year": 1942,
+      "end_year": 1945,
+      "theaters": [
+        "영국",
+        "포르투갈",
+        "노르웨이"
+      ],
+      "operations": [
+        "영국 저지섬 수감 중 독일에 포섭된 뒤 영국에 자수하여 이중스파이로 전환.",
+        "1943년 드 하빌랜드(de Havilland) 항공기 공장 폭파를 위장 연출해 독일의 절대적 신임 획득.",
+        "1944년 V-1 비행폭탄의 런던 탄착점을 의도적으로 오보하여 영국 민간인 피해를 경감."
+      ],
+      "outcome": "독일 철십자훈장 수훈 및 MI5로부터 사면·보상금 수령. 1997년 영국에서 별세.",
+      "aliases": [
+        "에디 채프먼",
+        "Eddie Chapman",
+        "Zigzag (영국)",
+        "Zigzag",
+        "Fritz (독일)",
+        "Fritz",
+        "MI5"
+      ],
+      "photo_search_keywords": [
+        "Eddie Chapman World War II",
+        "Eddie Chapman portrait",
+        "Eddie Chapman"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-004",
+      "seq": 4,
+      "anchor_id": "tb-gb-23-004",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-004",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "로만 체르니아프스키",
+      "name_original": "Roman Czerniawski",
+      "latin_name": "Roman Czerniawski",
+      "codenames": [
+        "Brutus (영국)",
+        "Hubert (독일)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "영국 MI5 (전 폴란드·프랑스 첩보망)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스",
+        "영국"
+      ],
+      "operations": [
+        "프랑스 점령지 초기 연합국 핵심 첩보망 '인터알리에(Interallié)'를 창설·운영.",
+        "독일 압베어에 체포된 뒤 역공작 요원으로 영국에 파견되었으나 즉시 MI5에 협조.",
+        "포티튜드 작전에서 가상의 미 제1집단군(FUSAG) 참모 장교로 위장해 결정적 기만 정보를 송신."
+      ],
+      "outcome": "종전 후 영국에 정착하여 폴란드 망명정부에서 활동. 1985년 런던에서 별세.",
+      "aliases": [
+        "로만 체르니아프스키",
+        "Roman Czerniawski",
+        "Brutus (영국)",
+        "Brutus",
+        "Hubert (독일)",
+        "Hubert",
+        "MI5",
+        "FUSAG",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Roman Czerniawski World War II",
+        "Roman Czerniawski portrait",
+        "Roman Czerniawski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-005",
+      "seq": 5,
+      "anchor_id": "tb-gb-23-005",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-005",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "누르 이나야트 칸",
+      "name_original": "Noor Inayat Khan",
+      "latin_name": "Noor Inayat Khan",
+      "codenames": [
+        "Madeleine"
+      ],
+      "birth_nationality": "영국 (인도·미국계)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943",
+      "start_year": 1943,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 (파리)"
+      ],
+      "operations": [
+        "나치 점령 프랑스에 파견된 최초의 여성 SOE 무전사.",
+        "파리 '프로스퍼(Prosper)' 첩보망이 게슈타포에 일망타진된 상황에서도 귀환을 거부하고 홀로 남아 3개월간 런던 본부와의 유일한 무선 통신망을 유지."
+      ],
+      "outcome": "1943년 10월 밀고로 체포되어 가혹한 고문에도 기밀을 함구. 1944년 9월 다하우 강제수용소에서 총살. 사후 영국 조지 십자훈장 추서.",
+      "aliases": [
+        "누르 이나야트 칸",
+        "Noor Inayat Khan",
+        "Madeleine",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Noor Inayat Khan World War II",
+        "Noor Inayat Khan portrait",
+        "Noor Inayat Khan"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-006",
+      "seq": 6,
+      "anchor_id": "tb-gb-23-006",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-006",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "낸시 웨이크",
+      "name_original": "Nancy Wake",
+      "latin_name": "Nancy Wake",
+      "codenames": [
+        "White Mouse",
+        "(하얀 쥐)"
+      ],
+      "birth_nationality": "뉴질랜드 (호주·영국)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (마르세유",
+        "오베르뉴)"
+      ],
+      "operations": [
+        "전쟁 초기 마르세유에서 연합군 조종사 탈출 조직(Pat Line) 지원 후 영국으로 탈출해 SOE 합류.",
+        "1944년 4월 프랑스 오베르뉴에 낙하산 침투, 약 7,000명 규모의 마키(Maquis) 유격대를 무장·지휘.",
+        "노르망디 상륙 전후 독일군 통신선·보급로 파괴 및 게슈타포 본부 습격 지휘."
+      ],
+      "outcome": "게슈타포 수배 1순위(현상금 500만 프랑)였으나 끝까지 생존. 조지 메달·프랑스 레지옹 도뇌르 등 다수 수훈. 2011년 별세.",
+      "aliases": [
+        "낸시 웨이크",
+        "Nancy Wake",
+        "White Mouse",
+        "(하얀 쥐)",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Nancy Wake World War II",
+        "Nancy Wake portrait",
+        "Nancy Wake"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-007",
+      "seq": 7,
+      "anchor_id": "tb-gb-23-007",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-007",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "오데트 샘슨",
+      "name_original": "Odette Sansom Hallowes",
+      "latin_name": "Odette Sansom Hallowes",
+      "codenames": [
+        "Lise"
+      ],
+      "birth_nationality": "프랑스 / 영국",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942~1943",
+      "start_year": 1942,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 남부 (칸",
+        "안시)"
+      ],
+      "operations": [
+        "SOE '스핀들(Spindle)' 첩보망의 연락책으로 프랑스 남부에 잠입해 저항군 거점 확보 및 무기 투하 지점 선정 임무 수행.",
+        "1943년 4월 체포 당시 함께 붙잡힌 상관 피터 처칠을 보호하기 위해 자신이 처칠 총리의 친척이자 지휘관이라고 허위 자백해 시간을 벌음."
+      ],
+      "outcome": "게슈타포의 잔혹한 고문(발톱 적출, 인두 고문)을 견디고 라벤스브뤼크 수용소에서 생존. 여성 최초 조지 십자훈장 생존 수훈자. 1995년 별세.",
+      "aliases": [
+        "오데트 샘슨",
+        "Odette Sansom Hallowes",
+        "Lise",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Odette Sansom Hallowes World War II",
+        "Odette Sansom Hallowes portrait",
+        "Odette Sansom Hallowes"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-008",
+      "seq": 8,
+      "anchor_id": "tb-gb-23-008",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-008",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "크리스티나 스카르베크",
+      "name_original": "Krystyna Skarbek / Christine Granville",
+      "latin_name": "Christine Granville",
+      "codenames": [
+        "Pauline"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "영국 SOE",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "헝가리",
+        "폴란드",
+        "이집트",
+        "프랑스"
+      ],
+      "operations": [
+        "영국 SOE에서 가장 오래 활동한 여성 요원 중 한 명(처칠이 가장 아낀 첩보원으로 알려짐).",
+        "1940~1941년 헝가리·폴란드 국경을 스키로 넘나들며 독일의 바르바로사 작전 준비 정황 등 첩보를 영국에 전달.",
+        "1944년 프랑스 남부 베르코르(Vercors)에 투입되어 드라군 작전(Operation Dragoon) 지원 및 체포된 동료 지휘관들을 대담한 협상으로 구출."
+      ],
+      "outcome": "영국 조지 메달·OBE 및 프랑스 크루아 드 게르 수훈. 1952년 런던에서 스토커의 흉기에 피살.",
+      "aliases": [
+        "크리스티나 스카르베크",
+        "Krystyna Skarbek / Christine Granville",
+        "Krystyna Skarbek",
+        "Christine Granville",
+        "Pauline",
+        "SOE",
+        "Operation Dragoon",
+        "바르바로사 작전",
+        "드라군 작전"
+      ],
+      "photo_search_keywords": [
+        "Christine Granville World War II",
+        "Christine Granville portrait",
+        "Christine Granville"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-009",
+      "seq": 9,
+      "anchor_id": "tb-gb-23-009",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-009",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "베라 앳킨스",
+      "name_original": "Vera Atkins",
+      "latin_name": "Vera Atkins",
+      "codenames": [],
+      "birth_nationality": "루마니아계 영국인",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (런던 본부)"
+      ],
+      "operations": [
+        "SOE F-섹션 정보장교로서 프랑스 점령지에 침투한 요원 400여 명(여성 요원 39명 포함)의 선발·훈련·파견·보안 점검을 총괄.",
+        "누르 이나야트 칸, 오데트 샘슨, 바이올렛 사보 등의 작전 지원을 담당."
+      ],
+      "outcome": "종전 후 독일에 직접 파견되어 실종된 SOE 여성 요원들의 행방과 처형 진상을 규명하고 나치 전범 재판에 증언. 2000년 별세.",
+      "aliases": [
+        "베라 앳킨스",
+        "Vera Atkins",
+        "SOE",
+        "등의 작전"
+      ],
+      "photo_search_keywords": [
+        "Vera Atkins World War II",
+        "Vera Atkins portrait",
+        "Vera Atkins"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-010",
+      "seq": 10,
+      "anchor_id": "tb-gb-23-010",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-010",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "펄 위더링턴",
+      "name_original": "Pearl Witherington",
+      "latin_name": "Pearl Witherington",
+      "codenames": [
+        "Pauline",
+        "(후기 Marie)"
+      ],
+      "birth_nationality": "영국 (프랑스 출생)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1944",
+      "start_year": 1943,
+      "end_year": 1944,
+      "theaters": [
+        "프랑스 중부 (앵드르)"
+      ],
+      "operations": [
+        "1943년 9월 낙하산 침투 후 지휘관 체포로 위기에 처한 '레슬러(Wrestler)' 저항망을 인수해 마키 유격대 3,500여 명을 직접 지휘.",
+        "노르망디 상륙 전후 독일군 철도망을 800회 이상 파괴하고, 1944년 9월 독일군 18,000명의 항복을 유도하는 데 기여."
+      ],
+      "outcome": "군사 훈장 대신 민간 MBE 제의를 거절(전투 임무 강조)했다가 후일 CBE 및 2006년 공수휘장 수여. 2008년 별세.",
+      "aliases": [
+        "펄 위더링턴",
+        "Pearl Witherington",
+        "Pauline",
+        "(후기 Marie)",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Pearl Witherington World War II",
+        "Pearl Witherington portrait",
+        "Pearl Witherington"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-001",
+      "seq": 1,
+      "anchor_id": "tb-us-23-001",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-001",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "버지니아 홀",
+      "name_original": "Virginia Hall",
+      "latin_name": "Virginia Hall",
+      "codenames": [
+        "Diane / Marie",
+        "(독일 별명: 절름발이 여인)"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "영국 SOE (1941~1943) → 미국 OSS (1944~1945)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (리옹",
+        "오트루아르)"
+      ],
+      "operations": [
+        "사냥 사고로 왼쪽 다리에 의족('커스버트')을 착용하고도 점령지 프랑스에 침투한 전설적 여성 첩보원.",
+        "리옹에서 저항군 연락망·탈출 루트를 구축하고, 1944년 OSS 소속으로 재침투해 유격대 1,500여 명을 훈련·지휘하며 교량 폭파·독일군 교란 작전 수행."
+      ],
+      "outcome": "게슈타포가 '연합군 스파이 중 가장 위험한 인물'로 지목했으나 끝내 체포되지 않음. 미국 민간인 여성 유일 수훈십자장(DSC) 수훈, 전후 CIA 창립 멤버. 1982년 별세.",
+      "aliases": [
+        "버지니아 홀",
+        "Virginia Hall",
+        "Diane / Marie",
+        "Diane",
+        "Marie",
+        "(독일 별명: 절름발이 여인)",
+        "SOE",
+        "OSS",
+        "교란 작전"
+      ],
+      "photo_search_keywords": [
+        "Virginia Hall World War II",
+        "Virginia Hall portrait",
+        "Virginia Hall"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-002",
+      "seq": 2,
+      "anchor_id": "tb-us-23-002",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-002",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "모 버그",
+      "name_original": "Morris 'Moe' Berg",
+      "latin_name": "Morris Moe Berg",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1945",
+      "start_year": 1943,
+      "end_year": 1945,
+      "theaters": [
+        "이탈리아",
+        "스위스"
+      ],
+      "operations": [
+        "프린스턴·컬럼비아 로스쿨 출신 메이저리그 포수이자 다국어 능통자.",
+        "라르스(Larson) / 알소스(Alsos) 연계 작전에 투입되어 이탈리아 물리학자들로부터 독일 핵개발 현황을 탐문.",
+        "1944년 12월 스위스 취리히에서 독일 핵물리학자 베르너 하이젠베르크의 강연에 권총을 숨기고 잠입, 독일 원폭 개발 임박 시 암살할 임무를 띠었으나 미완성임을 확인하고 실행 중단."
+      ],
+      "outcome": "전시 공로로 미국 자유훈장 수여(본인은 비밀유지 이유로 수령 거절, 사후 여동생이 수령). 1972년 별세.",
+      "aliases": [
+        "모 버그",
+        "Morris 'Moe' Berg",
+        "OSS",
+        "연계 작전"
+      ],
+      "photo_search_keywords": [
+        "Morris Moe Berg World War II",
+        "Morris Moe Berg portrait",
+        "Morris Moe Berg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-003",
+      "seq": 3,
+      "anchor_id": "tb-us-23-003",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-003",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "윌리엄 시볼드",
+      "name_original": "William G. Sebold",
+      "latin_name": "William G. Sebold",
+      "codenames": [
+        "Tramp",
+        "(가명: Harry Sawyer)"
+      ],
+      "birth_nationality": "독일계 미국인",
+      "affiliation_agency": "미국 FBI (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1939~1941",
+      "start_year": 1939,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (뉴욕)"
+      ],
+      "operations": [
+        "독일 방문 중 게슈타포의 협박으로 압베어 요원 훈련을 받은 뒤 미국 영사관에 자진 신고해 FBI 최초의 본격 이중스파이로 활동.",
+        "뉴욕에 FBI가 설치한 위장 사무실과 단파 무전국을 운영하며 독일 스파이들과의 접선을 모두 녹화·도청.",
+        "1941년 6월 미국 역사상 최대 간첩 검거 사건인 '뒤켄 스파이단(Duquesne Spy Ring)' 33명 일망타진에 결정적 역할."
+      ],
+      "outcome": "재판 핵심 증인으로 출석해 전원 유죄 판결을 이끌어낸 뒤 신분 보호 아래 새 이름으로 개명해 캘리포니아에서 은거. 1970년 별세.",
+      "aliases": [
+        "윌리엄 시볼드",
+        "William G. Sebold",
+        "Tramp",
+        "(가명: Harry Sawyer)",
+        "FBI"
+      ],
+      "photo_search_keywords": [
+        "William G. Sebold World War II",
+        "William G. Sebold portrait",
+        "William G. Sebold"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-004",
+      "seq": 4,
+      "anchor_id": "tb-us-23-004",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-004",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "프리츠 콜베",
+      "name_original": "Fritz Kolbe",
+      "latin_name": "Fritz Kolbe",
+      "codenames": [
+        "George Wood"
+      ],
+      "birth_nationality": "독일",
+      "affiliation_agency": "미국 OSS 정보원 (독일 외무부 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1943~1945",
+      "start_year": 1943,
+      "end_year": 1945,
+      "theaters": [
+        "독일 (베를린)",
+        "스위스 (베른)"
+      ],
+      "operations": [
+        "나치에 반감을 품은 독일 외무부 고위 행정관으로, 외교 행낭을 이용해 스위스 베른의 미 OSS 지부장 앨런 덜레스에게 직접 접촉.",
+        "1943~1945년간 1,600여 건의 독일 최고기밀 전보(앙카라 '키케로' 침투 사실, V-1/V-2 로켓, Me 262 제트기, 노르망디 방어 계획 등)를 무보수로 제공."
+      ],
+      "outcome": "끝까지 발각되지 않고 생존. 종전 후 독일 내에서 한동안 배신자로 냉대받았으나 2004년 독일 외무부가 공식 명예 회복. 1971년 별세.",
+      "aliases": [
+        "프리츠 콜베",
+        "Fritz Kolbe",
+        "George Wood",
+        "OSS"
+      ],
+      "photo_search_keywords": [
+        "Fritz Kolbe World War II",
+        "Fritz Kolbe portrait",
+        "Fritz Kolbe"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-005",
+      "seq": 5,
+      "anchor_id": "tb-us-23-005",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-005",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "앨런 덜레스",
+      "name_original": "Allen W. Dulles",
+      "latin_name": "Allen W. Dulles",
+      "codenames": [
+        "Agent 110"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS (베른 지부장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1942~1945",
+      "start_year": 1942,
+      "end_year": 1945,
+      "theaters": [
+        "스위스 (베른)"
+      ],
+      "operations": [
+        "중립국 스위스 베른에서 유럽 대륙 OSS 첩보망을 총괄하며 독일 외무부 내부 정보원 프리츠 콜베를 포섭·운용.",
+        "독일 반히틀러 저항 세력(7월 20일 음모 관련 인사)과 비밀 접촉.",
+        "1945년 봄 '선라이즈 작전(Operation Sunrise)'을 주도해 북부 이탈리아 주둔 독일군(카를 볼프 SS 장군 등)의 조기 무조건 항복 협상을 타결."
+      ],
+      "outcome": "전후 CIA 제5대 국장(1953~1961)으로 취임해 냉전기 미국 정보계를 주도. 1969년 별세.",
+      "aliases": [
+        "앨런 덜레스",
+        "Allen W. Dulles",
+        "Agent 110",
+        "OSS",
+        "Operation Sunrise",
+        "선라이즈 작전"
+      ],
+      "photo_search_keywords": [
+        "Allen W. Dulles World War II",
+        "Allen W. Dulles portrait",
+        "Allen W. Dulles"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-006",
+      "seq": 6,
+      "anchor_id": "tb-us-23-006",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-006",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "에이미 엘리자베스 소프",
+      "name_original": "Amy Elizabeth Thorpe",
+      "latin_name": "Amy Elizabeth Thorpe",
+      "codenames": [
+        "Cynthia"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "영국 BSC / 미국 OSS 연계",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1938~1943",
+      "start_year": 1938,
+      "end_year": 1943,
+      "theaters": [
+        "폴란드",
+        "미국 (워싱턴 D.C.)"
+      ],
+      "operations": [
+        "영국 보안조정국(BSC)과 미국 OSS의 협조 아래 워싱턴 D.C. 주재 추축국·비시 프랑스 외교관을 상대로 미인계 및 공작 수행.",
+        "1941년 이탈리아 해군 암호책 탈취로 마타판 곶 해전 영국 해군 승리에 기여.",
+        "1942년 비시 프랑스 대사관 금고에서 해군 암호책을 촬영 탈취해 연합군의 북아프리카 상륙(토치 작전)을 지원."
+      ],
+      "outcome": "종전 후 프랑스 성(Château)에서 여생을 보내다 1963년 별세.",
+      "aliases": [
+        "에이미 엘리자베스 소프",
+        "Amy Elizabeth Thorpe",
+        "Cynthia",
+        "BSC",
+        "OSS",
+        "토치 작전"
+      ],
+      "photo_search_keywords": [
+        "Amy Elizabeth Thorpe World War II",
+        "Amy Elizabeth Thorpe portrait",
+        "Amy Elizabeth Thorpe"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-007",
+      "seq": 7,
+      "anchor_id": "tb-us-23-007",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-007",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "피터 오티즈",
+      "name_original": "Peter J. Ortiz",
+      "latin_name": "Peter J. Ortiz",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS / 미 해병대",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1944~1945",
+      "start_year": 1944,
+      "end_year": 1945,
+      "theaters": [
+        "북아프리카",
+        "프랑스 (사부아)"
+      ],
+      "operations": [
+        "프랑스 외인부대 경력을 바탕으로 OSS 특수작전 팀 '유니온(Union I·II)'을 지휘해 프랑스 알프스 사부아(Savoie) 지역에 낙하산 침투.",
+        "프랑스 마키(Maquis) 유격대에 대량의 무기를 보급·훈련하고 미 해병대 정복 차림으로 활동하며 독일군 주의를 분산, 드라군 작전 측면 엄호."
+      ],
+      "outcome": "1944년 8월 민간인 보복 학살을 막기 위해 독일군에 자진 투항해 포로수용소에서 종전 맞이함. 미 해군십자장 2회 수훈. 1988년 별세.",
+      "aliases": [
+        "피터 오티즈",
+        "Peter J. Ortiz",
+        "OSS",
+        "특수작전",
+        "드라군 작전"
+      ],
+      "photo_search_keywords": [
+        "Peter J. Ortiz World War II",
+        "Peter J. Ortiz portrait",
+        "Peter J. Ortiz"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-008",
+      "seq": 8,
+      "anchor_id": "tb-us-23-008",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-008",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "클레어 필립스",
+      "name_original": "Claire Phillips",
+      "latin_name": "Claire Phillips",
+      "codenames": [
+        "High Pockets"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미군 필리핀 게릴라 첩보망",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942~1944",
+      "start_year": 1942,
+      "end_year": 1944,
+      "theaters": [
+        "필리핀 (마닐라)"
+      ],
+      "operations": [
+        "일본군 점령하 마닐라에서 이탈리아계로 위장해 나이트클럽 '츠바키 클럽(Club Tsubaki)'을 운영하며 일본군 장교들로부터 함선·병력 이동 정보를 수집.",
+        "수집한 군사 기밀을 미군 게릴라(존 분 중령 지휘)에 전달하고, 카바나투안 포로수용소의 미군 포로들에게 의약품과 식량을 밀반입."
+      ],
+      "outcome": "1944년 5월 일본 헌병대(켐페이타이)에 체포되어 고문 후 사형 선고를 받았으나 감형되어 1945년 미군에 의해 구출. 미국 자유훈장 수훈. 1960년 별세.",
+      "aliases": [
+        "클레어 필립스",
+        "Claire Phillips",
+        "High Pockets"
+      ],
+      "photo_search_keywords": [
+        "Claire Phillips World War II",
+        "Claire Phillips portrait",
+        "Claire Phillips"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-009",
+      "seq": 9,
+      "anchor_id": "tb-us-23-009",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-009",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "밀드레드 하르낙",
+      "name_original": "Mildred Fish-Harnack",
+      "latin_name": "Mildred Fish-Harnack",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "베를린 반나치 저항망 ('붉은 악단' 베를린 그룹)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1942",
+      "start_year": 1939,
+      "end_year": 1942,
+      "theaters": [
+        "독일 (베를린)"
+      ],
+      "operations": [
+        "독일인 경제학자 남편 아르비드 하르낙과 함께 베를린에서 반나치 저항·첩보 조직을 결성.",
+        "독일의 경제·군수 생산 계획과 대소 침공 임박 정보를 수집해 주독 미국 대사관과 소련 측에 전달하고 유대인·반체제 인사 탈출을 지원."
+      ],
+      "outcome": "1942년 9월 게슈타포에 체포되어 초기 징역 6년을 선고받았으나 히틀러가 직접 재심을 명령해 1943년 2월 단두대 처형(나치에 처형된 유일한 미국인 여성).",
+      "aliases": [
+        "밀드레드 하르낙",
+        "Mildred Fish-Harnack"
+      ],
+      "photo_search_keywords": [
+        "Mildred Fish-Harnack World War II",
+        "Mildred Fish-Harnack portrait",
+        "Mildred Fish-Harnack"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-010",
+      "seq": 10,
+      "anchor_id": "tb-us-23-010",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-010",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "윌리엄 도노반",
+      "name_original": "William J. 'Wild Bill' Donovan",
+      "latin_name": "William J. Wild Bill Donovan",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS (전략사무국 국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "미국",
+        "유럽·아시아 전역"
+      ],
+      "operations": [
+        "1942년 미국 최초의 통합 대외정보·특수작전 기관인 OSS(전략사무국)를 창설하고 전 세계 첩보·사보타주·게릴라전 총괄.",
+        "제드버그 작전(Operation Jedburgh, 점령지 프랑스 후방 침투), 버마 101분견대, 유럽 대륙 지하 첩보망 구축을 지휘."
+      ],
+      "outcome": "전후 CIA 설립의 제도적 토대를 마련('미국 정보의 아버지'). 명예훈장·수훈십자장 등 미국 4대 최고 무공훈장 모두 수훈. 1959년 별세.",
+      "aliases": [
+        "윌리엄 도노반",
+        "William J. 'Wild Bill' Donovan",
+        "OSS",
+        "Operation Jedburgh",
+        "특수작전",
+        "제드버그 작전"
+      ],
+      "photo_search_keywords": [
+        "William J. Wild Bill Donovan World War II",
+        "William J. Wild Bill Donovan portrait",
+        "William J. Wild Bill Donovan"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-001",
+      "seq": 1,
+      "anchor_id": "tb-jp-23-001",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-001",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "요시카와 다케오",
+      "name_original": "吉川猛夫 / Takeo Yoshikawa",
+      "latin_name": "Takeo Yoshikawa",
+      "codenames": [
+        "모리무라 다다시",
+        "(森村正, 위장 신분)"
+      ],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 해군성 군령부 제3부(정보부)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941",
+      "start_year": 1941,
+      "end_year": 1941,
+      "theaters": [
+        "미국 하와이 (오아후섬)"
+      ],
+      "operations": [
+        "일본 외무성 서기관으로 위장해 1941년 3월 호놀룰루 일본 총영사관에 부임.",
+        "관광 보트·택시·고지대 식당(슌초로) 등을 이용해 진주만 내 미 태평양함대 전함·항공모함 정박 위치, 방어망, 비행장 경비 패턴을 매일 정밀 관찰.",
+        "1941년 12월 7일 진주만 공습(하와이 작전) 직전까지 정박 구역 좌표('폭탄 플롯')를 도쿄에 암호 타전해 기습 성공에 결정적 역할."
+      ],
+      "outcome": "진주만 공습 당일 FBI에 억류되었으나 증거를 사전 소각해 외교관 신분으로 1942년 8월 일본 송환(전쟁 중 정체 미발각). 전후 불우한 말년을 보내다 1993년 별세.",
+      "aliases": [
+        "요시카와 다케오",
+        "吉川猛夫 / Takeo Yoshikawa",
+        "吉川猛夫",
+        "Takeo Yoshikawa",
+        "모리무라 다다시",
+        "(森村正, 위장 신분)",
+        "하와이 작전"
+      ],
+      "photo_search_keywords": [
+        "Takeo Yoshikawa World War II",
+        "Takeo Yoshikawa portrait",
+        "Takeo Yoshikawa"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-002",
+      "seq": 2,
+      "anchor_id": "tb-jp-23-002",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-002",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "가와시마 요시코",
+      "name_original": "川島芳子 / 본명 愛新覺羅顯玗",
+      "latin_name": "Yoshiko Kawashima",
+      "codenames": [
+        "금벽휘 (金壁輝)",
+        "동양의 마타하리"
+      ],
+      "birth_nationality": "청나라 황족 (일본 국적·귀화)",
+      "affiliation_agency": "일본 관동군 특무기관",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1931~1945",
+      "start_year": 1931,
+      "end_year": 1945,
+      "theaters": [
+        "중국 (상하이",
+        "톈진",
+        "만주)"
+      ],
+      "operations": [
+        "청나라 숙친왕의 딸로 일본인 가와시마 나니와의 양녀가 되어 일본군 특무 공작원으로 활동.",
+        "1931~1932년 톈진에 머물던 푸이(마지막 황제)와 황후 완룽을 만주로 탈출시켜 만주국 수립에 기여.",
+        "1932년 제1차 상하이 사변 발발의 도화선이 된 일본 승려 피습 사건 공작 및 화북·상하이 지역 첩보·선무 활동 가담."
+      ],
+      "outcome": "종전 후 1945년 베이핑에서 중국 국민정부에 체포되어 한간(반역죄) 혐의로 기소, 1948년 3월 총살형(사형 집행 진위 논란 일부 존재).",
+      "aliases": [
+        "가와시마 요시코",
+        "川島芳子 / 본명 愛新覺羅顯玗",
+        "川島芳子",
+        "愛新覺羅顯玗",
+        "금벽휘 (金壁輝)",
+        "금벽휘",
+        "동양의 마타하리"
+      ],
+      "photo_search_keywords": [
+        "Yoshiko Kawashima World War II",
+        "Yoshiko Kawashima portrait",
+        "Yoshiko Kawashima"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-003",
+      "seq": 3,
+      "anchor_id": "tb-jp-23-003",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-003",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "후지와라 이와이치",
+      "name_original": "藤原岩市 / Iwaichi Fujiwara",
+      "latin_name": "Iwaichi Fujiwara",
+      "codenames": [],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 육군 참모본부 'F기관(F Kikan)'",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "태국",
+        "말레이시아",
+        "싱가포르",
+        "버마"
+      ],
+      "operations": [
+        "1941년 일본 육군 참모본부 특수정보조직 'F기관(후지와라 기관)'을 창설·지휘.",
+        "태평양전쟁 개전 전후 말레이·수마트라 반식민지 조직(KMM) 및 영국군 소속 인도인 병사들을 포섭해 첩보·전선 교란 공작 전개.",
+        "싱가포르 함락 당시 투항 인도군을 규합해 '인도국민군(INA)' 창설의 토대를 마련하고 제15군 정보참모로 임팔 작전 등에 참여."
+      ],
+      "outcome": "전후 도쿄 전범재판 증인 출석 후 일본 육상자위대 제1사단장(육장)까지 역임. 1986년 별세.",
+      "aliases": [
+        "후지와라 이와이치",
+        "藤原岩市 / Iwaichi Fujiwara",
+        "藤原岩市",
+        "Iwaichi Fujiwara",
+        "임팔 작전"
+      ],
+      "photo_search_keywords": [
+        "Iwaichi Fujiwara World War II",
+        "Iwaichi Fujiwara portrait",
+        "Iwaichi Fujiwara"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-004",
+      "seq": 4,
+      "anchor_id": "tb-jp-23-004",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-004",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "벨발리 디킨슨",
+      "name_original": "Velvalee Dickinson",
+      "latin_name": "Velvalee Dickinson",
+      "codenames": [
+        "Doll Woman",
+        "(인형 여인)"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "일본 해군 정보부 (고용 요원)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1944",
+      "start_year": 1941,
+      "end_year": 1944,
+      "theaters": [
+        "미국 (뉴욕",
+        "서부 해안)"
+      ],
+      "operations": [
+        "뉴욕 매디슨가 고급 인형 가게 주인으로, 미국 서부 해안 여행을 통해 시애틀·샌프란시스코 해군 조선소의 미 함정 수리·이동 정보를 수집.",
+        "'인형 병원(해군 조선소)', '어망(대잠 방어망)', '파손된 시암 인형(피격 항공모함)' 등 인형 거래 편지로 위장한 스테가노그래피 암호 서신을 아르헨티나 경유 일본 측에 발송 시도."
+      ],
+      "outcome": "반송된 편지를 수상히 여긴 시민 제보와 FBI 암호 분석·타자기 감식으로 1944년 체포. 검열법 위반 유죄 인정으로 징역 10년 선고 후 1951년 가석방. 1980년 별세.",
+      "aliases": [
+        "벨발리 디킨슨",
+        "Velvalee Dickinson",
+        "Doll Woman",
+        "(인형 여인)"
+      ],
+      "photo_search_keywords": [
+        "Velvalee Dickinson World War II",
+        "Velvalee Dickinson portrait",
+        "Velvalee Dickinson"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-005",
+      "seq": 5,
+      "anchor_id": "tb-jp-23-005",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-005",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "베르나르트 퀸",
+      "name_original": "Bernard Otto Kuehn",
+      "latin_name": "Bernard Otto Kuehn",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "일본 해군 정보부 (고용 요원)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1935~1941",
+      "start_year": 1935,
+      "end_year": 1941,
+      "theaters": [
+        "미국 하와이 (오아후섬)"
+      ],
+      "operations": [
+        "전 독일 해군 장교 출신으로 1935년 하와이에 이주해 일본 총영사관의 자금을 받고 미 태평양함대 동향과 항만 경비를 정탐.",
+        "진주만 공습 직전 등불·창문 조명·라디오 광고를 활용한 함대 출항 신호 체계 구축을 일본 영사관에 제안했으나 실제 공습에는 미사용."
+      ],
+      "outcome": "진주만 공습 당일 미 육군 정보부·FBI에 체포되어 1942년 군사재판에서 사형 선고 후 징역 50년 감형. 1948년 독일로 추방.",
+      "aliases": [
+        "베르나르트 퀸",
+        "Bernard Otto Kuehn"
+      ],
+      "photo_search_keywords": [
+        "Bernard Otto Kuehn World War II",
+        "Bernard Otto Kuehn portrait",
+        "Bernard Otto Kuehn"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-006",
+      "seq": 6,
+      "anchor_id": "tb-jp-23-006",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-006",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "도이하라 겐지",
+      "name_original": "土肥原賢二 / Kenji Doihara",
+      "latin_name": "Kenji Doihara",
+      "codenames": [
+        "만주의 로렌스"
+      ],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 관동군 봉천 특무기관장",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1931~1945",
+      "start_year": 1931,
+      "end_year": 1945,
+      "theaters": [
+        "중국 (만주",
+        "화북",
+        "상하이)"
+      ],
+      "operations": [
+        "만주사변(1931)과 만주국 수립, 화북 분리 공작 등 중국 대륙 내 일본 육군의 대규모 모략·첩보·특무 공작을 주도.",
+        "1939년 상하이 왕징웨이 괴뢰정권의 악명 높은 비밀경찰 조직 '76호(딩모춘·리쓰췬)' 창설을 배후 지원하고 항일 지하망 와해 공작 지휘."
+      ],
+      "outcome": "종전 후 극동국제군사재판(도쿄 재판)에서 A급 전범으로 기소되어 사형 선고, 1948년 12월 23일 스가모 형무소에서 교수형.",
+      "aliases": [
+        "도이하라 겐지",
+        "土肥原賢二 / Kenji Doihara",
+        "土肥原賢二",
+        "Kenji Doihara",
+        "만주의 로렌스"
+      ],
+      "photo_search_keywords": [
+        "Kenji Doihara World War II",
+        "Kenji Doihara portrait",
+        "Kenji Doihara"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-007",
+      "seq": 7,
+      "anchor_id": "tb-jp-23-007",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-007",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "마스부치 사헤이",
+      "name_original": "増淵佐平 / Sahei Masubuchi",
+      "latin_name": "Sahei Masubuchi",
+      "codenames": [],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 육군 정보부 / F기관 협력",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "말레이시아",
+        "인도네시아 (수마트라)"
+      ],
+      "operations": [
+        "전쟁 전 말레이·수마트라 지역에서 상인으로 장기간 거주하며 현지 언어와 인맥을 구축.",
+        "1941~1942년 F기관에 합류해 수마트라 아체(Aceh) 지역 반네덜란드 세력을 포섭, 일본군 상륙 전 도로·교량 확보 및 네덜란드군 동향 첩보 수집 작전을 성공적으로 수행."
+      ],
+      "outcome": "일본군 수마트라 점령 후 현지 민정·정보 자문으로 활동. 종전 직후 1945년 9월 수마트라에서 자결.",
+      "aliases": [
+        "마스부치 사헤이",
+        "増淵佐平 / Sahei Masubuchi",
+        "増淵佐平",
+        "Sahei Masubuchi",
+        "수집 작전"
+      ],
+      "photo_search_keywords": [
+        "Sahei Masubuchi World War II",
+        "Sahei Masubuchi portrait",
+        "Sahei Masubuchi"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-001",
+      "seq": 1,
+      "anchor_id": "tb-it-23-001",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-001",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "로리스 게라르디",
+      "name_original": "Loris Gherardi",
+      "latin_name": "Loris Gherardi",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1920~1943",
+      "start_year": 1920,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)"
+      ],
+      "operations": [
+        "1920년부터 주이탈리아 미국 대사관에 현지 직원으로 잠입해 있던 SIM 장기 고정간첩.",
+        "1941년 9월 야간에 미 대사관 육군무관실 금고를 열어 미군 최고 기밀 암호책 '블랙 코드(Black Code, Military Intelligence Code No. 11)'를 빼내 SIM 본부에서 촬영 후 원상 복구."
+      ],
+      "outcome": "미국 측이 침입 사실을 전혀 눈치채지 못해 약 10개월간 연합군 북아프리카 통신이 추축국에 완전 노출됨. 1943년 이탈리아 항복 이후 상세 행적은 기밀 유지.",
+      "aliases": [
+        "로리스 게라르디",
+        "Loris Gherardi",
+        "SIM"
+      ],
+      "photo_search_keywords": [
+        "Loris Gherardi World War II",
+        "Loris Gherardi portrait",
+        "Loris Gherardi"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-002",
+      "seq": 2,
+      "anchor_id": "tb-it-23-002",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-002",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "만프레디 탈라모",
+      "name_original": "Manfredi Talamo",
+      "latin_name": "Manfredi Talamo",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 방첩과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1943",
+      "start_year": 1940,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)"
+      ],
+      "operations": [
+        "1941년 9월 로리스 게라르디를 지휘해 주이탈리아 미국 대사관의 '블랙 코드' 암호책 탈취 작전을 완수.",
+        "카이로 주재 미군 무관 보너 펠러스(Bonner Fellers) 대령이 본국에 송신하는 영국 제8군 병력·보급·작전 암호 전문을 SIM이 실시간 해독해 독일 롬멜 아프리카 군단에 전달('Good Source')."
+      ],
+      "outcome": "1943년 9월 이탈리아 휴전 후 반파시스트 저항 활동에 가담했다가 독일군에 체포, 1944년 3월 로마 아르데아티네 동굴 학살(Fosse Ardeatine)에서 처형.",
+      "aliases": [
+        "만프레디 탈라모",
+        "Manfredi Talamo",
+        "SIM",
+        "탈취 작전"
+      ],
+      "photo_search_keywords": [
+        "Manfredi Talamo World War II",
+        "Manfredi Talamo portrait",
+        "Manfredi Talamo"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-003",
+      "seq": 3,
+      "anchor_id": "tb-it-23-003",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-003",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "체사레 아메",
+      "name_original": "Cesare Amé",
+      "latin_name": "Cesare Amé",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 부장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1943",
+      "start_year": 1940,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)",
+        "지중해 전역"
+      ],
+      "operations": [
+        "1940년 9월부터 1943년 8월까지 이탈리아 군사정보부(SIM) 총책임자로 재임.",
+        "미군 '블랙 코드' 탈취·해독 작전을 승인·총괄하여 가잘라 전투와 토브루크 함락 등 북아프리카 전역 추축국 정보 우위를 주도.",
+        "1943년 연합군 시칠리아 상륙 전 독일 측에 과장된 낙관론 대신 현실적 전력 열세를 경고하며 무솔리니 실각 과정에 간여."
+      ],
+      "outcome": "무솔리니 실각 직후 해임되어 야전 지휘관으로 전보되었다가 종전 후 생존, 회고록 《Guerra segreta in Italia》 집필. 1983년 별세.",
+      "aliases": [
+        "체사레 아메",
+        "Cesare Amé",
+        "SIM",
+        "해독 작전"
+      ],
+      "photo_search_keywords": [
+        "Cesare Amé World War II",
+        "Cesare Amé portrait",
+        "Cesare Amé"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-004",
+      "seq": 4,
+      "anchor_id": "tb-it-23-004",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-004",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "알베르토 라이스",
+      "name_original": "Alberto Lais",
+      "latin_name": "Alberto Lais",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 해군정보부 (주미 해군무관)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1941",
+      "start_year": 1940,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (워싱턴 D.C.)"
+      ],
+      "operations": [
+        "미국 참전 직전 주미 이탈리아 대사관 해군무관으로 근무하며 미 해군 군함 이동 및 대영 군수 지원 선박 정보를 본국에 보고.",
+        "1941년 3월 미국 항구에 정박 중인 이탈리아 상선 28척의 미군 압수를 막기 위해 선원들에게 기관실 파괴(사보타주) 지령을 하달."
+      ],
+      "outcome": "사보타주 지령이 미 당국에 적발되어 1941년 4월 미국 정부로부터 기피인물(Persona non grata)로 지정돼 추방됨. 귀국 후 이탈리아 해군에서 복무, 1951년 별세.",
+      "aliases": [
+        "알베르토 라이스",
+        "Alberto Lais"
+      ],
+      "photo_search_keywords": [
+        "Alberto Lais World War II",
+        "Alberto Lais portrait",
+        "Alberto Lais"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-005",
+      "seq": 5,
+      "anchor_id": "tb-it-23-005",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-005",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "에밀리오 팔델라",
+      "name_original": "Emilio Faldella",
+      "latin_name": "Emilio Faldella",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 대외정보 과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1936~1943",
+      "start_year": 1936,
+      "end_year": 1943,
+      "theaters": [
+        "스페인",
+        "프랑스",
+        "이탈리아"
+      ],
+      "operations": [
+        "스페인 내전 참전 후 SIM 대외정보(공격첩보) 책임자로서 프랑스·지중해 방면 첩보망 구축 및 군사 정보 수집 지휘.",
+        "1940년 이탈리아의 대프랑스 참전 직전 알프스 전선과 지중해 영·프 해군 동향 첩보를 총괄했으며 이후 시칠리아 방어군 참모장으로 전출."
+      ],
+      "outcome": "종전 후 이탈리아군 장성(중장) 및 군사사학자로 활동하며 이탈리아 전쟁사·정보사 저술. 1975년 별세.",
+      "aliases": [
+        "에밀리오 팔델라",
+        "Emilio Faldella",
+        "SIM"
+      ],
+      "photo_search_keywords": [
+        "Emilio Faldella World War II",
+        "Emilio Faldella portrait",
+        "Emilio Faldella"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-001",
+      "seq": 1,
+      "anchor_id": "tb-su-23-001",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-001",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "리하르트 조르게",
+      "name_original": "Richard Sorge",
+      "latin_name": "Richard Sorge",
+      "codenames": [
+        "Ramsay"
+      ],
+      "birth_nationality": "독일 (아제르바이잔 출생)",
+      "affiliation_agency": "소련 GRU (적군 정보총국)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1933~1941",
+      "start_year": 1933,
+      "end_year": 1941,
+      "theaters": [
+        "일본 (도쿄)",
+        "중국 (상하이)"
+      ],
+      "operations": [
+        "독일 신문 특파원 및 주일 독일 대사관 핵심 자문역으로 위장해 도쿄 '조르게 첩보단'을 지휘.",
+        "1941년 독일의 소련 침공(바르바로사 작전) 개시 시점과 병력 규모를 사전 보고(스탈린이 초기에는 불신).",
+        "1941년 가을 일본이 소련을 공격하지 않고 남진(대미·대영 개전)하기로 확정했다는 결정적 첩보를 전달, 소련 극동군 정예 사단의 모스크바 방어전 투입을 가능케 함."
+      ],
+      "outcome": "1941년 10월 일본 특고경찰에 체포되어 1944년 11월 7일 도쿄 스가모 형무소에서 교수형. 1964년 소련 영웅 칭호 추서.",
+      "aliases": [
+        "리하르트 조르게",
+        "Richard Sorge",
+        "Ramsay",
+        "GRU",
+        "바르바로사 작전"
+      ],
+      "photo_search_keywords": [
+        "Richard Sorge World War II",
+        "Richard Sorge portrait",
+        "Richard Sorge"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-002",
+      "seq": 2,
+      "anchor_id": "tb-su-23-002",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-002",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "오자키 호츠미",
+      "name_original": "尾崎秀実 / Hotsumi Ozaki",
+      "latin_name": "Hotsumi Ozaki",
+      "codenames": [
+        "Otto"
+      ],
+      "birth_nationality": "일본",
+      "affiliation_agency": "소련 GRU (조르게 첩보단)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1934~1941",
+      "start_year": 1934,
+      "end_year": 1941,
+      "theaters": [
+        "일본 (도쿄)",
+        "중국 (상하이)"
+      ],
+      "operations": [
+        "아사히 신문 기자·남만주철도주식회사 촉탁 및 고노에 후미마로 총리의 비공식 브레인(조찬회 멤버)으로 활동.",
+        "일본 어전회의 결정 사항과 내각·군부의 북진/남진 전략 문서를 입수해 조르게에게 전달함으로써 모스크바 공방전의 전략적 전환점을 제공."
+      ],
+      "outcome": "1941년 10월 조르게 사건으로 체포되어 치안유지법·국방보안법 위반으로 1944년 11월 7일 조르게와 같은 날 교수형.",
+      "aliases": [
+        "오자키 호츠미",
+        "尾崎秀実 / Hotsumi Ozaki",
+        "尾崎秀実",
+        "Hotsumi Ozaki",
+        "Otto",
+        "GRU"
+      ],
+      "photo_search_keywords": [
+        "Hotsumi Ozaki World War II",
+        "Hotsumi Ozaki portrait",
+        "Hotsumi Ozaki"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-003",
+      "seq": 3,
+      "anchor_id": "tb-su-23-003",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-003",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "킴 필비",
+      "name_original": "Harold 'Kim' Philby",
+      "latin_name": "Harold Kim Philby",
+      "codenames": [
+        "Sonny",
+        "Stanley"
+      ],
+      "birth_nationality": "영국",
+      "affiliation_agency": "소련 NKVD (영국 MI6 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1934~1963",
+      "start_year": 1934,
+      "end_year": 1963,
+      "theaters": [
+        "영국 (런던)",
+        "이베리아",
+        "미국"
+      ],
+      "operations": [
+        "케임브리지 5인방(Cambridge Five)의 핵심 인물로 영국 MI6(SIS)에 침투해 방첩과장(Section IX)까지 승진.",
+        "전시 중 영국과 독일 간의 비밀 접촉 동향, 영국의 대소 첩보·방첩 계획 및 연합군 내부 기밀을 소련 NKVD에 지속 전달."
+      ],
+      "outcome": "전후 MI6 고위직 및 워싱턴 연락관까지 지냈으나 정체 탄로 직전인 1963년 소련으로 망명. 1988년 모스크바에서 별세.",
+      "aliases": [
+        "킴 필비",
+        "Harold 'Kim' Philby",
+        "Sonny",
+        "Stanley",
+        "NKVD",
+        "MI6"
+      ],
+      "photo_search_keywords": [
+        "Harold Kim Philby World War II",
+        "Harold Kim Philby portrait",
+        "Harold Kim Philby"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-004",
+      "seq": 4,
+      "anchor_id": "tb-su-23-004",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-004",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "존 케언크로스",
+      "name_original": "John Cairncross",
+      "latin_name": "John Cairncross",
+      "codenames": [
+        "Liszt",
+        "Carelian"
+      ],
+      "birth_nationality": "영국 (스코틀랜드)",
+      "affiliation_agency": "소련 NKVD (블레츨리 파크 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1937~1945",
+      "start_year": 1937,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (블레츨리 파크",
+        "MI6)"
+      ],
+      "operations": [
+        "케임브리지 5인방 중 한 명으로 영국 암호해독본부 블레츨리 파크(GC&CS)에 근무하며 '울트라(Ultra)' 해독 문서를 직접 입수.",
+        "1943년 쿠르스크 전투(치타델 작전) 직전 독일 공군(루프트바페) 배치도와 기갑군 기동 정보를 소련에 전달해 소련군의 방어·역습 승리에 크게 기여."
+      ],
+      "outcome": "1951년 MI5 조사로 정체 노출 후 비밀리에 사임(기소 면제). 1995년 영국에서 별세.",
+      "aliases": [
+        "존 케언크로스",
+        "John Cairncross",
+        "Liszt",
+        "Carelian",
+        "NKVD",
+        "Ultra",
+        "치타델 작전"
+      ],
+      "photo_search_keywords": [
+        "John Cairncross World War II",
+        "John Cairncross portrait",
+        "John Cairncross"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-005",
+      "seq": 5,
+      "anchor_id": "tb-su-23-005",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-005",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "앤서니 블런트",
+      "name_original": "Anthony Blunt",
+      "latin_name": "Anthony Blunt",
+      "codenames": [
+        "Tony",
+        "Johnson"
+      ],
+      "birth_nationality": "영국",
+      "affiliation_agency": "소련 NKVD (영국 MI5 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1937~1945",
+      "start_year": 1937,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (런던 MI5)"
+      ],
+      "operations": [
+        "케임브리지 5인방의 일원으로 1940년 영국 MI5에 입사해 고위 간부 보좌관으로 근무.",
+        "MI5의 대독·대소 방첩 보고서, 영국이 입수한 울트라 정보 및 독일군 관련 첩보 수천 건을 소련에 제공."
+      ],
+      "outcome": "전후 영국 왕실 미술품 관리관으로 기사 작위까지 받았으나 1964년 자백(면책 조건). 1979년 대처 총리에 의해 신원 공개 후 작위 박탈. 1983년 별세.",
+      "aliases": [
+        "앤서니 블런트",
+        "Anthony Blunt",
+        "Tony",
+        "Johnson",
+        "NKVD",
+        "MI5"
+      ],
+      "photo_search_keywords": [
+        "Anthony Blunt World War II",
+        "Anthony Blunt portrait",
+        "Anthony Blunt"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-006",
+      "seq": 6,
+      "anchor_id": "tb-su-23-006",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-006",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "클라우스 푹스",
+      "name_original": "Klaus Fuchs",
+      "latin_name": "Klaus Fuchs",
+      "codenames": [
+        "Charles",
+        "Rest"
+      ],
+      "birth_nationality": "독일 (영국 귀화)",
+      "affiliation_agency": "소련 GRU / NKVD (맨해튼 프로젝트 침투)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1949",
+      "start_year": 1941,
+      "end_year": 1949,
+      "theaters": [
+        "영국",
+        "미국 (로스앨러모스)"
+      ],
+      "operations": [
+        "반나치 성향의 이론물리학자로 영국 원폭 개발 계획(Tube Alloys) 및 미국 맨해튼 프로젝트(로스앨러모스 연구소) 핵심 연구원으로 참여.",
+        "내폭형 플루토늄 원폭(Fat Man) 설계도와 기폭 렌즈, 수소폭탄 초기 이론 등 핵심 핵기밀을 소련에 넘겨 소련의 원폭 개발을 수년 앞당김."
+      ],
+      "outcome": "베노나(Venona) 암호 해독 프로젝트로 적발되어 1950년 영국에서 징역 14년 선고. 1959년 석방 후 동독으로 이주해 연구활동. 1988년 별세.",
+      "aliases": [
+        "클라우스 푹스",
+        "Klaus Fuchs",
+        "Charles",
+        "Rest",
+        "GRU",
+        "NKVD"
+      ],
+      "photo_search_keywords": [
+        "Klaus Fuchs World War II",
+        "Klaus Fuchs portrait",
+        "Klaus Fuchs"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-007",
+      "seq": 7,
+      "anchor_id": "tb-su-23-007",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-007",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "레오폴트 트레퍼",
+      "name_original": "Leopold Trepper",
+      "latin_name": "Leopold Trepper",
+      "codenames": [
+        "Otto",
+        "Grand Chef"
+      ],
+      "birth_nationality": "폴란드 (유대계)",
+      "affiliation_agency": "소련 GRU",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1938~1942",
+      "start_year": 1938,
+      "end_year": 1942,
+      "theaters": [
+        "벨기에",
+        "프랑스",
+        "네덜란드"
+      ],
+      "operations": [
+        "서유럽 전역에 걸친 소련의 전설적 첩보망 '붉은 악단(Rote Kapelle)'의 총책임자.",
+        "브뤼셀·파리에 위장 무역회사를 설립해 독일 점령지 군수·병력 이동 정보를 수집하고 바르바로사 작전 및 1942년 청색 작전(코카서스 공세) 계획을 모스크바에 사전 경보."
+      ],
+      "outcome": "1942년 11월 파리에서 게슈타포에 체포된 뒤 역공작에 이용되는 척하다 탈출. 종전 후 귀국했으나 스탈린 치하에서 10년간 투옥 후 복권. 1982년 예루살렘에서 별세.",
+      "aliases": [
+        "레오폴트 트레퍼",
+        "Leopold Trepper",
+        "Otto",
+        "Grand Chef",
+        "GRU",
+        "바르바로사 작전",
+        "청색 작전"
+      ],
+      "photo_search_keywords": [
+        "Leopold Trepper World War II",
+        "Leopold Trepper portrait",
+        "Leopold Trepper"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-008",
+      "seq": 8,
+      "anchor_id": "tb-su-23-008",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-008",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "산도르 라도",
+      "name_original": "Sándor Radó",
+      "latin_name": "Sándor Radó",
+      "codenames": [
+        "Dora"
+      ],
+      "birth_nationality": "헝가리",
+      "affiliation_agency": "소련 GRU",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1936~1943",
+      "start_year": 1936,
+      "end_year": 1943,
+      "theaters": [
+        "스위스 (제네바)"
+      ],
+      "operations": [
+        "지도 제작자로 위장해 스위스 제네바에서 소련의 핵심 첩보망 '도라(Dora) / 루시(Lucy) 네트워크'를 총괄 운영.",
+        "루돌프 뢰슬러 등을 통해 확보한 독일 국방군 최고사령부(OKW)의 동부전선 작전 계획·부대 편제를 모스크바 본부에 무선 타전."
+      ],
+      "outcome": "1943년 스위스 경찰의 단속으로 잠적 후 1945년 소련으로 송환되어 간첩 누명으로 10년 수감. 1955년 복권 후 헝가리 지리학자로 활동하다 1981년 별세.",
+      "aliases": [
+        "산도르 라도",
+        "Sándor Radó",
+        "Dora",
+        "GRU",
+        "동부전선 작전"
+      ],
+      "photo_search_keywords": [
+        "Sándor Radó World War II",
+        "Sándor Radó portrait",
+        "Sándor Radó"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-009",
+      "seq": 9,
+      "anchor_id": "tb-su-23-009",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-009",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "루돌프 뢰슬러",
+      "name_original": "Rudolf Roessler",
+      "latin_name": "Rudolf Roessler",
+      "codenames": [
+        "Lucy"
+      ],
+      "birth_nationality": "독일",
+      "affiliation_agency": "스위스 정보부 / 소련 GRU 협력",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1944",
+      "start_year": 1939,
+      "end_year": 1944,
+      "theaters": [
+        "스위스 (루체른)"
+      ],
+      "operations": [
+        "반나치 출판인으로 스위스에 망명해 독일 국방군 내부의 반히틀러 장교들(정확한 정보원 전모는 미공개)로부터 극비 작전 정보를 입수.",
+        "산도르 라도의 '루시 첩보망'을 통해 바르바로사·스탈린그라드·쿠르스크 등 동부전선 핵심 정보를 소련과 스위스 정보부에 제공."
+      ],
+      "outcome": "1944년 스위스 당국에 체포되었다 석방. 전후 서독 첩보 활동 혐의로 재수감된 뒤 1958년 스위스에서 별세.",
+      "aliases": [
+        "루돌프 뢰슬러",
+        "Rudolf Roessler",
+        "Lucy",
+        "GRU",
+        "극비 작전"
+      ],
+      "photo_search_keywords": [
+        "Rudolf Roessler World War II",
+        "Rudolf Roessler portrait",
+        "Rudolf Roessler"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-SU-23-010",
+      "seq": 10,
+      "anchor_id": "tb-su-23-010",
+      "doc_id": "SU_23-espionage-agents",
+      "doc_path": "content/track_b_countries/soviet-union/23-espionage-agents.md",
+      "wiki_url": "?doc=soviet-union/23-espionage-agents#tb-su-23-010",
+      "country_code": "SU",
+      "country_slug": "soviet-union",
+      "country_ko": "소련",
+      "camp": "연합국",
+      "name_ko": "알렉산드르 푸트",
+      "name_original": "Alexander Foote",
+      "latin_name": "Alexander Foote",
+      "codenames": [
+        "Jim"
+      ],
+      "birth_nationality": "영국",
+      "affiliation_agency": "소련 GRU",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1938~1943",
+      "start_year": 1938,
+      "end_year": 1943,
+      "theaters": [
+        "스위스 (로잔)"
+      ],
+      "operations": [
+        "스페인 내전 참전 후 소련 GRU에 포섭되어 스위스 '루시 첩보망'의 핵심 무전사로 활동.",
+        "산도르 라도가 취합한 독일군 동부전선 기밀을 수년간 로잔에서 모스크바 본부로 암호화 송신."
+      ],
+      "outcome": "1943년 스위스 경찰에 체포되었다 석방 후 소련으로 귀환. 1947년 동베를린에서 영국(서방)으로 망명하여 회고록 집필. 1956년 별세.",
+      "aliases": [
+        "알렉산드르 푸트",
+        "Alexander Foote",
+        "Jim",
+        "GRU"
+      ],
+      "photo_search_keywords": [
+        "Alexander Foote World War II",
+        "Alexander Foote portrait",
+        "Alexander Foote"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-001",
+      "seq": 1,
+      "anchor_id": "tb-ot-23-001",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-001",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "비톨트 필레츠키",
+      "name_original": "Witold Pilecki",
+      "latin_name": "Witold Pilecki",
+      "codenames": [
+        "Tomasz Serafiński",
+        "(수용소 번호 4859)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 국내군(AK) (비밀폴란드군 TAP)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "폴란드 (아우슈비츠",
+        "바르샤바)"
+      ],
+      "operations": [
+        "1940년 9월 나치 강제수용소 실태를 조사하고 내부 저항 조직을 결성하기 위해 자진 체포되어 아우슈비츠 수용소에 잠입.",
+        "2년 반 동안 수용소 내 지하 첩보망(ZOW)을 구축해 1941년부터 나치의 유대인·포로 대량 학살을 알리는 최초의 종합 보고서('필레츠키 보고서')를 연합국에 송신.",
+        "1943년 4월 극적으로 탈출해 바르샤바 봉기(1944)에 참전."
+      ],
+      "outcome": "종전 후 폴란드 공산정권의 실태를 망명정부에 보고하다 1947년 체포되어 간첩 누명으로 고문 후 1948년 5월 처형. 1990년 복권, 2006년 폴란드 최고 훈장 추서.",
+      "aliases": [
+        "비톨트 필레츠키",
+        "Witold Pilecki",
+        "Tomasz Serafiński",
+        "(수용소 번호 4859)",
+        "AK"
+      ],
+      "photo_search_keywords": [
+        "Witold Pilecki World War II",
+        "Witold Pilecki portrait",
+        "Witold Pilecki"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-002",
+      "seq": 2,
+      "anchor_id": "tb-ot-23-002",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-002",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "카지미에시 레스키",
+      "name_original": "Kazimierz Leski",
+      "latin_name": "Kazimierz Leski",
+      "codenames": [
+        "Bradl",
+        "(위장: 독일군 소장)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 국내군(AK) (정보국 제2부)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "폴란드",
+        "독일",
+        "프랑스",
+        "스페인"
+      ],
+      "operations": [
+        "유창한 독일어·프랑스어·네덜란드어 실력을 바탕으로 독일 국방군 소장('율리우스 폰 할만' 등)으로 위장해 점령지 유럽을 25회 이상 횡단.",
+        "폴란드와 런던 망명정부 간 비밀 통신 루트를 개척하고, 동부전선 독일군 부대 편제·수송 현황 및 프랑스 대서양 방벽 도면 등 특급 군사 기밀 수집."
+      ],
+      "outcome": "바르샤바 봉기 참전 후 포로 탈출에 성공했으나, 종전 뒤 폴란드 공산정권에 의해 사형수 방에서 7년 복역 후 1956년 복권. 2000년 별세.",
+      "aliases": [
+        "카지미에시 레스키",
+        "Kazimierz Leski",
+        "Bradl",
+        "(위장: 독일군 소장)",
+        "AK"
+      ],
+      "photo_search_keywords": [
+        "Kazimierz Leski World War II",
+        "Kazimierz Leski portrait",
+        "Kazimierz Leski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-003",
+      "seq": 3,
+      "anchor_id": "tb-ot-23-003",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-003",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "할리나 시만스카",
+      "name_original": "Halina Szymańska",
+      "latin_name": "Halina Szymańska",
+      "codenames": [
+        "Halina Czarnowska"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 정보부 / 영국 MI6 연계",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1944",
+      "start_year": 1940,
+      "end_year": 1944,
+      "theaters": [
+        "스위스",
+        "이탈리아"
+      ],
+      "operations": [
+        "전전 주독 폴란드 무관의 부인으로, 독일 압베어 국장 빌헬름 카나리스 제독과 연합국(영국 MI6·폴란드 망명정부)을 잇는 핵심 비밀 연락책으로 활동.",
+        "1940년 4월 독일의 서유럽(프랑스·베네룩스) 침공 계획과 1941년 봄 이탈리아 비밀 접선에서 독일의 소련 침공(바르바로사 작전) 임박 정보를 연합국에 전달."
+      ],
+      "outcome": "종전 후 영국 런던에 정착하여 안데르스 장군 참모장 카지미에시 비시니오프스키 장군과 재혼. 1989년 별세.",
+      "aliases": [
+        "할리나 시만스카",
+        "Halina Szymańska",
+        "Halina Czarnowska",
+        "MI6",
+        "바르바로사 작전"
+      ],
+      "photo_search_keywords": [
+        "Halina Szymańska World War II",
+        "Halina Szymańska portrait",
+        "Halina Szymańska"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-004",
+      "seq": 4,
+      "anchor_id": "tb-ot-23-004",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-004",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "얀 카르스키",
+      "name_original": "Jan Karski / 본명 Jan Kozielewski",
+      "latin_name": "Jan Kozielewski",
+      "codenames": [
+        "Witold"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 망명정부 (지하 국가 특사)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1944",
+      "start_year": 1939,
+      "end_year": 1944,
+      "theaters": [
+        "폴란드",
+        "영국",
+        "미국"
+      ],
+      "operations": [
+        "폴란드 지하국가(PPP)의 핵심 연락 특사로 점령지 폴란드와 런던 망명정부를 오가며 비밀 문서를 전달.",
+        "1942년 바르샤바 게토와 이즈비차(Izbica) 이송 수용소에 잠입해 나치의 유대인 절멸 실태를 직접 목격.",
+        "런던과 워싱턴으로 탈출해 영국 외무장관 앤서니 이든과 미국 루스벨트 대통령에게 홀로코스트 중단 개입을 직접 보고('카르스키 보고서')."
+      ],
+      "outcome": "종전 후 미국 조지타운대 교수로 재직. 이스라엘 '열방의 의인' 선정 및 2012년 미국 대통령 자유훈장 추서. 2000년 별세.",
+      "aliases": [
+        "얀 카르스키",
+        "Jan Karski / 본명 Jan Kozielewski",
+        "Jan Karski",
+        "Jan Kozielewski",
+        "Witold"
+      ],
+      "photo_search_keywords": [
+        "Jan Kozielewski World War II",
+        "Jan Kozielewski portrait",
+        "Jan Kozielewski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-005",
+      "seq": 5,
+      "anchor_id": "tb-ot-23-005",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-005",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "다이리",
+      "name_original": "戴笠 / Dai Li",
+      "latin_name": "Dai Li",
+      "codenames": [
+        "중국의 히믈러",
+        "(외신 별칭)"
+      ],
+      "birth_nationality": "중화민국 (중국)",
+      "affiliation_agency": "국민정부 군사위원회 조사통계국(군통국) 국장",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1937~1946",
+      "start_year": 1937,
+      "end_year": 1946,
+      "theaters": [
+        "중국 (충칭",
+        "상하이",
+        "점령지)"
+      ],
+      "operations": [
+        "장제스 직속 정보기관 군통국(Juntong)을 이끌며 중일전쟁·태평양전쟁 기간 일본 점령지 항일 첩보·암살·방첩 공작 총괄.",
+        "1943년 미국 해군(밀턴 마일스)과 '중미합작소(SACO)'를 설립해 태평양 미 함대에 중국 연안 기상·일본군 함선·항공기 이동 정보를 제공하고 유격전 수행."
+      ],
+      "outcome": "종전 직후인 1946년 3월 난징 인근에서 탑승 항공기 추락 사고로 사망.",
+      "aliases": [
+        "다이리",
+        "戴笠 / Dai Li",
+        "戴笠",
+        "Dai Li",
+        "중국의 히믈러",
+        "(외신 별칭)",
+        "SACO"
+      ],
+      "photo_search_keywords": [
+        "Dai Li World War II",
+        "Dai Li portrait",
+        "Dai Li"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-006",
+      "seq": 6,
+      "anchor_id": "tb-ot-23-006",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-006",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "정핑루",
+      "name_original": "鄭蘋如 / Zheng Pingru",
+      "latin_name": "Zheng Pingru",
+      "codenames": [],
+      "birth_nationality": "중화민국 (중국·일본 혼혈)",
+      "affiliation_agency": "중화민국 국민당 중앙조사통계국(중통국)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1937~1940",
+      "start_year": 1937,
+      "end_year": 1940,
+      "theaters": [
+        "중국 (상하이)"
+      ],
+      "operations": [
+        "유창한 일본어와 상하이 사교계 인맥을 바탕으로 항일 첩보 활동에 투신해 일본 점령지 정보 수집.",
+        "1939년 12월 왕징웨이 친일 괴뢰정권의 비밀경찰 '76호' 수장 딩모춘(丁默邨)에게 접근해 모피 상점으로 유인, 암살 공작을 실행했으나 딩모춘이 경계를 눈치채고 도주하면서 실패."
+      ],
+      "outcome": "사건 직후 체포되어 모진 심문 끝에도 배후 조직을 발설하지 않고 1940년 2월 상하이 교외에서 22세 나이로 비밀 총살. 장아이링 소설·영화 《색, 계》의 실존 모델.",
+      "aliases": [
+        "정핑루",
+        "鄭蘋如 / Zheng Pingru",
+        "鄭蘋如",
+        "Zheng Pingru"
+      ],
+      "photo_search_keywords": [
+        "Zheng Pingru World War II",
+        "Zheng Pingru portrait",
+        "Zheng Pingru"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ]
+}

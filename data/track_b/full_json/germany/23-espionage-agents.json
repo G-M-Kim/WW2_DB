@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "DE_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "DE",
+    "slug": "germany",
+    "name_ko": "독일",
+    "name_en": "Germany",
+    "camp": "추축국",
+    "in_core_index": true,
+    "major_agencies": "압베어(Abwehr), SD/RSHA(보안대)",
+    "major_theaters": "터키·이집트·네덜란드·영국·미국",
+    "representative_operations": "키케로 작전, 북극 작전(Englandspiel), 살람/콘도르 작전, 파스토리우스"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/germany/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/germany/23-espionage-agents.json",
+    "wiki_doc": "germany/23-espionage-agents",
+    "wiki_url": "?doc=germany/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "독일",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "a7691b6df9427061"
+  },
+  "stats": {
+    "total_agents": 9,
+    "single_agents": 5,
+    "double_or_triple_agents": 0,
+    "intelligence_chiefs": 4
+  },
+  "agents": [
+    {
+      "entity_id": "TB-DE-23-001",
+      "seq": 1,
+      "anchor_id": "tb-de-23-001",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-001",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "일예사 바즈나",
+      "name_original": "Elyesa Bazna",
+      "latin_name": "Elyesa Bazna",
+      "codenames": [
+        "Cicero",
+        "(키케로)"
+      ],
+      "birth_nationality": "알바니아 / 터키",
+      "affiliation_agency": "독일 SD (RSHA 해외정보국)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1944",
+      "start_year": 1943,
+      "end_year": 1944,
+      "theaters": [
+        "터키 (앙카라)"
+      ],
+      "operations": [
+        "중립국 터키 앙카라 주재 영국 대사 휴 내치불-허거슨 경의 개인 집사로 근무하며 대사관 금고의 일급기밀 문서를 야간에 촬영.",
+        "모스크바·카이로·테헤란 회담 회의록, 발칸 반도 전략, 오버로드 작전(코드명) 등 기밀을 독일 대사관에 판매.",
+        "그러나 독일 본부가 영국의 역공작(함정)을 의심하고 베른의 프리츠 콜베를 통해 유출 사실이 연합국에 역탐지되면서 전략적 활용에 한계."
+      ],
+      "outcome": "독일 측으로부터 보수로 받은 30만 파운드 대부분이 독일의 위조지폐('베른하르트 작전' 위폐)로 밝혀져 전후 파산. 1970년 뮌헨에서 빈곤 속에 별세.",
+      "aliases": [
+        "일예사 바즈나",
+        "Elyesa Bazna",
+        "Cicero",
+        "(키케로)",
+        "SD",
+        "RSHA",
+        "오버로드 작전"
+      ],
+      "photo_search_keywords": [
+        "Elyesa Bazna World War II",
+        "Elyesa Bazna portrait",
+        "Elyesa Bazna"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-002",
+      "seq": 2,
+      "anchor_id": "tb-de-23-002",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-002",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "프리츠 주베르 뒤켄",
+      "name_original": "Fritz Joubert Duquesne",
+      "latin_name": "Fritz Joubert Duquesne",
+      "codenames": [
+        "Dunn"
+      ],
+      "birth_nationality": "남아프리카 (보어계)",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1938~1941",
+      "start_year": 1938,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (뉴욕)"
+      ],
+      "operations": [
+        "제1차 세계대전 당시에도 독일 간첩으로 활동한 베테랑으로, 1930년대 후반 미국 내 최대 독일 첩보망 '뒤켄 스파이단(33명)'을 지휘.",
+        "미군의 노든(Norden) 폭격조준기, 신형 폭격기 설계도, 대서양 연합국 수송선단 항로 및 선박 사보타주 정보 수집을 기도."
+      ],
+      "outcome": "FBI 이중스파이 윌리엄 시볼드의 함정에 걸려 1941년 6월 조직원 33명 전원 체포. 징역 18년 선고 후 1954년 건강 악화로 석방, 1956년 별세.",
+      "aliases": [
+        "프리츠 주베르 뒤켄",
+        "Fritz Joubert Duquesne",
+        "Dunn",
+        "Abwehr"
+      ],
+      "photo_search_keywords": [
+        "Fritz Joubert Duquesne World War II",
+        "Fritz Joubert Duquesne portrait",
+        "Fritz Joubert Duquesne"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-003",
+      "seq": 3,
+      "anchor_id": "tb-de-23-003",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-003",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "요하네스 에플러",
+      "name_original": "Johannes Eppler",
+      "latin_name": "Johannes Eppler",
+      "codenames": [
+        "Kondor",
+        "(가명: Hussein Gaffer)"
+      ],
+      "birth_nationality": "독일 (이집트 출생)",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942",
+      "start_year": 1942,
+      "end_year": 1942,
+      "theaters": [
+        "리비아",
+        "이집트 (카이로)"
+      ],
+      "operations": [
+        "살람 작전(Operation Salam)을 통해 리비아 사막을 횡단해 영국령 이집트 카이로에 잠입(콘도르 작전).",
+        "무용수 헤크메트 파미와 이집트 민족주의자(훗날 대통령 안와르 사다트 포함)와 접촉해 영국 제8군 동향과 롬멜 아프리카 군단을 위한 첩보 수집을 시도했으나 방만한 생활과 무전기 고장·영국군 해독으로 조기 발각."
+      ],
+      "outcome": "1942년 7월 카이로에서 영국군에 체포되어 종전까지 수감. 켄 폴릿의 소설 《레베카의 열쇠》 실제 모델. 1999년 별세.",
+      "aliases": [
+        "요하네스 에플러",
+        "Johannes Eppler",
+        "Kondor",
+        "(가명: Hussein Gaffer)",
+        "Abwehr",
+        "Operation Salam",
+        "살람 작전",
+        "콘도르 작전"
+      ],
+      "photo_search_keywords": [
+        "Johannes Eppler World War II",
+        "Johannes Eppler portrait",
+        "Johannes Eppler"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-004",
+      "seq": 4,
+      "anchor_id": "tb-de-23-004",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-004",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "라슬로 알마시",
+      "name_original": "László Almásy",
+      "latin_name": "László Almásy",
+      "codenames": [],
+      "birth_nationality": "헝가리",
+      "affiliation_agency": "독일 압베어 (독일 공군 배속)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1942",
+      "start_year": 1941,
+      "end_year": 1942,
+      "theaters": [
+        "북아프리카 (리비아·이집트 사막)"
+      ],
+      "operations": [
+        "사하라 사막 탐험가 출신으로, 1942년 5~6월 압베어의 '살람 작전(Operation Salam)'을 직접 지휘.",
+        "영국군 트럭으로 위장한 차량으로 리비아에서 이집트 아시우트까지 사막 약 2,000km 이상을 횡단해 요하네스 에플러 등 첩보원 2명을 침투시키고 무사 귀환(롬멜로부터 철십자훈장 수훈)."
+      ],
+      "outcome": "영화·소설 《잉글리시 페이션트》의 모티브가 된 실존 인물. 전후 헝가리 인민법원에서 무죄 선고 후 이집트 사막연구소 초대 소장으로 임명되었으나 1951년 별세.",
+      "aliases": [
+        "라슬로 알마시",
+        "László Almásy",
+        "Operation Salam",
+        "살람 작전"
+      ],
+      "photo_search_keywords": [
+        "László Almásy World War II",
+        "László Almásy portrait",
+        "László Almásy"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-005",
+      "seq": 5,
+      "anchor_id": "tb-de-23-005",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-005",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "발터 셸렌베르크",
+      "name_original": "Walter Schellenberg",
+      "latin_name": "Walter Schellenberg",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 SD / RSHA (제6국 해외정보국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "독일",
+        "네덜란드",
+        "유럽 전역"
+      ],
+      "operations": [
+        "1939년 11월 네덜란드 국경에서 영국 MI6 요원 2명을 유인 납치한 '벤로 사건(Venlo Incident)'을 지휘.",
+        "베를린 고급 사교장 도청 공작('살롱 키티'), 터키 '키케로 작전', 소련 후방 공작(체펠린 작전) 등을 총괄.",
+        "1944년 압베어 해체 후 독일 해외정보기구를 통합 장악."
+      ],
+      "outcome": "종전 직전 힘러의 대서방 단독 강화 공작에 관여. 뉘른베르크 후속 재판(외무부 재판)에서 징역 6년 선고 후 1950년 병보석, 1952년 이탈리아에서 별세.",
+      "aliases": [
+        "발터 셸렌베르크",
+        "Walter Schellenberg",
+        "SD",
+        "RSHA",
+        "MI6",
+        "키케로 작전",
+        "체펠린 작전"
+      ],
+      "photo_search_keywords": [
+        "Walter Schellenberg World War II",
+        "Walter Schellenberg portrait",
+        "Walter Schellenberg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-006",
+      "seq": 6,
+      "anchor_id": "tb-de-23-006",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-006",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "헤르만 기스커스",
+      "name_original": "Hermann Giskes",
+      "latin_name": "Hermann Giskes",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (네덜란드 방첩과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1942~1944",
+      "start_year": 1942,
+      "end_year": 1944,
+      "theaters": [
+        "네덜란드 (헤이그)"
+      ],
+      "operations": [
+        "제2차 세계대전 독일 최고의 방첩 성공 사례로 꼽히는 '북극 작전(Operation Nordpol / 영국명 Englandspiel)'을 주도.",
+        "체포한 영국 SOE 무전사를 역이용해 약 20개월간 런던 SOE 본부를 완벽히 속이며 침투한 연합군 요원 50여 명과 막대한 무기·폭약 투하 물자를 고스란히 생포·노획."
+      ],
+      "outcome": "종전 후 연합군에 체포되어 심문을 받았으나 전쟁범죄 혐의 없이 1947년 석방. 전후 서독 겔렌 조직(BND 전신)에서 활동 후 1977년 별세.",
+      "aliases": [
+        "헤르만 기스커스",
+        "Hermann Giskes",
+        "Operation Nordpol",
+        "SOE",
+        "북극 작전"
+      ],
+      "photo_search_keywords": [
+        "Hermann Giskes World War II",
+        "Hermann Giskes portrait",
+        "Hermann Giskes"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-007",
+      "seq": 7,
+      "anchor_id": "tb-de-23-007",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-007",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "게오르크 요한 다슈",
+      "name_original": "George John Dasch",
+      "latin_name": "George John Dasch",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (Abwehr II)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942",
+      "start_year": 1942,
+      "end_year": 1942,
+      "theaters": [
+        "미국 (뉴욕",
+        "워싱턴 D.C.)"
+      ],
+      "operations": [
+        "1942년 6월 독일 U보트를 타고 미국 롱아일랜드와 플로리다 해안에 상륙해 알루미늄 공장·수력발전소·철도 파괴를 노린 '파스토리우스 작전(Operation Pastorius)' 1조 조장.",
+        "그러나 상륙 직후 나치 체제에 대한 환멸로 동료 에른스트 부르거와 함께 FBI에 자진 신고해 공작원 8명 전원이 체포됨."
+      ],
+      "outcome": "군사재판에서 8명 모두 사형을 선고받았으나 수사 협조 공로로 다슈(30년형)와 부르거(종신형)만 감형(나머지 6명 처형). 1948년 사면 후 독일 추방, 1992년 별세.",
+      "aliases": [
+        "게오르크 요한 다슈",
+        "George John Dasch",
+        "Abwehr",
+        "Operation Pastorius",
+        "파스토리우스 작전"
+      ],
+      "photo_search_keywords": [
+        "George John Dasch World War II",
+        "George John Dasch portrait",
+        "George John Dasch"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-008",
+      "seq": 8,
+      "anchor_id": "tb-de-23-008",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-008",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "빌헬름 카나리스",
+      "name_original": "Wilhelm Canaris",
+      "latin_name": "Wilhelm Canaris",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "독일 압베어 (국방군 정보국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1935~1944",
+      "start_year": 1935,
+      "end_year": 1944,
+      "theaters": [
+        "독일 (베를린)",
+        "스페인",
+        "이탈리아"
+      ],
+      "operations": [
+        "독일 국방군 군사정보국(Abwehr) 국장으로 유럽·북아프리카·미주 첩보망을 총괄.",
+        "동시에 열렬한 반히틀러 세력의 비호자로서 스페인의 추축국 참전을 은밀히 저지하고, 할리나 시만스카 등을 통해 연합국 측에 나치 내부 동향과 군사 계획을 직간접적으로 전달."
+      ],
+      "outcome": "1944년 2월 압베어 부진과 SS와의 권력 투쟁으로 해임. 7월 20일 히틀러 암살 미수 사건 연루가 밝혀져 1945년 4월 9일 플로센뷔르크 수용소에서 교수형.",
+      "aliases": [
+        "빌헬름 카나리스",
+        "Wilhelm Canaris",
+        "Abwehr"
+      ],
+      "photo_search_keywords": [
+        "Wilhelm Canaris World War II",
+        "Wilhelm Canaris portrait",
+        "Wilhelm Canaris"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-DE-23-009",
+      "seq": 9,
+      "anchor_id": "tb-de-23-009",
+      "doc_id": "DE_23-espionage-agents",
+      "doc_path": "content/track_b_countries/germany/23-espionage-agents.md",
+      "wiki_url": "?doc=germany/23-espionage-agents#tb-de-23-009",
+      "country_code": "DE",
+      "country_slug": "germany",
+      "country_ko": "독일",
+      "camp": "추축국",
+      "name_ko": "베라 에릭센",
+      "name_original": "Vera Eriksen / Vera von Schalburg",
+      "latin_name": "Vera von Schalburg",
+      "codenames": [],
+      "birth_nationality": "러시아계 독일인",
+      "affiliation_agency": "독일 압베어 (Abwehr)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940",
+      "start_year": 1940,
+      "end_year": 1940,
+      "theaters": [
+        "영국 (스코틀랜드)"
+      ],
+      "operations": [
+        "독일의 영국 본토 상륙 준비(바다사자 작전) 일환인 '레나 작전(Operation Lena)'에 투입되어 1940년 9월 수상비행기로 스코틀랜드 해안에 상륙.",
+        "상륙 당일 어설픈 위장(영국 화폐·배급표 오류, 독일 억양)으로 즉각 체포됨."
+      ],
+      "outcome": "함께 상륙한 남성 요원 2명은 처형되었으나 베라 에릭센은 처형 기록 없이 영국 당국에 의해 억류 후 종전 뒤 행적이 비공개 처리됨(일각의 MI5 협조설은 미확인).",
+      "aliases": [
+        "베라 에릭센",
+        "Vera Eriksen / Vera von Schalburg",
+        "Vera Eriksen",
+        "Vera von Schalburg",
+        "Abwehr",
+        "Operation Lena",
+        "바다사자 작전",
+        "레나 작전"
+      ],
+      "photo_search_keywords": [
+        "Vera von Schalburg World War II",
+        "Vera von Schalburg portrait",
+        "Vera von Schalburg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "DE_07-combat-personnel",
+    "DE_08-political-personnel",
+    "DE_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 독일 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:독일",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [
+      {
+        "item": "베라 에릭센 종전 후 행적",
+        "views": "처형 기록 없음 vs 영국 MI5 협조설(미확인)",
+        "analysis": "영국 보안국(MI5) 일부 기록 미공개 및 2차 문헌 간 추정 차이"
+      }
+    ],
+    "unresolved_tasks": [
+      "ESP-DE-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-DE-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

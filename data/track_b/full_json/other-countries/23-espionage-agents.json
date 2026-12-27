@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "OT_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "OT",
+    "slug": "other-countries",
+    "name_ko": "기타_주요국",
+    "name_en": "Other Allied Countries (Poland / Republic of China)",
+    "camp": "연합국",
+    "in_core_index": false,
+    "major_agencies": "폴란드 국내군(AK)·망명정부, 중화민국 군통국·중통국",
+    "major_theaters": "폴란드·독일·상하이·중국 본토",
+    "representative_operations": "아우슈비츠 잠입(필레츠키 보고서), 유럽 대서양 방벽 정찰, 중미합작소(SACO)"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/other-countries/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/other-countries/23-espionage-agents.json",
+    "wiki_doc": "other-countries/23-espionage-agents",
+    "wiki_url": "?doc=other-countries/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "기타_주요국",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "8001be1f3fe5ce20"
+  },
+  "stats": {
+    "total_agents": 6,
+    "single_agents": 5,
+    "double_or_triple_agents": 0,
+    "intelligence_chiefs": 1
+  },
+  "agents": [
+    {
+      "entity_id": "TB-OT-23-001",
+      "seq": 1,
+      "anchor_id": "tb-ot-23-001",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-001",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "비톨트 필레츠키",
+      "name_original": "Witold Pilecki",
+      "latin_name": "Witold Pilecki",
+      "codenames": [
+        "Tomasz Serafiński",
+        "(수용소 번호 4859)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 국내군(AK) (비밀폴란드군 TAP)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "폴란드 (아우슈비츠",
+        "바르샤바)"
+      ],
+      "operations": [
+        "1940년 9월 나치 강제수용소 실태를 조사하고 내부 저항 조직을 결성하기 위해 자진 체포되어 아우슈비츠 수용소에 잠입.",
+        "2년 반 동안 수용소 내 지하 첩보망(ZOW)을 구축해 1941년부터 나치의 유대인·포로 대량 학살을 알리는 최초의 종합 보고서('필레츠키 보고서')를 연합국에 송신.",
+        "1943년 4월 극적으로 탈출해 바르샤바 봉기(1944)에 참전."
+      ],
+      "outcome": "종전 후 폴란드 공산정권의 실태를 망명정부에 보고하다 1947년 체포되어 간첩 누명으로 고문 후 1948년 5월 처형. 1990년 복권, 2006년 폴란드 최고 훈장 추서.",
+      "aliases": [
+        "비톨트 필레츠키",
+        "Witold Pilecki",
+        "Tomasz Serafiński",
+        "(수용소 번호 4859)",
+        "AK"
+      ],
+      "photo_search_keywords": [
+        "Witold Pilecki World War II",
+        "Witold Pilecki portrait",
+        "Witold Pilecki"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-002",
+      "seq": 2,
+      "anchor_id": "tb-ot-23-002",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-002",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "카지미에시 레스키",
+      "name_original": "Kazimierz Leski",
+      "latin_name": "Kazimierz Leski",
+      "codenames": [
+        "Bradl",
+        "(위장: 독일군 소장)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 국내군(AK) (정보국 제2부)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "폴란드",
+        "독일",
+        "프랑스",
+        "스페인"
+      ],
+      "operations": [
+        "유창한 독일어·프랑스어·네덜란드어 실력을 바탕으로 독일 국방군 소장('율리우스 폰 할만' 등)으로 위장해 점령지 유럽을 25회 이상 횡단.",
+        "폴란드와 런던 망명정부 간 비밀 통신 루트를 개척하고, 동부전선 독일군 부대 편제·수송 현황 및 프랑스 대서양 방벽 도면 등 특급 군사 기밀 수집."
+      ],
+      "outcome": "바르샤바 봉기 참전 후 포로 탈출에 성공했으나, 종전 뒤 폴란드 공산정권에 의해 사형수 방에서 7년 복역 후 1956년 복권. 2000년 별세.",
+      "aliases": [
+        "카지미에시 레스키",
+        "Kazimierz Leski",
+        "Bradl",
+        "(위장: 독일군 소장)",
+        "AK"
+      ],
+      "photo_search_keywords": [
+        "Kazimierz Leski World War II",
+        "Kazimierz Leski portrait",
+        "Kazimierz Leski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-003",
+      "seq": 3,
+      "anchor_id": "tb-ot-23-003",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-003",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "할리나 시만스카",
+      "name_original": "Halina Szymańska",
+      "latin_name": "Halina Szymańska",
+      "codenames": [
+        "Halina Czarnowska"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 정보부 / 영국 MI6 연계",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1944",
+      "start_year": 1940,
+      "end_year": 1944,
+      "theaters": [
+        "스위스",
+        "이탈리아"
+      ],
+      "operations": [
+        "전전 주독 폴란드 무관의 부인으로, 독일 압베어 국장 빌헬름 카나리스 제독과 연합국(영국 MI6·폴란드 망명정부)을 잇는 핵심 비밀 연락책으로 활동.",
+        "1940년 4월 독일의 서유럽(프랑스·베네룩스) 침공 계획과 1941년 봄 이탈리아 비밀 접선에서 독일의 소련 침공(바르바로사 작전) 임박 정보를 연합국에 전달."
+      ],
+      "outcome": "종전 후 영국 런던에 정착하여 안데르스 장군 참모장 카지미에시 비시니오프스키 장군과 재혼. 1989년 별세.",
+      "aliases": [
+        "할리나 시만스카",
+        "Halina Szymańska",
+        "Halina Czarnowska",
+        "MI6",
+        "바르바로사 작전"
+      ],
+      "photo_search_keywords": [
+        "Halina Szymańska World War II",
+        "Halina Szymańska portrait",
+        "Halina Szymańska"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-004",
+      "seq": 4,
+      "anchor_id": "tb-ot-23-004",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-004",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "얀 카르스키",
+      "name_original": "Jan Karski / 본명 Jan Kozielewski",
+      "latin_name": "Jan Kozielewski",
+      "codenames": [
+        "Witold"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "폴란드 망명정부 (지하 국가 특사)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1944",
+      "start_year": 1939,
+      "end_year": 1944,
+      "theaters": [
+        "폴란드",
+        "영국",
+        "미국"
+      ],
+      "operations": [
+        "폴란드 지하국가(PPP)의 핵심 연락 특사로 점령지 폴란드와 런던 망명정부를 오가며 비밀 문서를 전달.",
+        "1942년 바르샤바 게토와 이즈비차(Izbica) 이송 수용소에 잠입해 나치의 유대인 절멸 실태를 직접 목격.",
+        "런던과 워싱턴으로 탈출해 영국 외무장관 앤서니 이든과 미국 루스벨트 대통령에게 홀로코스트 중단 개입을 직접 보고('카르스키 보고서')."
+      ],
+      "outcome": "종전 후 미국 조지타운대 교수로 재직. 이스라엘 '열방의 의인' 선정 및 2012년 미국 대통령 자유훈장 추서. 2000년 별세.",
+      "aliases": [
+        "얀 카르스키",
+        "Jan Karski / 본명 Jan Kozielewski",
+        "Jan Karski",
+        "Jan Kozielewski",
+        "Witold"
+      ],
+      "photo_search_keywords": [
+        "Jan Kozielewski World War II",
+        "Jan Kozielewski portrait",
+        "Jan Kozielewski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-005",
+      "seq": 5,
+      "anchor_id": "tb-ot-23-005",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-005",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "다이리",
+      "name_original": "戴笠 / Dai Li",
+      "latin_name": "Dai Li",
+      "codenames": [
+        "중국의 히믈러",
+        "(외신 별칭)"
+      ],
+      "birth_nationality": "중화민국 (중국)",
+      "affiliation_agency": "국민정부 군사위원회 조사통계국(군통국) 국장",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1937~1946",
+      "start_year": 1937,
+      "end_year": 1946,
+      "theaters": [
+        "중국 (충칭",
+        "상하이",
+        "점령지)"
+      ],
+      "operations": [
+        "장제스 직속 정보기관 군통국(Juntong)을 이끌며 중일전쟁·태평양전쟁 기간 일본 점령지 항일 첩보·암살·방첩 공작 총괄.",
+        "1943년 미국 해군(밀턴 마일스)과 '중미합작소(SACO)'를 설립해 태평양 미 함대에 중국 연안 기상·일본군 함선·항공기 이동 정보를 제공하고 유격전 수행."
+      ],
+      "outcome": "종전 직후인 1946년 3월 난징 인근에서 탑승 항공기 추락 사고로 사망.",
+      "aliases": [
+        "다이리",
+        "戴笠 / Dai Li",
+        "戴笠",
+        "Dai Li",
+        "중국의 히믈러",
+        "(외신 별칭)",
+        "SACO"
+      ],
+      "photo_search_keywords": [
+        "Dai Li World War II",
+        "Dai Li portrait",
+        "Dai Li"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-OT-23-006",
+      "seq": 6,
+      "anchor_id": "tb-ot-23-006",
+      "doc_id": "OT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/other-countries/23-espionage-agents.md",
+      "wiki_url": "?doc=other-countries/23-espionage-agents#tb-ot-23-006",
+      "country_code": "OT",
+      "country_slug": "other-countries",
+      "country_ko": "기타_주요국",
+      "camp": "연합국",
+      "name_ko": "정핑루",
+      "name_original": "鄭蘋如 / Zheng Pingru",
+      "latin_name": "Zheng Pingru",
+      "codenames": [],
+      "birth_nationality": "중화민국 (중국·일본 혼혈)",
+      "affiliation_agency": "중화민국 국민당 중앙조사통계국(중통국)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1937~1940",
+      "start_year": 1937,
+      "end_year": 1940,
+      "theaters": [
+        "중국 (상하이)"
+      ],
+      "operations": [
+        "유창한 일본어와 상하이 사교계 인맥을 바탕으로 항일 첩보 활동에 투신해 일본 점령지 정보 수집.",
+        "1939년 12월 왕징웨이 친일 괴뢰정권의 비밀경찰 '76호' 수장 딩모춘(丁默邨)에게 접근해 모피 상점으로 유인, 암살 공작을 실행했으나 딩모춘이 경계를 눈치채고 도주하면서 실패."
+      ],
+      "outcome": "사건 직후 체포되어 모진 심문 끝에도 배후 조직을 발설하지 않고 1940년 2월 상하이 교외에서 22세 나이로 비밀 총살. 장아이링 소설·영화 《색, 계》의 실존 모델.",
+      "aliases": [
+        "정핑루",
+        "鄭蘋如 / Zheng Pingru",
+        "鄭蘋如",
+        "Zheng Pingru"
+      ],
+      "photo_search_keywords": [
+        "Zheng Pingru World War II",
+        "Zheng Pingru portrait",
+        "Zheng Pingru"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 기타_주요국 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:기타_주요국",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [],
+    "unresolved_tasks": [
+      "ESP-OT-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-OT-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

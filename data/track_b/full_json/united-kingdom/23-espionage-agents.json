@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "GB_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "GB",
+    "slug": "united-kingdom",
+    "name_ko": "영국",
+    "name_en": "United Kingdom",
+    "camp": "연합국",
+    "in_core_index": true,
+    "major_agencies": "MI5, MI6, SOE (더블 크로스 시스템)",
+    "major_theaters": "서유럽·프랑스·영국 본토",
+    "representative_operations": "포티튜드 작전(노르망디 기만), 더블 크로스, SOE 프랑스 공작"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/united-kingdom/23-espionage-agents.json",
+    "wiki_doc": "united-kingdom/23-espionage-agents",
+    "wiki_url": "?doc=united-kingdom/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "영국",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "de284ac242f4bfb2"
+  },
+  "stats": {
+    "total_agents": 10,
+    "single_agents": 5,
+    "double_or_triple_agents": 4,
+    "intelligence_chiefs": 1
+  },
+  "agents": [
+    {
+      "entity_id": "TB-GB-23-001",
+      "seq": 1,
+      "anchor_id": "tb-gb-23-001",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-001",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "후안 푸홀 가르시아",
+      "name_original": "Juan Pujol García",
+      "latin_name": "Juan Pujol García",
+      "codenames": [
+        "Garbo (영국)",
+        "Arabel (독일)"
+      ],
+      "birth_nationality": "스페인",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "스페인",
+        "포르투갈",
+        "영국"
+      ],
+      "operations": [
+        "포티튜드 작전(Operation Fortitude): 가공의 첩보망(요원 27명)을 꾸며 연합군 주력이 파드칼레(Pas-de-Calais)로 상륙한다고 독일군을 기만.",
+        "노르망디 상륙(D-Day) 이후에도 독일 기갑사단의 이동을 지연시켜 상륙 교두보 확보에 결정적 기여."
+      ],
+      "outcome": "종전 후 양국에서 모두 훈장 수훈(영국 MBE, 독일 철십자훈장). 1949년 사망 위장 후 베네수엘라에서 은거하다 1988년 별세.",
+      "aliases": [
+        "후안 푸홀 가르시아",
+        "Juan Pujol García",
+        "Garbo (영국)",
+        "Garbo",
+        "Arabel (독일)",
+        "Arabel",
+        "MI5",
+        "Operation Fortitude",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Juan Pujol García World War II",
+        "Juan Pujol García portrait",
+        "Juan Pujol García"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-002",
+      "seq": 2,
+      "anchor_id": "tb-gb-23-002",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-002",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "두슈코 포포프",
+      "name_original": "Duško Popov",
+      "latin_name": "Duško Popov",
+      "codenames": [
+        "Tricycle (영국)",
+        "Ivan (독일)"
+      ],
+      "birth_nationality": "유고슬라비아 (세르비아)",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "리스본",
+        "영국",
+        "미국"
+      ],
+      "operations": [
+        "더블 크로스 시스템(Double Cross System) 핵심 요원으로 활동하며 포티튜드 작전 기만 정보 제공.",
+        "1941년 8월 독일 압베어가 하와이 진주만 관련 질의서를 건넨 사실을 미 FBI에 보고하며 진주만 공습 가능성을 사전 경고(당시 FBI는 미반영)."
+      ],
+      "outcome": "영국 대영제국 훈장(OBE) 수훈. 이언 플레밍의 '제임스 본드' 모델 중 한 명으로 알려짐. 1981년 프랑스에서 별세.",
+      "aliases": [
+        "두슈코 포포프",
+        "Duško Popov",
+        "Tricycle (영국)",
+        "Tricycle",
+        "Ivan (독일)",
+        "Ivan",
+        "MI5",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Duško Popov World War II",
+        "Duško Popov portrait",
+        "Duško Popov"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-003",
+      "seq": 3,
+      "anchor_id": "tb-gb-23-003",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-003",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "에디 채프먼",
+      "name_original": "Eddie Chapman",
+      "latin_name": "Eddie Chapman",
+      "codenames": [
+        "Zigzag (영국)",
+        "Fritz (독일)"
+      ],
+      "birth_nationality": "영국",
+      "affiliation_agency": "영국 MI5 (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1942~1945",
+      "start_year": 1942,
+      "end_year": 1945,
+      "theaters": [
+        "영국",
+        "포르투갈",
+        "노르웨이"
+      ],
+      "operations": [
+        "영국 저지섬 수감 중 독일에 포섭된 뒤 영국에 자수하여 이중스파이로 전환.",
+        "1943년 드 하빌랜드(de Havilland) 항공기 공장 폭파를 위장 연출해 독일의 절대적 신임 획득.",
+        "1944년 V-1 비행폭탄의 런던 탄착점을 의도적으로 오보하여 영국 민간인 피해를 경감."
+      ],
+      "outcome": "독일 철십자훈장 수훈 및 MI5로부터 사면·보상금 수령. 1997년 영국에서 별세.",
+      "aliases": [
+        "에디 채프먼",
+        "Eddie Chapman",
+        "Zigzag (영국)",
+        "Zigzag",
+        "Fritz (독일)",
+        "Fritz",
+        "MI5"
+      ],
+      "photo_search_keywords": [
+        "Eddie Chapman World War II",
+        "Eddie Chapman portrait",
+        "Eddie Chapman"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-004",
+      "seq": 4,
+      "anchor_id": "tb-gb-23-004",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-004",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "로만 체르니아프스키",
+      "name_original": "Roman Czerniawski",
+      "latin_name": "Roman Czerniawski",
+      "codenames": [
+        "Brutus (영국)",
+        "Hubert (독일)"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "영국 MI5 (전 폴란드·프랑스 첩보망)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스",
+        "영국"
+      ],
+      "operations": [
+        "프랑스 점령지 초기 연합국 핵심 첩보망 '인터알리에(Interallié)'를 창설·운영.",
+        "독일 압베어에 체포된 뒤 역공작 요원으로 영국에 파견되었으나 즉시 MI5에 협조.",
+        "포티튜드 작전에서 가상의 미 제1집단군(FUSAG) 참모 장교로 위장해 결정적 기만 정보를 송신."
+      ],
+      "outcome": "종전 후 영국에 정착하여 폴란드 망명정부에서 활동. 1985년 런던에서 별세.",
+      "aliases": [
+        "로만 체르니아프스키",
+        "Roman Czerniawski",
+        "Brutus (영국)",
+        "Brutus",
+        "Hubert (독일)",
+        "Hubert",
+        "MI5",
+        "FUSAG",
+        "포티튜드 작전"
+      ],
+      "photo_search_keywords": [
+        "Roman Czerniawski World War II",
+        "Roman Czerniawski portrait",
+        "Roman Czerniawski"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-005",
+      "seq": 5,
+      "anchor_id": "tb-gb-23-005",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-005",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "누르 이나야트 칸",
+      "name_original": "Noor Inayat Khan",
+      "latin_name": "Noor Inayat Khan",
+      "codenames": [
+        "Madeleine"
+      ],
+      "birth_nationality": "영국 (인도·미국계)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943",
+      "start_year": 1943,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 (파리)"
+      ],
+      "operations": [
+        "나치 점령 프랑스에 파견된 최초의 여성 SOE 무전사.",
+        "파리 '프로스퍼(Prosper)' 첩보망이 게슈타포에 일망타진된 상황에서도 귀환을 거부하고 홀로 남아 3개월간 런던 본부와의 유일한 무선 통신망을 유지."
+      ],
+      "outcome": "1943년 10월 밀고로 체포되어 가혹한 고문에도 기밀을 함구. 1944년 9월 다하우 강제수용소에서 총살. 사후 영국 조지 십자훈장 추서.",
+      "aliases": [
+        "누르 이나야트 칸",
+        "Noor Inayat Khan",
+        "Madeleine",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Noor Inayat Khan World War II",
+        "Noor Inayat Khan portrait",
+        "Noor Inayat Khan"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-006",
+      "seq": 6,
+      "anchor_id": "tb-gb-23-006",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-006",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "낸시 웨이크",
+      "name_original": "Nancy Wake",
+      "latin_name": "Nancy Wake",
+      "codenames": [
+        "White Mouse",
+        "(하얀 쥐)"
+      ],
+      "birth_nationality": "뉴질랜드 (호주·영국)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (마르세유",
+        "오베르뉴)"
+      ],
+      "operations": [
+        "전쟁 초기 마르세유에서 연합군 조종사 탈출 조직(Pat Line) 지원 후 영국으로 탈출해 SOE 합류.",
+        "1944년 4월 프랑스 오베르뉴에 낙하산 침투, 약 7,000명 규모의 마키(Maquis) 유격대를 무장·지휘.",
+        "노르망디 상륙 전후 독일군 통신선·보급로 파괴 및 게슈타포 본부 습격 지휘."
+      ],
+      "outcome": "게슈타포 수배 1순위(현상금 500만 프랑)였으나 끝까지 생존. 조지 메달·프랑스 레지옹 도뇌르 등 다수 수훈. 2011년 별세.",
+      "aliases": [
+        "낸시 웨이크",
+        "Nancy Wake",
+        "White Mouse",
+        "(하얀 쥐)",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Nancy Wake World War II",
+        "Nancy Wake portrait",
+        "Nancy Wake"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-007",
+      "seq": 7,
+      "anchor_id": "tb-gb-23-007",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-007",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "오데트 샘슨",
+      "name_original": "Odette Sansom Hallowes",
+      "latin_name": "Odette Sansom Hallowes",
+      "codenames": [
+        "Lise"
+      ],
+      "birth_nationality": "프랑스 / 영국",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942~1943",
+      "start_year": 1942,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 남부 (칸",
+        "안시)"
+      ],
+      "operations": [
+        "SOE '스핀들(Spindle)' 첩보망의 연락책으로 프랑스 남부에 잠입해 저항군 거점 확보 및 무기 투하 지점 선정 임무 수행.",
+        "1943년 4월 체포 당시 함께 붙잡힌 상관 피터 처칠을 보호하기 위해 자신이 처칠 총리의 친척이자 지휘관이라고 허위 자백해 시간을 벌음."
+      ],
+      "outcome": "게슈타포의 잔혹한 고문(발톱 적출, 인두 고문)을 견디고 라벤스브뤼크 수용소에서 생존. 여성 최초 조지 십자훈장 생존 수훈자. 1995년 별세.",
+      "aliases": [
+        "오데트 샘슨",
+        "Odette Sansom Hallowes",
+        "Lise",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Odette Sansom Hallowes World War II",
+        "Odette Sansom Hallowes portrait",
+        "Odette Sansom Hallowes"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-008",
+      "seq": 8,
+      "anchor_id": "tb-gb-23-008",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-008",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "크리스티나 스카르베크",
+      "name_original": "Krystyna Skarbek / Christine Granville",
+      "latin_name": "Christine Granville",
+      "codenames": [
+        "Pauline"
+      ],
+      "birth_nationality": "폴란드",
+      "affiliation_agency": "영국 SOE",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "헝가리",
+        "폴란드",
+        "이집트",
+        "프랑스"
+      ],
+      "operations": [
+        "영국 SOE에서 가장 오래 활동한 여성 요원 중 한 명(처칠이 가장 아낀 첩보원으로 알려짐).",
+        "1940~1941년 헝가리·폴란드 국경을 스키로 넘나들며 독일의 바르바로사 작전 준비 정황 등 첩보를 영국에 전달.",
+        "1944년 프랑스 남부 베르코르(Vercors)에 투입되어 드라군 작전(Operation Dragoon) 지원 및 체포된 동료 지휘관들을 대담한 협상으로 구출."
+      ],
+      "outcome": "영국 조지 메달·OBE 및 프랑스 크루아 드 게르 수훈. 1952년 런던에서 스토커의 흉기에 피살.",
+      "aliases": [
+        "크리스티나 스카르베크",
+        "Krystyna Skarbek / Christine Granville",
+        "Krystyna Skarbek",
+        "Christine Granville",
+        "Pauline",
+        "SOE",
+        "Operation Dragoon",
+        "바르바로사 작전",
+        "드라군 작전"
+      ],
+      "photo_search_keywords": [
+        "Christine Granville World War II",
+        "Christine Granville portrait",
+        "Christine Granville"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-009",
+      "seq": 9,
+      "anchor_id": "tb-gb-23-009",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-009",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "베라 앳킨스",
+      "name_original": "Vera Atkins",
+      "latin_name": "Vera Atkins",
+      "codenames": [],
+      "birth_nationality": "루마니아계 영국인",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (런던 본부)"
+      ],
+      "operations": [
+        "SOE F-섹션 정보장교로서 프랑스 점령지에 침투한 요원 400여 명(여성 요원 39명 포함)의 선발·훈련·파견·보안 점검을 총괄.",
+        "누르 이나야트 칸, 오데트 샘슨, 바이올렛 사보 등의 작전 지원을 담당."
+      ],
+      "outcome": "종전 후 독일에 직접 파견되어 실종된 SOE 여성 요원들의 행방과 처형 진상을 규명하고 나치 전범 재판에 증언. 2000년 별세.",
+      "aliases": [
+        "베라 앳킨스",
+        "Vera Atkins",
+        "SOE",
+        "등의 작전"
+      ],
+      "photo_search_keywords": [
+        "Vera Atkins World War II",
+        "Vera Atkins portrait",
+        "Vera Atkins"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-GB-23-010",
+      "seq": 10,
+      "anchor_id": "tb-gb-23-010",
+      "doc_id": "GB_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-kingdom/23-espionage-agents.md",
+      "wiki_url": "?doc=united-kingdom/23-espionage-agents#tb-gb-23-010",
+      "country_code": "GB",
+      "country_slug": "united-kingdom",
+      "country_ko": "영국",
+      "camp": "연합국",
+      "name_ko": "펄 위더링턴",
+      "name_original": "Pearl Witherington",
+      "latin_name": "Pearl Witherington",
+      "codenames": [
+        "Pauline",
+        "(후기 Marie)"
+      ],
+      "birth_nationality": "영국 (프랑스 출생)",
+      "affiliation_agency": "영국 SOE (F-섹션)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1944",
+      "start_year": 1943,
+      "end_year": 1944,
+      "theaters": [
+        "프랑스 중부 (앵드르)"
+      ],
+      "operations": [
+        "1943년 9월 낙하산 침투 후 지휘관 체포로 위기에 처한 '레슬러(Wrestler)' 저항망을 인수해 마키 유격대 3,500여 명을 직접 지휘.",
+        "노르망디 상륙 전후 독일군 철도망을 800회 이상 파괴하고, 1944년 9월 독일군 18,000명의 항복을 유도하는 데 기여."
+      ],
+      "outcome": "군사 훈장 대신 민간 MBE 제의를 거절(전투 임무 강조)했다가 후일 CBE 및 2006년 공수휘장 수여. 2008년 별세.",
+      "aliases": [
+        "펄 위더링턴",
+        "Pearl Witherington",
+        "Pauline",
+        "(후기 Marie)",
+        "SOE"
+      ],
+      "photo_search_keywords": [
+        "Pearl Witherington World War II",
+        "Pearl Witherington portrait",
+        "Pearl Witherington"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "GB_07-combat-personnel",
+    "GB_08-political-personnel",
+    "GB_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 영국 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:영국",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [
+      {
+        "item": "후안 푸홀(Garbo) 가공 첩보망 규모",
+        "views": "요원 27명(통설)",
+        "analysis": "시기별 가공 하위 요원 편제 변동에 따른 집계 차이(TNA KV 2 파일 대조 필요)"
+      }
+    ],
+    "unresolved_tasks": [
+      "ESP-GB-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-GB-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

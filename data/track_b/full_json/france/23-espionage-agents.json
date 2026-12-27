@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "FR_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "FR",
+    "slug": "france",
+    "name_ko": "프랑스",
+    "name_en": "France",
+    "camp": "연합국",
+    "in_core_index": true,
+    "major_agencies": "제2국(Deuxième Bureau), BCRA, 레지스탕스 첩보망",
+    "major_theaters": "프랑스 본토·북아프리카·영국",
+    "representative_operations": "알리앙스(노아의 방주) 첩보망, CND 대서양 방벽 정찰, 토치 작전 지원"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/france/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/france/23-espionage-agents.json",
+    "wiki_doc": "france/23-espionage-agents",
+    "wiki_url": "?doc=france/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "프랑스",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "fe1d4050d237070c"
+  },
+  "stats": {
+    "total_agents": 7,
+    "single_agents": 2,
+    "double_or_triple_agents": 1,
+    "intelligence_chiefs": 4
+  },
+  "agents": [
+    {
+      "entity_id": "TB-FR-23-001",
+      "seq": 1,
+      "anchor_id": "tb-fr-23-001",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-001",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "마리-마들렌 푸르카드",
+      "name_original": "Marie-Madeleine Fourcade",
+      "latin_name": "Marie-Madeleine Fourcade",
+      "codenames": [
+        "Hérisson",
+        "(고슴도치)"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "알리앙스 첩보망 (Alliance / 영국 MI6 연계)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 전역",
+        "영국"
+      ],
+      "operations": [
+        "3,000여 명 규모의 프랑스 최대 지하 첩보망 '알리앙스(독일명 노아의 방주)'를 이끈 유일한 여성 총책임자.",
+        "1944년 노르망디 해안 독일군 방어 진지를 정밀하게 기록한 길이 17m 규모의 지도를 확보해 연합군에 전달.",
+        "독일 페네뮌데 기지의 V-1·V-2 로켓 개발 정보와 독일 잠수함 기지 동향 보고."
+      ],
+      "outcome": "게슈타포에 두 차례 체포되었으나 탈출에 성공해 생존. 전후 생존 저항군·유가족 지원 및 클라우스 바르비 전범 재판 증언. 1989년 별세.",
+      "aliases": [
+        "마리-마들렌 푸르카드",
+        "Marie-Madeleine Fourcade",
+        "Hérisson",
+        "(고슴도치)",
+        "MI6"
+      ],
+      "photo_search_keywords": [
+        "Marie-Madeleine Fourcade World War II",
+        "Marie-Madeleine Fourcade portrait",
+        "Marie-Madeleine Fourcade"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-002",
+      "seq": 2,
+      "anchor_id": "tb-fr-23-002",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-002",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "조세핀 베이커",
+      "name_original": "Josephine Baker",
+      "latin_name": "Josephine Baker",
+      "codenames": [],
+      "birth_nationality": "미국 출생 (프랑스 귀화)",
+      "affiliation_agency": "프랑스 제2국 / 자유프랑스 정보부",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1945",
+      "start_year": 1939,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스",
+        "포르투갈",
+        "모로코"
+      ],
+      "operations": [
+        "세계적 가수·무용수 신분을 활용해 파리 주재 이탈리아·일본 대사관 파티에 참석해 외교관들로부터 추축국 기밀을 수집.",
+        "독일군 상륙정 배치·비행장·항만 정보를 보이지 않는 잉크로 악보에 적거나 속옷에 숨겨 국경 검문을 통과(팬들의 사인 요청으로 검문 무력화).",
+        "북아프리카 모로코에서 해안·조수·방어 정보를 수집해 1942년 토치 작전(Operation Torch)을 지원."
+      ],
+      "outcome": "프랑스 레지옹 도뇌르 및 크루아 드 게르 수훈. 1975년 별세. 2021년 흑인 여성 최초로 프랑스 국가 영웅 묘지 '팡테옹(Panthéon)'에 안장.",
+      "aliases": [
+        "조세핀 베이커",
+        "Josephine Baker",
+        "Operation Torch",
+        "토치 작전"
+      ],
+      "photo_search_keywords": [
+        "Josephine Baker World War II",
+        "Josephine Baker portrait",
+        "Josephine Baker"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-003",
+      "seq": 3,
+      "anchor_id": "tb-fr-23-003",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-003",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "질베르 르노",
+      "name_original": "Gilbert Renault",
+      "latin_name": "Gilbert Renault",
+      "codenames": [
+        "Rémy"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA (CND 첩보망)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (점령지 전역)",
+        "영국"
+      ],
+      "operations": [
+        "드골의 자유프랑스 정보국(BCRA) 산하 핵심 첩보 조직 '노트르담 동맹(Confrérie Notre-Dame, CND)'을 창설.",
+        "브륀발(Bruneval) 독일 레이더 기지 기습 작전 정보 제공, 독일 전함 샤른호르스트·그나이제나우 이동 추적.",
+        "노르망디 대서양 방벽(Atlantic Wall) 독일군 요새 배치도를 입수해 런던에 전달."
+      ],
+      "outcome": "프랑스 해방 훈장(Compagnon de la Libération) 수훈. 전후 저항운동 회고록 다수 집필. 1984년 별세.",
+      "aliases": [
+        "질베르 르노",
+        "Gilbert Renault",
+        "Rémy",
+        "BCRA",
+        "CND",
+        "기습 작전"
+      ],
+      "photo_search_keywords": [
+        "Gilbert Renault World War II",
+        "Gilbert Renault portrait",
+        "Gilbert Renault"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-004",
+      "seq": 4,
+      "anchor_id": "tb-fr-23-004",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-004",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "장 물랭",
+      "name_original": "Jean Moulin",
+      "latin_name": "Jean Moulin",
+      "codenames": [
+        "Max",
+        "Rex"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 / 전국저항평의회(CNR)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1943",
+      "start_year": 1941,
+      "end_year": 1943,
+      "theaters": [
+        "프랑스 (리옹",
+        "남부·북부 전역)"
+      ],
+      "operations": [
+        "1942년 1월 런던에서 드골의 특명을 받고 낙하산으로 프랑스에 잠입해 분열되어 있던 좌·우파 지하 저항·첩보 조직을 '전국저항평의회(CNR)'로 통합.",
+        "자유프랑스 본부(BCRA)와 프랑스 본토 저항망 간의 무선 통신·자금·무기 보급 체계를 구축."
+      ],
+      "outcome": "1943년 6월 리옹 근교 칼뤼르에서 밀고로 게슈타포(클라우스 바르비)에 체포되어 모진 고문 끝에도 침묵을 지키다 독일 이송 중 순국. 1964년 팡테옹 이장.",
+      "aliases": [
+        "장 물랭",
+        "Jean Moulin",
+        "Max",
+        "Rex",
+        "CNR",
+        "BCRA"
+      ],
+      "photo_search_keywords": [
+        "Jean Moulin World War II",
+        "Jean Moulin portrait",
+        "Jean Moulin"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-005",
+      "seq": 5,
+      "anchor_id": "tb-fr-23-005",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-005",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "앙드레 드와브랭",
+      "name_original": "André Dewavrin",
+      "latin_name": "André Dewavrin",
+      "codenames": [
+        "Colonel Passy"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA (중앙정보행동국 국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1945",
+      "start_year": 1940,
+      "end_year": 1945,
+      "theaters": [
+        "영국 (런던)",
+        "프랑스"
+      ],
+      "operations": [
+        "1940년 샤를 드골의 지시로 자유프랑스 정보기관 BCRA(중앙정보행동국)를 창설하고 종전까지 핵심 지휘관으로 활동.",
+        "본토에 수백 개의 첩보·사보타주·탈출 네트워크를 구축하고 영국 MI6·SOE와의 연합 공작 조율.",
+        "1943년 직접 프랑스에 잠입해 '아르케부즈-브뤼마르' 임무를 수행하고 북부 저항 조직을 통합."
+      ],
+      "outcome": "프랑스 해방 훈장 및 레지옹 도뇌르 수훈. 종전 후 DGER(현 DGSE 전신) 국장 역임. 1998년 별세.",
+      "aliases": [
+        "앙드레 드와브랭",
+        "André Dewavrin",
+        "Colonel Passy",
+        "BCRA",
+        "MI6"
+      ],
+      "photo_search_keywords": [
+        "André Dewavrin World War II",
+        "André Dewavrin portrait",
+        "André Dewavrin"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-006",
+      "seq": 6,
+      "anchor_id": "tb-fr-23-006",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-006",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "마틸드 카레",
+      "name_original": "Mathilde Carré",
+      "latin_name": "Mathilde Carré",
+      "codenames": [
+        "La Chatte",
+        "(암고양이)"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "인터알리에 → 독일 압베어 → 영국 MI5",
+      "spy_type": "삼중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1940~1942",
+      "start_year": 1940,
+      "end_year": 1942,
+      "theaters": [
+        "프랑스 (파리)",
+        "영국"
+      ],
+      "operations": [
+        "로만 체르니아프스키와 함께 프랑스 초기 저항 첩보망 '인터알리에'를 운영하며 큰 활약을 보임.",
+        "1941년 11월 독일 압베어(후고 블라이허)에 체포되자 생존을 위해 즉각 변절, 조직원 수십 명을 밀고하고 독일 측의 역무전 공작에 가담.",
+        "이후 영국으로 건너가 MI5에 자수하며 다시 이중·삼중 공작을 시도했으나 영국이 신뢰하지 않고 구금."
+      ],
+      "outcome": "종전 후 프랑스로 송환되어 1949년 반역죄로 사형 선고 후 종신형 감형. 1954년 석방 후 회고록을 남기고 2007년 별세.",
+      "aliases": [
+        "마틸드 카레",
+        "Mathilde Carré",
+        "La Chatte",
+        "(암고양이)",
+        "MI5"
+      ],
+      "photo_search_keywords": [
+        "Mathilde Carré World War II",
+        "Mathilde Carré portrait",
+        "Mathilde Carré"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-FR-23-007",
+      "seq": 7,
+      "anchor_id": "tb-fr-23-007",
+      "doc_id": "FR_23-espionage-agents",
+      "doc_path": "content/track_b_countries/france/23-espionage-agents.md",
+      "wiki_url": "?doc=france/23-espionage-agents#tb-fr-23-007",
+      "country_code": "FR",
+      "country_slug": "france",
+      "country_ko": "프랑스",
+      "camp": "연합국",
+      "name_ko": "피에르 브로솔레트",
+      "name_original": "Pierre Brossolette",
+      "latin_name": "Pierre Brossolette",
+      "codenames": [
+        "Pedro",
+        "Brumaire"
+      ],
+      "birth_nationality": "프랑스",
+      "affiliation_agency": "자유프랑스 BCRA",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1944",
+      "start_year": 1941,
+      "end_year": 1944,
+      "theaters": [
+        "프랑스",
+        "영국"
+      ],
+      "operations": [
+        "언론인·교수 출신으로 파리 CND 첩보망에서 활동한 뒤 런던 BCRA 부국장급 핵심 요원으로 발탁.",
+        "1943년 앙드레 드와브랭(파시 대령)과 함께 '아르케부즈-브뤼마르(Arquebuse-Brumaire)' 임무로 프랑스 북부에 잠입해 파괴된 레지스탕스 첩보·통신망을 재건."
+      ],
+      "outcome": "1944년 2월 영국 귀환선 난파로 체포되어 파리 게슈타포 본부에서 고문을 받다 기밀 누설을 막기 위해 5층 창문에서 투신 자결. 2015년 팡테옹 이장.",
+      "aliases": [
+        "피에르 브로솔레트",
+        "Pierre Brossolette",
+        "Pedro",
+        "Brumaire",
+        "BCRA",
+        "CND"
+      ],
+      "photo_search_keywords": [
+        "Pierre Brossolette World War II",
+        "Pierre Brossolette portrait",
+        "Pierre Brossolette"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "FR_07-combat-personnel",
+    "FR_08-political-personnel",
+    "FR_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 프랑스 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:프랑스",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [],
+    "unresolved_tasks": [
+      "ESP-FR-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-FR-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

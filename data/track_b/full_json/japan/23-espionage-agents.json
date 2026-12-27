@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "JP_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "JP",
+    "slug": "japan",
+    "name_ko": "일본",
+    "name_en": "Japan",
+    "camp": "추축국",
+    "in_core_index": true,
+    "major_agencies": "해군 군령부 제3부, 육군 참모본부·특무기관(F기관 등)",
+    "major_theaters": "하와이·미국 본토·중국·동남아시아",
+    "representative_operations": "진주만 공습 사전 정탐, F기관 말레이·인도 공작, 만주·화북 모략"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/japan/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/japan/23-espionage-agents.json",
+    "wiki_doc": "japan/23-espionage-agents",
+    "wiki_url": "?doc=japan/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "일본",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "04b25eab5442b509"
+  },
+  "stats": {
+    "total_agents": 7,
+    "single_agents": 5,
+    "double_or_triple_agents": 0,
+    "intelligence_chiefs": 2
+  },
+  "agents": [
+    {
+      "entity_id": "TB-JP-23-001",
+      "seq": 1,
+      "anchor_id": "tb-jp-23-001",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-001",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "요시카와 다케오",
+      "name_original": "吉川猛夫 / Takeo Yoshikawa",
+      "latin_name": "Takeo Yoshikawa",
+      "codenames": [
+        "모리무라 다다시",
+        "(森村正, 위장 신분)"
+      ],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 해군성 군령부 제3부(정보부)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941",
+      "start_year": 1941,
+      "end_year": 1941,
+      "theaters": [
+        "미국 하와이 (오아후섬)"
+      ],
+      "operations": [
+        "일본 외무성 서기관으로 위장해 1941년 3월 호놀룰루 일본 총영사관에 부임.",
+        "관광 보트·택시·고지대 식당(슌초로) 등을 이용해 진주만 내 미 태평양함대 전함·항공모함 정박 위치, 방어망, 비행장 경비 패턴을 매일 정밀 관찰.",
+        "1941년 12월 7일 진주만 공습(하와이 작전) 직전까지 정박 구역 좌표('폭탄 플롯')를 도쿄에 암호 타전해 기습 성공에 결정적 역할."
+      ],
+      "outcome": "진주만 공습 당일 FBI에 억류되었으나 증거를 사전 소각해 외교관 신분으로 1942년 8월 일본 송환(전쟁 중 정체 미발각). 전후 불우한 말년을 보내다 1993년 별세.",
+      "aliases": [
+        "요시카와 다케오",
+        "吉川猛夫 / Takeo Yoshikawa",
+        "吉川猛夫",
+        "Takeo Yoshikawa",
+        "모리무라 다다시",
+        "(森村正, 위장 신분)",
+        "하와이 작전"
+      ],
+      "photo_search_keywords": [
+        "Takeo Yoshikawa World War II",
+        "Takeo Yoshikawa portrait",
+        "Takeo Yoshikawa"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-002",
+      "seq": 2,
+      "anchor_id": "tb-jp-23-002",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-002",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "가와시마 요시코",
+      "name_original": "川島芳子 / 본명 愛新覺羅顯玗",
+      "latin_name": "Yoshiko Kawashima",
+      "codenames": [
+        "금벽휘 (金壁輝)",
+        "동양의 마타하리"
+      ],
+      "birth_nationality": "청나라 황족 (일본 국적·귀화)",
+      "affiliation_agency": "일본 관동군 특무기관",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1931~1945",
+      "start_year": 1931,
+      "end_year": 1945,
+      "theaters": [
+        "중국 (상하이",
+        "톈진",
+        "만주)"
+      ],
+      "operations": [
+        "청나라 숙친왕의 딸로 일본인 가와시마 나니와의 양녀가 되어 일본군 특무 공작원으로 활동.",
+        "1931~1932년 톈진에 머물던 푸이(마지막 황제)와 황후 완룽을 만주로 탈출시켜 만주국 수립에 기여.",
+        "1932년 제1차 상하이 사변 발발의 도화선이 된 일본 승려 피습 사건 공작 및 화북·상하이 지역 첩보·선무 활동 가담."
+      ],
+      "outcome": "종전 후 1945년 베이핑에서 중국 국민정부에 체포되어 한간(반역죄) 혐의로 기소, 1948년 3월 총살형(사형 집행 진위 논란 일부 존재).",
+      "aliases": [
+        "가와시마 요시코",
+        "川島芳子 / 본명 愛新覺羅顯玗",
+        "川島芳子",
+        "愛新覺羅顯玗",
+        "금벽휘 (金壁輝)",
+        "금벽휘",
+        "동양의 마타하리"
+      ],
+      "photo_search_keywords": [
+        "Yoshiko Kawashima World War II",
+        "Yoshiko Kawashima portrait",
+        "Yoshiko Kawashima"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-003",
+      "seq": 3,
+      "anchor_id": "tb-jp-23-003",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-003",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "후지와라 이와이치",
+      "name_original": "藤原岩市 / Iwaichi Fujiwara",
+      "latin_name": "Iwaichi Fujiwara",
+      "codenames": [],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 육군 참모본부 'F기관(F Kikan)'",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "태국",
+        "말레이시아",
+        "싱가포르",
+        "버마"
+      ],
+      "operations": [
+        "1941년 일본 육군 참모본부 특수정보조직 'F기관(후지와라 기관)'을 창설·지휘.",
+        "태평양전쟁 개전 전후 말레이·수마트라 반식민지 조직(KMM) 및 영국군 소속 인도인 병사들을 포섭해 첩보·전선 교란 공작 전개.",
+        "싱가포르 함락 당시 투항 인도군을 규합해 '인도국민군(INA)' 창설의 토대를 마련하고 제15군 정보참모로 임팔 작전 등에 참여."
+      ],
+      "outcome": "전후 도쿄 전범재판 증인 출석 후 일본 육상자위대 제1사단장(육장)까지 역임. 1986년 별세.",
+      "aliases": [
+        "후지와라 이와이치",
+        "藤原岩市 / Iwaichi Fujiwara",
+        "藤原岩市",
+        "Iwaichi Fujiwara",
+        "임팔 작전"
+      ],
+      "photo_search_keywords": [
+        "Iwaichi Fujiwara World War II",
+        "Iwaichi Fujiwara portrait",
+        "Iwaichi Fujiwara"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-004",
+      "seq": 4,
+      "anchor_id": "tb-jp-23-004",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-004",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "벨발리 디킨슨",
+      "name_original": "Velvalee Dickinson",
+      "latin_name": "Velvalee Dickinson",
+      "codenames": [
+        "Doll Woman",
+        "(인형 여인)"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "일본 해군 정보부 (고용 요원)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1944",
+      "start_year": 1941,
+      "end_year": 1944,
+      "theaters": [
+        "미국 (뉴욕",
+        "서부 해안)"
+      ],
+      "operations": [
+        "뉴욕 매디슨가 고급 인형 가게 주인으로, 미국 서부 해안 여행을 통해 시애틀·샌프란시스코 해군 조선소의 미 함정 수리·이동 정보를 수집.",
+        "'인형 병원(해군 조선소)', '어망(대잠 방어망)', '파손된 시암 인형(피격 항공모함)' 등 인형 거래 편지로 위장한 스테가노그래피 암호 서신을 아르헨티나 경유 일본 측에 발송 시도."
+      ],
+      "outcome": "반송된 편지를 수상히 여긴 시민 제보와 FBI 암호 분석·타자기 감식으로 1944년 체포. 검열법 위반 유죄 인정으로 징역 10년 선고 후 1951년 가석방. 1980년 별세.",
+      "aliases": [
+        "벨발리 디킨슨",
+        "Velvalee Dickinson",
+        "Doll Woman",
+        "(인형 여인)"
+      ],
+      "photo_search_keywords": [
+        "Velvalee Dickinson World War II",
+        "Velvalee Dickinson portrait",
+        "Velvalee Dickinson"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-005",
+      "seq": 5,
+      "anchor_id": "tb-jp-23-005",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-005",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "베르나르트 퀸",
+      "name_original": "Bernard Otto Kuehn",
+      "latin_name": "Bernard Otto Kuehn",
+      "codenames": [],
+      "birth_nationality": "독일",
+      "affiliation_agency": "일본 해군 정보부 (고용 요원)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1935~1941",
+      "start_year": 1935,
+      "end_year": 1941,
+      "theaters": [
+        "미국 하와이 (오아후섬)"
+      ],
+      "operations": [
+        "전 독일 해군 장교 출신으로 1935년 하와이에 이주해 일본 총영사관의 자금을 받고 미 태평양함대 동향과 항만 경비를 정탐.",
+        "진주만 공습 직전 등불·창문 조명·라디오 광고를 활용한 함대 출항 신호 체계 구축을 일본 영사관에 제안했으나 실제 공습에는 미사용."
+      ],
+      "outcome": "진주만 공습 당일 미 육군 정보부·FBI에 체포되어 1942년 군사재판에서 사형 선고 후 징역 50년 감형. 1948년 독일로 추방.",
+      "aliases": [
+        "베르나르트 퀸",
+        "Bernard Otto Kuehn"
+      ],
+      "photo_search_keywords": [
+        "Bernard Otto Kuehn World War II",
+        "Bernard Otto Kuehn portrait",
+        "Bernard Otto Kuehn"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-006",
+      "seq": 6,
+      "anchor_id": "tb-jp-23-006",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-006",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "도이하라 겐지",
+      "name_original": "土肥原賢二 / Kenji Doihara",
+      "latin_name": "Kenji Doihara",
+      "codenames": [
+        "만주의 로렌스"
+      ],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 관동군 봉천 특무기관장",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1931~1945",
+      "start_year": 1931,
+      "end_year": 1945,
+      "theaters": [
+        "중국 (만주",
+        "화북",
+        "상하이)"
+      ],
+      "operations": [
+        "만주사변(1931)과 만주국 수립, 화북 분리 공작 등 중국 대륙 내 일본 육군의 대규모 모략·첩보·특무 공작을 주도.",
+        "1939년 상하이 왕징웨이 괴뢰정권의 악명 높은 비밀경찰 조직 '76호(딩모춘·리쓰췬)' 창설을 배후 지원하고 항일 지하망 와해 공작 지휘."
+      ],
+      "outcome": "종전 후 극동국제군사재판(도쿄 재판)에서 A급 전범으로 기소되어 사형 선고, 1948년 12월 23일 스가모 형무소에서 교수형.",
+      "aliases": [
+        "도이하라 겐지",
+        "土肥原賢二 / Kenji Doihara",
+        "土肥原賢二",
+        "Kenji Doihara",
+        "만주의 로렌스"
+      ],
+      "photo_search_keywords": [
+        "Kenji Doihara World War II",
+        "Kenji Doihara portrait",
+        "Kenji Doihara"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-JP-23-007",
+      "seq": 7,
+      "anchor_id": "tb-jp-23-007",
+      "doc_id": "JP_23-espionage-agents",
+      "doc_path": "content/track_b_countries/japan/23-espionage-agents.md",
+      "wiki_url": "?doc=japan/23-espionage-agents#tb-jp-23-007",
+      "country_code": "JP",
+      "country_slug": "japan",
+      "country_ko": "일본",
+      "camp": "추축국",
+      "name_ko": "마스부치 사헤이",
+      "name_original": "増淵佐平 / Sahei Masubuchi",
+      "latin_name": "Sahei Masubuchi",
+      "codenames": [],
+      "birth_nationality": "일본",
+      "affiliation_agency": "일본 육군 정보부 / F기관 협력",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "말레이시아",
+        "인도네시아 (수마트라)"
+      ],
+      "operations": [
+        "전쟁 전 말레이·수마트라 지역에서 상인으로 장기간 거주하며 현지 언어와 인맥을 구축.",
+        "1941~1942년 F기관에 합류해 수마트라 아체(Aceh) 지역 반네덜란드 세력을 포섭, 일본군 상륙 전 도로·교량 확보 및 네덜란드군 동향 첩보 수집 작전을 성공적으로 수행."
+      ],
+      "outcome": "일본군 수마트라 점령 후 현지 민정·정보 자문으로 활동. 종전 직후 1945년 9월 수마트라에서 자결.",
+      "aliases": [
+        "마스부치 사헤이",
+        "増淵佐平 / Sahei Masubuchi",
+        "増淵佐平",
+        "Sahei Masubuchi",
+        "수집 작전"
+      ],
+      "photo_search_keywords": [
+        "Sahei Masubuchi World War II",
+        "Sahei Masubuchi portrait",
+        "Sahei Masubuchi"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "JP_07-combat-personnel",
+    "JP_08-political-personnel",
+    "JP_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 일본 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:일본",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [
+      {
+        "item": "가와시마 요시코 사형 집행 진위",
+        "views": "1948년 3월 베이핑 총살형 공식 기록 vs 대역 처형·생존설",
+        "analysis": "공식 사형 집행 기록 외 일부 구술 증언에서 제기된 논란(1차 사법 문서 확인 필요)"
+      }
+    ],
+    "unresolved_tasks": [
+      "ESP-JP-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-JP-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

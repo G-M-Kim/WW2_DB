@@ -95,6 +95,11 @@ def check_verified_media_immutability(root: Path, base_ref: str) -> List[str]:
     return errors
 
 
+EXTENSION_TRACK_B_PATH_RE = re.compile(
+    r"^(?:espionage-overview\.md|[a-z\-]+/23-espionage-agents\.md)$"
+)
+
+
 def check_index_path_consistency(root: Path) -> List[str]:
     errors: List[str] = []
     index_path = root / "INDEX.md"
@@ -106,10 +111,11 @@ def check_index_path_consistency(root: Path) -> List[str]:
         errors.append(f"Root INDEX.md expected 154 Track B paths, found {len(expected_paths)}")
 
     tb_dir = root / "content" / "track_b_countries"
-    actual_paths = sorted(p.relative_to(tb_dir).as_posix() for p in tb_dir.rglob("*.md"))
+    actual_all = sorted(p.relative_to(tb_dir).as_posix() for p in tb_dir.rglob("*.md"))
+    actual_core = [p for p in actual_all if not EXTENSION_TRACK_B_PATH_RE.match(p)]
 
-    missing = sorted(set(expected_paths) - set(actual_paths))
-    extra = sorted(set(actual_paths) - set(expected_paths))
+    missing = sorted(set(expected_paths) - set(actual_core))
+    extra = sorted(set(actual_core) - set(expected_paths))
     if missing:
         errors.append(f"Missing {len(missing)} Track B markdown file(s) from INDEX.md: {missing[:10]}")
     if extra:

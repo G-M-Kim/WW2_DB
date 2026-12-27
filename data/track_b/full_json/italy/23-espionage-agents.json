@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "IT_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "IT",
+    "slug": "italy",
+    "name_ko": "이탈리아",
+    "name_en": "Italy",
+    "camp": "추축국",
+    "in_core_index": true,
+    "major_agencies": "SIM (군사정보부)",
+    "major_theaters": "로마·북아프리카·지중해·미국",
+    "representative_operations": "주이탈리아 미국 대사관 '블랙 코드' 탈취 및 해독(북아프리카 전역 지원)"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/italy/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/italy/23-espionage-agents.json",
+    "wiki_doc": "italy/23-espionage-agents",
+    "wiki_url": "?doc=italy/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "이탈리아",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "41e32f827ca300e2"
+  },
+  "stats": {
+    "total_agents": 5,
+    "single_agents": 2,
+    "double_or_triple_agents": 0,
+    "intelligence_chiefs": 3
+  },
+  "agents": [
+    {
+      "entity_id": "TB-IT-23-001",
+      "seq": 1,
+      "anchor_id": "tb-it-23-001",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-001",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "로리스 게라르디",
+      "name_original": "Loris Gherardi",
+      "latin_name": "Loris Gherardi",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1920~1943",
+      "start_year": 1920,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)"
+      ],
+      "operations": [
+        "1920년부터 주이탈리아 미국 대사관에 현지 직원으로 잠입해 있던 SIM 장기 고정간첩.",
+        "1941년 9월 야간에 미 대사관 육군무관실 금고를 열어 미군 최고 기밀 암호책 '블랙 코드(Black Code, Military Intelligence Code No. 11)'를 빼내 SIM 본부에서 촬영 후 원상 복구."
+      ],
+      "outcome": "미국 측이 침입 사실을 전혀 눈치채지 못해 약 10개월간 연합군 북아프리카 통신이 추축국에 완전 노출됨. 1943년 이탈리아 항복 이후 상세 행적은 기밀 유지.",
+      "aliases": [
+        "로리스 게라르디",
+        "Loris Gherardi",
+        "SIM"
+      ],
+      "photo_search_keywords": [
+        "Loris Gherardi World War II",
+        "Loris Gherardi portrait",
+        "Loris Gherardi"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-002",
+      "seq": 2,
+      "anchor_id": "tb-it-23-002",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-002",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "만프레디 탈라모",
+      "name_original": "Manfredi Talamo",
+      "latin_name": "Manfredi Talamo",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 방첩과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1943",
+      "start_year": 1940,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)"
+      ],
+      "operations": [
+        "1941년 9월 로리스 게라르디를 지휘해 주이탈리아 미국 대사관의 '블랙 코드' 암호책 탈취 작전을 완수.",
+        "카이로 주재 미군 무관 보너 펠러스(Bonner Fellers) 대령이 본국에 송신하는 영국 제8군 병력·보급·작전 암호 전문을 SIM이 실시간 해독해 독일 롬멜 아프리카 군단에 전달('Good Source')."
+      ],
+      "outcome": "1943년 9월 이탈리아 휴전 후 반파시스트 저항 활동에 가담했다가 독일군에 체포, 1944년 3월 로마 아르데아티네 동굴 학살(Fosse Ardeatine)에서 처형.",
+      "aliases": [
+        "만프레디 탈라모",
+        "Manfredi Talamo",
+        "SIM",
+        "탈취 작전"
+      ],
+      "photo_search_keywords": [
+        "Manfredi Talamo World War II",
+        "Manfredi Talamo portrait",
+        "Manfredi Talamo"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-003",
+      "seq": 3,
+      "anchor_id": "tb-it-23-003",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-003",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "체사레 아메",
+      "name_original": "Cesare Amé",
+      "latin_name": "Cesare Amé",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 부장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1940~1943",
+      "start_year": 1940,
+      "end_year": 1943,
+      "theaters": [
+        "이탈리아 (로마)",
+        "지중해 전역"
+      ],
+      "operations": [
+        "1940년 9월부터 1943년 8월까지 이탈리아 군사정보부(SIM) 총책임자로 재임.",
+        "미군 '블랙 코드' 탈취·해독 작전을 승인·총괄하여 가잘라 전투와 토브루크 함락 등 북아프리카 전역 추축국 정보 우위를 주도.",
+        "1943년 연합군 시칠리아 상륙 전 독일 측에 과장된 낙관론 대신 현실적 전력 열세를 경고하며 무솔리니 실각 과정에 간여."
+      ],
+      "outcome": "무솔리니 실각 직후 해임되어 야전 지휘관으로 전보되었다가 종전 후 생존, 회고록 《Guerra segreta in Italia》 집필. 1983년 별세.",
+      "aliases": [
+        "체사레 아메",
+        "Cesare Amé",
+        "SIM",
+        "해독 작전"
+      ],
+      "photo_search_keywords": [
+        "Cesare Amé World War II",
+        "Cesare Amé portrait",
+        "Cesare Amé"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-004",
+      "seq": 4,
+      "anchor_id": "tb-it-23-004",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-004",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "알베르토 라이스",
+      "name_original": "Alberto Lais",
+      "latin_name": "Alberto Lais",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 해군정보부 (주미 해군무관)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1940~1941",
+      "start_year": 1940,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (워싱턴 D.C.)"
+      ],
+      "operations": [
+        "미국 참전 직전 주미 이탈리아 대사관 해군무관으로 근무하며 미 해군 군함 이동 및 대영 군수 지원 선박 정보를 본국에 보고.",
+        "1941년 3월 미국 항구에 정박 중인 이탈리아 상선 28척의 미군 압수를 막기 위해 선원들에게 기관실 파괴(사보타주) 지령을 하달."
+      ],
+      "outcome": "사보타주 지령이 미 당국에 적발되어 1941년 4월 미국 정부로부터 기피인물(Persona non grata)로 지정돼 추방됨. 귀국 후 이탈리아 해군에서 복무, 1951년 별세.",
+      "aliases": [
+        "알베르토 라이스",
+        "Alberto Lais"
+      ],
+      "photo_search_keywords": [
+        "Alberto Lais World War II",
+        "Alberto Lais portrait",
+        "Alberto Lais"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-IT-23-005",
+      "seq": 5,
+      "anchor_id": "tb-it-23-005",
+      "doc_id": "IT_23-espionage-agents",
+      "doc_path": "content/track_b_countries/italy/23-espionage-agents.md",
+      "wiki_url": "?doc=italy/23-espionage-agents#tb-it-23-005",
+      "country_code": "IT",
+      "country_slug": "italy",
+      "country_ko": "이탈리아",
+      "camp": "추축국",
+      "name_ko": "에밀리오 팔델라",
+      "name_original": "Emilio Faldella",
+      "latin_name": "Emilio Faldella",
+      "codenames": [],
+      "birth_nationality": "이탈리아",
+      "affiliation_agency": "이탈리아 군사정보부 (SIM 대외정보 과장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1936~1943",
+      "start_year": 1936,
+      "end_year": 1943,
+      "theaters": [
+        "스페인",
+        "프랑스",
+        "이탈리아"
+      ],
+      "operations": [
+        "스페인 내전 참전 후 SIM 대외정보(공격첩보) 책임자로서 프랑스·지중해 방면 첩보망 구축 및 군사 정보 수집 지휘.",
+        "1940년 이탈리아의 대프랑스 참전 직전 알프스 전선과 지중해 영·프 해군 동향 첩보를 총괄했으며 이후 시칠리아 방어군 참모장으로 전출."
+      ],
+      "outcome": "종전 후 이탈리아군 장성(중장) 및 군사사학자로 활동하며 이탈리아 전쟁사·정보사 저술. 1975년 별세.",
+      "aliases": [
+        "에밀리오 팔델라",
+        "Emilio Faldella",
+        "SIM"
+      ],
+      "photo_search_keywords": [
+        "Emilio Faldella World War II",
+        "Emilio Faldella portrait",
+        "Emilio Faldella"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "IT_07-combat-personnel",
+    "IT_08-political-personnel",
+    "IT_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 이탈리아 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:이탈리아",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [
+      {
+        "item": "로리스 게라르디 1943년 이후 행적",
+        "views": "이탈리아 휴전 후 기밀 유지·불명확",
+        "analysis": "이탈리아 군사정보부(SIM) 전시 기록 소실 및 전후 비공개"
+      }
+    ],
+    "unresolved_tasks": [
+      "ESP-IT-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-IT-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}
