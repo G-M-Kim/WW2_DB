@@ -1,0 +1,535 @@
+{
+  "schema_version": "1.0.0",
+  "doc_id": "US_23-espionage-agents",
+  "track": "B",
+  "country": {
+    "code": "US",
+    "slug": "united-states",
+    "name_ko": "미국",
+    "name_en": "United States",
+    "camp": "연합국",
+    "in_core_index": true,
+    "major_agencies": "OSS (전략사무국), FBI 방첩, 미군 게릴라 첩보망",
+    "major_theaters": "프랑스·스위스·독일·필리핀·미국 본토",
+    "representative_operations": "선라이즈 작전, 제드버그 작전, 뒤켄 스파이단 와해, 알소스 연계"
+  },
+  "category": {
+    "no": "23",
+    "slug": "23-espionage-agents",
+    "name_ko": "주요 스파이 및 첩보 요원"
+  },
+  "paths": {
+    "markdown": "content/track_b_countries/united-states/23-espionage-agents.md",
+    "full_json": "data/track_b/full_json/united-states/23-espionage-agents.json",
+    "wiki_doc": "united-states/23-espionage-agents",
+    "wiki_url": "?doc=united-states/23-espionage-agents"
+  },
+  "source": {
+    "excel_file": "WW2_주요_스파이_국가별_총람.xlsx",
+    "sheet_name": "미국",
+    "generated_at": "2026-12-27T14:57:00Z",
+    "sha256_basis": "cleaned_markdown",
+    "sha256": "ff2792ef0ee685c1"
+  },
+  "stats": {
+    "total_agents": 10,
+    "single_agents": 6,
+    "double_or_triple_agents": 2,
+    "intelligence_chiefs": 2
+  },
+  "agents": [
+    {
+      "entity_id": "TB-US-23-001",
+      "seq": 1,
+      "anchor_id": "tb-us-23-001",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-001",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "버지니아 홀",
+      "name_original": "Virginia Hall",
+      "latin_name": "Virginia Hall",
+      "codenames": [
+        "Diane / Marie",
+        "(독일 별명: 절름발이 여인)"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "영국 SOE (1941~1943) → 미국 OSS (1944~1945)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "프랑스 (리옹",
+        "오트루아르)"
+      ],
+      "operations": [
+        "사냥 사고로 왼쪽 다리에 의족('커스버트')을 착용하고도 점령지 프랑스에 침투한 전설적 여성 첩보원.",
+        "리옹에서 저항군 연락망·탈출 루트를 구축하고, 1944년 OSS 소속으로 재침투해 유격대 1,500여 명을 훈련·지휘하며 교량 폭파·독일군 교란 작전 수행."
+      ],
+      "outcome": "게슈타포가 '연합군 스파이 중 가장 위험한 인물'로 지목했으나 끝내 체포되지 않음. 미국 민간인 여성 유일 수훈십자장(DSC) 수훈, 전후 CIA 창립 멤버. 1982년 별세.",
+      "aliases": [
+        "버지니아 홀",
+        "Virginia Hall",
+        "Diane / Marie",
+        "Diane",
+        "Marie",
+        "(독일 별명: 절름발이 여인)",
+        "SOE",
+        "OSS",
+        "교란 작전"
+      ],
+      "photo_search_keywords": [
+        "Virginia Hall World War II",
+        "Virginia Hall portrait",
+        "Virginia Hall"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-002",
+      "seq": 2,
+      "anchor_id": "tb-us-23-002",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-002",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "모 버그",
+      "name_original": "Morris 'Moe' Berg",
+      "latin_name": "Morris Moe Berg",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1943~1945",
+      "start_year": 1943,
+      "end_year": 1945,
+      "theaters": [
+        "이탈리아",
+        "스위스"
+      ],
+      "operations": [
+        "프린스턴·컬럼비아 로스쿨 출신 메이저리그 포수이자 다국어 능통자.",
+        "라르스(Larson) / 알소스(Alsos) 연계 작전에 투입되어 이탈리아 물리학자들로부터 독일 핵개발 현황을 탐문.",
+        "1944년 12월 스위스 취리히에서 독일 핵물리학자 베르너 하이젠베르크의 강연에 권총을 숨기고 잠입, 독일 원폭 개발 임박 시 암살할 임무를 띠었으나 미완성임을 확인하고 실행 중단."
+      ],
+      "outcome": "전시 공로로 미국 자유훈장 수여(본인은 비밀유지 이유로 수령 거절, 사후 여동생이 수령). 1972년 별세.",
+      "aliases": [
+        "모 버그",
+        "Morris 'Moe' Berg",
+        "OSS",
+        "연계 작전"
+      ],
+      "photo_search_keywords": [
+        "Morris Moe Berg World War II",
+        "Morris Moe Berg portrait",
+        "Morris Moe Berg"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-003",
+      "seq": 3,
+      "anchor_id": "tb-us-23-003",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-003",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "윌리엄 시볼드",
+      "name_original": "William G. Sebold",
+      "latin_name": "William G. Sebold",
+      "codenames": [
+        "Tramp",
+        "(가명: Harry Sawyer)"
+      ],
+      "birth_nationality": "독일계 미국인",
+      "affiliation_agency": "미국 FBI (독일 압베어 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1939~1941",
+      "start_year": 1939,
+      "end_year": 1941,
+      "theaters": [
+        "미국 (뉴욕)"
+      ],
+      "operations": [
+        "독일 방문 중 게슈타포의 협박으로 압베어 요원 훈련을 받은 뒤 미국 영사관에 자진 신고해 FBI 최초의 본격 이중스파이로 활동.",
+        "뉴욕에 FBI가 설치한 위장 사무실과 단파 무전국을 운영하며 독일 스파이들과의 접선을 모두 녹화·도청.",
+        "1941년 6월 미국 역사상 최대 간첩 검거 사건인 '뒤켄 스파이단(Duquesne Spy Ring)' 33명 일망타진에 결정적 역할."
+      ],
+      "outcome": "재판 핵심 증인으로 출석해 전원 유죄 판결을 이끌어낸 뒤 신분 보호 아래 새 이름으로 개명해 캘리포니아에서 은거. 1970년 별세.",
+      "aliases": [
+        "윌리엄 시볼드",
+        "William G. Sebold",
+        "Tramp",
+        "(가명: Harry Sawyer)",
+        "FBI"
+      ],
+      "photo_search_keywords": [
+        "William G. Sebold World War II",
+        "William G. Sebold portrait",
+        "William G. Sebold"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-004",
+      "seq": 4,
+      "anchor_id": "tb-us-23-004",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-004",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "프리츠 콜베",
+      "name_original": "Fritz Kolbe",
+      "latin_name": "Fritz Kolbe",
+      "codenames": [
+        "George Wood"
+      ],
+      "birth_nationality": "독일",
+      "affiliation_agency": "미국 OSS 정보원 (독일 외무부 침투)",
+      "spy_type": "이중스파이",
+      "is_double_or_triple": true,
+      "active_period": "1943~1945",
+      "start_year": 1943,
+      "end_year": 1945,
+      "theaters": [
+        "독일 (베를린)",
+        "스위스 (베른)"
+      ],
+      "operations": [
+        "나치에 반감을 품은 독일 외무부 고위 행정관으로, 외교 행낭을 이용해 스위스 베른의 미 OSS 지부장 앨런 덜레스에게 직접 접촉.",
+        "1943~1945년간 1,600여 건의 독일 최고기밀 전보(앙카라 '키케로' 침투 사실, V-1/V-2 로켓, Me 262 제트기, 노르망디 방어 계획 등)를 무보수로 제공."
+      ],
+      "outcome": "끝까지 발각되지 않고 생존. 종전 후 독일 내에서 한동안 배신자로 냉대받았으나 2004년 독일 외무부가 공식 명예 회복. 1971년 별세.",
+      "aliases": [
+        "프리츠 콜베",
+        "Fritz Kolbe",
+        "George Wood",
+        "OSS"
+      ],
+      "photo_search_keywords": [
+        "Fritz Kolbe World War II",
+        "Fritz Kolbe portrait",
+        "Fritz Kolbe"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-005",
+      "seq": 5,
+      "anchor_id": "tb-us-23-005",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-005",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "앨런 덜레스",
+      "name_original": "Allen W. Dulles",
+      "latin_name": "Allen W. Dulles",
+      "codenames": [
+        "Agent 110"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS (베른 지부장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1942~1945",
+      "start_year": 1942,
+      "end_year": 1945,
+      "theaters": [
+        "스위스 (베른)"
+      ],
+      "operations": [
+        "중립국 스위스 베른에서 유럽 대륙 OSS 첩보망을 총괄하며 독일 외무부 내부 정보원 프리츠 콜베를 포섭·운용.",
+        "독일 반히틀러 저항 세력(7월 20일 음모 관련 인사)과 비밀 접촉.",
+        "1945년 봄 '선라이즈 작전(Operation Sunrise)'을 주도해 북부 이탈리아 주둔 독일군(카를 볼프 SS 장군 등)의 조기 무조건 항복 협상을 타결."
+      ],
+      "outcome": "전후 CIA 제5대 국장(1953~1961)으로 취임해 냉전기 미국 정보계를 주도. 1969년 별세.",
+      "aliases": [
+        "앨런 덜레스",
+        "Allen W. Dulles",
+        "Agent 110",
+        "OSS",
+        "Operation Sunrise",
+        "선라이즈 작전"
+      ],
+      "photo_search_keywords": [
+        "Allen W. Dulles World War II",
+        "Allen W. Dulles portrait",
+        "Allen W. Dulles"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-006",
+      "seq": 6,
+      "anchor_id": "tb-us-23-006",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-006",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "에이미 엘리자베스 소프",
+      "name_original": "Amy Elizabeth Thorpe",
+      "latin_name": "Amy Elizabeth Thorpe",
+      "codenames": [
+        "Cynthia"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "영국 BSC / 미국 OSS 연계",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1938~1943",
+      "start_year": 1938,
+      "end_year": 1943,
+      "theaters": [
+        "폴란드",
+        "미국 (워싱턴 D.C.)"
+      ],
+      "operations": [
+        "영국 보안조정국(BSC)과 미국 OSS의 협조 아래 워싱턴 D.C. 주재 추축국·비시 프랑스 외교관을 상대로 미인계 및 공작 수행.",
+        "1941년 이탈리아 해군 암호책 탈취로 마타판 곶 해전 영국 해군 승리에 기여.",
+        "1942년 비시 프랑스 대사관 금고에서 해군 암호책을 촬영 탈취해 연합군의 북아프리카 상륙(토치 작전)을 지원."
+      ],
+      "outcome": "종전 후 프랑스 성(Château)에서 여생을 보내다 1963년 별세.",
+      "aliases": [
+        "에이미 엘리자베스 소프",
+        "Amy Elizabeth Thorpe",
+        "Cynthia",
+        "BSC",
+        "OSS",
+        "토치 작전"
+      ],
+      "photo_search_keywords": [
+        "Amy Elizabeth Thorpe World War II",
+        "Amy Elizabeth Thorpe portrait",
+        "Amy Elizabeth Thorpe"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-007",
+      "seq": 7,
+      "anchor_id": "tb-us-23-007",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-007",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "피터 오티즈",
+      "name_original": "Peter J. Ortiz",
+      "latin_name": "Peter J. Ortiz",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS / 미 해병대",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1944~1945",
+      "start_year": 1944,
+      "end_year": 1945,
+      "theaters": [
+        "북아프리카",
+        "프랑스 (사부아)"
+      ],
+      "operations": [
+        "프랑스 외인부대 경력을 바탕으로 OSS 특수작전 팀 '유니온(Union I·II)'을 지휘해 프랑스 알프스 사부아(Savoie) 지역에 낙하산 침투.",
+        "프랑스 마키(Maquis) 유격대에 대량의 무기를 보급·훈련하고 미 해병대 정복 차림으로 활동하며 독일군 주의를 분산, 드라군 작전 측면 엄호."
+      ],
+      "outcome": "1944년 8월 민간인 보복 학살을 막기 위해 독일군에 자진 투항해 포로수용소에서 종전 맞이함. 미 해군십자장 2회 수훈. 1988년 별세.",
+      "aliases": [
+        "피터 오티즈",
+        "Peter J. Ortiz",
+        "OSS",
+        "특수작전",
+        "드라군 작전"
+      ],
+      "photo_search_keywords": [
+        "Peter J. Ortiz World War II",
+        "Peter J. Ortiz portrait",
+        "Peter J. Ortiz"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-008",
+      "seq": 8,
+      "anchor_id": "tb-us-23-008",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-008",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "클레어 필립스",
+      "name_original": "Claire Phillips",
+      "latin_name": "Claire Phillips",
+      "codenames": [
+        "High Pockets"
+      ],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미군 필리핀 게릴라 첩보망",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1942~1944",
+      "start_year": 1942,
+      "end_year": 1944,
+      "theaters": [
+        "필리핀 (마닐라)"
+      ],
+      "operations": [
+        "일본군 점령하 마닐라에서 이탈리아계로 위장해 나이트클럽 '츠바키 클럽(Club Tsubaki)'을 운영하며 일본군 장교들로부터 함선·병력 이동 정보를 수집.",
+        "수집한 군사 기밀을 미군 게릴라(존 분 중령 지휘)에 전달하고, 카바나투안 포로수용소의 미군 포로들에게 의약품과 식량을 밀반입."
+      ],
+      "outcome": "1944년 5월 일본 헌병대(켐페이타이)에 체포되어 고문 후 사형 선고를 받았으나 감형되어 1945년 미군에 의해 구출. 미국 자유훈장 수훈. 1960년 별세.",
+      "aliases": [
+        "클레어 필립스",
+        "Claire Phillips",
+        "High Pockets"
+      ],
+      "photo_search_keywords": [
+        "Claire Phillips World War II",
+        "Claire Phillips portrait",
+        "Claire Phillips"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-009",
+      "seq": 9,
+      "anchor_id": "tb-us-23-009",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-009",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "밀드레드 하르낙",
+      "name_original": "Mildred Fish-Harnack",
+      "latin_name": "Mildred Fish-Harnack",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "베를린 반나치 저항망 ('붉은 악단' 베를린 그룹)",
+      "spy_type": "단일 요원",
+      "is_double_or_triple": false,
+      "active_period": "1939~1942",
+      "start_year": 1939,
+      "end_year": 1942,
+      "theaters": [
+        "독일 (베를린)"
+      ],
+      "operations": [
+        "독일인 경제학자 남편 아르비드 하르낙과 함께 베를린에서 반나치 저항·첩보 조직을 결성.",
+        "독일의 경제·군수 생산 계획과 대소 침공 임박 정보를 수집해 주독 미국 대사관과 소련 측에 전달하고 유대인·반체제 인사 탈출을 지원."
+      ],
+      "outcome": "1942년 9월 게슈타포에 체포되어 초기 징역 6년을 선고받았으나 히틀러가 직접 재심을 명령해 1943년 2월 단두대 처형(나치에 처형된 유일한 미국인 여성).",
+      "aliases": [
+        "밀드레드 하르낙",
+        "Mildred Fish-Harnack"
+      ],
+      "photo_search_keywords": [
+        "Mildred Fish-Harnack World War II",
+        "Mildred Fish-Harnack portrait",
+        "Mildred Fish-Harnack"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    },
+    {
+      "entity_id": "TB-US-23-010",
+      "seq": 10,
+      "anchor_id": "tb-us-23-010",
+      "doc_id": "US_23-espionage-agents",
+      "doc_path": "content/track_b_countries/united-states/23-espionage-agents.md",
+      "wiki_url": "?doc=united-states/23-espionage-agents#tb-us-23-010",
+      "country_code": "US",
+      "country_slug": "united-states",
+      "country_ko": "미국",
+      "camp": "연합국",
+      "name_ko": "윌리엄 도노반",
+      "name_original": "William J. 'Wild Bill' Donovan",
+      "latin_name": "William J. Wild Bill Donovan",
+      "codenames": [],
+      "birth_nationality": "미국",
+      "affiliation_agency": "미국 OSS (전략사무국 국장)",
+      "spy_type": "첩보 지휘관",
+      "is_double_or_triple": false,
+      "active_period": "1941~1945",
+      "start_year": 1941,
+      "end_year": 1945,
+      "theaters": [
+        "미국",
+        "유럽·아시아 전역"
+      ],
+      "operations": [
+        "1942년 미국 최초의 통합 대외정보·특수작전 기관인 OSS(전략사무국)를 창설하고 전 세계 첩보·사보타주·게릴라전 총괄.",
+        "제드버그 작전(Operation Jedburgh, 점령지 프랑스 후방 침투), 버마 101분견대, 유럽 대륙 지하 첩보망 구축을 지휘."
+      ],
+      "outcome": "전후 CIA 설립의 제도적 토대를 마련('미국 정보의 아버지'). 명예훈장·수훈십자장 등 미국 4대 최고 무공훈장 모두 수훈. 1959년 별세.",
+      "aliases": [
+        "윌리엄 도노반",
+        "William J. 'Wild Bill' Donovan",
+        "OSS",
+        "Operation Jedburgh",
+        "특수작전",
+        "제드버그 작전"
+      ],
+      "photo_search_keywords": [
+        "William J. Wild Bill Donovan World War II",
+        "William J. Wild Bill Donovan portrait",
+        "William J. Wild Bill Donovan"
+      ],
+      "verification_status": "pending_primary_source_audit"
+    }
+  ],
+  "cross_references": [
+    "US_07-combat-personnel",
+    "US_08-political-personnel",
+    "US_06-essential-technology"
+  ],
+  "verification": {
+    "status": "pending_primary_source_audit",
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "WW2 주요 스파이 국가별 총람 (WW2_주요_스파이_국가별_총람.xlsx, 미국 시트)",
+        "author": "WW2_Archive 초기 정리본",
+        "date": "2026-12-27",
+        "identifier": "sheet:미국",
+        "read_status_normalized": "2차 요약(1차 사료 대조 대기)"
+      }
+    ],
+    "discrepancies": [
+      {
+        "item": "프리츠 콜베 제공 기밀 전보 건수",
+        "views": "약 1,600여 건(통설)",
+        "analysis": "NARA RG 226 베른 지부 원문 문서 묶음 집계 기준에 따라 상이"
+      }
+    ],
+    "unresolved_tasks": [
+      "ESP-US-01: 1차 아카이브 사료 식별자(TNA/NARA/BA-MA/RGVA) 대조 및 출처 보강",
+      "ESP-US-02: media/entity_photos_espionage.yaml 인물 사진 수집 및 verified 검수"
+    ]
+  }
+}

@@ -11,6 +11,7 @@ const DATA_BASE = "./data";
 const CONTENT_BASE = "./content/track_b_countries";
 
 const COUNTRIES = [
+  { slug: "global", code: "GL", name: "통합 총람" },
   { slug: "germany", code: "DE", name: "독일" },
   { slug: "france", code: "FR", name: "프랑스" },
   { slug: "united-kingdom", code: "GB", name: "영국" },
@@ -18,6 +19,7 @@ const COUNTRIES = [
   { slug: "japan", code: "JP", name: "일본" },
   { slug: "italy", code: "IT", name: "이탈리아" },
   { slug: "soviet-union", code: "SU", name: "소련" },
+  { slug: "other-countries", code: "OT", name: "기타 주요국" },
 ];
 
 const COUNTRY_CODE_TO_SLUG = Object.fromEntries(COUNTRIES.map((c) => [c.code, c.slug]));
@@ -29,6 +31,7 @@ const CATEGORY_GROUPS = {
   society_geo: (n) => n >= 11 && n <= 15,
   facilities: (n) => n >= 16 && n <= 19,
   doctrine: (n) => n >= 20 && n <= 22,
+  espionage: (n) => n === 23,
 };
 
 const ALLOWED_TAGS = new Set([
@@ -128,8 +131,14 @@ function initTheme() {
 // ==================== Marked.js + Safe Sanitizer ====================
 
 function preprocessInternalRefs(mdBody) {
-  // Replace any CC_NN-slug reference inside [참조: ...] with clickable internal wiki links
-  return mdBody.replace(/\[참조:\s*([^\]]+)\]/g, (fullMatch, inner) => {
+  // 1) Replace relative links like [germany/23-espionage-agents.md](./germany/23-espionage-agents.md)
+  let out = mdBody.replace(/\[([^\]]+)\]\(\.\/([a-z\-]+\/\d{2}-[a-z0-9\-]+)\.md\)/gi, (full, label, target) => {
+    const cleanTarget = target.toLowerCase();
+    if (!STATE.docByPath.has(cleanTarget)) return full;
+    return `<a class="internal-ref" href="?doc=${encodeURIComponent(cleanTarget)}" data-doc-path="${escapeHtml(cleanTarget)}">↗ ${escapeHtml(label)}</a>`;
+  });
+  // 2) Replace any CC_NN-slug reference inside [참조: ...] with clickable internal wiki links
+  return out.replace(/\[참조:\s*([^\]]+)\]/g, (fullMatch, inner) => {
     let anyLinked = false;
     const rebuilt = inner.replace(/\b([A-Z]{2}_\d{2}-[a-z0-9\-]+)\b/gi, (tok) => {
       const targetPath = resolveDocRefToPath(tok);
@@ -198,7 +207,7 @@ function sanitizeNodeTree(rootEl) {
           continue;
         }
         if (name === "data-doc-path") {
-          if (!/^[a-z\-]+\/\d{2}-[a-z0-9\-]+$/.test(val)) {
+          if (!/^[a-z0-9\-]+(?:\/[a-z0-9\-]+)?$/.test(val)) {
             node.removeAttribute(attr.name);
           }
           continue;
@@ -602,10 +611,17 @@ async function openDocument(docPathOrId, anchor = "", pushHistory = true) {
 
   // Render header
   const headerEl = document.getElementById("docHeader");
+  const overviewPill =
+    doc.category_no === "23" && canonicalPath !== "espionage-overview" && STATE.docByPath.has("espionage-overview")
+      ? `<a class="internal-ref" href="?doc=espionage-overview" data-doc-path="espionage-overview">↗ 첩보 요원 전체 총람 (8개국 64명)</a>`
+      : "";
   headerEl.innerHTML = `
     <div class="doc-breadcrumb">
       <span>${escapeHtml(doc.country_name)} (${escapeHtml(doc.country_code)}) / ${escapeHtml(doc.category_no)} ${escapeHtml(doc.category_name)}</span>
-      <button id="copyDeepLinkBtn" class="copy-link-btn" type="button">🔗 링크 복사</button>
+      <div style="display:flex;gap:0.4rem;align-items:center;">
+        ${overviewPill}
+        <button id="copyDeepLinkBtn" class="copy-link-btn" type="button">🔗 링크 복사</button>
+      </div>
     </div>
     <h1 class="doc-main-title">${escapeHtml(doc.title)}</h1>
     <div class="doc-meta-row">
@@ -626,6 +642,15 @@ async function openDocument(docPathOrId, anchor = "", pushHistory = true) {
         setTimeout(() => (btn.textContent = "🔗 링크 복사"), 1500);
       }
     } catch (_) {}
+  });
+
+  headerEl.querySelectorAll("a.internal-ref[data-doc-path]").forEach((linkEl) => {
+    linkEl.addEventListener("click", (ev) => {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      ev.preventDefault();
+      const target = linkEl.getAttribute("data-doc-path");
+      if (target) openDocument(target, "", true);
+    });
   });
 
   renderSupplements(doc);
@@ -658,6 +683,17 @@ async function openDocument(docPathOrId, anchor = "", pushHistory = true) {
         ev.preventDefault();
         const target = linkEl.getAttribute("data-doc-path");
         if (target) openDocument(target, "", true);
+      });
+    });
+
+    // Wire in-page #anchor links (e.g. espionage summary table -> #tb-gb-23-001)
+    articleEl.querySelectorAll('a[href^="#"]').forEach((linkEl) => {
+      linkEl.addEventListener("click", (ev) => {
+        const hashId = (linkEl.getAttribute("href") || "").slice(1);
+        if (!hashId) return;
+        ev.preventDefault();
+        updateUrl(canonicalPath, hashId, true);
+        scrollToAnchor(hashId);
       });
     });
 
@@ -767,7 +803,18 @@ function renderExplorerAndSearch() {
       if (STATE.activeCountry && e.country_slug !== STATE.activeCountry) continue;
       const groupFn = CATEGORY_GROUPS[STATE.activeGroup] || CATEGORY_GROUPS.all;
       if (!groupFn(parseInt(e.category_no, 10))) continue;
-      const hay = normalizeQuery([e.name, e.native_name, e.doc_id, e.country_name].join(" "));
+      const hay = normalizeQuery(
+        [
+          e.name,
+          e.native_name,
+          e.doc_id,
+          e.country_name,
+          e.affiliation_agency || "",
+          e.spy_type || "",
+          (e.codenames || []).join(" "),
+          (e.aliases || []).join(" "),
+        ].join(" ")
+      );
       const directHit = hay.includes(primary);
       const synHit = !directHit && synonymOnlyTerms.some((t) => hay.includes(t));
       if (directHit || synHit) {

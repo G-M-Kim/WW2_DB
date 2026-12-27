@@ -35,7 +35,161 @@ REPO_ROOT = WIKI_DIR.parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+from pipelines.common.markdown_utils import parse_yaml_frontmatter, sha256_short
 from pipelines.common.supplements import load_supplements
+
+EXT_COUNTRY_KO = {
+    "germany": "독일",
+    "france": "프랑스",
+    "united-kingdom": "영국",
+    "united-states": "미국",
+    "japan": "일본",
+    "italy": "이탈리아",
+    "soviet-union": "소련",
+    "other-countries": "기타 주요국",
+}
+
+EXT_COUNTRY_CODE = {
+    "germany": "DE",
+    "france": "FR",
+    "united-kingdom": "GB",
+    "united-states": "US",
+    "japan": "JP",
+    "italy": "IT",
+    "soviet-union": "SU",
+    "other-countries": "OT",
+}
+
+
+def merge_espionage_extension_into_index(
+    repo_root: Path,
+    index_data: Dict[str, Any],
+    photos_payload: Dict[str, Any],
+) -> Dict[str, Any]:
+    """Idempotently scan & merge Category 23 (espionage) docs + 64 agents into wiki_search_index."""
+    tb_dir = repo_root / "content" / "track_b_countries"
+    agents_path = repo_root / "data" / "track_b" / "entities" / "espionage_agents.json"
+
+    agents_list: List[Dict[str, Any]] = []
+    if agents_path.exists():
+        agents_raw = json.loads(agents_path.read_text(encoding="utf-8"))
+        agents_list = agents_raw.get("entities", [])
+
+    agents_by_doc: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for ag in agents_list:
+        agents_by_doc[ag.get("doc_id", "")].append(ag)
+
+    docs = list(index_data.get("documents", []))
+    entities = list(index_data.get("entities", []))
+    doc_idx_by_id = {d.get("doc_id"): i for i, d in enumerate(docs)}
+    ent_idx_by_id = {e.get("entity_id"): i for i, e in enumerate(entities)}
+    photos_by_entity = photos_payload.get("by_entity", {})
+
+    # 1. Scan espionage-overview.md + */23-espionage-agents.md
+    ext_md_files: List[Path] = []
+    ov = tb_dir / "espionage-overview.md"
+    if ov.exists():
+        ext_md_files.append(ov)
+    ext_md_files.extend(sorted(tb_dir.rglob("23-espionage-agents.md")))
+
+    ext_doc_count = 0
+    for md_path in ext_md_files:
+        raw_md = md_path.read_text(encoding="utf-8")
+        meta, body = parse_yaml_frontmatter(raw_md)
+        rel_path = md_path.relative_to(tb_dir).as_posix()
+        is_overview = rel_path == "espionage-overview.md"
+        country_slug = "global" if is_overview else md_path.parent.name
+        country_code = str(meta.get("country_code") or EXT_COUNTRY_CODE.get(country_slug, "GL"))
+        country_name = str(meta.get("country_ko") or EXT_COUNTRY_KO.get(country_slug, "전체"))
+        doc_id = str(meta.get("doc_id") or (f"{country_code}_23-espionage-agents" if not is_overview else "GLOBAL_23-espionage-overview"))
+
+        headings = [m.group(1).strip() for m in re.finditer(r"^#{2,3}\s+(.+)$", body, flags=re.MULTILINE)]
+        doc_agents = agents_by_doc.get(doc_id, [])
+        keywords: List[str] = []
+        for ag in doc_agents:
+            for k in [ag.get("name_ko"), ag.get("name_original"), ag.get("affiliation_agency"), *(ag.get("codenames") or []), *(ag.get("aliases") or [])]:
+                if k and k not in keywords:
+                    keywords.append(str(k))
+        if is_overview:
+            keywords.extend(["스파이", "첩보", "요원", "이중스파이", "MI5", "MI6", "SOE", "OSS", "Abwehr", "GRU", "NKVD", "SIM"])
+
+        plain_excerpt = re.sub(r"<[^>]+>|#+\s*|[*`|]", " ", body)
+        plain_excerpt = re.sub(r"\s+", " ", plain_excerpt).strip()[:320]
+
+        doc_entry = {
+            "doc_id": doc_id,
+            "seq": 230 if is_overview else (231 + ext_doc_count),
+            "country_code": country_code,
+            "country_slug": country_slug,
+            "country_name": country_name,
+            "category_no": "23",
+            "category_name": "주요 스파이 및 첩보 요원 (총람)" if is_overview else "주요 스파이 및 첩보 요원",
+            "github_path": rel_path,
+            "title": str(meta.get("title") or f"{country_name} — 23. 주요 스파이 및 첩보 요원"),
+            "parts_merged": 1,
+            "last_modified": str(meta.get("created_at") or "2026-12-27"),
+            "sha256": str(meta.get("sha256") or sha256_short(raw_md)),
+            "source_count": 0,
+            "open_issue_count": 0,
+            "headings": headings[:40],
+            "keywords": keywords[:180],
+            "excerpt": plain_excerpt,
+            "cross_refs": [],
+            "supplements": [],
+            "supplement_excerpt": "",
+            "is_extension": True,
+        }
+        if doc_id in doc_idx_by_id:
+            docs[doc_idx_by_id[doc_id]] = doc_entry
+        else:
+            doc_idx_by_id[doc_id] = len(docs)
+            docs.append(doc_entry)
+        ext_doc_count += 1
+
+    # 2. Merge 64 espionage agent entities into entities[]
+    for ag in agents_list:
+        eid = str(ag["entity_id"])
+        c_slug = str(ag.get("country_slug", ""))
+        photo = photos_by_entity.get(eid) or {}
+        ent_entry = {
+            "entity_id": eid,
+            "entity_type": "espionage_agent",
+            "doc_id": str(ag.get("doc_id", "")),
+            "country_slug": c_slug,
+            "country_name": str(ag.get("country_ko") or EXT_COUNTRY_KO.get(c_slug, c_slug)),
+            "category_no": "23",
+            "github_path": f"{c_slug}/23-espionage-agents.md",
+            "anchor_id": str(ag.get("anchor_id", "")),
+            "name": str(ag.get("name_ko", "")),
+            "native_name": str(ag.get("name_original", "")),
+            "codenames": ag.get("codenames") or [],
+            "affiliation_agency": str(ag.get("affiliation_agency", "")),
+            "spy_type": str(ag.get("spy_type", "")),
+            "aliases": ag.get("aliases") or [],
+            "deployment_status": None,
+            "scale_score": None,
+            "needs_human_review": False,
+            "photo_status": photo.get("status"),
+            "image_url": photo.get("image_url"),
+            "source_page_url": photo.get("source_page_url"),
+            "archive_photo_ids": [],
+        }
+        if eid in ent_idx_by_id:
+            entities[ent_idx_by_id[eid]] = ent_entry
+        else:
+            ent_idx_by_id[eid] = len(entities)
+            entities.append(ent_entry)
+
+    index_data["documents"] = docs
+    index_data["entities"] = entities
+    stats = dict(index_data.get("stats") or {})
+    stats["total_docs"] = len(docs)
+    stats["core_docs"] = sum(1 for d in docs if not d.get("is_extension"))
+    stats["extension_docs"] = sum(1 for d in docs if d.get("is_extension"))
+    stats["total_entities"] = len(entities)
+    stats["espionage_agents_count"] = len(agents_list)
+    index_data["stats"] = stats
+    return index_data
 
 REQUIRED_SOURCE_ASSETS = (
     "index.html",
@@ -218,6 +372,24 @@ def build_and_verify_wiki(repo_root: Path = REPO_ROOT, check_only: bool = False)
         if backlinks_src.exists()
         else {"a_to_b": {}, "b_to_a": {}, "b_to_b": {}, "stats": {}}
     )
+
+    # 4b. Permanently merge Category 23 (espionage) docs & 64 agents into wiki_search_index.json
+    data = merge_espionage_extension_into_index(repo_root, data, photos_payload)
+    docs = data.get("documents", [])
+    entities = data.get("entities", [])
+    if not check_only:
+        index_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Verify all indexed canonical + extension Markdown files exist
+    missing_mds = []
+    for d in docs:
+        gh_path = d.get("github_path", "")
+        if not gh_path or not (tb_content / gh_path).exists():
+            missing_mds.append(gh_path or str(d.get("doc_id")))
+    if missing_mds:
+        raise FileNotFoundError(
+            f"Missing {len(missing_mds)} Markdown file(s) referenced by index: {missing_mds[:10]}"
+        )
 
     dist_dir = wiki_dir / "dist"
     if not check_only:
