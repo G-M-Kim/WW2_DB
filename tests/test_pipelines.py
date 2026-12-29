@@ -600,3 +600,170 @@ def test_wiki_dist_contains_nojekyll_marked_and_relative_paths():
     photos_json = json.loads((dist_dir / "data" / "entity_photos.json").read_text(encoding="utf-8"))
     assert photos_json["summary"]["auto_fetched"] > 0
 
+
+# ---------------------------------------------------------------------------
+# 4. Control Excel 3-Workbook Merger & Track A Merger unit + repo tests
+# ---------------------------------------------------------------------------
+
+def test_merge_control_excels_three_workbook_priority(tmp_path: Path):
+    """Verify Active > 2nd Archive > 1st Archive priority and 3-group backlog classification."""
+    from pipelines.common.merge_control_excels import merge_control_excels
+
+    repo = tmp_path / "repo"
+    ctrl = tmp_path / "control"
+    ensure_workspace_dirs(repo)
+    ctrl.mkdir(parents=True, exist_ok=True)
+
+    log_hdr = ["로그ID", "작업일시", "조사모드", "대상문서", "세부작업", "상태"]
+    iss_hdr = [
+        "이슈ID", "등록일", "유형", "관련트랙", "관련문서",
+        "항목/주제", "상세내용 및 출처별 수치", "원인분석 / 검증방법", "상태", "해결일",
+    ]
+
+    def _save_wb(fname: str, logs: list, issues: list, include_extra: bool = False) -> None:
+        wb = openpyxl.Workbook()
+        ws_l = wb.active
+        ws_l.title = "Research_Log"
+        ws_l.append(log_hdr)
+        for r in logs:
+            ws_l.append(r)
+        ws_i = wb.create_sheet("Issues_and_Discrepancies")
+        ws_i.append(iss_hdr)
+        for r in issues:
+            ws_i.append(r)
+        if include_extra:
+            ws_c = wb.create_sheet("Cursor_Control")
+            ws_c.append(["항목", "현재 값"])
+            ws_c.append(["버전", "active"])
+        wb.save(str(ctrl / fname))
+
+    # 1st archive (oldest)
+    _save_wb(
+        "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22.xlsx",
+        [["LOG-001", "2026-12-20", "조사 A", "1936-01", "초안", "in_progress"]],
+        [
+            ["ISS-001", "2026-12-20", "수치불일치", "조사 A", "1936-01", "병력 수", "1만 vs 2만", "대조", "미해결", ""],
+            ["ISS-002", "2026-12-20", "영상검증", "조사 A", "1936-02", "뉴스릴", "필름 확인", "아카이브", "미해결", ""],
+            ["ISSUE-001", "2026-12-20", "원문미열람", "조사 B", "DE_01-tanks", "원장", "미열람", "열람 필요", "미해결", ""],
+        ],
+    )
+    # 2nd archive (middle — overrides LOG-001 & ISS-002)
+    _save_wb(
+        "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24.xlsx",
+        [["LOG-001", "2026-12-23", "조사 A", "1936-01", "2차 보완", "completed"]],
+        [
+            ["ISS-002", "2026-12-23", "아카이브/영상검증", "조사 A", "1936-02", "뉴스릴", "카탈로그 확인", "BArch", "보류", ""],
+            ["ISS-003", "2026-12-23", "원문미열람", "조사 A", "1936-03", "문서 미열람", "2차 인용", "원문 확인", "미해결", ""],
+        ],
+    )
+    # Active (newest — overrides ISS-001 -> resolved)
+    _save_wb(
+        "WW2_Archive_MASTER_CONTROL.xlsx",
+        [["LOG-002", "2026-12-25", "조사 A", "1945-12", "마감", "completed"]],
+        [
+            ["ISS-001", "2026-12-25", "수치불일치", "조사 A", "1936-01", "병력 수", "1.5만 확정", "1차 사료 확인", "해결", "2026-12-25"],
+        ],
+        include_extra=True,
+    )
+
+    res = merge_control_excels(ctrl, repo_root=repo)
+    assert res["research_log_summary"]["total_unique_logs"] == 2
+    assert res["summary"]["total_unique_issues"] == 4
+    assert (repo / "state" / "MASTER_CONTROL_MERGED.xlsx").exists()
+    assert (repo / "issues" / "master_issues_all.json").exists()
+    assert (repo / "issues" / "unverified_backlog.md").exists()
+
+    master = json.loads((repo / "issues" / "master_issues_all.json").read_text(encoding="utf-8"))
+    by_id = {it["issue_id"]: it for it in master["issues"]}
+    # Active overrode 1st archive
+    assert by_id["ISS-001"]["status"] == "resolved"
+    assert by_id["ISS-001"]["source_sheet"] == "WW2_Archive_MASTER_CONTROL"
+    # 2nd archive overrode 1st archive
+    assert by_id["ISS-002"]["status"] == "hold"
+    assert "2026-12-24" in by_id["ISS-002"]["source_sheet"]
+    assert by_id["ISS-002"]["backlog_group"] == "아카이브/영상검증"
+    assert by_id["ISS-003"]["backlog_group"] == "원문미열람"
+    assert by_id["ISSUE-001"]["backlog_group"] == "원문미열람"
+
+    backlog_md = (repo / "issues" / "unverified_backlog.md").read_text(encoding="utf-8")
+    assert "## [수치불일치]" in backlog_md
+    assert "## [아카이브/영상검증]" in backlog_md
+    assert "## [원문미열람]" in backlog_md
+
+
+def test_track_a_merger_skips_stubs_and_parses_bold_wrapped_fields(tmp_path: Path):
+    """Verify empty stubs (< 1KB / _empty_stub_*) are excluded and bold-wrapped 사건명/전개 fields parse."""
+    from pipelines.track_a.merge_and_convert import run_track_a_merge_and_convert
+
+    repo = tmp_path / "repo"
+    raw = tmp_path / "track_a_raw" / "1936_1945_monthly"
+    ctrl = tmp_path / "control"
+    ensure_workspace_dirs(repo)
+    raw.mkdir(parents=True, exist_ok=True)
+    _create_control_workbooks(ctrl, [], [], [])
+
+    # 1) < 1KB stub
+    (raw / "1936-01_part99.docx").write_bytes(b"tiny")
+    # 2) Explicit _empty_stub_ file
+    _create_docx(raw / "_empty_stub_1936-01.docx", "stub", [], [("p", "ignored")], [], [], [])
+    # 3) Real monthly doc with bold-wrapped 사건명 and 전개 및 수단
+    _create_docx(
+        raw / "1936-05_part1.docx",
+        "1936-05_part1",
+        [("대상 월", "1936-05"), ("최종 수정일", "2026-12-25")],
+        [
+            ("h1", "[1936-05-01 ~ 1936-05-31]"),
+            ("h2", "1. 군사 작전·전투"),
+            ("p", "- **날짜·지역:** 1936-05-29 스페인 예스테"),
+            ("p", "- **사건명: 예스테 농민 충돌 사건** — 스페인 내전 전야"),
+            ("p", "- **전개 및 수단: 1936년 5월 29일** 민병대와 농민 충돌 발생"),
+            ("p", "- **결과:** 18명 사망"),
+            ("p", "- **출처 식별:** [S1]"),
+        ],
+        [["S1", "Spanish Civil War", "Preston", "1996", "ISBN-99", "p.50", "2차 인용"]],
+        [],
+        ["[ISS-010] 예스테 사상자 수치 교차 검증 필요"],
+    )
+
+    res = run_track_a_merge_and_convert(
+        input_dir=tmp_path / "track_a_raw",
+        control_dir=ctrl,
+        repo_root=repo,
+    )
+    rep = res["report"]
+    assert rep["pass_docs"] == 1
+    assert rep["check_required_docs"] == 0
+    assert len(rep["skipped_empty_stubs"]) == 2
+    assert rep["summary"]["total_orphan_lines"] == 0
+
+    digest = json.loads((repo / "data" / "track_a" / "ai_digest" / "1936" / "1936-05_digest.json").read_text(encoding="utf-8"))
+    ev = digest["periods"][0]["events"][0]
+    assert ev["title"].startswith("예스테 농민 충돌 사건")
+    assert "**" not in ev["title"]
+    assert ev["result"] == "18명 사망"
+    assert ev["linked_issues"] == ["ISS-010"]
+
+
+def test_real_repository_track_a_125_docs_hard_gate():
+    """Verify the generated 125 Track A canonical docs, audit report, and digests pass all hard gates."""
+    audit_path = REPO_ROOT / "reports" / "audit_report_track_a.json"
+    audit = json.loads(audit_path.read_text(encoding="utf-8"))
+    assert audit["docs_processed"] == 125
+    assert audit["pass_docs"] == 125
+    assert audit["check_required_docs"] == 0
+    assert audit["all_pass"] is True
+    summary = audit["summary"]
+    assert summary["min_split_retention_pct"] == 100.0
+    assert summary["min_body_retention_pct"] == 100.0
+    assert summary["total_orphan_lines"] == 0
+    assert summary["total_table_column_mismatches"] == 0
+
+    digests = list((REPO_ROOT / "data" / "track_a" / "ai_digest").rglob("*_digest.json"))
+    assert len(digests) == 125
+    for dpath in digests:
+        d = json.loads(dpath.read_text(encoding="utf-8"))
+        for per in d.get("periods", []):
+            for ev in per.get("events", []):
+                assert (ev.get("title") or "").strip(), f"Empty title in {dpath.name}: {ev.get('event_id')}"
+
+

@@ -1,6 +1,7 @@
-# Local raw inputs & legacy references (NEVER commit)
+# Local raw inputs, notebook exports & legacy references (NEVER commit)
 _inputs/
 _legacy_ref/
+_exports_for_notebook/
 
 # Environment & secrets
 .env

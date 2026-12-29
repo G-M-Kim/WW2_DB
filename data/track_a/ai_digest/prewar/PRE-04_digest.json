@@ -1,0 +1,177 @@
+{
+  "pipeline_version": "2.0-v1.3-compat",
+  "digest_sha256": "0468ae6f32657268",
+  "doc_id": "PRE-04",
+  "doc_path": "content/track_a_timeline/00_prewar_background/PRE-04.md",
+  "total_events": 11,
+  "issue_ids": [
+    "ISS-010",
+    "ISS-011",
+    "ISS-012"
+  ],
+  "periods": [
+    {
+      "step_hint": "PRE-04-OVERVIEW",
+      "range": "PRE-04",
+      "start_date": "",
+      "end_date": "",
+      "count": 11,
+      "events": [
+        {
+          "event_id": "EVT-PRE-04-001",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-01",
+          "cat": "선행/후속 배경",
+          "title": "1. 핵심 요약 및 1936년 1월 시점에서의 의미",
+          "result": "제2차 이탈리아-에티오피아 전쟁(Second Italo-Ethiopian War / 아비시니아 위기)은 베니토 무솔리니(Benito Mussolini)의 파시스트 이탈리아가 1934년 12월 국경 충돌(왈왈 사건)을 구실로 1935년 10월 3일 국제연맹 회원국인 에티오피아 제국을 전면…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-002",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-02",
+          "cat": "선행/후속 배경",
+          "title": "2. 배경 및 원인",
+          "result": "",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-003",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-03",
+          "cat": "선행/후속 배경",
+          "title": "구조적 배경: '불구화된 승리', 파시스트 제국주의, 아두와 설욕",
+          "result": "이탈리아는 제1차 세계대전 승전국이었으나 파리강화회의에서 기대한 아드리아해 및 식민지 보상을 충분히 얻지 못해 '불구화된 승리(Vittoria Mutilata)'라는 강한 좌절감을 안고 있었다(상세: PRE-01) [S5]. 1922년 집권한 무솔리니와 파시스트 정권은 지중해를 '우리의…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-004",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-04",
+          "cat": "선행/후속 배경",
+          "title": "직접적 도화선: 왈왈 사건과 외교적 묵인 오해",
+          "result": "1934년 12월 5일, 에티오피아 오가덴(Ogaden) 사막과 이탈리아령 소말릴란드 경계 분쟁 지역인 왈왈(Walwal) 오아시스에서 이탈리아 식민지 수비대와 영-에티오피아 국경위원회 호위 에티오피아 부대 사이에 무력 충돌(왈왈 사건)이 발생해 양측에 수십~백여 명의 사상자가 났다 […",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-005",
+          "date": "1936-01-01",
+          "anchor": "#evt-pre-04-05",
+          "cat": "선행/후속 배경",
+          "title": "3. 주요 전개 (연대기: 1934-12 ~ 1936-01-01)",
+          "result": "- **1934-12-05 (왈왈 사건 발발):** 오가덴 지역의 왈왈 오아시스에서 이탈리아 수비대와 에티오피아 호위 부대가 교전했다. 에티오피아 황제 하일레 셀라시에 1세(Haile Selassie I)는 1928년 이탈리아-에티오피아 우호조약과 국제연맹 규약에 따른 중재를 요청했으나…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-006",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-06",
+          "cat": "선행/후속 배경",
+          "title": "4. 핵심 주체·조약·수단",
+          "result": "",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-007",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-07",
+          "cat": "선행/후속 배경",
+          "title": "참전국, 병력 규모 및 핵심 지휘관",
+          "result": "- **이탈리아 왕국 (침략국):** - **정치·최고 지휘:** 베니토 무솔리니(총리 겸 군 최고 지도자), 디노 그란디(주영 대사), 알레산드로 레소나(식민지 차관) [S5].",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-008",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-08",
+          "cat": "선행/후속 배경",
+          "title": "핵심 조약·국제결의·외교 문서 (1925~1935)",
+          "result": "| 문서·조약명 | 체결·발효일 | 당사자 | 핵심 내용 및 전략적 성격 | | --- | --- | --- | --- |",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-009",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-09",
+          "cat": "선행/후속 배경",
+          "title": "동원된 군사·정치·경제적 수단",
+          "result": "- **이탈리아의 압도적 물량·항공·화학전 교리:** 이탈리아군은 험준한 지형을 극복하기 위해 공병 부대의 대규모 도로 건설과 트럭·항공 수송 보급망을 결합했고, 에티오피아군의 근접 백병전·유격전 우위를 무력화하기 위해 제공권 독점 아래 폭격과 **겨자가스(Yperite)·포스겐·최루가…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-010",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-10",
+          "cat": "선행/후속 배경",
+          "title": "5. 결과 및 이후 전쟁/전후 질서에 미친 영향",
+          "result": "- **국제연맹 집단안보 체제의 최종적 사망 선고:** 1931년 만주사변에서 첫 균열을 보였던 국제연맹은 1935년 에티오피아 침공에서 규약 제16조 경제 제재를 실제로 가동하고도 핵심 전략자원(석유) 금수와 수에즈 운하 봉쇄를 실행하지 못함으로써 침략 억지 능력을 완전히 상실했다.…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-04-011",
+          "date": "PRE-04",
+          "anchor": "#evt-pre-04-11",
+          "cat": "선행/후속 배경",
+          "title": "6. 조사 B 교차참조 목록",
+          "result": "- [참조: IT_01-tanks] (동아프리카 전선 투입 CV-33 / L3/33 및 L3/35 경전차·탄케트 운용 및 지형·화력 한계) - [참조: IT_04-aircraft] (이탈리아 왕립공군 Regia Aeronautica의 Caproni Ca.101/Ca.111·Savoia-…",
+          "origin_part": "00_prewar_04_ethiopian_war (이탈리아-에티오피아 전쟁)",
+          "linked_issues": [
+            "ISS-010",
+            "ISS-011",
+            "ISS-012"
+          ]
+        }
+      ]
+    }
+  ]
+}

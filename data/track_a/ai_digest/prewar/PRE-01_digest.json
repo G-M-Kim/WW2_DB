@@ -1,0 +1,177 @@
+{
+  "pipeline_version": "2.0-v1.3-compat",
+  "digest_sha256": "86f6ab0d98974fda",
+  "doc_id": "PRE-01",
+  "doc_path": "content/track_a_timeline/00_prewar_background/PRE-01.md",
+  "total_events": 11,
+  "issue_ids": [
+    "ISS-001",
+    "ISS-002",
+    "ISS-003"
+  ],
+  "periods": [
+    {
+      "step_hint": "PRE-01-OVERVIEW",
+      "range": "PRE-01",
+      "start_date": "",
+      "end_date": "",
+      "count": 11,
+      "events": [
+        {
+          "event_id": "EVT-PRE-01-001",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-01",
+          "cat": "선행/후속 배경",
+          "title": "1. 핵심 요약 및 1936년 1월 시점에서의 의미",
+          "result": "베르사유 체제는 제1차 세계대전 종전 직후인 1919년 6월 28일 체결된 베르사유 조약(Treaty of Versailles)과 일련의 파리 강화조약(생제르맹·뇌이·트리아농·세브르 조약), 그리고 국제연맹(League of Nations)을 축으로 수립된 전간기 유럽 국제 질서다 [S…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-002",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-02",
+          "cat": "선행/후속 배경",
+          "title": "2. 배경 및 원인",
+          "result": "",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-003",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-03",
+          "cat": "선행/후속 배경",
+          "title": "구조적 배경: 제1차 세계대전의 종결과 승전국 간 전략 노선 충돌",
+          "result": "1918년 11월 11일 콩피에뉴 휴전 협정으로 제1차 세계대전이 종결되면서, 유럽의 기존 4대 제국(독일 제국, 오스트리아-헝가리 제국, 러시아 제국, 오스만 제국)이 일거에 붕괴했다 [S8]. 1919년 1월 18일 개막한 파리강화회의에서는 전후 질서의 성격 자체를 두고 주요 승전국…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-004",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-04",
+          "cat": "선행/후속 배경",
+          "title": "직접적 도화선 및 내재적 모순",
+          "result": "베르사유 조약은 패전국 독일의 협상 참여를 배제한 채 연합국 측 초안을 일방적으로 제시하고 수락을 강요하는 방식으로 타결되었으며, 독일 국내에서는 이를 '강요된 화약(Diktat)'으로 규정하는 광범위한 적대감이 형성되었다 [S6, S8]. 특히 민족자결주의가 독일계 주민이 밀집한 오스…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-005",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-05",
+          "cat": "선행/후속 배경",
+          "title": "3. 주요 전개 (연대기)",
+          "result": "- **1919-01-18 ~ 1919-06-28 (파리강화회의 및 베르사유 조약 조인):** 파리강화회의가 개막하여 5개월여의 승전국 간 협상 끝에 1919년 6월 28일 베르사유 궁전 거울의 방에서 연합국과 독일 바이마르 공화국 대표단(외무장관 헤르만 뮐러, 교통장관 요하네스 벨)이…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-006",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-06",
+          "cat": "선행/후속 배경",
+          "title": "4. 핵심 주체·조약·수단",
+          "result": "",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-007",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-07",
+          "cat": "선행/후속 배경",
+          "title": "핵심 주체 및 인물",
+          "result": "- **연합국 창설 주체:** 우드로 윌슨(미국 대통령), 조르주 클레망소(프랑스 총리), 데이비드 로이드 조지(영국 총리), 비토리오 오를란도(이탈리아 총리) [S8]. - **독일 바이마르 공화국 및 수정주의·나치 주체:** 헤르만 뮐러·요하네스 벨(베르사유 조약 서명 대표), 한스…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-008",
+          "date": "1919-06-28",
+          "anchor": "#evt-pre-01-08",
+          "cat": "선행/후속 배경",
+          "title": "베르사유 조약 핵심 조항 (1919-06-28)",
+          "result": "| 조약 편·조항 | 규정 영역 | 핵심 내용 | | --- | --- | --- |",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-009",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-09",
+          "cat": "선행/후속 배경",
+          "title": "동원된 정치·군사·경제적 수단",
+          "result": "- **연합국의 집행 수단:** 라인란트 분할 군사 점령, 연합군 군사통제위원회(IMCC)의 공장·병영 현지 사찰, 1923년 루르 무력 점령, 국제연맹 규약 제16조 경제 제재 체계. 그러나 1920년대 후반 이후 영·프 간 노선 분열과 대공황으로 강제 집행 의지가 급격히 약화되었다…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-010",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-10",
+          "cat": "선행/후속 배경",
+          "title": "5. 결과 및 이후 전쟁/전후 질서에 미친 영향",
+          "result": "- **독일의 물리적·경제적 상실과 정치적 급진화:** 베르사유 조약으로 독일은 유럽 본토 영토의 약 13%(독일 제국통계청 집계 기반 약 70,579km²), 인구의 약 10%(약 650만 명; 자르·단치히 포함 기준에 따라 상이)와 해외 식민지 전부를 상실했고, 로렌 철광석 지대와…",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-01-011",
+          "date": "PRE-01",
+          "anchor": "#evt-pre-01-11",
+          "cat": "선행/후속 배경",
+          "title": "6. 조사 B 교차참조 목록",
+          "result": "- [참조: DE_01-tanks] (베르사유 제171조 전차 보유 금지 및 소련 카마 전차학교 등 비밀 기갑 개발 배경) - [참조: DE_03-naval-vessels] (제181~190조 해군 톤수·잠수함 제한 및 1935년 영독 해군협정)",
+          "origin_part": "00_prewar_01_versailles (베르사유 체제)",
+          "linked_issues": [
+            "ISS-001",
+            "ISS-002",
+            "ISS-003"
+          ]
+        }
+      ]
+    }
+  ]
+}
