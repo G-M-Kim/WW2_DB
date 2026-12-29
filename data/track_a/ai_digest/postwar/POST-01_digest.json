@@ -1,0 +1,329 @@
+{
+  "pipeline_version": "2.0-v1.3-compat",
+  "digest_sha256": "21d750a94908768f",
+  "doc_id": "POST-01",
+  "doc_path": "content/track_a_timeline/99_postwar_settlement/POST-01.md",
+  "total_events": 19,
+  "issue_ids": [
+    "ISS-1487",
+    "ISS-1488",
+    "ISS-1489",
+    "ISS-1490",
+    "ISS-1491"
+  ],
+  "periods": [
+    {
+      "step_hint": "POST-01-OVERVIEW",
+      "range": "POST-01",
+      "start_date": "",
+      "end_date": "",
+      "count": 19,
+      "events": [
+        {
+          "event_id": "EVT-POST-01-001",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-01",
+          "cat": "전후 청산",
+          "title": "핵심 개요 및 조사 경계",
+          "result": "본 문서는 1936-01-01 ~ 1945-12-31 전 10개년(120개월 · 3,653일) 월별 연표에 이어, 제2차 세계대전이 남긴 **직접적 영토·법적·사법적·인적 청산 과정**을 체계적으로 총괄하는 조사 A 최종 정본(POST-01)이다. 프로토콜 5.1절의 경계 원칙에 따라…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-002",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-02",
+          "cat": "전후 청산",
+          "title": "1. 유럽 점령지 반환, 국경선 확정 및 평화조약 (1945~1955 · 독일 최종 1990)",
+          "result": "",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-003",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-03",
+          "cat": "전후 청산",
+          "title": "1-1. 독일 점령 분할, 오데르-나이세 국경선, 프로이센 해체 및 최종 법적 종결",
+          "result": "- **독일 4대국 점령구역 및 동부 영토 상실:** 1945-06-05 베를린 선언과 1945-08-02 포츠담 협정에 따라 독일(1937-12-31 국경 기준)은 미국·영국·소련·프랑스 4개 점령구역과 베를린 4개 분할구로 편성되었다. 포츠담 협정 제9조로 **오데르-나이세(Oder…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-004",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-04",
+          "cat": "전후 청산",
+          "title": "1-2. 오스트리아 1938년 국경 복원 및 1955년 오스트리아 국가조약",
+          "result": "- **안슐루스 무효화 및 4대국 공동점령:** 1943-10-30 모스크바 선언(\"나치 침략의 첫 희생국\")에 따라 1938년 독·오 합병(안슐루스)이 무효화되고 오스트리아는 1937년 국경으로 복원되었다. 1945-11-25 자유총선과 12-20 레너·피글 정식 정부 출범 이후에도…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-005",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-05",
+          "cat": "전후 청산",
+          "title": "1-3. 1947년 2월 10일 파리 평화조약 (구 유럽 추축 동맹 5개국 정식 종전)",
+          "result": "- **체결 경위:** 1946-07-29 ~ 10-15 파리 21개국 평화회의(1945-12 모스크바 3상회의 합의 이행)를 거쳐, **1947-02-10** 프랑스 파리 외무성에서 연합국 21개국과 구 유럽 추축 동맹 5개국(**이탈리아 · 핀란드 · 헝가리 · 루마니아 · 불가리아…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-006",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-06",
+          "cat": "전후 청산",
+          "title": "1-4. 서유럽·북유럽·중동유럽 해방지 원상 복귀 및 폴란드·체코·발트 국경 재편",
+          "result": "- **서·북유럽 해방국 원상 복귀:** 프랑스(**알자스-로렌** 복귀), 벨기에(오이펜-말메디 복귀), 네덜란드, 룩셈부르크, 노르웨이(북부 핀마르크 소련군 1945-09 철수), 덴마크(발트해 **보른홀름섬** 점령 소련군 **1946-04-05** 최종 철수 완료), 그리스, 유…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-007",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-07",
+          "cat": "전후 청산",
+          "title": "2. 아시아·태평양 점령지 반환, 영토 포기 및 대일 강화 (1945~1952)",
+          "result": "",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-008",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-08",
+          "cat": "전후 청산",
+          "title": "2-1. 일본 제국 점령지·식민지 해체 및 행정권 분리 (1945~1949)",
+          "result": "- **SCAPIN-677 일본 행정권 범위 확정(1946-01-29):** 카이로 선언(1943-12-01)·포츠담 선언 제8항(1945-07-26)에 따라 SCAP는 **1946-01-29 SCAPIN-677**으로 일본 정부의 정치·행정권 행사를 혼슈·홋카이도·규슈·시코쿠 4개 본…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-009",
+          "date": "1952-04-28",
+          "anchor": "#evt-post-01-09",
+          "cat": "전후 청산",
+          "title": "2-2. 1951년 샌프란시스코 대일 강화조약 (1952-04-28 발효) 및 개별 평화조약",
+          "result": "- **샌프란시스코 강화조약 체결:** 종전 6년 만인 **1951-09-08** 미국 샌프란시스코 오페라하우스에서 일본(요시다 시게루 총리)과 미국·영국·프랑스 등 **연합국 48개국**이 **대일 평화조약(Treaty of San Francisco)**에 조인하고 **1952-04-…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-010",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-10",
+          "cat": "전후 청산",
+          "title": "3. 국제 및 각국 전범 재판 청산 (1945~1949)",
+          "result": "",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-011",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-11",
+          "cat": "전후 청산",
+          "title": "3-1. 독일 뉘른베르크 국제군사재판소(IMT) 및 후속 유럽 전범 재판",
+          "result": "- **뉘른베르크 국제군사재판소(IMT, 1945-11-20 ~ 1946-10-01):** 미·영·소·불 4대국이 독일 나치 수뇌부를 평화에 반한 죄(침략전쟁)·전쟁범죄·인도에 반한 죄로 심판한 315일간의 본공판 결과, 최종 심리 대상 **22명**(초기 기소 24명 중 로베르트 라이…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-012",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-12",
+          "cat": "전후 청산",
+          "title": "3-2. 극동국제군사재판소(도쿄 재판, IMTFE) 및 아시아 BC급 전범 재판",
+          "result": "- **도쿄 극동국제군사재판소(IMTFE, 1946-05-03 ~ 1948-11-12):** 1946-01-19 맥아더 특별선언으로 설치되어 연합국 11개국(미·영·소·중·불·호·캐·네·뉴·인도·필리핀; 재판장 호주 윌리엄 웹 경)이 도쿄 이치가야 구 육군성 강당에서 **A급 전범 28…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-013",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-13",
+          "cat": "전후 청산",
+          "title": "4. 전쟁 포로(POW) 송환, 실향민(DP) 귀환 및 대규모 인구 이동 청산 (1945~1956)",
+          "result": "",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-014",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-14",
+          "cat": "전후 청산",
+          "title": "4-1. 유럽 실향민(DP)·연합군 포로 송환 및 소련 시민 강제 송환",
+          "result": "- **유럽 실향민(DP) 및 강제노동자 귀환:** 1945년 5월 유럽 종전 당시 독일·오스트리아 등지에 흩어져 있던 외국 강제노동자·강제수용소 생존자·연합군 포로·피난민 등 실향민(Displaced Persons)은 **약 700만~1,100만 명**에 달했다. 연합군 원정군 사령부…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-015",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-15",
+          "cat": "전후 청산",
+          "title": "4-2. 추축국 포로 송환, 일본인 660만 대귀환 및 시베리아 억류",
+          "result": "- **독일·이탈리아 포로 송환:** 서방 연합국이 억류한 독일군 포로(약 700만~800만 명, 상당수는 1945년 중 조기 석방; 프랑스·영국에는 전후 복구 노동력으로 각각 약 70만·40만 명 잔류)는 **1947~1948년 말**까지 대부분 송환이 완료되었다. 반면 소련이 억류한…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-016",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-16",
+          "cat": "전후 청산",
+          "title": "4-3. 중·동유럽 독일계 주민 1,200만~1,400만 명 강제 이주·추방",
+          "result": "- **유럽 사상 최대의 민족 대이동:** 포츠담 협정 제13조 및 1945-11-20 베를린 ACC 이송 계획(조직 이송 665만 명 배정)에 따라 1944년 말 피난부터 1950년 사이 폴란드(구 독일 동부 영토 포함)·체코슬로바키아(수데텐란트, 베네시 법령)·헝가리·유고슬라비아·루…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-017",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-17",
+          "cat": "전후 청산",
+          "title": "5. 전쟁 배상, 탈군국화 및 국제법적 종전 청산 총괄",
+          "result": "",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-018",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-18",
+          "cat": "전후 청산",
+          "title": "5-1. 제2차 세계대전 주요 종전·영토·청산 조약 일람표",
+          "result": "| 체결일 (발효일) | 조약·협정 명칭 | 서명 당사국 | 핵심 영토·배상·법적 청산 내용 | 최종 완결 시점·비고 | | --- | --- | --- | --- | --- |",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        },
+        {
+          "event_id": "EVT-POST-01-019",
+          "date": "POST-01",
+          "anchor": "#evt-post-01-19",
+          "cat": "전후 청산",
+          "title": "5-2. 전쟁 배상·탈군국화 및 조사 B 교차참조 목록",
+          "result": "- **배상 및 탈군국화 최종 결산:** 유럽에서는 소련이 동독 점령구역의 산업 설비·생산품에서 약 100억~140억 달러 상당을 징수(1953-08 대동독 추가 배상 종료 선언)한 반면, 서방 3개 구역의 공장 철거는 1948~50년 중단되었고 독일은 1952-09-10 룩셈부르크 협…",
+          "origin_part": "99_postwar_01_territory_return",
+          "linked_issues": [
+            "ISS-1487",
+            "ISS-1488",
+            "ISS-1489",
+            "ISS-1490",
+            "ISS-1491"
+          ]
+        }
+      ]
+    }
+  ]
+}

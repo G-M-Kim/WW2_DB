@@ -1,0 +1,177 @@
+{
+  "pipeline_version": "2.0-v1.3-compat",
+  "digest_sha256": "250f8d84074c3192",
+  "doc_id": "PRE-03",
+  "doc_path": "content/track_a_timeline/00_prewar_background/PRE-03.md",
+  "total_events": 11,
+  "issue_ids": [
+    "ISS-007",
+    "ISS-008",
+    "ISS-009"
+  ],
+  "periods": [
+    {
+      "step_hint": "PRE-03-OVERVIEW",
+      "range": "PRE-03",
+      "start_date": "",
+      "end_date": "",
+      "count": 11,
+      "events": [
+        {
+          "event_id": "EVT-PRE-03-001",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-01",
+          "cat": "선행/후속 배경",
+          "title": "1. 핵심 요약 및 1936년 1월 시점에서의 의미",
+          "result": "1933년 1월 30일 아돌프 히틀러(Adolf Hitler)가 바이마르 공화국의 제국수상으로 임명되면서 시작된 나치 정권의 권력 장악(Machtergreifung)은 불과 1년 반 만에 독일의 의회민주주의와 연방제를 완전히 해체하고 총통 개인 중심의 전체주의 일당 독재 체제를 완성했다…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-002",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-02",
+          "cat": "선행/후속 배경",
+          "title": "2. 배경 및 원인",
+          "result": "",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-003",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-03",
+          "cat": "선행/후속 배경",
+          "title": "구조적 배경: 바이마르 공화국의 취약성과 세계 대공황의 충격",
+          "result": "바이마르 공화국(1919~1933)은 출범 초기부터 베르사유 조약의 '강요된 화약(Diktat)' 낙인과 군부의 '배후중상설(Dolchstoßlegende)'이라는 정당성 위기를 안고 있었다(상세: PRE-01) [S5, S8]. 비례대표제에 따른 다당제 파편화로 안정적 의회 다수파 형…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-004",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-04",
+          "cat": "선행/후속 배경",
+          "title": "직접적 도화선: 나치당의 대중 동원과 보수 엘리트의 오판",
+          "result": "경제 파탄과 공산주의 혁명(독일공산당 KPD 약진)에 대한 중산층·농민·보수층의 공포를 흡수하며 나치당(NSDAP)은 폭발적으로 성장했다. 1928년 5월 제국의회 총선에서 2.6%(12석)에 불과했던 나치당은 1930년 9월 18.3%(107석)로 제2당에 올라섰고, 1932년 7월…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-005",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-05",
+          "cat": "선행/후속 배경",
+          "title": "3. 주요 전개 (연대기)",
+          "result": "- **1933-01-30 (히틀러 연립내각 출범):** 파울 폰 힌덴부르크 대통령이 아돌프 히틀러를 제국수상으로 임명했다. 초기 내각 11석 중 나치당 인사는 히틀러(수상), 빌헬름 프리크(내무장관), 헤르만 괴링(무임소장관 겸 프로이센 내무장관 대행) 3명뿐이었으나, 괴링이 독일 최…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-006",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-06",
+          "cat": "선행/후속 배경",
+          "title": "4. 핵심 주체·조약·수단",
+          "result": "",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-007",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-07",
+          "cat": "선행/후속 배경",
+          "title": "핵심 주체 및 인물",
+          "result": "- **나치 최고 권력핵:** 아돌프 히틀러(제국수상 → 총통 겸 제국수상), 헤르만 괴링(프로이센 총리·항공장관·루프트바페 총사령관 — 게슈타포 초기 창설 및 재군비 산업 장악), 요제프 괴벨스(국민계몽선전장관 — 언론·문화·선전 독점), 하인리히 히믈러(SS 전국지도자 — 1934년…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-008",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-08",
+          "cat": "선행/후속 배경",
+          "title": "핵심 법령·협정 및 체제 전환 문서 (1933~1935)",
+          "result": "| 법령·협정명 | 제정·체결일 | 핵심 내용 및 체제 전환 성격 | | --- | --- | --- |",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-009",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-09",
+          "cat": "선행/후속 배경",
+          "title": "동원된 정치·군사·경제·선전 수단",
+          "result": "- **강제동일화(Gleichschaltung)와 '이중국가(Dual State)':** 의회·정당·주정부·노조·직능단체·언론·문화계를 나치 산하 조직으로 일원화하는 한편, 기존 관료·사법 기구('규범국가') 위에 게슈타포·SS·강제수용소 등 사법 통제를 받지 않는 초법적 폭력 기구('…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-010",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-10",
+          "cat": "선행/후속 배경",
+          "title": "5. 결과 및 이후 전쟁/전후 질서에 미친 영향",
+          "result": "- **전체주의 권력 독점과 전쟁 억제 기제의 소멸:** 1935년 말까지 독일 내부에는 히틀러의 대외 군사 모험을 제도적으로 제지할 의회·야당·노동계·언론·독립적 사법부·연방 주정부가 모두 사라졌으며, 유일하게 물리적 억제력을 가졌던 국방군마저 1934년 개인 충성서약과 1935년 재…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        },
+        {
+          "event_id": "EVT-PRE-03-011",
+          "date": "PRE-03",
+          "anchor": "#evt-pre-03-11",
+          "cat": "선행/후속 배경",
+          "title": "6. 조사 B 교차참조 목록",
+          "result": "- [참조: DE_01-tanks] (1933~1935년 비밀 기갑 개발, Pz.Kpfw. I/II 초기 양산 및 1935년 10월 최초 3개 기갑사단 편성) - [참조: DE_03-naval-vessels] (1935년 크릭스마리네 개편 및 영독 해군협정 이후 U-보트·주력함 건조 재…",
+          "origin_part": "00_prewar_03_nazi_rise (나치 집권)",
+          "linked_issues": [
+            "ISS-007",
+            "ISS-008",
+            "ISS-009"
+          ]
+        }
+      ]
+    }
+  ]
+}

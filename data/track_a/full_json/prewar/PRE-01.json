@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "doc_id": "PRE-01",
+    "track": "A",
+    "subfolder": "00_prewar_background",
+    "parts_merged": 1,
+    "source_last_modified": "2026-12-20",
+    "event_count": 11,
+    "source_count": 9,
+    "unverified_source_count": 9,
+    "discrepancy_count": 2,
+    "issue_ids": [
+      "ISS-001",
+      "ISS-002",
+      "ISS-003"
+    ],
+    "open_issue_count": 0,
+    "source_parts": [
+      {
+        "title": "00_prewar_01_versailles (베르사유 체제)",
+        "doc_last_modified": "2026-12-20",
+        "sha256": "203429f2b360fa67"
+      }
+    ],
+    "sha256": "203429f2b360fa67",
+    "sha256_basis": "cleaned_markdown",
+    "pipeline_version": "2.0-v1.3-compat",
+    "generated_at": "2026-12-29T11:35:19Z",
+    "digest_sha256": "86f6ab0d98974fda"
+  },
+  "title": "PRE-01. 베르사유 체제와 전간기 국제 질서 붕괴 (1919~1935)",
+  "periods": [],
+  "narrative_sections": [
+    {
+      "event_id": "EVT-PRE-01-001",
+      "anchor": "#evt-pre-01-01",
+      "anchor_id": "evt-pre-01-01",
+      "heading": "1. 핵심 요약 및 1936년 1월 시점에서의 의미",
+      "date": "",
+      "lines": [
+        "베르사유 체제는 제1차 세계대전 종전 직후인 1919년 6월 28일 체결된 베르사유 조약(Treaty of Versailles)과 일련의 파리 강화조약(생제르맹·뇌이·트리아농·세브르 조약), 그리고 국제연맹(League of Nations)을 축으로 수립된 전간기 유럽 국제 질서다 [S1]. 이 체제는 독일의 영토 축소, 군비의 극단적 제한, 막대한 배상금 부과 및 집단안보 기구 창설을 통해 독일의 재침략을 봉쇄하려 했으나, 패전국 독일의 거센 수정주의(Revisionism), 승전국 간 이해관계 균열(영국의 세력균형 노선 vs 프랑스의 대독 안보 강경론), 미국과 소련의 체제 이탈이라는 구조적 결함을 안고 출범했다 [S6, S8].",
+        "1936년 1월 시점에서 베르사유 체제의 핵심 기둥은 이미 대부분 형해화된 상태였다. 배상금 의무는 1932년 로잔 회의 이후 사실상 영구 중단되었고, 독일은 1933년 10월 국제연맹에서 탈퇴했으며, 1935년 3월 루프트바페(공군) 공개 창설과 일반징병제 부활 선언으로 조약 제5편의 군사 제한 조항을 공개적으로 파기했다 [S1, S7]. 더 나아가 1935년 6월 영국이 프랑스·이탈리아와의 사전 협의 없이 독일과 영독 해군협정을 체결함으로써 베르사유 해군 조항은 승전국 일방의 묵인 아래 무력화되었고, 같은 해 10월 이탈리아의 에티오피아 침공으로 대독 견제 연대인 스트레사 전선마저 붕괴했다 [S4]. 그 결과 1936년 1월 현재 유럽에서 실질적으로 잔존한 베르사유 체제의 마지막 전략적 방어선은 라인란트 비무장지대(제42~44조), 독일-오스트리아 합병 금지(제80조), 그리고 폴란드·체코슬로바키아 등 중동부 유럽의 국경선뿐이었으며, 이는 곧 1936년 3월 라인란트 재무장과 연쇄적 현상 타파의 직접적 출발점이 되었다 [S1, S6]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-002",
+      "anchor": "#evt-pre-01-02",
+      "anchor_id": "evt-pre-01-02",
+      "heading": "2. 배경 및 원인",
+      "date": "",
+      "lines": [],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-003",
+      "anchor": "#evt-pre-01-03",
+      "anchor_id": "evt-pre-01-03",
+      "heading": "구조적 배경: 제1차 세계대전의 종결과 승전국 간 전략 노선 충돌",
+      "date": "",
+      "lines": [
+        "1918년 11월 11일 콩피에뉴 휴전 협정으로 제1차 세계대전이 종결되면서, 유럽의 기존 4대 제국(독일 제국, 오스트리아-헝가리 제국, 러시아 제국, 오스만 제국)이 일거에 붕괴했다 [S8]. 1919년 1월 18일 개막한 파리강화회의에서는 전후 질서의 성격 자체를 두고 주요 승전국('빅 포', Big Four) 사이에 근본적인 전략 충돌이 발생했다 [S8].",
+        "- **프랑스(조르주 클레망소):** 1870년 보불전쟁과 1914년 침공으로 본토 북동부가 초토화된 경험을 바탕으로, 독일의 산업·군사 역량을 영구적으로 약화시키고 라인강을 자연 방어선으로 확보하며 막대한 배상금을 징수하는 '절대적 대독 안보'를 최우선시했다 [S8].",
+        "- **영국(데이비드 로이드 조지):** 독일의 해외 식민지와 대양함대 위협을 제거하는 데는 적극적이었으나, 유럽 대륙에서 독일이 과도하게 붕괴해 프랑스가 대륙 패권을 독점하거나 볼셰비즘이 서진하는 것을 경계하며 대륙 세력균형과 독일의 경제 회복을 동시에 추구했다 [S5, S8].",
+        "- **미국(우드로 윌슨):** 1918년 1월 발표한 '14개조 평화원칙'에 입각해 민족자결주의, 비밀외교 철폐, 자유무역, 국제연맹을 통한 집단안보 질서를 지향했으나, 유럽의 복잡한 민족 혼재 현실과 국내 고립주의 의회의 반발에 직면했다 [S8].",
+        "- **이탈리아(비토리오 오를란도):** 1915년 런던 비밀조약에서 약속받은 아드리아해 연안 영토(달마티아, 피우메 등)의 완전한 확보를 요구했으나 미·영·프의 반대로 좌절되면서, 국내에서 '불구화된 승리(Vittoria Mutilata)' 담론과 파시즘 부상의 토양을 낳았다 [S8]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-004",
+      "anchor": "#evt-pre-01-04",
+      "anchor_id": "evt-pre-01-04",
+      "heading": "직접적 도화선 및 내재적 모순",
+      "date": "",
+      "lines": [
+        "베르사유 조약은 패전국 독일의 협상 참여를 배제한 채 연합국 측 초안을 일방적으로 제시하고 수락을 강요하는 방식으로 타결되었으며, 독일 국내에서는 이를 '강요된 화약(Diktat)'으로 규정하는 광범위한 적대감이 형성되었다 [S6, S8]. 특히 민족자결주의가 독일계 주민이 밀집한 오스트리아 합병 금지, 단치히 분리, 주데텐란트의 체코슬로바키아 편입 등에서는 예외적으로 적용되지 않아 독일 수정주의 세력에게 지속적인 외교적·선전적 명분을 제공했다 [S1, S8]. 동시에 영·미가 프랑스에 약속했던 대독 안전보장 조약이 미국 상원의 비준 거부로 무산되면서, 프랑스는 단독으로 거대한 잠재력을 지닌 독일을 억지해야 하는 구조적 안보 딜레마에 빠졌다 [S6]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-005",
+      "anchor": "#evt-pre-01-05",
+      "anchor_id": "evt-pre-01-05",
+      "heading": "3. 주요 전개 (연대기)",
+      "date": "",
+      "lines": [
+        "- **1919-01-18 ~ 1919-06-28 (파리강화회의 및 베르사유 조약 조인):** 파리강화회의가 개막하여 5개월여의 승전국 간 협상 끝에 1919년 6월 28일 베르사유 궁전 거울의 방에서 연합국과 독일 바이마르 공화국 대표단(외무장관 헤르만 뮐러, 교통장관 요하네스 벨)이 베르사유 조약에 조인했다 [S1, S8].",
+        "- **1919-09-10 ~ 1920-08-10 (기타 패전국 강화조약 체결):** 오스트리아(생제르맹 조약, 1919-09-10), 불가리아(뇌이 조약, 1919-11-27), 헝가리(트리아농 조약, 1920-06-04), 오스만 제국(세브르 조약, 1920-08-10; 1923-07-24 로잔 조약으로 대체)과 순차적으로 강화조약을 체결해 중동부 유럽과 발칸·중동 질서를 재편했다 [S8].",
+        "- **1919-11-19 / 1920-03-19 (미국 상원의 조약 비준 거부):** 미국 상원이 국제연맹 규약을 포함한 베르사유 조약 비준을 최종 부결하면서 미국은 국제연맹에 불참했고, 1921년 8월 25일 독일과 별도의 베를린 조약을 체결했다 [S6, S8].",
+        "- **1920-01-10 (조약 발효 및 국제연맹 공식 출범):** 베르사유 조약이 공식 발효되고 국제연맹이 출범했다. 라인란트 연합군 점령과 연합군 군사통제위원회(IMCC)의 독일 무장해제 사찰이 개시되었다 [S1, S6].",
+        "- **1921-05-05 (런던 배상안 확정):** 연합국 배상위원회와 런던 회의를 거쳐 독일 배상 총액이 1,320억 금마르크(A채권 120억, B채권 380억, C채권 820억)로 통보되었으며, 바이마르 정부는 연합국의 루르 점령 최후통첩 하에 이를 수락했다 [S9]. (명목 1,320억 금마르크는 동맹국 전체 총책임액 기준이며, A·B 채권 500억 금마르크에서 1919~1921년 기지급 인정분을 공제한 독일의 즉각 상환 의무액은 약 410억 금마르크였다 [S9].)",
+        "- **1922-04-16 (라팔로 조약 체결):** 국제사회에서 고립된 독일 바이마르 공화국과 소비에트 러시아가 제노바 회의 도중 라팔로에서 외교 관계를 정상화하고 상호 배상 청구를 포기했다. 이를 발판으로 양국은 베르사유 군사 제한을 우회하는 비밀 군사협력을 본격화했다 [S2, S6].",
+        "- **1923-01-11 (프랑스·벨기에의 루르 공업지대 점령):** 독일의 석탄·목재 현물 배상 불이행을 이유로 프랑스와 벨기에 군대가 독일 산업의 심장부인 루르 지역을 점령했다. 독일 정부의 '소극적 저항'과 통화 증발은 1923년 파국적 초인플레이션과 정치적 극단화(뮌헨 폭동 등)를 야기했다 [S6, S9].",
+        "- **1924-08 (도스 안 채택):** 미국의 중재로 도스 안(Dawes Plan)이 채택되어 독일 배상 연차 지급액이 하향 조정되고 대규모 미국 차관이 독일에 유입되었으며, 프랑스·벨기에군은 1925년까지 루르에서 철수했다 [S6, S9].",
+        "- **1925-10-16 (로카르노 조약 타결, 1925-12-01 런던 공식 조인):** 독일·프랑스·벨기에가 서부 국경과 라인란트 비무장지대의 불가침을 상호 확인하고 영국·이탈리아가 이를 보장하는 라인 조약을 체결했다. 그러나 폴란드·체코슬로바키아와의 동부 국경에 대해서는 불가침 보장 없이 중재 조약만 체결하여 서부 안정과 동부 유동성이라는 비대칭 구조를 남겼다 [S3, S6].",
+        "- **1926-09-08 (독일 국제연맹 가입):** 독일이 상임이사국 지위로 국제연맹에 가입하며 전간기 화해 국면('로카르노의 봄')이 정점에 달했다. 1927년 1월 31일에는 연합군 군사통제위원회(IMCC)가 독일에서 철수했다 [S6].",
+        "- **1928-08-27 (켈로그-브리앙 조약 체결):** 미국·프랑스 주도로 주요국이 국가 정책 수단으로서의 전쟁 포기를 선언했으나, 위반 시 제재나 강제 집행 장치가 결여되었다 [S6].",
+        "- **1929-06 ~ 1930-06 (영 안 합의 및 대공황 발발, 라인란트 조기 철수):** 영 안(Young Plan)으로 배상 상환 기간을 1988년까지 장기화하고, 그 대가로 연합군이 1930년 6월 30일 당초 예정(1935년)보다 5년 앞서 라인란트에서 완전 철수했다. 그러나 1929년 10월 월스트리트 대폭락으로 미국 자본이 급격히 회수되면서 독일 경제와 바이마르 체제가 붕괴 위기에 직면했다 [S6, S7].",
+        "- **1931-06 ~ 1932-07 (후버 모라토리엄 및 로잔 회의):** 1931년 6월 미국의 후버 모라토리엄으로 배상·전채 지급이 1년 유예된 데 이어, 1932년 6~7월 로잔 회의에서 독일 배상을 30억 마르크 채권으로 사실상 종결하기로 합의했다. 미국 의회의 연합국 전채 탕감 거부로 공식 비준되지는 않았으나 독일의 배상금 지급은 이후 영구 중단되었다 [S6, S9].",
+        "- **1933-10-14 (독일 군축회의 및 국제연맹 탈퇴):** 1933년 1월 집권한 나치 정권(상세: PRE-03)은 제네바 세계군축회의에서 독일의 '군비 평등권'이 즉각 수용되지 않자 군축회의와 국제연맹에서의 동시 탈퇴를 선언하고 독자 재군비 노선으로 전환했다 [S6, S7].",
+        "- **1934-01-26 (독일-폴란드 불가침 조약):** 독일이 폴란드와 10년 기한 불가침 조약을 체결하여 프랑스의 동부 동맹 포위망(프랑스-폴란드 동맹 및 소협상)에 심각한 균열을 일으켰다 [S6].",
+        "- **1935-01-13 ~ 1935-03-01 (자르 주민투표 및 독일 복귀):** 베르사유 조약 제45~50조에 따라 15년 만에 실시된 자르(Saar) 주민투표에서 약 90.7%가 독일 귀속에 찬성함에 따라, 1935년 3월 1일 자르 탄전지대가 독일에 공식 반환되었다 [S1, S7].",
+        "- **1935-03-09 / 1935-03-16 (독일 공군 공개 및 일반징병제 부활 선언):** 독일이 3월 9일 루프트바페 존재를 공식 발표하고, 3월 16일 일반징병제 부활과 평시 육군 36개 사단(약 55만 명 목표) 확충을 선언함으로써 베르사유 조약 제5편 군사 제한 조항을 공개적으로 폐기했다 [S1, S7].",
+        "- **1935-04-11 ~ 1935-05-02 (스트레사 전선 및 프랑스-소련 상호원조조약):** 영국·프랑스·이탈리아는 스트레사 회의에서 독일의 일방적 조약 파기를 규탄하고 오스트리아 독립 유지를 확인했으나 군사 제재에는 합의하지 못했다. 프랑스는 대독 안보 보완을 위해 5월 2일 소련과 상호원조조약을 체결했다 [S6].",
+        "- **1935-06-18 (영독 해군협정 체결):** 영국이 스트레사 동맹국인 프랑스·이탈리아와 상의 없이 독일과 양자 해군협정을 체결해, 독일 수상함 보유량을 영국 해군 톤수의 35%, 잠수함을 45%(특정 조건하 100%)까지 허용했다. 이로써 베르사유 해군 조항은 영국에 의해 공식적으로 무력화되었고 스트레사 전선은 치명타를 입었다 [S4, S7].",
+        "- **1935-10-03 (이탈리아의 에티오피아 침공):** 이탈리아의 침공과 이에 대한 영·프의 국제연맹 제재가 맞물리며 스트레사 전선이 최종 붕괴했고, 독일은 고립에서 벗어나 1936년 라인란트 재무장의 외교적 공간을 확보했다(상세: PRE-04) [S6]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-006",
+      "anchor": "#evt-pre-01-06",
+      "anchor_id": "evt-pre-01-06",
+      "heading": "4. 핵심 주체·조약·수단",
+      "date": "",
+      "lines": [],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-007",
+      "anchor": "#evt-pre-01-07",
+      "anchor_id": "evt-pre-01-07",
+      "heading": "핵심 주체 및 인물",
+      "date": "",
+      "lines": [
+        "- **연합국 창설 주체:** 우드로 윌슨(미국 대통령), 조르주 클레망소(프랑스 총리), 데이비드 로이드 조지(영국 총리), 비토리오 오를란도(이탈리아 총리) [S8].",
+        "- **독일 바이마르 공화국 및 수정주의·나치 주체:** 헤르만 뮐러·요하네스 벨(베르사유 조약 서명 대표), 한스 폰 젝트(바이마르 국방군 총사령관 — 10만 간부군 정예화 및 비밀 재군비 설계), 구스타프 슈트레제만(외무장관 — '이행 정책'과 로카르노 외교를 통한 점진적 조약 개정 추진), 아돌프 히틀러(1933년 이후 일방적·단계적 조약 파기 주도) [S6, S7].",
+        "- **전간기 화해·집단안보 인물:** 아리스티드 브리앙(프랑스 외무장관), 오스틴 체임벌린(영국 외무장관), 프랭크 켈로그(미국 국무장관) [S6]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-008",
+      "anchor": "#evt-pre-01-08",
+      "anchor_id": "evt-pre-01-08",
+      "heading": "베르사유 조약 핵심 조항 (1919-06-28)",
+      "date": "1919-06-28",
+      "lines": [
+        "| 조약 편·조항 | 규정 영역 | 핵심 내용 |",
+        "| --- | --- | --- |",
+        "| 제1편 (제1~26조) | 국제연맹 규약 | 국제연맹 창설, 집단안보 및 제재 원칙(제16조) 규정. 미국 불참과 만장일치제로 실효성 약화 [S1] |",
+        "| 제3편 (제42~44조) | 라인란트 비무장화 | 라인강 서안 전역 및 동안 50km 이내 요새화, 군대 상주·집결, 군사훈련 금지 [S1] |",
+        "| 제3편 (제45~50조) | 자르(Saar) 지역 | 15년간 국제연맹 관리 및 탄광 소유권 프랑스 이양, 15년 후 주민투표로 귀속 결정 [S1] |",
+        "| 제3편 (제51조) | 알자스-로렌 | 1871년 독일이 병합한 알자스-로렌을 프랑스에 무조건 반환 [S1] |",
+        "| 제3편 (제80조) | 오스트리아 독립 | 독일-오스트리아 합병(안슐루스) 금지 및 국제연맹 이사회 동의 없는 독립 변경 금지 [S1] |",
+        "| 제3편 (제87~93조, 제100~108조) | 동부 국경 및 단치히 | 포젠·서프로이센 일부('폴란드 회랑') 폴란드 할양으로 동프로이센 분리, 단치히 자유시 국제연맹 보호령화 [S1] |",
+        "| 제4편 (제119조) | 해외 식민지 | 독일의 모든 해외 식민지 권리 포기(국제연맹 위임통치령으로 영·프·일 등에 배분) [S1] |",
+        "| 제5편 (제159~179조) | 육군 제한 | 상비군 10만 명(장교 4,000명 이하) 제한, 일반징병제 폐지(제173조), 참모본부 해체(제160조), 전차·장갑차·중포·독가스 보유 및 제조 금지(제171조) [S1] |",
+        "| 제5편 (제181~197조) | 해군 제한 | 병력 15,000명 제한, 주력함(전함) 6척(배수량 1만 톤 이하)·경순양함 6척 등 소규모 편제 고정, 잠수함(U-보트) 건조·보유 전면 금지 [S1] |",
+        "| 제5편 (제198~202조) | 공군 금지 | 육·해군 군용 항공기 및 비행선 보유 전면 금지 [S1] |",
+        "| 제8편 (제231~233조) | 전쟁책임 및 배상 | 독일과 동맹국의 침략에 따른 연합국 피해 책임 명시(제231조), 배상위원회를 통한 배상액 산정·징수 규정 [S1] |",
+        "| 제14편 (제428~432조) | 점령 보장 | 조약 이행 담보를 위해 라인강 서안 및 교두보를 3개 구역(5년·10년·15년)으로 나누어 연합군 점령 [S1] |"
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-009",
+      "anchor": "#evt-pre-01-09",
+      "anchor_id": "evt-pre-01-09",
+      "heading": "동원된 정치·군사·경제적 수단",
+      "date": "",
+      "lines": [
+        "- **연합국의 집행 수단:** 라인란트 분할 군사 점령, 연합군 군사통제위원회(IMCC)의 공장·병영 현지 사찰, 1923년 루르 무력 점령, 국제연맹 규약 제16조 경제 제재 체계. 그러나 1920년대 후반 이후 영·프 간 노선 분열과 대공황으로 강제 집행 의지가 급격히 약화되었다 [S6].",
+        "- **독일의 우회 및 해체 수단:** 1920년대에는 '흑색 국방군(Schwarze Reichswehr)' 조직, 네덜란드·스웨덴·스위스 등 제3국 위장 자회사를 통한 잠수함·항공기·화포 설계 유지, 라팔로 조약 이후 소련 내 비밀 훈련기지(리페츠크 공군기지, 카마 전차학교, 톰카 화학전 시험장) 운용을 통해 금지된 무기체계와 교리를 축적했다 [S2, S6]. 1933년 이후 나치 정권은 국제연맹 탈퇴, 1935년 일방적 징병제 선언(기정사실화 전략), 그리고 영독 해군협정 같은 양자 타결을 통해 연합국 전선을 각개 격파했다 [S4, S7]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-010",
+      "anchor": "#evt-pre-01-10",
+      "anchor_id": "evt-pre-01-10",
+      "heading": "5. 결과 및 이후 전쟁/전후 질서에 미친 영향",
+      "date": "",
+      "lines": [
+        "- **독일의 물리적·경제적 상실과 정치적 급진화:** 베르사유 조약으로 독일은 유럽 본토 영토의 약 13%(독일 제국통계청 집계 기반 약 70,579km²), 인구의 약 10%(약 650만 명; 자르·단치히 포함 기준에 따라 상이)와 해외 식민지 전부를 상실했고, 로렌 철광석 지대와 상실레지아·자르 탄전 분리로 기초 전략자원 기반이 크게 축소되었다 [S6, S8]. 패전의 원인을 군부가 아닌 국내 사회주의자·공화파에 돌리는 '배후중상설(Dolchstoßlegende)'과 조약 제231조에 대한 국민적 반발은 바이마르 민주주의의 정당성을 잠식했고, 대공황과 결합해 나치당의 집권 토대가 되었다 [S7, S8].",
+        "- **중동부 유럽의 구조적 취약성 고착:** 오스트리아-헝가리 제국 해체와 독일 영토 할양으로 탄생한 폴란드·체코슬로바키아 등 신생국 내부에는 대규모 독일계 소수민족(주데텐란트, 단치히, 폴란드 회랑)이 잔류했으며, 소련과 독일 사이에 놓인 이들 국가는 영·프의 확실한 군사 개입 없이는 독자 방어가 불가능했다 [S6, S8]. 이는 1938년 뮌헨 협정과 1939년 폴란드 침공의 직접적 분쟁 지대로 전환되었다.",
+        "- **프랑스 방어 교리와 영국의 유화정책 기원:** 미국의 안전보장 이탈과 1923년 루르 점령의 외교적 역풍, 1930년 라인란트 조기 철수를 거치면서 프랑스는 공세적 대독 억지력을 상실하고 마지노선 중심의 수세적 방어 교리로 후퇴했다 [S6]. 영국은 베르사유 조약의 일부 조항이 지나치게 가혹했다는 국내 여론과 제국 방위 부담 속에서 독일의 부분적 조약 수정을 묵인하는 유화정책(Appeasement)의 전조(1935년 영독 해군협정)를 보였다 [S4, S6].",
+        "- **1936년 이후 연쇄 위기로의 인과관계:** 1935년 말까지 독일의 군비 제한 조항이 사실상 붕괴하고 스트레사 전선마저 와해됨에 따라, 1936년 1월 시점에서 독일은 마지막 남은 서부 군사 제약인 라인란트 비무장지대(제42~44조)를 무력화할 전략적 조건을 완성했다. 이는 곧 1936년 3월 7일 독일군의 라인란트 진주, 1938년 오스트리아 병합(제80조 파기) 및 주데텐란트 할양, 1939년 단치히·폴란드 회랑 위기를 거쳐 제2차 세계대전 발발로 직결되었다 [S1, S7]."
+      ],
+      "track_b_refs": []
+    },
+    {
+      "event_id": "EVT-PRE-01-011",
+      "anchor": "#evt-pre-01-11",
+      "anchor_id": "evt-pre-01-11",
+      "heading": "6. 조사 B 교차참조 목록",
+      "date": "",
+      "lines": [
+        "- [참조: DE_01-tanks] (베르사유 제171조 전차 보유 금지 및 소련 카마 전차학교 등 비밀 기갑 개발 배경)",
+        "- [참조: DE_03-naval-vessels] (제181~190조 해군 톤수·잠수함 제한 및 1935년 영독 해군협정)",
+        "- [참조: DE_04-aircraft] (제198조 공군 보유 금지, 리페츠크 비밀 비행학교 및 1935년 루프트바페 공개 창설)",
+        "- [참조: DE_08-political-personnel] (구스타프 슈트레제만, 아돌프 히틀러 등 전간기·나치기 독일 정치 지도자)",
+        "- [참조: DE_11-military-industry] (크루프 등 독일 군수기업의 조약 우회 해외 설계 및 1930년대 재군비 전환)",
+        "- [참조: DE_12-population] (베르사유 영토 할양에 따른 독일 인구 변동 및 1935년 자르 복귀)",
+        "- [참조: DE_14-territory] (알자스-로렌, 폴란드 회랑, 단치히, 자르, 라인란트 등 법적·실효 영토 변동)",
+        "- [참조: DE_15-resources] (로렌 철광석·상실레지아·자르 석탄 상실과 자르 복귀에 따른 전략자원 변화)",
+        "- [참조: DE_20-army-doctrine] (한스 폰 젝트의 10만 정예 간부군 체제와 기동전 교리 발전)",
+        "- [참조: FR_08-political-personnel] (조르주 클레망소, 아리스티드 브리앙 등 프랑스 전간기 외교·정치 지도자)",
+        "- [참조: FR_14-territory] (알자스-로렌 회복 및 라인란트 점령·철수)",
+        "- [참조: FR_20-army-doctrine] (라인란트 조기 철수 이후 마지노선 수세 방어 교리 형성)",
+        "- [참조: GB_08-political-personnel] (데이비드 로이드 조지 및 영독 해군협정 주도 영국 지도부)",
+        "- [참조: US_08-political-personnel] (우드로 윌슨의 14개조 평화원칙 및 미국 고립주의 전환)",
+        "- [참조: IT_08-political-personnel] (비토리오 오를란도, 베니토 무솔리니 — '불구화된 승리' 및 스트레사 전선)",
+        "- [참조: SU_20-army-doctrine] (1922년 라팔로 조약 이후 독소 비밀 군사협력)"
+      ],
+      "track_b_refs": [
+        "DE_01-tanks",
+        "DE_03-naval-vessels",
+        "DE_04-aircraft",
+        "DE_08-political-personnel",
+        "DE_11-military-industry",
+        "DE_12-population",
+        "DE_14-territory",
+        "DE_15-resources",
+        "DE_20-army-doctrine",
+        "FR_08-political-personnel",
+        "FR_14-territory",
+        "FR_20-army-doctrine",
+        "GB_08-political-personnel",
+        "US_08-political-personnel",
+        "IT_08-political-personnel",
+        "SU_20-army-doctrine"
+      ]
+    }
+  ],
+  "orphan_lines": [],
+  "verification": {
+    "sources": [
+      {
+        "source_id": "S1",
+        "title": "Treaty of Peace between the Allied and Associated Powers and Germany (Treaty of Versailles)",
+        "author": "연합국 및 독일 대표단",
+        "date": "1919-06-28",
+        "url_or_id": "UK Treaty Series No. 4 (1919), Cmd. 153; US FRUS, Paris Peace Conference 1919, Vol. 13; [Yale Avalon Project](https://avalon.law.yale.edu/subject_menus/versailles_menu.asp); [US Library of Congress](https://hdl.loc.gov/loc.gdc/scd0001.00209533558)",
+        "locator": "제1편(제1~26조), 제3편(제42~51·80·87~108조), 제4편(제119조), 제5편(제159~213조), 제8편(제231~233조), 제14편(제428~432조)",
+        "read_status": "메타데이터 확인 (공식 아카이브 URL·문서번호 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S1",
+          "문서명 / 저작물": "Treaty of Peace between the Allied and Associated Powers and Germany (Treaty of Versailles)",
+          "작성 주체": "연합국 및 독일 대표단",
+          "작성일": "1919-06-28",
+          "URL 또는 식별자": "UK Treaty Series No. 4 (1919), Cmd. 153; US FRUS, Paris Peace Conference 1919, Vol. 13; [Yale Avalon Project](https://avalon.law.yale.edu/subject_menus/versailles_menu.asp); [US Library of Congress](https://hdl.loc.gov/loc.gdc/scd0001.00209533558)",
+          "페이지·표·문서번호": "제1편(제1~26조), 제3편(제42~51·80·87~108조), 제4편(제119조), 제5편(제159~213조), 제8편(제231~233조), 제14편(제428~432조)",
+          "열람 상태": "메타데이터 확인 (공식 아카이브 URL·문서번호 검증)"
+        }
+      },
+      {
+        "source_id": "S2",
+        "title": "Treaty of Rapallo (Deutsch-Sowjetischer Vertrag von Rapallo)",
+        "author": "독일 바이마르 공화국·러시아 SFSR",
+        "date": "1922-04-16",
+        "url_or_id": "League of Nations Treaty Series (LNTS), Vol. 19, No. 498 (1923), pp. 247–252; [Yale Avalon Project](https://avalon.law.yale.edu/20th_century/rapallo_001.asp)",
+        "locator": "조약 제1~6조(배상 상호 포기·외교관계 즉각 재개, 1922-04-16 조인; 부속협정 1922-11-05) 발췌 대조",
+        "read_status": "메타데이터 확인 (LNTS 번호·Avalon 발췌 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S2",
+          "문서명 / 저작물": "Treaty of Rapallo (Deutsch-Sowjetischer Vertrag von Rapallo)",
+          "작성 주체": "독일 바이마르 공화국·러시아 SFSR",
+          "작성일": "1922-04-16",
+          "URL 또는 식별자": "League of Nations Treaty Series (LNTS), Vol. 19, No. 498 (1923), pp. 247–252; [Yale Avalon Project](https://avalon.law.yale.edu/20th_century/rapallo_001.asp)",
+          "페이지·표·문서번호": "조약 제1~6조(배상 상호 포기·외교관계 즉각 재개, 1922-04-16 조인; 부속협정 1922-11-05) 발췌 대조",
+          "열람 상태": "메타데이터 확인 (LNTS 번호·Avalon 발췌 검증)"
+        }
+      },
+      {
+        "source_id": "S3",
+        "title": "Locarno Treaties (Final Protocol of the Locarno Conference / Treaty of Mutual Guarantee)",
+        "author": "독일·벨기에·프랑스·영국·이탈리아 등",
+        "date": "1925-10-16",
+        "url_or_id": "[LNTS Vol. 54, No. 1292](https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2054/v54.pdf); UK Treaty Series No. 28 (1926), Cmd. 2764; [Yale Avalon Project](https://avalon.law.yale.edu/20th_century/locarno_001.asp)",
+        "locator": "라인 상호보장조약 제1~3조(베르사유 제42·43조 라인란트 비무장 보장, 1925-12-01 런던 조인) 발췌 대조",
+        "read_status": "메타데이터 확인 (LNTS·UKTS·Avalon 발췌 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S3",
+          "문서명 / 저작물": "Locarno Treaties (Final Protocol of the Locarno Conference / Treaty of Mutual Guarantee)",
+          "작성 주체": "독일·벨기에·프랑스·영국·이탈리아 등",
+          "작성일": "1925-10-16",
+          "URL 또는 식별자": "[LNTS Vol. 54, No. 1292](https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2054/v54.pdf); UK Treaty Series No. 28 (1926), Cmd. 2764; [Yale Avalon Project](https://avalon.law.yale.edu/20th_century/locarno_001.asp)",
+          "페이지·표·문서번호": "라인 상호보장조약 제1~3조(베르사유 제42·43조 라인란트 비무장 보장, 1925-12-01 런던 조인) 발췌 대조",
+          "열람 상태": "메타데이터 확인 (LNTS·UKTS·Avalon 발췌 검증)"
+        }
+      },
+      {
+        "source_id": "S4",
+        "title": "Anglo-German Naval Agreement (Exchange of Notes regarding the Limitation of Naval Armaments)",
+        "author": "영국 정부·독일 제국 정부",
+        "date": "1935-06-18",
+        "url_or_id": "UK Treaty Series No. 22 (1935), Cmd. 4953; [LNTS Vol. 161, No. 3701, p. 9](https://treaties.un.org/doc/Publication/UNTS/LON/Volume%20161/v161.pdf)",
+        "locator": "수상함 35%·잠수함 45%(조건부 100%) 비율 합의 외교 각서 교환 (UNTS Vol. 161 목차 No. 3701 확인)",
+        "read_status": "메타데이터 확인 (LNTS·UKTS 공식 번호·URL 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S4",
+          "문서명 / 저작물": "Anglo-German Naval Agreement (Exchange of Notes regarding the Limitation of Naval Armaments)",
+          "작성 주체": "영국 정부·독일 제국 정부",
+          "작성일": "1935-06-18",
+          "URL 또는 식별자": "UK Treaty Series No. 22 (1935), Cmd. 4953; [LNTS Vol. 161, No. 3701, p. 9](https://treaties.un.org/doc/Publication/UNTS/LON/Volume%20161/v161.pdf)",
+          "페이지·표·문서번호": "수상함 35%·잠수함 45%(조건부 100%) 비율 합의 외교 각서 교환 (UNTS Vol. 161 목차 No. 3701 확인)",
+          "열람 상태": "메타데이터 확인 (LNTS·UKTS 공식 번호·URL 검증)"
+        }
+      },
+      {
+        "source_id": "S5",
+        "title": "The Economic Consequences of the Peace",
+        "author": "John Maynard Keynes",
+        "date": "1919-12",
+        "url_or_id": "Macmillan (London, 1919); [Project Gutenberg #15776](https://www.gutenberg.org/ebooks/15776) (LoC 20002057); [Online Library of Liberty](https://oll.libertyfund.org/titles/keynes-the-economic-consequences-of-the-peace)",
+        "locator": "독일 배상 지불 능력 및 경제적 파장 분석 (1920년 미국판 기준 배상 논의 pp. 154–158, S9 각주 5–6 교차확인)",
+        "read_status": "2차 인용 (서지·공개 아카이브 URL 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S5",
+          "문서명 / 저작물": "The Economic Consequences of the Peace",
+          "작성 주체": "John Maynard Keynes",
+          "작성일": "1919-12",
+          "URL 또는 식별자": "Macmillan (London, 1919); [Project Gutenberg #15776](https://www.gutenberg.org/ebooks/15776) (LoC 20002057); [Online Library of Liberty](https://oll.libertyfund.org/titles/keynes-the-economic-consequences-of-the-peace)",
+          "페이지·표·문서번호": "독일 배상 지불 능력 및 경제적 파장 분석 (1920년 미국판 기준 배상 논의 pp. 154–158, S9 각주 5–6 교차확인)",
+          "열람 상태": "2차 인용 (서지·공개 아카이브 URL 검증)"
+        }
+      },
+      {
+        "source_id": "S6",
+        "title": "The Lights that Failed: European International History 1919–1933",
+        "author": "Zara Steiner",
+        "date": "2005",
+        "url_or_id": "Oxford University Press (2005, Oxford History of Modern Europe, 938 pp.), Hardcover ISBN 978-0-19-822114-2 (ISBN-10: 0198221142), Paperback (2007) ISBN 978-0-19-922686-3",
+        "locator": "전간기 베르사유·로카르노 체제 전개 및 붕괴 과정 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+        "read_status": "2차 인용 (서지·ISBN 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S6",
+          "문서명 / 저작물": "The Lights that Failed: European International History 1919–1933",
+          "작성 주체": "Zara Steiner",
+          "작성일": "2005",
+          "URL 또는 식별자": "Oxford University Press (2005, Oxford History of Modern Europe, 938 pp.), Hardcover ISBN 978-0-19-822114-2 (ISBN-10: 0198221142), Paperback (2007) ISBN 978-0-19-922686-3",
+          "페이지·표·문서번호": "전간기 베르사유·로카르노 체제 전개 및 붕괴 과정 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+          "열람 상태": "2차 인용 (서지·ISBN 검증)"
+        }
+      },
+      {
+        "source_id": "S7",
+        "title": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+        "author": "Adam Tooze",
+        "date": "2006",
+        "url_or_id": "Allen Lane (London, 2006, xxvii+799 pp.), Hardcover ISBN 978-0-7139-9566-4 (ISBN-10: 0713995661); Penguin US Paperback ISBN 978-0-14-311320-1",
+        "locator": "배상금 실지급 부담 및 1933~1935년 독일 재군비 재정 전환 분석 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+        "read_status": "2차 인용 (서지·ISBN 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S7",
+          "문서명 / 저작물": "The Wages of Destruction: The Making and Breaking of the Nazi Economy",
+          "작성 주체": "Adam Tooze",
+          "작성일": "2006",
+          "URL 또는 식별자": "Allen Lane (London, 2006, xxvii+799 pp.), Hardcover ISBN 978-0-7139-9566-4 (ISBN-10: 0713995661); Penguin US Paperback ISBN 978-0-14-311320-1",
+          "페이지·표·문서번호": "배상금 실지급 부담 및 1933~1935년 독일 재군비 재정 전환 분석 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+          "열람 상태": "2차 인용 (서지·ISBN 검증)"
+        }
+      },
+      {
+        "source_id": "S8",
+        "title": "Peacemakers: The Paris Peace Conference of 1919 and Its Attempt to End War (미국판: Paris 1919)",
+        "author": "Margaret MacMillan",
+        "date": "2001",
+        "url_or_id": "John Murray (London, 2001, 592 pp.), ISBN 978-0-7195-5939-6 (ISBN-10: 0719559391) / US ed. Random House (2002, 608 pp.), ISBN 978-0-375-50826-4 (ISBN-10: 0375508260)",
+        "locator": "파리강화회의 승전국 협상 및 조약 조항 성립사 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+        "read_status": "2차 인용 (서지·ISBN 검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S8",
+          "문서명 / 저작물": "Peacemakers: The Paris Peace Conference of 1919 and Its Attempt to End War (미국판: Paris 1919)",
+          "작성 주체": "Margaret MacMillan",
+          "작성일": "2001",
+          "URL 또는 식별자": "John Murray (London, 2001, 592 pp.), ISBN 978-0-7195-5939-6 (ISBN-10: 0719559391) / US ed. Random House (2002, 608 pp.), ISBN 978-0-375-50826-4 (ISBN-10: 0375508260)",
+          "페이지·표·문서번호": "파리강화회의 승전국 협상 및 조약 조항 성립사 (단행본 세부 인용 페이지 오프라인 원서 대조 필요)",
+          "열람 상태": "2차 인용 (서지·ISBN 검증)"
+        }
+      },
+      {
+        "source_id": "S9",
+        "title": "The Myths of Reparations",
+        "author": "Sally Marks",
+        "date": "1978",
+        "url_or_id": "Central European History, Vol. 11, No. 3 (Sep. 1978), pp. 231–255; DOI: 10.1017/S0008938900018707 ([Cambridge Core](https://www.cambridge.org/core/journals/central-european-history/article/myths-of-reparations/3CEE5EC186E3B119551910B68BBDD569))",
+        "locator": "pp. 231–255 (각주 8–10, 22, 24, 35의 FRUS PPC Vol. 13, UK PRO F.O. 371/15911, Reparation Commission Vol. 4 인용 대조)",
+        "read_status": "2차 인용 (DOI·페이지·1차 각주 교차검증)",
+        "needs_review": true,
+        "used_by_events": [],
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "raw_columns": {
+          "ID": "S9",
+          "문서명 / 저작물": "The Myths of Reparations",
+          "작성 주체": "Sally Marks",
+          "작성일": "1978",
+          "URL 또는 식별자": "Central European History, Vol. 11, No. 3 (Sep. 1978), pp. 231–255; DOI: 10.1017/S0008938900018707 ([Cambridge Core](https://www.cambridge.org/core/journals/central-european-history/article/myths-of-reparations/3CEE5EC186E3B119551910B68BBDD569))",
+          "페이지·표·문서번호": "pp. 231–255 (각주 8–10, 22, 24, 35의 FRUS PPC Vol. 13, UK PRO F.O. 371/15911, Reparation Commission Vol. 4 인용 대조)",
+          "열람 상태": "2차 인용 (DOI·페이지·1차 각주 교차검증)"
+        }
+      }
+    ],
+    "discrepancies": [
+      {
+        "항목": "독일 배상금 명목 총액 및 1919~1932년 실제 지급액",
+        "출처별 수치": "1921년 런던 배상안 명목 총액 1,320억 금마르크(동맹국 전체 총책임액) vs 실질 청구 A·B 채권 500억 금마르크(1919~1921년 기지급 공제 후 즉각 의무 410억 금마르크) [S9] / 실제 지급액: 연합국 배상위원회·국제결제은행(BIS) 공식 집계 205.98억 금마르크(UK PRO F.O. 371/15911, S9 각주 9) vs 미국 FRUS 집계 약 216억 금마르크(1932년 이후 BIS 소액 이전·1937년 잔액 포함 약 10억 마르크 가산, FRUS PPC Vol. 13, p. 409) vs 독일 정부 당시 추정 약 678억 금마르크(범위별 약 500억~678억 금마르크) [S7, S9]",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "1,320억 금마르크 중 C 채권(820억 금마르크)은 당장 상환을 요구하지 않는 정치적·조건부 채권이었음. 또한 1921년 5월 이전 선지급분(배상위원회 추산 80억 중 실제 인정 75.95억 금마르크)에서 연합군 점령군 주둔비(31.43억 금마르크)와 대독 식량·원자재 공급액(약 40억 금마르크)이 베르사유 제235조 우선 공제로 처리됨(Reparation Commission Vol. 4, pp. 10–11, 16; FRUS PPC Vol. 13, p. 439). 반면 독일 정부는 상선 인도, 해외 몰수 사유재산, 점령비, 자르 탄광·국유재산 가치를 자국 고평가액 기준으로 포괄 합산해 약 678억 금마르크로 집계함."
+      },
+      {
+        "항목": "베르사유 조약에 따른 독일의 영토·인구 상실 규모",
+        "출처별 수치": "유럽 본토 영토 약 13%(독일 제국통계청 집계 기반 70,579km²; 포함 범위에 따라 약 70,579~73,000+ km²) 및 인구 약 10%(약 650만 명; 자르·단치히 포함 문헌은 약 700만~800만 명·약 10~12%) 상실 [S6, S8] / 전략자원 상실(1913년 대비): 로렌 철광석 약 74~75%, 석탄(상실레지아·자르 포함 시) 약 26% 등 문헌별 기준 편차 존재",
+        "차이 원인 분석 (집계 기준·시기·범위 등)": "기준 인구조사 연도(1910년 제국 인구조사 vs 1919년 추정치)의 차이, 그리고 1920~1921년 주민투표 분할 지역(슐레스비히·상실레지아·동프로이센), 15년 임시 분리 지역(자르), 국제연맹 보호령(단치히 자유시)을 영구 상실분에 포함할지 여부에 따라 집계 범위가 달라짐. 자원 비율 역시 1913년 제국 전체 생산량 대비 자르·상실레지아 탄전 포함 여부에 따라 편차가 발생함."
+      }
+    ],
+    "issues": [
+      {
+        "issue_id": "ISS-001",
+        "doc_id": "PRE-01",
+        "track": "A",
+        "status": "hold",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "linked_sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISS-001] [보류(오프라인 사료 필요) / 2026-12-20 1차 보완완료] S1~S4 공식 조약집 번호(UKTS 1919 No. 4 Cmd. 153, LNTS Vol. 19 No. 498, LNTS Vol. 54 No. 1292·UKTS 1926 No. 28 Cmd. 2764, LNTS Vol. 161 No. 3701·UKTS 1935 No. 22 Cmd. 4953)·공식 아카이브 URL(UNTS·Yale Avalon·LoC) 및 S5~S9 ISBN·DOI·페이지(S9 pp. 231–255) 웹 교차검증 완료. 다만 저작권 단행본(S6~S8) 본문 세부 인용 페이지 확인 및 S1~S4 전문 통독 [원문 열람] 격상은 오프라인 원서·아카이브 전문 열람 후 확정 필요."
+      },
+      {
+        "issue_id": "ISS-002",
+        "doc_id": "PRE-01",
+        "track": "A",
+        "status": "hold",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "linked_sources": [
+          "S8938900018707"
+        ],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISS-002] [보류(오프라인 사료 필요) / 2026-12-20 1차 보완완료] Marks(1978, DOI: 10.1017/S0008938900018707) 및 인용 1차 문서(UK PRO F.O. 371/15911, Reparation Commission Vol. 4 pp. 10–11·16, FRUS PPC Vol. 13 pp. 409·439) 교차검증으로 연합국 공식 집계 205.98억 금마르크, 1921년 5월 이전 인정액 75.95억·점령비 31.43억·식량/원자재 40억 및 독일 정부 추정 약 678억 금마르크 근거 보강 완료. 독일 외무부·제국재무부 원문 항목별 명세표 및 배상위원회 보고서 원표 직접 열람 대조는 오프라인 사료 필요."
+      },
+      {
+        "issue_id": "ISS-003",
+        "doc_id": "PRE-01",
+        "track": "A",
+        "status": "hold",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        },
+        "linked_sources": [],
+        "linked_events": [],
+        "link_method": "none",
+        "raw_text": "- [ISS-003] [보류(오프라인 사료 필요) / 2026-12-20 1차 보완완료] 제국통계청 기반 유럽 본토 영토 상실 70,579km²(약 13.05%)·인구 약 650만 명(약 10%) 및 자르·단치히·기준연도·자원(철광석·석탄) 집계 편차 구조 보강 완료. 독일 제국통계청(Statistisches Jahrbuch für das Deutsche Reich 1921/22·1924/25) 1차 통계 원표(지역별 면적·인구 및 철강/석탄 톤수) 직접 열람 대조는 오프라인 사료 필요."
+      }
+    ],
+    "inline_flags": [],
+    "sync_mismatches": [
+      {
+        "issue_id": "ISS-001",
+        "doc_id": "PRE-01",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        }
+      },
+      {
+        "issue_id": "ISS-002",
+        "doc_id": "PRE-01",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        }
+      },
+      {
+        "issue_id": "ISS-003",
+        "doc_id": "PRE-01",
+        "doc_status": "open",
+        "master_sheet_status": "hold",
+        "master_sheet_source": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
+        "origin": {
+          "part_title": "00_prewar_01_versailles (베르사유 체제)",
+          "rel_path": "00_prewar_background/00_prewar_01_versailles (베르사유 체제).docx",
+          "drive_url": ""
+        }
+      }
+    ],
+    "extra_notes": []
+  }
+}
