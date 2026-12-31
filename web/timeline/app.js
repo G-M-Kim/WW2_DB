@@ -1,8 +1,9 @@
-/* WW2_Archive Interactive Timeline v2.1 Application
+/* WW2_Archive Interactive Timeline v3.0 — Editorial Monochrome Application
+ * Visual concept inspired by CodePen @knyttneve/bgvmma (MIT License)
  * - Single-period dynamic fetch() (Prologue | 1936-01..1945-12 | Epilogue)
- * - 3-Column archival layout inherited from _legacy_ref/timeline_prototype_1936-06_v2.html
- * - Wikimedia Commons photo candidate switching, manual override modal, local persistence & YAML export
- * - Integrated Wiki Reader Drawer with Track A full text, sources, live ISS-xxx statuses & Track B Wiki links
+ * - 3-Column editorial layout: Spine Title | Photo + Oversized Numeral + Tier-3 Serif | Tier 1-2 White Titles
+ * - Scroll focus choreography (blur/fade inactive steps + monochrome full-bleed backdrop crossfade)
+ * - Wikimedia Commons photo switching/override/verify/YAML export + integrated Wiki Drawer + Track B links
  */
 
 "use strict";
@@ -56,11 +57,10 @@ function makePlaceholderSvg(dateBadge, title) {
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">` +
     `<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">` +
-    `<stop offset="0%" stop-color="#1b1f27"/><stop offset="100%" stop-color="#0d0f13"/></linearGradient></defs>` +
+    `<stop offset="0%" stop-color="#363a40"/><stop offset="100%" stop-color="#191b1f"/></linearGradient></defs>` +
     `<rect width="800" height="500" fill="url(#g)"/>` +
-    `<rect x="28" y="28" width="744" height="444" fill="none" stroke="rgba(217,164,65,0.28)" stroke-width="2"/>` +
-    `<text x="50%" y="44%" fill="rgba(255,255,255,0.16)" font-family="sans-serif" font-size="42" text-anchor="middle">${safeDate}</text>` +
-    `<text x="50%" y="56%" fill="rgba(217,164,65,0.72)" font-family="sans-serif" font-size="18" text-anchor="middle">${safeTitle}</text>` +
+    `<text x="50%" y="46%" fill="rgba(255,255,255,0.22)" font-family="sans-serif" font-size="44" text-anchor="middle">${safeDate}</text>` +
+    `<text x="50%" y="58%" fill="rgba(255,255,255,0.58)" font-family="sans-serif" font-size="18" text-anchor="middle">${safeTitle}</text>` +
     `</svg>`;
   return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
 }
@@ -114,9 +114,10 @@ function applySavedPhotoOverrides(periodData) {
 
 function readRouteFromUrl() {
   const params = new URLSearchParams(window.location.search);
-  const period = (params.get("period") || "").trim();
-  const eventId = (params.get("event") || "").trim();
-  return { period, eventId };
+  return {
+    period: (params.get("period") || "").trim(),
+    eventId: (params.get("event") || "").trim(),
+  };
 }
 
 function updateUrl(periodKey, eventId = "", push = true) {
@@ -137,17 +138,8 @@ function updateUrl(periodKey, eventId = "", push = true) {
 // ==================== Top Selector Rendering ====================
 
 function renderYearAndMonthSelectors() {
-  const yearTabsEl = document.getElementById("yearTabs");
   const yearSelectEl = document.getElementById("yearSelect");
   const monthPillsEl = document.getElementById("monthPills");
-  const years = (STATE.manifest && STATE.manifest.years) || [];
-
-  yearTabsEl.innerHTML = years
-    .map(
-      (y) =>
-        `<button type="button" class="year-tab${y === STATE.selectedYear && STATE.currentPeriodKey !== "PROLOGUE" && STATE.currentPeriodKey !== "EPILOGUE" ? " active" : ""}" data-year="${y}">${y}</button>`
-    )
-    .join("");
 
   yearSelectEl.value = STATE.selectedYear;
 
@@ -163,11 +155,9 @@ function renderYearAndMonthSelectors() {
   }
   monthPillsEl.innerHTML = months.join("");
 
-  // Prologue / Epilogue active states
   document.getElementById("btnPrologue").classList.toggle("active", STATE.currentPeriodKey === "PROLOGUE");
   document.getElementById("btnEpilogue").classList.toggle("active", STATE.currentPeriodKey === "EPILOGUE");
 
-  // Prev / Next disabled states
   const idx = STATE.periodOrder.indexOf(STATE.currentPeriodKey);
   const prevKey = idx > 0 ? STATE.periodOrder[idx - 1] : null;
   const nextKey = idx >= 0 && idx + 1 < STATE.periodOrder.length ? STATE.periodOrder[idx + 1] : null;
@@ -187,19 +177,6 @@ function renderYearAndMonthSelectors() {
     ? `${curMeta.label} (${idx + 1} / ${STATE.periodOrder.length})`
     : "";
 
-  // Wire year tab clicks
-  yearTabsEl.querySelectorAll(".year-tab").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const yr = btn.dataset.year;
-      STATE.selectedYear = yr;
-      const curMonth = STATE.currentPeriodKey && /^\d{4}-\d{2}$/.test(STATE.currentPeriodKey)
-        ? STATE.currentPeriodKey.slice(5, 7)
-        : "01";
-      loadPeriod(`${yr}-${curMonth}`, "", true);
-    });
-  });
-
-  // Wire month button clicks
   monthPillsEl.querySelectorAll(".month-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       loadPeriod(btn.dataset.period, "", true);
@@ -210,7 +187,7 @@ function renderYearAndMonthSelectors() {
 function updateTheaterFilterOptions(periodData) {
   const sel = document.getElementById("theaterFilter");
   const theaters = periodData.theaters || [];
-  const opts = [`<option value="ALL">전구: 전체 (${periodData.stats.total_events}건)</option>`];
+  const opts = [`<option value="ALL">전구: 전체 (${periodData.stats.total_events})</option>`];
   for (const th of theaters) {
     opts.push(`<option value="${escapeHtml(th)}">${escapeHtml(th)}</option>`);
   }
@@ -224,7 +201,10 @@ function updateTheaterFilterOptions(periodData) {
 // ==================== Single-Period Dynamic Fetch ====================
 
 async function loadPeriod(periodKey, focusEventId = "", pushHistory = true) {
-  const meta = STATE.periodMetaByKey.get(periodKey) || STATE.periodMetaByKey.get("1936-06") || STATE.manifest.periods[0];
+  const meta =
+    STATE.periodMetaByKey.get(periodKey) ||
+    STATE.periodMetaByKey.get("1936-06") ||
+    STATE.manifest.periods[0];
   if (!meta) return;
 
   const targetKey = meta.period_key;
@@ -239,7 +219,7 @@ async function loadPeriod(periodKey, focusEventId = "", pushHistory = true) {
 
   const root = document.getElementById("timelineRoot");
   if (!STATE.periodCache.has(targetKey)) {
-    root.innerHTML = `<div class="loading-box"><b>${escapeHtml(meta.label)}</b> 타임라인 데이터를 불러오는 중…</div>`;
+    root.innerHTML = `<div class="loading-box"><b>${escapeHtml(meta.label)}</b> 아카이브를 불러오는 중…</div>`;
     try {
       const resp = await fetch(meta.file);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -276,7 +256,7 @@ function navigateRelative(delta) {
   }
 }
 
-// ==================== Rendering Hero, Step Nav & 3-Column Timeline ====================
+// ==================== Hero & Step Navigation ====================
 
 function renderHeroAndStepNav() {
   const data = STATE.currentData;
@@ -284,49 +264,38 @@ function renderHeroAndStepNav() {
   const st = data.stats || {};
   const mSum = (STATE.manifest && STATE.manifest.summary) || {};
 
+  document.getElementById("heroTitle").textContent = data.title || data.label;
   document.getElementById("heroKicker").textContent =
     data.kind === "prologue"
-      ? "WW2_DB · PROLOGUE (1919–1935)"
+      ? "PROLOGUE · 1919–1935 · ROAD TO WAR"
       : data.kind === "epilogue"
-        ? "WW2_DB · EPILOGUE (1945–)"
-        : `WW2_DB · TRACK A CHRONOLOGY · ${data.period_key}`;
+        ? "EPILOGUE · 1945– · POSTWAR SETTLEMENT"
+        : `${data.period_key} · WW2_ARCHIVE CHRONOLOGY`;
 
-  document.getElementById("heroTitle").textContent = data.title || data.label;
-  document.getElementById("heroDesc").innerHTML = data.summary
-    ? escapeHtml(data.summary)
-    : `좌측 주간 헤드라인 · 중앙 대표 아카이브 사진 및 <b>3성급 핵심 사건(기본 펼침)</b> · 우측 <b>1~2성급 사건 시간순 목록(클릭 시 펼침)</b> 구조입니다.`;
+  document.getElementById("heroDesc").textContent = data.summary || "";
 
-  document.getElementById("heroStats").innerHTML = `
-    <span>원본 사건 <b>${st.total_events || 0}건</b> (100% 매핑)</span>
-    <span>·</span>
-    <span>★★★ 핵심 <b>${st.tier3 || 0}건</b></span>
-    <span>·</span>
-    <span>★★ 중요 <b>${st.tier2 || 0}건</b></span>
-    <span>·</span>
-    <span>★ 참고 <b>${st.tier1 || 0}건</b></span>
-    <span>·</span>
-    <span>조사 B 역링크 <b>${st.track_b_linked_events || 0}건</b></span>
-    <span>·</span>
-    <span>전체 아카이브 <b>${mSum.total_periods || 122}구간 · ${(mSum.total_events || 4683).toLocaleString()}사건</b></span>
-  `;
+  document.getElementById("heroStats").innerHTML =
+    `원본 <b>${st.total_events || 0}건</b> · ★★★ 핵심 <b>${st.tier3 || 0}</b> · ` +
+    `★★/★ 연표 <b>${(st.tier2 || 0) + (st.tier1 || 0)}</b> · 조사 B 역링크 <b>${st.track_b_linked_events || 0}</b> · ` +
+    `전체 <b>${mSum.total_periods || 122}구간 ${(mSum.total_events || 4683).toLocaleString()}사건</b>`;
 
   const srcPath = data.source_doc_path || `content/track_a_timeline/${data.year}/${data.doc_id}.md`;
   document.getElementById("footerSourceInfo").innerHTML =
-    `WW2_Archive Project (<code>G-M-Kim/WW2_DB</code>) · 현재 정본: <code>${escapeHtml(srcPath)}</code>` +
+    `WW2_Archive (<code>G-M-Kim/WW2_DB</code>) · 정본: <code>${escapeHtml(srcPath)}</code>` +
     (data.source_digest_sha256 ? ` · SHA-256 <code>${escapeHtml(data.source_digest_sha256)}</code>` : "");
 
   const nav = document.getElementById("stepNav");
   nav.innerHTML = (data.steps || [])
     .map(
       (s, i) =>
-        `<button type="button" class="pill${i === 0 ? " active" : ""}" data-jump="${escapeHtml(s.step_id)}">${escapeHtml(s.date_badge)}</button>`
+        `<button type="button" class="step-jump-pill${i === 0 ? " active" : ""}" data-jump="${escapeHtml(s.step_id)}">${escapeHtml(s.date_badge)}</button>`
     )
     .join("");
 
-  nav.querySelectorAll(".pill").forEach((btn) => {
+  nav.querySelectorAll(".step-jump-pill").forEach((btn) => {
     btn.addEventListener("click", () => {
       const el = document.getElementById("step-" + btn.dataset.jump);
-      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
 }
@@ -339,6 +308,8 @@ function matchesTheater(ev, step) {
   if ((step.canonical_theaters || []).includes(STATE.currentFilter) && evTheaters.length === 0) return true;
   return false;
 }
+
+// ==================== 3-Column Cinematic Timeline Rendering ====================
 
 function renderTimeline(highlightEventId = "") {
   const data = STATE.currentData;
@@ -354,23 +325,11 @@ function renderTimeline(highlightEventId = "") {
     const candIdx = STATE.photoCandidateIndex[step.step_id] ?? 0;
     const candPos = cands.length ? candIdx + 1 : 0;
 
-    let stLabel = "수동 검수 대기";
-    let stCls = "";
-    if (step.media.status === "verified") {
-      stLabel = "✓ 확정됨 (verified)";
-      stCls = "verified";
-    } else if (step.media.status === "auto_fetched") {
-      stLabel = "Wikimedia 자동수집";
-      stCls = "auto";
-    } else if (step.media.status === "loading") {
-      stLabel = "Wikimedia 검색 중…";
-      stCls = "loading";
-    }
-
     const imgSrc = step.media.image_url || makePlaceholderSvg(step.date_badge, step.spine_title);
+    const isVerified = step.media.status === "verified";
     const creditHtml = step.media.source_page_url
       ? `<a href="${escapeHtml(step.media.source_page_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(step.media.credit || "Wikimedia Commons")}</a> · ${escapeHtml(step.media.license || "PD/CC")}`
-      : escapeHtml(step.media.caption || "상단 '사진 자동 수집'으로 Wikimedia 아카이브 사진을 채울 수 있습니다.");
+      : escapeHtml(step.media.caption || "사진 교체·자동수집 가능");
 
     const article = document.createElement("article");
     article.className = "step" + (idx === 0 ? " is-active" : "");
@@ -378,42 +337,40 @@ function renderTimeline(highlightEventId = "") {
     article.dataset.stepId = step.step_id;
 
     article.innerHTML = `
-      <!-- Column 1: Spine Title -->
+      <!-- Column 1: Left of Spine (Concise Step Title + Hairline Tick) -->
       <div class="col-spine">
-        <h2 class="spine-title">${escapeHtml(step.spine_title)}</h2>
-        ${step.headline ? `<p class="spine-headline">${escapeHtml(step.headline)}</p>` : ""}
-        <div class="spine-range">${escapeHtml(step.date_range)}</div>
-        <div class="spine-theaters">
-          ${(step.theaters || []).map((t) => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
+        <div class="spine-title-row">
+          <h2 class="spine-title">${escapeHtml(step.spine_title)}</h2>
+          <span class="spine-tick" aria-hidden="true"></span>
         </div>
+        <div class="spine-range">${escapeHtml(step.date_range)}</div>
+        ${step.theaters && step.theaters.length ? `<div class="spine-theaters">${escapeHtml(step.theaters.join(" · "))}</div>` : ""}
       </div>
 
-      <!-- Column 2: Featured Archival Photo + Big Date + Tier-3 Expanded -->
+      <!-- Column 2: Center Photo + Giant Overlapping Numeral + Borderless Tier-3 Serif Text -->
       <div class="col-center">
-        <div class="photo-frame">
-          <img id="img-${escapeHtml(step.step_id)}" src="${escapeHtml(imgSrc)}" alt="${escapeHtml(step.media.caption || step.spine_title)}" loading="lazy" />
-          <div class="photo-gradient"></div>
-          <div class="date-badge">${escapeHtml(step.date_badge)}</div>
-          <div id="status-${escapeHtml(step.step_id)}" class="photo-status-pill ${stCls}">${stLabel}</div>
-        </div>
-
-        <div class="photo-controls">
-          <div class="photo-credit" id="credit-${escapeHtml(step.step_id)}" title="${escapeHtml(step.media.caption || "")}">
-            📷 ${creditHtml}
+        <div class="photo-wrap">
+          <div class="photo-frame">
+            <img id="img-${escapeHtml(step.step_id)}" src="${escapeHtml(imgSrc)}" alt="${escapeHtml(step.media.caption || step.spine_title)}" loading="lazy" />
           </div>
-          <div class="photo-btns">
+          <div class="photo-overlay-tools">
             ${
               cands.length > 1
-                ? `<button class="mini-btn" type="button" data-action="prev-photo" data-step="${escapeHtml(step.step_id)}" title="이전 사진 후보">◀</button>
-                   <span style="font-size:11px; color:var(--text-dim); padding:0 2px;">${candPos}/${cands.length}</span>
-                   <button class="mini-btn" type="button" data-action="next-photo" data-step="${escapeHtml(step.step_id)}" title="다음 사진 후보">▶</button>`
+                ? `<button class="photo-tool-btn" type="button" data-action="prev-photo" data-step="${escapeHtml(step.step_id)}" title="이전 사진 후보">◀</button>
+                   <span class="photo-tool-btn" style="cursor:default;">${candPos}/${cands.length}</span>
+                   <button class="photo-tool-btn" type="button" data-action="next-photo" data-step="${escapeHtml(step.step_id)}" title="다음 사진 후보">▶</button>`
                 : ""
             }
-            <button class="mini-btn warn" type="button" data-action="edit-photo" data-step="${escapeHtml(step.step_id)}">교체·수정</button>
-            <button class="mini-btn ok" type="button" data-action="verify-photo" data-step="${escapeHtml(step.step_id)}">
-              ${step.media.status === "verified" ? "확정됨" : "✓ 확정"}
+            <button class="photo-tool-btn" type="button" data-action="edit-photo" data-step="${escapeHtml(step.step_id)}" title="사진 교체·수정">교체</button>
+            <button class="photo-tool-btn${isVerified ? " verified" : ""}" type="button" data-action="verify-photo" data-step="${escapeHtml(step.step_id)}" title="사진 확정(verified)">
+              ${isVerified ? "✓ 확정됨" : "✓ 확정"}
             </button>
           </div>
+          <div class="date-numeral">${escapeHtml(step.date_badge)}</div>
+        </div>
+
+        <div class="photo-caption-line" id="credit-${escapeHtml(step.step_id)}" title="${escapeHtml(step.media.caption || "")}">
+          ${creditHtml}
         </div>
 
         <div class="tier3-list">
@@ -422,34 +379,32 @@ function renderTimeline(highlightEventId = "") {
               ? filteredT3
                   .map(
                     (ev) => `
-            <div class="tier3-card${ev.event_id === highlightEventId ? " highlighted-event" : ""}" data-event-id="${escapeHtml(ev.event_id)}">
-              <div class="tier3-meta">
-                <span>★★★ 핵심 전환점</span>
-                <span>·</span>
+            <div class="tier3-entry${ev.event_id === highlightEventId ? " highlighted-event" : ""}" data-event-id="${escapeHtml(ev.event_id)}">
+              <div class="tier3-kicker">
+                <span>★★★</span>
                 <span>${escapeHtml(ev.date)}</span>
                 <span>·</span>
                 <span>${escapeHtml(ev.category)}</span>
-                ${ev.track_b_count ? `<span class="tb-count-pill">위키 연계 ${ev.track_b_count}</span>` : ""}
               </div>
               <h3 class="tier3-title">${escapeHtml(ev.title)}</h3>
               <p class="tier3-summary">${escapeHtml(ev.summary)}</p>
-              <div class="card-footer">
-                <span>원본: ${escapeHtml(ev.origin_part)} ${ev.has_unverified_sources ? "· ⚠️ 보충검증 대기" : ""}</span>
-                <button class="wiki-link-btn" type="button" data-open-wiki="${escapeHtml(ev.event_id)}">위키 원문 보기 →</button>
+              <div class="entry-actions">
+                <button class="wiki-text-btn" type="button" data-open-wiki="${escapeHtml(ev.event_id)}">위키 원문 보기 →</button>
+                ${ev.track_b_count ? `<span class="tb-count-note">조사 B 연계 ${ev.track_b_count}건</span>` : ""}
               </div>
             </div>`
                   )
                   .join("")
-              : `<div style="font-size:12.5px; color:var(--text-dim); padding:10px 0;">선택한 전구(${escapeHtml(STATE.currentFilter)})에 해당하는 3성급 사건이 없습니다.</div>`
+              : `<div style="font-size:13px; color:var(--text-muted);">선택한 전구(${escapeHtml(STATE.currentFilter)})의 3성급 핵심 사건이 없습니다.</div>`
           }
         </div>
       </div>
 
-      <!-- Column 3: Tier 1~2 Chronological White-Title Accordion -->
+      <!-- Column 3: Far Right — Borderless Chronological White Titles (Tier 1~2 Click-to-Expand) -->
       <div class="col-right">
         <div class="right-header">
-          <span class="right-header-title">1~2성급 사건 · 시간순 (${filteredT12.length}건)</span>
-          <button class="mini-btn" type="button" data-toggle-all="${escapeHtml(step.step_id)}">모두 펼치기</button>
+          <span class="right-header-title">1~2성급 사건 · 시간순 (${filteredT12.length})</span>
+          <button class="ghost-toggle-btn" type="button" data-toggle-all="${escapeHtml(step.step_id)}">모두 펼치기</button>
         </div>
         <div class="acc-list">
           ${
@@ -460,7 +415,6 @@ function renderTimeline(highlightEventId = "") {
             <div class="acc-item${ev.event_id === highlightEventId ? " open highlighted-event" : ""}" data-event-id="${escapeHtml(ev.event_id)}">
               <button class="acc-trigger" type="button" aria-expanded="${ev.event_id === highlightEventId ? "true" : "false"}">
                 <span class="acc-title-wrap">
-                  <span class="acc-stars ${ev.importance >= 2 ? "t2" : "t1"}" title="${ev.importance}성급 사건">${"★".repeat(Math.max(1, Math.min(2, ev.importance)))}</span>
                   <span class="acc-title">${escapeHtml(ev.short_title)}</span>
                 </span>
                 <span class="acc-icon">+</span>
@@ -468,26 +422,33 @@ function renderTimeline(highlightEventId = "") {
               <div class="acc-panel">
                 <div class="acc-panel-inner">
                   <div class="acc-body">
-                    <div class="acc-tags">
-                      <span class="pill-cat">${escapeHtml(ev.category)}</span>
-                      <span class="mini-tag">${escapeHtml(ev.theater)}</span>
-                      ${ev.track_b_count ? `<span class="tb-count-pill">위키 연계 ${ev.track_b_count}</span>` : ""}
-                      ${ev.has_unverified_sources && ev.linked_issues.length ? `<span class="pill-warn">이슈 ${ev.linked_issues.length}건</span>` : ""}
+                    <div class="acc-meta-tags">
+                      <span>${"★".repeat(Math.max(1, Math.min(2, ev.importance)))}</span>
+                      <span>${escapeHtml(ev.category)}</span>
+                      <span>· ${escapeHtml(ev.theater)}</span>
+                      ${ev.track_b_count ? `<span style="color:var(--ok);">· 조사 B 연계 ${ev.track_b_count}</span>` : ""}
                     </div>
                     <p>${escapeHtml(ev.summary)}</p>
-                    ${ev.split_note ? `<div style="font-size:11px; color:var(--text-dim); margin-bottom:8px;">※ ${escapeHtml(ev.split_note)}</div>` : ""}
-                    <button class="wiki-link-btn" type="button" data-open-wiki="${escapeHtml(ev.event_id)}">위키 원문 보기 →</button>
+                    <button class="wiki-text-btn" type="button" data-open-wiki="${escapeHtml(ev.event_id)}">위키 원문 보기 →</button>
                   </div>
                 </div>
               </div>
             </div>`
                   )
                   .join("")
-              : `<div style="font-size:12.5px; color:var(--text-dim); padding:10px 4px;">선택한 전구(${escapeHtml(STATE.currentFilter)})의 1~2성급 사건이 없습니다.</div>`
+              : `<div style="font-size:12.5px; color:var(--text-muted); padding:8px 0;">선택한 전구(${escapeHtml(STATE.currentFilter)})의 1~2성급 사건이 없습니다.</div>`
           }
         </div>
       </div>
     `;
+
+    // Clicking an inactive blurred step smoothly focuses it
+    article.addEventListener("click", (e) => {
+      if (!article.classList.contains("is-active") && !e.target.closest("button, a")) {
+        activateStep(step.step_id);
+        article.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
 
     root.appendChild(article);
   });
@@ -495,8 +456,18 @@ function renderTimeline(highlightEventId = "") {
   bindStepInteractions();
   setupScrollObserver();
   if (data.steps.length > 0) {
-    updateBackdropForStep(data.steps[0].step_id);
+    activateStep(data.steps[0].step_id);
   }
+}
+
+function activateStep(stepId) {
+  document.querySelectorAll(".step").forEach((s) => {
+    s.classList.toggle("is-active", s.dataset.stepId === stepId);
+  });
+  document.querySelectorAll("#stepNav .step-jump-pill").forEach((p) => {
+    p.classList.toggle("active", p.dataset.jump === stepId);
+  });
+  updateBackdropForStep(stepId);
 }
 
 function bindStepInteractions() {
@@ -542,6 +513,7 @@ function bindStepInteractions() {
       step.media.status = step.media.status === "verified" ? "auto_fetched" : "verified";
       saveLocalOverride(step);
       renderTimeline();
+      activateStep(step.step_id);
     });
   });
 
@@ -555,13 +527,14 @@ function focusAndOpenEvent(eventId) {
   if (el) {
     const stepEl = el.closest(".step");
     if (stepEl) {
-      stepEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      activateStep(stepEl.dataset.stepId);
+      stepEl.scrollIntoView({ behavior: "smooth", block: "center" });
     }
   }
   openWikiDrawer(eventId);
 }
 
-// ==================== Scroll Choreography ====================
+// ==================== Scroll Choreography (@knyttneve/bgvmma focus) ====================
 
 function setupScrollObserver() {
   if (STATE.observer) STATE.observer.disconnect();
@@ -570,17 +543,11 @@ function setupScrollObserver() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          steps.forEach((s) => s.classList.remove("is-active"));
-          entry.target.classList.add("is-active");
-          const sid = entry.target.dataset.stepId;
-          updateBackdropForStep(sid);
-          document.querySelectorAll("#stepNav .pill").forEach((p) => {
-            p.classList.toggle("active", p.dataset.jump === sid);
-          });
+          activateStep(entry.target.dataset.stepId);
         }
       });
     },
-    { rootMargin: "-28% 0px -45% 0px", threshold: 0.05 }
+    { rootMargin: "-26% 0px -46% 0px", threshold: 0.05 }
   );
   steps.forEach((s) => STATE.observer.observe(s));
 }
@@ -639,13 +606,6 @@ async function searchWikimediaCommons(query) {
 
 async function fetchPhotosForStep(step, customQuery = null) {
   if (step.media.status === "verified" && !customQuery) return;
-  step.media.status = "loading";
-  const stEl = document.getElementById("status-" + step.step_id);
-  if (stEl) {
-    stEl.textContent = "Wikimedia 검색 중…";
-    stEl.className = "photo-status-pill loading";
-  }
-
   const queries = customQuery ? [customQuery] : step.media.search_keywords || [];
   const found = [];
   for (const q of queries) {
@@ -659,13 +619,10 @@ async function fetchPhotosForStep(step, customQuery = null) {
       console.warn("Wikimedia fetch failed for", q, err);
     }
   }
-
   if (found.length > 0) {
     STATE.photoCandidates[step.step_id] = found;
     STATE.photoCandidateIndex[step.step_id] = 0;
     applyCandidate(step, found[0]);
-  } else {
-    step.media.status = "pending_fetch";
   }
 }
 
@@ -689,23 +646,22 @@ function cyclePhotoCandidate(stepId, delta) {
   STATE.photoCandidateIndex[stepId] = next;
   applyCandidate(step, cands[next]);
   renderTimeline();
-  updateBackdropForStep(stepId);
+  activateStep(stepId);
 }
 
 async function fetchMissingPhotosForCurrentPeriod() {
   if (!STATE.currentData) return;
   const btn = document.getElementById("btnFetchPhotos");
-  btn.textContent = "수집 중…";
+  btn.textContent = "Wikimedia 수집 중…";
   btn.disabled = true;
   for (const step of STATE.currentData.steps) {
     if (step.media.status === "verified") continue;
     await fetchPhotosForStep(step);
   }
-  btn.textContent = "사진 자동 수집";
+  btn.textContent = "Wikimedia 사진 자동 수집";
   btn.disabled = false;
+  document.getElementById("toolsMenu").open = false;
   renderTimeline();
-  const active = document.querySelector(".step.is-active");
-  if (active) updateBackdropForStep(active.dataset.stepId);
 }
 
 // ==================== Wiki Reader Slide-Over Drawer ====================
@@ -728,7 +684,7 @@ function openWikiDrawer(eventId) {
       return `<div class="source-card">
         <div><b>${escapeHtml(s.id)}</b> · <span style="color:var(--warn)">${escapeHtml(s.read_status || "출처 기재")}</span></div>
         <div style="color:#fff; margin-top:2px;">${escapeHtml(s.title)}</div>
-        <div style="color:var(--text-dim); margin-top:2px;">${escapeHtml(s.author)} ${s.date ? `(${escapeHtml(s.date)})` : ""} ${s.identifier ? `· ${escapeHtml(s.identifier)}` : ""}</div>
+        <div style="color:var(--text-muted); margin-top:2px;">${escapeHtml(s.author)} ${s.date ? `(${escapeHtml(s.date)})` : ""} ${s.identifier ? `· ${escapeHtml(s.identifier)}` : ""}</div>
       </div>`;
     })
     .join("");
@@ -745,10 +701,10 @@ function openWikiDrawer(eventId) {
         <div>
           <span class="issue-badge ${stCls}">${escapeHtml(iss.raw_status || iss.status)}</span>
           <b>${escapeHtml(iss.issue_id)}</b>
-          ${iss.backlog_group ? `<span style="color:var(--text-dim);"> · ${escapeHtml(iss.backlog_group)}</span>` : ""}
+          ${iss.backlog_group ? `<span style="color:var(--text-muted);"> · ${escapeHtml(iss.backlog_group)}</span>` : ""}
         </div>
         ${iss.topic ? `<div style="color:#fff; margin-top:3px;">${escapeHtml(iss.topic)}</div>` : ""}
-        ${iss.method ? `<div style="color:var(--text-dim); margin-top:2px;">검증 방법: ${escapeHtml(iss.method)}</div>` : ""}
+        ${iss.method ? `<div style="color:var(--text-muted); margin-top:2px;">검증 방법: ${escapeHtml(iss.method)}</div>` : ""}
       </div>`;
     })
     .join("");
@@ -792,20 +748,18 @@ function openWikiDrawer(eventId) {
   if (ev.military_details) {
     sections.push(`<div class="drawer-field"><div class="drawer-field-label">군사 사건 기재 요소</div><div class="drawer-field-text">${formatSafeRichText(ev.military_details)}</div></div>`);
   }
-  if (tbHtml) {
-    sections.push(tbHtml);
-  }
+  if (tbHtml) sections.push(tbHtml);
   if (srcCards) {
     sections.push(`<div class="drawer-field"><div class="drawer-field-label">출처 및 사료 검증 (${(ev.sources || []).length}건)</div>${srcCards}</div>`);
   }
   sections.push(`
     <div class="drawer-field">
       <div class="drawer-field-label">연결 이슈 장부 (ISS-xxx · ${(ev.linked_issues || []).length}건)</div>
-      ${issueCards || `<div style="font-size:12px; color:var(--text-dim);">연결된 미해결 이슈 없음</div>`}
+      ${issueCards || `<div style="font-size:12px; color:var(--text-muted);">연결된 미해결 이슈 없음</div>`}
       ${
         ghEditUrl
-          ? `<div style="margin-top:10px;">
-               <a class="btn btn-accent" href="${escapeHtml(ghEditUrl)}" target="_blank" rel="noopener noreferrer">
+          ? `<div style="margin-top:12px;">
+               <a class="mini-btn" href="${escapeHtml(ghEditUrl)}" target="_blank" rel="noopener noreferrer">
                  GitHub 정본 마크다운 열기 (${escapeHtml(ev.doc_id)}.md) ↗
                </a>
              </div>`
@@ -879,6 +833,7 @@ function exportPhotosYaml() {
     lines.push(`  caption: ${JSON.stringify(m.caption || "")}`);
     lines.push("");
   }
+  document.getElementById("toolsMenu").open = false;
   downloadTextFile(`timeline_photos_${STATE.currentPeriodKey}.yaml`, lines.join("\n"), "text/yaml;charset=utf-8");
 }
 
@@ -910,6 +865,7 @@ function bindGlobalEvents() {
   document.getElementById("btnExportYaml").addEventListener("click", exportPhotosYaml);
   document.getElementById("btnExportJson").addEventListener("click", () => {
     if (!STATE.currentData) return;
+    document.getElementById("toolsMenu").open = false;
     downloadTextFile(
       `timeline_${STATE.currentPeriodKey}.json`,
       JSON.stringify(STATE.currentData, null, 2),
@@ -934,7 +890,7 @@ function bindGlobalEvents() {
     const sid = step.step_id;
     closeOverlays();
     renderTimeline();
-    updateBackdropForStep(sid);
+    activateStep(sid);
   });
 
   document.getElementById("btnReSearchSingle").addEventListener("click", async () => {
@@ -952,11 +908,18 @@ function bindGlobalEvents() {
     document.getElementById("inputPhotoSource").value = step.media.source_page_url || "";
     document.getElementById("inputPhotoCredit").value = step.media.credit || "";
     renderTimeline();
-    updateBackdropForStep(step.step_id);
+    activateStep(step.step_id);
   });
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeOverlays();
+  });
+
+  document.addEventListener("click", (e) => {
+    const menu = document.getElementById("toolsMenu");
+    if (menu && menu.open && !menu.contains(e.target)) {
+      menu.open = false;
+    }
   });
 
   window.addEventListener("popstate", () => {
