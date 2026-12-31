@@ -1,0 +1,939 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-03",
+  "doc_path": "content/track_a_timeline/1938/1938-03.md",
+  "source_digest_sha256": "9690480b7afca64f",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 41,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 41,
+    "tier3_count": 12,
+    "tier2_count": 17,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-03-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.03 W1",
+      "date_range": "1938-03-01 ~ 1938-03-07",
+      "start_date": "1938-03-01",
+      "end_date": "1938-03-07",
+      "label": "1938년 3월 1주",
+      "spine_title": "팔로스 곶 해전과 모스크바 3차 재판",
+      "theaters": [
+        "스페인",
+        "동아시아",
+        "유럽",
+        "소련",
+        "중동",
+        "중남미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-03-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 3월 5~6일 스페인 내전 최대 해전인 팔로스 곶 해전에서 격침된 국민파 중순양함 발레아레스",
+        "search_keywords": [
+          "Battle of Cape Palos 1938 Spanish cruiser Baleares",
+          "Cruiser Baleares sinking March 1938",
+          "Dammam No. 7 oil well Saudi Arabia 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-03-003",
+          "date": "1938-03-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "제1차 중·소 5,000만 달러 차관 조인 및 헨더슨-히틀러 회담 결렬",
+          "summary": "3월 1일 모스크바에서 제1차 중·소 5,000만 달러 무기 신용차관 협정이 정식 조인되면서 중국 항전의 소련 병참선이 제도화되었다. 이어 3월 3일 베를린에서 주독 영국 대사 헨더슨이 히틀러에게 아프리카 식민지 양보를 타진했으나 회담이 결렬되었고, 영국의 소극적 유화 태도는 히틀러에게 9일 뒤 오스트리아 무력 병합(안슐루스)을 감행할 외교적 확신을 안겨주며 오스트리아의 국제 고립을 심화시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-01-03",
+          "anchor": "#evt-1938-03-01-03",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-004",
+          "date": "1938-03-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "소련 제3차 모스크바 재판 개막·일본 '닥쳐라' 폭언·독일 니묄러 감금",
+          "summary": "3월 2~7일 소련의 마지막 구볼셰비키 원로 숙청 공개재판인 '제3차 모스크바 공개재판(21인 재판)'이 개막한 가운데 크레스틴스키의 공개 부인 파동이 벌어졌다. 같은 주간 독일에서는 마르틴 니묄러 목사가 게슈타포 강제수용소에 감금(2일)되어 사법부가 무력화되었고, 일본 제73회 의회에서는 사토 중좌의 '닥쳐라' 폭언 사건(3일)이 터지며 전체주의·군국주의 국가들의 내부 통제가 정점에 달했다. 한편 영국은 2일과 7일 1938년 국방백서를 발표했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-02-04",
+          "anchor": "#evt-1938-03-02-04",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-001",
+          "date": "1938-03-05",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 최대 해전 '팔로스 곶 해전'—발레아레스 격침 및 아라곤 배치",
+          "summary": "3월 5~6일 스페인 내전 최대 규모 해전인 팔로스 곶 해전에서 공화국 구축함이 뇌격으로 국민파 중순양함 '발레아레스(Baleares)'를 격침하며 공화국 해군 사상 최대의 전술 승리를 거두었다. 그러나 공화국 함대가 잔여 국민파 순양함을 추격하지 않고 카르타헤나로 조기 귀환하면서 지중해 제해권을 역전시키거나 사흘 뒤 개시된 아라곤 대붕괴를 저지하는 데는 이르지 못했다. 같은 주간 국민파는 아라곤 대공세 최종 배치를 완료했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-05-01",
+          "anchor": "#evt-1938-03-05-01",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-03-002",
+          "date": "1938-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "03-01 · 일본 제1군 펑링두 황허 도달(03-06) 및 제5사단 린이 공세 개막",
+          "title": "중일전쟁 일본 제1군 산시 남단 '펑링두(風陵渡)' 황허 도달(03-06) 및 일본 제5사단(이타가키) 산둥 '린이(臨沂)' 공세 개막(03-01~07)",
+          "summary": "일본 제1군이 3월 6일 산시 남단 펑링두에서 황허에 도달해 중국 서북부 퉁관을 직접 위협했으나, 산둥 동남부 린이 방면에서는 중국 제5전구의 완강한 저항과 기동 증원이 시작되며 타이얼좡 전역의 서곡이 울렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-01-02",
+          "anchor": "#evt-1938-03-01-02",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-005",
+          "date": "1938-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-01 · 사우디 담맘 7호 유정 대량 원유 발견(03-03) 및 멕시코 석유 판결",
+          "title": "사우디아라비아 '담맘 제7호 유정(Dammam No. 7)' 최초 상업적 대량 원유 발견(03-03), 멕시코 대법원 미·영 석유회사 임금 판결 확정(03-01) 및 중·소 5,000만 달러 전략물자 차관 조인(03-01)",
+          "summary": "3월 3일 사우디아라비아 담맘 제7호 유정의 최초 상업적 대량 원유 발견이 미국의 글로벌 에너지 패권을 열었고, 1일 멕시코 대법원의 미·영 석유회사 임금 판결 확정은 라틴아메리카 최대 자원 국유화 충돌과 추축국의 멕시코 석유 확보 통로를 여는 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-01-05",
+          "anchor": "#evt-1938-03-01-05",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-006",
+          "date": "1938-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-01 · 영국 1938 국방백서 3억 4,325만 파운드 재군비·섀도 팩토리 증산",
+          "title": "영국 1938년 국방백서(Cmd. 5682) 3억 4,325만 파운드 재군비·항공기 섀도 팩토리 증산 발표(03-02) 및 제1차 중·소 무기 공급 파이프라인 제도화(03-01)",
+          "summary": "3월 2일 발표된 영국 1938년 국방백서(Cmd. 5682)는 본토 항공전과 대서양 해전을 지탱할 항공·조선 군수 생산의 결정적 분기점이 되었고, 1일 조인된 중·소 차관은 1938~39년 중국 항전의 화력 기반을 지탱하는 무기 공급 파이프라인을 제도화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-01-06",
+          "anchor": "#evt-1938-03-01-06",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-009",
+          "date": "1938-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-01 · 오스트리아 '3월 13일 독립 국민투표' 극비 결정 및 야무드 토벌전",
+          "title": "오스트리아 슈슈니크-지하 사회민주당 반나치 연대 접견(03-03) 및 '3월 13일 독립 국민투표' 극비 결정(03-04~07), 팔레스타인 야무드 토벌전(03-03) 및 화북 팔로군 산악 저항",
+          "summary": "오스트리아 슈슈니크가 지하 사회민주당과 반나치 연대 접견(3일)을 갖고 '3월 13일 독립 국민투표'를 극비 결정(4~7일)했으나 이는 곧 나치 무력 침공의 명분으로 역이용되었고, 팔레스타인 야무드 토벌전(3일)과 화북 팔로군 산악 저항도 유혈 장기전으로 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-01-09",
+          "anchor": "#evt-1938-03-01-09",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-008",
+          "date": "1938-03-02",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-02 · 니묄러 목사 작센하우젠 감금 및 소련 모스크바 재판 고문·대공포",
+          "title": "독일 마르틴 니묄러 목사 법정 석방 직후 작센하우젠 강제수용소 감금(03-02), 소련 제3차 모스크바 재판 고문 자백 강요(03-02~07)·대공포 3월 처형 절정 및 중국·오스트리아 인권 위기",
+          "summary": "마르틴 니묄러 목사의 법정 석방 직후 작센하우젠 강제수용소 감금(2일), 소련 제3차 모스크바 재판의 고문 자백 강요와 대공포 3월 처형 절정, 오스트리아 반유대 폭력 확산과 중국 피난민 위기가 겹치며 인도주의적 참극이 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-02-08",
+          "anchor": "#evt-1938-03-02-08",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-010",
+          "date": "1938-03-02",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-02 · 모스크바 재판 크레스틴스키 부인 외신 폭로 및 국민투표 보안 위기",
+          "title": "소련 제3차 모스크바 재판 크레스틴스키 돌발 부인(03-02)·부하린 설전의 외신 폭로 파장, 오스트리아 국민투표 극비 보안 위기 및 스페인 팔로스 곶 해전 선전전(03-06)",
+          "summary": "크레스틴스키의 돌발 부인(2일)과 부하린 설전의 외신 폭로가 서방이 뮌헨 위기 당시 소련을 배제하는 심리적 배경이 되었고, 오스트리아 국민투표 기밀 유출은 나치의 선제 무력 병합을 촉발했으며 팔로스 곶 해전(6일)을 둘러싼 선전전도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-02-10",
+          "anchor": "#evt-1938-03-02-10",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-007",
+          "date": "1938-03-03",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "03-03 · 팔로스 곶 중순양함 취약성 노출 및 담맘 7호 '아랍 존' 심부 시추",
+          "title": "팔로스 곶 해전(03-05~06) 조약형 경장갑 중순양함 탄약고 수중 방호 취약성 실전 노출 및 사우디 담맘 7호 유정 '아랍 존' 심부 시추 성공(03-03)",
+          "summary": "팔로스 곶 해전(5~6일)이 야간 구축함 뇌격전의 위력과 조약형 경장갑 중순양함의 탄약고 수중 방호 취약성을 실전 증명했고, 사우디 담맘 7호 유정의 '아랍 존' 심부 시추 성공(3일)은 현대 중동 초대형 석유 개발 기술의 시발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-03-07",
+          "anchor": "#evt-1938-03-03-07",
+          "origin_part": "1938-03_part1",
+          "linked_issues": [
+            "ISS-331",
+            "ISS-332",
+            "ISS-333"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-03-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.03 W2",
+      "date_range": "1938-03-08 ~ 1938-03-14",
+      "start_date": "1938-03-08",
+      "end_date": "1938-03-14",
+      "label": "1938년 3월 2주",
+      "spine_title": "독일 안슐루스 병합과 아라곤 대붕괴",
+      "theaters": [
+        "유럽",
+        "스페인",
+        "동아시아",
+        "소련",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-03-011",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 3월 12~14일 독일 국방군의 '오토 작전' 무혈 진주로 완결된 오스트리아 병합(안슐루스)",
+        "search_keywords": [
+          "Anschluss March 1938 Wehrmacht Austria",
+          "German troops entering Vienna March 1938",
+          "Aragon Offensive March 1938 Belchite"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-03-014",
+          "date": "1938-03-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "안슐루스 외교 대격변—무솔리니 묵인·영·불 형식 항의 및 대체코 기만 보장",
+          "summary": "영·이 로마 회담 개시(8일) 직후 무솔리니의 묵인(11일) 속에 독일의 오스트리아 병합이 감행되었고, 영·불의 형식 항의와 체임벌린의 사실상 수용(11~14일), 괴링의 대체코 기만 보장(11~12일)이 이어졌다. 베르사유·생제르맹 평화 체제의 핵심 금지 조항이 단 한 발의 서방 저지 없이 파기되면서 중부유럽의 전략 균형이 나치 독일로 결정적으로 기울고 곧바로 체코슬로바키아 수데텐 위기의 막이 열렸다. 한편 11일에는 폴란드-리투아니아 국경 총격도 발생했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-08-14",
+          "anchor": "#evt-1938-03-08-14",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-012",
+          "date": "1938-03-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 '아라곤 대공세' 개막—공화국 방어선 붕괴·엿새 만에 100km 돌파",
+          "summary": "3월 9일 개막한 스페인 국민파의 '아라곤 대공세'에서 벨치테(10일)와 알카니스(13~14일)가 연쇄 함락되며 공화국 전선이 엿새 만에 100km 돌파되었다. 스페인 제2공화국의 아라곤 방어선이 완전히 무너지면서 내전의 승패가 사실상 결정되었고, 한 달 뒤인 4월 15일 국민파의 지중해 연안(비나로스) 도달과 공화국 영토 양분으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-09-12",
+          "anchor": "#evt-1938-03-09-12",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334",
+            "ISS-335"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-011",
+          "date": "1938-03-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 '오토 작전'—오스트리아 무혈 진주 및 안슐루스 군사 점령 완결",
+          "summary": "3월 12~14일 독일 국방군이 '오토 작전(Unternehmen Otto)'으로 오스트리아에 무혈 진주하며 안슐루스(Anschluss) 군사 점령을 완결했다. 사상자 없는 병합으로 독일은 체코슬로바키아의 남쪽 무방비 국경 전체를 포위하고 발칸·이탈리아(브레너 고개)와 직결되는 결정적 전략 우위를 확보했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-10-11",
+          "anchor": "#evt-1938-03-10-11",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-03-013",
+          "date": "1938-03-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "03-08 · 중국 장쯔중 제59군 린이 1차 대반격(03-12~14) 및 일 텅셴 공세",
+          "title": "중일전쟁 중국 장쯔중 제59군 산둥 '린이(臨沂) 1차 대반격' 개시(03-12~14) 및 일본 제10사단 진푸선 '텅셴(滕縣)' 공세 개막(03-14)",
+          "summary": "중국 제59군이 3월 12~14일 산둥 린이 1차 대반격으로 일본 제5사단의 발목을 잡아 타이얼좡 협공을 저지할 발판을 마련한 반면, 진푸선 서축에서는 14일 일본 제10사단이 텅셴을 강타하며 쉬저우·타이얼좡 대격전이 전면 개막되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-08-13",
+          "anchor": "#evt-1938-03-08-13",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-015",
+          "date": "1938-03-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-08 · 안슐루스 합병법 공포, 불 제2차 블룸 내각 및 소련 18명 사형 선고",
+          "title": "오스트리아 슈슈니크 사임(03-11)·'안슐루스 합병법' 공포(03-13), 프랑스 쇼탕 총사퇴(03-10)·제2차 블룸 내각 출범(03-13), 소련 제3차 모스크바 재판 부하린 등 18명 사형 선고(03-13) 및 미국 리처드 휘트니 스캔들(03-08)",
+          "summary": "슈슈니크 사임(11일)·안슐루스 합병법 공포(13일)로 오스트리아가 법적으로 소멸하고 프랑스 쇼탕 총사퇴(10일)·제2차 블룸 내각 출범(13일)과 소련 부하린 등 18명 사형 선고(13일)가 한 주에 겹치며 유럽 질서가 대전 전야로 진입했고, 미국에서는 8일 리처드 휘트니 스캔들이 터졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-08-15",
+          "anchor": "#evt-1938-03-08-15",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-019",
+          "date": "1938-03-11",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-11 · 빈 유대인 대박해('세정 특공대')·게슈타포 체포 및 소련 18명 사형",
+          "title": "안슐루스 직후 빈 유대인 대박해('세정 특공대 Reibpartien'·'야생 아리아화'·자살 급증) 및 게슈타포 수만 명 체포 개시(03-11~14), 소련 18명 사형 선고(03-13)·대공포 처형 절정 및 스페인 아라곤 피난 참극",
+          "summary": "안슐루스 직후 빈에서 자행된 즉각적 반유대 약탈('세정 특공대'·'야생 아리아화')·자살 급증·게슈타포 수만 명 체포는 아이히만의 이주 중앙사무소 설치와 11월 수정의 밤으로 이어지는 실험장이 되었으며, 소련 18명 사형 선고(13일)·대공포 절정과 스페인 아라곤 피난 참극도 겹쳤다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-11-19",
+          "anchor": "#evt-1938-03-11-19",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-020",
+          "date": "1938-03-11",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-11 · 오스트리아 나치 쿠데타 완수·반나치 망명 및 화북·팔레스타인 저항",
+          "title": "오스트리아 나치 내부 쿠데타 완수·반나치 세력 긴급 망명(03-11~14), 화북 팔로군 적후 교란 및 팔레스타인 아랍 대봉기 지속",
+          "summary": "오스트리아 내 조직적 반나치 정치 세력이 단 며칠 만에 게슈타포 검거망에 궤멸되고 긴급 망명이 이어져 유럽 내 반나치 난민 위기가 급격히 악화되었으며, 화북 팔로군 적후 교란과 팔레스타인 아랍 대봉기도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-11-20",
+          "anchor": "#evt-1938-03-11-20",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-021",
+          "date": "1938-03-11",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-11 · 괴링 '독일군 파병 요청 전보' 위조 공작 및 괴벨스 '꽃의 전쟁' 선전",
+          "title": "헤르만 괴링의 '오스트리아 독일군 파병 요청 전보' 위조 첩보 공작(03-11 밤) 및 괴벨스 안슐루스 '민족 자결 통일' 국제 선전전(03-12~14)",
+          "summary": "3월 11일 밤 괴링의 파병 요청 전보 위조 첩보 공작과 12~14일 괴벨스의 '민족 자결 통일' 국제 선전은 영국·프랑스 여론 내 유화론자들에게 불개입을 정당화할 명분을 제공하며 안슐루스 기정사실화에 결정적 역할을 했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-11-21",
+          "anchor": "#evt-1938-03-11-21",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-016",
+          "date": "1938-03-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-12 · 독일 오스트리아 금·외환(약 9,000만 달러) 흡수 및 멕시코 교섭 결렬",
+          "title": "독일의 오스트리아 국립은행 금·외환(약 9,000만 달러·금 78~91톤) 및 철광석·노동력 강제 흡수(03-12~14), 안슐루스·프랑스 내각 붕괴발 유럽 외환·증시 급락 및 멕시코 석유 교섭 결렬(03-08~14)",
+          "summary": "독일이 오스트리아 국립은행 금·외환(약 9,000만 달러·금 78~91톤)과 철광석·노동력을 강제 흡수해 추가 재군비와 체코 침공 준비의 경제적 숨통을 틔웠고, 안슐루스·프랑스 내각 붕괴발 유럽 외환·증시 급락과 멕시코 석유 교섭 결렬(8~14일)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-12-16",
+          "anchor": "#evt-1938-03-12-16",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-335",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-017",
+          "date": "1938-03-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-12 · 독일 오스트리아 군수기업·연방군 6개 사단 흡수 및 영 재군비 가속",
+          "title": "독일의 오스트리아 핵심 군수기업(슈타이어-다임러-푸흐·알피네-몬탄·비너 노이슈타트) 및 연방군 6개 사단 장비 흡수(03-12~14)와 영국 체임벌린 재군비 가속 선언(03-14)",
+          "summary": "독일이 슈타이어-다임러-푸흐·알피네-몬탄·비너 노이슈타트 등 핵심 군수기업과 연방군 6개 사단 장비를 확보해 대체코 군사 우위를 압도적으로 벌렸고, 영국 체임벌린은 3월 14일 재군비 가속을 선언하며 평시 산업 규제를 풀 전환점에 섰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-12-17",
+          "anchor": "#evt-1938-03-12-17",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-334",
+            "ISS-335",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-018",
+          "date": "1938-03-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "03-12 · 독일 제2기갑사단 안슐루스 400~600km 행군 결함 및 아라곤 돌파",
+          "title": "독일 제2기갑사단(구데리안) 안슐루스 400~600km 고속 기갑 행군 기계적·병참 결함 노출 및 교리 보완 계기(03-12~14)와 스페인 아라곤 공지합동 고속 돌파(03-09~14)",
+          "summary": "구데리안의 제2기갑사단이 안슐루스 고속 행군에서 노출한 기계적·병참 결함의 조기 수정은 1939년 폴란드 침공에서 돌파전을 완수하는 기술적 밑거름이 되었고, 스페인 아라곤 공지합동 고속 돌파(9~14일)도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-12-18",
+          "anchor": "#evt-1938-03-12-18",
+          "origin_part": "1938-03_part2",
+          "linked_issues": [
+            "ISS-335",
+            "ISS-336"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-03-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.03 W3",
+      "date_range": "1938-03-15 ~ 1938-03-21",
+      "start_date": "1938-03-15",
+      "end_date": "1938-03-21",
+      "label": "1938년 3월 3주",
+      "spine_title": "텅셴·린이 격전과 바르셀로나 대공습",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "소련",
+        "북미",
+        "중남미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-03-025",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 3월 15일 빈 헬덴플라츠에서 오스트리아 병합 완결을 선언하는 히틀러의 대연설",
+        "search_keywords": [
+          "Adolf Hitler Heldenplatz Vienna March 15 1938",
+          "Barcelona bombing March 1938 Italian Air Force",
+          "Mexican oil expropriation Lazaro Cardenas March 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-03-022",
+          "date": "1938-03-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "산둥 '텅셴 사수 혈전'·왕밍장 전사 및 '린이 1차 대첩' 일본 제5사단 격퇴",
+          "summary": "3월 15~17일 산둥 텅셴에서 왕밍장 등 중국군이 희생을 감수한 사수 혈전으로 시간을 벌었고, 14~18일 린이 1차 대첩에서 일본 제5사단을 격퇴했다. 이어 18~21일 일본 제10사단이 타이얼좡 외곽에 육박하면서 3월 하순~4월 초 항일전쟁 최초의 대규모 정규전 승리인 타이얼좡 대첩의 전략적 구도가 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-15-22",
+          "anchor": "#evt-1938-03-15-22",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-025",
+          "date": "1938-03-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "헬덴플라츠 연설·부하린 등 18명 총살·일본 총동원법 가결 및 멕시코 국유화",
+          "summary": "3월 15일 히틀러의 빈 헬덴플라츠 대연설과 소련 부하린 등 18명 총살에 이어, 일본 중의원 국가총동원법안 원안 가결(16일), 프랑스 블룸 내각 신임(17일), 프리치 군사법정 무죄 및 독일 제국의회 해산(18일)이 연쇄적으로 일어났다. 같은 주간 멕시코 석유 국유화(18일)와 미국 하원 제2차 빈슨법 통과(21일)까지 겹치며 세계 대전 전야의 체제 재편이 급속히 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-15-25",
+          "anchor": "#evt-1938-03-15-25",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-024",
+          "date": "1938-03-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "폴란드 대리투아니아 최후통첩·소련 4대국 회의 제의 및 영국 대체코 보장 거부",
+          "summary": "3월 17~19일 폴란드의 48시간 최후통첩에 리투아니아가 굴복하며 동유럽 힘의 논리가 확산되었고, 18일 멕시코 석유 국유화로 외교 위기가 촉발되었다. 한편 17일 소련 리트비노프의 '4대국 집단안보 회의' 제의에 맞서 18~21일 영국 외교정책위원회(FPC)가 대체코 보장 거부를 확정함으로써 1938년 가을 뮌헨 협정의 외교적 경로가 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-17-24",
+          "anchor": "#evt-1938-03-17-24",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338",
+            "ISS-339"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-03-023",
+          "date": "1938-03-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "03-15 · 아라곤 카스페 함락(03-17), 바르셀로나 공습 및 피레네 국경 재개방",
+          "title": "스페인 내전 '아라곤 대공세' 카스페(Caspe) 함락(03-17), 이탈리아 공군 '바르셀로나 3월 대공습' 참극(03-16~18) 및 프랑스 피레네 국경 재개방(03-17)",
+          "summary": "3월 17일 카스페 함락과 16~18일 이탈리아 공군의 바르셀로나 대공습으로 공화국 영토 양분 위기가 현실화되었으며, 17일 프랑스의 피레네 국경 재개방에도 직접 개입 포기로 공화국의 외교·군사적 고립이 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-15-23",
+          "anchor": "#evt-1938-03-15-23",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-030",
+          "date": "1938-03-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-15 · 오스트리아 나치 강제 동화 개시 및 체코 수데텐 독일인당(SdP) 급진화",
+          "title": "오스트리아 행정·경찰·가톨릭 교회의 나치 강제 동화 개시(03-15~21), 체코 수데텐 독일인당(SdP) 급진화(03-16~21) 및 화북·팔레스타인 무장 저항 지속",
+          "summary": "오스트리아 행정·경찰·가톨릭 교회의 신속한 나치 동화와 체코 수데텐 독일계 정당들의 SdP 투항(16~21일)은 안슐루스 완결 불과 1주일 만에 체코 수데텐 위기가 시작되었음을 예고했고, 화북·팔레스타인 무장 저항도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-15-30",
+          "anchor": "#evt-1938-03-15-30",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-031",
+          "date": "1938-03-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-15 · 괴벨스 프리치 무죄 보도 통제·이니처 성명 활용 및 중국 텅셴 선전",
+          "title": "독일 괴벨스 헬덴플라츠 대선전(03-15)·프리치 무죄 선고 보도 통제(03-18)·이니처 추기경 성명 선전 활용 및 중국 '텅셴 옥쇄·린이 대첩' 항전 선전(03-17~21)",
+          "summary": "나치의 이중 선전(헬덴플라츠 과장·프리치 무죄 은폐·이니처 추기경 성명 활용)이 4월 10일 국민투표 99% 찬성 동원의 토대가 되었고, 중국의 '텅셴 옥쇄·린이 대첩' 선전은 4월 타이얼좡 대첩을 향한 군민 사기를 최고조로 끌어올렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-15-31",
+          "anchor": "#evt-1938-03-15-31",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-027",
+          "date": "1938-03-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-16 · 일본 중의원 총동원법안(50조)·미 하원 빈슨 해군확장법안 가결",
+          "title": "일본 중의원 '국가총동원법안(50조)' 원안 가결(03-16), 미국 하원 '제2차 빈슨 해군확장법안' 294 대 100 가결(03-21) 및 프랑스 피레네 국경 개방 대스페인 군수 수송(03-17)",
+          "summary": "일본 중의원 국가총동원법안(16일)과 미국 하원 제2차 빈슨 해군확장법안(21일, 294 대 100)이 동시에 통과하면서 태평양전쟁을 향한 미·일 산업 동원 경쟁이 본격화되었고, 17일 프랑스는 피레네 국경을 열어 대스페인 군수 수송을 재개했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-16-27",
+          "anchor": "#evt-1938-03-16-27",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338",
+            "ISS-339"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-029",
+          "date": "1938-03-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-16 · 바르셀로나 3월 대공습(800~1,000+명) 및 빈 아이히만 파견·소련 총살",
+          "title": "이탈리아 공군 '바르셀로나 3월 대공습' 민간인 800~1,000+명 학살 참극(03-16~18), 오스트리아 빈 아돌프 아이히만 파견·유대인 박해 제도화(03-16~21) 및 소련 18명 총살·대공포 처형 절정(03-15~21)",
+          "summary": "3월 16~18일 이탈리아 공군의 바르셀로나 대공습으로 민간인 800~1,000여 명 이상이 희생되며 대전 민간인 전략 폭격의 예고편이 되었고, 빈에 파견된 아이히만의 강제 약탈·추방 체계(16~21일)와 소련 18명 총살·대공포 절정이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-16-29",
+          "anchor": "#evt-1938-03-16-29",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338",
+            "ISS-339"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-028",
+          "date": "1938-03-16",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "03-16 · 바르셀로나 파상 도시 폭격 교리 적용 및 미 45,000톤급 예산 가결",
+          "title": "바르셀로나 3월 대공습(03-16~18) '지속 파상 도시 테러 폭격' 교리 실전 적용 및 미 하원 45,000톤 고속전함·1,500만 달러 실험 함정 예산 가결(03-21)",
+          "summary": "바르셀로나 3월 대공습(16~18일)의 지속 파상 도시 테러 폭격 교리가 유럽 각국의 민방위·방공호·야간 요격기 개발을 다급하게 만들었고, 21일 미 하원 통과 예산은 45,000톤 고속전함과 1,500만 달러 실험 함정 기술 개발 재원을 확보했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-16-28",
+          "anchor": "#evt-1938-03-16-28",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-337",
+            "ISS-338",
+            "ISS-339"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-026",
+          "date": "1938-03-17",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-17 · 멕시코 석유 전면 국유화(03-18) 및 오스트리아 은행 제국은행 편입",
+          "title": "멕시코 '석유산업 전면 국유화'(03-18) 및 서방 불매·추축국 원유 수출 구도 태동, 독일 오스트리아 국립은행 제국은행 편입·1.5 실링=1 RM 환율 공포(03-17) 및 뉴욕 증시 하락",
+          "summary": "3월 18일 멕시코의 석유산업 전면 국유화는 서방 메이저 독점을 깨고 추축국 원유 조달 통로를 열었고, 17일 독일은 오스트리아 국립은행 제국은행 편입과 1.5 실링=1 RM 환율 공포로 통화·중앙은행 흡수를 닷새 만에 완료했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-17-26",
+          "anchor": "#evt-1938-03-17-26",
+          "origin_part": "1938-03_part3",
+          "linked_issues": [
+            "ISS-338",
+            "ISS-339"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-03-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.03 W4",
+      "date_range": "1938-03-22 ~ 1938-03-31",
+      "start_date": "1938-03-22",
+      "end_date": "1938-03-31",
+      "label": "1938년 3월 4주",
+      "spine_title": "타이얼좡 개막·카탈루냐 진입·총동원법",
+      "theaters": [
+        "동아시아",
+        "스페인",
+        "유럽",
+        "북미",
+        "중남미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-03-032",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 3월 23~31일 중국군의 결사 항전으로 항일전쟁 최초 대규모 정규전 승리의 발판을 놓은 타이얼좡 전역",
+        "search_keywords": [
+          "Battle of Taierzhuang 1938 Chinese soldiers",
+          "Aragon Offensive March 1938 Catalonia Ebro",
+          "Konrad Henlein Adolf Hitler 1938 Sudeten"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-03-033",
+          "date": "1938-03-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "아라곤 대공세 2단계—우에스카 해제·프라가 함락 및 카탈루냐 본토 진입",
+          "summary": "3월 22일 에브로 북안에서 개막한 스페인 내전 아라곤 대공세 2단계에서 국민파가 우에스카 포위를 해제하고 프라가·바르바스트로를 함락하며 27~31일 카탈루냐 본토에 최초 진입했다. 불과 열흘 만에 아라곤 북부 전체를 석권함으로써 스페인 제2공화국의 군사적 붕괴와 영토 양분이 불가피한 국면에 들어섰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-22-33",
+          "anchor": "#evt-1938-03-22-33",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-032",
+          "date": "1938-03-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중일전쟁 '타이얼좡 대첩' 시가 결사전 개막 및 린이 2차 방어전",
+          "summary": "3월 23~31일 중국 제31사단이 타이얼좡에서 결사적인 시가전을 펼치고, 23~30일 제40·59군이 산둥 린이 2차 방어전에서 일본 제5사단을 재저지했다. 이에 따라 일본 제2군 양익(제10·제5사단)의 협동이 완전히 어긋나면서 4월 초 항일전쟁 사상 최초의 대승인 타이얼좡 대첩의 결정적 포위 구도가 형성되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-23-32",
+          "anchor": "#evt-1938-03-23-32",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-034",
+          "date": "1938-03-24",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 대체코 보장 거부·히틀러-헨라인 밀담·에비앙 제의 및 해군조약 해금",
+          "summary": "3월 24일 영국 체임벌린의 하원 대체코 군사보장 공식 거부와 소련 4대국 회의 거절에 이어, 28일 히틀러와 헨라인의 베를린 밀담('과다 요구' 지령)이 맞물리며 1938년 유럽 수데텐 위기가 본격 가동되었다. 한편 24일 미국이 난민 국제회의(에비앙 회의) 소집을 제의했고, 31일 영·미·불 해군조약 에스컬레이터 조항이 공식 발동되면서 전 세계 건함 경쟁의 법적 제동장치가 완전히 사라졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-24-34",
+          "anchor": "#evt-1938-03-24-34",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-03-037",
+          "date": "1938-03-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-22 · 영국 재군비 가속 의결, 일본 총동원 완결 및 독 오스트리아 편입 선언",
+          "title": "영국 체임벌린 내각 재군비 가속 의결 및 TUC 노조 회담(03-22~24), 일본 총동원·전력국가관리법 완결(03-24~26) 및 독일 오스트리아 군수산업 편입 선언(03-26)",
+          "summary": "영국 체임벌린 내각의 재군비 가속 의결·TUC 노조 회담(22~24일), 일본 총동원·전력국가관리법 완결(24~26일), 독일의 오스트리아 군수산업 편입 선언(26일)이 잇따르며 3월 말 주요 열강이 일제히 준전시·전시 군수 동원 체제로 진입했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-22-37",
+          "anchor": "#evt-1938-03-22-37",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-041",
+          "date": "1938-03-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-22 · 독일 4·10 국민투표 선전, 중국 타이얼좡·임전대 선전 및 일본 유신정부",
+          "title": "독일 4월 10일 대독일 국민투표 총력 선전전(03-22~31), 중국 '타이얼좡 결사 항전·임전대 개막' 선전 및 일본 '난징 유신정부' 선전",
+          "summary": "독일의 4월 10일 대독일 국민투표 총력 선전이 압도적 동원을 준비했고, 중국의 타이얼좡 결사 항전·우창 임전대 선전은 4월 초 승보와 맞물려 전민족 항전 의지를 절정으로 끌어올린 가운데 일본은 난징 유신정부 선전을 전개했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-22-41",
+          "anchor": "#evt-1938-03-22-41",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-035",
+          "date": "1938-03-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-24 · 일본 총동원법·전력법 성립, 난징 유신정부·우창 임전대 및 루마니아 해산",
+          "title": "일본 '국가총동원법(50조)'(03-24)·'전력국가관리법'(03-26) 최종 성립, 난징 괴뢰 '중화민국 유신정부' 수립(03-28), 중국국민당 우창 '임시전국대표대회' 개막(03-29) 및 루마니아 정당 전면 해산(03-30)",
+          "summary": "일본의 국가총동원법(24일)·전력국가관리법(26일) 성립과 난징 괴뢰 유신정부 수립(28일), 중국국민당 우창 임시전국대표대회 개막(29일)이 중일전쟁 장기화 구도를 굳혔고, 30일 루마니아 정당 전면 해산과 프랑스 연정 위기로 유럽 민주 진영의 정치적 균열이 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-24-35",
+          "anchor": "#evt-1938-03-24-35",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-036",
+          "date": "1938-03-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-26 · 미 다우존스 98.95(첫 100선 하회), 독 4년 계획 편입 및 멕시코 은 중단",
+          "title": "미국 뉴욕 증시 다우존스 98.95 붕괴(1935년 이후 첫 100선 하회, 03-31), 독일 괴링 빈 '4년 계획 오스트리아 편입' 선언(03-26) 및 미국 대멕시코 은 매입 중단(03-27)",
+          "summary": "3월 31일 미 뉴욕 증시 다우존스가 98.95로 1935년 이후 첫 100선을 하회해 뉴딜 경기부양 정책 전환을 강제했고, 26일 괴링의 4년 계획 오스트리아 편입 선언으로 독일이 재군비 병목을 완화한 가운데 27일 미국이 대멕시코 은 매입을 중단했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-26-36",
+          "anchor": "#evt-1938-03-26-36",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-342"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-039",
+          "date": "1938-03-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-26 · 괴링 '유대인 완전 추방' 선언·박탈법 공포 및 카탈루냐 대탈출",
+          "title": "독일 괴링 빈 '유대인 완전 추방' 선언(03-26)·'유대인 공동체 공법 지위 박탈법' 공포(03-28), 빈 유대인 자살·검거 참극, 스페인 카탈루냐 피난민 대탈출 및 소련 대공포 지속(03-22~31)",
+          "summary": "괴링의 빈 유대인 완전 추방 선언(26일)과 유대인 공동체 공법 지위 박탈법 공포(28일), 빈 유대인 자살·검거 참극이 11월 수정의 밤으로 치닫는 급진화 단계를 열며 미국의 난민 회의 제의를 촉발했고, 스페인 카탈루냐 피난민 대탈출과 소련 대공포도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-26-39",
+          "anchor": "#evt-1938-03-26-39",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-342"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-038",
+          "date": "1938-03-31",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "03-31 · 해군조약 에스컬레이터 발동(45,000톤급 해금) 및 타이얼좡 대전차 교훈",
+          "title": "영·미·불 해군조약 '에스컬레이터 조항' 발동으로 45,000톤급·16인치 주포 초전함 설계 해금(03-31) 및 타이얼좡 시가전 비대칭 대전차 교훈(03-24~31)",
+          "summary": "3월 31일 군축 상한 해제로 제2차 세계대전 최후 세대 45,000톤급·16인치 주포 고속전함 개발이 본궤도에 올랐고, 타이얼좡 시가전(24~31일)은 중일전쟁에서 기갑 차량의 시가전 운용 한계를 여실히 보여주었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-31-38",
+          "anchor": "#evt-1938-03-31-38",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341",
+            "ISS-342"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-03-040",
+          "date": "1938-03-31",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-31 · 팔로군 제129사단 산시 '샹탕푸 매복전' 대승 및 체코 SdP 결집 완료",
+          "title": "중국 팔로군 제129사단 산시 '샹탕푸(響堂鋪) 매복전' 대승(03-31), 체코 수데텐 친나치 SdP 결집 완료(03-22~29) 및 팔레스타인 아랍 유격전 지속",
+          "summary": "팔로군 제129사단의 샹탕푸 매복전이 일본군 화북 후방 병참망을 심각하게 교란했고, 체코 내 온건 독일계 정당의 해체와 친나치 SdP 결집 완료(22~29일)로 프라하 정부의 수데텐 타협 공간이 완전히 소멸했으며 팔레스타인 아랍 유격전도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-03.md#evt-1938-03-31-40",
+          "anchor": "#evt-1938-03-31-40",
+          "origin_part": "1938-03_part4",
+          "linked_issues": [
+            "ISS-340",
+            "ISS-341",
+            "ISS-342"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

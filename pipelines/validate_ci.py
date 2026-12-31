@@ -58,6 +58,29 @@ def check_audit_reports(root: Path) -> List[str]:
     return errors
 
 
+def check_track_a_curations(root: Path) -> List[str]:
+    """Gate 5: verify 100% event ID consistency across all 122 Track A curations when present."""
+    curated_dir = root / "curated" / "track_a" / "timeline_v2"
+    if not curated_dir.exists() or not any(curated_dir.rglob("*.json")):
+        return []
+    if str(root) not in sys.path:
+        sys.path.insert(0, str(root))
+    from pipelines.track_a.validate_all_curations import validate_all_curations
+
+    rep = validate_all_curations(root, write_report=False)
+    errors: List[str] = []
+    if not rep["all_pass"]:
+        if rep["missing_curation_docs"]:
+            errors.append(f"Missing curation files: {rep['missing_curation_docs'][:10]}")
+        for r in rep["results"]:
+            if r["status"] != "PASS":
+                errors.append(
+                    f"Curation FAIL {r['doc_id']}: missing={len(r['missing_event_ids'])} "
+                    f"fabricated={len(r['fabricated_event_ids'])} dup={len(r['duplicate_event_ids'])}"
+                )
+    return errors
+
+
 def check_verified_media_immutability(root: Path, base_ref: str) -> List[str]:
     errors: List[str] = []
     if not base_ref:
@@ -162,6 +185,7 @@ def main() -> int:
         "2_verified_media_lock": check_verified_media_immutability(root, args.base_ref),
         "3_index_md_consistency": check_index_path_consistency(root),
         "4_scale_score_validity": check_scale_scores(root),
+        "5_track_a_curations_100pct": check_track_a_curations(root),
     }
 
     total_errors = 0

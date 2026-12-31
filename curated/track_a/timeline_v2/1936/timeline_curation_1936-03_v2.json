@@ -1,0 +1,1084 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-03",
+  "doc_path": "content/track_a_timeline/1936/1936-03.md",
+  "source_digest_sha256": "e3857e194a713047",
+  "total_source_events": 47,
+  "validation": {
+    "source_event_count": 47,
+    "covered_event_count": 47,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 14,
+    "tier2_count": 21,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-03-W1",
+      "granularity": "week",
+      "date_badge": "1936.03 W1",
+      "date_range": "1936-03-01 ~ 1936-03-07",
+      "start_date": "1936-03-01",
+      "end_date": "1936-03-07",
+      "spine_title": "독일 라인란트 재무장과 영국 재군비",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 3월 7일 독일 국방군의 라인란트 비무장지대 재무장 진주('겨울 연습' 작전) 및 히틀러 제국의회 선언",
+        "search_keywords": [
+          "Remilitarization of the Rhineland March 1936 Wehrmacht",
+          "Adolf Hitler Reichstag speech March 7 1936",
+          "Supermarine Spitfire prototype K5054 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-03-001",
+          "date": "1936-03-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 이탈리아-에티오피아 전쟁: 시레 전투 결착 및 북부 3개 군집단 전면 붕괴",
+          "summary": "시레 전투가 결착되면서 에티오피아군은 약 4,000명(일부 문헌 4,000~5,000명) 추산의 손실을 입고 잔존 병력 일부만 곤다르·세미엔 방면으로 분산 철수했다. 반면 장교 약 60여 명을 포함한 이탈리아군 전사상자는 약 950~1,000명대로 집계되었다. 이로써 티그레 전역의 에티오피아 북부 3개 야전군이 전면 붕괴하며 북부 전선의 조직적 방어망이 무너졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-01-01",
+          "anchor": "#evt-1936-03-01-01",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-002",
+          "date": "1936-03-02",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "나치 독일의 라인란트 비무장지대 재무장 — '겨울 연습(Winterübung)' 실행",
+          "summary": "나치 독일이 '겨울 연습' 작전을 실행해 라인란트 비무장지대를 전격 재무장했고, 프랑스군과 영국이 무력 대응을 포기함에 따라 독일 국방군은 단 한 발의 교전도 없이 베르사유·로카르노 체제의 마지막 핵심 전략 제약선을 무력화했다. 이로써 독일은 서부 국경 요새화('서부방벽', 지크프리트선) 착수 기반을 확보하게 되었다. 동시에 프랑스가 체코슬로바키아·폴란드 등 중동부 유럽 동맹국을 군사적으로 지원할 전략 통로가 결정적으로 타격을 입었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-02-02",
+          "anchor": "#evt-1936-03-02-02",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-008",
+          "date": "1936-03-03",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영국 정부, 1936년 국방백서(Cmd. 5107) 공식 발표 및 본격 재군비 전환",
+          "summary": "영국 정부가 1936년 국방백서를 공식 발표하며 본격적인 재군비 노선으로 전환했다. 나흘 뒤 터진 독일의 라인란트 재무장 사건과 맞물려 3월 9~10일 하원에서 찬성 다수로 승인되면서 영국의 전시 대비 재군비 프로그램이 본궤도에 올랐다. 다만 실제 대량 양산은 1938~1939년 이후 본격화되어 1936~1938년 유화정책기의 군사적 공백은 당분간 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-03-08",
+          "anchor": "#evt-1936-03-03-08",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-03-003",
+          "date": "1936-03-01",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-01 · 중국 홍군 동정작전 산시성 서부 확대 및 중앙군 북상 대응",
+          "title": "중국공산당 홍군 제1방면군 동정작전(東征戰役) 산시성 서부 전선 확대 및 국민정부 중앙군 북상 대응",
+          "summary": "홍군 제1방면군의 산시성 진출로 국민정부 중앙군이 산시성에 진입하며 국공 무력 대결이 확대되었다. 이로 인해 옌시산의 지방 할거 기반이 약화되고 화북 정국의 긴장이 복합화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-01-03",
+          "anchor": "#evt-1936-03-01-03",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-004",
+          "date": "1936-03-01",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-01 · 스탈린-로이 하워드 모스크바 회견 — 외몽골 침공 시 개입 경고",
+          "title": "이오시프 스탈린-로이 하워드(Roy W. Howard) 모스크바 단독 회견 — 외몽골 침공 시 소련 군사 개입 공식 경고",
+          "summary": "스탈린이 로이 하워드와의 단독 회견에서 외몽골 침공 시 소련의 군사 개입을 공식 경고했다. 이는 열흘 뒤 소련-몽골 상호원조의정서 조인의 외교 서막이 되었고 1939년 노몬한 전투까지 이어지는 소·일 극동 대치선을 명확히 그었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-01-04",
+          "anchor": "#evt-1936-03-01-04",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-007",
+          "date": "1936-03-01",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-01 · 스페인 총선 2차 결선 투표 및 콤파니스 카탈루냐 수반 복귀",
+          "title": "스페인 제2공화국 2·16 총선 2차 결선 투표 및 루이스 콤파니스(Lluís Companys)의 카탈루냐 자치정부 수반 복귀",
+          "summary": "스페인 2·16 총선 2차 결선 투표와 루이스 콤파니스의 카탈루냐 자치정부 수반 복귀로 공화파·좌파의 개혁 복원이 가속화되었다. 이에 반발한 우익·군부 강경파의 쿠데타 음모가 3월 8일 마드리드 장성 비밀 회동으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-01-07",
+          "anchor": "#evt-1936-03-01-07",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-012",
+          "date": "1936-03-02",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-02 · 타카제 강 겨자가스 살포 및 코렘 영국 적십자 야전구호대 폭격(03-04)",
+          "title": "타카제 강 퇴각로 겨자가스 집중 살포 및 코렘(Korem) 영국 적십자 야전구호대(제1구호대) 폭격 사건(03-04)",
+          "summary": "타카제 강 퇴각로 겨자가스 집중 살포에 이어 3월 4일 코렘 영국 적십자 야전구호대가 표적 폭격을 당해 영국 내 반이탈리아 여론이 격앙되었다. 그러나 사흘 뒤 발생한 라인란트 위기에 가려 국제적 실질 제재로 이어지지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-02-12",
+          "anchor": "#evt-1936-03-02-12",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-005",
+          "date": "1936-03-03",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-03 · 국제연맹 18인 위원회, 프랑스 요구로 대이탈리아 석유 제재 재유보",
+          "title": "국제연맹 제재조정위원회(18인 위원회) 회합 — 프랑스의 '최후 평화 호소' 요구로 대이탈리아 석유 제재 재차 유보",
+          "summary": "프랑스의 '최후 평화 호소' 요구로 국제연맹 제재조정위원회가 대이탈리아 석유 제재를 다시 유보했다. 나흘 뒤 독일의 라인란트 재무장 위기가 폭발하면서 유럽 외교의 관심이 라인강으로 쏠려 석유 금수 안건은 영구히 표류·폐기되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-03-05",
+          "anchor": "#evt-1936-03-03-05",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-009",
+          "date": "1936-03-04",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-04 · 일본 도쿄 육군군법회의 설치·히로타 대명 강하 및 육군 조각 간섭",
+          "title": "일본 2·26 사건 후속 도쿄 육군군법회의 설치 긴급칙령(03-04), 히로타 고키(廣田弘毅) 대명 강하(03-05) 및 육군의 노골적 조각 간섭",
+          "summary": "2·26 사건 후속 군법회의 설치와 히로타 고키 대명 강하 과정에서 통제파 육군이 내각 각료 인선권까지 노골적으로 간섭·장악했다. 일본의 문민 정치 자율성이 완전히 붕괴하며 5월 군부대신 현역무관제 부활과 준전시 총력전 체제로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-04-09",
+          "anchor": "#evt-1936-03-04-09",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-042",
+            "ISS-047"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-011",
+          "date": "1936-03-05",
+          "cat": "과학기술·무기개발",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-05 · 영국 슈퍼마린 스핏파이어 시제기(K5054) 처녀 비행 성공",
+          "title": "영국 슈퍼마린 스핏파이어(Supermarine Spitfire) 시제기(K5054) 처녀 비행 성공",
+          "summary": "슈퍼마린 스핏파이어 시제기가 처녀 비행에 성공하며 앞서 비행한 호커 허리케인과 함께 영국 왕립공군(RAF) 본토 방공의 양대 주력 전투기 체계가 완성되었다. 1936년 6월 초기 310기 양산 발주로 이어져 1940년 영국 본토 항공전의 핵심 전력으로 활약하게 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-05-11",
+          "anchor": "#evt-1936-03-05-11",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-006",
+          "date": "1936-03-07",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-07 · 독일 로카르노 조약 폐기 공식 각서 전달 및 영·프 초기 대응 교착",
+          "title": "독일의 로카르노 조약 폐기 공식 각서 전달 및 프랑스·영국의 라인란트 위기 초기 대응 교착",
+          "summary": "독일이 로카르노 조약 폐기 각서를 전달하고 라인란트에 진주하자 프랑스와 영국의 초기 대응이 교착에 빠지며 베르사유·로카르노 안보 질서가 무력 저항 없이 하루 만에 붕괴했다. 이후 런던 열강 회담과 국제연맹 이사회도 실효적 제재 없는 규탄 결의 수순으로 접어들었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-07-06",
+          "anchor": "#evt-1936-03-07-06",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-041",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-010",
+          "date": "1936-03-07",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-07 · 히틀러 제국의회 라인란트 선언 연설·의회 해산 및 3·29 국민투표 공고",
+          "title": "히틀러 제국의회 라인란트 재무장 선언 연설, 의회 해산 및 3·29 국민투표·총선 공고",
+          "summary": "히틀러가 제국의회에서 라인란트 재무장을 선언하고 의회를 해산하며 3·29 국민투표·총선을 공고했다. 국내에서 히틀러의 개인적 위신과 지지율이 최고조로 치솟으면서 보수적 국방군 장교단이 히틀러의 대외 군사 모험에 제동을 걸 정치적 입지가 결정적으로 약화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-07-10",
+          "anchor": "#evt-1936-03-07-10",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-041"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-03-W2",
+      "granularity": "week",
+      "date_badge": "1936.03 W2",
+      "date_range": "1936-03-08 ~ 1936-03-14",
+      "start_date": "1936-03-08",
+      "end_date": "1936-03-14",
+      "spine_title": "라인란트 기정사실화와 히로타 내각",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "동아프리카"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 3월 9일 일본 히로타 고키 제32대 내각 출범 및 3월 12일 소련-몽골 상호원조의정서 조인",
+        "search_keywords": [
+          "Koki Hirota cabinet 1936 Japan",
+          "Locarno Powers conference London March 1936",
+          "Soviet Mongolian Protocol of Mutual Assistance 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-03-015",
+          "date": "1936-03-08",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "라인란트 재무장 위기 — 로카르노 열강 회담 및 국제연맹 제91차 임시이사회 개막",
+          "summary": "프랑스 사로 총리의 라디오 연설(3월 8일)에 이어 파리·런던 로카르노 열강 회담과 국제연맹 제91차 임시이사회가 연달아 열렸다. 그러나 서방 열강이 끝내 군사·경제 제재 의지가 없음을 드러내면서 독일의 라인란트 재무장이 기정사실로 확정되었다. 이 사태는 벨기에 등 유럽 중소국들이 프랑스 동맹과 집단안보에 대한 신뢰를 접고 중립 노선으로 선회하는 결정적 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-08-15",
+          "anchor": "#evt-1936-03-08-15",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043",
+            "ISS-044",
+            "ISS-045",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-019",
+          "date": "1936-03-09",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "히로타 고키 일본 제32대 내각 출범 — 육군 통제파 주도 '준전시 체제' 개막",
+          "summary": "3월 9일 히로타 고키가 이끄는 일본 제32대 내각이 출범하며 육군 통제파 주도의 '준전시 체제'가 막을 올렸다. 2·26 사건 진압을 지렛대로 육군 통제파가 내각 인사권과 재정·외교 전반을 장악하면서 일본의 문민 통제가 완전히 형해화되었다. 이 정권 출범은 1936년 5월 군부대신 현역무관제 부활과 1937년 중일전쟁 전면화로 직결되는 정치적 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-09-19",
+          "anchor": "#evt-1936-03-09-19",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-017",
+          "date": "1936-03-12",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련-몽골 상호원조의정서(Protocol of Mutual Assistance) 공식 조인",
+          "summary": "3월 12일 소련과 외몽골이 상호원조의정서에 공식 조인하며 극동 국경 방위 동맹을 법제화했다. 이를 통해 소련 붉은군대가 외몽골 영토에 제57특수군단 등 정규군을 상시 주둔시킬 공식 법적 근거가 마련되었다. 이 의정서는 1939년 여름 할힌골(노몬한) 전투에서 소련군이 일본 관동군을 격멸하는 직접적 조약·군사 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-12-17",
+          "anchor": "#evt-1936-03-12-17",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043",
+            "ISS-045",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-03-014",
+          "date": "1936-03-08",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-08 · 이탈리아 북부군 남하 보급망 추진 및 마이추 전야 항공·화학전",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 시레 전투 직후 이탈리아 북부군의 남하 보급망 추진 및 마이추 결전 전야 항공·화학전 압박",
+          "summary": "시레 전투 직후 이탈리아 북부군이 남하 보급망 추진과 항공·화학전 압박을 병행했다. 황실근위대를 포함한 에티오피아 황제 직할군은 보급선 완성 전 선제 타격하지 않으면 포위 붕괴될 위기에 몰려 3월 말 마이추 최후 결전을 강요받게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-08-14",
+          "anchor": "#evt-1936-03-08-14",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-044",
+            "ISS-045"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-018",
+          "date": "1936-03-08",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-08 · 스페인 육군 장성단 마드리드 비밀 회동 — 군부 쿠데타 모의 착수",
+          "title": "스페인 육군 장성단 마드리드 비밀 회동 — 군부 쿠데타(스페인 내전 반란) 모의 착수",
+          "summary": "스페인 육군 장성단이 마드리드에서 비밀 회동을 갖고 공화국 정부 전복을 겨냥한 군부 쿠데타 모의에 착수했다. 이로써 불과 4개월여 뒤 스페인 내전으로 폭발해 국제 대리전으로 비화한 반란 네트워크가 공식 가동되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-08-18",
+          "anchor": "#evt-1936-03-08-18",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043",
+            "ISS-044",
+            "ISS-045"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-022",
+          "date": "1936-03-08",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-08 · 황제 직할군 집결지·북부 민간 거점 이탈리아 공군 겨자가스 살포",
+          "title": "하일레 셀라시에 황제 직할군 집결지 및 북부 민간 거점에 대한 이탈리아 왕립공군의 겨자가스(이페리트) 공중 살포 지속",
+          "summary": "이탈리아 왕립공군이 하일레 셀라시에 황제 직할군 집결지와 북부 민간 거점에 겨자가스(이페리트) 공중 살포를 지속했다. 방독·구호 수단이 전무한 에티오피아 병사·수행 가족 및 현지 민간인 다수가 심각한 화학 피해와 식수 오염을 겪었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-08-22",
+          "anchor": "#evt-1936-03-08-22",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-044",
+            "ISS-045"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-020",
+          "date": "1936-03-09",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-09 · 영국 하원 국방백서 승인(03-10) 및 인스킵 국방조정장관 임명(03-13)",
+          "title": "영국 하원 1936년 국방백서 승인(03-10) 및 토머스 인스킵(Sir Thomas Inskip) 초대 국방조정장관 임명(03-13)",
+          "summary": "영국 하원이 1936년 국방백서를 승인한 데 이어 토머스 인스킵이 초대 국방조정장관에 임명되었다. 처칠 입각 배제는 대독 유화 타협으로 비판받았으나 인스킵은 본토 방공 우선(전투기 증산·레이더망 확충)과 전시 산업 동원의 실질적 토대를 놓았다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-09-20",
+          "anchor": "#evt-1936-03-09-20",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-021",
+          "date": "1936-03-09",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-09 · 일본 바바 에이이치 대장대신 '바바 재정' 선언 및 금융시장 충격",
+          "title": "바바 에이이치(馬場鍈一) 일본 대장대신의 '다카하시 재정' 폐기 및 '바바 재정(군비 팽창·공채 증발·증세)' 선언과 금융시장 충격",
+          "summary": "신임 바바 대장대신이 다카하시 재정 폐기와 군비 팽창·공채 증발·증세 노선을 선언하며 금융시장에 충격을 주었다. 군사비 팽창을 제어하던 마지막 제도적 제동장치가 해체되면서 일본 경제가 준전시 경제 체제로 본격 진입했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-09-21",
+          "anchor": "#evt-1936-03-09-21",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-013",
+          "date": "1936-03-10",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-10 · 중국 홍군 제1방면군 동정작전 — 두이주위(兌九峪) 전투",
+          "title": "중국공산당 홍군 제1방면군 동정작전(東征戰役) — 두이주위(兌九峪) 전투",
+          "summary": "홍군이 두이주위 전투에서 산시 진군에 대한 포위 반격을 좌절시키며 타격을 가했으나 스스로도 적지 않은 손실을 입었다. 직후 천청·관린정 등 장제스 중앙군 정예 사단들이 산시성에 대거 진입하며 홍군의 공세가 제약받기 시작했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-10-13",
+          "anchor": "#evt-1936-03-10-13",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-044",
+            "ISS-045",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-016",
+          "date": "1936-03-12",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-12 · 프랑스 상원, 프랑스-소련 상호원조조약 비준 법안 최종 가결",
+          "title": "프랑스 상원, 프랑스-소련 상호원조조약 비준 법안 최종 가결",
+          "summary": "프랑스 상원이 프·소 상호원조조약 비준을 최종 가결해 조약의 법적 효력이 완성되었다. 그러나 구체적 군사 협약이 후속 체결되지 못한 데다 라인란트 재무장으로 프랑스의 대독 공세력이 이미 봉쇄되어 실질적 양면 억지력은 크게 제약되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-12-16",
+          "anchor": "#evt-1936-03-12-16",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-043",
+            "ISS-045"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-03-W3",
+      "granularity": "week",
+      "date_badge": "1936.03 W3",
+      "date_range": "1936-03-15 ~ 1936-03-21",
+      "start_date": "1936-03-15",
+      "end_date": "1936-03-21",
+      "spine_title": "연맹 대독 규탄과 스페인 의회 격돌",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 3월 19일 국제연맹 제91차 임시이사회 대독 규탄 결의 및 로카르노 4개국 '런던 제안' 발표",
+        "search_keywords": [
+          "League of Nations Council London March 1936",
+          "José Antonio Primo de Rivera Falange 1936",
+          "Great Northeastern Flood of 1936 Pittsburgh"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-03-027",
+          "date": "1936-03-14",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 극우 팔랑헤당 불법화·호세 안토니오 체포 및 제3기 코르테스 개원",
+          "summary": "3월 14~15일 스페인 극우 팔랑헤당이 불법화되고 지도자 호세 안토니오 프리모 데 리베라가 체포된 데 이어 3월 16일 제3기 코르테스가 공식 개원했다. 불법화된 팔랑헤당은 지하 테러·무장 조직으로 급속히 전환해 군부 쿠데타 음모 세력과 결합하기 시작했다. 동시에 개원한 코르테스에서도 의석심사위원회의 일부 우파 의석 무효화 공방으로 의회 민주주의의 정상 작동이 급속히 무너졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-14-27",
+          "anchor": "#evt-1936-03-14-27",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-025",
+          "date": "1936-03-19",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "국제연맹 임시이사회 대독 조약 위반 규탄 결의 및 로카르노 '런던 제안' 발표",
+          "summary": "3월 19일 국제연맹 제91차 임시이사회가 독일의 조약 위반을 규탄하는 결의를 채택하고 로카르노 4개국이 20km 국제군 배치 등을 담은 '런던 제안(Cmd. 5134)'을 발표했다. 그러나 독일은 이를 자국 주권 침해로 즉각 일축했고, 이탈리아 역시 국제연맹 제재가 해제되지 않는 한 대독 공동 행동에 나설 뜻이 없음을 드러냈다. 결국 어떠한 제재도 발동되지 못한 채 독일의 라인란트 재무장이 국제사회에서 사실상 묵인되는 수순으로 굳어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-19-25",
+          "anchor": "#evt-1936-03-19-25",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-047",
+            "ISS-048",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-03-024",
+          "date": "1936-03-15",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-15 · 중국 홍군 동정작전 3로 분산 기동 및 동푸(同蒲) 철도 교란",
+          "title": "중국공산당 홍군 제1방면군 동정작전(東征戰役) 3로 분산 기동 및 동푸(同蒲) 철도 교란",
+          "summary": "홍군 제1방면군이 산시성 광역 기동으로 군자금·식량과 신병 수천 명을 확보하며 항일 선전 효과를 거두었다. 그러나 압도적 병력의 중앙군 포위망이 좁혀지면서 5월 초 황하 서안 복귀로 이어지는 전략적 한계에 직면했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-15-24",
+          "anchor": "#evt-1936-03-15-24",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-048",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-026",
+          "date": "1936-03-16",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-16 · 아리타 주중 일본대사-장췬 중국 외교부장 난징 회담 결렬",
+          "title": "아리타 하치로(有田八郎) 주중 일본대사-장췬(張群) 중국 외교부장 난징 회담 및 결렬",
+          "summary": "아리타 하치로 주중 일본대사와 장췬 중국 외교부장의 난징 회담이 근본적 입장 차를 전혀 좁히지 못한 채 결렬되었다. 아리타는 4월 외무대신 취임 이후에도 육군의 화북 증병과 대륙 팽창을 제어하지 못해 중·일 외교 타협 공간이 더욱 축소되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-16-26",
+          "anchor": "#evt-1936-03-16-26",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-028",
+          "date": "1936-03-17",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-17 · 히로타 고키 일본 내각 시정방침 성명 공식 발표",
+          "title": "히로타 고키(廣田弘毅) 내각 시정방침 성명 공식 발표",
+          "summary": "히로타 내각이 시정방침 성명을 발표하며 일본 정부의 국정 우선순위가 군부 주도의 국방 국가 건설과 대륙 팽창 지원 체제로 공식 전환되었다. 이 기조는 1936년 8월 '국책의 기준' 채택으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-17-28",
+          "anchor": "#evt-1936-03-17-28",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-047"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-029",
+          "date": "1936-03-17",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-17 · 코렘 영국 적십자 구호대 재폭격 및 야전병원 완전 파괴",
+          "title": "코렘(Korem) 영국 적십자 에티오피아 구호대 제1유닛(Unit No. 1) 재폭격 및 야전병원 완전 파괴",
+          "summary": "이탈리아 공군의 재폭격으로 코렘 영국 적십자 제1유닛 야전병원이 완전 파괴되어 에티오피아 북부 전선의 유일한 현대식 국제 의료 구호 체계가 붕괴했다. 영국 이든 외무장관이 제네바 협약 위반이라며 강력 항의했으나 라인란트 위기에 매몰된 영·프는 실질 제재에 나서지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-17-29",
+          "anchor": "#evt-1936-03-17-29",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-047"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-030",
+          "date": "1936-03-17",
+          "cat": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-17 · 1936년 미국 동북부 대홍수 및 피츠버그 철강 지대 일시 침수",
+          "title": "1936년 미국 동북부 대홍수(Great Northeastern Flood of 1936) 및 피츠버그 철강 공업지대 일시 침수",
+          "summary": "미국 동북부 대홍수로 약 150~200명의 사망자와 약 3억~5억 달러 추산의 산업·인프라 피해가 발생해 피츠버그 철강 공업지대가 일시 침수되었다. 루스벨트 행정부는 WPA 긴급 복구 인력을 대거 투입했고 이는 1936년 6월 연방 홍수통제법 제정으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-17-30",
+          "anchor": "#evt-1936-03-17-30",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-046",
+            "ISS-047"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-023",
+          "date": "1936-03-19",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-19 · 이탈리아 스타라체 고속 차량화 종대 곤다르 진격 작전 개시",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 아킬레 스타라체 고속 차량화 종대(Colonna Celere)의 곤다르 진격 작전 개시",
+          "summary": "아킬레 스타라체가 지휘하는 이탈리아 고속 차량화 종대가 에티오피아 서북부 방면 방어 공백을 파고들어 곤다르 진격을 개시했다. 이 기동은 4월 1일 곤다르 무혈 점령 및 타나 호수 확보로 이어지는 전략적 측면 돌파의 발판이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-19-23",
+          "anchor": "#evt-1936-03-19-23",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-047",
+            "ISS-048"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-03-W4",
+      "granularity": "week",
+      "date_badge": "1936.03 W4",
+      "date_range": "1936-03-22 ~ 1936-03-28",
+      "start_date": "1936-03-22",
+      "end_date": "1936-03-28",
+      "spine_title": "2차 런던 해군조약과 프·소 조약 발효",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "글로벌"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 3월 25일 제2차 런던 해군군축조약 조인 및 3월 23일 무솔리니 경제 자급자족('아우타르키아') 선언",
+        "search_keywords": [
+          "Second London Naval Treaty signing March 25 1936",
+          "Benito Mussolini Autarchia speech March 1936",
+          "Anthony Eden House of Commons 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-03-040",
+          "date": "1936-03-23",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "무솔리니, 경제 자급자족('아우타르키아') 체제 전환 및 기간산업 국유화 선언",
+          "summary": "3월 23일 베니토 무솔리니가 제2차 조합전국회의 연설에서 경제 자급자족('아우타르키아') 체제 전환과 기간산업 국유화를 선언했다. 이탈리아는 나치 독일의 4개년 계획(1936년 9월 발표)보다 앞서 공식적인 전시 자급자족 경제 노선에 돌입했다. 그러나 석탄·석유·고무·철광석 등 핵심 전략자원의 구조적 결핍 때문에 실제 자립에는 실패하고 오히려 독일산 석탄·원자재 의존도가 심화되는 역설을 낳았다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-23-40",
+          "anchor": "#evt-1936-03-23-40",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049",
+            "ISS-051"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-036",
+          "date": "1936-03-25",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 런던 해군군축조약 조인 — 일본·이탈리아 불참 속 양적 제한 체제 종언",
+          "summary": "3월 25일 일본과 이탈리아가 불참한 가운데 제2차 런던 해군군축조약이 조인되며 기존의 해군 양적 제한 체제가 종언을 고했다. 일본이 끝내 합류를 거부하고 야마토급 초대형 전함(18.1인치 주포·6만 톤대) 건조에 돌입함에 따라 1938년 에스컬레이터 조항이 발동되었다. 이 조약은 영국 킹 조지 5세급, 미국 노스캐롤라이나·사우스다코타·아이오와급, 프랑스 리슐리외급 등 제2차 세계대전 주력함 설계 기준의 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-25-36",
+          "anchor": "#evt-1936-03-25-36",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049",
+            "ISS-050"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-037",
+          "date": "1936-03-27",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스-소련 상호원조조약 비준서 교환 및 정식 발효",
+          "summary": "3월 27일 프랑스와 소련이 상호원조조약 비준서를 교환하며 조약이 정식 발효되었다. 그러나 프랑스 군부와 보수파의 반공 불신 때문에 소련군과의 구체적인 군사 참모협약 체결은 계속 지연되었다. 더욱이 이미 독일이 라인란트를 재무장한 상태였기 때문에 조약의 실질적 대독 양면 억지 효력은 크게 제한되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-27-37",
+          "anchor": "#evt-1936-03-27-37",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-03-032",
+          "date": "1936-03-22",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-22 · 마이추 결전 전야 대치 — 이탈리아 무선 감청 및 방어선 완비",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 마이추(Maychew) 최후 결전 직전 양군 대치·이탈리아의 에티오피아 무선 감청 및 방어선 완비",
+          "summary": "이탈리아군이 무선 감청을 통해 에티오피아 황제 직할군의 기도를 파악하고 화력 방어선을 완비했다. 전략적 기습 효과를 상실한 에티오피아군은 사전 준비된 방어선 정면으로 돌입하는 불리한 구도에 놓였다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-22-32",
+          "anchor": "#evt-1936-03-22-32",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-046",
+            "ISS-050"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-033",
+          "date": "1936-03-22",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-22 · 중국 홍군 동정작전 산시성 남부 기동 및 중앙군 포위 압박 본격화",
+          "title": "중국공산당 홍군 제1방면군 동정작전(東征戰役) — 산시성 남부 기동전 및 국민정부 중앙군 대규모 포위 압박 본격화",
+          "summary": "홍군이 산시성 중남부에서 일시적 전술 전과와 병력·물자 확충을 거두었으나 압도적 병력의 중앙군 증파로 화북 항일 전선 직접 진출이 저지되며 황하 서안 복귀 압력이 가중되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-22-33",
+          "anchor": "#evt-1936-03-22-33",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-050",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-041",
+          "date": "1936-03-22",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-22 · 이탈리아 공군 코렘·아샹기 겨자가스 살포 지속 및 동부 공습 확대",
+          "title": "마이추 결전 전야 이탈리아 왕립공군의 코렘·아샹기 호수 일대 겨자가스 공중 살포 지속 및 동부 도시 공습 확대",
+          "summary": "3월 17일 영국 적십자 구호대 파괴 이후 의료 구호 체계가 전무해진 북부 전선에서 코렘·아샹기 호수 일대 겨자가스 살포와 동부 도시 공습이 확대되어 에티오피아 병사와 수행 민간인의 비전투 희생이 급증했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-22-41",
+          "anchor": "#evt-1936-03-22-41",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-050"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-034",
+          "date": "1936-03-23",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-23 · 이탈리아·오스트리아·헝가리 '로마 의정서 추가 의정서' 조인",
+          "title": "이탈리아·오스트리아·헝가리 '로마 의정서(Rome Protocols) 추가 의정서' 조인",
+          "summary": "이탈리아 주도의 다뉴브 3국 블록을 강화하는 추가 의정서가 조인되었으나, 에티오피아 전쟁으로 국력이 소진된 이탈리아는 이미 오스트리아에 대한 독일 압박을 단독 저지할 역량을 상실해 과도기적 합의에 머물렀다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-23-34",
+          "anchor": "#evt-1936-03-23-34",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049",
+            "ISS-051"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-035",
+          "date": "1936-03-24",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-24 · 나치 독일, 로카르노 4개국 '런던 제안(Cmd. 5134)' 공식 거부 통고",
+          "title": "나치 독일의 로카르노 4개국 '런던 제안(Cmd. 5134)' 공식 거부 통고",
+          "summary": "독일이 런던 제안을 공식 거부했음에도 서방 열강은 어떠한 군사·경제 제재도 발동하지 못했다. 이로써 라인란트 비무장지대의 영구 소멸이 국제 외교의 기정사실로 굳어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-24-35",
+          "anchor": "#evt-1936-03-24-35",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-038",
+          "date": "1936-03-24",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-24 · 일본 히로타 내각, 계엄령 하 제17회 메이데이 전국 금지 결정",
+          "title": "일본 히로타 내각, 2·26 사건 계엄령 하 제17회 메이데이(노동절) 전국 금지 결정",
+          "summary": "2·26 사건 계엄령 하에서 일본의 합법 노동운동과 반전·반파쇼 대중 집회가 치안 통제 명분으로 사실상 봉쇄되었다. 이후 1945년 패전 때까지 일본 내 메이데이는 영구 금지되어 전시 산업보국회 통제 체제로 흡수되는 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-24-38",
+          "anchor": "#evt-1936-03-24-38",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-031",
+          "date": "1936-03-25",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-25 · 소만 국경 창링쯔 사건(長嶺子事件) 무력 충돌",
+          "title": "소만 국경 창링쯔 사건(長嶺子事件 / Changlintzu Incident) 무력 충돌",
+          "summary": "소만 국경 창링쯔에서 무력 충돌이 벌어져 일본군 측 장교 포함 수 명~10여 명대 사상자와 소련 측 인명 피해가 발생했다. 도쿄와 모스크바가 격렬한 외교 항의를 교환하는 가운데 나흘 뒤 외몽골 국경 타우란 대규모 충돌로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-25-31",
+          "anchor": "#evt-1936-03-25-31",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049",
+            "ISS-050",
+            "ISS-052"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-039",
+          "date": "1936-03-26",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-26 · 영국 하원 라인란트 대토론 — 이든 안보 공약 확인·참모회담 공식화",
+          "title": "영국 하원 라인란트 위기 대토론 — 앤서니 이든 외무장관의 대프랑스·벨기에 안보 공약 재확인 및 참모회담 공식화",
+          "summary": "영국 의회와 여론의 대세가 무력 제재 반대·외교 타결 우선으로 굳어지면서 독일의 라인란트 재무장 기정사실화가 최종 용인되었다. 대신 대프랑스·벨기에 안보 공약이 재확인되어 4월 15일 런던에서 제한적 영·프·벨 군사 참모회담이 개시된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-26-39",
+          "anchor": "#evt-1936-03-26-39",
+          "origin_part": "1936-03",
+          "linked_issues": [
+            "ISS-040",
+            "ISS-049"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-03-W5",
+      "granularity": "partial_week",
+      "date_badge": "1936.03 W5",
+      "date_range": "1936-03-29 ~ 1936-03-31",
+      "start_date": "1936-03-29",
+      "end_date": "1936-03-31",
+      "spine_title": "마이추 결전 좌절과 독일 국민투표",
+      "theaters": [
+        "동아프리카",
+        "유럽",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 3월 31일 에티오피아 마이추 최후 결전 좌절 및 3월 29일 독일 라인란트 추인 국민투표·비행선 총력 선전",
+        "search_keywords": [
+          "Battle of Maychew 1936 Haile Selassie Ethiopia",
+          "German election and referendum March 29 1936",
+          "LZ 129 Hindenburg Deutschlandfahrt March 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-03-043",
+          "date": "1936-03-29",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "외몽골-만주국 국경 타우란 사건(Tauran Incident) 대규모 무력 충돌",
+          "summary": "3월 29일 외몽골과 만주국 국경에서 타우란 사건 대규모 무력 충돌이 벌어져 일본 관동군·만주국 측에서 전사·부상 수십 명대와 차량 손실이 발생하며 퇴각했다. 이 교전으로 도쿄·모스크바·울란바토르 간 국경 분쟁이 첨예한 외교 위기로 비화했다. 그 여파로 소련 정부는 불과 8일 뒤인 1936년 4월 8일 소련-몽골 상호원조의정서 전문을 공식 공표하게 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-29-43",
+          "anchor": "#evt-1936-03-29-43",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [
+            "ISS-052",
+            "ISS-053",
+            "ISS-054"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-045",
+          "date": "1936-03-29",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "나치 독일 제국의회 선거·라인란트 추인 국민투표 — 공식 찬성률 98.8%",
+          "summary": "3월 29일 실시된 나치 독일 제국의회 선거 및 라인란트 재무장 추인 국민투표에서 공식 찬성률 98.8%가 발표되었다. 강압과 조작이 개입된 관제 투표였음에도 라인란트 무혈 주권 회복에 대한 독일 내 실질적 민족주의 열광이 결합되면서 히틀러의 개인적 독재 권위와 대중 지지 기반이 정점에 달했다. 나치 정권은 이 결과를 이틀 뒤인 3월 31일 대외 평화 공세의 정당성 근거로 적극 활용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-29-45",
+          "anchor": "#evt-1936-03-29-45",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [
+            "ISS-052",
+            "ISS-053",
+            "ISS-054"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-042",
+          "date": "1936-03-31",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 이탈리아-에티오피아 전쟁: 마이추 전투 개시 및 황제 직할군 총공세 좌절",
+          "summary": "3월 31일 마이추 전투 결전이 개시되어 해 질 녘까지 이어진 혈전 끝에 하일레 셀라시에 황제 직할군의 총공세가 좌절되었다. 에티오피아군은 최정예 황실근위대를 포함해 수천 명 이상의 막대한 사상자를 내며 공세에 실패했다. 이 패배는 다음 날 바돌리오의 반격과 아샹기 호수 퇴각로 겨자가스 학살로 직결되어 에티오피아 북부 전선의 조직적 저항이 최종 붕괴하는 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-31-42",
+          "anchor": "#evt-1936-03-31-42",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [
+            "ISS-052",
+            "ISS-053"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-03-047",
+          "date": "1936-03-26",
+          "cat": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "03-26 · 나치 비행선 '도이칠란트파르트' 공중 총력 선전 공작",
+          "title": "나치 선전성의 비행선 '도이칠란트파르트(Deutschlandfahrt)' 공중 총력 선전 공작 — 힌덴부르크(LZ 129)·그라프 체펠린(LZ 127) 동시 출격",
+          "summary": "나치 선전성이 비행선 힌덴부르크(LZ 129)와 그라프 체펠린(LZ 127)을 동시 출격시켜 대규모 공중 선전 공작을 펼쳤다. 최첨단 항공 기술과 시각·음향 매체를 결합해 3·29 관제 투표의 열광적 분위기를 극대화했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-26-47",
+          "anchor": "#evt-1936-03-26-47",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-046",
+          "date": "1936-03-29",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-29 · 이탈리아 공군 에티오피아 동부 하라르(Harar) 대규모 폭격",
+          "title": "이탈리아 왕립공군의 에티오피아 동부 중심도시 하라르(Harar) 대규모 소이·고폭 폭격 및 의료시설·민간 시가지 파괴",
+          "summary": "코렘 적십자 구호대 파괴에 이어 에티오피아 동부 중심도시 하라르까지 소이·고폭 폭격으로 의료시설과 시가지가 파괴되어 유럽 언론과 국제적십자(ICRC)의 비난이 쏟아졌다. 그러나 라인란트 위기와 맞물린 영·프의 유화 기조 속에 실효적 국제 제재는 끝내 발동되지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-29-46",
+          "anchor": "#evt-1936-03-29-46",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [
+            "ISS-052",
+            "ISS-053",
+            "ISS-054"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-03-044",
+          "date": "1936-03-31",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "03-31 · 나치 독일 '3·31 평화 계획' 확정 — 라인란트 철군 거부·19개항 공세",
+          "title": "나치 독일의 '3·31 평화 계획(German Peace Plan of 31 March 1936)' 확정 — 라인란트 철군 거부 및 19개항 외교 공세",
+          "summary": "독일이 라인란트 재무장의 기정사실을 양보하지 않으면서도 평화적 외피를 씌운 19개항 외교 공세를 확정해 영국 유화 여론을 한층 강화했다. 이로써 서방 열강의 대독 제재 논의는 사실상 종결되고 5월 영국 외무부 '질의서' 발송으로 이어지는 소모적 외교전으로 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-03.md#evt-1936-03-31-44",
+          "anchor": "#evt-1936-03-31-44",
+          "origin_part": "1936-03_part2",
+          "linked_issues": [
+            "ISS-052",
+            "ISS-053"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

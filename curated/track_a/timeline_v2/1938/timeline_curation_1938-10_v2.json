@@ -1,0 +1,928 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-10",
+  "doc_path": "content/track_a_timeline/1938/1938-10.md",
+  "source_digest_sha256": "aaa0549e6c754712",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 41,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 41,
+    "tier3_count": 12,
+    "tier2_count": 17,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-10-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.10 W1",
+      "date_range": "1938-10-01 ~ 1938-10-07",
+      "start_date": "1938-10-01",
+      "end_date": "1938-10-07",
+      "label": "1938년 10월 1주",
+      "spine_title": "수데텐 점령·베네시 사임·J 스탬프",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "소련",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-10-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 10월 1~7일 독일 국방군의 수데텐란트 1~4구역 무혈 점령 및 폴란드군의 테셴(자올지에) 진주",
+        "search_keywords": [
+          "Wehrmacht entering Sudetenland October 1938",
+          "Polish Army Zaolzie Teschen October 1938",
+          "German Jewish passport J stamp 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-10-001",
+          "date": "1938-10-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 수데텐란트 1~4구역 무혈 점령, 폴란드 테셴 진주 및 에브로 국지전",
+          "summary": "10월 1~7일 독일 국방군이 체코의 천연 산악 국경과 '베네시 선' 요새 지대 대부분인 수데텐란트 1~4구역을 무혈 확보하며 중유럽 군사 균형을 일거에 뒤집었다. 같은 시기 폴란드 '실레지아 독립작전군'도 2~7일 테셴(자올지에)에 무력 진주해 단기적 영토·자원 이득을 얻었으나, 체코의 적대감과 서방의 냉대를 자초하며 남부 측면까지 독일군에 포위되는 전략적 자충수를 두었다. 한편 스페인 에브로 전선에서는 국지전이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-01",
+          "anchor": "#evt-1938-10-01-01",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-005",
+          "date": "1938-10-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영 더프 쿠퍼 사임·처칠 하원 논쟁, 불 뮌헨 비준 및 체코 베네시 사임",
+          "summary": "10월 1~6일 영국에서는 더프 쿠퍼 사임과 처칠의 '완전하고 순수한 패배' 비판 속에 하원 대논쟁이 벌어졌고, 프랑스 하원도 4~5일 뮌헨 협정을 비준하며 인민전선이 붕괴했다. 체코슬로바키아는 5~7일 베네시 대통령 사임과 슬로바키아 자치 출범으로 건국 20년 만에 제1공화국 해체 수순에 들어갔으며, 6일 이탈리아 파시스트 대평의회는 '인종 선언'을 채택했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-05",
+          "anchor": "#evt-1938-10-01-05",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-009",
+          "date": "1938-10-05",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "독일 유대인 여권 'J' 스탬프 강제령, 수데텐 난민 참극 및 티베리아스 학살",
+          "summary": "10월 5일 독일의 유대인 여권 'J' 스탬프 강제 명령과 6일 이탈리아 파시스트 '인종 선언'은 11월 '수정의 밤(Kristallnacht)'과 홀로코스트 전단계 유럽 반유대 배제망을 완성시켰다. 같은 주간 수데텐·테셴에서 쏟아진 난민 20만여 명과 게슈타포 체포는 2차 대전기 유럽 민족 강제 이주의 비극적 서막이 되었고, 2일 팔레스타인에서는 티베리아스 기습 학살이 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-05-09",
+          "anchor": "#evt-1938-10-05-09",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-10-002",
+          "date": "1938-10-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "10-01 · 중국 장시성 '완자링 대첩' 포위전 개시 및 일본 광둥(다야완) 상륙 준비",
+          "title": "중일전쟁 우한 전역 장시성 '완자링(萬家嶺) 대첩' 포위 섬멸전 개시(10-01~07), 우한 외곽 압박 및 일본 남중국 광둥(다야완) 상륙 최종 준비",
+          "summary": "10월 1~7일 장시성 완자링 대포위전이 일본군 주력 1개 사단을 창설 이래 최악의 전멸 위기로 몰아넣어 중국군 사기를 진작시켰으나, 장강 북안 돌파와 임박한 광둥 기습 상륙으로 우한 전역 전체의 포위망은 계속 조여들었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-02",
+          "anchor": "#evt-1938-10-01-02",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-004",
+          "date": "1938-10-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "10-01 · 베를린 국제위 '제5구역' 편향 확정, 헝가리 분할 요구 및 소련 불신 공식화",
+          "title": "베를린 국제위원회 '제5구역' 독일 편향 확정(10-01~05), 폴란드 테셴 합병 수락(10-01), 헝가리 분할 요구(10-02~07) 및 소련의 대서방 집단안보 불신 공식화(10-02)",
+          "summary": "독일의 제5구역 일방 확장(1~5일)과 폴란드·헝가리의 연쇄 분할 요구로 뮌헨 협정의 '질서 있는 조정' 명분이 일주일 만에 허구가 되었고, 2일 공식화된 소련의 대서방 집단안보 불신은 1939년 독소불가침조약의 토양이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-04",
+          "anchor": "#evt-1938-10-01-04",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-006",
+          "date": "1938-10-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "10-01 · 포스트 뮌헨 뉴욕 증시 148~149선 급등, 체코 자원 흡수 및 독-터키 차관",
+          "title": "포스트 뮌헨 뉴욕 증시 148~149선 급등 랠리(10-01~07), 체코 핵심 탄전·철강 자산의 독일·폴란드 분할 흡수 및 독일-터키 1.5억 라이히스마르크 차관 협정(10-06)",
+          "summary": "뉴욕 증시가 148~149선으로 급등한 가운데, 독일은 체코 핵심 탄전·철강 자산의 분할 흡수와 6일 독일-터키 1.5억 라이히스마르크 차관 협정을 통해 서방 해상 봉쇄에 대비한 중·동남유럽 자급 경제 블록을 본격 완성해 나갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-06",
+          "anchor": "#evt-1938-10-01-06",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-008",
+          "date": "1938-10-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "10-01 · 독일 육군병기국 '베네시 선' 요새 정밀 조사 및 영국 '체인 홈' 영구 전환",
+          "title": "독일 육군병기국의 체코 '베네시 선' 최신 요새 공학 정밀 조사 착수(10-01~07) 및 영국 '체인 홈' 24시간 방공 레이더망 영구 전환·확장",
+          "summary": "독일의 체코 베네시 선 요새 공학 흡수가 1940년 서부전역 전격전 요새 돌파 능력의 기술 기반이 되었고, 영국의 체인 홈 24시간 방공 레이더망 영구 전환·확장은 1940년 본토 항공전 방공 승리의 핵심 인프라가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-08",
+          "anchor": "#evt-1938-10-01-08",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-010",
+          "date": "1938-10-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "10-01 · 독일 수데텐 통치(헨라인·아인자츠그루펜) 수립 및 체코·중국·팔레스타인 저항",
+          "title": "독일 수데텐 점령 통치(콘라트 헨라인 제국판무관·아인자츠그루펜) 수립(10-01~07), 체코 지하 저항 태동 및 팔레스타인·중국 점령지 저항",
+          "summary": "수데텐란트 점령 과정의 육군·아인자츠그루펜·제국판무관(헨라인) 결합 통치가 나치 제국의 표준 점령 지배 매뉴얼로 정착된 가운데, 체코 지하 저항 태동과 팔레스타인·중국 점령지 저항이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-01-10",
+          "anchor": "#evt-1938-10-01-10",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415",
+            "ISS-416",
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-003",
+          "date": "1938-10-02",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "10-02 · 팔레스타인 아랍 대봉기 '티베리아스 기습 학살' 및 영국 대토벌 증원 개시",
+          "title": "팔레스타인 아랍 대봉기 '티베리아스(Tiberias) 기습 학살'(10-02) 및 영국 뮌헨 직후 대토벌 증원군 파견 개시",
+          "summary": "10월 2일 티베리아스 기습 학살 참극은 뮌헨 직후 여력을 되찾은 영국의 팔레스타인 강경 무력 진압과 10월 중순 예루살렘 구시가지 탈환 작전의 직접적 촉매가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-02-03",
+          "anchor": "#evt-1938-10-02-03",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-417"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-007",
+          "date": "1938-10-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "10-03 · 영·불 '포스트 뮌헨' 항공기·방공 군수 증산 비상 전환 및 독 체코자산 접수",
+          "title": "영·불 '포스트 뮌헨' 항공기·방공 군수 증산 비상 전환(10-03~07) 및 독일의 체코 국경 요새 군수자산 접수",
+          "summary": "10월 3~7일 영·불이 항공기·방공 군수 증산 비상 체제로 전환하며 영국이 1940년 본토 항공전 승리를 가능케 한 전투기·방공 최우선 생산 체제로 방향타를 완전히 꺾었고, 독일은 체코 국경 요새 군수자산을 접수했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-03-07",
+          "anchor": "#evt-1938-10-03-07",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-011",
+          "date": "1938-10-03",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "10-03 · 히틀러 수데텐 개선 선전, 타스 반박 및 일본 광둥 상륙 완벽 기만 보안",
+          "title": "히틀러 수데텐란트 개선 순회 선전(10-03~07), 영국 뮌헨 여론 균열·소련 타스 반박(10-02) 및 일본군 광둥 상륙 완벽 기만 보안(10-01~07)",
+          "summary": "히틀러의 수데텐 개선 순회 선전(3~7일)이 독일 내 반나치 저항 기반을 일소시켰고 영국 뮌헨 여론 균열·타스 반박(2일)이 이어진 가운데, 일본군의 완벽한 광둥 상륙 기만 보안은 단 열흘 만의 광저우 함락을 가능케 했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-03-11",
+          "anchor": "#evt-1938-10-03-11",
+          "origin_part": "1938-10_part1",
+          "linked_issues": [
+            "ISS-415"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-10-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.10 W2",
+      "date_range": "1938-10-08 ~ 1938-10-14",
+      "start_date": "1938-10-08",
+      "end_date": "1938-10-14",
+      "label": "1938년 10월 2주",
+      "spine_title": "광둥 다야완 상륙·자르브뤼켄·5배 공군",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-10-013",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 10월 12~14일 중국 완자링 대첩 직후 감행된 일본군의 남중국 광둥 다야완 기습 상륙 및 후이저우 돌입",
+        "search_keywords": [
+          "Japanese landing Daya Bay Bias Bay October 1938",
+          "Adolf Hitler Saarbrucken speech October 9 1938",
+          "Junkers Ju 88 prototype 1938 Luftwaffe"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-10-015",
+          "date": "1938-10-07",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "히틀러 '자르브뤼켄 연설' 대영 공격, 괴링 '거대 재군비' 및 미 국방 재검토",
+          "summary": "10월 9일 히틀러의 자르브뤼켄 대영 공격 연설과 14일 괴링의 '거대 재군비(루프트바페 5배 증강)' 회의는 독일이 뮌헨의 평화를 정복 준비기로만 활용하고 있음을 입증했다. 같은 주간 빈 대주교궁 습격(8일)과 루테니아 자치정부 출범(11일)이 이어진 가운데, 미국 루스벨트 행정부는 11일 국방 재검토를 시사하며 고립주의 여론 속에서도 항공 중심 재군비 전환의 첫발을 뗐다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-07-15",
+          "anchor": "#evt-1938-10-07-15",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-012",
+          "date": "1938-10-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 수데텐 제5구역 최종 점령 완료, 폴란드 자올지에 완결 및 에브로 소모전",
+          "summary": "10월 8~10일 독일 국방군의 수데텐란트 제5구역 최종 점령 완료와 11일 폴란드의 자올지에 점령 완결로 체코슬로바키아는 프라하 코앞(약 35~40km)까지 독일군이 진주한 무방비 내륙국으로 전락했다. 이로써 1939년 3월 최종 병합이 군사적으로 기정사실화되었으며, 스페인 에브로 소모전·이탈리아 CTV 일부 철수와 팔레스타인 영국군 전개도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-08-12",
+          "anchor": "#evt-1938-10-08-12",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-419",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-013",
+          "date": "1938-10-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "장시 '완자링 대첩' 종결, 허난 신양 함락 및 일본군 광둥 '다야완' 기습 상륙",
+          "summary": "10월 8~10일 중국군이 장시성 완자링에서 일본군을 상대로 전술적 대승을 거두었으나, 불과 이틀 뒤인 12일 허난 신양이 함락되고 일본군이 남중국 광둥 다야완에 기습 상륙해 후이저우로 돌입했다. 이로써 우한의 북·남 양측 보급로가 동시에 절단 위기에 처하며 우한 전역 전체의 방어 유지가 사실상 불가능해졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-08-13",
+          "anchor": "#evt-1938-10-08-13",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-419",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-10-020",
+          "date": "1938-10-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "10-07 · 빈 가톨릭 청년 7,000~9,000명 공개 반나치 시위 및 수데텐·화남 저항 재편",
+          "title": "오스트리아 빈 가톨릭 청년 7,000~9,000명 공개 반나치 시위(10-07~08), 독일 수데텐 통치망 완비(10-10), 팔레스타인 예루살렘 대치 및 중국 화남 항일 저항 태동",
+          "summary": "10월 7~8일 오스트리아 빈 가톨릭 청년들의 공개 반나치 시위는 나치 제국 내 공개 대중 저항이 즉각 폭력 진압되는 한계를 드러냈고, 10일 수데텐 통치망 완비 속에 수데텐·팔레스타인·중국 화남의 저항 세력은 장기 지하·유격전으로 재편되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-07-20",
+          "anchor": "#evt-1938-10-07-20",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-014",
+          "date": "1938-10-09",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "10-09 · 체코-헝가리 '코마롬 회담' 결렬, 주민투표 취소 및 광둥 상륙 영·일 긴장",
+          "title": "체코-헝가리 '코마롬 회담' 개막·결렬(10-09~13), 이탈리아 CTV 1만 철수·영이 협정 발효 거래(10-08~10), 베를린 국제위 주민투표 취소(10-13) 및 광둥 상륙 영·일 긴장(10-12)",
+          "summary": "10월 9~13일 체코-헝가리 코마롬 회담 결렬과 13일 베를린 국제위 주민투표 취소로 중유럽 국경 조정의 최종 중재권이 완전히 독·이 추축국으로 넘어갔고, 이탈리아 CTV 1만 철수·영이 협정 거래(8~10일) 속에 12일 일본의 광둥 상륙은 극동 영국의 외교적 무력함을 노출시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-09-14",
+          "anchor": "#evt-1938-10-09-14",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-021",
+          "date": "1938-10-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "10-09 · 자르브뤼켄 연설 대영 역풍, 중국 쌍십절 완자링 선전 및 일본 광둥 기만 대승",
+          "title": "히틀러 자르브뤼켄 선전 연설의 대영 역풍(10-09), 중국 쌍십절 '완자링 대첩' 선전(10-10) 및 일본군 광둥 상륙 첩보 기만 대승(10-09~12)",
+          "summary": "9일 히틀러 자르브뤼켄 연설이 영·미 여론을 유화에서 무장 대비로 돌리는 자충수가 되었고, 10일 중국 쌍십절 완자링 대첩 선전이 펼쳐진 가운데 일본군의 다야완 기습 보안 성공(9~12일)은 화남 붕괴를 단 열흘로 단축시킨 결정적 첩보전 승리가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-09-21",
+          "anchor": "#evt-1938-10-09-21",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-016",
+          "date": "1938-10-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "10-10 · 독일 수데텐 통화 통합, 뉴욕 다우 150선 돌파 및 중국 해상 보급 차단 위기",
+          "title": "독일 수데텐 라이히스마르크 통화 통합(10-10), 뉴욕 다우존스 1년 만의 150선 돌파(10-13)·파운드 재약세 및 일본 광둥 상륙에 따른 중국 해외 보급 동맥 차단 위기(10-12~14)",
+          "summary": "10월 10일 독일의 우대 환율 수데텐 통화 통합이 단기 재정 위기를 덮은 대신 구조적 인플레이션을 쌓았고 13일 뉴욕 다우존스가 1년 만에 150선을 돌파했으며, 12~14일 일본의 광둥 상륙은 중국 전시 경제의 해상 보급로를 사실상 완전 봉쇄하는 결정타가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-10-16",
+          "anchor": "#evt-1938-10-10-16",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-017",
+          "date": "1938-10-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "10-14 · 괴링 '루프트바페 5배 확장' 하달, 서부방벽 확장 및 미 항공 대량생산 구상",
+          "title": "독일 괴링 '거대 재군비 프로그램(루프트바페 5배 확장 등)' 하달(10-14), 서부방벽 추가 확장 지시(10-09) 및 미국 항공기 대량 생산 구상 착수(10-11~14)",
+          "summary": "10월 14일 괴링의 5배 공군 확장 지령과 9일 서부방벽 추가 확장 지시가 1939년 독일 군수경제의 구조적 과열을 낳은 반면, 11~14일 미국 루스벨트 행정부의 항공 산업 각성은 훗날 '민주주의의 병기창' 대량생산 체제의 제도적 시발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-14-17",
+          "anchor": "#evt-1938-10-14-17",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-019",
+          "date": "1938-10-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "10-14 · 독일 제5차 제국시민법 시행령 관보 공포, 수데텐 추방 및 광둥 피난 대란",
+          "title": "독일 제5차 제국시민법 시행령 관보 공식 공포(10-14), 수데텐 5구역·자올지에 대규모 난민·추방 참극, 빈 대주교궁 폭력 습격(10-08) 및 중국 광둥 폭격 피난 대란(10-12~14)",
+          "summary": "10월 14일 제5차 제국시민법 시행령의 관보 공식 공포, 수데텐 5구역·자올지에 대규모 난민·추방 참극, 8일 빈 대주교궁 폭력 습격, 12~14일 중국 광둥 폭격 피난 대란은 1938년 가을이 전 세계 민간인 박해·난민 위기의 전환기였음을 선명히 보여주었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-14-19",
+          "anchor": "#evt-1938-10-14-19",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-018",
+          "date": "1938-10-14",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "10-14 · 독일 '융커스 Ju 88' 최우선 양산 지정 및 일본 다야완 합동 상륙공학 검증",
+          "title": "독일 '융커스 Ju 88' 최우선 양산 지정(10-14), 일본군 다야완 상륙모함·대발동정·항모 합동 상륙공학 실전 검증(10-12) 및 완자링 사단급 전술 공중보급(10-08~10)",
+          "summary": "10월 14일 독일의 Ju 88 최우선 양산 지정은 2차 대전 독일 공군 최다 생산 폭격기(약 1만 5,000기) 탄생의 출발점이 되었고, 12일 일본군의 다야완 상륙모함·대발동정·항모 합동 상륙공학 실전 검증(및 완자링 사단급 공중보급)은 1941년 태평양 개전 상륙전의 기반이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-14-18",
+          "anchor": "#evt-1938-10-14-18",
+          "origin_part": "1938-10_part2",
+          "linked_issues": [
+            "ISS-418",
+            "ISS-420"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-10-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.10 W3",
+      "date_range": "1938-10-15 ~ 1938-10-21",
+      "start_date": "1938-10-15",
+      "end_date": "1938-10-21",
+      "label": "1938년 10월 3주",
+      "spine_title": "광저우 함락·체코 청산 지령·하이드파크",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "중동",
+        "북미",
+        "스페인"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-10-022",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 10월 21일 일본 제21군의 화남 최대 도시 광저우 전격 함락 및 같은 날 하달된 히틀러의 잔존 체코 청산 극비 지령",
+        "search_keywords": [
+          "Japanese troops entering Guangzhou Canton October 1938",
+          "British troops Old City Jerusalem October 1938",
+          "Jean Monnet Franklin D Roosevelt Hyde Park 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-10-022",
+          "date": "1938-10-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본 제21군 화남 최대 도시 '광저우' 전격 함락 및 우한 외곽 양신·황스강 돌파",
+          "summary": "10월 21일 일본 제21군이 화남 최대 도시 광저우를 전격 함락시키고 18~20일 우한 외곽 양신과 황스강을 돌파했다. 광저우 함락은 중화민국이 영국령 홍콩과 연결된 마지막 해상 대외 보급 동맥(웨한 철도·주강 수로)을 상실하는 전략적 치명타가 되었고, 우한의 전략적 가치마저 소멸시켜 10월 25~27일 우한 철수를 불가피하게 만들었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-15-22",
+          "anchor": "#evt-1938-10-15-22",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421",
+            "ISS-422",
+            "ISS-423"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-023",
+          "date": "1938-10-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "영국 '예루살렘 구시가지' 탈환 및 히틀러 OKW '잔존 체코 청산·메멜 점령' 지령",
+          "summary": "10월 18~19일 영국 제7사단이 예루살렘 구시가지를 전격 탈환하며 2년 반 동안 이어진 팔레스타인 아랍 대봉기의 군사적 분수령을 꺾었고, 앞서 15일에는 이탈리아 CTV 보병 1만 명이 카디스에서 철수했다. 한편 10월 21일 히틀러가 하달한 OKW '잔존 체코 청산·메멜 점령' 극비 지령은 뮌헨 협정의 '마지막 영토 요구' 약속이 서명 불과 3주 만에 완전한 기만이었음을 1차 군사 사료로 입증했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-18-23",
+          "anchor": "#evt-1938-10-18-23",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-024",
+          "date": "1938-10-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "장 모네-루스벨트 하이드파크 극비 회동, 불·독 선언 타진 및 광저우 함락 충격",
+          "summary": "10월 18일 히틀러와 프랑수아-퐁세의 불·독 선언 타진이 프랑스 유화파를 더욱 묶어 둔 반면, 19일 하이드파크의 장 모네-루스벨트 극비 회동은 미국 항공산업이 연합국 병기창으로 전환되는 결정적 외교 기점이 되었다. 같은 날 베크-카롤 2세 갈라치 회담이 결렬되고 21일 광저우 함락으로 홍콩 포위 충격이 확산되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-18-24",
+          "anchor": "#evt-1938-10-18-24",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-10-029",
+          "date": "1938-10-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "10-15 · 광저우 함락 화남 수십만 피난 대참사 및 독일 '폴렌악치온' 사전 준비 착수",
+          "title": "중국 광저우 함락(10-21) 전후 화남 수십만 피난 대참사·홍콩 난민 폭증, 수데텐 '아리아화'·난민 위기 및 독일 '폴란드계 유대인 대추방(Polenaktion)' 사전 준비 착수(10-15~21)",
+          "summary": "10월 21일 광저우 함락 전후 화남 민간인 수십만 명이 난민으로 전락하고 홍콩 난민이 폭증한 가운데, 독일과 폴란드의 유대인 국적 떠넘기기 충돌은 10월 28일 '폴렌악치온'과 11월 7일 파리 라트 암살, 11월 '수정의 밤' 대참극으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-15-29",
+          "anchor": "#evt-1938-10-15-29",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421",
+            "ISS-422",
+            "ISS-423"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-028",
+          "date": "1938-10-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "10-15 · 독 '베네시 선' 실사 폭파, 영 '다우딩 시스템' 고도화 및 불·미 폭격기 협력",
+          "title": "독일 체코 '베네시 선' 실사 폭파 시험 착수, 영국 '다우딩 시스템' 방공 레이더망 고도화, 일본군 광둥 경장갑 고속 돌파 검증 및 불·미 쌍발 폭격기 기술 협력(10-15~21)",
+          "summary": "독일의 체코 베네시 선 실사 폭파 시험, 영국의 다우딩 시스템 방공 레이더망 고도화, 일본군 광둥 경장갑 고속 돌파 검증, 불·미 쌍발 폭격기 기술 협력은 1940년 서부전역과 영국 본토 항공전의 핵심 기술 기초 자산이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-15-28",
+          "anchor": "#evt-1938-10-15-28",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421",
+            "ISS-422",
+            "ISS-423"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-031",
+          "date": "1938-10-16",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "10-16 · 처칠 대미 CBS 연설('세계의 빛'), 광저우 승전 선전 및 지령 C-136 극비 보안",
+          "title": "윈스턴 처칠 10-16 대미 CBS 라디오 연설(\"세계의 빛\"), 일본 광저우 함락 승전 선전(10-21) 및 히틀러 '잔존 체코 청산 지령(C-136)' 극비 보안(10-21)",
+          "summary": "16일 처칠의 대미 CBS 라디오 연설이 훗날 1940~41년 영·미 전시 동맹 여론을 다진 대서양 선전의 시발점이 되었고, 21일 광저우 승전 선전 속에 히틀러의 잔존 체코 청산 지령(C-136)은 완벽히 보안이 유지되어 1939년 3월 프라하 기습의 충격을 극대화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-16-31",
+          "anchor": "#evt-1938-10-16-31",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-027",
+          "date": "1938-10-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "10-18 · 영국 공군성 '스킴 M' 입안, 불·미 하이드파크 항공 합의 및 독 자원 충돌",
+          "title": "영국 공군성 '스킴 M' 전투기 대증산 입안(10-18~21), 불·미 하이드파크 항공기 대량 발주 합의(10-19) 및 독일 3군 거대 재군비 자원 충돌 개시",
+          "summary": "영국 공군성의 '스킴 M' 전투기 대증산 입안(18~21일)과 19일 불·미 하이드파크 항공기 대량 발주 합의는 1940년 본토 항공전 승리와 미국 전시 항공 대량생산 도약의 결정적 군수 투자가 되었고, 독일 3군 거대 재군비는 자원 충돌을 시작했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-18-27",
+          "anchor": "#evt-1938-10-18-27",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-030",
+          "date": "1938-10-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "10-19 · 팔레스타인 대봉기 쇠퇴, 체코 공산당 지하화 및 화남 동강 항일 유격대 결성",
+          "title": "예루살렘 구시가지 탈환에 따른 팔레스타인 아랍 대봉기 쇠퇴(10-19), 체코 공산당 지하화·수데텐 민정 출범(10-20~21) 및 중국 화남 동강 항일 유격대 결성 본격화",
+          "summary": "예루살렘 구시가지 탈환(19일)으로 팔레스타인 아랍 대봉기가 군사적 고비를 넘긴 반면, 체코 공산당 지하화(20~21일)와 중국 화남 동강 항일 유격대 결성 본격화로 2차 세계대전 전시 내내 이어질 지하·유격 저항 조직이 공식 출발했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-19-30",
+          "anchor": "#evt-1938-10-19-30",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421",
+            "ISS-422",
+            "ISS-423"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-025",
+          "date": "1938-10-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "10-20 · 체코 공산당 전국 금지, 수데텐 민정 이양 및 영 옥스퍼드 뮌헨 보궐선거 격돌",
+          "title": "체코 중앙정부 공산당 전국 금지(10-20), 독일 수데텐 헨라인 민정 이양(10-21), 영국 '옥스퍼드 시티 뮌헨 보궐선거' 격돌 및 미국·프랑스 국내 정치 재편(10-15~21)",
+          "summary": "10월 20일 체코 공산당 전국 금지와 21일 수데텐 헨라인 민정 이양이 중유럽 민주 질서의 완전 해체를 확인시켜 주었고, 영국 '옥스퍼드 시티 뮌헨 보궐선거' 격돌과 미국·프랑스 국내 정치 재편은 뮌헨 이후 전시 비상정치 이행의 진통을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-20-25",
+          "anchor": "#evt-1938-10-20-25",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421",
+            "ISS-423"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-026",
+          "date": "1938-10-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "10-21 · 광저우 상실 중국 해상 보급 절단, 뉴욕 다우 150~154선 및 독 수데텐 공업 편입",
+          "title": "광저우 함락에 따른 중국 해상 보급 동맥 완전 절단(10-21), 뉴욕 다우존스 150~154선 추계 강세 랠리 및 독일 수데텐 공업 4개년 계획 편입(10-15~21)",
+          "summary": "광저우 함락으로 중화민국이 버마 로드·소련 육로 등 고비용 내륙 산악 보급 체제로 내몰린 가운데, 뉴욕 다우존스는 150~154선 추계 강세를 보였고 독일은 수데텐 공업의 4개년 계획 편입으로 외환·원자재 압박을 부분 보완했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-21-26",
+          "anchor": "#evt-1938-10-21-26",
+          "origin_part": "1938-10_part3",
+          "linked_issues": [
+            "ISS-421"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-10-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.10 W4",
+      "date_range": "1938-10-22 ~ 1938-10-31",
+      "start_date": "1938-10-22",
+      "end_date": "1938-10-31",
+      "label": "1938년 10월 4주",
+      "spine_title": "우한 함락·단치히 요구·폴렌악치온",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-10-032",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 10월 25~27일 4개월 반의 최대 격전 끝에 함락되어 중일전쟁을 장기 대치 단계로 전환시킨 우한 삼진",
+        "search_keywords": [
+          "Japanese troops entering Wuhan Hankou October 1938",
+          "Polenaktion Zbaszyn October 1938 Jewish refugees",
+          "Orson Welles War of the Worlds CBS October 30 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-10-032",
+          "date": "1938-10-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중일전쟁 4개월 반 최대 전역 '우한 삼진' 함락 및 '장기 대치 단계' 전환",
+          "summary": "10월 22~23일 주강 후먼 요새 돌파에 이어 25~27일 중일전쟁 4개월 반의 최대 격전 끝에 우한 삼진이 일본군에 함락되었다. 그러나 우한 함락은 일본의 '속전속결 중국 정복' 환상이 종식되고 1945년 패망까지 일본 육군 주력을 붙잡아 두는 끝없는 장기 소모전('장기 대치 단계')으로 고착된 역사적 분수령이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-22-32",
+          "anchor": "#evt-1938-10-22-32",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424",
+            "ISS-425",
+            "ISS-426"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-034",
+          "date": "1938-10-24",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "독·폴 '리벤트로프-립스키 회담' 단치히 최초 공식 요구 및 로마 빈 중재 합의",
+          "summary": "10월 24일 독·폴 리벤트로프-립스키 회담에서 독일이 단치히와 회랑을 최초 공식 요구하며 제2차 세계대전 유럽 개전의 직접 도화선에 불을 붙였다. 이어 27~30일 리벤트로프의 로마 방문·빈 중재 합의는 영·불의 중유럽 질서 결정권 퇴출을 확정했으며, 22일 베네시 런던 망명과 27일 미국의 대일 문호개방 각서 공개도 뒤따랐다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-24-34",
+          "anchor": "#evt-1938-10-24-34",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-039",
+          "date": "1938-10-27",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "독일 '폴렌악치온' 폴란드계 유대인 1.5~1.7만 명 강제 추방 및 즈봉신 국경 참극",
+          "summary": "10월 27~29일 독일이 경찰·철도망을 동원해 폴란드계 유대인 1만 5,000~1만 7,000명을 전격 체포·강제 추방하는 '폴렌악치온(Polenaktion)'을 감행해 즈봉신 국경 참극을 빚었다. 이는 나치의 첫 전국 규모 유대인 집단 이송 예행연습이자 불과 2주 뒤 '수정의 밤'과 홀로코스트 이송 체계의 직접 전조가 되었고, 중국에서는 우한 함락 피난과 황허 20주차 참상이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-27-39",
+          "anchor": "#evt-1938-10-27-39",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424",
+            "ISS-426"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-10-037",
+          "date": "1938-10-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "10-23 · 중국 '이창 대철퇴' 군수공장 쓰촨 이전, 미 연 1만 기 항공 초안 및 영·불 개혁",
+          "title": "중국 '이창 대철퇴(중국의 됭케르크)' 군수공장 쓰촨 긴급 이전 개시(10-23), 미국 연 1만 기 항공 생산 초안 구체화(10-25~31) 및 영·불 민방위·군수 개혁 시동(10-31)",
+          "summary": "10월 23일 개시된 중국의 '이창 대철퇴'가 우한 상실 이후 7년간 지속될 내륙 항전의 병기창 기반을 구해냈고, 25~31일 미국의 연 1만 기 항공 생산 초안 구체화와 영·불의 민방위(앤더슨 셸터)·군수 개혁 시동이 2차 대전 본전 준비의 핵심 이정표가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-23-37",
+          "anchor": "#evt-1938-10-23-37",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-425"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-036",
+          "date": "1938-10-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "10-24 · 미 FLSA 발효, 대미 금괴 5.6억 달러 신기록·다우 151.73 및 일 다예 철광산",
+          "title": "미국 '공정근로기준법(FLSA)' 발효(10-24), 뉴욕 다우 151.73(+7.3%) 월말 강세·대미 금괴 5.6억 달러 사상 신기록 및 일본 다예 철광산 장악(10-25~27)",
+          "summary": "24일 미국 공정근로기준법(FLSA) 발효와 월말 다우 151.73(+7.3%) 강세 속에 9~10월 두 달간 약 10억 8,000만 달러의 유럽 금괴가 미국으로 대피해 달러의 절대 금융 패권이 확립되었고, 일본은 다예 철광산 장악(25~27일)에도 점령지 통치·군비 부담이 폭증했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-24-36",
+          "anchor": "#evt-1938-10-24-36",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-035",
+          "date": "1938-10-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "10-27 · 일 아리타 외상·중국 《고전국민서》, 불 레이노 내정·영 앤더슨 입각",
+          "title": "일본 아리타 외상 취임(10-29), 중국 충칭 국민참정회·장제스 《고전국민서》(10-28~31), 프랑스 급진당 인민전선 결별·레이노 재무 내정(10-26~31), 영국 옥스퍼드 보궐선거·앤더슨 입각(10-27~31) 및 이탈리아 리비아 본토 편입 의결(10-25)",
+          "summary": "일본 아리타 외상 취임(29일)과 중국 장제스의 《고전국민서》(28~31일)가 동아시아 지구전을 확정했고, 프랑스 급진당 인민전선 결별·레이노 재무 내정(26~31일)과 영국 옥스퍼드 보궐선거·앤더슨 입각(27~31일)이 서방의 전시 체제 전환을 본격화했으며 25일 이탈리아는 리비아 본토 편입을 의결했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-27-35",
+          "anchor": "#evt-1938-10-27-35",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424",
+            "ISS-426"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-038",
+          "date": "1938-10-27",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "10-27 · 미 듀폰 '나일론' 공식 발표, 칼슨 '제로그래피' 성공 및 콘도르 군단 CAS 완성",
+          "title": "미국 듀폰 '나일론(Nylon)' 공식 명명·발표(10-27), 체스터 칼슨 세계 최초 건식 전자복사('제로그래피') 성공(10-22) 및 스페인 에브로 독일 콘도르 군단 근접항공지원 완성(10-30)",
+          "summary": "10월 27일 듀폰의 나일론 공식 발표가 일본 천연 실크 독점을 무력화하고 2차 대전 공수·항공 물류를 혁신할 계기가 되었으며, 22일 체스터 칼슨의 세계 최초 건식 전자복사 성공과 30일 에브로 독일 콘도르 군단 근접항공지원 완성이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-27-38",
+          "anchor": "#evt-1938-10-27-38",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-426"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-033",
+          "date": "1938-10-30",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "10-30 · 스페인 에브로 최종 6차 공세·카발스 능선 돌파 및 국제여단 고별 행진",
+          "title": "스페인 에브로 전투 국민파 최종 제6차 대공세 개시·카발스 능선 돌파(10-30), 국제여단 바르셀로나 고별 행진(10-28) 및 팔레스타인 영국군 지방 소탕전(10-22~31)",
+          "summary": "10월 28일 바르셀로나 국제여단 고별 행진 직후 30일 국민파의 최종 제6차 대공세로 카발스 능선이 돌파되면서 공화국 마지막 정예 야전군(에브로군)의 붕괴와 내전 종말이 확정되었고, 팔레스타인에서는 영국군 지방 소탕전(22~31일)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-30-33",
+          "anchor": "#evt-1938-10-30-33",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-425"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-040",
+          "date": "1938-10-30",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "10-30 · 독 수데텐 관구 창설·헨라인 임명, 중공 6기 6중전회 유격 전략 및 팔레스타인 소탕",
+          "title": "독일 NSDAP 수데텐 관구 창설·헨라인 관구장 임명(10-30), 중국 우한 이후 적후 유격전·중공 6기 6중전회 전략 확립 및 팔레스타인 영국군 소탕 확대(10-22~31)",
+          "summary": "30일 독일 NSDAP 수데텐 관구 창설·헨라인 관구장 임명과 팔레스타인 영국군 소탕 확대가 진행되었고, 우한·광저우 함락 이후 중국 점령지 배후의 농촌 유격 저항과 중공 6기 6중전회 전략 확립은 일본군을 묶어 두는 결정적 족쇄가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-30-40",
+          "anchor": "#evt-1938-10-30-40",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424",
+            "ISS-425"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-10-041",
+          "date": "1938-10-30",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "10-30 · 미 오슨 웰스 CBS 《우주 전쟁》 라디오 파동, 국제여단 고별 및 우한 대선전",
+          "title": "미국 오슨 웰스 CBS 《우주 전쟁》 라디오 방송 파동(10-30), 스페인 국제여단 고별 선전(10-28) 및 우한 함락 중·일 대선전(10-27~31)",
+          "summary": "10월 30일 오슨 웰스의 CBS 《우주 전쟁》 라디오 방송 파동은 뮌헨 위기가 서방 대중 심리에 남긴 전쟁 공포의 깊이를 증명하며 전시 방송 통제 연구를 촉진했고, 스페인 국제여단 고별 선전(28일)과 우한 함락 중·일 대선전(27~31일)도 펼쳐졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-10.md#evt-1938-10-30-41",
+          "anchor": "#evt-1938-10-30-41",
+          "origin_part": "1938-10_part4",
+          "linked_issues": [
+            "ISS-424",
+            "ISS-425"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

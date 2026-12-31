@@ -1,0 +1,668 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-12",
+  "doc_path": "content/track_a_timeline/1936/1936-12.md",
+  "source_digest_sha256": "ad5eaba55c7100bc",
+  "total_source_events": 28,
+  "validation": {
+    "source_event_count": 28,
+    "covered_event_count": 28,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 11,
+    "tier2_count": 11,
+    "tier1_count": 6,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-12-W1",
+      "granularity": "week",
+      "date_badge": "1936.12 W1",
+      "date_range": "1936-12-01 ~ 1936-12-07",
+      "start_date": "1936-12-01",
+      "end_date": "1936-12-07",
+      "spine_title": "이탈리아 CTV 파병과 스탈린 헌법 발효",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "남미"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 12월 5일 소련 '1936년 신헌법(스탈린 헌법)' 채택·발효, 12월 1일 나치 '히틀러유겐트법' 공포 및 12월 6일 이탈리아 CTV 파병 결정",
+        "search_keywords": [
+          "1936 Soviet Constitution Congress of Soviets Stalin",
+          "Hitler Youth law December 1936 Germany",
+          "Franklin D Roosevelt Buenos Aires conference December 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-12-001",
+          "date": "1936-12-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 바스크 비야레알 공세 좌절·포수엘로 전투 종결 및 이탈리아 CTV 파병 결정(12-06)",
+          "summary": "11월 30일부터 12월 5일까지 이어진 바스크군의 유일한 대규모 공세인 비야레알 공세가 좌절되고 제1차 코루냐 도로(포수엘로) 전투가 종결(12-01~03)되며 스페인 북부 공화국 지대는 완전한 수세에 고착되었다. 이어 12월 6일 무솔리니가 이탈리아 지상군 의용군단(CTV)의 본격 파병을 결정했다. 이로써 스페인 내전은 외국 정규 사단급 병력이 직접 충돌하는 전면 국제 대리전으로 격상되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-01-01",
+          "anchor": "#evt-1936-12-01-01",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-007",
+          "date": "1936-12-01",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "나치 독일 '히틀러유겐트법' 공포(12-01) — 전 청소년 국가 편입·군사 예비 교육 법제화",
+          "summary": "12월 1일 나치 독일이 '히틀러유겐트법(Gesetz über die Hitlerjugend)'을 공포해 독일 전 청소년의 나치 국가 편입과 군사 예비 교육을 법제화했다. 이로써 독일 내 잔존 가톨릭 및 종교 청소년 단체들의 합법적 존립 기반이 사실상 소멸했다. 이 법령은 향후 제2차 세계대전 독일 국방군과 무장친위대(특히 1943~1945년 소년병 및 제12 SS기갑사단 '히틀러유겐트') 병력의 핵심 공급원을 양성하는 전체주의 국가 교육 장치를 완성했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-01-07",
+          "anchor": "#evt-1936-12-01-07",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-006",
+          "date": "1936-12-05",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련 '1936년 신헌법(스탈린 헌법)' 제8차 임시 소비에트 대회 만장일치 채택·발효(12-05)",
+          "summary": "12월 5일 소련 제8차 임시 전연방 소비에트 대회가 '1936년 신헌법(스탈린 헌법)'을 만장일치로 채택·발효시켰다. 이 헌법은 외형상 세계에서 가장 민주적인 권리 장전을 표방했으나 실질적으로는 공산당 1당 독재와 스탈린 개인 통치를 합법화했다. 아이러니하게도 헌법 초안의 핵심 작성자였던 니콜라이 부하린과 카를 라데크 등은 직후 전개된 1937~1938년 대숙청에서 체포·처형되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-05-06",
+          "anchor": "#evt-1936-12-05-06",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-12-003",
+          "date": "1936-12-01",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-01 · 부에노스아이레스 '미주 평화유지회의' 개막 및 루스벨트 서반구 집단안보 연설",
+          "title": "부에노스아이레스 '미주 평화유지회의(Inter-American Conference for the Maintenance of Peace)' 개막 및 루스벨트 대통령 서반구 집단안보 기조연설(12-01)",
+          "summary": "미국 일방주의적 '먼로 독트린'이 서반구 21개국의 다자 집단협의 체제('선린정책'의 절정)로 전환되었다. 이는 제2차 세계대전 개전 직후 1939년 파나마 선언과 1940년 아바나 선언의 직접적 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-01-03",
+          "anchor": "#evt-1936-12-01-03",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-005",
+          "date": "1936-12-01",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-01 · 영국 '에드워드 8세 퇴위 위기' 전면 폭발 — 귀천상혼 불가 선언(12-04)·퇴위 결심(12-05)",
+          "title": "영국 '에드워드 8세 퇴위 위기' 전면 공개 폭발(12-01~07) — 언론 침묵 붕괴(12-03), 볼드윈 하원 귀천상혼 불가 선언(12-04) 및 국왕 퇴위 결심 통보(12-05)",
+          "summary": "언론 침묵 붕괴(12-03), 볼드윈 하원 귀천상혼 불가 선언, 국왕 퇴위 결심 통보로 요크 공작(조지 6세) 승계가 사실상 확정되었다. 처칠은 국왕 옹호 발언으로 하원 내 신뢰도가 일시 급락한 반면 볼드윈 총리는 헌정 위기 수습으로 위신을 회복했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-01-05",
+          "anchor": "#evt-1936-12-01-05",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-002",
+          "date": "1936-12-02",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-02 · 중국 바이링먀오 괴뢰군 반격 격퇴·다먀오 추격 및 일본 해군육전대 칭다오 상륙(12-03)",
+          "title": "중국: 쑤이위안 항전 바이링먀오(百靈廟) 괴뢰군 반격 격퇴(12-02~03)·다먀오 추격 공세 개시 및 일본 해군육전대 칭다오(靑島) 무력 상륙 점거(12-03)",
+          "summary": "내몽골에서 푸쭤이의 연승으로 중국 항일 사기가 정점에 달한 반면, 12월 3일 일본 해군육전대의 산둥성 칭다오 무력 상륙 점거는 무력 침략 위협을 본토 해안까지 확산시켜 장제스의 '선안내' 정책에 대한 국내 반발을 폭발 직전으로 몰고 갔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-02-02",
+          "anchor": "#evt-1936-12-02-02",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-004",
+          "date": "1936-12-03",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-03 · 영국 '상선 군수수송 금지법' 발효·프랑스 대영/벨 원조 선언·영·불 스페인 중재 제안",
+          "title": "영국 '1936년 상선(대스페인 군수수송 금지)법' 발효(12-03), 프랑스 델보스 외무장관 대영·대벨기에 상호 군사원조 선언(12-04) 및 영·불 스페인 휴전·중재 공동 제안(12-04)",
+          "summary": "영·불 양국이 서유럽 본토(영·불·벨) 방위 상호 군사 보장은 재확인했으나 스페인 내전과 중동부 유럽 안보에서는 여전히 유화적 불간섭 노선에 머무르며 추축국의 공세를 억제하지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-03-04",
+          "anchor": "#evt-1936-12-03-04",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-008",
+          "date": "1936-12-03",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-03 · 장제스 시안 화칭츠 행영 설치(12-04)·장쉐량 화칭츠 격론(12-07) — '시안사변' 초읽기",
+          "title": "중국 장제스(蔣介石) 시안 입성 및 화칭츠 행영 설치(12-04) — 장쉐량 뤄양 직소(12-03)·화칭츠 격론(12-07)과 '시안사변' 초읽기",
+          "summary": "12월 3일 뤄양 직소에 이어 화칭츠에서 장제스의 강경 '선안내(공산군 섬멸 우선)' 의지와 동북군·서북군 장병들의 항일 요구가 정면 파열되면서 닷새 뒤인 12월 12일 시안사변이 폭발하는 임계점에 도달했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-03-08",
+          "anchor": "#evt-1936-12-03-08",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-153"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-009",
+          "date": "1936-12-04",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-04 · 스페인 마드리드 '파라쿠에요스 학살', 멜초르 로드리게스 개입으로 최종 중단",
+          "title": "스페인 내전: 마드리드 '파라쿠에요스(Paracuellos) 학살' 교도소 특별 총감 멜초르 로드리게스(Melchor Rodríguez)의 결사적 개입으로 최종 중단(12-04)",
+          "summary": "교도소 특별 총감 멜초르 로드리게스의 결사적 개입으로 한 달간 마드리드 공화국 후방을 얼룩지게 했던 조직적 수감자 집단 학살이 공식 종결되며 비정규 민병대의 불법 즉결 처형을 통제하는 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-04-09",
+          "anchor": "#evt-1936-12-04-09",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-152"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-12-W2",
+      "granularity": "week",
+      "date_badge": "1936.12 W2",
+      "date_range": "1936-12-08 ~ 1936-12-14",
+      "start_date": "1936-12-08",
+      "end_date": "1936-12-14",
+      "spine_title": "시안사변 발발과 영국 에드워드 8세 퇴위",
+      "theaters": [
+        "동아시아",
+        "유럽"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 12월 12일 중국 '시안사변(쌍십이사변)' 발발 및 12월 10~11일 영국 국왕 에드워드 8세 퇴위·조지 6세 즉위",
+        "search_keywords": [
+          "Xi'an Incident December 1936 Zhang Xueliang Chiang Kai-shek",
+          "Abdication of Edward VIII December 1936 George VI",
+          "Battle of the Corunna Road December 1936 Spain"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-12-014",
+          "date": "1936-12-09",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 '시안사변(西安事變)' 발발(12-12) — 장쉐량·양후청의 장제스 구금 및 항일 8대 주장 선언",
+          "summary": "12월 12일 동북군 장쉐량과 서북군 양후청이 화칭츠에서 장제스를 무력 구금하고 '항일 구국 8대 주장'을 선언하며 시안사변(쌍십이사변)이 발발했다. 난징 국민정부 내부의 분열 속에 평화 중재 움직임이 시작(12-12~14)되면서 10년간 지속된 제1차 국공내전('선안내 후양외')이 극적인 전환점을 맞이했다. 이 사건은 1937년 7월 전면 중일전쟁을 앞두고 중국 전 민족이 제2차 국공합작(항일 민족통일전선)으로 결집하는 결정적 역사 분수령이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-09-14",
+          "anchor": "#evt-1936-12-09-14",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-154",
+            "ISS-155"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-013",
+          "date": "1936-12-10",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영국 국왕 에드워드 8세 전격 퇴위(12-10~11)·조지 6세 즉위 및 아일랜드 왕실 권한 축소",
+          "summary": "12월 10~11일 영국 국왕 에드워드 8세가 전격 퇴위하고 동생 조지 6세가 즉위했으며, 아일랜드 자유국도 12월 11~12일 총독직 폐지와 왕실 권한 축소 입법을 단행했다. 영국은 친독 성향 논란이 있던 에드워드 8세 리스크를 해소하고 나치 독일과 파시스트 이탈리아에 맞설 전시 도덕적 구심점(조지 6세와 엘리자베스 왕비 체제)을 안정 속에 확립했다. 아일랜드 역시 이 헌정 개편을 계기로 실질적 공화국과 외교적 독립 체제로 한 발 더 나아갔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-10-13",
+          "anchor": "#evt-1936-12-10-13",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-154"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-12-011",
+          "date": "1936-12-09",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-09 · 중국 쑤이위안 항전 푸쭤이 제35군 '다먀오' 완전 수복(12-09~10) — 전역 완승",
+          "title": "중국 쑤이위안(綏遠) 항전: 푸쭤이(傅作義) 제35군, 친일 괴뢰군 최후 거점 '다먀오(大廟 / 시라무런먀오)' 완전 수복(12-09~10) — 쑤이위안 전역 완승 종결",
+          "summary": "11월 14일 개시된 쑤이위안 항전이 훙거얼투·바이링먀오·다먀오 연속 탈환과 괴뢰군 내부 와해로 1개월 만에 중국 정규군의 완벽한 전략적 승리로 종결되어, 중국 전역의 항일 자신감과 국공합작 여론을 돌이킬 수 없는 대세로 굳혔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-09-11",
+          "anchor": "#evt-1936-12-09-11",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-155"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-012",
+          "date": "1936-12-10",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-10 · 국제연맹 제95차 특별 이사회 — 스페인 제소 심의 및 형식적 '불간섭 지지 결의'(12-12)",
+          "title": "국제연맹 제95차 특별 이사회 개최(12-10~12) — 스페인 공화국의 독·이 침략 제소 심의 및 영·불 주도 형식적 '불간섭 지지 결의' 채택(12-12)",
+          "summary": "만주사변과 에티오피아 전쟁에 이어 스페인 내전에서도 국제연맹 집단안보 체제가 완전히 무력함이 만천하에 입증되었으며 영·불의 대추축 유화 노선이 재확인되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-10-12",
+          "anchor": "#evt-1936-12-10-12",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-154"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-010",
+          "date": "1936-12-13",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-13 · 스페인 '제2차 코루냐 도로 전투' 개시 및 소련 화물선 '콤소몰'호 격침(12-14)",
+          "title": "스페인 내전: 국민파 '제2차 코루냐 도로 전투(보아디야 델 몬테 공세)' 개시(12-13~14) 및 지중해 소련 화물선 '콤소몰(Komsomol)'호 국민파 순양함 카나리아스호에 격침(12-14)",
+          "summary": "국민파와 독일 콘도르 군단의 2차 우회 공세가 보아디야 델 몬테 소모전으로 번진 가운데 12월 14일 국민파 순양함 카나리아스호가 공해상에서 소련 국적 선박 콤소몰호를 최초 격침했다. 이후 소련은 흑해발 대스페인 수송에 소련 국적선 대신 스페인 공화국 선박과 위장 제3국 선박을 주로 투입하게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-13-10",
+          "anchor": "#evt-1936-12-13-10",
+          "origin_part": "1936-12_part1",
+          "linked_issues": [
+            "ISS-151",
+            "ISS-154",
+            "ISS-156"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-12-W3",
+      "granularity": "week",
+      "date_badge": "1936.12 W3",
+      "date_range": "1936-12-15 ~ 1936-12-21",
+      "start_date": "1936-12-15",
+      "end_date": "1936-12-21",
+      "spine_title": "시안 평화 교섭과 영·불 에티오피아 묵인",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "동아프리카"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 12월 17~21일 저우언라이·쑹쯔원 시안사변 평화 해결 교섭 및 12월 21일 영·불 에티오피아 합병 사실상 묵인",
+        "search_keywords": [
+          "Zhou Enlai Xi'an Incident December 1936",
+          "Public Order Act 1936 Oswald Mosley Britain",
+          "Corpo Truppe Volontarie Italian troops Spain 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-12-015",
+          "date": "1936-12-15",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 코루냐 도로 혈전 종결·이탈리아 CTV 선발대 출항(12-18)·히틀러 파병 한계 확정(12-21)",
+          "summary": "12월 15~19일 제2차 코루냐 도로(보아디야 델 몬테) 혈전이 전술적 거점 점령에 그치고 마드리드 전략적 포위에 실패한 가운데, 남부 안달루시아 '올리브 전역' 전개와 이탈리아 CTV 선발대 출항(12-18)이 이어졌다. 이어 12월 21일 베를린에서 히틀러가 독일의 스페인 파병 한계를 최종 확정했다. 이로써 추축국 내부에서 '이탈리아가 대규모 지상군(CTV) 소모를 떠안고 독일은 콘도르 군단 정예 기술·항공전력에 집중한다'는 스페인 개입 분업 구도가 공식 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-15-15",
+          "anchor": "#evt-1936-12-15-15",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-158"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-019",
+          "date": "1936-12-17",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 시안사변 평화 해결 교섭 본격화 — 저우언라이(12-17)·쑹쯔원(12-20) 시안 3자 회담",
+          "summary": "12월 17일 중공 대표 저우언라이가 시안에 도착하고 12월 19일 중공 중앙이 평화 해결 통전을 발표한 데 이어 12월 20~21일 쑹쯔원의 시안 도착과 함께 3자 회담이 본격 개시되었다. 이 교섭을 통해 장제스 처형과 중국 전면 내전이라는 최악의 시나리오가 완전히 차단되었다. 시안 교섭의 급진전으로 1937년 제2차 국공합작(항일 민족통일전선)의 정치적 타결이 가시권에 들어섰다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-17-19",
+          "anchor": "#evt-1936-12-17-19",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-017",
+          "date": "1936-12-21",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영국·프랑스, 아디스아바바 공사관 '총영사관' 격하 통보(12-21) — 에티오피아 합병 사실상 묵인",
+          "summary": "12월 21일 영국과 프랑스가 아디스아바바 주재 자국 공사관을 '총영사관'으로 격하·전환한다고 통보하며 이탈리아의 에티오피아 합병을 사실상(de facto) 묵인했다. 독일(10월 24일)과 오스트리아·헝가리(11월 12일)의 공식 승인에 이어 서방 양대 민주국마저 침략 결과를 기정사실화한 것이다. 이로써 국제연맹의 침략 불승인 원칙(스팀슨 독트린 계열)은 완전히 형해화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-21-17",
+          "anchor": "#evt-1936-12-21-17",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-12-016",
+          "date": "1936-12-16",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-16 · 중국 난징 허잉친 '토역군 총사령' 토벌령 발령 대 3일 임시 정전 연장(12-17~21)",
+          "title": "중국 시안사변 군사 대치: 난징 국민정부 허잉친(何應欽) '토역군 총사령' 임명 및 공식 토벌령 발령(12-16) 대 3일 임시 정전 연장(12-17~21)",
+          "summary": "동관 중앙군 전개의 군사적 압박과 정전 유예가 맞물려 저우언라이·쑹쯔원·장쉐량·양후청 간 시안 평화 협상이 타결될 결정적 시간적 창구가 열렸다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-16-16",
+          "anchor": "#evt-1936-12-16-16",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-159"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-021",
+          "date": "1936-12-16",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-16 · 스페인 카탈루냐 자치내각 개편 — 반스탈린주의 'POUM(안드레스 닌)' 축출(12-16~17)",
+          "title": "스페인 바르셀로나 카탈루냐 자치내각 개편 — 반스탈린주의 'POUM(안드레스 닌)' 내각 축출(12-16~17)",
+          "summary": "스페인 공화국 후방에서 소련·공산당(PCE/PSUC) 주도의 반트로츠키 숙청이 정치권으로 본격 확산되는 신호탄이 되었으며, 불과 5개월 뒤인 1937년 5월 바르셀로나 5월 사건과 POUM 불법화·안드레스 닌 피살로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-16-21",
+          "anchor": "#evt-1936-12-16-21",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-159"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-020",
+          "date": "1936-12-18",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-18 · 영국 '1936년 공공질서법' 최종 제정 — 정치 단체 준군사 제복·사설 무장대 금지",
+          "title": "영국 '1936년 공공질서법(Public Order Act 1936)' 국왕 재가·최종 제정(12-18) — 정치 단체의 준군사 제복 착용 및 사설 무장대 금지",
+          "summary": "오스왈드 모즐리의 영국 파시스트 연합(BUF)이 검은 셔츠 제복과 런던 이스트엔드 거리 행진 수단을 동시에 상실하며 급속히 쇠퇴했다. 이는 전간기 유럽 민주국 중 영국이 파시스트 준군사 대중운동을 의회 입법으로 제압한 대표적 사례가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-18-20",
+          "anchor": "#evt-1936-12-18-20",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-158"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-018",
+          "date": "1936-12-21",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-21 · 스탈린, 스페인 라르고 카바예로 총리에게 극비 친서 — 온건 '인민전선' 권고",
+          "title": "이오시프 스탈린(Joseph Stalin), 스페인 공화국 총리 라르고 카바예로에게 극비 친서 발송(12-21) — 소련 고문단 역할 규정 및 온건 '인민전선·의회민주주의' 노선 권고",
+          "summary": "소련이 스페인 내전을 사회주의 혁명 전파가 아니라 대독·대이 영·불 집단안보 연대를 유지하기 위한 '반파시스트 부르주아 민주공화국 방어전'으로 엄격히 통제하려는 전략적 의도가 문서로 입증되었다. 이는 공화국 내 공산당(PCE)과 혁명 좌파(CNT·POUM) 간 내부 충돌을 격화시켰다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-21-18",
+          "anchor": "#evt-1936-12-21-18",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-12-W4",
+      "granularity": "week",
+      "date_badge": "1936.12 W4",
+      "date_range": "1936-12-22 ~ 1936-12-31",
+      "start_date": "1936-12-22",
+      "end_date": "1936-12-31",
+      "spine_title": "시안사변 타결과 무조약 건함 시대 개막",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "남미",
+        "글로벌"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 12월 24~25일 중국 시안사변 평화 타결·장제스 석방 및 12월 31일 워싱턴·1차 런던 해군군축조약 공식 만료",
+        "search_keywords": [
+          "Chiang Kai-shek Zhang Xueliang Nanjing December 1936",
+          "Washington Naval Treaty expiration 1936 battleship",
+          "Inter-American Conference Buenos Aires December 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-12-027",
+          "date": "1936-12-22",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 '시안사변' 평화 타결(12-22~25) — 장제스-저우언라이 직접 회담·장제스 석방",
+          "summary": "12월 24일 장제스와 저우언라이의 역사적 직접 회담에 이어 12월 25일 장제스가 석방되고 장쉐량이 난징에 자진 동행(12월 31일 군법회의 징역 10년 선고)하며 시안사변이 평화 타결되었다. 이로써 1927년 이래 10년간 중국을 피로 물들인 제1차 국공내전이 사실상 종결되고 제2차 국공합작(항일 민족통일전선)이 성립하는 결정적 전환점이 열렸다. 6개월 뒤인 1937년 7월 루거우차오 사건으로 중일전쟁이 전면 발발했을 때 일본의 단기 속결·분열 항복 기도를 좌절시키는 역사적 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-22-27",
+          "anchor": "#evt-1936-12-22-27",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-160",
+            "ISS-161"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-028",
+          "date": "1936-12-24",
+          "cat": "경제·무역·금융·자원 (군수·예산 연계)",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "일본 제70회 제국의회 개원(12-24~26) 및 바바 재무상 30억 4,000만 엔 준전시 예산안",
+          "summary": "12월 24~26일 일본 제70회 제국의회가 개원하고 바바 에이이치 재무상이 '30억 4,000만 엔 초대형 준전시 군비 예산안' 제출을 준비하며 정당과 군부의 정면 충돌이 예고되었다. 이를 통해 일본 경제는 평시 건전재정에서 완전히 벗어나 '준전시 통제경제'와 만성적 적자국채·물자 부족 체제로 본격 진입했다. 일본은 1937년 7월 중일전쟁 전면 확전 이전부터 이미 극심한 군비 재정 압박에 직면하게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-24-28",
+          "anchor": "#evt-1936-12-24-28",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-160",
+            "ISS-161",
+            "ISS-162"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-024",
+          "date": "1936-12-31",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "1922년 워싱턴·1930년 제1차 런던 해군군축조약 공식 만료(12-31) — '무조약 시대' 개막",
+          "summary": "12월 31일을 기해 1922년 워싱턴 해군군축조약과 1930년 제1차 런던 해군군축조약이 공식 만료되며 '무조약 해군 건함 경쟁 시대'가 개막했다. 제1차 세계대전 이후 15년간 태평양과 대서양의 해군력 균형을 유지해 온 다자 군축 질서가 완전히 붕괴한 것이다. 이 만료와 함께 제2차 세계대전 태평양 전쟁 및 대서양 전역의 주력함대 건설 레이스가 1937년 1월 1일부로 공식 개막되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-31-24",
+          "anchor": "#evt-1936-12-31-24",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-162"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-12-022",
+          "date": "1936-12-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-22 · 스페인 이탈리아 CTV 1차 카디스 상륙·로페라 전투 참패·테루엘 공세 좌절",
+          "title": "스페인 내전: 이탈리아 CTV 1차 지상군 카디스 상륙(12-22), 안달루시아 '로페라 전투(Battle of Lopera)' 제14국제여단 참패(12-27~29) 및 테루엘 공화군 국지 공세 좌절(12-25~31)",
+          "summary": "12월 22일 이탈리아 CTV 1차 지상군 카디스 상륙, 12월 27~29일 안달루시아 로페라 전투 제14국제여단 참패, 테루엘 공화군 국지 공세 좌절(12-25~31)이 맞물리며 완전히 국제화된 장기 전면전 양상으로 1937년을 맞이했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-22-22",
+          "anchor": "#evt-1936-12-22-22",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-160",
+            "ISS-161"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-025",
+          "date": "1936-12-23",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "12-23 · 부에노스아이레스 '미주 평화유지회의' 폐막 — 평화유지 협약·불간섭 의정서 서명",
+          "title": "부에노스아이레스 '미주 평화유지회의' 폐막 및 '평화유지 협약·불간섭 추가의정서' 정식 서명(12-23)",
+          "summary": "미국과 중남미 국가들 간 오랜 무력 개입 불신을 해소하고 제2차 세계대전 전시 서반구 공동 방어(1938년 리마 선언, 1939년 파나마 선언, 1940년 아바나 협약)로 직결되는 법적 기틀이 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-23-25",
+          "anchor": "#evt-1936-12-23-25",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-160"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-023",
+          "date": "1936-12-25",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-25 · 중국 중앙군-홍군 사실상 정전 전환 대 황하 서안 '서노군' 고립 서진",
+          "title": "중국 국공내전: 시안사변 타결에 따른 황하 동안 중앙군-홍군 사실상 정전 전환(12-25~31) 대 황하 서안 '서노군(西路軍)' 린쩌·가오타이 고립 서진",
+          "summary": "시안사변 타결로 중국 본토 주전선에서는 항일 통일전선으로의 군사적 전환이 시작되었으나 황하 서안의 홍군 제4방면군 주력(서노군)은 정전 혜택 밖에 남겨져 린쩌·가오타이에서 비극적 소멸 수순을 밟게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-25-23",
+          "anchor": "#evt-1936-12-25-23",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-161"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-12-026",
+          "date": "1936-12-28",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "12-28 · 소·일 어업협정 1년 잠정 연장 의정서 서명 및 영·불 스페인 의용병 금지 각서(12-24)",
+          "title": "소련-일본 '어업협정 1년 잠정 연장 의정서' 모스크바 서명(12-28) 및 영·불 '스페인행 외국인 의용병 전면 금지' 공동 외교 각서 발송(12-24)",
+          "summary": "극동에서는 일·소 관계가 방공협정 이후 1년짜리 잠정 협정에 매달리는 준적대 상태로 고착되었고, 유럽에서는 영·불의 의용병 금지 외교가 추축국의 시간 끌기 전술에 이용되며 1937년 초 병력 증강을 막지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-12.md#evt-1936-12-28-26",
+          "anchor": "#evt-1936-12-28-26",
+          "origin_part": "1936-12_part2",
+          "linked_issues": [
+            "ISS-157",
+            "ISS-160"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-06",
+  "source_doc_path": "content/track_a_timeline/1939/1939-06.md",
+  "source_digest_sha256": "0b2006f71f42bf7c",
+  "generated_at": "2026-12-30T05:26:25Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 13,
+      "tier_1": 11
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-06-W1",
+      "granularity": "week",
+      "date_badge": "1939.06 W1",
+      "date_range": "1939-06-01 ~ 1939-06-07",
+      "start_date": "1939-06-01",
+      "end_date": "1939-06-07",
+      "spine_title": "주코프 노몬한 급파와 세티스 침몰 참사",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 6월 1일 영국 잠수함 HMS 세티스 침몰 참사, 6월 2~5일 소련 주코프의 노몬한 급파, 그리고 6월 6일 독일 콘도르 군단 베를린 열병식.",
+        "recommended_subject": "1939년 6월 1일 영국 잠수함 HMS 세티스(N25), 6월 6일 독일 콘도르 군단 베를린 열병식 또는 게오르기 주코프 노몬한 지휘",
+        "search_keywords": [
+          "HMS Thetis N25 sinking June 1939",
+          "Condor Legion parade Berlin June 6 1939",
+          "Georgy Zhukov Khalkhin Gol 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-06-001",
+          "date": "1939-06-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "HMS 세티스 침몰 참사·소련 주코프 노몬한 급파 및 영국 최초 평시 징병 등록",
+          "summary": "6월 1일 영국 신형 잠수함 'HMS 세티스(N25)'가 침몰해 99명이 사망하며 영국 해군의 잠수함 안전·구조 체계 전면 개편의 계기가 되었고, 6월 3일에는 영국 최초의 평시 징병 등록이 개시되었다. 같은 시기 독일에서는 6월 6일 콘도르 군단 베를린 대개선 열병식이 거행되어 유럽 양 진영의 개전 임박 현실을 선명히 드러냈다. 한편 동아시아에서는 6월 2~5일 소련이 게오르기 주코프를 노몬한으로 급파·도착시키며 8월 소련군 대포위섬멸전의 결정적 전환점을 마련했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-01-01",
+          "anchor": "#evt-1939-06-01-01",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-002",
+          "date": "1939-06-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소련 8개국 보장 역제안·독·발트 2국 불가침조약 및 톈진 용의자 인도 거부",
+          "summary": "6월 2일 소련이 영·불·소 협상에서 8개국 보장 수정 역제안을 내놓고 6월 7일 독일이 에스토니아·라트비아와 불가침조약을 동시 조인하면서 영·불·소 동맹 성사 가능성이 크게 후퇴했다. 유고 파블레 공의 방독(06-01~05)과 일본 3국 동맹 타협안 교착(06-05), 'MS 세인트루이스' 호의 미·캐나다 입국 거부(06-02~07)도 이어진 가운데 6월 7일 영국 조지 6세가 사상 최초로 미국에 입국했다. 동아시아에서는 6월 6~7일 영국이 톈진 용의자 인도를 거부하며 영국의 극동·유럽 양면 위기 압박이 극대화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-02-02",
+          "anchor": "#evt-1939-06-02-02",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-007",
+          "date": "1939-06-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "'MS 세인트루이스' 호 미·캐나다 입국 거부 유럽 회항 및 체코 클라드노 집단 보복",
+          "summary": "6월 2~7일 유대인 난민선 'MS 세인트루이스' 호가 쿠바에서 강제 퇴거된 데 이어 미국과 캐나다로부터도 입국을 거부당해 유럽으로 강제 회항하며, 1930년대 말 서방 민주주의 국가들의 견고한 난민 장벽이 역사에 각인되었다. 6월 7일 체코 클라드노에서는 나치가 대규모 집단 인질 체포를 감행하며 점령지 집단 처벌 통치의 잔혹한 전례를 세웠다. 같은 주 6월 2일 예루살렘 아랍 시장 폭탄 테러와 스페인·독일·중국의 민간 피해도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-02-07",
+          "anchor": "#evt-1939-06-02-07",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-06-005",
+          "date": "1939-06-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "06-01 · 미국 전략물자 확보 개시·영국 보급부 심의·독일 체코 병기창 증산",
+          "summary": "미국의 전략물자 비축법 기반 군수 원료 확보 개시(06-07)와 영국의 보급부 법안 심의·잠수함 안전검수 점검으로 장기 총력전 군수 동원의 제도적 토대가 다져졌다. 독일은 체코 병기창 통합 증산으로 9월 개전용 단기 전력 공백을 메웠고 소련도 노몬한 대응 군수를 가속했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-01-05",
+          "anchor": "#evt-1939-06-01-05",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-006",
+          "date": "1939-06-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "06-01 · HMS 세티스 결함 노출·4대국 핵감속재 연구 및 He 178 제트기 지상 준비",
+          "summary": "6월 1일 HMS 세티스 어뢰발사관 안전 결함과 DSEA 한계 노출이 잠수함 안전공학 표준을 바꾸어 놓았다. 같은 주 4대 열강의 우라늄 핵연쇄반응 연구(플뤼게 논문·흑연/중수 감속재), 독일 '하인켈 He 178' 제트기 지상 시험 준비 및 영국 '체인 홈' 레이더 확충이 현대 과학전의 우열 구도를 예비했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-01-06",
+          "anchor": "#evt-1939-06-01-06",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-009",
+          "date": "1939-06-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "06-01 · 독일 파블레 공·콘도르 군단 위압 선전, 조지 6세 방미 공공외교 및 첩보전",
+          "summary": "독일의 파블레 공 방독·콘도르 군단 열병 위압 선전(06-01~06) 및 MS 세인트루이스 선전 악용과 영국의 조지 6세 방미 대미 공공외교 심리전(06-07)이 맞붙었다. 그 이면에서 조르게 망과 폴란드 암호국의 전략 정보 축적이 입체적으로 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-01-09",
+          "anchor": "#evt-1939-06-01-09",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-512",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-003",
+          "date": "1939-06-07",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "06-07 · 영국 '윌리엄 스트랭' 모스크바 파견 결정 및 미국 중립법 개정안 격돌",
+          "summary": "6월 7일 영국 체임벌린이 실무 국장 윌리엄 스트랭의 모스크바 파견과 세티스 진상조사를 발표했으나, 낮은 직급의 특사 파견은 소련의 근본적 의구심을 키웠다. 미국 하원의 '블룸 중립법 개정안' 심의 격돌(06-01~07)은 행정부의 무기 지원 수단을 묶어두었고 영국 첫 평시 징병 등록(06-03)과 일본 오상회의 타협안 의결(06-05)도 이루어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-07-03",
+          "anchor": "#evt-1939-06-07-03",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-004",
+          "date": "1939-06-07",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "06-07 · 미국 '전략·핵심물자 비축법(1억 달러)' 발효 및 독일 발칸·발트 청산망 확대",
+          "summary": "6월 7일 발효된 미국의 1억 달러 규모 '1939년 전략·핵심물자 비축법'은 향후 동남아 고무·주석 공급선 단절에 대비한 최초의 연방 차원 선제 방어선이 되었고 영·미 면화-고무 물물교환도 최종 조율되었다. 독일은 발칸·발트 전략자원 청산망을 확대해 대륙형 광역경제권 구축을 진전시켰으며 뉴욕 다우는 137~140선 강보합·파운드는 $4.68을 방어했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-07-04",
+          "anchor": "#evt-1939-06-07-04",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-511",
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-008",
+          "date": "1939-06-07",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "06-07 · 체코 클라드노 경찰관 피살·최초 대규모 계엄 보복 및 톈진 항일 지하공작",
+          "summary": "6월 7일 체코 보호령 클라드노에서 독일 경찰관 피살 사건이 발생하자 나치가 도시 전체의 계엄과 대규모 인질 보복으로 대응하며 훗날 1942년 리디체 학살의 전조가 되는 '집단 처벌' 공식을 가동했다. 팔레스타인 유대인 반영 저항·비합법 이민과 중국 톈진·화북 항일 저항도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-07-08",
+          "anchor": "#evt-1939-06-07-08",
+          "origin_part": "1939-06_part1",
+          "linked_issues": [
+            "ISS-513"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-511",
+        "ISS-512",
+        "ISS-513"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-06-W2",
+      "granularity": "week",
+      "date_badge": "1939.06 W2",
+      "date_range": "1939-06-08 ~ 1939-06-14",
+      "start_date": "1939-06-08",
+      "end_date": "1939-06-14",
+      "spine_title": "조지 6세 방미와 일본 톈진 조계 봉쇄",
+      "theaters": [
+        "북미",
+        "유럽",
+        "동아시아",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 6월 8~11일 영국 조지 6세의 사상 최초 미국 국빈 방문과 6월 14일 일본군의 톈진 영국·프랑스 조계 전면 봉쇄 개시.",
+        "recommended_subject": "1939년 6월 조지 6세·루스벨트 미국 방문(하이드파크), 1939년 6월 일본군 톈진 영국 조계 봉쇄 또는 주코프 노몬한 지휘",
+        "search_keywords": [
+          "King George VI Franklin D Roosevelt Hyde Park June 1939",
+          "Tientsin incident British concession blockade June 1939",
+          "William Strang Moscow negotiations June 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-06-011",
+          "date": "1939-06-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "조지 6세 최초 미국 국빈 방문, 소련 '독·소 불가침' 우회 타진 및 4국 난민 타결",
+          "summary": "6월 8~11일 영국 조지 6세가 사상 최초로 미국을 국빈 방문해 루스벨트 대통령과 하이드파크 극비 회담을 갖고 영·미 전략 연대의 초석을 놓았으며, 6월 12~13일에는 'MS 세인트루이스' 호 난민의 서유럽 4국 분산 수용이 타결되었다. 그러나 6월 14일 영국 특사 윌리엄 스트랭이 모스크바에 도착한 바로 그날, 베를린에서는 소련 아스타호프가 불가리아 드라가노프를 통해 독·소 불가침조약을 우회 타진하고 극동에서는 톈진 영·일 외교 위기가 폭발했다. 6월 8일 핼리팩스의 '생활권' 발언 논란까지 겹치며 영국의 유럽·극동 동시 봉쇄 전략이 근본적 시험대에 올랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-08-11",
+          "anchor": "#evt-1939-06-08-11",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-015",
+          "date": "1939-06-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "독일 플뤼게 《자연과학》 '우라늄 핵분열 기술 이용' 논문 출판과 핵기밀 시대 개막",
+          "summary": "6월 9일 독일의 지크프리트 플뤼게가 《자연과학》에 '우라늄 핵분열 기술 이용' 논문을 공식 출판하며 우라늄 에너지의 산업·군사적 활용 가능성을 공개적으로 제시했다. 이 논문의 출판은 전 세계 핵물리학이 '공개 학술 시대'를 마감하고 '전시 군사 기밀 개발 시대'로 전환하는 결정적 신호탄이 되었다. 같은 주 4대 열강의 원자로 감속재 경쟁, 독일 'He 178' 제트기 지상 준비 및 영국의 '체인 홈' 레이더·잠수함 안전개량도 나란히 속도를 냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-09-15",
+          "anchor": "#evt-1939-06-09-15",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514",
+            "ISS-515"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-010",
+          "date": "1939-06-14",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 톈진 영·불 조계 전면 봉쇄 개시 및 소련 주코프 제57특별군단장 취임",
+          "summary": "6월 14일 일본군이 중국 톈진의 영국·프랑스 조계를 전면 봉쇄하면서, 영국이 유럽과 극동 양면에서 동시에 가해지는 무력 도전을 감당할 수 없다는 현실이 노골적으로 드러났다. 앞서 6월 11~12일 만몽 국경에서는 소련의 주코프가 제57특별군단장에 정식 취임해 노몬한 증원을 가동하며 본격적인 현대 기계화 결전의 분기점을 열었다. 한편 6월 12일 영국 더들리 파운드 제1해군경 취임, 독일 OKH '백색작전' 전개안 마무리 및 일본의 충칭 야간 공습(06-09·11)도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-14-10",
+          "anchor": "#evt-1939-06-14-10",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514",
+            "ISS-515",
+            "ISS-516"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-06-012",
+          "date": "1939-06-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "06-08 · 영국 보급부 2독회 통과·미 외교위 블룸 개정안 가결·헝가리 신의회 개원",
+          "summary": "6월 8일 영국 하원의 '보급부 법안' 2독회 통과로 전시 행정체제 전환이 가속되었고 6월 13일 미국 하원 외교위의 '블룸 중립법 개정안' 12 대 8 가결은 중립법 개정 대격돌의 서막을 올렸다. 6월 14일에는 헝가리 신의회가 개원해 극우 화살십자당이 공식 등원하며 중동부 유럽 극우화의 제도적 안착을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-08-12",
+          "anchor": "#evt-1939-06-08-12",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-014",
+          "date": "1939-06-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "06-08 · 소련 노몬한 650km 대병참 트럭·기갑 수송 개시 및 일본 양면 군수 병목",
+          "summary": "6월 11~14일 소련이 노몬한 전선을 향해 650km 대병참 트럭·기갑 수송을 개시하고 영국은 보급부 육군 군수 동원 입법(06-08)을 진전시키며 장기 총력전 우위 요인을 다졌다. 반면 독일의 체코 병기창 통합이 가속된 가운데 일본은 노몬한과 중국 양면 보급 부담으로 산업적 한계를 노출했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-08-14",
+          "anchor": "#evt-1939-06-08-14",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-017",
+          "date": "1939-06-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "06-08 · 체코 '국가방위단' 재정비·톈진 항일 거점 봉쇄·독일 반나치 저항권 경고",
+          "summary": "클라드노 계엄과 파벨 시장 옥사(06-11) 속에서 체코 지하군 '국가방위단'이 장기 첩보·망명 노선으로 재정비했고 독일 반나치 저항권의 대영 경고와 팔레스타인 이르군 사보타주(06-12)도 이어졌다. 동아시아에서는 6월 14일 톈진 항일 거점 색출 명분이 일본의 서방 조계 무력화 구실로 악용되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-08-17",
+          "anchor": "#evt-1939-06-08-17",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-018",
+          "date": "1939-06-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "06-08 · 조지 6세 '핫도그 피크닉' 공공외교 대성공 및 톈진 영국인 탈의 모욕 선전전",
+          "summary": "6월 8~11일 조지 6세의 방미와 하이드파크 '핫도그 피크닉'은 향후 미국의 대영 지원 여론을 닦은 결정적 공공외교 자산이 되었다. 반면 6월 14일 톈진 영국인 탈의 모욕 선전전과 베를린 아스타호프 타진 정보 분석은 극동과 동유럽의 세력 균형 붕괴를 가속했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-08-18",
+          "anchor": "#evt-1939-06-08-18",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-016",
+          "date": "1939-06-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "06-12 · 'MS 세인트루이스' 4국 분산 수용 타결, 클라드노 시장 옥사 및 충칭 공습",
+          "summary": "6월 12~13일 'MS 세인트루이스' 호 난민의 서유럽 4국 분산 수용 타결로 당장의 나치 본토 송환은 막았으나 유럽 대륙 안전지대의 비극적 한계가 예고되었다. 같은 주 일본 해군의 충칭 야간 공습(06-09·11), 클라드노 파벨 시장의 게슈타포 구금 중 사망(06-11), 톈진 봉쇄 민간 모욕·식량 차단(06-14) 및 예루살렘 우체국 폭파(06-12)가 잇따랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-12-16",
+          "anchor": "#evt-1939-06-12-16",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514",
+            "ISS-516"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-013",
+          "date": "1939-06-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "06-14 · 톈진 중국 은괴 탈취 경제전, 영·폴 런던 차관 협상 및 다우 140.14 후 반락",
+          "summary": "6월 14일 톈진 봉쇄가 4,000만~5,000만 위안 규모의 중국 은괴 탈취와 법폐 교란을 노린 영·일 경제 전면전으로 확장되었고 독일은 6월 15일 라이히스방크 신법 공포를 최종 준비했다. 같은 날 개시된 영·폴 런던 차관 협상에서 영국의 현금 차관 거부는 개전 직전 폴란드군 현대화 지연의 직접 원인이 되었고 뉴욕 다우는 6월 10일 고점(140.14) 이후 반락했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-14-13",
+          "anchor": "#evt-1939-06-14-13",
+          "origin_part": "1939-06_part2",
+          "linked_issues": [
+            "ISS-514",
+            "ISS-515",
+            "ISS-516"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-514",
+        "ISS-515",
+        "ISS-516"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-06-W3",
+      "granularity": "week",
+      "date_badge": "1939.06 W3",
+      "date_range": "1939-06-15 ~ 1939-06-21",
+      "start_date": "1939-06-15",
+      "end_date": "1939-06-21",
+      "spine_title": "백색작전 전개지령·스트랭 회담 교착",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "동남아시아",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 6월 15일 독일 OKH '백색작전' 최종 전개지령 발령, 6월 17일 괴벨스 단치히 선동 연설 및 MS 세인트루이스 안트베르펜 하선.",
+        "recommended_subject": "1939년 6월 17일 괴벨스 단치히 연설, MS 세인트루이스 안트베르펜 도착 또는 독일 로켓기 하인켈 He 176",
+        "search_keywords": [
+          "Joseph Goebbels Danzig June 17 1939",
+          "MS St Louis Antwerp June 17 1939",
+          "Heinkel He 176 rocket aircraft 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-06-019",
+          "date": "1939-06-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 '백색작전' 최종 전개지령, 페닉스 침몰 및 일본 관동군 대공세 결단·산터우 점령",
+          "summary": "6월 15일 독일 OKH가 대폴란드 '백색작전' 최종 전개지령을 발령해 9월 1일 폴란드 침공의 실전 시간표를 확정했고, 같은 날 프랑스 잠수함 '페닉스(Q157)'가 침몰해 승조원 71명 전원이 순직했다. 동아시아에서는 6월 17~21일 일본 관동군이 노몬한 독자 대공세를 결단(06-19)하며 공중전이 재점화되었고, 6월 21일에는 일본군이 광둥성 '산터우'에 기습 상륙해 점령했다. 북방과 남방 양 전선의 동시 확전 속에 싱가포르에서는 영·불 극동 방위 회의 준비가 급박하게 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-19",
+          "anchor": "#evt-1939-06-15-19",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-020",
+          "date": "1939-06-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "모스크바 '스트랭 회담' 정면 교착·베를린 '뵈르만 비망록' 및 괴벨스 단치히 선동",
+          "summary": "6월 15~21일 모스크바에서 열린 영·불·소 '스트랭 회담'이 6월 16일과 21일 연쇄 결렬로 정면 교착에 빠진 반면, 베를린에서는 6월 15일 소련의 독·소 불가침 타진을 공식 보고한 '뵈르만 비망록'이 작성되며 8월 독·소 불가침조약으로 향하는 결정적 분기선이 그어졌다. 같은 주 6월 17일 괴벨스의 단치히 선동 연설과 'MS 세인트루이스' 호의 안트베르펜 하선이 이어졌다. 동아시아에서는 톈진 영·일 도쿄 회담 모색과 미국의 헐 성명(06-19) 속에 영국의 극동 유화 후퇴가 기정사실화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-20",
+          "anchor": "#evt-1939-06-15-20",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-024",
+          "date": "1939-06-20",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "독일 '하인켈 He 176' 인류 최초 순수 액체연료 로켓 항공기 초도비행 성공",
+          "summary": "6월 20일 독일의 '하인켈 He 176'이 인류 최초로 순수 액체연료 로켓 항공기 초도비행에 성공하며 로켓 추진 항공기의 기술적 실용 가능성을 세계 최초로 입증했다. 앞서 6월 15일 프랑스 잠수함 '페닉스' 침몰이 유럽 해군 공학계에 충격을 던진 가운데 영국의 '체인 홈' 레이더 정비도 계속되었다. 한편 플뤼게 논문 출판 이후 높아진 서방 핵물리학계의 경각심은 7~8월 미국 정부 차원의 핵개발 검토로 직결되는 동력이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-20-24",
+          "anchor": "#evt-1939-06-20-24",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-06-021",
+          "date": "1939-06-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "06-15 · 독일 '라이히스방크 신법' 공포 및 체코 보호령 '유대인 재산 포고령' 강행",
+          "summary": "6월 15일 독일의 '라이히스방크 신법' 공포와 6월 21일 체코 보호령 노이라트의 '유대인 재산 포고령' 강행 공포로 나치 제국의 전시 총력 재정 통제와 점령지 직할 약탈 체제가 법제적으로 완결되었다. 영국 하원에서는 톈진 위기 대정부 추궁과 보급부 심의가 이어졌고 미국·프랑스·일본의 내정 긴장도 높아졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-21",
+          "anchor": "#evt-1939-06-15-21",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-022",
+          "date": "1939-06-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "06-15 · 독일 무제한 전시 신용 합법화·체코 아리아화 및 톈진·산터우 중국 법폐 위기",
+          "summary": "독일이 '라이히스방크 신법'(06-15)으로 무제한 전시 신용을 합법화하고 체코 유대인 재산 강제 아리아화(06-21)에 나서며 통화 팽창과 점령지 수탈에 의존하는 약탈형 전시 경제를 본격화했다. 톈진·산터우 여파로 중국 법폐 위기가 깊어졌고 영·미 면화-고무 협정 최종 조율 속에 뉴욕 다우는 134~138선 약보합을 보였다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-22",
+          "anchor": "#evt-1939-06-15-22",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-023",
+          "date": "1939-06-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "06-15 · 독일 8월 시한 군수 총동원·체코 병기창 통합 및 영·불·소 군수 반등",
+          "summary": "독일이 '백색작전' 8월 시한 군수 총동원과 체코 병기창 통합으로 가을 폴란드전 승리 역량을 확보한 반면, 영국 보급부 심의·항공/화포 증산, 프랑스 전투기 증산, 소련 노몬한 대병참 수송과 미국 전략비축 실행 준비가 속도를 냈다. 영·불·소 3국의 1939년 여름 군수 반등은 장기전 시 독일 우위 잠식을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-23",
+          "anchor": "#evt-1939-06-15-23",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-026",
+          "date": "1939-06-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "06-15 · 체코 '국가방위단'-엘리아시 내통·폴란드 경유 탈출망 및 팔레스타인 노선 분화",
+          "summary": "체코 보호령에서 지하군 '국가방위단'과 엘리아시 자치정부의 은밀한 내통 및 폴란드 경유 조종사 탈출망이 유럽 반나치 망명군 형성의 초석이 되었다. 팔레스타인에서는 주류 비합법 이민과 이르군 무장테러(06-19)로 저항 노선이 분화했고 중국 산터우·화북 항일 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-15-26",
+          "anchor": "#evt-1939-06-15-26",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-025",
+          "date": "1939-06-17",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "06-17 · MS 세인트루이스 안트베르펜 하선·체코 유대인 약탈 개시·하이파 시장 테러",
+          "summary": "6월 17일 MS 세인트루이스 난민이 안트베르펜에 하선한 데 이어 6월 21일 체코 보호령 유대인 재산 포고령으로 독일 본토 반유대 약탈 모델이 점령지 비독일 영토에 최초 이식되었다. 6월 19일 팔레스타인 하이파 시장 이르군 폭탄 테러(18~20명 사망)와 톈진·산터우·스페인 민간 피해도 유혈 악순환을 심화시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-17-25",
+          "anchor": "#evt-1939-06-17-25",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-027",
+          "date": "1939-06-17",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "06-17 · 괴벨스 단치히 선동 연설·'뵈르만 비망록' 전략 첩보 및 조르게·폴란드 암호국",
+          "summary": "6월 17일 괴벨스의 단치히 전격 방문 선동 연설이 대폴란드 심리전을 돌이킬 수 없는 수위로 끌어올렸고 톈진에서는 반서구 선전 충돌이 격화되었다. 베를린 '뵈르만 비망록'(06-15)과 도쿄 조르게 망·폴란드 암호국의 첩보 활동은 1939년 하반기 대전의 외교·군사 결정을 좌우하는 핵심 정보 축이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-17-27",
+          "anchor": "#evt-1939-06-17-27",
+          "origin_part": "1939-06_part3",
+          "linked_issues": [
+            "ISS-517",
+            "ISS-518",
+            "ISS-519"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-517",
+        "ISS-518",
+        "ISS-519"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-06-W4",
+      "granularity": "week",
+      "date_badge": "1939.06 W4",
+      "date_range": "1939-06-22 ~ 1939-06-30",
+      "start_date": "1939-06-22",
+      "end_date": "1939-06-30",
+      "spine_title": "즈다노프 기고문과 미 무기금수 복원",
+      "theaters": [
+        "동아시아",
+        "동남아시아",
+        "유럽",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 6월 27일 일본 관동군의 탐차크불라크 무단 월경 폭격, 6월 29일 소련 즈다노프의 《프라우다》 기고문, 그리고 6월 30일 미국 하원의 무기금수 복원.",
+        "recommended_subject": "1939년 6월 28일 팬아메리칸 보잉 314 딕시 클리퍼 첫 여객 취항, 1939년 노몬한 공중전(Ki-27/I-16) 또는 6월 23일 하타이 할양 협정",
+        "search_keywords": [
+          "Pan Am Boeing 314 Dixie Clipper June 28 1939",
+          "Khalkhin Gol air combat 1939",
+          "Hatay annexation Turkey June 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-06-028",
+          "date": "1939-06-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 대공중전·관동군 '탐차크불라크 무단 폭격' 및 단치히 SS 하임베어 창설",
+          "summary": "6월 22일 노몬한 대공중전에 이어 6월 27일 일본 관동군이 대본영 통제를 어기고 몽골 '탐차크불라크 비행장'을 무단 월경 폭격하는 하극상을 벌이며 7~8월 노몬한 대규모 기갑전의 서막을 올렸다. 동아시아 남부에서는 싱가포르 영·불 극동 연합 방위 회의(06-22~27)가 열렸으나 일본군의 차오저우 점령과 원저우·푸저우 봉쇄(06-27~30)가 잇따랐다. 유럽에서는 독일의 '백색작전' 일정 보고와 'SS 하임베어 단치히' 창설·무장으로 개전 초읽기가 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-22-28",
+          "anchor": "#evt-1939-06-22-28",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-521"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-029",
+          "date": "1939-06-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "불·터 '하타이' 할양 협정, 즈다노프 《프라우다》 폭탄 기고 및 영·일 도쿄 회담 합의",
+          "summary": "6월 23일 프랑스와 터키가 상호원조 선언과 '하타이' 할양 협정에 조인하고 영·미 면화-고무 협정이 타결되며 서방의 지중해 방어선이 보강되었고, 6월 29일 핼리팩스 영국 외상은 채텀하우스 연설에 나섰다. 그러나 6월 22일 몰로토프의 2차안 거부와 6월 28일 슐렌부르크-몰로토프 접촉에 이어 6월 29일 즈다노프가 《프라우다》 폭탄 기고문으로 서방 불신을 공개 표출했다. 전날인 6월 28일 영·일 톈진 도쿄 회담 합의까지 겹치며 영·불의 대소 동맹 좌절과 극동 후퇴라는 이중 위기가 뚜렷해졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-23-29",
+          "anchor": "#evt-1939-06-23-29",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-522"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-030",
+          "date": "1939-06-30",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "미국 하원 '보리스 무기금수 복원 수정안' 통과·루스벨트 대패 및 영국 보급부 3독회",
+          "summary": "6월 30일 미국 하원에서 고립주의 진영의 '보리스 무기금수 복원 수정안'이 214 대 173으로 통과되며 루스벨트 행정부가 대패했다. 이 표결은 히틀러에게 유럽 전쟁이 터져도 미국이 영·불에 무기를 팔지 못할 것이라는 결정적 오판의 근거를 제공했다. 한편 유럽에서는 독·이 '남티롤 주민 이주 협정'(06-23), 영국 '보급부 법안' 하원 3독회 통과(06-23) 및 프랑스 의회 폐회·포고령 통치 진입(06-27)이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-30-30",
+          "anchor": "#evt-1939-06-30-30",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-06-031",
+          "date": "1939-06-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "06-23 · 영·미 면화 60만 베일-고무 8.5만 톤 물물교환 및 상반기 대미 금 20억 달러 집중",
+          "summary": "6월 23일 영·미 '면화 60만 베일-말라야 고무 8.5만 톤' 전략 물물교환 조인과 1939년 상반기 약 20억 달러(6월 2.4억 달러)에 달하는 유럽 금괴의 미국 집중은 다가올 대전의 금융·자원 보급 기지가 미국으로 이동하고 있음을 보여주었다. 뉴욕 다우는 월말 130.63(-5.5%)으로 급반락 마감했고 중국 법폐 위기와 영·폴 차관 교착도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-23-31",
+          "anchor": "#evt-1939-06-23-31",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-522"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-032",
+          "date": "1939-06-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "06-23 · 영국 보급부 3독회·RAF 증산 가속 및 독일 '백색작전' 8월 시한 군수 집적",
+          "summary": "영국 '보급부 법안' 하원 3독회 통과(06-23)·RAF 증산 가속, 영·미 전략원료 비축 개시(06-23), 소련 노몬한 대병참 가동이 독일의 '백색작전' 8월 시한 군수 집적과 맞섰다. 상반기 마감 시점에서 독일은 체코 군수단지 흡수로 단기 개전 우위를 확보했으나 장기전에서는 산업적 열세가 예고되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-23-32",
+          "anchor": "#evt-1939-06-23-32",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-522"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-034",
+          "date": "1939-06-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "06-23 · 독·이 남티롤 20~25만 명 강제 이주 협정 및 하타이 아르메니아·아랍 난민 엑소더스",
+          "summary": "6월 23일 독·이 '남티롤' 독일계 20~25만 명 강제 이주·동화 선택 협정과 하타이 할양 직후 아르메니아·아랍 수만 명 난민 엑소더스(06-23~30)는 강대국 안보 거래가 소수민족 생존권을 희생양으로 삼던 시대상을 드러냈다. 체코 유대인 재산 동결 집행과 팔레스타인·중국·스페인 민간 피해도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-23-34",
+          "anchor": "#evt-1939-06-23-34",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-522"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-035",
+          "date": "1939-06-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "06-23 · 시리아 하타이 반불 저항·정국 붕괴 및 독일 반나치 저항권 대영 비밀 경고",
+          "summary": "시리아의 하타이 할양 반대 대규모 반불 저항과 정국 붕괴(06-23~30)가 중동 프랑스 위임통치 체제의 균열을 드러냈고 체코 '국가방위단' 지하 활동과 중국·팔레스타인 저항도 이어졌다. 독일 반나치 저항권 아담 폰 트로트 추 졸츠의 대영 비밀 경고 접촉 무산으로 독일 내부 정변을 통한 평화적 저지 가능성도 사실상 닫혔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-23-35",
+          "anchor": "#evt-1939-06-23-35",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-522"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-033",
+          "date": "1939-06-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "06-28 · 보잉 314 '딕시 클리퍼' 최초 북대서양 정기 유상 여객기 취항 및 노몬한 공중전",
+          "summary": "6월 28일 팬아메리칸 보잉 314 '딕시 클리퍼'가 인류 최초로 북대서양 정기 유상 여객기 취항에 성공하며 대양 횡단 대형기 시대를 열었다. 노몬한 대공중전의 Ki-27 대 I-16/I-153 실전 검증과 미·불·독·영의 핵물리·로켓·제트·레이더 개발 가속이 개전 직전 첨단 군사기술의 방향을 결정지었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-28-33",
+          "anchor": "#evt-1939-06-28-33",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-06-036",
+          "date": "1939-06-29",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "06-29 · 즈다노프 《프라우다》 심리전 및 폴란드 암호국 '피리(Pyry) 회의' 초청",
+          "summary": "6월 29일 소련 《프라우다》 즈다노프 폭탄 기고문 공개 심리전이 영·불·소 협상 파국을 예고했고 독일의 핼리팩스 연설 비난·단치히 은폐 선전과 일본의 탐차크불라크 전과 과장 선전이 이어졌다. 한편 조르게 망의 첩보 활동과 폴란드 암호국의 피리(Pyry) 회의 초청은 개전 직전 연합국 정보전의 최대 전기를 마련했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-06.md#evt-1939-06-29-36",
+          "anchor": "#evt-1939-06-29-36",
+          "origin_part": "1939-06_part4",
+          "linked_issues": [
+            "ISS-520",
+            "ISS-521"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-520",
+        "ISS-521",
+        "ISS-522"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

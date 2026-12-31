@@ -1,0 +1,920 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-05",
+  "doc_path": "content/track_a_timeline/1938/1938-05.md",
+  "source_digest_sha256": "543b3ebb58e7b5e7",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 40,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 40,
+    "tier3_count": 12,
+    "tier2_count": 16,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-05-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.05 W1",
+      "date_range": "1938-05-01 ~ 1938-05-07",
+      "start_date": "1938-05-01",
+      "end_date": "1938-05-07",
+      "label": "1938년 5월 1주",
+      "spine_title": "쉬저우 협공·총동원법 시행·로마 회담",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-05-003",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 5월 3~7일 히틀러의 이탈리아 국빈 방문과 브레너 고개 불가침 확약 및 영·불의 프라하 공동 압박",
+        "search_keywords": [
+          "Adolf Hitler Benito Mussolini Rome May 1938",
+          "Italian Navy submarine review Naples May 1938",
+          "Battle of Xuzhou May 1938 Chinese Army"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-05-001",
+          "date": "1938-05-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중일전쟁 '쉬저우 대포위전' 남북 양익 협공 격화—중국군 50만 포위 위기",
+          "summary": "5월 1~7일 일본 중지나파견군이 안후이 멍청·수셴 방면으로 북상 돌파하고 북지나방면군이 산둥 서남부로 우회 전개하며 쉬저우 대포위전의 남북 양익 협공이 본격화되었다. 이에 따라 타이얼좡 승전 이후 쉬저우 일대에 집중되어 있던 중국군 50만~60만 대군이 서쪽 룽하이선 차단과 대포위 섬멸의 직접적 위기에 진입했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-01-01",
+          "anchor": "#evt-1938-05-01-01",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-356"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-004",
+          "date": "1938-05-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "일본 '국가총동원법' 공식 시행, 미 상원 '제2차 빈슨법' 통과 및 달라디에 칙령",
+          "summary": "5월 5일 일본의 국가총동원법(50조)이 공식 시행되고, 앞서 3일에는 미국 상원이 제2차 빈슨 해군확장법을 56 대 28로 통과시키며 태평양 양안의 전시 체제 전환이 본격화되었다. 유럽에서도 프랑스 달라디에 내각의 1차 칙령 가동(2~3일), 스페인 네그린 '13개항' 공식 공표(1일), 아일랜드 초대 대통령 하이드 선출(4일)이 잇따르며 주요국 정치 질서가 준전시·전시 통치로 진입했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-01-04",
+          "anchor": "#evt-1938-05-01-04",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-356"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-003",
+          "date": "1938-05-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "히틀러 로마 국빈 방문·브레너 불가침 확약 및 영·불 프라하 공동 압박",
+          "summary": "5월 3~7일 이탈리아를 국빈 방문한 히틀러가 7일 '브레너 고개 영구 불가침'을 확약하며 독·이 추축 결속을 다졌고, 바로 같은 날 영국과 프랑스는 프라하 정부를 향해 대체코 양보 공동 압박에 나섰다. 한편 영국 하원은 2일 영·이 협정을 비준(5일 처칠의 조약항 경고)하고 2~3일 영·일 중국 해관 협정을 체결하면서, 체코슬로바키아의 외교적 고립 심화와 극동에서의 대일 타협이 동시에 노출되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-02-03",
+          "anchor": "#evt-1938-05-02-03",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-357"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-05-002",
+          "date": "1938-05-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "05-01 · 스페인 레반테 산악 소모전 및 이탈리아 나폴리 잠수함 85척 대관함식",
+          "title": "스페인 내전 국민파 '레반테(발렌시아) 공세' 마에스트라스고 산악·폭우 소모전(05-01~07) 및 이탈리아 나폴리 잠수함 85척 대관함식(05-05)·로마 열병식(05-06)",
+          "summary": "스페인 국민파의 발렌시아 공세가 마에스트라스고 산악·폭우 소모전으로 장기화되며 공화국이 카탈루냐에서 재정비할 시간을 번 반면, 5일 나폴리 잠수함 85척 관함식과 6일 로마 열병식은 영·불에 지중해·중부유럽 양면 전선 위협의 공포를 각인시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-01-02",
+          "anchor": "#evt-1938-05-01-02",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-356"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-009",
+          "date": "1938-05-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-01 · 체코 수데텐 노동절 대치 격화, 중국 신사군 장난 진출 및 팔레스타인 봉기",
+          "title": "체코 수데텐란트 노동절 대치 격화(05-01~07), 중국 신사군(新四軍) 장강 남안 적후 진출 개시 및 팔레스타인 '테가트 장벽' 착공기 아랍 대봉기 격화",
+          "summary": "체코 수데텐란트의 노동절 대치 격화(1~7일)가 5월 유럽 전쟁 위기의 도화선이 되었고, 중국 신사군의 장강 남안 적후 진출 개시는 화중 일본군 배후를 흔드는 거점을 형성했으며 팔레스타인 '테가트 장벽' 착공기 아랍 대봉기도 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-01-09",
+          "anchor": "#evt-1938-05-01-09",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-356"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-005",
+          "date": "1938-05-02",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-02 · 프랑스 제3차 프랑화 평가절하·자본 환류 및 영·일 중국 해관 협정",
+          "title": "프랑스 달라디에 '제3차 프랑화 평가절하(파운드당 179프랑 하한선)' 및 150~200억 프랑 자본 환류(05-04~05), 영·일 중국 해관 세수 협정(05-02~03) 및 미국 증시 반등 안정(05-01~07)",
+          "summary": "5월 4~5일 달라디에의 제3차 프랑화 평가절하(파운드당 179프랑 하한선)와 150~200억 프랑 자본 환류는 1938~39년 프랑스 재군비 재정의 숨통을 틔웠고, 2~3일 영·일 중국 해관 세수 협정은 중화민국의 재정 고립과 대미·대소 차관 의존도를 심화시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-02-05",
+          "anchor": "#evt-1938-05-02-05",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-357"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-007",
+          "date": "1938-05-03",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-03 · 미 상원 45,000톤 고속전함·실험 함정 예산 가결 및 이탈리아 함대 시위",
+          "title": "미 상원 45,000톤 고속전함·1,500만 달러 실험 함정 예산 가결(05-03) 및 이탈리아 나폴리만 잠수함 85척 동시 기동·개장 전함 시위(05-05)",
+          "summary": "5월 3일 미 상원의 45,000톤 고속전함·1,500만 달러 실험 함정 예산 가결과 5일 이탈리아 나폴리만 잠수함 85척 동시 기동·개장 전함 시위는 대양·지중해 주력 플랫폼 개발 경쟁을 가속했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-03-07",
+          "anchor": "#evt-1938-05-03-07",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-010",
+          "date": "1938-05-03",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-03 · 히틀러 로마 선전 vs 교황 비오 11세 비판, 네그린 13개항·달라디에 연설",
+          "title": "히틀러 로마 국빈 방문 추축 대선전 vs 교황 비오 11세의 반하켄크로이츠 비판(05-04), 스페인 네그린 '13개항' 여론전(05-01) 및 달라디에 프랑화 방어 연설(05-04)",
+          "summary": "로마 국빈 방문 선전에도 교황 비오 11세의 반하켄크로이츠 비판(4일)으로 나치-가톨릭 갈등이 뚜렷해졌고, 스페인 네그린 13개항 여론전(1일)과 달라디에의 프랑화 방어 라디오 심리전(4일)이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-03-10",
+          "anchor": "#evt-1938-05-03-10",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-008",
+          "date": "1938-05-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-04 · 노벨 평화상 수상자 오시에츠키 옥사 및 독·오 유대인 재산 등록 압박",
+          "title": "1935년 노벨 평화상 수상자 '카를 폰 오시에츠키(Carl von Ossietzky)' 게슈타포 감시 하 옥사(05-04), 독일·오스트리아 유대인 재산 등록 압박 및 소련 대공포 지속(05-01~07)",
+          "summary": "1935년 노벨 평화상 수상자 카를 폰 오시에츠키가 5월 4일 게슈타포 감시 하에 옥사하며 나치의 반인권 본질을 세계에 각인시켰고, 독일·오스트리아 유대인 경제 말살과 소련 대공포도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-04-08",
+          "anchor": "#evt-1938-05-04-08",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-357"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-006",
+          "date": "1938-05-05",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-05 · 일본 총동원법·공장사업장관리령 시행, 미 빈슨법 및 불 국방 칙령",
+          "title": "일본 '국가총동원법·공장사업장관리령' 공식 시행(05-05), 미국 상원 '제2차 빈슨법' 통과(05-03) 및 프랑스 달라디에 47.1억 프랑 국방 칙령(05-02~03)",
+          "summary": "일본의 국가총동원법·공장사업장관리령 시행(5일), 미국 상원 제2차 빈슨법 통과(3일), 프랑스 달라디에 47.1억 프랑 국방 칙령(2~3일)으로 태평양 양안과 서유럽 모두 대규모 전시 군수 생산 체제가 본궤도에 올랐다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-05-06",
+          "anchor": "#evt-1938-05-05-06",
+          "origin_part": "1938-05_part1",
+          "linked_issues": [
+            "ISS-355",
+            "ISS-356"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-05-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.05 W2",
+      "date_range": "1938-05-08 ~ 1938-05-14",
+      "start_date": "1938-05-08",
+      "end_date": "1938-05-14",
+      "label": "1938년 5월 2주",
+      "spine_title": "샤먼 함락·연맹 붕괴·헝가리 반유대법",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "중남미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-05-013",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 5월 9~14일 에티오피아 승인 자율화와 스위스 완전 중립 복귀로 집단안보가 붕괴한 제101차 국제연맹 이사회",
+        "search_keywords": [
+          "League of Nations Council Geneva May 1938",
+          "Japanese Navy landing Xiamen Amoy May 1938",
+          "Reichswerke Hermann Goering Linz May 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-05-011",
+          "date": "1938-05-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "쉬저우 대포위망 급속 압축—멍청·허쩌 함락, 황허 도하 및 일본 해군 샤먼 점령",
+          "summary": "5월 9일 안후이 멍청이 함락되고 11~14일 일본 제14사단(도이하라)이 황허를 도하해 허쩌를 점령하는 한편, 일본 해군은 10~13일 푸젠성 샤먼을 상륙 점령했다. 남북 연쇄 함락으로 쉬저우 중국군 주력이 절체절명의 대포위 위기에 몰리면서, 5월 15~19일 장제스·리쭝런의 대규모 철수 결단과 19일 쉬저우 함락으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-08-11",
+          "anchor": "#evt-1938-05-08-11",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-359"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-013",
+          "date": "1938-05-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "제101차 국제연맹 이사회 집단안보 붕괴, 영·멕시코 단교 및 헨라인 런던 방문",
+          "summary": "5월 9~14일 제네바 제101차 국제연맹 이사회에서 에티오피아 승인 자율화, 스페인안 부결, 스위스 완전 중립 복귀가 잇달아 확정되며 전간기 국제법 질서가 완전히 무너졌다. 같은 주간 독일-만주국 우호조약 조인(12일), 멕시코-영국 외교 단교(14일), 체코 헨라인의 런던 방문(12~14일)이 쏟아지며 유럽은 5월 위기로 치달았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-08-13",
+          "anchor": "#evt-1938-05-08-13",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-359"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-014",
+          "date": "1938-05-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "브라질 파시스트 쿠데타 실패, 헝가리 제1차 반유대법 통과 및 미·영 전환",
+          "summary": "5월 11일 브라질 극우 통합주의당의 '구아나바라 궁전 쿠데타'가 진압되며 남미 내 추축국 영향력이 꺾인 반면, 헝가리에서는 12일 제1차 반유대법 하원 통과와 13~14일 벨라 임레디 총리 취임으로 중동부 유럽의 나치화가 가속되었다. 한편 미국 하원은 세입법(11일)·구호세출법(12일)을 통과시켰고, 영국 하원에서는 12일 공군장관 경질의 도화선이 된 항공 토론이 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-11-14",
+          "anchor": "#evt-1938-05-11-14",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-359",
+            "ISS-360"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-05-019",
+          "date": "1938-05-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-08 · 체코 수데텐 친나치 소요·독일군 이동 첩보 및 신사군 마오산 진입",
+          "title": "체코 수데텐란트 지방선거 직전 친나치 SdP 소요 및 독일군 국경 이동 첩보 유입(05-08~14), 중국 신사군 마오산 정찰 진입 및 팔레스타인 아랍 반군 장벽 습격 지속",
+          "summary": "체코 지방선거 직전 수데텐란트의 SdP 소요와 독일군 국경 이동 첩보 축적(8~14일)은 사흘 뒤 유럽을 전쟁 문턱까지 몰고 간 '5월 위기'의 직접적 전조가 되었고, 중국 신사군의 마오산 정찰 진입은 화중 적후 근거지의 시발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-08-19",
+          "anchor": "#evt-1938-05-08-19",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-359"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-012",
+          "date": "1938-05-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "05-08 · 스페인 레반테 공세 산악·폭우 소모전 지속 및 공화국 에브로군 재편",
+          "title": "스페인 내전 국민파 '레반테(발렌시아) 공세' 마에스트라스고 산악·폭우 소모전 지속 및 공화국 에브로군 재편(05-08~14)",
+          "summary": "스페인 국민파의 발렌시아 공세가 마에스트라스고 산악·폭우 소모전에 발이 묶인 사이, 카탈루냐 공화국군은 7월 에브로 도하 반격을 감행할 주력 부대(에브로군)를 착실히 재건했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-08-12",
+          "anchor": "#evt-1938-05-08-12",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-359"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-017",
+          "date": "1938-05-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-10 · 제네바 연맹 일본군 화학전 고발 및 독일 린츠 제철소 산성 제련 도입",
+          "title": "제네바 연맹 이사회 일본군 중국 전선 화학전(독가스) 실전 사용 공식 고발(05-10·14) 및 독일 린츠 제철소 산성 제련 공정 대규모 도입(05-13)",
+          "summary": "제네바 연맹 이사회(10·14일)의 일본군 중국 전선 독가스 사용 고발과 구두 규탄은 화학전 확대를 막지 못했고, 13일 독일 린츠 제철소의 산성 제련 공정 대규모 도입은 개전 후 철광석 봉쇄 위험에 대비한 핵심 야금 기술 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-10-17",
+          "anchor": "#evt-1938-05-10-17",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-359"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-015",
+          "date": "1938-05-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-12 · 독일 린츠 헤르만 괴링 제철소 기공(05-13), 불 금리 인하 및 멕시코 석유 재편",
+          "title": "독일 오스트리아 '린츠 헤르만 괴링 제철소' 기공식(05-13), 프랑스은행 공정할인율 2.5% 인하(05-12), 멕시코-영국 단교발 석유 교역 재편(05-14) 및 미국 재정·금융 동향",
+          "summary": "5월 13일 오스트리아 린츠 헤르만 괴링 제철소 기공식과 12일 프랑스은행 공정할인율 2.5% 인하는 양국의 본격 전시 산업·재정 체제 진입을 보여주었고, 14일 멕시코-영국 단교는 전전 석유 지정학의 균열을 키웠다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-12-15",
+          "anchor": "#evt-1938-05-12-15",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-360"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-018",
+          "date": "1938-05-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-12 · 헝가리 하원 '제1차 반유대법(20% 쿼터)' 가결 및 샤먼·멍청·허쩌 전란 피해",
+          "title": "헝가리 하원 '제1차 반유대법(20% 쿼터 제한)' 가결(05-12), 중국 샤먼·멍청·허쩌 전란 민간 희생 및 소련 대공포·오스트리아 박해 지속(05-08~14)",
+          "summary": "5월 12일 헝가리 하원의 제1차 반유대법(20% 쿼터 제한) 가결은 나치식 반유대 배제 입법이 도나우 유역 동맹국으로 제도화·확산된 중대 이정표가 되었고, 중국 샤먼·멍청·허쩌 전란 민간 희생과 소련·오스트리아 박해도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-12-18",
+          "anchor": "#evt-1938-05-12-18",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-360"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-020",
+          "date": "1938-05-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-12 · 헨라인 런던 '온건 자치론자' 기만 심리전, 셀라시에 호소 및 일본 승보 선전",
+          "title": "콘라트 헨라인 런던 '온건 자치론자 위장' 기만 심리전(05-12~14), 하일레 셀라시에 제네바 호소 보도(05-12) 및 일본 샤먼·쉬저우 선전전(05-08~14)",
+          "summary": "5월 12~14일 콘라트 헨라인의 런던 온건 자치론자 위장 기만 심리전이 영국 정계의 대독 유화 착시를 깊게 만들었고, 12일 하일레 셀라시에의 제네바 호소 보도와 일본의 샤먼·쉬저우 승보 선전전이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-12-20",
+          "anchor": "#evt-1938-05-12-20",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-360"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-016",
+          "date": "1938-05-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-13 · 독일 린츠 제철소 착공, 영 하원 항공 생산 질타 토론 및 불 국방공채 준비",
+          "title": "독일 '린츠 헤르만 괴링 제철소' 착공(05-13), 영국 하원 항공 생산 지연 질타 토론(05-12) 및 프랑스 국방공채 발행 준비(05-12)",
+          "summary": "5월 12일 영국 하원의 항공 생산 지연 질타 토론이 1938~40년 영국 항공기 생산 급증의 정치적 전환점이 되었고, 13일 독일 린츠 제철소 착공은 중부유럽 전시 중공업 벨트의 핵심 축을 세웠으며 프랑스는 국방공채 발행을 준비했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-13-16",
+          "anchor": "#evt-1938-05-13-16",
+          "origin_part": "1938-05_part2",
+          "linked_issues": [
+            "ISS-358",
+            "ISS-360"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-05-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.05 W3",
+      "date_range": "1938-05-15 ~ 1938-05-21",
+      "start_date": "1938-05-15",
+      "end_date": "1938-05-21",
+      "label": "1938년 5월 3주",
+      "spine_title": "유럽 5월 위기·쉬저우 철수·빈슨법 발효",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중남미",
+        "스페인",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-05-022",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 5월 20~21일 유럽 '5월 위기' 속에 단행된 체코슬로바키아 17~20만 명 부분 동원령과 독일 OKW의 그륀 계획 신초안",
+        "search_keywords": [
+          "Czechoslovak Army mobilization May 1938 Sudetenland",
+          "Battle of Xuzhou May 1938 Japanese troops",
+          "Martin B-10 Chinese Air Force Kyushu 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-05-023",
+          "date": "1938-05-14",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "유럽 '5월 위기' 외교 대충돌—영국 대독 경고·프랑스 조약 천명 및 무솔리니 연설",
+          "summary": "5월 14~15일 무솔리니의 제노바 반불 연설 파장에 이어 유럽 '5월 위기'가 폭발하자, 21일 영국이 대독 긴급 경고 각서를 전달하고 프랑스가 조약 이행을 천명하며 단기적으로 위기를 진정시켰다. 그러나 런던과 파리 수뇌부는 체코 문제로 유럽 대전이 터질 뻔했다는 극심한 공포에 빠져 이후 베네시 정부를 향한 양보·할양 압박(9월 뮌헨 협정)을 한층 가속하는 역효과를 낳았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-14-23",
+          "anchor": "#evt-1938-05-14-23",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-021",
+          "date": "1938-05-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중국군 50만 쉬저우 대포위 돌파 철수·일본군 점령 및 중국 공군 규슈 전단 폭격",
+          "summary": "5월 15~21일 중국군 50만 대군이 일본군의 포위망을 뚫고 쉬저우 철수에 성공하면서, 19일 쉬저우 도시는 일본군에 함락되었으나 다가올 우한 방어전(6~10월)의 핵심 주력을 보존했다. 같은 기간 허난 란펑 전투가 개막(15~21일)했고, 19~20일에는 중국 공군이 사상 최초로 일본 본토 규슈 상공까지 원정해 전단을 투하하며 항전 사기와 국제 여론을 극적으로 고양시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-15-21",
+          "anchor": "#evt-1938-05-15-21",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362",
+            "ISS-363"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-022",
+          "date": "1938-05-19",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "유럽 '5월 위기' 군사 대치—체코 17~20만 부분 동원령 및 독일 그륀 계획 신초안",
+          "summary": "5월 20일 독일 OKW가 '그륀 계획' 신초안을 제출한 가운데, 체코슬로바키아가 20~21일 17~20만 명 규모의 전격 부분 동원령을 발령해 일시적으로 나치의 기습 위협을 억제한 듯 보였다. 그러나 국제 여론의 조롱에 격노한 히틀러가 5월 28~30일 '10월 1일 체코 무력 분쇄'를 최종 결심하게 만드는 역설적 분수령이 되었고, 스페인에서는 발라게르 반격 준비가 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-19-22",
+          "anchor": "#evt-1938-05-19-22",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-05-024",
+          "date": "1938-05-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "05-15 · 미 '제2차 빈슨법' 발효(05-17), 영 킹즐리 우드 임명 및 벨기에 스파크 출범",
+          "title": "미국 '제2차 빈슨 해군확장법' 서명 발효(05-17), 영국 킹즐리 우드 공군장관 임명 개각(05-16), 벨기에 스파크 최초 사회당 총리 출범(05-15) 및 멕시코 세디요 반란(05-15~20)",
+          "summary": "5월 17일 미국 제2차 빈슨 해군확장법 서명 발효와 16일 영국 킹즐리 우드 공군장관 임명 개각이 서방 해·공군 전력 재건 속도를 끌어올렸고, 벨기에 스파크 최초 사회당 총리 출범(15일)과 멕시코 세디요 반란 조기 제압(15~20일)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-15-24",
+          "anchor": "#evt-1938-05-15-24",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362",
+            "ISS-363"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-028",
+          "date": "1938-05-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-15 · 쉬저우·란펑 피난민, 광저우·정저우 공습 희생 및 체코 에거 국경 사건",
+          "title": "쉬저우 함락·란펑 전선 대규모 피난민 발생 및 광저우·정저우 공습 민간 희생, 체코 에거 국경 사망 사건(05-21) 및 소련 대공포·나치 유대인 박해 지속(05-15~21)",
+          "summary": "쉬저우 함락과 란펑 전선 확대에 따른 대규모 피난민과 광저우·정저우 공습 희생은 3주 뒤 황허 화위안커우 제방 폭파 참사로 이어지는 전 단계가 되었고, 21일 체코 에거 국경 사망 사건과 소련·나치 박해도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-15-28",
+          "anchor": "#evt-1938-05-15-28",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362",
+            "ISS-363"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-025",
+          "date": "1938-05-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-16 · 프랑스 50억 프랑 국방공채 1일 완판, 5월 위기발 증시 하락 및 쉬저우 거점",
+          "title": "프랑스 50억 프랑 국방공채 1일 완판 대성공(05-16), 유럽 '5월 위기'발 글로벌 증시 하락(다우존스 113.25, 05-21) 및 일본 화북-화중 철도 연결 거점 장악(05-19)",
+          "summary": "5월 16일 프랑스의 50억 프랑 국방공채 1일 완판이 재정 신뢰 회복을 입증했으나 5월 위기의 충격으로 21일 다우존스가 113.25로 하락했고, 일본은 19일 쉬저우 장악으로 화북-화중 통합 경제 착취 기반을 확보했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-16-25",
+          "anchor": "#evt-1938-05-16-25",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-363"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-026",
+          "date": "1938-05-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-16 · 영 킹즐리 우드 '스킴 L' 본격화, 미 빈슨법 건함 개시 및 불 국방공채 완판",
+          "title": "영국 킹즐리 우드 공군장관 취임·'스킴 L' 증산 체제 본격화(05-16), 미국 제2차 빈슨법 발효·대규모 건함 개시(05-17) 및 프랑스 국방공채 완판(05-16)",
+          "summary": "5월 16~17일 확정된 영국의 '스킴 L' 증산 체제 본격화, 미국의 제2차 빈슨법 대규모 건함 개시, 프랑스의 국방공채 완판은 1940~45년 연합국 물량 우위의 제도적 초석이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-16-26",
+          "anchor": "#evt-1938-05-16-26",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-363"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-027",
+          "date": "1938-05-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-19 · 마틴 B-10 최초 동중국해 야간 횡단 규슈 침투 및 미 45,000톤 전함 예산 발효",
+          "title": "마틴 B-10 폭격기 최초 동중국해 야간 횡단 일본 본토 침투(05-19~20) 및 미국 45,000톤 고속전함·고속어뢰정(PT) 실험 함정 예산 발효(05-17)",
+          "summary": "5월 19~20일 중국 공군 마틴 B-10 폭격기의 규슈 야간 침투가 일본 본토 방공 취약성을 노출했고, 17일 발효된 미국 빈슨법 예산은 45,000톤 고속전함과 고속어뢰정(PT) 등 태평양 해전 핵심 플랫폼 개발을 본격 가동시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-19-27",
+          "anchor": "#evt-1938-05-19-27",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-029",
+          "date": "1938-05-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-19 · 체코 지방선거 직전 경계·소요, 쉬저우 점령지 팽창·유격전 및 팔레스타인 봉기",
+          "title": "체코 수데텐란트 지방선거(05-22) 직전 친나치 소요·부분 동원 경계(05-19~21), 일본 쉬저우 점령지 팽창·중공군 적후 유격전 및 팔레스타인 아랍 봉기 지속",
+          "summary": "체코의 부분 동원은 22일 지방선거 치안을 지켰으나 수데텐 독일계의 친나치 결집을 막지 못했고, 일본의 쉬저우 점령지 팽창 속에 중국 점령지에서는 '점과 선' 고착과 적후 유격대의 농촌 장악이 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-19-29",
+          "anchor": "#evt-1938-05-19-29",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-030",
+          "date": "1938-05-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-19 · 중국 규슈 '종이폭탄' 심리전 및 유럽 5월 위기 오보·'히틀러 후퇴' 보도 파장",
+          "title": "중국 공군 일본 본토 규슈 최초 '종이폭탄(전단)' 원정 심리전(05-19~20), 유럽 '5월 위기' 오보 첩보와 서방 언론의 '히틀러 후퇴' 보도 파장(05-19~21) 및 일본 쉬저우 함락 대선전",
+          "summary": "중국의 규슈 전단 투하가 국제 여론전에서 도덕적 우위를 확보한 반면, 유럽 5월 위기의 오보 첩보와 서방 언론의 '히틀러 후퇴' 자축 보도는 히틀러의 체코 무력 파괴 결심을 되돌릴 수 없게 굳히는 치명적 역효과를 낳았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-19-30",
+          "anchor": "#evt-1938-05-19-30",
+          "origin_part": "1938-05_part3",
+          "linked_issues": [
+            "ISS-361",
+            "ISS-362"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-05-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.05 W4",
+      "date_range": "1938-05-22 ~ 1938-05-31",
+      "start_date": "1938-05-22",
+      "end_date": "1938-05-31",
+      "label": "1938년 5월 4주",
+      "spine_title": "체코 10·1 침공 훈령·서부방벽·광저우",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "북미",
+        "중남미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-05-032",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 5월 30일 히틀러의 '10월 1일 체코 무력 분쇄' 개정 그륀 계획 최종 서명 및 28일 서부방벽(지크프리트선) 긴급 대공사 명령",
+        "search_keywords": [
+          "Westwall Siegfried Line construction 1938 Organisation Todt",
+          "Volkswagen factory Fallersleben Adolf Hitler May 26 1938",
+          "Alicante Central Market bombing May 25 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-05-031",
+          "date": "1938-05-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "허난 '란펑·구이더' 함락 종결, 우한 '5·31 대공중전' 및 광저우 연속 대폭격",
+          "summary": "5월 23~31일 허난 란펑과 구이더(상추)가 함락되며 중국군의 란펑 역포위가 실패로 끝나 화중·우한을 지키는 북부 평야 방어선이 붕괴 위기에 놓였다. 공중에서도 28~31일 일본 해군의 광저우 연속 대폭격과 31일 우한 '5·31 대공중전'이 벌어지며 6월 본격 우한 전역의 서막이 열렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-22-31",
+          "anchor": "#evt-1938-05-22-31",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-033",
+          "date": "1938-05-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 대불 자동참전 불가 통보, 독일 팔켄하우젠 고문단 소환 및 일본 우가키 취임",
+          "summary": "5월 22일 영국이 프랑스에 대체코 자동참전 불가를 공식 통보하며 뮌헨 유화 전선에 결정적 쐐기를 박았고, 25~31일에는 광저우·알리칸테 민간 폭격에 대한 국제 항의가 쏟아졌다. 동아시아에서는 독일의 대중국 팔켄하우젠 군사고문단 전원 소환(21~26일)으로 중화민국의 대소련·대미국 원조 의존이 고착되었고, 26일 일본에서는 우가키 외상이 취임했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-22-33",
+          "anchor": "#evt-1938-05-22-33",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-032",
+          "date": "1938-05-28",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "히틀러 '10월 1일 체코 분쇄' 개정 그륀 계획 최종 서명 및 스페인 발라게르 좌절",
+          "summary": "5월 29일 베크 육군참모총장의 반대에도 불구하고 30일 히틀러가 '10월 1일 체코 분쇄'를 못 박은 개정 '그륀 계획(Fall Grün)' 최종 훈령에 서명하면서 1938년 가을 뮌헨 위기가 불가피한 예정 수순에 돌입했다. 같은 시기 스페인에서는 공화국의 발라게르 반격(22~29일)이 화력·훈련 열세로 좌절되면서 7월 에브로 대반격으로 작전 중심이 이동하게 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-28-32",
+          "anchor": "#evt-1938-05-28-32",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-05-034",
+          "date": "1938-05-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "05-22 · 체코 SdP 압승, 일본 고노에 대개조, 미 HUAC·마오 《지구전론》 강연",
+          "title": "체코 지방선거 SdP 압승(05-22·29), 일본 고노에 내각 대개조(05-26), 미국 하원 HUAC 설치(05-26)·세입법 무서명 발효(05-28), 마오쩌둥 《지구전론》 강연(05-26~) 및 헝가리 반유대법 공포(05-29)",
+          "summary": "체코 지방선거 SdP 압승(22·29일), 일본 고노에 내각 대개조(26일), 미국 하원 HUAC 설치(26일)·세입법 무서명 발효(28일), 마오쩌둥의 3단계 《지구전론》 강연(26일~), 헝가리 반유대법 공포(29일)가 각 전구의 정치적 장기 구도를 확정했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-22-34",
+          "anchor": "#evt-1938-05-22-34",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-039",
+          "date": "1938-05-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-22 · 체코 수데텐 SdP 85~90% 압승, 중국 신사군 마오산 개척 및 멕시코 반란 진압",
+          "title": "체코 수데텐 지방선거 친나치 SdP 85~90% 압승(05-22·29), 중국 신사군 장쑤 마오산 적후 근거지 개척(05-22~31), 팔레스타인 봉기 지속 및 멕시코 세디요 반란 진압",
+          "summary": "수데텐 지방선거의 SdP 85~90% 압승(22·29일)이 여름~가을 런시먼 사절단과 뮌헨 할양의 정치적 배경이 되었고, 신사군의 장쑤 마오산 적후 근거지 개척(22~31일)은 장강 하류 일본군 점령 통치를 영구 교란할 거점을 확립했으며 팔레스타인 봉기 지속과 멕시코 세디요 반란 진압이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-22-39",
+          "anchor": "#evt-1938-05-22-39",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-035",
+          "date": "1938-05-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-24 · 독일 폭스바겐 기공식(05-26), 불 달라디에 2차 칙령 및 일 이케다 물자통제",
+          "title": "독일 '폭스바겐(KdF-Wagen)' 공장 기공식(05-26), 프랑스 달라디에 2차 경제 칙령(05-24~25), 일본 이케다 대장·상공상 전시 물자통제 착수(05-26) 및 미국 다우존스 107.74 월말 마감(05-31)",
+          "summary": "독일의 폭스바겐 공장 기공식(26일) 저축 동원과 일본 이케다 대장·상공상의 물자통제 착수(26일)가 전시 민간 소비 억제를 가동시켰고, 프랑스 달라디에 2차 경제 칙령(24~25일)은 국방·산업 생산 회복의 제도적 전환점이 되었으며 미 다우존스는 107.74로 월말 마감했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-24-35",
+          "anchor": "#evt-1938-05-24-35",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-038",
+          "date": "1938-05-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-25 · 스페인 알리칸테·그라노예르스 대공습, 일본 광저우 폭격 및 헝가리 반유대법",
+          "title": "스페인 '알리칸테 중앙시장'(05-25)·'그라노예르스'(05-31) 민간인 대공습 참사, 일본 해군 중국 '광저우(廣州)' 연속 무차별 폭격(05-28~31) 및 헝가리 반유대법 공포(05-29)",
+          "summary": "스페인 알리칸테 중앙시장(25일)·그라노예르스(31일) 민간인 대공습 참사와 일본 해군의 중국 광저우 연속 무차별 폭격(28~31일)은 도시 무차별 전략폭격이 대전의 일상적 현실로 고착되었음을 각인시켰고, 29일 헝가리 반유대법이 공포되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-25-38",
+          "anchor": "#evt-1938-05-25-38",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-040",
+          "date": "1938-05-26",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-26 · 마오 《지구전론》 여론전, 폭스바겐 평화 위장 선전 및 민간 폭격 국제 보도",
+          "title": "마오쩌둥 《지구전론》 장기 항전 여론전(05-26~), 독일 폭스바겐 기공식 평화 위장 선전(05-26) 및 광저우·알리칸테 민간 폭격 국제 보도전(05-25~31)",
+          "summary": "마오쩌둥 《지구전론》 여론전과 독일 폭스바겐 기공식의 평화 위장 선전(26일)이 전개된 가운데, 알리칸테·광저우 민간 폭격 국제 보도전(25~31일)은 미국 여론을 고립주의에서 반추축 도덕적 제재로 이동시키는 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-26-40",
+          "anchor": "#evt-1938-05-26-40",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-036",
+          "date": "1938-05-28",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-28 · 독일 '서부방벽(지크프리트선)' 긴급 대공사·토트 조직 동원 및 폭스바겐 착공",
+          "title": "독일 '서부방벽(Westwall / 지크프리트선)' 긴급 대공사 명령·토트 조직(OT) 동원(05-28), 폭스바겐 공장 착공(05-26) 및 프랑스 주 40시간제 탄력화(05-24~25)",
+          "summary": "5월 28일 서부방벽 긴급 대공사 명령과 토트 조직(OT) 동원은 독일의 자재·노동력·철도 수송을 압박했으나 가을 뮌헨 위기 당시 프랑스군의 서부 돌파 의지를 위축시키는 데 결정적 역할을 했고, 폭스바겐 착공(26일)과 프랑스 주 40시간제 탄력화(24~25일)도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-28-36",
+          "anchor": "#evt-1938-05-28-36",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-364",
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-05-037",
+          "date": "1938-05-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-28 · 독일 서부방벽 표준 벙커(Regelbau) 공법, 포르셰 플랫폼 및 우한 타란 충각",
+          "title": "독일 서부방벽 표준 규격 벙커('Regelbau') 대량 공법 도입(05-28), 포르셰 공랭식 차량 플랫폼 착공(05-26) 및 우한 5·31 공중전 타란 충각 실전 사례(05-31)",
+          "summary": "독일의 서부방벽 표준 규격 벙커(Regelbau) 대량 공법 도입(28일)과 포르셰 공랭식 차량 플랫폼 착공(26일)은 대전 전역의 핵심 공병·기동 자산으로 직결되었고, 31일 우한 공중전에서는 타란 충각 실전 사례가 나왔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-05.md#evt-1938-05-28-37",
+          "anchor": "#evt-1938-05-28-37",
+          "origin_part": "1938-05_part4",
+          "linked_issues": [
+            "ISS-365",
+            "ISS-366"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

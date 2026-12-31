@@ -1,0 +1,862 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-11",
+  "source_doc_path": "content/track_a_timeline/1939/1939-11.md",
+  "source_digest_sha256": "7ed827d55239b973",
+  "generated_at": "2026-12-30T05:42:01Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 16,
+      "tier_1": 8
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-11-W1",
+      "granularity": "week",
+      "date_badge": "1939.11 W1",
+      "date_range": "1939-11-01 ~ 1939-11-07",
+      "start_date": "1939-11-01",
+      "end_date": "1939-11-07",
+      "spine_title": "미 현금수송제 발효와 오슬로 보고서",
+      "theaters": [
+        "북미",
+        "유럽",
+        "동아시아",
+        "남아시아"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 11월 4일 미국 루스벨트 대통령의 '1939년 중립법(현금수송제)' 서명 발효와 독일 과학자 한스 마이어의 '오슬로 보고서' 투고.",
+        "recommended_subject": "1939년 11월 4일 루스벨트 중립법 서명, 11월 6일 크라쿠프 야기에우워대 특별작전 또는 11월 화북 황투링 전투",
+        "search_keywords": [
+          "Franklin D Roosevelt Neutrality Act November 4 1939",
+          "Sonderaktion Krakau Jagiellonian University November 1939",
+          "Battle of Huangtuling 1939 Eighth Route Army"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-11-006",
+          "date": "1939-11-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "미국 우라늄 자문위 1차 핵개발 보고서 제출 및 독일 '오슬로 보고서' 기밀 투고",
+          "summary": "11월 1일 미국 '우라늄 자문위원회(브릭스 위원회)'가 루스벨트 대통령에게 제1차 공식 핵개발 보고서를 제출하며 원자폭탄의 군사적 잠재력을 최초로 공식 인정했다. 사흘 뒤인 11월 4일에는 독일 과학자 한스 마이어가 오슬로 주재 영국 대사관에 레이더·로켓·크니케바인·자기기뢰 기밀을 담은 '오슬로 보고서'를 극비 투고했다. 연합국 에니그마 해독 공조와 맞물린 이 두 사건은 연합국 원자폭탄 개발과 대독 전자·레이더·로켓 방어전의 역사적 출발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-01-06",
+          "anchor": "#evt-1939-11-01-06",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-575",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-003",
+          "date": "1939-11-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "미국 '1939년 중립법(현금수송제)' 서명 발효 및 소련 서우크라이나·서벨라루스 합병",
+          "summary": "11월 2일 미국 하원 가결에 이어 11월 4일 루스벨트 대통령이 '1939년 중립법(현금수송제)'에 서명·발효하면서 서방 연합국의 장기전 승리를 떠받칠 정치·경제적 생명선이 열렸다. 반면 모스크바에서는 소련 최고소비에트가 서우크라이나(11-01)와 서벨라루스(11-02) 합병을 법제화하며 폴란드 제4차 분할의 법적 마침표를 찍었다. 같은 주 인도 8개 주정부 총사퇴·뉴델리 회담 결렬(11-05)과 폴란드 시코르스키 총리의 총사령관 겸임(11-07)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-02-03",
+          "anchor": "#evt-1939-11-02-03",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-001",
+          "date": "1939-11-05",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "히틀러-브라우히치 대충돌·'황색작전' 1차 연기 및 중국 화북 '황투링 전투' 승전",
+          "summary": "11월 5일 히틀러와 브라우히치 육군총사령관의 격렬한 충돌 끝에 11월 7일 독일 서부 공세 '황색작전'이 1차 연기되면서 서부전선 지상전의 겨울 동결이 예고되고 영·불에 귀중한 정비 시간이 주어졌다. 같은 날(11-03~07) 중국 화북 '황투링 전투'에서는 팔로군이 일본군 아베 노리히데 중장을 사살하며 유격전의 대표적 승전을 기록했다. 한편 11월 6일 프랑스 공군 커티스 호크 75의 '9 대 27' 공중전과 11월 3일 노르웨이 해군의 '시티 오브 플린트' 반환도 이루어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-05-01",
+          "anchor": "#evt-1939-11-05-01",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-575"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-11-002",
+          "date": "1939-11-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "11-03 · 제3차 소·핀 협상 교착·몰로토프 무력 위협 및 벨·네 헤이그 평화 중재 제의",
+          "summary": "11월 3~4일 제3차 소·핀 모스크바 협상이 교착되며 몰로토프가 무력 위협을 가해 소·핀 외교에 사실상 사망 선고를 내렸고 11월 3일 독·소 간 볼히니아·갈리치아 약 13만 명 주민교환 협정이 체결되었다. 벨기에·네덜란드의 '헤이그 공동 평화 중재 제의'(11-06~07), 미국 전투수역 지정(11-04) 및 그루 주일 대사의 대일 경고(11-04)는 전면전 확산을 피하려는 중립국과 미국의 긴박한 외교 대응을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-03-02",
+          "anchor": "#evt-1939-11-03-02",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-004",
+          "date": "1939-11-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-04 · 미국 현금수송제 선적 재개·철강 93% 및 영국 1940-01-08 식품 배급제 발표",
+          "summary": "11월 4일 미국 현금수송제 발효로 대영·불 선적이 재개되고 철강 조업률이 91~93%(다우 152~153선대)로 치솟은 반면 전투수역 지정으로 미 상선 약 90척이 유럽 항로를 중단했다. 영국은 11월 1일 1940년 1월 8일 시행 예정인 식품 배급제를 발표해 장기전 전시경제 체제로 완전 이행했고 소련은 동부 폴란드 루블화·국유화를 집행했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-04-04",
+          "anchor": "#evt-1939-11-04-04",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-005",
+          "date": "1939-11-04",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-04 · 영·불 억류 군용기 선적 재개·뉴욕 영국 구매위원회 가동 및 독일 탄약 병목",
+          "summary": "11월 4일 현금수송제 발효 직후 영·불의 억류 군용기 선적이 재개되고 뉴욕 '영국 구매위원회(아서 퍼비스)'가 가동되며 미국 방위산업 급팽창과 연합국 물량 역전의 기폭제가 되었다. 독일에서는 서부 공세용 탄약·차량 병목이 지속되었고 오타와 BCATP 협상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-04-05",
+          "anchor": "#evt-1939-11-04-05",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-575",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-009",
+          "date": "1939-11-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-04 · 독일 오스터 대네덜란드 11-12 침공일 누설·'오슬로 보고서' 및 소련 혁명 선전",
+          "summary": "11월 4일 '오슬로 보고서' 투고와 독일 아브베어 한스 오스터의 대네덜란드 11월 12일 침공일 극비 누설은 나치 체제 내부의 심층 균열을 드러내며 연합국 암호망과 결합해 장기 정보전 우위의 토대가 되었다. 같은 주 미국 현금수송제·프랑스 공중전·중국 아베 중장 사살 선전전과 11월 7일 소련 혁명 22주년 반영불 선전도 맞붙었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-04-09",
+          "anchor": "#evt-1939-11-04-09",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-575",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-007",
+          "date": "1939-11-06",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-06 · 폴란드 크라쿠프 야기에우워대 183명 기습 체포('크라쿠프 특별작전')·학살 가속",
+          "summary": "11월 6일 나치가 크라쿠프 야기에우워대 교수·학자 183명을 기습 체포해 작센하우젠으로 이송('크라쿠프 특별작전')하며 서구 학계와 바티칸에 나치 지배의 야만성을 고발하고 폴란드 고등교육의 전면 지하화를 촉발했다. 포모제 피아시니차 숲 대량 학살과 주민교환(11-03) 연동 서부 폴란드인 추방, 동부 폴란드 NKVD 숙청도 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-06-07",
+          "anchor": "#evt-1939-11-06-07",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-008",
+          "date": "1939-11-06",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-06 · 폴란드 지하교육 태동·시코르스키 총사령관 취임·황투링 승전·인도 주정부 총사퇴",
+          "summary": "크라쿠프 특별작전(11-06)은 오히려 폴란드 지하교육 태동과 지하국가 결속을 다지는 역효과를 냈고 11월 7일 시코르스키가 폴란드 총사령관에 취임했다. 아시아에서는 화북 팔로군의 황투링 아베 중장 사살(11-07)과 인도 국민회의 8개 주정부 총사퇴 완료가 저항 전선을 흔들었고 프라하 학생 저항도 고조되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-06-08",
+          "anchor": "#evt-1939-11-06-08",
+          "origin_part": "1939-11_part1",
+          "linked_issues": [
+            "ISS-574",
+            "ISS-575",
+            "ISS-576"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-574",
+        "ISS-575",
+        "ISS-576"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-11-W2",
+      "granularity": "week",
+      "date_badge": "1939.11 W2",
+      "date_range": "1939-11-08 ~ 1939-11-14",
+      "start_date": "1939-11-08",
+      "end_date": "1939-11-14",
+      "spine_title": "엘저 암살 미수·펜로 사건·소핀 결렬",
+      "theaters": [
+        "유럽",
+        "대서양",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 11월 8일 뮌헨 뷔르거브로이켈러 게오르크 엘저의 히틀러 암살 미수, 11월 9일 펜로 사건 및 소·핀 모스크바 협상 최종 결렬.",
+        "recommended_subject": "1939년 11월 8일 뮌헨 뷔르거브로이켈러 폭파 현장, 11월 9일 네덜란드 펜로 사건 또는 11월 13일 영국 구축함 HMS 블랜치",
+        "search_keywords": [
+          "Burgerbraukeller Munich bomb November 8 1939 Georg Elser",
+          "Venlo incident November 1939 Netherlands",
+          "HMS Blanche H47 destroyer 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-11-012",
+          "date": "1939-11-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "뮌헨 뷔르거브로이켈러 게오르크 엘저 히틀러 암살 미수 및 충칭 6중전회·ZWZ 명령",
+          "summary": "11월 8일 뮌헨 뷔르거브로이켈러에서 목수 게오르크 엘저가 감행한 히틀러 암살 시도가 13분 차로 불발되며, 역설적으로 나치 독재 권력과 국내 공안 통제를 한층 공고히 하는 결과를 낳았다. 같은 주 연합 진영에서는 11월 12일 중국 충칭 국민당 제5기 6중전회 개막과 처칠의 BBC '개전 10주' 연설, 11월 13일 폴란드 망명정부의 지하군 ZWZ 창설 명령이 이어지며 장기전 대비 정치·지휘 일원화가 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-08-12",
+          "anchor": "#evt-1939-11-08-12",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578",
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-011",
+          "date": "1939-11-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소·핀 모스크바 제3차 협상 최종 결렬, 영·불 헤이그 중재 거부 및 화북 철병 통보",
+          "summary": "11월 9일 소련-핀란드 모스크바 제3차 협상이 최종 결렬되고 11월 13일 핀란드 대표단이 귀국하면서 11월 30일 겨울전쟁 개전의 결정적 분기점이 형성되었다. 서유럽에서는 11월 12일 영국과 프랑스가 벨·네 헤이그 평화 중재를 공식 거부했고 펜로 사건(11-09~14)으로 독·네 외교 충돌이 격화되었다. 동아시아에서는 11월 13~14일 영·불이 화북 주둔군 철수를 통보하며 유럽 전면전 장기화와 극동 전략 후퇴가 동시에 공식화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-09-11",
+          "anchor": "#evt-1939-11-09-11",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578",
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-010",
+          "date": "1939-11-13",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "HMS 블랜치 자기기뢰 침몰, 연합군 '딜 계획' 합의·제19기갑군단 배속 및 일본 난닝 출항",
+          "summary": "11월 9일 파리 뱅센에서 연합군이 벨기에 진격 구상인 '딜 계획'에 원칙 합의한 이틀 뒤인 11월 11일, 독일은 황색작전 2·3차 연기(11-09·13) 속에서 구데리안의 제19기갑군단을 A집단군에 배속하며 1940년 프랑스 전역의 결정적 비대칭 구조를 잉태했다. 해상과 본토에서는 11월 13일 영국 구축함 HMS 블랜치가 독일 자기기뢰에 피격 침몰하고 셰틀랜드 설롬 보가 영국 본토 최초로 피폭되었다. 동아시아에서는 11월 13~14일 일본 제21군이 광시성 난닝 상륙을 향해 출항했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-13-10",
+          "anchor": "#evt-1939-11-13-10",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-11-014",
+          "date": "1939-11-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-08 · 영·불 대미 항공 현금 발주·영국 소해장비 조달 및 독일 우치 공업지대 편입",
+          "summary": "영·불의 대미 항공·엔진 현금 발주 본격화와 장 모네의 연합조정위원회 구상이 1940년 미국 항공·엔진 설비의 폭발적 증설로 이어졌고 영국 해군성은 자기기뢰 대응 소해장비 긴급 조달(11-13~14)에 착수했다. 독일은 11월 9일 우치 섬유·공업지대를 편입하며 점령지 공업 약탈 구조를 한층 확대했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-08-14",
+          "anchor": "#evt-1939-11-08-14",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578",
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-015",
+          "date": "1939-11-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-08 · '오슬로 보고서' R. V. 존스 검증 및 영국 자기기뢰 해체·자기소거 개발 돌입",
+          "summary": "'오슬로 보고서'의 런던 도달·R. V. 존스 진본 검증 착수(11-08~14)와 11월 13일 HMS 블랜치 침몰 계기 영국 해군성의 자기기뢰 해체·자기소거 기술 개발 돌입이 교차하며 영국 과학기술 정보전과 대잠·대기뢰 전자 대응 역량이 조직적으로 정비되었다. 미·독 초기 핵분열 연구와 블레츨리 파크 암호전도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-08-15",
+          "anchor": "#evt-1939-11-08-15",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-018",
+          "date": "1939-11-09",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-09 · 네덜란드 '펜로 사건' MI6 요원 2명 납치 및 나치 뮌헨-MI6 음모 대선전",
+          "summary": "11월 9일 독일 SD가 네덜란드 국경에서 영국 MI6 요원 2명을 납치하고 네덜란드 장교를 사살한 '펜로 사건'은 영국 휴민트 첩보망을 마비시키고 영국 정부가 독일 내부 반나치 저항파를 끝내 불신하게 만들었다. 나치는 뮌헨 폭탄-MI6 음모 대선전(11-08~14)으로 1940년 5월 네덜란드 침공 명분 재료를 확보했고 영국 MI6 신임 국장 멘지스가 수습에 나섰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-09-18",
+          "anchor": "#evt-1939-11-09-18",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-016",
+          "date": "1939-11-11",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-11 · 오스트루프 마조비에츠카 학살·얀 오플레탈 사망·우치 노란 완장 의무령",
+          "summary": "11월 11일 폴란드 오스트루프 마조비에츠카 유대인 남녀노소 집단 학살, 포모제 피아시니차 숲 독립기념일 대량 처형, 11월 9일 부헨발트 21명 보복 처형 및 11월 14일 우치 유대인 노란 완장 의무령으로 나치 박해의 제도화·극단화가 가속되었다. 같은 11월 11일 프라하 의대생 얀 오플레탈의 사망은 나흘 뒤 대학생 대항쟁과 대학 폐쇄 참극으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-11-16",
+          "anchor": "#evt-1939-11-11-16",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-017",
+          "date": "1939-11-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-13 · 폴란드 지하군 '무장투쟁동맹(ZWZ)' 창설 명령 및 체코 학생 저항 결집",
+          "summary": "11월 13일 폴란드 지하군 '무장투쟁동맹(ZWZ)' 창설 명령은 훗날 국내군(AK)으로 발전할 유럽 최고 수준 지하국가·저항군의 제도적 출발점이 되었고 프라하 얀 오플레탈 사망(11-11) 계기 체코 학생 저항과 팔로군 황투링 철수 완료(11-08)도 이어졌다. 반면 11월 8~9일 엘저 의거·펜로 사건 여파로 독일 내부 군부 쿠데타 파는 외교·군사적 고립이 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-13-17",
+          "anchor": "#evt-1939-11-13-17",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-578",
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-013",
+          "date": "1939-11-14",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-14 · 독일 '제국의복배급카드(100포인트)' 공포·미 상선 편의치적 제동·철강 93%",
+          "summary": "11월 14일 독일이 '제국의복배급카드(100포인트)' 도입을 공포하며 개전 두 달여 만에 식량에 이어 의류까지 전면 배급제에 돌입해 장기 봉쇄 압박을 드러냈다. 미국에서는 US 라인스 상선 8척 파나마 편의치적에 제동(11-08~14)이 걸렸으나 철강 조업률 92~93%(다우 149~152선대) 속에 영·불 전시 금융·공동구매 협상이 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-14-13",
+          "anchor": "#evt-1939-11-14-13",
+          "origin_part": "1939-11_part2",
+          "linked_issues": [
+            "ISS-577",
+            "ISS-579"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-577",
+        "ISS-578",
+        "ISS-579"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-11-W3",
+      "granularity": "week",
+      "date_badge": "1939.11 W3",
+      "date_range": "1939-11-15 ~ 1939-11-21",
+      "start_date": "1939-11-15",
+      "end_date": "1939-11-21",
+      "spine_title": "프라하 대학 탄압과 북해 자기기뢰 공세",
+      "theaters": [
+        "유럽",
+        "대서양",
+        "인도양",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 11월 17일 나치의 프라하 체코 전 대학 폐쇄·학생 탄압과 11월 18~21일 북해 독일 자기기뢰 대공세(시몬 볼리바르·HMS 벨파스트).",
+        "recommended_subject": "1939년 11월 17일 프라하 대학 폐쇄 탄압, 11월 18일 SS 시몬 볼리바르 침몰 또는 11월 21일 HMS 벨파스트 피격",
+        "search_keywords": [
+          "Prague November 17 1939 student closure Czechoslovakia",
+          "SS Simon Bolivar sinking November 1939",
+          "HMS Belfast 1939 Royal Navy"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-11-021",
+          "date": "1939-11-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "제3차 영·불 최고전쟁회의 통합 결정, 장제스 행정원장 겸임 및 나치 체코 전 대학 폐쇄",
+          "summary": "11월 17일 제3차 영·불 최고전쟁회의의 군사·경제 통합 결정과 11월 20일 중국 국민당 5기 6중전회 폐막·장제스 행정원장 겸임으로 유럽·아시아 양대 전구 연합 진영의 총력전 지휘 체제가 정비되었고 폴란드 망명정부도 앙제로 이전을 개시(11-18~21)했다. 반면 같은 11월 17일 나치가 보헤미아-모라비아의 체코 전 대학 폐쇄를 포고하면서 보호령 체제의 '유화적 자치' 환상이 영구히 종식되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-17-21",
+          "anchor": "#evt-1939-11-17-21",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-025",
+          "date": "1939-11-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "프라하 '11월 17일 특별작전' 학생 처형·이송 및 SS 시몬 볼리바르 자기기뢰 침몰 참사",
+          "summary": "11월 17일 나치가 프라하 '11월 17일 특별작전'으로 체코 학생 대표 9명을 처형하고 1,200여 명을 작센하우젠으로 이송하며 전 대학을 폐쇄하자, 이 참극은 전 세계 대학생 반파시즘 연대('국제 학생의 날')의 상징이 되었다. 이튿날인 11월 18일에는 네덜란드 여객선 SS 시몬 볼리바르가 독일 자기기뢰에 침몰해 84~86명이 사망하며 독일의 무제한 해상전 만행을 중립국 여론에 각인시켰다. 같은 주 폴란드 우치 주요 시나고그 파괴(11-14~16)와 총독부 유대인 계좌 동결(11-20)도 잇따랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-17-25",
+          "anchor": "#evt-1939-11-17-25",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-019",
+          "date": "1939-11-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "북해 독일 자기기뢰 대공세(HMS 벨파스트 대파)·샤른호르스트 출격 및 일본 광시성 상륙",
+          "summary": "11월 18~21일 북해에서 독일 자기기뢰 대공세(SS 시몬 볼리바르·HMS 집시·데루쿠니마루 침몰, HMS 벨파스트 대파 및 He 115 최초 항공 투하)와 독일 전함 샤른호르스트·그나이제나우의 북대서양 출격(11-21)이 동시다발로 터지며 북해·대서양 해상전의 주도권 위기가 드러났고, 11월 15일 그라프 슈페는 인도양에서 아프리카 셸을 격침했다. 서부전선에서는 11월 17일 영·불 최고전쟁회의가 '딜 계획'을 공식 승인했다. 동아시아에서는 11월 15~21일 일본 제21군이 광시성 친저우만에 상륙하며 중일전쟁 남부 대규모 결전('계남회전')의 막을 열었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-18-19",
+          "anchor": "#evt-1939-11-18-19",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-11-020",
+          "date": "1939-11-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "11-15 · 독일 헤이그 중재 일축·영·폴 해군협정 조인 및 영·불 독일 수출품 나포 선언",
+          "summary": "11월 15일 독일의 벨·네 헤이그 평화 중재 일축과 11월 21일 영·불의 중립선 독일 수출품 나포 보복 선언(중립국·일본 외교 항의 및 데루쿠니마루 침몰 파장)으로 유럽 전쟁이 무제한 경제전·해상전 단계에 진입했다. 한편 11월 18일 런던에서 조인된 영·폴 해군협정은 연합국 다국적군 연대의 첫 제도적 성과가 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-15-20",
+          "anchor": "#evt-1939-11-15-20",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-026",
+          "date": "1939-11-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-15 · 프라하 오플레탈 장례 시위·폴란드 ZWZ 개편 및 중국 광시성 대일 항전 돌입",
+          "summary": "11월 15일 프라하 얀 오플레탈 장례 대학생 반나치 시위와 체코 지하 저항 결속은 전후 런던 망명정부의 정통성 강화로 이어지는 역사적 전환점이 되었다. 폴란드는 국내 ZWZ 개편과 11월 18일 망명 해군 항전 복귀로 이중 항전 체계를 구체화했고 중국 광시성도 대일 항전(11-15~21)에 돌입했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-15-26",
+          "anchor": "#evt-1939-11-15-26",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-022",
+          "date": "1939-11-17",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-17 · 영·불 '연합조정위원회(장 모네)' 승인·독일 수출품 나포·폴란드 유대인 계좌 동결",
+          "summary": "11월 17일 영·불 '연합조정위원회(장 모네)' 전시 경제 통합 승인과 11월 21일 영국의 중립선 독일 수출품 전면 나포 선언이 장기 경제전 승기를 다졌으나 중립국 마찰과 북해 항만 마비 압박을 키웠다. 같은 주 폴란드 총독부의 유대인 계좌 동결·현금 2,000즈워티 제한령(11-20)과 미국 철강 조업률 93~94% 고점도 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-17-22",
+          "anchor": "#evt-1939-11-17-22",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-023",
+          "date": "1939-11-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-17 · 영·불 북미 공동 군수구매 통합·BCATP 최종 조율 및 영국 소해정 긴급 발주",
+          "summary": "11월 17~21일 영·불 북미 공동 군수구매 체계 통합과 오타와 영연방 항공훈련계획(BCATP) 훈련기·비행장 최종 조율로 연합국 장기 항공·군수 물량 우위 토대가 공고해졌다. 영국 해군성은 자기기뢰 대응 소해정·전선을 긴급 발주했고 독일은 공세 연기 중 탄약과 기뢰를 증산했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-17-23",
+          "anchor": "#evt-1939-11-17-23",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-024",
+          "date": "1939-11-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-20 · 독일 He 115 최초 낙하산 자기기뢰 항공 투하 및 '오슬로 보고서' 실전 입증",
+          "summary": "11월 20~21일 야간 독일 루프트바페 He 115가 최초로 낙하산 자기기뢰 항공 투하를 감행했으나 의도치 않게 영국에 무손상 실물 확보 기회(11-22~23 슈베리니스 해체 직결)를 제공하며 부메랑이 되었다. 동시에 '오슬로 보고서'의 자기기뢰 항목이 실전 입증되며 영국 HMS 버논의 자기소거·대기뢰 기술 개발이 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-20-24",
+          "anchor": "#evt-1939-11-20-24",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-027",
+          "date": "1939-11-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-21 · 독일 DNB 엘저-MI6 배후 조작 발표·소련 대핀란드 침공 사전 선전전 격화",
+          "summary": "11월 21일 독일 DNB의 게오르크 엘저 체포 및 '영국 MI6·슈트라서 배후' 조작 발표가 독일 내 반영 결속을 다졌고, 소련 관영언론의 대핀란드 침공 사전 선전전 격화(11-15~21)는 11월 말 겨울전쟁의 노골적 전주곡이 되었다. 프라하 탄압·시몬 볼리바르 국제 여론전과 '오슬로 보고서'·오스터 첩보전도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-21-27",
+          "anchor": "#evt-1939-11-21-27",
+          "origin_part": "1939-11_part3",
+          "linked_issues": [
+            "ISS-580",
+            "ISS-581",
+            "ISS-582"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-580",
+        "ISS-581",
+        "ISS-582"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-11-W4",
+      "granularity": "week",
+      "date_badge": "1939.11 W4",
+      "date_range": "1939-11-22 ~ 1939-11-30",
+      "start_date": "1939-11-22",
+      "end_date": "1939-11-30",
+      "spine_title": "겨울전쟁 개전·난닝 함락·자기기뢰 해체",
+      "theaters": [
+        "유럽",
+        "대서양",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 11월 30일 소련-핀란드 겨울전쟁 전면 개전과 헬싱키 무차별 폭격, 11월 23일 영국 슈베리니스 독일 자기기뢰 무손상 해체 성공 및 HMS 라왈핀디 격침.",
+        "recommended_subject": "1939년 11월 30일 겨울전쟁 헬싱키 폭격, 11월 23일 영국 보조순양함 HMS 라왈핀디 또는 슈베리니스 독일 자기기뢰 해체",
+        "search_keywords": [
+          "Helsinki bombing November 30 1939 Winter War",
+          "HMS Rawalpindi 1939 Royal Navy",
+          "German magnetic mine Shoeburyness 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-11-033",
+          "date": "1939-11-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "영국 슈베리니스 독일 자기기뢰 무손상 해체 성공·'오슬로 보고서' 100% 입증 및 자기소거 전면화",
+          "summary": "11월 22~23일 영국 HMS 버논 존 아우브리 소령 팀이 슈베리니스 갯벌에서 독일 항공 투하 자기기뢰를 무손상으로 해체하는 데 성공하며 영국 동부 해역을 마비시키던 자기기뢰 위기를 결정적으로 꺾었다. 이 실물 확보로 '오슬로 보고서'의 신빙성이 100% 입증되어 영국 과학정보 체계(R. V. 존스)의 전략적 위상이 확립되었다. 해체 직후 영국은 선체 자기소거(Degaussing) 기술을 전면화하며 해상 봉쇄 방어력을 회복했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-22-33",
+          "anchor": "#evt-1939-11-22-33",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-029",
+          "date": "1939-11-26",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소·핀 불가침조약 파기·겨울전쟁 외교 파국, 영국 독일 수출품 나포령 및 오타와 BCATP 합의",
+          "summary": "11월 28일 소·핀 불가침조약 파기와 11월 29일 국교 단절·미국 중재 거부 끝에 11월 30일 겨울전쟁이 개전하면서, 8월 독·소 조약 이후 소련의 국제적 고립이 결정적으로 심화되었다. 반면 서방 진영에서는 11월 27일 영국의 독일 수출품 나포 추밀원령(일본·유럽 중립국 정식 항의)과 같은 날 오타와 영연방 항공훈련계획(BCATP) 기본 합의가 이루어지며 연합국 장기전 경제·항공 블록이 한층 공고해졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-26-29",
+          "anchor": "#evt-1939-11-26-29",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-028",
+          "date": "1939-11-30",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "소·핀 '겨울전쟁' 전면 개전·헬싱키 폭격, HMS 라왈핀디 격침 및 일본군 난닝 함락",
+          "summary": "11월 30일 소련이 핀란드를 전면 침공하고 헬싱키를 폭격하며 '겨울전쟁'이 발발해 국제연맹 제명(12-14)과 영·불의 대소 적대 심화로 직결되었다. 대서양에서는 11월 23일 독일 전함대(샤른호르스트·그나이제나우)가 영국 보조순양함 HMS 라왈핀디를 격침했고 MS 피우수트스키 침몰(11-26)과 RAF 보르쿰 기지 기습(11-28)이 이어졌다. 동아시아에서는 11월 24일 일본 제21군이 광시성 난닝을 함락하며 중일전쟁 남부 보급망을 극도로 압박했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-30-28",
+          "anchor": "#evt-1939-11-30-28",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-11-030",
+          "date": "1939-11-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "11-23 · 히틀러 '11월 23일 비밀 연설' 지휘 절대화 및 핀란드 계엄·만네르헤임 취임",
+          "summary": "11월 23일 히틀러의 국방군 지휘관 대상 비밀 연설(789-PS)과 브라우히치 사의 묵살로 나치 독일 전쟁 지휘의 1인 절대화가 완성되었고 루마니아 터터레스쿠 내각(11-24)·영국 국왕 의회 연설(11-28)·프랑스 달라디에 특별전권 연장(11-30)·소련 동부 폴란드 강제 국적 부여령(11-29)이 이어졌다. 11월 30일 핀란드의 전시 계엄령과 만네르헤임 총사령관 임명은 소련의 단기 속전 기도를 좌절시키는 국가 총동원의 출발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-23-30",
+          "anchor": "#evt-1939-11-23-30",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-032",
+          "date": "1939-11-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-23 · 영국 자기소거 코일 긴급 양산·BCATP 대량 발주 시동 및 겨울전쟁 군수 총동원",
+          "summary": "슈베리니스 기뢰 해체 직후 영국의 자기소거 코일·소해장비 긴급 양산 착수(11-23~30)와 11월 27일 오타와 BCATP 합의에 따른 훈련기·비행장 대량 발주 시동이 연합국 장기 산업 우위의 모범 사례가 되었다. 독일의 공세 대비 증산 독려 속에 11월 30일 겨울전쟁 개전은 핀란드·소련 양측의 혹한기 군수·보급 역량을 가혹한 시험대에 올렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-23-32",
+          "anchor": "#evt-1939-11-23-32",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-036",
+          "date": "1939-11-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-26 · 소련 '마이날라 포격 사건' 위장 자작극·겨울전쟁 선전전 및 '오슬로 보고서' 입증",
+          "summary": "11월 26일 소련의 '마이날라 포격 사건' 위장 자작극과 11월 30일 헬싱키 폭격은 국제 여론전에서 소련의 도덕적 파산을 초래했고 HMS 라왈핀디·헬싱키 폭격 여론전도 격화되었다. 반면 11월 23일 슈베리니스 기뢰 해체와 '오슬로 보고서' 100% 진본 입증은 연합국 과학·신호 정보전 우위의 확고한 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-26-36",
+          "anchor": "#evt-1939-11-26-36",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-031",
+          "date": "1939-11-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-27 · 영·불 독일 수출품 나포 추밀원령·미국 철강 94%·난닝 함락 보급선 절단",
+          "summary": "11월 27~28일 영·불 '중립선 독일 수출품 나포' 추밀원령, 11월 24일 난닝 함락에 따른 중국 인도차이나 보급선 절단, 11월 30일 핀란드 전시 경제 비상 전환으로 유럽·아시아 양 전구 무역망이 전시 단절 체제에 진입했다. 미국 철강 조업률은 약 94%로 연중 최고점을 찍었으나 뉴욕 다우는 11월 말 145선대로 하락 마감했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-27-31",
+          "anchor": "#evt-1939-11-27-31",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-034",
+          "date": "1939-11-30",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-30 · 소련 공군 헬싱키 등 16개 도시 폭격·폴란드 '다윗의 별' 완장령·유대인평의회령",
+          "summary": "11월 23일 폴란드 총독부 유대인 '다윗의 별' 완장령·11월 28일 유대인평의회 강제령(11-22 바르샤바 날레프키 9번지 53명 총살·11-29 소련 강제 국적 부여령 포함)이 홀로코스트 초기 제도화의 결정적 이정표가 되었다. 11월 30일 소련 공군의 헬싱키 등 16개 도시 무차별 폭격(민간인 약 91명 사망)은 미국 루스벨트 대통령의 12월 2일 대소 '도덕적 금수'를 촉발했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-30-34",
+          "anchor": "#evt-1939-11-30-34",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-11-035",
+          "date": "1939-11-30",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-30 · 핀란드 '겨울전쟁의 정신' 국민 항전·폴란드 ZWZ 조직화 및 광시성 항전",
+          "summary": "11월 30일 핀란드의 '겨울전쟁의 정신' 좌우 대단결 국민 항전 개막은 소련의 12월 1일 테리요키 괴뢰정부 공작을 완전히 무력화하는 기반이 되었다. 폴란드 ZWZ 국내 조직 편성과 유대인 자조 구호망 태동, 체코 지하 저항망 유지 및 중국 광시성 난닝 함락 후 항전도 장기 저항의 뼈대를 굳혔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-11.md#evt-1939-11-30-35",
+          "anchor": "#evt-1939-11-30-35",
+          "origin_part": "1939-11_part4",
+          "linked_issues": [
+            "ISS-583",
+            "ISS-584",
+            "ISS-585"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-583",
+        "ISS-584",
+        "ISS-585"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    }
+  ]
+}

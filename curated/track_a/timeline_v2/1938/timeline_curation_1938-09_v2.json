@@ -1,0 +1,916 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-09",
+  "doc_path": "content/track_a_timeline/1938/1938-09.md",
+  "source_digest_sha256": "9294363527eb981e",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 40,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 40,
+    "tier3_count": 12,
+    "tier2_count": 16,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-09-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.09 W1",
+      "date_range": "1938-09-01 ~ 1938-09-07",
+      "start_date": "1938-09-01",
+      "end_date": "1938-09-07",
+      "label": "1938년 9월 1주",
+      "spine_title": "체코 협상 파탄·뉘른베르크·우한 혈전",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "북미",
+        "중남미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-09-003",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 9월 5일 제10차 뉘른베르크 전당대회 개막 및 9월 7일 체코 SdP 협상 중단과 영국 《더 타임스》 수데텐 할양 사설 파문",
+        "search_keywords": [
+          "Nuremberg Rally September 1938 Reichsparteitag",
+          "Edvard Benes Czechoslovakia 1938",
+          "Battle of the Ebro Corbera September 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-09-001",
+          "date": "1938-09-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "우한 회전체계 본격 혈전—후베이 '광지'·허난 '구스' 함락 및 '푸진산' 결사 방어",
+          "summary": "9월 6일 일본군이 후베이 광지와 허난 구스를 동시 함락시키며 우한 외곽 1차 관문을 돌파했다. 그러나 9월 2~7일 푸진산 결사 방어전과 장시 난쉰선에서 중국군의 완강한 지연 소모전에 막혀 일본군의 진격 속도가 크게 늦춰졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-01",
+          "anchor": "#evt-1938-09-01-01",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-003",
+          "date": "1938-09-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "체코 베네시 '제4안'·SdP 협상 파탄, 《더 타임스》 할양 사설 및 코르트 극비 경고",
+          "summary": "9월 5일 체코 베네시 대통령이 '제4안'으로 전격 양보했으나, 7일 하루에 SdP 협상 파탄, 영국 《더 타임스》의 '수데텐 할양' 사설 파문, 독일 특사 테오도르 코르트의 런던 극비 경고 불발이 동시에 겹쳤다. 이로써 체코 영토 보전의 외교적 가능성이 사실상 닫히며 9월 중순 베르히테스가덴·고데스베르크·뮌헨 파국으로 직결되었고, 앞서 4일에는 불리트 주불 미국 대사 연설도 나왔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-03",
+          "anchor": "#evt-1938-09-01-03",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-002",
+          "date": "1938-09-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 에브로 '코르베라' 함락, 독일 '그륀 계획' 최종 점검 및 프랑스 마지노선 소집",
+          "summary": "9월 3~7일 스페인 에브로 전투 국민파 4차 대반격으로 4일 코르베라가 함락되며 공화국 교두보 중앙 방어선이 크게 압박받았다. 유럽 본토에서는 3일 독일의 '그륀 계획' 최종 점검과 5~7일 프랑스 마지노선 부분 소집이 맞물려 1914년 7월 이후 첫 실질적 군사 동원 대치 국면에 진입했고, 1일에는 미 해군 '대서양 전대'가 재창설되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-03-02",
+          "anchor": "#evt-1938-09-03-02",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-09-006",
+          "date": "1938-09-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "09-01 · 미 '대서양 전대' 재창설, 독 그륀 병참 완료 및 영·불 긴급 방공 점검",
+          "title": "미 해군 '대서양 전대' 재창설(09-01), 독일 '그륀 계획' 군수 병참 완료(09-03), 프랑스 조병창 연장근로 착수 및 영국 본토 방공 긴급 점검(09-01~07)",
+          "summary": "미 해군 대서양 전대 재창설(1일)과 독일 그륀 계획 군수 병참 완료(3일)에 이어 실시된 영·불 긴급 군수 점검은 서방 연합군의 즉각적 공중·지상전 준비 부족을 드러내며 체임벌린·달라디에의 유화 결정을 한층 굳혔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-06",
+          "anchor": "#evt-1938-09-01-06",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-008",
+          "date": "1938-09-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "09-01 · 이탈리아 유대인 추방·학교 축출령, 칠레 세구로 오브레로 학살 및 황허 13주차",
+          "title": "이탈리아 파시스트 '외국인 유대인 추방령'·'유대인 학교 축출령' 공포(09-01~07), 칠레 '세구로 오브레로 학살'(09-05) 및 중국 황허 대홍수 13주차 참상",
+          "summary": "9월 1~7일 이탈리아 파시스트의 외국인 유대인 추방령·학교 축출령은 엔리코 페르미·에밀리오 세그레 등 치명적 과학계 두뇌 유출을 자초했고, 5일 칠레 '세구로 오브레로 학살'은 우파 정권의 도덕적 몰락을 불렀으며 중국 황허 대홍수 13주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-08",
+          "anchor": "#evt-1938-09-01-08",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-005",
+          "date": "1938-09-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "09-01 · 전쟁 위기발 파운드 $4.82 추락·런던 금값 최고치 및 미 다우존스 143선 반등",
+          "title": "유럽 전쟁 위기발 파운드 $4.82 추락·런던 금값 최고치 급등 및 미국 월가 다우존스 143선 반등·철강 45% 회복(09-01~07)",
+          "summary": "유럽 전쟁 위기에 따른 파운드 $4.82 추락과 런던 금값 최고치 급등은 뮌헨 위기가 국제 통화·금융 시스템을 뒤흔드는 실질적 전쟁 위기 단계로 진입했음을 확인시켜 주었고, 미국 월가는 다우존스 143선 반등과 철강 45% 회복을 이어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-05",
+          "anchor": "#evt-1938-09-01-05",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-007",
+          "date": "1938-09-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "09-01 · 영국 '체인 홈' 24시간 감시 준비, 독 그륀 편성 및 일 우한 독가스탄 확대",
+          "title": "영국 '체인 홈' 레이더 5개소 24시간 감시 전환 준비, 독일 기갑·급강하폭격기 '그륀 계획' 실전 편성 및 일본군 우한 전역 독가스탄 실전 사용 확대(09-01~07)",
+          "summary": "영국 체인 홈 레이더 5개소의 24시간 감시 전환 준비가 현대 전자전 방공 시대의 막을 열었고 독일 기갑·급강하폭격기가 그륀 계획 실전 편성을 마친 가운데, 일본군의 우한 전역 독가스탄 실전 사용 확대는 제네바 의정서 위반 전쟁범죄로 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-01-07",
+          "anchor": "#evt-1938-09-01-07",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-004",
+          "date": "1938-09-05",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "09-05 · 독일 제10차 뉘른베르크 대회 개막, 교황 반인종 선언 및 칠레 쿠데타 진압",
+          "title": "독일 제10차 뉘른베르크 전당대회 개막(09-05), 이탈리아 파시스트 반유대 2대 칙령 공포(09-01~07)·교황 비오 11세 선언(09-06), 칠레 쿠데타 진압 참극(09-05) 및 미국 메릴랜드 숙청 유세(09-05)",
+          "summary": "9월 5일 독일 제10차 뉘른베르크 전당대회 개막과 베를린 군부 쿠데타 음모의 병행이 체제 내부의 극한 긴장을 드러냈고, 6일 교황 비오 11세의 선언은 가톨릭 교회가 파시스트 인종주의와 도덕적으로 결별한 역사적 발언으로 남았으며 미국 메릴랜드 숙청 유세(5일)도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-05-04",
+          "anchor": "#evt-1938-09-05-04",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-404",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-009",
+          "date": "1938-09-07",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "09-07 · 체코 '모라프스카 오스트라바 사건' 파탄 및 독일 군부 '9월 쿠데타' 구체화",
+          "title": "체코 '모라프스카 오스트라바 사건' SdP 기획 파탄(09-07), 독일 군부 '9월 쿠데타 음모' 구체화(09-01~07) 및 팔레스타인·중국 지둥 저항 격화",
+          "summary": "9월 7일 모라프스카 오스트라바 사건의 SdP 기획 파탄이 12일 히틀러 연설 직후 폭발할 수데텐 전면 무장 폭동의 예고편이 되었고, 독일 군부 9월 쿠데타 저항망은 영국의 외교적 결단에 성패가 좌우되는 분기점에 섰으며 팔레스타인·중국 지둥 저항도 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-07-09",
+          "anchor": "#evt-1938-09-07-09",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-010",
+          "date": "1938-09-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "09-07 · 영 《더 타임스》 할양 사설, 코르트 극비 첩보 및 뉘른베르크 선전 쇼",
+          "title": "영국 《더 타임스》 '수데텐 할양' 사설 충격파(09-07), 테오도르 코르트 다우닝가 극비 첩보(09-07), 뉘른베르크 전당대회 선전 쇼(09-05~07) 및 교황 발언 검열(09-06)",
+          "summary": "9월 7일 《더 타임스》 사설이 베르히테스가덴 비행과 뮌헨 협정으로 이어지는 수데텐 할양 여론전의 첫 포문이 되었고 코르트 다우닝가 극비 첩보의 외면은 독일 군부 저항권의 전쟁 저지 시도를 좌절시켰으며, 뉘른베르크 선전 쇼(5~7일)와 교황 발언 검열(6일)도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-07-10",
+          "anchor": "#evt-1938-09-07-10",
+          "origin_part": "1938-09_part1",
+          "linked_issues": [
+            "ISS-403",
+            "ISS-405"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-09-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.09 W2",
+      "date_range": "1938-09-08 ~ 1938-09-14",
+      "start_date": "1938-09-08",
+      "end_date": "1938-09-14",
+      "label": "1938년 9월 2주",
+      "spine_title": "체임벌린 플랜 Z·수데텐 폭동·푸진산",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-09-013",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 9월 12일 히틀러의 뉘른베르크 폐막 연설과 수데텐 폭동 직후 발표된 영국 체임벌린의 '플랜 Z' 방독 결단",
+        "search_keywords": [
+          "Neville Chamberlain Berchtesgaden flight September 1938",
+          "Adolf Hitler Nuremberg speech September 12 1938",
+          "Sudetenland unrest Czechoslovakia September 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-09-011",
+          "date": "1938-09-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 '그륀 계획' 최종 확정 심야회의, 체코 수데텐 폭동 48시간 진압 및 에브로 교착",
+          "summary": "9월 9~10일 독일 뉘른베르크 심야회의에서 '그륀 계획'이 최종 확정된 직후 12~14일 수데텐 친나치 무장 폭동이 폭발했으나 체코군이 48시간 만에 이를 완벽히 진압했다. 내부 교란 전술의 무력화는 오히려 독일의 전면 군사 침공 직전 외교 초위기를 촉발했고, 스페인 에브로 전선은 공화국군이 캄포시네스를 사수하며 소모전을 이어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-09-11",
+          "anchor": "#evt-1938-09-09-11",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-013",
+          "date": "1938-09-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "히틀러 뉘른베르크 폐막 연설·SdP 완전 파탄 및 체임벌린 '플랜 Z' 방독 발표",
+          "summary": "9월 12일 히틀러의 뉘른베르크 폐막 연설과 13일 SdP 협상 완전 파탄 속에 프랑스 달라디에의 긴급 요청을 받은 영국 체임벌린 총리가 13~14일 '플랜 Z(베르히테스가덴 직접 비행)'를 전격 발표했다. 이 결단은 전쟁 발발을 일시 유예시켰으나, 영국 총리가 먼저 히틀러의 산장으로 날아가는 양보 형식을 취함으로써 수데텐 할양과 뮌헨 협정의 외교적 주도권을 완전히 독일에 넘겨주었다. 한편 9일 루스벨트는 참전설을 부인했고 12일 국제연맹 제19차 총회가 개막했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-09-13",
+          "anchor": "#evt-1938-09-09-13",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-014",
+          "date": "1938-09-12",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "독일 군부 '9월 쿠데타' 치명적 좌절, 미 숙청 예비선거 완패 및 영 내각 Plan Z 승인",
+          "summary": "9월 14일 영국 내각이 체임벌린의 Plan Z를 승인하자 베를린에서 실행 직전이던 독일 군부 '9월 쿠데타 음모'가 보류되며 히틀러 제거의 가장 현실적이었던 1938년 군부 저항 기회가 치명적으로 약화되었다. 미국에서는 12일 메릴랜드와 14일 조지아 숙청 예비선거 완패로 루스벨트 2기 행정부의 정치 장악력 약화와 보수 연합 부상이 확정되었고, 체코 계엄령(13일)과 이탈리아 반유대법 발효(12~13일)도 겹쳤다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-12-14",
+          "anchor": "#evt-1938-09-12-14",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407",
+            "ISS-408"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-09-012",
+          "date": "1938-09-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "09-08 · 우한 전역 '푸진산' 10일 혈전 종결(09-11), 마터우전 함락 및 '톈자전' 개막",
+          "title": "중일전쟁 우한 전역 '푸진산' 10일 혈전 종결(09-11), 광지 포위 역습 격퇴(09-08~12) 및 장강 남안 '마터우전' 함락·'톈자전' 요새 공방전 개막(09-14)",
+          "summary": "9월 11일 푸진산 돌파와 14일 장강 남안 마터우전 함락으로 일본군이 다볘산 북록과 장강 톈자전 요새 양측에서 우한 외곽 2차 방어선 진입을 본격화했으나, 중국군의 완강한 지연 출혈전으로 우한 함락 일정이 크게 지연되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-08-12",
+          "anchor": "#evt-1938-09-08-12",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-015",
+          "date": "1938-09-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "09-08 · 전쟁 패닉—뉴욕 다우 134.85 급락(09-14)·파운드 $4.80·해상보험료 폭등",
+          "title": "뉘른베르크·수데텐 전쟁 패닉: 뉴욕 다우존스 134.85 급락(09-14), 런던 파운드 $4.80 추락·금값 144실링 11펜스 신기록 및 로이즈 전시 해상보험료 폭등(09-08~14)",
+          "summary": "9월 13~14일의 뉴욕 증시 급락(134.85), 파운드 $4.80 추락·금값 144실링 11펜스 신기록, 로이즈 전시 해상보험료 폭등은 9월 28일 '블랙 웬즈데이'의 전조가 되어 영국 재무부와 런던 시티가 평화 타결을 압박하는 경제 요인으로 작용했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-08-15",
+          "anchor": "#evt-1938-09-08-15",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-017",
+          "date": "1938-09-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "09-09 · 독일 제7항공사단 최초 사단급 전략 공수 강습안 승인 및 영 '체인 홈' 점검",
+          "title": "독일 제7항공사단 사상 최초 사단급 전략 공수 강습안 승인(09-09~10), 영국 '체인 홈' 5개소 최종 전시 점검(09-13~14) 및 일본군 독가스탄 집중 투입(09-08~14)",
+          "summary": "9월 9~10일 승인된 독일 제7항공사단의 사단급 전략 공수 강습안과 13~14일 영국 체인 홈 레이더 5개소의 최종 전시 점검은 1~2년 뒤 유럽 대전을 지배할 공중기동전과 전자방공전의 기술 대립 구도를 예고했고, 일본군의 독가스탄 집중 투입도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-09-17",
+          "anchor": "#evt-1938-09-09-17",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-020",
+          "date": "1938-09-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "09-10 · 나치 '수데텐 잔학행위' 조작 선전, 미 CBS 연속 생방송 및 방독 여론 충격",
+          "title": "나치 '수데텐 잔학행위' 대규모 조작 선전전(09-10~14), 히틀러 폐막 연설·미국 CBS 유럽 위기 연속 생방송 개막(09-12) 및 체임벌린 방독 발표 여론 충격(09-14)",
+          "summary": "9월 10~14일 나치의 수데텐 잔학행위 조작 선전전과 12일 미국 CBS 유럽 위기 연속 생방송 개막, 14일 체임벌린 방독 발표는 뮌헨 위기를 20세기 최초의 글로벌 미디어 심리전으로 변모시키며 서방의 유화 수용 여론을 확산시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-10-20",
+          "anchor": "#evt-1938-09-10-20",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-408"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-018",
+          "date": "1938-09-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "09-12 · 이탈리아 반유대 칙령 관보 발효·전면 축출, 수데텐 1차 난민 및 황허 14주차",
+          "title": "이탈리아 반유대 2대 칙령 관보 발효·전면 축출 개시(09-12~13), 수데텐 폭동 사상자 및 1차 난민 발생(09-12~14), 중국 황허 대홍수 14주차 참상",
+          "summary": "9월 12~13일 이탈리아 반유대 2대 칙령 관보 발효로 제도적 반유대 박해가 남유럽으로 본격 확산되었고, 수데텐 폭동(12~14일)의 사상자와 1차 난민 발생은 중유럽 민족 분쟁이 유혈·난민 참사로 비화하는 첫 기점이 되었으며 황허 대홍수 14주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-12-18",
+          "anchor": "#evt-1938-09-12-18",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407",
+            "ISS-408"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-019",
+          "date": "1938-09-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "09-12 · 체코 수데텐 폭동 48시간 진압, 독일 쿠데타 직전 좌절 및 팔레스타인·중국 저항",
+          "title": "체코 수데텐 친나치 폭동 48시간 진압(09-12~14), 독일 '9월 쿠데타' 실행 직전 좌절(09-14) 및 팔레스타인·중국 지둥/신사군 저항 지속",
+          "summary": "체코의 폭동 진압 성공(12~14일)에도 외교적 고립과 독일 쿠데타 음모의 14일 좌절이 겹치며 나치의 대치 양상이 내부 봉기에서 강대국 외교 강압 국면으로 전환되었고, 팔레스타인과 중국 지둥·신사군 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-12-19",
+          "anchor": "#evt-1938-09-12-19",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-406",
+            "ISS-407",
+            "ISS-408"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-016",
+          "date": "1938-09-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "09-13 · 영국 런던 가용 고사포 50~90여 문 공백 노출(09-14) 및 독 병참 집결 완료",
+          "title": "영국 본토 방공 '런던 가용 고사포 50~90여 문' 공백 노출(09-14), 독일 공수·기갑 병참 집결 완료 및 프랑스 군수공장 인력 마찰(09-08~14)",
+          "summary": "9월 14일 노출된 영국의 치명적 본토 방공 공백과 프랑스 군수공장 인력 마찰은 서방 수뇌부가 '1938년 가을 전쟁을 피하고 1년 이상 재군비 시간을 벌어야 한다'는 판단을 굳히는 결정적 근거가 되었고, 독일은 공수·기갑 병참 집결을 마쳤다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-13-16",
+          "anchor": "#evt-1938-09-13-16",
+          "origin_part": "1938-09_part2",
+          "linked_issues": [
+            "ISS-407"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-09-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.09 W3",
+      "date_range": "1938-09-15 ~ 1938-09-21",
+      "start_date": "1938-09-15",
+      "end_date": "1938-09-21",
+      "label": "1938년 9월 3주",
+      "spine_title": "베르히테스가덴·체코 굴복·화남 대륙명",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "북미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-09-023",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 9월 15일 베르히테스가덴 영·독 1차 정상회담 및 9월 21일 새벽 영·불 최후통첩 끝에 이뤄진 체코의 무조건 굴복",
+        "search_keywords": [
+          "Neville Chamberlain Adolf Hitler Berchtesgaden September 15 1938",
+          "Prague protest demonstration September 21 1938",
+          "1938 New England hurricane damage"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-09-021",
+          "date": "1938-09-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "우한 전역 상청·우쉐·황촨·광산 연쇄 함락 및 화남 광저우 '대륙명 제201호' 하달",
+          "summary": "9월 16일 상청, 17일 우쉐, 19일 황촨, 21일 광산이 연쇄 함락되면서 중국군의 우한 동·북방 외곽 방어선이 크게 후퇴했다. 특히 9월 19일 일본 대본영이 화남 광저우 공략을 위한 '대륙명 제201호'를 비밀 하달하면서, 중일전쟁은 화중 단일 전구에서 화남 광저우·홍콩 접경까지 동시 확대되는 전략적 전환점을 맞았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-21",
+          "anchor": "#evt-1938-09-15-21",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-023",
+          "date": "1938-09-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "베르히테스가덴 1차 회담, 런던 영·불 합동안 확정 및 09-21 체코 무조건 굴복",
+          "summary": "9월 15일 베르히테스가덴 영·독 1차 정상회담과 18~19일 런던 영·불 합동안 확정에 이어, 21일 새벽 영·불의 최후통첩 끝에 체코가 수데텐 할양을 무조건 수락했고 같은 날 국제연맹에서는 리트비노프와 네그린의 연설이 이어졌다. 이로써 평화적 할양이 타결되는 듯했으나, 이튿날 바트 고데스베르크에서 히틀러가 이를 일축하고 즉각 군사 점령 최후통첩을 꺼내 들면서 유럽은 9월 28일 '블랙 웬즈데이' 전쟁 직전 대위기로 추락하게 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-23",
+          "anchor": "#evt-1938-09-15-23",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-022",
+          "date": "1938-09-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 '수데텐 자유군단' 월경 습격, 폴란드 테셴 집결 및 스페인 에브로 5차 반격",
+          "summary": "9월 17~21일 독일이 창설한 '수데텐 독일 자유군단'의 월경 테러와 폴란드군의 테셴 국경 군사 집결이 체코의 안보·심리 압박을 극대화하며 9월 21일 굴복의 군사적 배경이 되었다. 스페인에서는 19~21일 국민파의 에브로 5차 반격이 개막한 가운데 공화국의 국제여단 철수 선언이 국제 의용군 시대의 종막을 알렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-17-22",
+          "anchor": "#evt-1938-09-17-22",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-410"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-09-024",
+          "date": "1938-09-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "09-15 · 헨라인 도주·SdP 해산, 무솔리니 트리에스테 연설 및 프라하 수십만 항의 시위",
+          "title": "헨라인 도주·SdP 해산(09-15~16), 무솔리니 트리에스테 친독/반유대 연설(09-18), 미국 뉴욕 존 오코너 숙청 유일 승리(09-20) 및 프라하 수십만 시민 항의 시위(09-21)",
+          "summary": "헨라인 도주·SdP 해산(15~16일) 뒤 21일 프라하 시민 수십만 명의 항의 시위는 체코 국민의 방어 의지가 꺾이지 않았음을 보여주었고, 18일 무솔리니의 트리에스테 친독·반유대 연설은 뮌헨 회담에서 이탈리아가 독일의 정치적 동반자로 전면에 나서는 신호탄이 되었으며 20일 미국 뉴욕에서는 루스벨트 숙청의 유일한 승리(존 오코너)가 나왔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-24",
+          "anchor": "#evt-1938-09-15-24",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-025",
+          "date": "1938-09-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "09-15 · 뮌헨 위기 롤러코스터 증시, 체코 경제 상실 확정 및 미 허리케인 3~4억 달러 피해",
+          "title": "뮌헨 위기 롤러코스터 증시(다우존스 134.10 → 141.07 급반등)·파운드 $4.79대 등락, 체코 수데텐 경제 기반 상실 확정 및 미국 뉴잉글랜드 허리케인 3억~4억 달러 피해(09-15~21)",
+          "summary": "금융시장이 체코 굴복을 단기 호재로 받아들이며 다우존스가 134.10에서 141.07로 급반등했으나 곧 고데스베르크 결렬로 더 큰 공황에 직면하게 되었고, 체코 경제 핵심 자산의 독일 편입 수순 속에 미국 뉴잉글랜드 허리케인은 3억~4억 달러의 피해를 냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-25",
+          "anchor": "#evt-1938-09-15-25",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-027",
+          "date": "1938-09-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "09-15 · 보네빌 존 콥 350.20·아이스턴 357.50mph 신기록 및 영 '체인 홈' 전시 대기",
+          "title": "보네빌 소금평원 영국 존 콥 350.20mph(09-15)·조지 아이스턴 357.50mph(09-16) 연속 세계신기록, 영국 '체인 홈' 전시 대기 및 일본군 독가스 사용 지속(09-15~21)",
+          "summary": "9월 15~16일 보네빌 소금평원 연속 세계신기록이 영국 항공기 엔진·공기역학 공학의 정점을 과시하며 체인 홈 레이더의 전시 대기와 함께 영국 기술력의 잠재력을 보여주었고, 일본군의 독가스 사용은 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-27",
+          "anchor": "#evt-1938-09-15-27",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-030",
+          "date": "1938-09-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "09-15 · 베르히테스가덴 글로벌 선전전, 트리에스테 방송 및 처칠·리트비노프·네그린 반격",
+          "title": "베르히테스가덴 비행 글로벌 선전전(09-15), 무솔리니 트리에스테 방송(09-18), 처칠의 체코 분할 규탄 및 제네바 리트비노프·네그린 여론전(09-21)",
+          "summary": "베르히테스가덴 비행(15일)과 트리에스테 방송(18일) 속 영·불 대중이 평화 타결을 환영한 반면, 처칠·더프 쿠퍼와 21일 제네바 리트비노프·네그린 연설을 계기로 유화 정책의 파탄을 경고하는 반격 여론이 본격 결집하기 시작했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-15-30",
+          "anchor": "#evt-1938-09-15-30",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-029",
+          "date": "1938-09-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "09-17 · 체코 국경경비대 자유군단 격퇴, 프라하 항전 시위 및 팔레스타인·중국 유격전",
+          "title": "체코 국경경비대 자유군단 격퇴 및 09-21 프라하 시민 '항전 요구' 시위, 독일 저항망 침체 및 팔레스타인·중국 항일 유격전 지속(09-15~21)",
+          "summary": "체코 국경경비대의 자유군단 격퇴와 21일 프라하 시민 '항전 요구' 시위가 23일 120만 총동원의 국내 정치적 원동력이 되었으나 30일 강대국 담합 앞에 꺾였고, 독일 저항망 침체 속에 팔레스타인·중국 항일 유격전은 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-17-29",
+          "anchor": "#evt-1938-09-17-29",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-410"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-026",
+          "date": "1938-09-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "09-18 · 체코 '베네시 선'·군수 기반 상실 확정, 영·불 방공 준비 및 일 제21군 집결",
+          "title": "체코 '베네시 선'·군수 기반 상실 위기 확정(09-18~21), 영·불 방공 긴급 준비 및 일본 화남 제21군 상륙 선단 집결 착수(09-19)",
+          "summary": "영·불 합동안 확정은 서방이 유럽 대륙 최고의 군수 공장군(스코다·ČKD)과 35~42개 사단급 체코군을 무혈로 독일 영향권에 넘겨주는 자충수가 되었고, 영·불 방공 긴급 준비와 일본 화남 제21군 상륙 선단 집결(19일)이 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-18-26",
+          "anchor": "#evt-1938-09-18-26",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-028",
+          "date": "1938-09-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "09-21 · 미 '1938년 뉴잉글랜드 대허리케인' 참사, 수데텐 난민 탈출 및 황허 15주차",
+          "title": "미국 '1938년 뉴잉글랜드 대허리케인' 대참사(09-21), 체코 수데텐 09-21 수락 직후 난민 탈출 본격화 및 중국 황허 대홍수 15주차 참상",
+          "summary": "9월 21일 뉴잉글랜드 대허리케인이 미국 연방 기상 관측·경보 체계 전면 개혁의 계기가 되었고, 같은 날 체코 굴복 직후 수데텐 난민 탈출이 본격화되며 9월 30일 15만~20만 명 난민 위기의 막이 올랐으며 황허 대홍수 15주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-21-28",
+          "anchor": "#evt-1938-09-21-28",
+          "origin_part": "1938-09_part3",
+          "linked_issues": [
+            "ISS-409",
+            "ISS-410",
+            "ISS-411"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-09-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.09 W4",
+      "date_range": "1938-09-22 ~ 1938-09-30",
+      "start_date": "1938-09-22",
+      "end_date": "1938-09-30",
+      "label": "1938년 9월 4주",
+      "spine_title": "뮌헨 협정 조인·유럽 대동원·톈자전 함락",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "소련",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-09-033",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 9월 29~30일 바트 고데스베르크 결렬과 '블랙 웬즈데이' 전쟁 직전 위기 끝에 조인된 역사적 뮌헨 협정",
+        "search_keywords": [
+          "Munich Agreement September 1938 Chamberlain Daladier Hitler Mussolini",
+          "Neville Chamberlain Peace for our time Heston September 30 1938",
+          "RMS Queen Elizabeth launch Clydebank September 27 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-09-031",
+          "date": "1938-09-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "유럽 뮌헨 위기 전쟁 초읽기 대동원(체코·불·영) 및 스페인 국제여단 전선 철수",
+          "summary": "9월 23일 체코 120만 총동원, 24일 프랑스 부분 동원, 27일 영국 본국함대 총동원 등 유럽의 대규모 군사 동원이 이어지며 독일의 10월 1일 기습 침공을 군사적으로 견제했다. 그러나 9월 30일 뮌헨 협정으로 체코 120만 대군은 단 한 발의 총성도 쏘지 못한 채 요새선에서 철수하는 비극을 맞았고, 스페인에서는 23~24일 에브로 국제여단이 전선에서 철수했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-22-31",
+          "anchor": "#evt-1938-09-22-31",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-032",
+          "date": "1938-09-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중일전쟁 장강 최강 요새 '톈자전' 함락, 허난 뤄산 점령 및 장시 완자링 산악전 서막",
+          "summary": "9월 22일 허난 뤄산이 점령된 데 이어 29일 장강 최강 요새 '톈자전(田家鎭)'이 함락되며 우한 동방 수로 방어선이 붕괴해 10월 25~27일 우한 함락을 결정짓는 중대 분수령이 되었다. 반면 25~30일 장강 남안 완자링 산악전에서는 일본 제106사단이 포위되며 최악의 전술적 위기에 빠졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-22-32",
+          "anchor": "#evt-1938-09-22-32",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-033",
+          "date": "1938-09-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "고데스베르크 결렬·'블랙 웬즈데이' 반전·'뮌헨 협정' 조인 및 국제연맹 대일 제재",
+          "summary": "9월 22~23일 바트 고데스베르크 회담 결렬과 28일 '블랙 웬즈데이'의 극적 반전 끝에 29~30일 역사적 '뮌헨 협정'과 영·독 평화 선언이 조인되고 폴란드의 테셴 최후통첩이 발송되었다. 이 협정은 유럽 전쟁을 불과 11개월 유예한 대가로 체코슬로바키아, 프랑스의 동유럽 동맹망, 소련의 서방 신뢰(1939년 독소불가침조약의 배경)를 한꺼번에 붕괴시켰으며, 같은 30일 국제연맹은 대일 제재 결의를 채택했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-22-33",
+          "anchor": "#evt-1938-09-22-33",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-09-034",
+          "date": "1938-09-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "09-22 · 체코 시로비 비상내각, 영 더프 쿠퍼 사임 결심, 일 우가키 사임 및 베리야 GUGB",
+          "title": "체코 '얀 시로비' 비상내각 출범(09-22), 영국 하원 09-28 환호·더프 쿠퍼 사임 결심(09-30), 일본 우가키 외상 사임(09-29) 및 소련 베리야 GUGB 장악(09-29)",
+          "summary": "체코 얀 시로비 비상내각 출범(22일)과 영국 하원 환호(28일)·더프 쿠퍼 사임 결심(30일) 속에, 29일 일본 우가키 외상 사임으로 중일전쟁 외교 종결 가능성이 영구히 닫혔고 같은 날 소련 베리야의 GUGB 장악이 대공포 종료와 베리야 체제 출범을 확정했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-22-34",
+          "anchor": "#evt-1938-09-22-34",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-039",
+          "date": "1938-09-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "09-22 · 체코 120만 항전과 09-30 굴복, 독일 '9월 쿠데타' 소멸 및 팔레스타인 대토벌",
+          "title": "체코 120만 항전 결의와 09-30 굴복, 독일 '9월 쿠데타' 최종 소멸(09-28) 및 팔레스타인 대봉기 정점·영국 대토벌 결정(09-22~30)",
+          "summary": "뮌헨 협정으로 유럽 전쟁 위기가 일시 봉합되면서 28일 독일 군부 '9월 쿠데타' 저항은 최종 소멸하고 체코의 120만 항전 결의도 30일 굴복으로 끝난 반면, 영국은 팔레스타인 아랍 대봉기를 전면 무력 진압할 정규군 여력을 되찾았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-22-39",
+          "anchor": "#evt-1938-09-22-39",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-037",
+          "date": "1938-09-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "09-23 · 영 '체인 홈' 5개소 24시간 전시 가동, '퀸 엘리자베스' 공학 및 '베네시 선' 이전",
+          "title": "영국 '체인 홈' 레이더 5개소 역사적 24시간 연속 전시 가동 돌입(09-23~24), '퀸 엘리자베스' 고속 대형 조선 공학(09-27) 및 체코 '베네시 선' 독일 이전 확정(09-30)",
+          "summary": "9월 23~24일 영국 체인 홈 레이더 5개소의 역사적 24시간 연속 전시 가동 돌입이 1940년 영국 본토 항공전 승리의 기술 초석이 되었고, 27일 퀸 엘리자베스 고속 조선 공학에 이어 30일 독일로 이전 확정된 체코 베네시 선은 1940년 서부전역 요새 돌파 교리의 실전 교보재가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-23-37",
+          "anchor": "#evt-1938-09-23-37",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412",
+            "ISS-413"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-035",
+          "date": "1938-09-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "09-26 · '블랙 웬즈데이' 파운드 $4.60대 폭락→'뮌헨 랠리' 반등 및 금괴 5.2억 달러 이동",
+          "title": "'블랙 웬즈데이(09-28)' 파운드 $4.60대 폭락·금값 147실링 패닉 → '뮌헨 랠리(09-29~30)' 다우존스 141.45 급반등 및 대서양 금괴 5.2억 달러 대이동",
+          "summary": "9월 28일 블랙 웬즈데이의 파운드 $4.60대 폭락·금값 147실링 패닉과 5.2억 달러 대미 금괴 대피는 미국 달러의 절대 안전자산 등극을 보여주었고, 29~30일 '뮌헨 랠리'(다우존스 141.45) 속에 독일은 체코 자산 흡수로 외환 압박을 일시 완화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-26-35",
+          "anchor": "#evt-1938-09-26-35",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412",
+            "ISS-414"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-040",
+          "date": "1938-09-26",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "09-26 · 히틀러 슈포르트팔라스트·체임벌린 BBC 연설 및 '우리 시대의 평화' 선전 극치",
+          "title": "히틀러 슈포르트팔라스트 연설(09-26)·체임벌린 '먼 나라 사람들' BBC 연설(09-27), 베를린 시민 반전 침묵(09-27) 및 09-30 '우리 시대의 평화' 선전 극치",
+          "summary": "히틀러 슈포르트팔라스트 연설(26일)·체임벌린 '먼 나라 사람들' BBC 연설(27일)·베를린 시민 반전 침묵(27일)에 이어 30일 '우리 시대의 평화' 선전이 절정에 달했으나, 5개월 반 뒤 프라하 무력 병합으로 산산조각 나며 영·불 여론이 대독 항전으로 반전되는 출발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-26-40",
+          "anchor": "#evt-1938-09-26-40",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412",
+            "ISS-414"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-036",
+          "date": "1938-09-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "09-27 · 영 'RMS 퀸 엘리자베스' 진수, 방독면 3,500만 개 배포 및 체코 '베네시 선' 양도",
+          "title": "영국 초대형 고속선 'RMS 퀸 엘리자베스' 진수(09-27), 영국 민방위 방독면 3,500만 개 긴급 배포·방공 참호 굴착(09-24~28) 및 체코 '베네시 선' 무혈 양도 확정(09-30)",
+          "summary": "9월 24~28일 영국 민방위 방독면 3,500만 개 긴급 배포·방공 참호 굴착과 27일 초대형 고속선 RMS 퀸 엘리자베스 진수는 영·불 군수산업이 전시 총력 증산 체제로 각성하는 전환점이 되었으나, 30일 체코 '베네시 선'의 무혈 양도가 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-27-36",
+          "anchor": "#evt-1938-09-27-36",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412",
+            "ISS-414"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-09-038",
+          "date": "1938-09-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "09-27 · 독일 유대인 변호사 면허 전면 박탈, 수데텐 15만~20만 난민 및 황허 16주차",
+          "title": "독일 '제5차 제국시민법 시행령' 유대인 변호사 면허 전면 박탈(09-27), 체코 수데텐 15만~20만 명 난민 대참사 개막(09-30) 및 중국 톈자전·황허 대홍수 16주차 참상",
+          "summary": "9월 27일 제5차 제국시민법 시행령으로 나치의 반유대 전문직 제거가 완결되었고, 30일 뮌헨 협정으로 쏟아진 체코 수데텐 15만~20만 난민은 나치 팽창이 낳은 첫 대규모 국경 강제 이주 참극이 되었으며 중국 톈자전·황허 대홍수 16주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-09.md#evt-1938-09-27-38",
+          "anchor": "#evt-1938-09-27-38",
+          "origin_part": "1938-09_part4",
+          "linked_issues": [
+            "ISS-412",
+            "ISS-414"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

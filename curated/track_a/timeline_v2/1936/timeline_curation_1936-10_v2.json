@@ -1,0 +1,792 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-10",
+  "doc_path": "content/track_a_timeline/1936/1936-10.md",
+  "source_digest_sha256": "63ae0395cdf39c76",
+  "total_source_events": 35,
+  "validation": {
+    "source_event_count": 35,
+    "covered_event_count": 35,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 12,
+    "tier2_count": 14,
+    "tier1_count": 9,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-10-W1",
+      "granularity": "week",
+      "date_badge": "1936.10 W1",
+      "date_range": "1936-10-01 ~ 1936-10-07",
+      "start_date": "1936-10-01",
+      "end_date": "1936-10-07",
+      "spine_title": "프랑코 국가원수 취임과 독일 2년제 시행",
+      "theaters": [
+        "유럽",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 10월 1일 프란시스코 프랑코 스페인 국가원수 공식 취임, 독일 2년 의무복무제 시행 및 10월 4일 런던 케이블 스트리트 전투",
+        "search_keywords": [
+          "Francisco Franco Burgos October 1 1936",
+          "Battle of Cable Street London October 4 1936",
+          "Jose Antonio Aguirre Basque Government 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-10-002",
+          "date": "1936-10-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "독일 국방군 2년 의무복무제 시행·36개 사단 완편 및 소련 '작전 X' 1차 출항",
+          "summary": "10월 1일 나치 독일 국방군(Wehrmacht)의 2년 의무복무제가 전면 시행되고 36개 사단 체제 완편이 개시되었으며, 10월 초 소련의 대스페인 비밀 원조 '작전 X' 1차 병기 수송선이 흑해에서 출항했다. 이로써 유럽 대륙에서는 독일의 2년제 정예 대군 완편이 현실화되었다. 동시에 지중해에서는 소련제 신형 기갑·항공 전력이 스페인 전선으로 이동하기 시작하며 유럽 군비 경쟁과 스페인 대리전의 화력 수위가 한 단계 격상되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-01-02",
+          "anchor": "#evt-1936-10-01-02",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-005",
+          "date": "1936-10-01",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프란시스코 프랑코 '스페인 국가원수 겸 전군 총사령관' 공식 취임",
+          "summary": "10월 1일 스페인 국민파의 프란시스코 프랑코 장군이 '스페인 국가원수 겸 전군 총사령관'으로 공식 취임했다. 기존의 국방평의회가 해산되고 국가기술위원회(Junta Técnica del Estado)가 출범하며 반란군 내부의 집단 군부 쿠데타 위원회 단계가 완전히 막을 내렸다. 이로써 1975년 11월 프랑코 사망까지 39년간 지속된 프랑코 1인 독재 신국가 체제가 공식 출범했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-01-05",
+          "anchor": "#evt-1936-10-01-05",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-009",
+          "date": "1936-10-01",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스 10·1 통화법 공포 및 이탈리아 리라 40.9% 대폭 평가절하",
+          "summary": "10월 1일 프랑스 '1936년 10월 1일 통화법'이 최종 공포된 데 이어 10월 5일 이탈리아가 리라(Lira)화를 약 40.9% 대폭 평가절하하고 강제 부동산 국채를 발행했다. 9월 말에서 10월 초에 걸쳐 유럽 대륙 주요 통화가 연쇄 평가절하되며 전간기 금본위제가 완전히 종식되었다. 이탈리아는 외환 붕괴를 일시 완화했으나 아우타르키 통제와 군사비 팽창이 겹쳐 만성적 원자재·외환 부족 구조에서 벗어나지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-01-09",
+          "anchor": "#evt-1936-10-01-09",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-10-001",
+          "date": "1936-10-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-01 · 스페인 오비에도 공방전 총공세(10-04)·마드리드 서남방/시구엔사 공세 재개",
+          "title": "스페인 내전: 아스투리아스 '오비에도 공방전(Siege of Oviedo)' 공화파 총공세 개시(10-04) 및 반란군 마드리드 서남방·시구엔사 공세 재개(10-05~07)",
+          "summary": "아스투리아스 오비에도에 대한 공화파 총공세 속에서도 반란군이 구원 가능성을 유지한 채 마드리드 서남방·북동방(시구엔사) 양면 압박을 재개(10-05~07)했다. 이로써 10월 중순~11월 초 수도 마드리드 공방전의 결정적 위기가 급속히 고조되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-01-01",
+          "anchor": "#evt-1936-10-01-01",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-006",
+          "date": "1936-10-01",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-01 · 스페인 의회 '바스크 자치헌장' 가결·아기레 바스크 자치정부 출범(10-07)",
+          "title": "스페인 제2공화국 의회 '바스크 자치헌장(Estatuto de Autonomía del País Vasco)' 최종 가결(10-01) 및 호세 안토니오 아기레 초대 바스크 자치정부(Euzkadi) 출범(10-07)",
+          "summary": "바스크 자치정부(Euzkadi)가 독자 바스크군 편성·화폐 발행·치안 유지를 통해 비스카야 중공업 지대(빌바오)에서 치열한 반프랑코 항전을 조직했다. 가톨릭 정당(PNV)이 공화국 편에 서서 싸움으로써 반란군의 '반종교 공산주의 대결' 선전 명분을 크게 흔들었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-01-06",
+          "anchor": "#evt-1936-10-01-06",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-007",
+          "date": "1936-10-04",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-04 · 영국 런던 '케이블 스트리트 전투' — 반파시스트 시민, BUF 행진 저지",
+          "title": "영국 런던 '케이블 스트리트 전투(Battle of Cable Street, 10-04)' — 반파시스트 시민·노동자, 오스왈드 모즐리 영국 파시스트 연합(BUF) 행진 물리적 저지",
+          "summary": "반파시스트 시민과 노동자가 오스왈드 모즐리의 영국 파시스트 연합(BUF) 행진을 물리적으로 저지하며 영국 내 파시즘 대중 운동이 결정적 타격을 입었다. 볼드윈 내각은 이를 계기로 정치 단체 준군사 제복 착용을 금지하는 '1936년 공공질서법'을 의회에 상정했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-04-07",
+          "anchor": "#evt-1936-10-04-07",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-128"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-004",
+          "date": "1936-10-05",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-05 · 중국 장제스 난징 긴급 귀환 — 중일 가와고에-장췬 교착 속 직접 담판 준비",
+          "title": "중국 장제스(蔣介石) 난징 긴급 귀환(10-05) — 중일 가와고에-장췬 회담 교착 속 대일 주권 수호 직접 담판 준비",
+          "summary": "중국 국민정부가 1935년 호-우메즈 협정 시기의 수동적 유화 노선에서 벗어나 대일 주권 방어선('최후 관두')을 분명히 긋기 시작하면서 일본의 외교적 화북 분리 공작이 한계에 봉착했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-05-04",
+          "anchor": "#evt-1936-10-05-04",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-008",
+          "date": "1936-10-05",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-05 · 영국 노동당 제36차 에든버러 전당대회 — 대스페인 불간섭 급선회·재무장 논의",
+          "title": "영국 노동당 제36차 에든버러 연례 전당대회(10-05~07) — 대스페인 불간섭 초기 가결 후 공화국 대표 연설로 급선회 및 대독 재무장 수용 논의 본격화",
+          "summary": "초기 대스페인 불간섭 가결 후 공화국 대표 연설을 계기로 기류가 급선회하며 영국 야당·노동계가 전면 반전·군축 노선에서 대독 재무장 수용과 대스페인 불간섭 비판으로 방향을 트는 중대한 정치적 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-05-08",
+          "anchor": "#evt-1936-10-05-08",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-129"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-003",
+          "date": "1936-10-07",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-07 · 소련, 런던 불간섭 위원회에 추축국 위반 고발·'협정 구속 해제' 경고 각서",
+          "title": "소련, 런던 국제 스페인 '불간섭 위원회'에 독일·이탈리아·포르투갈 위반 공식 고발 및 '협정 구속 해제' 경고 각서 제출(10-07)",
+          "summary": "런던 불간섭 위원회가 출범 한 달도 못 되어 추축국(독·이·포르투갈)과 소련 간 상호 폭로·선전장으로 전락했다. 소련은 이 각서로 10월 중순 이후 공개적·대규모 대스페인 군사 원조를 정당화하는 외교적 포석을 완비했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-07-03",
+          "anchor": "#evt-1936-10-07-03",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-10-W2",
+      "granularity": "week",
+      "date_badge": "1936.10 W2",
+      "date_range": "1936-10-08 ~ 1936-10-14",
+      "start_date": "1936-10-08",
+      "end_date": "1936-10-14",
+      "spine_title": "벨기에 중립 선언과 스페인 국제여단 창설",
+      "theaters": [
+        "유럽",
+        "지중해·중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 10월 14일 벨기에 레오폴드 3세 독자적 중립 선언 및 10월 10~14일 스페인 공화국 인민군·국제여단 창설·소련 T-26 전차 양륙",
+        "search_keywords": [
+          "King Leopold III of Belgium 1936",
+          "T-26 tank Spanish Civil War 1936",
+          "International Brigades Albacete October 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-10-010",
+          "date": "1936-10-10",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 공화국 '인민군' 창설(10-10)·소련 T-26 50대 양륙 및 '국제여단' 창설(10-14)",
+          "summary": "10월 10일 스페인 공화국이 정규 '인민군(Ejército Popular)' 창설 법령을 공포한 데 이어 10월 12~14일 소련 '작전 X' 1차 무기 수송선이 T-26 전차 50대를 카르타헤나에 양륙했고, 10월 14일 알바세테에서 '국제여단'이 공식 창설되었다. 정규군(인민군)·소련제 중화기(T-26 전차)·외국인 의용군(국제여단)이라는 3대 항전 축이 한 주 안에 동시 가동된 것이다. 이를 통해 공화국은 11월 초 마드리드 공방전에서 반란군의 단기 수도 점령 기도를 저지할 결정적 물적·조직적 기반을 마련했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-10-10",
+          "anchor": "#evt-1936-10-10-10",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-130",
+            "ISS-131"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-012",
+          "date": "1936-10-10",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "팔레스타인 아랍 4국 군주 중재 호소 및 6개월 팔레스타인 아랍 총파업 공식 종료(10-12)",
+          "summary": "10월 10~11일 아랍 4국 군주의 공동 중재 호소에 힘입어 10월 12일 6개월간 이어진 팔레스타인 아랍 총파업이 공식 종료되었다. 이로써 1936년 팔레스타인 아랍 대봉기 1단계가 마무리되고 11월 도착할 영국 왕립조사위원회(필 위원회)의 분할안 검토 국면으로 전환되었다. 그러나 1937년 필 위원회 분할 권고 이후 훨씬 격렬한 2단계 무장 봉기(1937~1939)가 재발해 영국의 중동 전략 부담은 다시 확대되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-10-12",
+          "anchor": "#evt-1936-10-10-12",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-130",
+            "ISS-131"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-013",
+          "date": "1936-10-14",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "벨기에 레오폴드 3세 국왕 '독자적 중립(독립 외교)' 전격 선언(10-14)",
+          "summary": "10월 14일 벨기에 국왕 레오폴드 3세가 '독자적 중립(독립 외교)'을 전격 선언하면서 1920년 프랑스-벨기에 군사협정이 사실상 종식되고 서유럽 집단안보에 치명적 균열이 생겼다. 마지노선 북단 이북의 벨기에 평원 전진 방어와 프랑스-벨기에 참모부 사전 공동 작전 계획에 의존하던 프랑스 육군의 대독 방어 전략이 근본적으로 붕괴되었다. 아르덴에서 덩케르크에 이르는 벨기에 국경선이 노출된 이 전략 딜레마는 1940년 5월 독일 서부 전역에서 영·불 연합군이 사전 협조 없이 대응해야 하는 치명적 약점으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-14-13",
+          "anchor": "#evt-1936-10-14-13",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-130"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-10-011",
+          "date": "1936-10-08",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-08 · 스페인 반란군 마드리드 외곽 30km 진입·시구엔사 고립 항전·오비에도 시가전",
+          "title": "스페인 내전: 반란군 마드리드 서남방 접근로 돌파(10-08~14), 시구엔사 대성당 고립 항전 및 오비에도 시가전 절정",
+          "summary": "반란군이 마드리드 서남방 접근로를 돌파해 수도 외곽 30km 권역에 진입하며 수도 공방전이 임박했고, 북부 오비에도 역시 공화파의 최후 공세를 간신히 버텨내며 구원 직전 단계에 도달했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-08-11",
+          "anchor": "#evt-1936-10-08-11",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-014",
+          "date": "1936-10-08",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-08 · 난징 장제스-가와고에 직접 담판 — 화북 특수화·공동 방공 요구 거부",
+          "title": "중국 난징 장제스(蔣介石)-가와고에 시게루(川越茂) 직접 담판(10-08) — 일본의 화북 특수화·공동 방공 요구 거부 및 주권 수호 원칙 천명",
+          "summary": "장제스가 일본의 화북 특수화와 공동 방공 요구를 거부하고 주권 수호 원칙을 천명하며 '가와고에-장췬 교섭'이 사실상 좌초되었다. 이는 관동군과 화북주둔군 강경파가 11월 쑤이위안 사변 등 무력 도발로 선회하는 배경이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-08-14",
+          "anchor": "#evt-1936-10-08-14",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-130"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-017",
+          "date": "1936-10-08",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-08 · 영국 노동당 전당대회 폐막(10-09) — 대스페인 공화국 무기 구매권 회복 요구",
+          "title": "영국 노동당 제36차 에든버러 전당대회 폐막(10-09) — 애틀리·그린우드, 체임벌린 대행 총리 면담 및 대스페인 추축국 위반 조사·공화국 무기 구매권 회복 요구 결의",
+          "summary": "애틀리와 그린우드가 체임벌린 대행 총리를 면담하고 추축국 위반 조사 및 공화국 무기 구매권 회복을 결의하며 영국 노동당이 10월 말 공식적인 대스페인 불간섭 반대 노선으로 전환하는 결정적 분기점이 형성되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-08-17",
+          "anchor": "#evt-1936-10-08-17",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-015",
+          "date": "1936-10-09",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-09 · 런던 불간섭 위원회 7시간 정면 충돌 — 포르투갈 국경 감시 제안 거부",
+          "title": "런던 국제 스페인 불간섭 위원회 7시간 정면 충돌(10-09) — 소련의 포르투갈 국경 감시 제안 거부 및 추축국-소련 상호 비난전 격화",
+          "summary": "위원회가 추축국의 스페인 개입을 통제할 의지와 능력이 없음이 재확인되었다. 소련은 10월 12일 콤소몰호 카르타헤나 양륙 개시와 10월 23일 마이스키 대사의 협정 구속 해제 선언으로 본격 개입 수순을 밟았다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-09-15",
+          "anchor": "#evt-1936-10-09-15",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-132"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-018",
+          "date": "1936-10-09",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-09 · 영·미·불 '금 결제 기술 협정' 발효(10-12~13) 및 체코 코루나 2차 평가절하",
+          "title": "영·미·불 3국 통화협정 후속 '금(Gold) 결제 기술 협정(Tripartite Gold Agreement)' 발표·발효(10-12~13) 및 체코슬로바키아 코루나 2차 평가절하 최종 확정(10-09)",
+          "summary": "3국 통화협정 후속 금 결제 기술 협정으로 대공황 금융 혼란을 수습하는 미·영·불 서방 민주주의 3대국 중심의 금융 협력 체제가 실무적으로 완성되었다. 이는 통제경제·청산협정으로 고립된 독일·이탈리아 추축국 경제 블록과의 구조적 대비를 더욱 선명하게 만들었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-09-18",
+          "anchor": "#evt-1936-10-09-18",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-127",
+            "ISS-130",
+            "ISS-132"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-016",
+          "date": "1936-10-10",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-10 · 오스트리아 슈슈니크 총리, 보국단(Heimwehr) 전격 해산·조국전선 단일 지배",
+          "title": "오스트리아 쿠르트 슈슈니크(Kurt Schuschnigg) 총리, 보국단(Heimwehr) 전격 해산 및 '조국전선(Vaterländische Front)' 단일 지배 확립(10-10)",
+          "summary": "슈슈니크가 국내 우파 경쟁 세력을 제거하고 권력을 집중했으나 나치 합병에 무력으로 대항해 온 반나치 준군사 조직(보국단)이 해체되었다. 이탈리아의 보증마저 약화되면서 1938년 3월 안슐루스 위기 시 오스트리아의 국내외 방어 기반은 오히려 취약해졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-10-16",
+          "anchor": "#evt-1936-10-10-16",
+          "origin_part": "1936-10_part1",
+          "linked_issues": [
+            "ISS-130",
+            "ISS-131"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-10-W3",
+      "granularity": "week",
+      "date_badge": "1936.10 W3",
+      "date_range": "1936-10-15 ~ 1936-10-21",
+      "start_date": "1936-10-15",
+      "end_date": "1936-10-21",
+      "spine_title": "독일 4개년 법령과 홍군 3대 주력 합류",
+      "theaters": [
+        "유럽",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 10월 18일 나치 독일 '제2차 4개년 계획 실행 법령' 공포·괴링 임명 및 10월 20~21일 치아노 베를린 방문 독·이 회담 개시",
+        "search_keywords": [
+          "Hermann Goering Four Year Plan 1936",
+          "Galeazzo Ciano Berlin October 1936 Hitler",
+          "Chinese Red Army Long March 1936 Huining"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-10-021",
+          "date": "1936-10-15",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 홍군 3대 주력(제1·2·4방면군) 대합류 최종 마감(10-21~22) 및 닝샤 전역 준비",
+          "summary": "10월 21일 장타이바오 접촉과 10월 22일 완결로 중국공산당 3대 주력 홍군(합산 약 7만~8만 명 규모 추산)이 싼간닝 일대에 최종 집결하며 항일·국공합작 협상과 향후 대일전쟁의 핵심 군사 기반이 보존되었다. 중공이 닝샤 전역을 준비하는 가운데 국민정부 중앙군의 포위 압박이 맞물리며 긴장이 고조되었다. 이에 위기감을 느낀 장제스는 10월 22일 직접 시안으로 날아가 장쉐량과 양후청에게 공산군 토벌을 독촉하게 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-15-21",
+          "anchor": "#evt-1936-10-15-21",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-134"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-026",
+          "date": "1936-10-18",
+          "cat": "경제·무역·금융·자원 (군수산업 연계)",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "나치 독일 '제2차 4개년 계획 실행 법령' 공포 및 헤르만 괴링 전권위원 임명(10-18)",
+          "summary": "10월 18일 나치 독일이 '제2차 4개년 계획 실행 법령'을 공포하고 헤르만 괴링을 전권위원에 임명하며 전시 자급자족(아우타르키)·군수 총동원 체제로 전환했다. 이로써 정통 금융·무역 관료인 샤흐트(1937년 11월 경제장관 사임)의 경제 주도권이 사실상 종언을 고했다. 나치 독일 경제는 평시 시장·수출 체제에서 벗어나 1940년 전후 유럽 전면전을 목표로 한 군수산업 국가 총동원 체제로 돌이킬 수 없이 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-18-26",
+          "anchor": "#evt-1936-10-18-26",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-134",
+            "ISS-135"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-022",
+          "date": "1936-10-20",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "이탈리아 치아노 외무장관 베를린 공식 방문 및 독·이 회담 개시(10-20~21)",
+          "summary": "10월 20~21일 이탈리아 외무장관 갈레아초 치아노가 베를린을 공식 방문해 독·이 회담을 개시하고 '로마-베를린 추축'의 토대가 될 10월 의정서 타결에 돌입했다. 불과 1~2년 전인 1934~1935년 오스트리아 문제를 두고 대립하던 나치 독일과 파시스트 이탈리아가 전략적 제휴로 급선회한 것이다. 이 회담은 유럽 질서 재편을 향한 실질적 정치 블록인 로마-베를린 추축을 공식 출범시키는 결정적 분수령이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-20-22",
+          "anchor": "#evt-1936-10-20-22",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-10-019",
+          "date": "1936-10-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-15 · 시구엔사 함락·오비에도 90일 구원 돌파(10-17)·마드리드 외곽 30km 돌파",
+          "title": "스페인 내전: 시구엔사 대성당 함락(10-15), 오비에도 90일 공방전 구원 돌파(10-17) 및 반란군 일레스카스(10-18)·나발카르네로(10-21) 연속 점령 — 마드리드 외곽 30km 돌파",
+          "summary": "북부 아스투리아스 오비에도 구원으로 공화파의 북부 통합 기도가 좌절되고 병력이 고착되었다. 중부에서는 반란군이 일레스카스(10-18)와 나발카르네로(10-21)를 연속 점령하며 마드리드가 3주 이내 함락될 것이라는 관측이 유럽 전역에 확산되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-15-19",
+          "anchor": "#evt-1936-10-15-19",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-134"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-020",
+          "date": "1936-10-15",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-15 · 스페인 공화국 인민군 '전시 정치위원' 제도 발족·국제여단 편성 가속",
+          "title": "스페인 공화국 인민군 '전시 정치위원(Comisariado de Guerra)' 제도 공식 발족(10-15~16) 및 소련 '작전 X' 장비·국제여단 초기 대대 실전 편성 가속",
+          "summary": "구 정규군 장교에 대한 민병대의 불신을 해소하고 정규군 규율을 관철하는 전시 정치위원 제도가 발족했다. 이 조치와 소련 장비·국제여단 실전 편성은 10월 28~29일 SB-2 첫 출격·세세냐 T-26 반격과 11월 8일 제11국제여단 마드리드 투입으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-15-20",
+          "anchor": "#evt-1936-10-15-20",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-134"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-023",
+          "date": "1936-10-15",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-15 · 스탈린 대스페인 공산당 공개 연대 전보 공표 및 포르투갈 감시안 좌절",
+          "title": "이오시프 스탈린 대스페인 공산당 공개 연대 전보 《프라우다》 공표(10-15) 및 런던 불간섭 위원회 소련 포르투갈 감시안 좌절",
+          "summary": "스탈린의 공개 연대 전보가 《프라우다》에 공표되면서 소련의 대스페인 개입이 극비 군수 수송 단계에서 공식적·정치적 연대 선언 단계로 격상되어 스페인 내전의 국제 이념 대리전 성격이 완전히 굳어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-15-23",
+          "anchor": "#evt-1936-10-15-23",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-134"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-025",
+          "date": "1936-10-19",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-19 · 스페인 아사냐 대통령, 마드리드 이탈 및 바르셀로나 거처 이전",
+          "title": "스페인 제2공화국 대통령 마누엘 아사냐(Manuel Azaña), 마드리드 이탈 및 바르셀로나 거처 이전(10-19)",
+          "summary": "공화국 대통령과 중앙내각(향후 발렌시아 이전)·마드리드 방어위원회 간의 물리적·정치적 괴리가 심화되었고, 반란군 선전전은 이를 '공화국 수뇌부의 수도 포기'로 적극 악용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-19-25",
+          "anchor": "#evt-1936-10-19-25",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-024",
+          "date": "1936-10-20",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-20 · 영국 볼드윈 총리, 에드워드 8세 첫 단독 알현 — '퇴위 위기' 본격 개막",
+          "title": "영국 스탠리 볼드윈(Stanley Baldwin) 총리, 국왕 에드워드 8세(Edward VIII) 포트 벨베데레 첫 단독 알현(10-20) — '에드워드 8세 퇴위 위기' 헌정 갈등 본격 개막",
+          "summary": "나치 독일 4개년 계획 선포와 독·이 추축 형성이라는 유럽 안보 격변의 한복판에서 영국 내각과 의회의 정치적 주의력이 두 달 가까이 국왕 퇴위 헌정 위기에 집중·분산되는 구조적 요인이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-20-24",
+          "anchor": "#evt-1936-10-20-24",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-10-W4",
+      "granularity": "week",
+      "date_badge": "1936.10 W4",
+      "date_range": "1936-10-22 ~ 1936-10-31",
+      "start_date": "1936-10-22",
+      "end_date": "1936-10-31",
+      "spine_title": "로마-베를린 추축과 일·독 방공 가조인",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 10월 23일 독·이 '10월 비밀 의정서' 서명 및 독·일 방공협정 베를린 가조인, 10월 30일 독일 콘도르 군단 창설 승인",
+        "search_keywords": [
+          "Galeazzo Ciano Adolf Hitler Berchtesgaden October 1936",
+          "Legion Condor Spanish Civil War 1936",
+          "Bakr Sidqi Iraq coup 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-10-029",
+          "date": "1936-10-23",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "독·이 '10월 비밀 의정서(9개항)' 서명(10-23) 및 에티오피아 제국 승인 — 로마-베를린 추축 출범",
+          "summary": "10월 23일 독일과 이탈리아가 9개항의 '10월 비밀 의정서(October Protocols)'에 정식 서명하고 이튿날 히틀러가 이탈리아령 에티오피아 제국을 공식 승인했다. 이로써 제1차 세계대전 이후 영국과 프랑스가 유지해 온 스트레사 전선과 로카르노 체제의 유럽 세력균형이 완전히 해체되었다. 제2차 세계대전 유럽 추축국 동맹의 핵심 기축인 '로마-베를린 추축(Rome-Berlin Axis)'이 실질적으로 출범한 것이다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-23-29",
+          "anchor": "#evt-1936-10-23-29",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-138"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-030",
+          "date": "1936-10-23",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "독일-일본 '방공협정(Anti-Comintern Pact)' 및 비밀 부속협정 베를린 가조인(10-23)",
+          "summary": "10월 23일 베를린에서 독일과 일본이 '방공협정(Anti-Comintern Pact)' 및 비밀 부속협정에 가조인했다. 정확히 같은 날 베를린에서 독·이 10월 의정서 서명과 독·일 방공협정 가조인이 동시에 완결된 것이다. 이로써 유럽(독일·이탈리아)과 동아시아(일본)의 현상 타파 3대 강국을 연결하는 '베를린-로마-도쿄 반공·팽창 네트워크'의 외교적 골격이 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-23-30",
+          "anchor": "#evt-1936-10-23-30",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-136",
+            "ISS-138"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-027",
+          "date": "1936-10-28",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 소련 SB-2 첫 출격·세세냐 T-26 반격전 및 독일 '콘도르 군단' 창설 승인(10-30)",
+          "summary": "10월 28일 소련제 SB-2 폭격기 첫 실전 출격과 10월 29일 세세냐(Seseña) T-26 전차 반격전에 맞서 10월 30일 독일이 '콘도르 군단(Legion Condor)' 창설을 최종 승인했다. 세세냐 반격은 전술적 지형 탈환에는 실패했으나 반란군의 마드리드 남부 진격 속도를 둔화시키고 소련 기갑·항공 화력의 실체를 드러냈다. 이에 대응한 독일의 콘도르 군단 창설로 스페인 내전은 독일·이탈리아·소련 3국의 최신 무기 실전 시험장으로 전면 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-28-27",
+          "anchor": "#evt-1936-10-28-27",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-136",
+            "ISS-137"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-10-028",
+          "date": "1936-10-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-22 · 홍군 '장타이바오 대합류'·대장정 완결 및 장제스 시안·뤄양 '초공' 독려",
+          "title": "중국 국공내전: 홍군 '장타이바오(將台堡) 대합류' 및 2년 대장정 완결(10-22), 제4방면군 황하 도하('서노군' 고립 발단, 10-24~25) 및 장제스 시안·뤄양 '초공(剿共)' 독려(10-22~31)",
+          "summary": "제4방면군 황하 도하('서노군' 고립 발단, 10-24~25)와 3대 주력 합류로 중공의 군사적 생존이 확보되었다. 반면 시안·뤄양에서 강경 '초공'을 강요한 장제스와 항일을 요구한 장쉐량·양후청의 정면 충돌은 불과 6주 뒤 12월 12일 시안사변 폭발의 결정적 갈등을 형성했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-22-28",
+          "anchor": "#evt-1936-10-22-28",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-136",
+            "ISS-137"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-034",
+          "date": "1936-10-22",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-22 · 스페인 공화국 '모스크바 금' 약 510톤(7,800상자) 카르타헤나 비밀 선적·출항",
+          "title": "스페인 제2공화국 '모스크바 금(Oro de Moscú)' 약 510톤(7,800상자) 카르타헤나 비밀 선적 및 소련 이송 출항(10-22~25)",
+          "summary": "스페인 공화국은 이 금 예치금을 담보로 1936~1938년 소련제 항공기·전차·화포·탄약과 외환을 조달해 2년 반 이상 항전을 지속했다. 그러나 고가 무기 단가·환율 산정·수송비 공제 속에 1938년 중반 전액 소진되어 내전 종결 후 스페인 중앙은행 금 준비고가 고갈되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-22-34",
+          "anchor": "#evt-1936-10-22-34",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-137"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-031",
+          "date": "1936-10-23",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-23 · 소련 마이스키 대사, 런던 불간섭 위원회 '협정 구속 해제' 최종 선언",
+          "title": "소련 주영 대사 이반 마이스키(Ivan Maisky), 런던 불간섭 위원회 '협정 구속 해제' 최종 선언(10-23) 및 위원회 기능 마비(10-28)",
+          "summary": "10월 28일 위원회 기능이 마비되면서 런던 불간섭 협정은 서방 민주국(영·불)의 스페인 공화국 무기 금수만 유지하고 추축국과 소련의 대규모 군사 개입은 전혀 통제하지 못하는 기형적 '비대칭 금수 체제'로 완전히 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-23-31",
+          "anchor": "#evt-1936-10-23-31",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-138"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-033",
+          "date": "1936-10-26",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "10-26 · 영국 심프슨 가이혼 판결(10-27)·노동당 불간섭 철회(10-28)·리벤트로프 부임",
+          "title": "영국: 월리스 심프슨 입스위치 법원 가이혼 판결(10-27), 노동당·TUC 대스페인 불간섭 지지 공식 철회(10-28) 및 독일 리벤트로프 신임 주영 대사 부임(10-26)",
+          "summary": "리벤트로프 신임 주영 독일 대사가 부임한 가운데 영국 내각은 국왕 퇴위 헌정 위기 관리에 몰두하며 야당 노동당·TUC의 불간섭 지지 공식 철회에도 대스페인 불간섭과 대독 유화 기조를 계속 고수했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-26-33",
+          "anchor": "#evt-1936-10-26-33",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-136"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-032",
+          "date": "1936-10-29",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-29 · 이라크 '바크르 시드키 군사 쿠데타' — 현대 아랍 세계 최초의 군사 정변",
+          "title": "이라크 '바크르 시드키(Bakr Sidqi) 군사 쿠데타'(10-29) — 현대 아랍 세계 최초의 군사 정변 및 히크마트 술라이만 내각 수립",
+          "summary": "히크마트 술라이만 내각을 수립한 현대 아랍 국가 사상 최초의 군사 쿠데타로 이후 중동 정치에 군부 개입 전통을 열었다. 시드키 암살(1937년 8월) 이후 반영·친추축 범아랍 장교단('황금의 4인방')이 대두해 1941년 친독 라시드 알리 쿠데타와 영국-이라크 전쟁으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-29-32",
+          "anchor": "#evt-1936-10-29-32",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-136",
+            "ISS-137",
+            "ISS-138"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-10-035",
+          "date": "1936-10-30",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "10-30 · 스페인 국민파·추축국 공군 헤타페·마드리드 시가지 본격 폭격",
+          "title": "스페인 내전: 국민파·추축국 공군 헤타페(Getafe) 및 마드리드 시가지 본격 폭격(10-30) — 수도 공방전 민간인 대량 공습의 서막",
+          "summary": "헤타페·마드리드 공습 사진과 희생 어린이 보도가 런던·파리·뉴욕 언론에 대대적으로 타전되며 국제 반파시스트 여론을 격앙시켰다. 이 공습은 1937년 4월 게르니카 폭격과 제2차 세계대전 도시 전략폭격의 선구적 참극으로 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-10.md#evt-1936-10-30-35",
+          "anchor": "#evt-1936-10-30-35",
+          "origin_part": "1936-10_part2",
+          "linked_issues": [
+            "ISS-133",
+            "ISS-137",
+            "ISS-138"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

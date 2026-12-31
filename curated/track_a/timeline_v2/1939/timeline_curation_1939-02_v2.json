@@ -1,0 +1,844 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-02",
+  "source_doc_path": "content/track_a_timeline/1939/1939-02.md",
+  "source_digest_sha256": "b302fc5f49c0b099",
+  "generated_at": "2026-12-29T11:58:36Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 14,
+      "tier_1": 10
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-02-W1",
+      "granularity": "week",
+      "date_badge": "1939.02 W1",
+      "date_range": "1939-02-01 ~ 1939-02-07",
+      "start_date": "1939-02-01",
+      "end_date": "1939-02-07",
+      "spine_title": "영·불 연대 복원과 U-235 규명",
+      "theaters": [
+        "유럽",
+        "중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 2월 1일 영국 내각의 대륙 군사 공약 비준과 2월 6일 체임벌린의 하원 연설로 영·불 군사동맹 체제가 실질적으로 복원되었다.",
+        "recommended_subject": "1939년 2월 6일 체임벌린 하원 '영·불 연대' 연설, 남프랑스 아르젤레스 스페인 난민 수용소 또는 프린스턴 닐스 보어",
+        "search_keywords": [
+          "Neville Chamberlain House of Commons February 1939",
+          "Spanish Republican refugees Argeles-sur-Mer February 1939",
+          "Niels Bohr Princeton 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-02-001",
+          "date": "1939-02-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 헤로나 함락·공화국군 전면 월경, 메노르카 중재 및 일본 하이난섬 발진",
+          "summary": "2월 4일 스페인 헤로나가 함락되고 발세키요 공세가 종료된 데 이어, 2월 5일 공화국군이 프랑스로 전면 월경하면서 카탈루냐 전역은 사실상 종결되었다. 2월 7일에는 영국 순양함 HMS 데번셔가 메노르카섬의 무혈 항복을 중재해 이탈리아의 지중해 요새화 시도를 차단했다. 같은 주 동아시아에서는 일본군이 하이난섬 상륙을 향해 발진하며 동남아 남진 위기의 첫 신호탄을 쏘아 올렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-01",
+          "anchor": "#evt-1939-02-01-01",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-002",
+          "date": "1939-02-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 대륙 군사 공약 비준·체임벌린 '영·불 연대' 천명 및 무솔리니 '바다로의 행진'",
+          "summary": "2월 1일 영국 내각의 대륙 군사 공약 비준과 2월 6일 체임벌린 총리의 하원 '영·불 연대' 공식 천명으로 영·불 군사동맹 체제가 실질적으로 복원되었다. 반면 소련의 대헝가리 단교(02-02)와 무솔리니의 2월 4일 '바다로의 행진' 비밀 연설은 유럽이 돌이킬 수 없는 진영 대결로 굳어졌음을 확정지었다. 같은 주 2월 7일에는 런던에서 팔레스타인 원탁회의가 개막하며 중동 현안 협상도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-02",
+          "anchor": "#evt-1939-02-01-02",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-006",
+          "date": "1939-02-04",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "프린스턴 보어 'U-235' 핵분열 동위원소 규명 및 미 해군 XAF 레이더 실전 평가",
+          "summary": "2월 4~7일 프린스턴에서 닐스 보어가 우라늄-235(U-235)를 핵분열의 핵심 동위원소로 규명해 《피지컬 리뷰》에 투고했고, 파리에서는 졸리오-퀴리 연구진이 2차 중성자 실험에 돌입했다. 이로써 원자폭탄과 원자로 개발을 향한 두 가지 과학적 열쇠가 동시에 열리게 되었다. 한편 미 해군 전함 USS 뉴욕에서는 XAF 함상 레이더의 실전 평가가 개시되어 태평양 전쟁 미 해군 야간·대공전 우위의 기술적 출발점을 놓았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-04-06",
+          "anchor": "#evt-1939-02-04-06",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-464",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-02-004",
+          "date": "1939-02-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "02-01 · 영국 통화·은행권 법안 상정 및 독일 루블리-볼타트 계획 타진",
+          "summary": "영란은행 금을 시가 재평가하는 영국 '통화 및 은행권 법안'이 상정·2독회 통과(02-01~06)되며 개전 직전 금 집중과 전시 외환통제의 법적 초석이 마련되었다. 독일의 '루블리-볼타트 계획' 타진(02-02~04)은 나치 유대인 정책의 마지막 외교적 위장막으로 남았고 뉴욕 다우는 143~145선에서 횡보했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-04",
+          "anchor": "#evt-1939-02-01-04",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-005",
+          "date": "1939-02-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "02-01 · 미·불 555~615기 군용기 계약 타결 임박·영국 국방공채 8억 파운드 확대",
+          "summary": "프랑스의 6,500만 달러 규모 대미 군용기(555~615기) 계약이 최종 타결 단계에 진입(02-01~07)하고 영국이 대륙 파병 육군 증강과 국방공채 8억 파운드 확대에 착수(02-01)했다. 독일에서는 Z 계획 강철 배정 충돌이 벌어지며 서방과 추축 간 본격적인 장기 총력전 생산 경쟁이 가시화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-05",
+          "anchor": "#evt-1939-02-01-05",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-007",
+          "date": "1939-02-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "02-01 · 피레네 '라 레티라다' 절정·남프랑스 해변 수용소 비극 및 반유대 단속",
+          "summary": "피레네 대탈출이 절정에 달하며 남프랑스 아르젤레스·생시프리앵 해변 노천 수용소의 참상(02-01~07)이 개막해 민주 진영의 난민 대응 실패를 드러냈다. 독일의 2월 1일 반유대 단속 개시로 유대인의 일상 생존 공간이 지워졌고 중국 황허 33주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-07",
+          "anchor": "#evt-1939-02-01-07",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-008",
+          "date": "1939-02-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "02-01 · 스페인 공화파 망명·IRA 런던 지하철 테러·킨더트란스포르트 3,500명+ 돌파",
+          "summary": "카탈루냐 함락으로 스페인 공화파가 남프랑스로 망명하고 중남부 최후 항전을 준비하는 가운데 IRA의 런던 지하철 테러(02-03)가 발생했다. 중유럽 킨더트란스포르트 구출 인원이 3,500~4,000명을 돌파하고 허베이 기중 팔로군의 반소탕 유격전도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-01-08",
+          "anchor": "#evt-1939-02-01-08",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-003",
+          "date": "1939-02-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "02-04 · 유고 스토야디노비치 경질·중국 국방최고위원회 성립·아사냐 망명",
+          "summary": "유고슬라비아 친추축 총리 스토야디노비치가 전격 경질되고 츠베트코비치 내각이 출범(02-04~05)해 발칸 친추축 일변도에 제동이 걸렸으나 이탈리아의 4월 알바니아 침공을 재촉했다. 스페인 피게레스 최후 의회(02-01)·아사냐 망명(02-05)에 이어 2월 7일 중국 국방최고위원회가 정식 성립하며 장제스 전시 총통수 체제가 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-04-03",
+          "anchor": "#evt-1939-02-04-03",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463",
+            "ISS-464",
+            "ISS-465"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-009",
+          "date": "1939-02-06",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "02-06 · 체임벌린 연대 심리전·무솔리니 결속 연설·루스벨트 언론 반격전",
+          "summary": "체임벌린의 하원 '영·불 연대' 천명(02-06)이 양국 대중의 전시 연대 의식을 회복시킨 가운데 무솔리니의 내부 결속(02-04)과 루스벨트의 \"국경은 라인강\" 언론 반격전(02-03)이 맞물렸다. 이로써 미국과 이탈리아 양 진영 모두에서 유럽 대전 임박 인식이 기정사실화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-06-09",
+          "anchor": "#evt-1939-02-06-09",
+          "origin_part": "1939-02_part1",
+          "linked_issues": [
+            "ISS-463"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-463",
+        "ISS-464",
+        "ISS-465"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-02-W2",
+      "granularity": "week",
+      "date_badge": "1939.02 W2",
+      "date_range": "1939-02-08 ~ 1939-02-14",
+      "start_date": "1939-02-08",
+      "end_date": "1939-02-14",
+      "spine_title": "하이난섬 상륙과 비스마르크 진수",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 2월 14일 진수된 독일 초대형 전함 비스마르크와 나흘 앞서 감행된 일본군의 하이난섬 기습 상륙.",
+        "recommended_subject": "1939년 2월 14일 독일 전함 비스마르크 진수식, 일본군 하이난섬 상륙 또는 록히드 XP-38 대륙 횡단 비행",
+        "search_keywords": [
+          "Launch of German battleship Bismarck February 14 1939",
+          "Japanese invasion of Hainan Island February 1939",
+          "Lockheed XP-38 Lightning February 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-02-010",
+          "date": "1939-02-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 하이난섬 기습 상륙·스페인 카탈루냐 종결 및 독일 전함 '비스마르크' 진수",
+          "summary": "2월 10~14일 일본군이 중국 하이난섬에 기습 상륙해 하이커우와 싼야를 점령하면서, 중일전쟁은 서방 동남아 식민지 안보와 정면으로 충돌하는 새 국면에 들어섰다. 유럽에서는 스페인 카탈루냐 전역의 완전 종결(02-08~10)과 메노르카 항복(02-08~09)이 이어졌다. 2월 14일 독일 초대형 전함 '비스마르크'가 진수되며 추축국의 육·해군 우위 과시가 정점에 달했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-10-10",
+          "anchor": "#evt-1939-02-10-10",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-467",
+            "ISS-468"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-011",
+          "date": "1939-02-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "히틀러-투카 체코 해체 비밀 회담, 하이난섬 항의 파동 및 교황 비오 11세 선종",
+          "summary": "2월 12일 베를린에서 열린 히틀러와 슬로바키아 분리주의자 투카의 비밀 회담은 뮌헨 협정 체제를 산산조각 낼 3월 프라하 침공의 직접 정치 공작을 시동시켰다. 앞서 2월 10일 교황 비오 11세가 선종한 데 이어 영·불의 프랑코 정권 승인 움직임도 한층 빨라졌다. 같은 주 일본의 하이난섬 점령을 둘러싼 미·영·불의 항의 파동(02-10~14)은 동아시아와 유럽의 추축 위협이 하나의 전선으로 이어졌음을 각인시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-10-11",
+          "anchor": "#evt-1939-02-10-11",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-467",
+            "ISS-468"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-015",
+          "date": "1939-02-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "《네이처》 '핵분열' 원논문 공식 출판·XP-38 대륙 횡단 및 비스마르크 진수",
+          "summary": "2월 11일 마이트너와 프리슈의 역사적인 '우라늄 핵분열(Nuclear Fission)' 원논문이 《네이처》에 공식 출판되었고, 같은 날 미국의 록히드 XP-38이 7시간 2분 만에 대륙 횡단 기록 비행에 성공했다. 사흘 뒤 독일 전함 '비스마르크'의 진수(02-14)와 카리브해 XAF 레이더 시험까지 겹치며, 제2차 세계대전을 지배할 원자력·고속 장거리 항공력·초대형 전함·함상 레이더 등 4대 첨단 기술 축이 한 주 안에 나란히 공개 무대에 올랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-11-15",
+          "anchor": "#evt-1939-02-11-15",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-468"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-02-016",
+          "date": "1939-02-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "02-08 · 남프랑스 45만~50만 난민 참상·스페인 정치적 책임법·독일 징용령",
+          "summary": "남프랑스 해변 수용소에서 45만~50만 스페인 난민 참상(02-08~14)이 절정에 달하고 프랑코가 소급 보복을 법제화한 '정치적 책임법'(02-09)을 공포했다. 일본 하이난섬 상륙의 민간인 피해와 독일의 무기한 강제노동 징용령(02-13)도 이어지며 전시 탄압·강제노동 틀이 굳어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-08-16",
+          "anchor": "#evt-1939-02-08-16",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-467"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-013",
+          "date": "1939-02-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "02-09 · 영국 통화·은행권 법안 하원 통과 및 일본 하이난섬 전략자원 확보",
+          "summary": "영국 하원이 통화 및 은행권 법안을 통과(02-09)시키고 파운드화가 $4.68대에 안착하며 영국의 금융 방어선이 확고해졌고 뉴욕 다우는 143~145선에서 횡보했다. 반면 일본의 하이난섬 전략자원 확보(02-10~14)와 독일의 중앙은행 완전 장악은 추축국의 전시 자급·약탈 경제를 고도화했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-09-13",
+          "anchor": "#evt-1939-02-09-13",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-017",
+          "date": "1939-02-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "02-10 · 하이난섬 충야 유격전 개시·네그린 중남부 귀환·킨더트란스포르트 4,000명+",
+          "summary": "일본 점령 직후 하이난섬에서 충야 항일독립대가 오지산 유격전(02-10~14)을 개시해 일본의 섬 내륙 완전 장악을 저지했고, 스페인에서는 네그린이 중남부로 귀환(02-09~10)했다. 킨더트란스포르트 구출 인원이 4,000명을 돌파하며 3월 체코 침공 직전 구출 속도가 빨라졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-10-17",
+          "anchor": "#evt-1939-02-10-17",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-467",
+            "ISS-468"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-012",
+          "date": "1939-02-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "02-13 · 독일 괴링 무기한 강제노동 징용령·헝가리 임레디 총리 위기",
+          "summary": "괴링이 2월 13일 무기한 강제노동 징용령을 공포하며 독일의 평시 노동시장이 완전히 해체되었고, 헝가리에서는 임레디 총리가 유대계 혈통 폭로 위기(02-13~14)에 몰렸다. 스페인에서는 프랑코의 정치적 책임법(02-09)과 함께 중남부 공화국 내부의 카사도 음모가 태동했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-13-12",
+          "anchor": "#evt-1939-02-13-12",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466",
+            "ISS-468"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-014",
+          "date": "1939-02-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "02-14 · 비스마르크 진수·미국 YP-38 양산 결정·미·불 군용기 계약 직전",
+          "summary": "독일의 무기한 강제노동령(02-13)과 비스마르크 진수(02-14)에 맞서, 미국은 YP-38 양산을 결정(02-11)하고 미·불 555~615기 군용기 계약이 서명 직전 단계에 도달했다. 이는 1939년 상반기 전 세계 군수경제가 이미 완전한 준전시 체제에 진입했음을 보여 주었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-14-14",
+          "anchor": "#evt-1939-02-14-14",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-018",
+          "date": "1939-02-14",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "02-14 · 비스마르크 배수량 은폐 진수·바티칸 외교전·하이난섬 기만 해명",
+          "summary": "독일이 비스마르크 진수식(02-14)에서 배수량을 은폐하며 대영 패권을 과시하고 일본이 하이난섬 '일시 점령' 기만 선전(02-10~14)을 펼치자 추축국의 조약 준수 약속이 허구임이 드러났다. 교황 비오 11세 선종 직후 미발표 반파시스트 연설 은폐를 둘러싼 바티칸 외교전(02-10)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-14-18",
+          "anchor": "#evt-1939-02-14-18",
+          "origin_part": "1939-02_part2",
+          "linked_issues": [
+            "ISS-466"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-466",
+        "ISS-467",
+        "ISS-468"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-02-W3",
+      "granularity": "week",
+      "date_badge": "1939.02 W3",
+      "date_range": "1939-02-15 ~ 1939-02-21",
+      "start_date": "1939-02-15",
+      "end_date": "1939-02-21",
+      "spine_title": "영국 국방공채 확대와 핵분열 논문 완성",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 2월 21일 진수된 영국 신형 전함 HMS 킹 조지 5세와 전날 뉴욕 매디슨 스퀘어 가든을 뒤흔든 번드 집회 파문.",
+        "recommended_subject": "1939년 2월 21일 HMS 킹 조지 5세 진수식, 2월 20일 뉴욕 매디슨 스퀘어 가든 친나치 번드 집회 또는 USS 뉴욕 XAF 레이더",
+        "search_keywords": [
+          "HMS King George V launch February 21 1939",
+          "German American Bund Madison Square Garden February 1939",
+          "USS New York XAF radar 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-02-021",
+          "date": "1939-02-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영국 8억 파운드 국방공채 법안 통과·뉴욕 매디슨 스퀘어 가든 번드 집회 파문",
+          "summary": "2월 15~21일 영국 의회가 1939년 국방백서 발표에 이어 8억 파운드 국방공채 법안을 통과시키며 완전한 전시 재정 합의를 확정했다. 헝가리에서는 임레디 총리가 사임하고 팔 텔레키가 취임(02-15~16)하며 정국 수습에 나섰다. 한편 2월 20일 미국 뉴욕 매디슨 스퀘어 가든에서 열린 친나치 번드 2만 명 집회는 오히려 미국 내 친나치 세력의 자멸과 광범위한 대중적 반나치 각성을 불러일으켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-15-21",
+          "anchor": "#evt-1939-02-15-21",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-023",
+          "date": "1939-02-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군수산업·생산",
+          "title": "미·불 6,500만 달러 군용기 계약 서명·영국 대증산 공식화 및 킹 조지 5세 진수",
+          "summary": "2월 15일 하루 동안 미국과 프랑스가 555~615기(6,500만 달러) 규모의 군용기 계약에 정식 서명했고, 영국은 5억 8,000만 파운드 국방백서를 통해 해·공·육 대증산을 공식화했다. 이어 2월 21일 영국 신형 전함 HMS 킹 조지 5세가 진수되고 독일에서는 무기한 강제징용이 현장에 적용되었다. 2월 15일의 동시 성과는 서방 민주 진영이 공업력 총동원에서 추축국을 추격·역전하는 결정적 출발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-15-23",
+          "anchor": "#evt-1939-02-15-23",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-024",
+          "date": "1939-02-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "보어·프리슈 원논문 출판으로 핵분열 3대 논문 완성 및 XAF 레이더 대성공 입증",
+          "summary": "2월 15일 《피지컬 리뷰》에 보어의 'U-235' 원논문이, 2월 18일 《네이처》에 프리슈의 '최초 핵분열 물리 검출' 원논문이 연이어 출판되면서 핵분열 3대 기초 논문이 완성되었다. 이로써 전 세계 물리학계의 핵무기·원자로 연구 경쟁에 공식적으로 불이 붙었다. 같은 시기 카리브해 'Fleet Problem XX' 기동훈련(02-18~21)에서 미 해군 XAF 함상 레이더가 대성공을 거두며 태평양 전쟁 미 해군 레이더 우위의 결정적 분기점을 세웠다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-15-24",
+          "anchor": "#evt-1939-02-15-24",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-02-020",
+          "date": "1939-02-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "02-18 · 프랑스 베라르 부르고스 2차 협상·미·불 계약 서명·팔레스타인 회의 위기",
+          "summary": "프랑스 베라르 특사의 부르고스 2차 협상(02-18~21) 타결이 임박하면서 스페인 공화국은 국제 외교 무대에서 사실상 버림받았다. 미·불 6,500만 달러 계약 서명(02-15)과 루스벨트의 경고(02-18)로 대서양 안보 공조가 굳어졌고 헝가리 텔레키 내각의 외교 균형 모색(02-16)과 런던 팔레스타인 회의 결렬 위기도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-18-20",
+          "anchor": "#evt-1939-02-18-20",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-026",
+          "date": "1939-02-20",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "02-20 · 뉴욕 반파시스트 항의 시위·바르셀로나 점령 열병식·킨더트란스포르트 4,500명",
+          "summary": "2월 20일 뉴욕 매디슨 스퀘어 가든 밖 수만 명의 반파시스트 항의 시위가 미국 내 친나치 조직의 정치적 생명선을 사실상 끊어 놓았다. 바르셀로나 점령 열병식(02-21)과 스페인 중남부 내분 속에서도 킨더트란스포르트 4,500명 육박과 하이난·허베이 항일 유격전이 저항의 축을 지탱했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-20-26",
+          "anchor": "#evt-1939-02-20-26",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-470",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-019",
+          "date": "1939-02-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "02-21 · HMS 킹 조지 5세 진수·미 함대 시찰·2·20 란저우 공중전 승전",
+          "summary": "HMS 킹 조지 5세 진수(02-21)와 루스벨트의 Fleet Problem XX 시찰 출항(02-18)이 영·미 해양력 결집을 천명했고, 2·20 란저우 공중전 승전은 중국 서북 보급로를 지켜냈다. 반면 스페인 공화국 지휘부는 로스 야노스 군사회의(02-16)와 바르셀로나 전승 열병식(02-21) 속에 내부 쿠데타 일보 직전까지 붕괴되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-21-19",
+          "anchor": "#evt-1939-02-21-19",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-470",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-022",
+          "date": "1939-02-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "02-21 · 독일 유대인 귀금속 강제 공출령 및 영국 5억 8,000만 파운드 국방재정",
+          "summary": "독일이 2월 21일 유대인 귀금속·보석 전면 강제 공출령을 내리며 외환 위기의 심각성과 약탈 경제의 민낯을 드러냈다. 영국은 5억 8,000만 파운드(차입 3억 5,000만 파운드) 적자 국방재정으로 전환(02-15~21)해 전면전 재정 동원의 문을 열었고 파운드 $4.68대·뉴욕 다우 142~145선 흐름이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-21-22",
+          "anchor": "#evt-1939-02-21-22",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-470",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-025",
+          "date": "1939-02-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "02-21 · 독일 유대인 재산 약탈 완결·남프랑스 난민 이질 참상·란저우 폭격",
+          "summary": "독일의 2월 21일 귀금속 강제 공출령으로 나치의 경제적 유대인 말살(아리아화·재산 약탈)이 가계 단위까지 완결되었다. 남프랑스 스페인 난민 수용소의 혹한·이질 참상과 스페인 점령지 정치 숙청, 중국 란저우 폭격 및 황허 35주차 참상도 더욱 깊어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-21-25",
+          "anchor": "#evt-1939-02-21-25",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-470",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-027",
+          "date": "1939-02-21",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "02-21 · 킹 조지 5세 대독 맞불 선전·번드 집회 역풍·독일 체코 해체 공작",
+          "summary": "HMS 킹 조지 5세 진수식(02-21)과 뉴욕 번드 집회 반나치 역풍(02-20)이 서방 대중의 반추축 결집을 가속했고 바르셀로나에서는 전승 열병식(02-21)이 열렸다. 그 이면에서 독일 정보·선전 기관은 3월 체코 완전 합병을 겨냥한 은밀한 위기 조작을 가동해 나갔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-21-27",
+          "anchor": "#evt-1939-02-21-27",
+          "origin_part": "1939-02_part3",
+          "linked_issues": [
+            "ISS-469",
+            "ISS-470",
+            "ISS-471"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-469",
+        "ISS-470",
+        "ISS-471"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-02-W4",
+      "granularity": "week",
+      "date_badge": "1939.02 W4",
+      "date_range": "1939-02-22 ~ 1939-02-28",
+      "start_date": "1939-02-22",
+      "end_date": "1939-02-28",
+      "spine_title": "영·불 프랑코 승인과 아사냐 사임",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 2월 27일 영국과 프랑스의 프랑코 정권 무조건 승인과 마누엘 아사냐 대통령의 공식 사임으로 스페인 제2공화국이 종말을 맞았다.",
+        "recommended_subject": "1939년 2월 27일 프랑코 정권 영·불 승인, 마누엘 아사냐 사임 또는 치아노 바르샤바 방문",
+        "search_keywords": [
+          "Francisco Franco recognition February 1939",
+          "Manuel Azana resignation 1939",
+          "Galeazzo Ciano Jozef Beck Warsaw February 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-02-028",
+          "date": "1939-02-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "영국 대륙 파병 육군(BEF) 대증강 확정, 2·23 란저우 연승 및 Fleet Problem XX 종료",
+          "summary": "2월 22일 영국 내각이 대륙 파병 육군(BEF) 대증강을 확정하며 다가올 서부전선 연합군 방어선의 전략적 토대를 놓았다. 동아시아에서는 2월 23일 중국 공군이 란저우 제2차 공중전에서 연승을 거두어 항전의 서북 생명선을 수호했다. 한편 2월 27일에는 미 해군 'Fleet Problem XX' 본기동전이 종료되었고, 중동 팔레스타인에서는 이르군의 연쇄 폭탄 테러가 발생했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-23-28",
+          "anchor": "#evt-1939-02-23-28",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472",
+            "ISS-473"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-029",
+          "date": "1939-02-25",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·불 스페인 프랑코 정권 무조건 승인 및 헝가리·만주국 방공협정 가입",
+          "summary": "2월 25일 '베라르-호르다나 협정' 서명에 이어 2월 27일 영국과 프랑스가 스페인 프랑코 정권을 공식 무조건 승인하면서, 스페인 제2공화국에 외교적 사망 선고가 내려졌다. 앞서 2월 24일에는 헝가리와 만주국이 방공협정에 정식 가입하며 추축 외연이 확장되었다. 이탈리아 외무장관 치아노의 바르샤바 방문(02-25~28) 실패와 런던 팔레스타인 회의 결렬 위기(02-26~27) 속에 3월 체코 침공과 폴란드 위기를 앞둔 유럽의 대결 구도가 최종 고정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-25-29",
+          "anchor": "#evt-1939-02-25-29",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472",
+            "ISS-474"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-030",
+          "date": "1939-02-27",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "스페인 아사냐 대통령 사임·헝가리 화살십자당 불법화 및 영·미 전시 제도 정비",
+          "summary": "2월 27일 스페인 아사냐 대통령이 공식 사임하며 제2공화국 헌정 체제의 실질적 종말을 고했고, 영국과 프랑스 의회에서는 프랑코 승인을 둘러싼 격론과 표결(02-24·28)이 벌어졌다. 헝가리에서는 텔레키 총리가 극우 '화살십자당'을 불법화(02-24)하며 내부 통제에 나섰다. 한편 영국의 통화·은행권법 발효(02-28)와 미국 연방대법원의 연좌파업 위법 판결(02-27)은 각각 양국의 전시 재정과 산업 안정을 제도적으로 뒷받침했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-27-30",
+          "anchor": "#evt-1939-02-27-30",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472",
+            "ISS-473"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-02-033",
+          "date": "1939-02-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "02-21 · 미국 카네기연구소 '지연 중성자' 최초 발견 및 XAF 레이더 평가 종료",
+          "summary": "미국 카네기연구소의 우라늄 핵분열 '지연 중성자' 최초 발견(02-21~24)과 뉴욕-파리 간 2차 중성자 연쇄반응 실험 경주가 원자력·핵무기 개발을 공학·군사 현실로 전환시켰다. 2월 27일에는 미 해군 XAF 함상 레이더의 최종 성공 평가가 종료되며 태평양 전쟁 전자전 우위를 예약했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-21-33",
+          "anchor": "#evt-1939-02-21-33",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-032",
+          "date": "1939-02-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "02-22 · 영국 BEF 중장비 증산 확정·미국 '팬스틸 판결' 중공업 노사 안정",
+          "summary": "영국의 대륙 파병 육군(BEF) 중장비 군수산업 확대 확정(02-22)과 미국 '팬스틸 판결'(02-27)에 따른 중공업 노사 안정화가 서방 연합국의 총력전 공업 동원력을 끌어올렸다. 독일과 일본 역시 전시 자원 동원을 지속했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-22-32",
+          "anchor": "#evt-1939-02-22-32",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-034",
+          "date": "1939-02-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "02-22 · 독일 유대인 귀금속 전국 징수 대혼란·팔레스타인 연쇄 폭탄 테러",
+          "summary": "독일의 유대인 귀금속 강제 공출 전국 징수 대혼란(02-22~28)과 팔레스타인 이르군 연쇄 폭탄 테러(02-27)가 겹쳤다. 남프랑스 스페인 난민 참상·귀환자 체포와 중국 황허 36주차 참상까지 이어지며 전 세계 민간인 인권 보호 장치가 완전히 무너졌음을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-22-34",
+          "anchor": "#evt-1939-02-22-34",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-035",
+          "date": "1939-02-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "02-24 · 바르샤바 대규모 반독 학생 시위·카사도 쿠데타 준비·킨더트란스포르트",
+          "summary": "폴란드 바르샤바 주독 대사관 앞 대규모 반독 학생 시위(02-24~25)는 폴란드 사회가 독일의 단치히 협박에 결사 항전으로 뭉치는 심리적 기점이 되었다. 마드리드 카사도 쿠데타 최종 준비와 중국 하이난·기중 유격전이 이어졌고 킨더트란스포르트 4,500~5,000명 육박·프라하 구출 준비가 완료되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-24-35",
+          "anchor": "#evt-1939-02-24-35",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472",
+            "ISS-474"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-036",
+          "date": "1939-02-27",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "02-27 · 프랑코 승인 여론 충돌·독일 반폴란드 선전전 및 체코 해체 공작 마무리",
+          "summary": "영·불의 프랑코 승인 국제 여론 충돌(02-27~28)과 독일의 방공협정 확대·바르샤바 시위 반폴란드 선전전(02-24~28)이 맞물렸다. 3월 프라하 침공 직전 체코 해체 공작이 마무리되며 2월의 거짓 평온이 끝나고 3월의 대격변이 예고되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-27-36",
+          "anchor": "#evt-1939-02-27-36",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472",
+            "ISS-473"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-02-031",
+          "date": "1939-02-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "02-28 · 영국 통화법 발효·뉴욕 다우 147.30 반등 마감·스페인 금괴 반환 합의",
+          "summary": "뉴욕 다우가 월말 147.30(+2.5%)으로 반등 마감하고 런던 파운드가 $4.68~$4.69에 안착하며 3월 프라하 침공 직전 마지막 일시적 금융 평온을 누렸다. 영국의 통화·은행권법 발효(02-28), 스페인 동결 금괴 반환 합의(02-25), 독일 유대인 귀금속 전국 징수 개시도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-02.md#evt-1939-02-28-31",
+          "anchor": "#evt-1939-02-28-31",
+          "origin_part": "1939-02_part4",
+          "linked_issues": [
+            "ISS-472"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-472",
+        "ISS-473",
+        "ISS-474"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

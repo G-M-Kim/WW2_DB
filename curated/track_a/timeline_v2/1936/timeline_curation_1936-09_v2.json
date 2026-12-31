@@ -1,0 +1,930 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-09",
+  "doc_path": "content/track_a_timeline/1936/1936-09.md",
+  "source_digest_sha256": "cb8518e438d4cf06",
+  "total_source_events": 42,
+  "validation": {
+    "source_event_count": 42,
+    "covered_event_count": 42,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 12,
+    "tier2_count": 20,
+    "tier1_count": 10,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-09-W1",
+      "granularity": "week",
+      "date_badge": "1936.09 W1",
+      "date_range": "1936-09-01 ~ 1936-09-07",
+      "start_date": "1936-09-01",
+      "end_date": "1936-09-07",
+      "spine_title": "스페인 연립내각과 프랑스 재무장 계획",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 9월 4일 스페인 라르고 카바예로 전시 연립내각 출범·이룬 함락 및 9월 7일 프랑스 140억 프랑 재무장 계획 승인",
+        "search_keywords": [
+          "Francisco Largo Caballero 1936 Spain",
+          "Battle of Irun September 1936 Spanish Civil War",
+          "Leon Blum Luna Park speech September 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-09-002",
+          "date": "1936-09-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 내전: 기푸스코아 '이룬 전투' 함락 — 북부 공화국·프랑스 국경 차단",
+          "summary": "9월 4~5일 기푸스코아 이룬 전투가 반란군의 승리로 종결되며 스페인 북부 공화국 지대와 프랑스를 잇는 육상 국경이 완전히 차단되었다. 이로써 기푸스코아·비스카야·산탄데르·아스투리아스로 이루어진 북부 공화국 지대는 해상 보급에만 의존하는 고립 월경지(Northern Enclave)로 전락했다. 이룬 함락은 불과 8일 뒤인 9월 13일 기푸스코아 주도 산세바스티안 함락으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-01-02",
+          "anchor": "#evt-1936-09-01-02",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-007",
+          "date": "1936-09-04",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 호세 히랄 내각 총사퇴 및 라르고 카바예로 전시 연립내각 출범",
+          "summary": "탈라베라 함락 이튿날인 9월 4일 호세 히랄 내각이 총사퇴하고 프란시스코 라르고 카바예로가 이끄는 전시 연립내각이 출범하며 스페인 공산당(PCE)이 사상 처음으로 입각했다. 라르고 카바예로 내각은 분산된 정당·노조 민병대를 중앙 통제 하의 정규 '인민군(Ejército Popular)'으로 재편하는 작업에 착수했다. 아울러 후안 네그린 재무장관을 중심으로 스페인은행 금괴를 활용한 대소련 대규모 무기 조달 체제 구축의 분수령을 이루었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-04-07",
+          "anchor": "#evt-1936-09-04-07",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-116"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-010",
+          "date": "1936-09-07",
+          "cat": "군수산업·생산",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스 인민전선 내각, '140억 프랑 4개년 육군 재무장 계획' 각의 승인",
+          "summary": "9월 7일 프랑스 인민전선 내각이 '140억 프랑 4개년 육군 재무장 계획'을 각의에서 공식 승인하며 평화주의 기조에서 대독 전면 재무장으로 공식 선회했다. 그러나 1936년 여름 도입된 주40시간 노동제와 공장 국유화 과도기, 숙련공 부족, 그리고 9월 말 프랑화 평가절하에 따른 물가 상승이 겹치며 초기 생산 여건이 제약받았다. 그 결과 1937~1938년 실제 무기 인도 속도는 당초 계획에 미치지 못하는 구조적 한계를 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-07-10",
+          "anchor": "#evt-1936-09-07-10",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-117"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-09-001",
+          "date": "1936-09-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-01 · 스페인 아프리카군 '탈라베라 데 라 레이나' 점령(09-03) — 마드리드 관문 돌파",
+          "title": "스페인 내전: 아프리카군 '탈라베라 데 라 레이나(Talavera de la Reina)' 점령(09-03) — 마드리드 서남방 핵심 관문 돌파",
+          "summary": "마드리드 서남방 접근로의 최후 주요 거점이 함락되고 톨레도 알카사르 구원 및 마드리드 직공의 교두보가 확보되었다. 이 패배는 이튿날 호세 히랄 내각 붕괴와 전시 연립내각 출범의 직접적 도화선이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-01-01",
+          "anchor": "#evt-1936-09-01-01",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-003",
+          "date": "1936-09-01",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-01 · 카탈루냐 공화파 '마요르카 상륙전' 좌절 및 야간 철수(09-03~04)",
+          "title": "스페인 내전: 카탈루냐 공화파 원정대 '마요르카 상륙전' 좌절 및 야간 철수(09-03~04) — 서지중해 이탈리아 항공·해군 거점 고착",
+          "summary": "공화국의 유일한 대규모 상륙 반격이 완전 실패로 끝나며 마요르카가 내전 전기간 이탈리아 공군과 해군의 서지중해 전진기지로 고착되었다. 이곳은 바르셀로나·발렌시아 공습과 대공화국 해상 봉쇄의 거점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-01-03",
+          "anchor": "#evt-1936-09-01-03",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-004",
+          "date": "1936-09-01",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-01 · 프랑스-폴란드 '랑부예 협정' 조인(09-06) — 20~26억 프랑 차관·동맹 재확인",
+          "title": "프랑스-폴란드 '랑부예 협정(Rambouillet Agreement)' 조인(09-06) — 폴란드군 현대화 20~26억 프랑 차관 공여 및 1921년 동맹 재확인",
+          "summary": "폴란드군 현대화 차관 공여와 1921년 동맹 재확인으로 외형적 결속이 복원되었으나 프랑스 군수 병목과 프랑화 평가절하로 실제 무기 인도가 대폭 지연되었다. 폴란드-체코·폴란드-소련 불신 등 동유럽 반독 집단안보망의 구조적 균열도 끝내 해소되지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-01-04",
+          "anchor": "#evt-1936-09-01-04",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-006",
+          "date": "1936-09-01",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-01 · 영국 팔레스타인 대규모 증원군(제1보병사단 등) 파견·존 딜 임명(09-07)",
+          "title": "영국, 팔레스타인 아랍 대반란 진압 대규모 증원군(제1보병사단 등) 파견 및 존 딜 총사령관 임명 공식 발표(09-07) / 런던 스페인 불간섭 위원회 개회 준비",
+          "summary": "영국이 중동 식민지 반란 진압에 정규 육군 전략 예비 병력의 핵심을 묶어두게 되면서 1936년 하반기 유럽 대륙 및 지중해 위기에 대한 군사적 억지력과 대독·대이탈리아 대응 여력이 한층 제약되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-01-06",
+          "anchor": "#evt-1936-09-01-06",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-005",
+          "date": "1936-09-03",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-03 · 중국 광둥성 '베이하이 사건' — 일본인 피살 및 중일 난징 교섭 압박",
+          "title": "중국 광둥성 '베이하이(北海) 사건' 발발(09-03) — 일본인 거류민 피살 및 중일 난징 포괄 교섭(가와고에-장췬 회담) 압박 격화",
+          "summary": "청두(08-24)와 베이하이(09-03) 연쇄 사건에 일본의 과도한 정치적 요구가 맞물려 중일 외교 타협 여지가 급속히 축소되었다. 이는 중국 내 항일 민족주의 결집과 국민정부의 대일 강경 노선 전환을 촉진했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-03-05",
+          "anchor": "#evt-1936-09-03-05",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-116"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-011",
+          "date": "1936-09-03",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-03 · 탈라베라 즉결 처형·이룬 방화 피란 및 과달루페·산세바스티안 인질 처형",
+          "title": "스페인 내전: 탈라베라 데 라 레이나 점령 직후 반란군 즉결 처형(09-03~07), 이룬 도심 방화·대규모 프랑스 월경 피란(09-04~05) 및 과달루페 요새·산세바스티안 우파 인질 보복 처형(09-04~06)",
+          "summary": "탈라베라 점령 직후 반란군 즉결 처형, 이룬 도심 방화·프랑스 월경 피란, 과달루페 요새·산세바스티안 우파 인질 보복 처형이 연쇄 발생하며 내전이 민간인 집단 피란과 체계적 정치 보복 학살이 일상화된 총력 이념전으로 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-03-11",
+          "anchor": "#evt-1936-09-03-11",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-116"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-009",
+          "date": "1936-09-04",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-04 · 독일 각료회의 괴링 '4개년 계획 비밀 각서' 낭독 — 샤흐트 노선 배제 확정",
+          "title": "독일 9월 4일 각료회의, 헤르만 괴링의 '히틀러 4개년 계획 비밀 각서' 공식 낭독 — 전시 아우타르키 경제 전환 선언 및 샤흐트 노선 배제 확정",
+          "summary": "수출 회복과 건전 재정을 주장하던 샤흐트의 경제장관 권한이 사실상 무력화되고 괴링 주도의 전시 아우타르키 경제 전환이 내각 내에서 최종 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-04-09",
+          "anchor": "#evt-1936-09-04-09",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-116"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-008",
+          "date": "1936-09-06",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-06 · 프랑스 블룸 총리 '루나 파크' 연설 — 대스페인 불간섭 옹호·좌파 반발 진정",
+          "title": "프랑스 레옹 블룸 총리 '루나 파크(Luna Park)' 연설(09-06) — 대스페인 불간섭 정책 옹호 및 인민전선 좌파·공산당 반발 진정 시도",
+          "summary": "블룸의 설득으로 사회당 분열과 인민전선 연립내각의 즉각 붕괴는 모면했으나(9월 7일 파리 금속노조 시한부 파업은 강행), 프랑스의 영국 불간섭 노선 동조가 굳어지며 스페인 공화국의 서방 무기 조달 희망이 사실상 차단되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-06-08",
+          "anchor": "#evt-1936-09-06-08",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-117"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-09-W2",
+      "granularity": "week",
+      "date_badge": "1936.09 W2",
+      "date_range": "1936-09-08 ~ 1936-09-14",
+      "start_date": "1936-09-08",
+      "end_date": "1936-09-14",
+      "spine_title": "독일 4개년 계획 선포와 불간섭 위원회",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 9월 9일 독일 제8차 뉘른베르크 전당대회 4개년 계획 선포 및 런던 스페인 불간섭 위원회 제1차 회의 개회",
+        "search_keywords": [
+          "Nuremberg Rally September 1936 Reichsparteitag der Ehre",
+          "Non-Intervention Committee London September 1936",
+          "Red Army Belarus maneuvers 1936 Minsk paratroopers"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-09-014",
+          "date": "1936-09-09",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "런던 국제 스페인 '불간섭 위원회' 제1차 회의 개회 및 플리머스 경 의장 취임",
+          "summary": "9월 9일 런던에서 국제 스페인 '불간섭 위원회(Non-Intervention Committee)' 제1차 공식 회의가 개회하고 9월 14일 플리머스 경이 의장에 취임해 소위원회를 설치했다. 그러나 이 기구는 서방 민주국가(영국·프랑스)가 합법 정부인 스페인 공화국 지원을 차단하는 외교적 명분으로만 기능했다. 반면 추축국(독일·이탈리아)의 노골적인 협정 위반은 끝내 제지하지 못해 국제연맹에 이어 유럽 집단안보 외교의 무력함을 재확인시켰다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-09-14",
+          "anchor": "#evt-1936-09-09-14",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-019",
+          "date": "1936-09-09",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "히틀러 제8차 나치당 전당대회 '4개년 계획' 대외 공식 선포 — 전시경제 재편",
+          "summary": "9월 9일 아돌프 히틀러가 제8차 뉘른베르크 나치당 전당대회에서 전략원자재 자급화(아우타르키)를 골자로 한 '4개년 계획(Vierjahresplan)'을 대외에 공식 선포했다. 이로써 독일의 산업·금융·자원 체계가 1940년 전면전 수행을 목표로 한 국가 통제 전시경제로 공식 재편되었다. 이 과정에서 IG 파르벤 등 독일 대기업과 나치 국가기구의 전시 군산복합체 결합이 결정적으로 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-09-19",
+          "anchor": "#evt-1936-09-09-19",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-020",
+          "date": "1936-09-13",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 공화국, 스페인은행 금괴(약 510톤) 카르타헤나 이송 비밀 각령·반출 개시",
+          "summary": "9월 13일 스페인 제2공화국이 스페인은행 보유 금괴(약 510톤)를 카르타헤나로 이송하는 비밀 각령에 서명하고 이튿날 반출을 개시했다. 이 조치는 한 달 뒤인 10월 하순 금괴 약 510톤의 소련 오데사 반출('모스크바 금괴')과 소련제 T-26 전차·I-15/I-16 전투기·SB-2 폭격기 대규모 도입의 직접적 재정 기반이 되었다. 그러나 내전 종결 후 스페인 국고 고갈과 대소 정치적 종속 논란의 핵심 쟁점으로 남게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-13-20",
+          "anchor": "#evt-1936-09-13-20",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-118",
+            "ISS-120"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-09-012",
+          "date": "1936-09-08",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-08 · 소련 붉은군대 '1936년 벨라루스(민스크) 대연습' — 종심작전·공수강하 시연",
+          "title": "소련 붉은군대 '1936년 벨라루스(민스크) 대연습' 실시 — 종심작전(Deep Operation)·고속 기갑 돌파 및 대규모 공수강하 시연",
+          "summary": "소련의 종심기동·고속 기갑·대규모 공수 교리가 세계 최첨단 수준임을 입증해 영국 순항전차(크리스티 현가장치 도입)와 서방·독일의 공수부대 발전을 자극했다. 그러나 불과 9개월 뒤 이 연습을 지휘한 투하쳅스키·우보레비치 등 핵심 수뇌부가 스탈린 군부 대숙청으로 처형되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-08-12",
+          "anchor": "#evt-1936-09-08-12",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-016",
+          "date": "1936-09-08",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-08 · 중일 난징 '가와고에-장췬 회담' 제1차 교섭 개시 — 화북 특수화·방공 압박",
+          "title": "중일 난징 '가와고에-장췬 회담(川越・張群会談)' 제1차 공식 교섭 개시(09-08) — 일본의 화북 특수화·공동 방공 요구와 국민정부의 저항",
+          "summary": "일본의 화북 특수화와 공동 방공 요구에 중국 국민정부가 저항하면서 강압 외교가 1936년 가을 내내 교착에 빠졌다. 회담은 11월 쑤이위안 사건 폭발로 12월 최종 결렬되며 중일 외교 타협 가능성의 사실상 소멸을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-08-16",
+          "anchor": "#evt-1936-09-08-16",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-021",
+          "date": "1936-09-08",
+          "cat": "정보전·선전·첩보",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-08 · 독일 제8차 뉘른베르크 전당대회 — 반볼셰비즘 총력 선전·동방 침략 시사(09-12)",
+          "title": "독일 제8차 뉘른베르크 나치당 전당대회('명예의 전당대회' Reichsparteitag der Ehre) — 반볼셰비즘·반유대 총력 선전전 및 히틀러 우랄·시베리아·우크라이나 침략 야욕 시사 연설(09-12)",
+          "summary": "베를린 올림픽 직후 한 달 만에 나치 독일의 대외 선전이 '평화적 정상국가'에서 우랄·시베리아·우크라이나 야욕을 시사하는 '반소·동방 팽창 십자군'으로 급선회했다. 이는 스탈린의 대독 위기감과 스페인 내전 직접 군사 개입 결단을 자극했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-08-21",
+          "anchor": "#evt-1936-09-08-21",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-013",
+          "date": "1936-09-09",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-09 · 반란군 '산세바스티안' 무혈 점령(09-13)·톨레도 알카사르 항복 협상 결렬",
+          "title": "스페인 내전: 반란군 기푸스코아 주도 '산세바스티안(San Sebastián)' 무혈 점령(09-13), 톨레도 알카사르 항복 협상 결렬(09-09·11) 및 아라곤 시에타모 탈환(09-12)",
+          "summary": "아라곤 시에타모 탈환(09-12)에도 반란군이 북부 핵심 항구 산세바스티안을 장악하며 북부 전선을 비스카야(빌바오) 일대로 압축했다. 톨레도 알카사르 항전(09-09·11 협상 결렬)은 프랑코가 9월 하순 마드리드 직공을 일시 유보하고 톨레도 구원으로 선회하는 정치·선전적 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-09-13",
+          "anchor": "#evt-1936-09-09-13",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-115",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-015",
+          "date": "1936-09-09",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-09 · 프랑스-시리아 독립·우호동맹('비에노 조약') 파리 가조인 — 하타이 분쟁 촉발",
+          "title": "프랑스-시리아 독립·우호동맹 조약('비에노 조약' Traité franco-syrien d'indépendance) 파리 가조인(09-09) — 3년 내 독립 약속 및 터키 하타이(알렉산드레타) 분쟁 촉발",
+          "summary": "3년 내 독립을 약속한 비에노 조약이 프랑스 우파·식민지 로비와 군부 반대로 끝내 미비준 폐기(1938~1939)되며 시리아의 대불 불신이 극에 달했다. 이 조약은 터키의 하타이(알렉산드레타) 병합(1939년 6월)과 1941년 레반트 전역의 장기 복선이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-09-15",
+          "anchor": "#evt-1936-09-09-15",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-118",
+            "ISS-119"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-017",
+          "date": "1936-09-10",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-10 · 소련 비신스키 검찰총장, 부하린·리코프 수사 종결(일시 불기소) 발표",
+          "title": "소련 검찰총장 안드레이 비신스키, 니콜라이 부하린·알렉세이 리코프 수사 종결(일시 불기소) 공식 발표(09-10)",
+          "summary": "표면상 숙청이 1차 재판(16인 처형)에서 멈추는 듯한 착시를 주었으나 불과 보름 뒤인 9월 25~26일 스탈린이 NKVD 수장을 야고다에서 예조프로 전격 교체하며 우익 반대파와 당·군부 전면 숙청이 개막되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-10-17",
+          "anchor": "#evt-1936-09-10-17",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-120"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-018",
+          "date": "1936-09-10",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-10 · 영국 노동조합회의(TUC) 플리머스 대회, 대스페인 불간섭 정책 압도적 지지",
+          "title": "영국 노동조합회의(TUC) 제68차 플리머스 대회, 대스페인 '불간섭 정책' 압도적 지지 표결(09-10)",
+          "summary": "영국 최대 야권·노동계 조직이 보수당 정부의 불간섭 정책을 공식 추인함으로써 영국의 대스페인 무기 금수 기조에 대한 국내 정치적 견제가 사실상 봉쇄되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-10-18",
+          "anchor": "#evt-1936-09-10-18",
+          "origin_part": "1936-09_part1",
+          "linked_issues": [
+            "ISS-120"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-09-W3",
+      "granularity": "week",
+      "date_badge": "1936.09 W3",
+      "date_range": "1936-09-15 ~ 1936-09-21",
+      "start_date": "1936-09-15",
+      "end_date": "1936-09-21",
+      "spine_title": "코민테른 국제여단과 베이핑 펑타이 사건",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 9월 18일 코민테른 스페인 '국제여단' 창설 결의, 중국 베이핑 '펑타이 사건' 및 톨레도 알카사르 공방전",
+        "search_keywords": [
+          "International Brigades Spanish Civil War 1936",
+          "Alcazar of Toledo siege ruins September 1936",
+          "Per Albin Hansson Swedish election 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-09-025",
+          "date": "1936-09-15",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "코민테른 스페인 '국제여단' 창설 결의(09-18) 및 소련 '작전 X' 준비 착수",
+          "summary": "9월 18일 코민테른 집행위원회(ECCI)가 스페인 공화국 지원을 위한 '국제여단(International Brigades)' 창설을 공식 결의하고 소련이 대스페인 비밀 군사원조('작전 X') 준비에 착수했다. 이로써 스페인 내전은 단순한 국내 군사 반란이나 추축국의 일방적 지원 구도를 넘어섰다. 독일·이탈리아(국민파 지원)와 소련·코민테른(공화파 지원)이 신형 무기와 이념 의용군을 전면 투입하는 유럽 최초의 국제 이념 대리전으로 격상된 것이다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-15-25",
+          "anchor": "#evt-1936-09-15-25",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-022",
+          "date": "1936-09-18",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "톨레도 알카사르 갱도 폭파 좌절(09-18)·마케다 점령 및 프랑코 톨레도 구원 선회(09-21)",
+          "summary": "9월 18일 공화국군의 톨레도 알카사르 대규모 지하 갱도 폭파와 돌격이 좌절된 가운데, 9월 21일 아프리카군이 마케다를 점령하자 프랑코는 마드리드 직공 대신 톨레도 구원으로 선회하는 결단을 내렸다. 프랑코는 이 선택으로 9월 말 국민파 최고지도자(Generalísimo·국가원수) 등극의 절대적 정치·선전 명분을 확보했다. 반면 마드리드 진격이 약 2주 이상 지연되면서 공화국이 수도 방어선 구축과 소련 무기·국제여단 도착을 위한 결정적 시간을 벌게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-18-22",
+          "anchor": "#evt-1936-09-18-22",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-122",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-024",
+          "date": "1936-09-18",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 베이핑 외곽 '펑타이(豊台) 사건'(09-18~19) — 일본군 펑타이 단독 장악",
+          "summary": "9월 18~19일 베이핑 외곽에서 일본 지나주둔군과 중국 제29군이 무력 대치한 끝에 일본군이 펑타이(豊台)를 단독 장악했다. 베이핑 남방 철도 교통의 목줄을 쥔 일본 지나주둔군은 이후 인근 루거우차오(노구교)와 완핑성 방면에서 실탄 야간 연습을 일상화하게 되었다. 이 사건은 불과 10개월 뒤인 1937년 7월 7일 루거우차오 사건(중일전쟁 전면 발발)의 직접적 지리·군사적 전초가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-18-24",
+          "anchor": "#evt-1936-09-18-24",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-122",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-09-027",
+          "date": "1936-09-15",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-15 · 중국 '한커우 일본 순사 피살 사건'(09-19)·가와고에-장췬 2차 교섭 난항",
+          "title": "중국 '한커우(漢口) 일본 영사관 순사 피살 사건'(09-19) 및 난징 '가와고에-장췬 회담' 제2차 교섭 난항(09-15)",
+          "summary": "난징 제2차 교섭 난항 속에 청두·베이하이·펑타이·한커우 사건이 연쇄 발생하며 일본 내 강경 대중 무력 제재론과 중국 내 항일 구국 여론이 정면 충돌해 전면전 직전의 긴장이 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-15-27",
+          "anchor": "#evt-1936-09-15-27",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-030",
+          "date": "1936-09-15",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-15 · 유럽 '금블록' 통화 위기 절정 및 영·미·불 '3국 통화협정' 극비 교섭",
+          "title": "프랑스 및 유럽 '금블록(Gold Bloc)' 통화 위기 절정 및 영·미·불 '3국 통화협정(Tripartite Agreement)' 최종 극비 교섭(09-15~21)",
+          "summary": "전간기 금본위제 최후 보루였던 유럽 금블록 붕괴가 초읽기에 들어간 가운데 대독·대이탈리아 위기 속에서 영·미·불 3대 서방 민주주의 국가 간 최초의 공식 국제 금융·통화 공조 체제가 형성되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-15-30",
+          "anchor": "#evt-1936-09-15-30",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-031",
+          "date": "1936-09-15",
+          "cat": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-15 · 스페인은행 금괴(약 510톤·10,000상자) 카르타헤나 해군기지 이송 완료(09-21)",
+          "title": "스페인 공화국, 스페인은행 보유 금괴(약 510톤 포함 총 약 10,000상자) 카르타헤나 해군기지 극비 이송 완료(09-21)",
+          "summary": "마드리드 함락 위기 속에서도 공화국 정부가 전전 세계 4위 규모 금 준비금의 핵심을 안전하게 확보해 10월 소련 '작전 X' 무기 대금 결제 및 해외 조달 기반을 구축했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-15-31",
+          "anchor": "#evt-1936-09-15-31",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-032",
+          "date": "1936-09-15",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-15 · 스페인 론다 점령 전후 양측 보복 학살 및 이비사·산세바스티안 숙청",
+          "title": "스페인 내전: 론다(Ronda) 점령 전후 양측 보복 학살(09-16 전후) 및 이비사·산세바스티안 점령지 숙청 지속",
+          "summary": "군사적 승패가 갈리는 모든 접경 도시와 도서에서 비전투원·포로에 대한 상호 보복 학살이 구조화되며 스페인 내전의 인명 피해와 사회적 균열이 돌이킬 수 없이 깊어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-15-32",
+          "anchor": "#evt-1936-09-15-32",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-123"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-023",
+          "date": "1936-09-16",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-16 · 반란군 안달루시아 론다 점령·이탈리아 지원 하 이비사 재탈환(09-19~20)",
+          "title": "스페인 내전: 반란군 안달루시아 론다(Ronda) 점령(09-16) 및 이탈리아 지원 하 발레아레스 이비사(Ibiza) 재탈환(09-19~20)",
+          "summary": "말라가 서북부 방어선이 붕괴 위기에 놓였고 발레아레스 제도에서도 동쪽 메노르카 1개 섬만 공화국 통제하에 남아 이탈리아 공군·해군의 서지중해 제해·제공권 우위가 더욱 공고해졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-16-23",
+          "anchor": "#evt-1936-09-16-23",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-122"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-029",
+          "date": "1936-09-20",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-20 · 스웨덴 1936년 총선 — 한손 사회민주당 압승·친나치 극우 원내 진입 저지",
+          "title": "스웨덴 1936년 총선(제2원 선거, 09-20) — 페르 알빈 한손 사회민주당 압승 및 친나치 극우 세력 원내 진입 완전 저지",
+          "summary": "스웨덴이 복지국가 합의와 의회민주주의·무장 중립 노선을 확고히 다짐으로써 제2차 세계대전 전 기간 스칸디나비아에서 유일하게 점령과 파시즘 정권화를 피하는 국내 정치적 토대를 마련했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-20-29",
+          "anchor": "#evt-1936-09-20-29",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-026",
+          "date": "1936-09-21",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-21 · 제17차 국제연맹 정기 총회 제네바 개회 — 에티오피아 대표권 인정 갈등",
+          "title": "제17차 국제연맹(League of Nations) 정기 총회 제네바 개회(09-21) — 에티오피아 대표권 인정 갈등 및 집단안보 위기 노정",
+          "summary": "에티오피아 대표권 유지 결정에 반발한 무솔리니가 제네바 복귀를 영구 거부하고 독일과의 접근('로마-베를린 추축')을 가속하면서 국제연맹의 분쟁 조정 기능은 사실상 마비 상태에 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-21-26",
+          "anchor": "#evt-1936-09-21-26",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-122"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-028",
+          "date": "1936-09-21",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-21 · 스페인 국민파 살라망카 비행장 비밀 회의 — 프랑코 단일 총사령관 선출 합의",
+          "title": "스페인 반란군('국민파') 수뇌부 살라망카 비행장 비밀 회의(09-21) — 프란시스코 프랑코 단일 총사령관(Generalísimo) 선출 합의",
+          "summary": "반란군 수뇌부가 집단 군부 지도체제에 종지부를 찍고 프란시스코 프랑코 단일 총사령관(Generalísimo) 선출에 합의하며 1975년까지 이어진 프랑코 1인 독재 체제 수립의 결정적 분기점을 이루었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-21-28",
+          "anchor": "#evt-1936-09-21-28",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-122"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-09-W4",
+      "granularity": "week",
+      "date_badge": "1936.09 W4",
+      "date_range": "1936-09-22 ~ 1936-09-30",
+      "start_date": "1936-09-22",
+      "end_date": "1936-09-30",
+      "spine_title": "소련 예조프시나와 3국 통화협정 출범",
+      "theaters": [
+        "유럽",
+        "북미",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 9월 26일 소련 니콜라이 예조프 NKVD 인민위원 임명('예조프시나'), 9월 25일 영·미·불 3국 통화협정 및 9월 29일 프랑코 국가원수 임명",
+        "search_keywords": [
+          "Nikolai Yezhov NKVD 1936 Soviet Union",
+          "Francisco Franco Burgos October 1936 Generalisimo",
+          "Alcazar of Toledo liberation September 27 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-09-038",
+          "date": "1936-09-25",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련 '소치 전보'(09-25)·야고다 해임 및 예조프 NKVD 임명(09-26) — '예조프시나' 개막",
+          "summary": "9월 25일 스탈린과 즈다노프의 '소치 전보'에 이어 이튿날 겐리흐 야고다가 해임되고 니콜라이 예조프가 NKVD 인민위원에 임명되었다. 예조프의 NKVD 장악은 1936년 가을부터 1938년 말까지 소련 당·정부·붉은군대 지휘부와 일반 시민을 휩쓴 대숙청 절정기('예조프시나')의 막을 올렸다. 소련 기밀문서 실증 기준으로 약 150만여 명이 체포되고 약 68만여 명이 처형된 대규모 공포 정치가 이 인사를 기점으로 전면 가동되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-25-38",
+          "anchor": "#evt-1936-09-25-38",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-124",
+            "ISS-125"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-041",
+          "date": "1936-09-25",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영·미·불 '3국 통화협정' 발표(09-25)·프랑화 절하 및 유럽 '금블록' 완전 붕괴",
+          "summary": "9월 25일 영국·미국·프랑스가 '3국 통화협정(Tripartite Agreement)'을 공식 발표한 데 이어 9월 26~27일 프랑스 프랑화 평가절하와 스위스·네덜란드의 금본위 이탈이 잇따랐다. 이로써 1931년 영국 파운드화 이탈 이후 5년간 버텨온 유럽 '금블록(Gold Bloc)'이 완전히 해체되며 전간기 고전적 금본위제가 종말을 고했다. 정치·전략적으로는 대독·대이탈리아 전체주의 팽창에 맞선 영·미·불 3대 서방 민주주의 열강 간 최초의 공식 국제 경제 공조 체제가 출범했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-25-41",
+          "anchor": "#evt-1936-09-25-41",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-124",
+            "ISS-125"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-039",
+          "date": "1936-09-28",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 국민파 '법령 제138호' 공포(09-29) — 프랑코 정부 수반·전군 총사령관 공식 임명",
+          "summary": "9월 28일 살라망카 제2차 수뇌부 회의에 이어 9월 29일 국방평의회가 '법령 제138호(Decreto núm. 138)'를 공포하며 프란시스코 프랑코를 정부 수반 겸 전군 총사령관으로 공식 임명했다. 반란군 측의 지휘·행정·외교 창구가 프랑코 1인 체제로 완벽히 일원화되면서 내부 파벌 분열에 시달리던 공화국 진영 대비 압도적인 정치·군사적 응집력이 확보되었다. 이 법령은 1975년까지 이어진 프랑코 독재 정권의 법적 초석이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-28-39",
+          "anchor": "#evt-1936-09-28-39",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-09-033",
+          "date": "1936-09-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-22 · 반란군 '톨레도 알카사르' 해방(09-27) — 70일 공성전 종결",
+          "title": "스페인 내전: 반란군 아프리카군 '톨레도 알카사르(Alcázar de Toledo)' 해방(09-27) — 70일 공성전 종결 및 프랑코 최고권력 등극의 결정적 계기",
+          "summary": "알카사르 해방은 국민파의 사기와 국제 보수 진영 지지를 극대화해 프랑코의 단일 국가원수·총사령관 추대를 확정지었다. 그러나 마드리드 진격이 약 2주 이상 지연된 사이 공화국이 수도 방어선과 소련군 지원·국제여단 수용 준비를 갖추는 전략적 대가를 치렀다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-22-33",
+          "anchor": "#evt-1936-09-22-33",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-035",
+          "date": "1936-09-23",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-23 · 연맹 에티오피아 대표권 유지·스페인 추축 위반 고발(09-25)·포르투갈 불간섭 합류",
+          "title": "제17차 국제연맹 총회: 에티오피아 대표권 유지 가결(09-23), 스페인 알바레스 델 바요의 추축국 불간섭 위반 고발(09-25) 및 포르투갈 런던 불간섭 위원회 합류(09-28)",
+          "summary": "제17차 연맹 총회의 에티오피아 의석 유지 가결로 무솔리니가 제네바 복귀를 영구 거부하고 대독 밀착으로 기울었다. 스페인 알바레스 델 바요의 제네바 호소 역시 영·프의 외면 속에 실질적 집단안보 조치를 끌어내지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-23-35",
+          "anchor": "#evt-1936-09-23-35",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124",
+            "ISS-126"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-037",
+          "date": "1936-09-23",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-23 · 중국 '상하이 일본 해군 수병 피격 사건'·가와고에-장췬 3차 교섭 교착",
+          "title": "중국 '상하이 일본 해군 수병 피격 사건'(09-23) 및 난징 '가와고에-장췬 회담' 제3차 교섭 교착 — 일본 해군 특별육전대 비상 전개",
+          "summary": "상하이·화북·화중 전역에서 중일 무력 충돌 일촉즉발의 위기가 고조되었고, 비상 전개된 일본 해군 특별육전대의 상하이 상시 경계 강화는 1937년 8월 제2차 상하이 사변(송후전투)의 구조적 전초로 축적되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-23-37",
+          "anchor": "#evt-1936-09-23-37",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124",
+            "ISS-126"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-042",
+          "date": "1936-09-25",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "09-25 · 빌바오 감옥선 인질 보복 학살 및 톨레도 '타베라 병원' 부상병 학살(09-27~30)",
+          "title": "스페인 내전: 빌바오 공습 직후 공화파 감옥선 인질 보복 학살(09-25) 및 반란군 톨레도 점령 직후 '타베라 병원(Hospital de Tavera)' 부상병 학살·시내 숙청(09-27~30)",
+          "summary": "빌바오 공습 직후 공화파의 감옥선 인질 학살과 반란군 톨레도 점령 직후 타베라 병원 부상병 학살·시내 숙청이 이어지며 양측 전선에서 스페인 내전의 인도주의적 규범이 완전히 붕괴되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-25-42",
+          "anchor": "#evt-1936-09-25-42",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124",
+            "ISS-125"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-040",
+          "date": "1936-09-26",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-26 · 카탈루냐 자치정부 CNT·POUM 입각 및 중앙정부 정규 '인민군' 군사화 법령(09-28~30)",
+          "title": "스페인 제2공화국: 카탈루냐 자치정부(Generalitat) 개편(CNT·POUM 공식 입각, 09-26) 및 중앙정부 정규 '인민군(Ejército Popular)' 군사화 법령 공포(09-28~30)",
+          "summary": "공화국이 혁명적 민병대에서 중앙 통제 정규 전시국가 체제로 전환하는 제도적 기틀을 마련했다. 동시에 아나키스트·POUM의 사회혁명 노선과 공산당·사회당 우파의 '전쟁 승리 우선' 노선 간 갈등(1937년 5월 바르셀로나 사태)의 씨앗도 배태되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-26-40",
+          "anchor": "#evt-1936-09-26-40",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124",
+            "ISS-126"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-034",
+          "date": "1936-09-29",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-29 · 지브롤터 '에스파르텔 곶 해전' — 반란군 카나리아스 완승·해협 제해권 장악",
+          "title": "스페인 내전: 지브롤터 해협 '에스파르텔 곶 해전(Battle of Cape Espartel, 09-29)' — 반란군 중순양함 카나리아스 완승 및 해협 제해권 완전 장악",
+          "summary": "반란군 중순양함 카나리아스의 완승으로 공화국 해군의 지브롤터 해협 봉쇄가 영구 붕괴되고 반란군이 모로코-본토 해상 수송 제해권을 완전히 장악했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-29-34",
+          "anchor": "#evt-1936-09-29-34",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-124",
+            "ISS-125",
+            "ISS-126"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-09-036",
+          "date": "1936-09-29",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "09-29 · 소련 공산당 정치국, 대스페인 비밀 군사원조 '작전 X' 공식 최종 승인",
+          "title": "소련 공산당 중앙위 정치국, 대스페인 비밀 군사원조 '작전 X(Operation X)' 공식 최종 승인(09-29)",
+          "summary": "소련의 대스페인 군사 개입이 공식 궤도에 올라 10~11월 마드리드 방어전에서 공화국이 반란군·추축국 공세를 저지하는 결정적 화력 기반이 되었다. 동시에 스페인 공화국 정치·군사 체계 내 소련과 공산당(PCE)의 영향력이 급속히 확대되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-09.md#evt-1936-09-29-36",
+          "anchor": "#evt-1936-09-29-36",
+          "origin_part": "1936-09_part2",
+          "linked_issues": [
+            "ISS-121",
+            "ISS-125",
+            "ISS-126"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

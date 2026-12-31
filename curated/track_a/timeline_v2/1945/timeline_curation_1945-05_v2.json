@@ -1,0 +1,1282 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1945-05",
+  "doc_path": "content/track_a_timeline/1945/1945-05.md",
+  "source_digest_sha256": "4f0fee7d97308196",
+  "pipeline_version": "2.0-v1.3-compat",
+  "month_title": "1945년 5월 — 유럽 승전(VE-Day), 냉전의 서막과 대일 최종 결전",
+  "month_summary": "1945년 5월은 5월 2일 베를린 최종 함락과 이탈리아 항복 발효, 5월 7일 프랑스 랭스 독일 전군 무조건 항복 서명 및 5월 8~9일 베를린 카를스호르스트 공식 비준(VE-Day·소련 전승절), 그리고 5월 23일 히믈러 자결·플렌스부르크 되니츠 임시정부 전원 체포와 5월 25일 보스니아 오자크 종결로 2,075일간 이어진 유럽 대전이 완전히 막을 내린 역사적 달이었다. 그러나 승전 직후부터 처칠의 '철의 장막' 극비 전문(05-12), 트리에스테·카린티아 대치, 알제리 세티프·겔마 대학살과 영·불 레반트 위기(다마스쿠스 포격), 블라이부르크·리엔츠 송환 참사와 브르노 독일인 추방이 폭발하며 전후 냉전과 탈식민 격동이 즉시 시작되었다. 태평양과 아시아에서는 버마 랑군 무혈 해방(05-01~03), 말라카 해협 하구로 격침(05-16), 오키나와 마에다 절벽·슈거 로프·슈리성 함락(05-29~31), 도쿄 최후 양대 야간 소이탄(누적 파괴율 50.8%)과 요코하마 대공습이 연쇄 전개되었고, 미 합참의 본토 침공 '다운폴—올림픽' 실행 지령(05-25), 스탈린의 '8월 8일 대일 참전 준비' 시사(05-28), 그리고 5월 31일 맨해튼 임시위원회·과학자 패널의 대일 원폭 무경고 투하 만장일치 권고로 대일 종전의 최종 카운트다운이 시작되었다.",
+  "stats": {
+    "total_events": 55,
+    "step_count": 5,
+    "tier3_count": 15,
+    "tier2_count": 21,
+    "tier1_count": 19,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "validation_passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1945-05-W1",
+      "granularity": "week",
+      "date_badge": "1945.05 W1",
+      "date_range": "1945-05-01 ~ 1945-05-07",
+      "start_date": "1945-05-01",
+      "end_date": "1945-05-07",
+      "spine_title": "베를린 함락·랭스 무조건 항복과 랑군",
+      "headline": "베를린 최종 함락·프랑스 랭스 독일 전군 무조건 항복 서명, 버마 랑군 무혈 해방 및 카프 아르코나 침몰 참사",
+      "theaters": [
+        "동유럽",
+        "서유럽",
+        "지중해",
+        "대서양",
+        "태평양",
+        "동남아시아",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-05-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 5월 2일 베를린 최종 함락과 5월 7일 프랑스 랭스 독일 전군 무조건 항복 서명",
+        "search_keywords": [
+          "German Instrument of Surrender Reims May 7 1945",
+          "Raising a flag over the Reichstag Yevgeny Khaldei 1945",
+          "Liberation of Rangoon May 1945 British Army"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-05-001",
+          "date": "1945-05-01",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "베를린 최종 함락, 뤼네부르크 항복 및 프랑스 랭스 독일 전군 무조건 항복 서명",
+          "summary": "5월 2일 베를린 최종 함락과 이탈리아 항복 발효에 이어 5월 4~5일 북서독일 뤼네부르크 히스 항복, 브렌너 고개 미 제7·5군 합류 및 이터 성 합동 방어전, 5월 6일 브레슬라우 항복과 소련 프라하 공세 개시가 연쇄 전개되었다. 마침내 5월 7일 프랑스 랭스에서 독일 전군 무조건 항복이 서명되었고 대서양에서도 U-853·U-2336이 연루된 최후 해전이 벌어졌다. 이 서명은 이튿날 밤 베를린 카를스호르스트 2차 공식 비준 항복식과 유럽 승전일(VE-Day), 그리고 5월 9일 프라하 최종 해방으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-01",
+          "anchor": "#evt-1945-05-01-01",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-002",
+          "date": "1945-05-01",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "버마 수도 랑군 무혈 해방, 보르네오 타라칸 상륙 및 오키나와 일본군 총반격 궤멸",
+          "summary": "동남아 전선에서 5월 1일 보르네오 타라칸 상륙과 함께 5월 1~3일 버마 수도 랑군이 무혈 해방되며 버마 전역의 대세가 연합군으로 완전히 기울었다. 태평양 오키나와에서는 5월 3~5일 일본 제32군의 총반격이 궤멸되고 기쿠스이 제5호 특공이 감행된 직후 5월 6일 미군이 마에다 절벽(핵소 고지)을 점령했다. 필리핀 다바오 돌입과 루손 이포 댐 공세(05-03~07)까지 겹치며 일본군의 조직적 공세 역량이 고갈되어 5월 11일 미 제10군의 슈리 선 제2차 총공격으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-02",
+          "anchor": "#evt-1945-05-01-02",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1375"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-004",
+          "date": "1945-05-01",
+          "category": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "괴벨스 자결·되니츠 플렌스부르크 정부 출범 및 미 로버트 잭슨 뉘른베르크 수석검사 임명",
+          "summary": "5월 1일 괴벨스 부부의 6자녀 독살·자결과 5월 2일 보어만의 탈출 중 사망 속에 되니츠의 플렌스부르크 임시정부가 출범(05-01~02)해 5월 6일 히믈러를 공식 해임했고, 5월 5일에는 덴마크 해방 내각이 복귀했다. 미국에서는 5월 2일 트루먼 대통령이 행정명령 9547호로 로버트 잭슨을 뉘른베르크 수석전범검사로 임명해 8월 8일 런던 헌장 조인과 11월 20일 뉘른베르크 재판의 토대를 놓았다. 한편 동아시아에서는 5월 7일 일본이 독일 항복에도 항전 계속 성명을 발표한 가운데 중국 충칭에서 국민당 제6전대회가 개막(05-05)하고 옌안에서는 중공 7대가 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-04",
+          "anchor": "#evt-1945-05-01-04",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-05-003",
+          "date": "1945-05-01",
+          "category": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-01~07 · 소련 폴란드 16인 체포 시인, 트리에스테 대치 및 스탈린 베를린 재서명 요구",
+          "title": "소련 폴란드 지도자 16인 체포 시인, 유엔 인권 수정안, 트리에스테 대치 및 베를린 재서명 요구",
+          "summary": "5월 3~5일 소련이 폴란드 지하 지도자 16인 체포를 시인하고 5월 1~2일 트리에스테에서 영·미와 유고가 대치하는 한편 되니츠의 분할 항복 시도가 좌절되자 스탈린이 베를린 재서명을 요구했다. 같은 주 유엔 헌장 4대국 인권·ECOSOC 공동 수정안 제출(05-05), 아일랜드 데 벌레라 조문 파문(05-02~03), 피에르 라발 스페인 망명·억류(05-02)도 잇따랐다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-03",
+          "anchor": "#evt-1945-05-01-03",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-005",
+          "date": "1945-05-01",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-01~07 · 뉴욕 다우 164~166선 안착, 네덜란드 '차우하운드' 공수 및 기아 작전 2단계",
+          "title": "뉴욕 다우 고점 안착, 미 제8공군 네덜란드 '차우하운드' 식량 공수 및 일본 '기아 작전' 2단계",
+          "summary": "뉴욕 다우지수가 유럽 종전 직전 164~166선대 고점에 안착했고, 5월 1일 미 제8공군이 네덜란드 아사 지역 식량 공수 '차우하운드'에 합류해 서유럽 긴급 구호가 확대되었다. 동남아·일본 전구에서는 5월 1일 타라칸 유전 파괴가 확인되고 5월 3일 일본 해상 봉쇄 '기아 작전' 제2단계가 개시되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-05",
+          "anchor": "#evt-1945-05-01-05",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-006",
+          "date": "1945-05-01",
+          "category": "군수산업·생산",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-02~05 · 독일 대형함·U보트 '레겐보겐' 자침, 폭격기 인도주의 전환 및 구레 히로 공습",
+          "title": "독일 대형함·U보트 약 218~232척 '레겐보겐' 자침, 유럽 폭격기 구호 전환 및 구레 히로 폭격",
+          "summary": "5월 2~4일 독일 잔존 대형함(히퍼·엠덴·뤼초프·슐레지엔)과 '레겐보겐' 명령에 따른 U보트 약 218~232척이 자침하며 크릭스마리네 해군 전력이 완전히 소멸했고, 유럽 연합 전략폭격기는 차우하운드·엑소더스 인도주의 임무로 전환했다. 태평양에서는 B-29가 5월 3일 기아 작전 제2단계에 돌입하고 5월 5일 148기로 구레 히로 해군항공창을 정밀 폭격했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-06",
+          "anchor": "#evt-1945-05-01-06",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1374",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-007",
+          "date": "1945-05-01",
+          "category": "과학기술·무기개발",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-02~07 · 폰 브라운 자수·하이젠베르크 생포, 뉴멕시코 100톤 TNT 실험 및 풍선폭탄 살상",
+          "title": "폰 브라운 로켓팀 자수, 하이젠베르크 생포, 뉴멕시코 100톤 TNT 예비 실험 및 일본 풍선폭탄 살상",
+          "summary": "5월 2일 베르너 폰 브라운 로켓팀이 미군에 자수하고 이튿날 미 알소스 미션이 베르너 하이젠베르크를 생포해 1946년 화이트샌즈 V-2 발사와 영국 팜 홀 도청 녹취록으로 이어졌다. 미국 본토에서는 5월 7일 트리니티 핵실험을 앞둔 뉴멕시코 '100톤 TNT 예비 폭발 실험'이 실시되었고, 5월 5일 일본 성층권 풍선폭탄(Fu-Go)이 최초 살상을 기록했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-07",
+          "anchor": "#evt-1945-05-01-07",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-008",
+          "date": "1945-05-01",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-01~07 · 뤼베크 만 카프 아르코나 참사·오리건 풍선폭탄 6명 폭사·담 광장 난사",
+          "title": "뤼베크 만 수용소선 카프 아르코나·틸베크 오폭 참사, 오리건 풍선폭탄 폭사 및 담 광장 난사",
+          "summary": "5월 3일 뤼베크 만에서 수용소선 카프 아르코나·틸베크가 영국 RAF 오폭으로 침몰하는 대참사가 벌어졌고, 5월 5일 미국 오리건주 블라이에서는 일본 풍선폭탄에 민간인 6명이 폭사했으며, 5월 7일 암스테르담 담 광장 독일 해군 난사로 32명이 사망했다. 같은 주 데민 집단 자살(05-01~03)과 프라하·이스트리아 포이베 학살이 벌어진 한편 5월 2~6일 유럽 강제수용소의 연쇄 해방·이관도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-08",
+          "anchor": "#evt-1945-05-01-08",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1375",
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-009",
+          "date": "1945-05-01",
+          "category": "점령·저항운동",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-05~07 · 체코 '프라하 봉기'·블라소프군 전향 가담 및 덴마크·네덜란드 전면 해방",
+          "title": "체코 '프라하 봉기' 및 ROA 블라소프군 가담, 덴마크·네덜란드 바헤닝언 항복 해방",
+          "summary": "5월 5~7일 체코에서 '프라하 봉기'가 폭발해 ROA 블라소프군 제1사단이 전향 가담하며 5월 9일 소련군 프라하 입성으로 이어졌고, 5월 5~6일 덴마크와 네덜란드가 바헤닝언 항복을 거쳐 전면 해방되었다. 한편 네덜란드 북해 텍셀 섬에서는 조지아 대대의 항독 저항이 5월 20일까지 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-09",
+          "anchor": "#evt-1945-05-01-09",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1375",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-010",
+          "date": "1945-05-01",
+          "category": "정보전·선전·첩보",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-01~07 · AP 케네디 '랭스 항복' 엠바고 파기 특종·할데이 사진 및 되니츠 허위 방송",
+          "title": "AP 에드워드 케네디 랭스 항복 엠바고 파기 특종, 할데이 제국의사당 사진 및 풍선폭탄 통제",
+          "summary": "5월 7일 AP통신 에드워드 케네디 기자가 엠바고를 파기하고 '랭스 항복' 특종을 타전해 군사 검열 대 언론 자유의 고전적 논쟁을 남겼고, 5월 2일에는 예브게니 할데이의 '제국의사당 위 붉은 깃발' 연출·수정 사진이 촬영되었다. 한편 5월 1일 되니츠는 '히틀러 전사' 허위 방송을 내보냈고, 미국은 5월 5일 오리건 풍선폭탄 참사를 보도 통제해 일본의 작전 중단을 유도했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-01-10",
+          "anchor": "#evt-1945-05-01-10",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-011",
+          "date": "1945-05-05",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-05~07 · 캐나다 '핼리팩스 VE-Day 폭동' 개시 및 유럽 2,075일 대전 종전 직전 명암",
+          "title": "캐나다 핼리팩스 VE-Day 폭동 개시와 이터 성 방어전·랭스 항복의 역사적 명암",
+          "summary": "5월 5일 이터 성의 미·독·불 합동 방어전과 5월 7일 랭스 무조건 항복 서명이 2,075일간 이어진 유럽 대전의 대단원을 열었다. 그러나 같은 5월 7~8일 캐나다에서 발생한 '핼리팩스 VE-Day 폭동'은 전후 복원 과정에 잠재된 사회적 긴장을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-05-11",
+          "anchor": "#evt-1945-05-05-11",
+          "origin_part": "1945-05_part1",
+          "linked_issues": [
+            "ISS-1373",
+            "ISS-1374",
+            "ISS-1376",
+            "ISS-1381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-05-W2",
+      "granularity": "week",
+      "date_badge": "1945.05 W2",
+      "date_range": "1945-05-08 ~ 1945-05-14",
+      "start_date": "1945-05-08",
+      "end_date": "1945-05-14",
+      "spine_title": "VE-Day·철의 장막과 원폭 표적 선정",
+      "headline": "베를린 카를스호르스트 항복 비준·VE-Day(05-08)·전승절(05-09), 처칠 '철의 장막' 경고 및 원폭 표적위원회 4도시 선정",
+      "theaters": [
+        "동유럽",
+        "서유럽",
+        "북유럽",
+        "지중해",
+        "대서양",
+        "북아프리카",
+        "중동",
+        "태평양",
+        "동아시아",
+        "동남아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-05-012",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 5월 8~9일 베를린 카를스호르스트 독일 전군 무조건 항복 비준 및 런던·파리·모스크바 승전 축전",
+        "search_keywords": [
+          "VE Day London celebration May 8 1945 crowds",
+          "Wilhelm Keitel surrender Berlin Karlshorst May 1945",
+          "USS Bunker Hill CV-17 kamikaze May 11 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-05-012",
+          "date": "1945-05-08",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "베를린 카를스호르스트 독일 항복 공식 비준, 프라하·자그레브 해방 및 유럽 포켓 연쇄 항복",
+          "summary": "5월 8~9일 베를린 카를스호르스트에서 제2차 독일 전군 무조건 항복이 공식 비준되면서 노르웨이·쿠를란트·헬 반도·채널 제도·대서양 및 에게해 잔존 포켓의 연쇄 항복이 이어졌다. 같은 주 체코 프라하 최종 해방 및 슬리비체 전투, 소련의 덴마크 보른홀름 점령, 대서양 최후 격침 U-320(05-08)과 최초 해상 항복 U-249(05-09), 유고 자그레브 해방 및 폴랴나 전투(05-14~15)가 전개되었다. 이로써 유럽 본토의 조직적 전쟁은 공식 종결되고 전후 점령 통치로 전환되었다(텍셀은 05-20, 보스니아 오자크는 05-25까지 잔여 교전 지속).",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-12",
+          "anchor": "#evt-1945-05-08-12",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1377",
+            "ISS-1378",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-014",
+          "date": "1945-05-08",
+          "category": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "처칠 '철의 장막' 극비 전문·'언싱커블' 지시, 미 대소 무기대여 급감축 및 홉킨스 특사 결정",
+          "summary": "유럽 종전 직후인 5월 12일 영국 처칠 총리가 트루먼에게 소련의 동유럽 정보 차단을 경고하는 '철의 장막(Iron Curtain)' 극비 전문을 발송하고 5월 10~14일 대소 비상 작전 계획 '언싱커블 작전'을 극비 지시했다. 미국에서도 5월 8~11일 대소 무기대여 급감축 파동이 빚어진 가운데 5월 12~13일 트루먼은 트리에스테 강경 대응에 동조하는 동시에 해리 홉킨스의 모스크바 특사 파견을 결정했다. 한편 유엔 헌장 제51조·신탁통치 협상, 프랑스 레반트 증원 위기, 처칠의 5월 13일 아일랜드 비판 BBC 연설이 잇따르며 전후 냉전과 탈식민 위기가 동시에 수면 위로 떠올랐다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-14",
+          "anchor": "#evt-1945-05-08-14",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1380",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-018",
+          "date": "1945-05-08",
+          "category": "과학기술·무기개발",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "맨해튼 계획 '임시위원회' 공식 회의, 원폭 표적 4도시 선정 및 독일 U-234 항복 접촉",
+          "summary": "5월 9일과 14일 미국 맨해튼 계획 '임시위원회(Interim Committee)'가 제1·2차 공식 회의를 열어 원자폭탄의 정치·군사적 사용과 전후 관리 방침 논의를 본격화했다. 바로 그사이인 5월 10~11일 로스앨러모스 '원폭 표적위원회 제2차 회의'에서는 일본 본토 원폭 투하 후보지로 교토·히로시마·요코하마·고쿠라가 선정되었다. 또한 5월 14일에는 산화우라늄을 실은 독일 수송잠수함 U-234가 미군과 항복 접촉에 나서며 5월 19일 포츠머스 입항, 5월 31일 무경고 투하 권고, 8월 6일 히로시마 투하로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-18",
+          "anchor": "#evt-1945-05-08-18",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1380",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-05-013",
+          "date": "1945-05-08",
+          "category": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-10~14 · 오키나와 슈리 2차 총공격·기쿠스이 6호(벙커힐·엔터프라이즈 피격) 및 하구로 추격",
+          "title": "오키나와 슈리 선 제2차 총공격, 기쿠스이 6호·TF 58 피격, 인도양 두칼 작전 및 발레테 돌파",
+          "summary": "5월 11일 미 제10군이 오키나와 슈리 선 제2차 총공격을 개시한 가운데 기쿠스이 제6호(05-10~11)와 규슈 재강타(05-13~14) 과정에서 항모 USS 벙커힐이 대파되고 USS 엔터프라이즈가 피격 퇴장했다. 아시아·남서태평양에서는 영국 해군의 인도양 두칼 작전 하구로 추격(05-10~), 버마 랑군 항 첫 보급선 입항(05-11), 뉴기니 웨왁(05-10~11) 및 루손 발레테 고개 돌파(05-13)가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-13",
+          "anchor": "#evt-1945-05-08-13",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1379",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-015",
+          "date": "1945-05-08",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-08~14 · VE-Day·JCS 1067 대독 점령 지침, 괴링 등 체포 및 일본 6거두 대소 중재 합의",
+          "title": "VE-Day·전승절 행사, 미 대독 점령 지침 JCS 1067 승인, 나치 수뇌 체포 및 일본 대소 중재 합의",
+          "summary": "5월 8일 VE-Day와 5월 9일 소련 전승절 행사 속에 미국 대독 점령 지침 'JCS 1067' 승인·하달(05-10~14), 오스트리아 나치금지법 공포(05-08), 체코 내각 프라하 귀환(05-10), 영국 연립내각 해체 논의, 그리고 괴링·프랑크·크비슬링·헨라인·케셀링·블라소프의 연쇄 체포·자결이 이어졌다. 동아시아에서는 5월 11~14일 일본 최고전쟁지도회의 6거두가 대소 외교 중재 추진에 최초 합의해 6월 히로타-말리크 비밀 교섭으로 연결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-15",
+          "anchor": "#evt-1945-05-08-15",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1380",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-016",
+          "date": "1945-05-08",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-08~14 · 미국 브라운아웃·민수 73개 제한 해제, 85점 제대제 발표 및 네덜란드 육로 구호",
+          "title": "미국 민수 제한 해제·85점 점수제(ASR) 제대 발표, 네덜란드 육로 구호 전환 및 다우 강세",
+          "summary": "유럽 종전 직후 미국은 5월 9일 브라운아웃·통금·경마 금지를 해제하고 WPB 민수 73개 제한 철폐(05-10~14)와 미 육군부 '85점 점수제(ASR) 제대' 발표(05-10~12)로 전후 전환을 개시했으며 뉴욕 다우도 164~166선대 강세를 지켰다. 유럽에서는 대소 무기대여 급감축과 함께 네덜란드 구호가 육로('파우스트')로 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-16",
+          "anchor": "#evt-1945-05-08-16",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1380",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-017",
+          "date": "1945-05-08",
+          "category": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-10~14 · B-29 나고야 북부 주간 소이탄 재개(나고야성 소실) 및 유럽 공군 태평양 재배치",
+          "title": "B-29 도쿠야마 정유·나고야 북부 주간 소이탄 재개(나고야성 소실) 및 연합공군 태평양 이전",
+          "summary": "5월 10일 B-29의 도쿠야마 등 정유시설 강타와 5월 11일 규슈 특공기지 지원 작전 종료 직후, 5월 14일 나고야 북부 주간 소이탄 폭격이 재개되어 국보 나고야성이 소실되었으며 5월 하순 도쿄 최후 소이탄으로 직결되었다. 유럽에서는 '타이거 포스'와 미 제8공군의 태평양 재배치 및 USSBS 독일 실사가 착수되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-17",
+          "anchor": "#evt-1945-05-08-17",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1379"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-019",
+          "date": "1945-05-08",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-08~14 · 알제리 '세티프·겔마 대학살' 폭발, 테레지엔슈타트 해방 및 '킬홀 작전' 개시",
+          "title": "알제리 세티프·겔마 대학살 폭발, 테레지엔슈타트 해방, 한니발 종료 및 소련인 강제 송환 개시",
+          "summary": "5월 8일 유럽 승전 당일 알제리에서 '세티프·겔마 대학살'이 폭발해 1954년 알제리 독립전쟁의 씨앗이 되었고, 유럽에서는 5월 8~9일 체코 테레지엔슈타트 수용소 최종 해방과 발트해 '한니발 작전' 피란 종료와 동시에 소련인 강제 송환('킬홀 작전' 초기)이 개시되었다. 같은 주 핼리팩스 폭동 종결(05-08)과 나고야 북부 소이탄 피해(05-14)도 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-19",
+          "anchor": "#evt-1945-05-08-19",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1379",
+            "ISS-1380"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-020",
+          "date": "1945-05-08",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-08~14 · 노르웨이 '밀로르그' 인수·채널 제도 해방 및 유럽 실향민(DP) 700~1,000만 수용",
+          "title": "노르웨이 저항군 치안 인수·올라프 왕세자 귀환, 채널 제도 해방 및 유럽 실향민 수용 착수",
+          "summary": "노르웨이 저항군 '밀로르그'의 치안 인수 및 올라프 왕세자 귀환(05-13)과 채널 제도 해방·부역/수용소 조사 개시(05-09)가 진행된 가운데, 유럽 전역에서는 실향민(DP) 700~1,000만 명 수용과 JCS 1067 군정이 착수되었다. 한편 텍셀 섬 항전이 이어지고 알제리에서는 민족주의 지도부가 체포되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-20",
+          "anchor": "#evt-1945-05-08-20",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1377",
+            "ISS-1378",
+            "ISS-1379",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-021",
+          "date": "1945-05-08",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-08~14 · 레비탄 종전 포고·독일 최후 국방군 보고·철의 장막 경고 및 일본 일억옥쇄 선전",
+          "title": "VE-Day·레비탄 종전 포고, 독일 최후 전황 보고, 철의 장막 정보 단절 경고 및 일본 보도 통제",
+          "summary": "5월 9일 02:10(MSK) 유리 레비탄의 소련 종전 포고와 VE-Day 방송이 정점을 이룬 같은 날 독일 플렌스부르크에서 최후의 '국방군 전황 보고'가 송출되었다. 직후 처칠의 '철의 장막' 정보 단절 경고(05-12)로 전후 냉전 정보전이 예고된 가운데 일본 대본영은 보도 통제와 '일억옥쇄' 선전을 한층 강화했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-21",
+          "anchor": "#evt-1945-05-08-21",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1380",
+            "ISS-1382"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-022",
+          "date": "1945-05-08",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-08~14 · 런던 빅벤·파리 에펠탑 5년 8개월 만의 점등, 영국 공주 군중 체험 및 나고야성 소실",
+          "title": "런던 빅벤·파리 에펠탑 야간 점등, 영국 두 공주 익명 군중 체험, 트루먼 생일 및 나고야성 소실",
+          "summary": "5월 8일 런던 빅벤과 파리 에펠탑이 5년 8개월 만에 야간 점등되고 영국 두 공주가 익명으로 VE-Day 군중을 체험했으며 트루먼 대통령도 61세 생일을 맞았다. 그러나 엿새 뒤인 5월 14일 일본 나고야성 대천수각이 소실되며 불빛이 돌아온 유럽과 전화가 절정에 달한 아시아의 극명한 대비가 드러났다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-08-22",
+          "anchor": "#evt-1945-05-08-22",
+          "origin_part": "1945-05_part2",
+          "linked_issues": [
+            "ISS-1379"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-05-W3",
+      "granularity": "week",
+      "date_badge": "1945.05 W3",
+      "date_range": "1945-05-15 ~ 1945-05-21",
+      "start_date": "1945-05-15",
+      "end_date": "1945-05-21",
+      "spine_title": "하구로 격침·블라이부르크와 U-234",
+      "headline": "말라카 해협 중순양함 하구로 격침·오키나와 슈거 로프 점령, 유엔 제51조 타결, 블라이부르크 송환 참사 및 U-234 산화우라늄 인계",
+      "theaters": [
+        "동남아시아",
+        "태평양",
+        "동아시아",
+        "동유럽",
+        "서유럽",
+        "지중해",
+        "대서양",
+        "중동",
+        "북아프리카",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-05-023",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 5월 16일 말라카 해협 하구로 격침, 5월 18일 오키나와 슈거 로프 점령 및 5월 21일 베르겐-벨젠 막사 소각",
+        "search_keywords": [
+          "German submarine U-234 surrender Portsmouth May 1945",
+          "Bergen-Belsen huts burned flamethrower May 21 1945",
+          "Battle of Okinawa Sugar Loaf Hill May 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-05-023",
+          "date": "1945-05-15",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "말라카 해협 중순양함 하구로 격침, 오키나와 슈거 로프·코니컬 힐 장악 및 소련 극동 수송",
+          "summary": "5월 16일 새벽 말라카 해협 야간 해전에서 일본 중순양함 하구로가 격침되었고, 오키나와에서는 미군이 슈거 로프 고지(05-18)와 코니컬 힐(05-21)을 장악한 가운데 5월 21일 일본 제32군 슈리 참모회의와 장마 폭우가 개시되었으며 USS 롱쇼 파괴와 HMS 포미더블 화재(05-18)도 발생했다. 동남아·중국에서는 루손 이포 댐 네이팜 공습·탈환(05-16~17), 버마 슬림-아웅산 첫 회동(05-16), 중국 푸저우 탈환(05-18)과 설봉산 대승이 이어졌으며 소련 스타프카의 극동 대수송도 본격화되었다. 이 전황은 5월 22일 일본 제32군의 슈리 포기·남부 철수 확정과 8월 소련 만주 전략공세의 기반으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-23",
+          "anchor": "#evt-1945-05-15-23",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1383",
+            "ISS-1384",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-025",
+          "date": "1945-05-15",
+          "category": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "트리에스테·카린티아 무력 충돌 위기 타결, 유엔 헌장 제51조 초안 합의 및 레반트 유혈 충돌",
+          "summary": "5월 15~21일 미·영과 유고 간 '트리에스테·카린티아' 무력 충돌 위기가 절정에 달한 끝에 유고가 카린티아 철수와 협상을 수락했고, 샌프란시스코에서는 전후 집단안보의 핵심인 유엔 헌장 '제51조(집단자위권)' 초안이 타결되었다. 같은 주 일본은 대독 일체 조약 실효를 공식 선언(05-15)하고 영국은 '버마 백서(Cmd. 6635)'를 공표(05-17)했으며, 프랑스 레반트 증원 상륙으로 유혈 충돌(05-17~21)이 터졌고 아일랜드 데 벌레라의 대처칠 반박 연설(05-16)도 나왔다. 미국이 5월 19~20일 해리 홉킨스(모스크바)·조지프 데이비스(런던) 병행 특사 파견을 확정하면서 5월 26일 모스크바 담판으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-25",
+          "anchor": "#evt-1945-05-15-25",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1386",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-030",
+          "date": "1945-05-15",
+          "category": "민간인 피해·인권침해",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "오스트리아 블라이부르크·빅트링 송환 참사, 유고 '십자가의 길' 학살 및 베르겐-벨젠 소각",
+          "summary": "5월 15일 블라이부르크와 5월 18일 이후 빅트링에서 추축·부역군이 유고에 인계되면서 전후 발칸 최악급 보복 학살인 '십자가의 길' 대규모 처형이 폭발했고, 중동부 유럽 전역에서는 독일인 '야생 추방'이 격화되었다. 5월 21일 영국군이 티푸스 확산 방지를 위해 베르겐-벨젠 강제수용소의 마지막 막사를 화염방사기로 소각한 한편, 알제리 세티프 보복 소탕이 절정에 달하고 레반트 유혈 충돌(05-19~21)과 나고야 남부 야간 소이탄 피해(05-16~17)도 잇따랐다. 이러한 전후 보복과 식민지 폭력은 5월 28일 리엔츠 코사크 강제 송환 참사, 5월 29일 다마스쿠스 포격, 그리고 중동부 유럽 1,200만 독일인 대추방으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-30",
+          "anchor": "#evt-1945-05-15-30",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1383",
+            "ISS-1385",
+            "ISS-1386",
+            "ISS-1387",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-05-024",
+          "date": "1945-05-15",
+          "category": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-15~20 · 올더니 항복·텍셀 섬 반란 종결, 블라이부르크 인계 및 북대서양 U보트 나포",
+          "title": "채널 제도 올더니 항복, 네덜란드 텍셀 섬 종결, 슬로베니아 폴랴나 종료 및 U보트 연쇄 입항",
+          "summary": "5월 16일 채널 제도 최후 섬 올더니 항복과 5월 20일 네덜란드 텍셀 섬 반란 종결, 그리고 5월 15~19일 U-234 등 북대서양 독일 U보트 연쇄 나포·입항으로 서유럽과 북대서양의 물리적 전쟁이 완전히 종결되었다. 동남유럽에서는 슬로베니아 폴랴나 종결과 오스트리아 블라이부르크·빅트링 유고 인계가 진행된 가운데 보스니아 오자크 포켓 교전만 5월 25일까지 남았다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-24",
+          "anchor": "#evt-1945-05-15-24",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1383",
+            "ISS-1385",
+            "ISS-1387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-026",
+          "date": "1945-05-15",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-16~21 · 영국 연립내각 붕괴 확정, 히믈러·라이 등 체포, 베네시 귀환 및 히로타 위촉",
+          "title": "영국 5년 전시 연립내각 붕괴 확정, 히믈러 등 나치 수뇌 체포, 베네시 귀환 및 대베를린 시정부",
+          "summary": "5월 18~21일 영국 5년 전시 거국 연립내각의 붕괴가 확정되었고, 독일에서는 로베르트 라이(05-16)·쇠르너(05-18)·로젠베르크(05-19)·하인리히 히믈러(05-20~21)가 연쇄 체포되었으며 소련군정은 대베를린 시정부를 출범(05-17~19)시켰다. 같은 주 체코 베네시 대통령 프라하 귀환(05-16) 및 포고령 제5호(05-19), 중국 국민당 6전대회 폐막(05-21), 일본 도고 외상의 히로타 고키 대소 교섭 위촉도 이루어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-26",
+          "anchor": "#evt-1945-05-15-26",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1385",
+            "ISS-1386",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-027",
+          "date": "1945-05-15",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-15~21 · 미 WPB 민수 승용차 7월 재개 허가, 다우 165~167선 강세 및 슈페어 USSBS 심문",
+          "title": "미 WPB 민수 승용차 재개 허가·군수 1차 취소, USSBS 슈페어 심문 및 유럽·일본 물류 위기",
+          "summary": "5월 17일 미 WPB가 7월 1일 민수 승용차 생산 재개(연말 20만 대 쿼터)를 허가하고 5월 18일 휘발유 부분 완화와 유럽전 군수 1차 대량 취소가 단행된 가운데 뉴욕 다우가 165~167선대 강세를 이어갔다. 유럽에서는 USSBS의 글뤽스부르크 슈페어 심문(05-15~22)과 석탄·식량 비상 위기가, 일본에서는 기아 작전 3단계 해운 마비가 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-27",
+          "anchor": "#evt-1945-05-15-27",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1387",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-028",
+          "date": "1945-05-15",
+          "category": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-16~19 · B-29 나고야 남부 야간 소이탄(3,609톤·9.9㎢ 전소)·하마마쓰 폭격 및 기아 3단계",
+          "title": "B-29 나고야 남부 야간 소이탄 대공습·하마마쓰 폭격, 기아 작전 3단계 및 미 군수 태평양 재배분",
+          "summary": "5월 16~17일 B-29가 나고야 남부에 소이탄 3,609톤을 투하해 9.9㎢를 전소(3기 손실)시킨 데 이어 5월 19일 하마마쓰를 주간 폭격했고, '기아 작전' 제3단계(05-13~26)로 일본 동해안 항만 기뢰 봉쇄가 확대되었다. 미국 본토에서는 유럽전 군수 감축과 함께 태평양 본토 침공('다운폴')을 향한 집중 재배분이 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-28",
+          "anchor": "#evt-1945-05-15-28",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-029",
+          "date": "1945-05-15",
+          "category": "과학기술·무기개발",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-15~19 · 독일 U-234 포츠머스 입항(산화우라늄 맨해튼 인계)·임시위 3차·V-2 대반출",
+          "title": "독일 U-234 나포·산화우라늄 약 540~560kg 맨해튼 인계, 임시위원회 3차 회의 및 V-2 100기분 반출",
+          "summary": "5월 15~16일 미 해군에 나포된 독일 수송잠수함 U-234가 5월 19일 포츠머스에 입항해 산화우라늄 약 540~560kg이 맨해튼 계획에 극비 인계되었고, 5월 18일 맨해튼 임시위원회 제3차 공식 회의가 열렸다. 동시에 미 육군 '스페셜 미션 V-2'는 노르트하우젠에서 V-2 100기분 대반출을 절정으로 끌어올리며 냉전 미사일·우주 경쟁의 토대를 마련했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-29",
+          "anchor": "#evt-1945-05-15-29",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-031",
+          "date": "1945-05-15",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-16~21 · 텍셀 생존자 소련 송환 비극·노르웨이 해방 제헌절·레반트 총파업 및 이포 댐 협동",
+          "title": "텍셀 조지아 대대 생존자 송환, 올더니 라거 질트 조사, 노르웨이 제헌절 및 레반트 반불 총파업",
+          "summary": "5월 20일 텍셀 섬 종결로 구출된 조지아 대대 생존자 약 228명이 소련 송환 비극을 맞은 한편, 올더니 라거 질트 수용소 조사 착수(05-16), 노르웨이 6년 만의 해방 제헌절(05-17), 소련군정 대베를린 시정부 출범(05-17~19), 리엔츠 코사크 집결이 전개되었다. 비유럽권에서는 레반트 반불 총파업(05-19~21), 버마 AFPFL의 백서 반발, 필리핀 '마킹' 게릴라의 이포 댐 공동 탈환(05-17)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-31",
+          "anchor": "#evt-1945-05-15-31",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1383",
+            "ISS-1384",
+            "ISS-1385",
+            "ISS-1386",
+            "ISS-1388",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-032",
+          "date": "1945-05-15",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-16~20 · 데 벌레라 반박·알렉산더 대티토 강경 성명, 프라우다 플렌스부르크 비난 및 대일 전단",
+          "title": "데 벌레라·알렉산더 공개 성명, 소련 프라우다 되니츠 정권 맹비난 및 U-234 극비 봉인",
+          "summary": "5월 16일 아일랜드 데 벌레라의 대처칠 반박 연설과 5월 19일 알렉산더 원수의 대티토 강경 성명, 그리고 5월 17~20일 소련 프라우다의 되니츠 플렌스부르크 정권 맹비난이 전후 정치 선전전을 가열시켰다. 한편 미 ONI는 5월 19일 U-234 산화우라늄을 극비 봉인했고 미 OWI는 일본을 겨냥한 '독일 패망' 전단·단파 심리전을 확대했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-15-32",
+          "anchor": "#evt-1945-05-15-32",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1386",
+            "ISS-1387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-033",
+          "date": "1945-05-16",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-17~21 · 베르겐-벨젠 막사 소각 의식(05-21), 텍셀 침묵(05-20) 및 노르웨이 해방 제헌절",
+          "title": "베르겐-벨젠 마지막 막사 화염방사기 소각 의식, 텍셀 '유럽 최후 전장' 침묵 및 노르웨이 제헌절",
+          "summary": "5월 17일 노르웨이 해방 제헌절, 5월 20일 '유럽 최후의 전장' 텍셀 섬의 침묵, 5월 21일 베르겐-벨젠 마지막 막사 화염방사기 소각 의식으로 서유럽의 물리적 대전 잔해가 사라졌다. 그러나 바로 그 주간에 블라이부르크 참사, 트리에스테·레반트·알제리 위기, 그리고 말라카 해협·오키나와·나고야의 격전이 동시에 교차했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-16-33",
+          "anchor": "#evt-1945-05-16-33",
+          "origin_part": "1945-05_part3",
+          "linked_issues": [
+            "ISS-1383",
+            "ISS-1384",
+            "ISS-1385",
+            "ISS-1386",
+            "ISS-1394"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-05-W4",
+      "granularity": "week",
+      "date_badge": "1945.05 W4",
+      "date_range": "1945-05-22 ~ 1945-05-26",
+      "start_date": "1945-05-22",
+      "end_date": "1945-05-26",
+      "spine_title": "히믈러 자결·다운폴 지령·도쿄 최후 소각",
+      "headline": "히믈러 자결·플렌스부르크 정부 전원 체포·영국 연립내각 해산, 미 합참 '다운폴—올림픽' 실행 지령 및 도쿄 최후 양대 야간 소이탄",
+      "theaters": [
+        "서유럽",
+        "동유럽",
+        "태평양",
+        "동아시아",
+        "동남아시아",
+        "중동",
+        "북아프리카",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-05-037",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 5월 23일 히믈러 자결·플렌스부르크 되니츠 임시정부 전원 체포 및 5월 23~26일 도쿄 최후 양대 야간 소이탄",
+        "search_keywords": [
+          "Karl Donitz Flensburg government arrest May 23 1945",
+          "Bombing of Tokyo May 1945 B-29 incendiary ruins",
+          "Heinrich Himmler arrest Luneberg May 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-05-034",
+          "date": "1945-05-22",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "미 합참 일본 본토 침공 '다운폴—올림픽' 실행 지령, 오키나와 슈리 포기 결단 및 기쿠스이 7호",
+          "summary": "5월 25일 미국 합동참모본부가 1945년 11월 1일 규슈 상륙을 목표로 하는 일본 본토 침공 '다운폴—올림픽 작전' 공식 실행 지령을 하달했으며, 이는 5월 31일 맨해튼 임시위원회의 원폭 무경고 투하 권고로 이어지는 예상 인명 손실 회피 명분을 강화했다. 오키나와에서는 5월 22일 일본 제32군이 슈리 포기·남부 철수를 결단한 가운데 미군이 요나바루·나하에 진입(05-22~26)했고, 일본군은 5월 24~25일 기레쓰 공수특공대 요미탄 기습과 제7차 가미카제 '기쿠스이 제7호'로 맞섰다. 동시에 영국 태평양함대(TF 57) 사키시마 작전 완료·철수(05-25), 필리핀 민다나오 사이레 고속도로 개통(05-23), 중국 광시성 난닝 포위 및 소련 극동 대수송 가속이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-34",
+          "anchor": "#evt-1945-05-22-34",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1389",
+            "ISS-1390",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-037",
+          "date": "1945-05-22",
+          "category": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "히믈러 자결·플렌스부르크 정부 전원 체포, 영국 연립내각 공식 해산 및 '언싱커블' 보고서",
+          "summary": "5월 23일 하인리히 히믈러가 뤼네부르크에서 자결한 같은 날 연합군이 플렌스부르크 되니츠 임시정부 전원을 체포(프리데부르크 자결·슈트라이허 체포)하고 이튿날 폰 그라임 원수마저 자결하면서 나치 제3제국의 마지막 잔존 기구가 완전히 소멸해 6월 5일 베를린 선언(4대국 직접 통치)으로 직결되었다. 같은 5월 23일 영국에서는 5년간의 전시 거국 연립내각이 공식 해산되어 보수당 과도내각이 출범(07-05 총선 예고)했고 미국 트루먼 대통령도 내각을 개편했다. 한편 하루 앞선 5월 22일에는 영국 합동기획참모부(JPS)가 대소 공세 불가 취지의 '언싱커블 작전' 보고서를 제출했고, 일본은 '전시교육령(칙령 제320호)'을 공포했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-37",
+          "anchor": "#evt-1945-05-22-37",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1391",
+            "ISS-1392",
+            "ISS-1393",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-039",
+          "date": "1945-05-22",
+          "category": "군수산업·생산",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "마리아나 B-29 '도쿄 최후 양대 야간 소이탄' — 황궁 본전 소실 및 도쿄 표적 목록 영구 삭제",
+          "summary": "5월 23~24일(Mission 181)과 5월 25~26일(Mission 183) 마리아나 B-29가 도쿄에 최후의 양대 야간 소이탄 대공습을 감행해 합산 약 6,908톤을 투하하며 약 57.2㎢와 황궁 본전을 소실시켰다(B-29 43기 손실). 이로써 도쿄의 누적 도시 파괴율이 50.8%에 도달함에 따라 미 육군항공대는 도쿄를 전략폭격 표적 목록에서 영구 삭제했다. 같은 5월 26일 일본 연안 기뢰 봉쇄 '기아 작전' 제3단계도 종료되며 공세의 초점은 5월 29일 요코하마 주간 대공습과 6월 오사카·고베·지방 도시 소이탄으로 이동했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-39",
+          "anchor": "#evt-1945-05-22-39",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1392"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-05-035",
+          "date": "1945-05-22",
+          "category": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-22~25 · 보스니아 '오자크 전투' 종결(유럽 대륙 최후 정규전) 및 유고 카린티아 철수 완료",
+          "title": "보스니아 북부 '오자크 전투' 종결(유럽 대륙 최후 정규 지상전) 및 유고 카린티아 철수 완료",
+          "summary": "5월 25일 보스니아 북부 '오자크 전투'가 최종 종결되면서 유럽 대륙의 조직적 정규 지상전이 완전히 막을 내렸다. 이에 앞서 5월 22~23일 유고군이 오스트리아 카린티아에서 최종 철수를 완료해 오스트리아 영국 점령구역 경계가 안정화되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-35",
+          "anchor": "#evt-1945-05-22-35",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1389",
+            "ISS-1391",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-036",
+          "date": "1945-05-22",
+          "category": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-22~26 · '홉킨스—스탈린' 모스크바 1차 담판 개시 및 유엔 헌장 제51조 공식 채택",
+          "title": "홉킨스—스탈린 모스크바 제1차 특사 회담, 데이비스 런던 회동 및 유엔 제51조 공식 채택",
+          "summary": "5월 26일 모스크바에서 해리 홉킨스 특사와 스탈린의 제1차 회담이 개시되고 런던에서도 조지프 데이비스 특사가 처칠과 회동해 포츠담 회담과 유엔 거부권 타결의 물꼬를 텄다. 한편 5월 23일 샌프란시스코에서 유엔 헌장 '제51조(집단자위권)'가 제3위원회 제4소위에서 공식 채택된 반면 소련 거부권 교착과 레반트 유혈 충돌은 임계점에 달했고 트리에스테 모건선 실무 협상이 착수되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-36",
+          "anchor": "#evt-1945-05-22-36",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1393",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-038",
+          "date": "1945-05-22",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22~26 · 뉴욕 다우 166~168선대 강세, 미 제7차 전시국채 모금 및 독일 점령지 경제 분절",
+          "title": "뉴욕 다우 166~168선대 강세, 미국 식량 배급 병목·제7차 전시국채 및 독일·일본 경제 마비",
+          "summary": "뉴욕 다우지수가 166~168선대 강세를 유지하는 가운데 미국은 육류·설탕·버터 배급 병목 해소를 위해 앤더슨 농무장관을 지명(05-23)하고 제7차 전시국채(140억 달러) 모금과 WPB 전략자재 민수 개방을 추진했다. 반면 독일은 플렌스부르크 해체로 단일 행정이 정지되어 점령지 경제 분절이 고착되었고 일본은 기아 작전 3단계 종료로 해운 마비가 극심해졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-38",
+          "anchor": "#evt-1945-05-22-38",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1392",
+            "ISS-1393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-040",
+          "date": "1945-05-22",
+          "category": "과학기술·무기개발",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-22~26 · 맨해튼 05-31 합동회의 준비·원폭 윤리 논의 대두 및 '오버캐스트 작전' 본격화",
+          "title": "맨해튼 05-31 합동회의 사전 취합·시카고 원폭 윤리 논의, U-234 심문 및 오버캐스트 작전",
+          "summary": "맨해튼 계획이 5월 31일 임시위원회·과학자 패널 합동회의 안건 취합과 트리니티 핵실험 준비를 가속하는 가운데 시카고 메탈러지컬 연구소에서는 6월 11일 프랑크 보고서로 이어질 원폭 윤리 논의가 대두되었다. 동시에 미국은 독일 U-234 화물과 하인츠 슐리케 기술 심문 및 페이퍼클립의 전신인 '오버캐스트 작전'을 본격화했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-40",
+          "anchor": "#evt-1945-05-22-40",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-041",
+          "date": "1945-05-22",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-22~26 · 도쿄 4,413명+ 사망/100만 이재민·블라이부르크 처형 절정·오키나와 폭우 희생",
+          "title": "도쿄 최후 양대 소이탄 참사, 블라이부르크 보복 처형 절정, 오키나와 폭우 철수 및 레반트 확산",
+          "summary": "5월 23~26일 도쿄 최후 양대 야간 소이탄으로 약 4,413명 이상이 사망하고 100만 명 이상의 이재민이 발생했으며, 오키나와에서는 일본군 남부 폭우 철수 속에 민간인 대희생이 이어졌다. 유럽과 중동에서도 발칸 블라이부르크·빅트링 송환자에 대한 유고 집단 보복 처형이 최악 절정에 달하고 리엔츠 송환 극비 준비가 완료된 한편 레반트 피해가 확산되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-41",
+          "anchor": "#evt-1945-05-22-41",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1392",
+            "ISS-1393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-042",
+          "date": "1945-05-22",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22~26 · 독일 4대국 직접 군정 이행, 카린티아 영국 행정 인수 및 시리아·레바논 반불 임계점",
+          "title": "플렌스부르크 해체 후 독일 4대국 직접 군정 이행, 카린티아 인수 및 레반트 저항 임계점",
+          "summary": "5월 23일 플렌스부르크 해체로 독일 전역이 연합국 4대국 직접 점령군정으로 전면 이행하고 5월 22~23일 영국군이 오스트리아 카린티아 점령 행정을 인수했다. 중동에서는 시리아·레바논 반불 총파업과 민족주의 시가 저항이 임계점에 도달해 5월 29일 다마스쿠스 포격을 예고했고, 아시아에서는 필리핀·중국 유격대 공조가 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-42",
+          "anchor": "#evt-1945-05-22-42",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1391",
+            "ISS-1393",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-043",
+          "date": "1945-05-22",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22~26 · 미 전쟁부 일본 '풍선폭탄' 보도통제 해제·히믈러 사망 사진 및 황궁 소실 축소",
+          "title": "미국 전쟁부 풍선폭탄 보도통제 해제, 히믈러 사망·플렌스부르크 공개 및 일본 황궁 소실 축소",
+          "summary": "5월 22일 미국 전쟁부가 민간 추가 희생 방지를 위해 일본 '풍선폭탄(Fu-Go)' 언론 보도통제를 공식 해제했고, 5월 24~25일에는 하인리히 히믈러 사망 사진과 플렌스부르크 체포가 전 세계에 공개되었다. 반면 5월 26일 일본 대본영과 궁내성은 도쿄 대공습으로 황궁 본전이 소실된 사실을 축소 발표했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-22-43",
+          "anchor": "#evt-1945-05-22-43",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1391",
+            "ISS-1392"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-044",
+          "date": "1945-05-23",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-23~25 · 현대사 최밀도 3일간 — 유럽 전쟁 시대 정치적 마감과 태평양 최종전 본격화",
+          "title": "현대사 최밀도 3일간(05-23~05-25) — 제3제국 완전 소멸과 대일 결전 최종 국면 진입",
+          "summary": "5월 23일 히믈러 자결·플렌스부르크 전원 체포·영국 연립내각 해산과 5월 25일 보스니아 오자크 종결 및 미 합참 '다운폴—올림픽' 실행 지령이 불과 사흘 사이에 집중되었다. 이로써 유럽 전쟁 시대의 정치·제도적 마감이 완료되는 동시에 태평양 최종전이 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-23-44",
+          "anchor": "#evt-1945-05-23-44",
+          "origin_part": "1945-05_part4",
+          "linked_issues": [
+            "ISS-1389",
+            "ISS-1390",
+            "ISS-1391",
+            "ISS-1392",
+            "ISS-1393",
+            "ISS-1400"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-05-W5",
+      "granularity": "week",
+      "date_badge": "1945.05 W5",
+      "date_range": "1945-05-27 ~ 1945-05-31",
+      "start_date": "1945-05-27",
+      "end_date": "1945-05-31",
+      "spine_title": "슈리성 함락·원폭 무경고 권고·레반트",
+      "headline": "오키나와 '슈리성' 함락·요코하마 주간 대공습, 맨해튼 임시위 원폭 무경고 투하 권고, 스탈린 대일 참전 시사 및 영·불 레반트 위기",
+      "theaters": [
+        "태평양",
+        "동아시아",
+        "동남아시아",
+        "중동",
+        "동유럽",
+        "서유럽",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-05-045",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 5월 29~31일 오키나와 중추 슈리성 함락, 요코하마 주간 대공습 및 영·불 레반트 위기",
+        "search_keywords": [
+          "Shuri Castle Okinawa ruins May 1945 Marines",
+          "Bombing of Yokohama May 29 1945 B-29",
+          "Damascus Levant Crisis May 1945 French Syrian"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-05-045",
+          "date": "1945-05-27",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "오키나와 중추 '슈리성' 함락, 기쿠스이 8호(드렉슬러 침몰), 중국 난닝 탈환 및 타이베이 대공습",
+          "summary": "5월 29~31일 오키나와 방어선의 중추 '슈리성'이 함락되었고 직전인 5월 27~28일 미 태평양함대 지휘권이 제5함대에서 제3함대(홀시/TF 38 매케인)로 교대된 가운데, 5월 27~29일 제8차 가미카제 '기쿠스이 제8호'로 구축함 USS 드렉슬러가 49초 만에 침몰(158명 전사)하고 브레인·슈브릭이 대파되었다. 아시아 전역에서도 5월 27일 중국 제2방면군의 광시성 성도 난닝 탈환, 루손 산타페(05-27)·와와 댐(05-28) 탈환, 영국 버마 제12군 창설(05-28), 그리고 5월 31일 대만 타이베이 대공습이 연쇄 전개되었다. 이로써 오키나와전은 6월 최남단 기얀 반도 최후 혈전으로 접어들었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-45",
+          "anchor": "#evt-1945-05-27-45",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1395",
+            "ISS-1396",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-047",
+          "date": "1945-05-27",
+          "category": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영·불 '레반트 위기' 폭발, 모스크바 '홉킨스—스탈린' 대일 참전 시사 및 뉘른베르크 협상 착수",
+          "summary": "5월 29~30일 프랑스가 시리아 수도 다마스쿠스를 포격하자 5월 31일 영국 처칠 총리가 드골에게 무력 개입 최후통첩을 보내며 영·불 '레반트 위기'가 폭발했다. 모스크바에서는 5월 27~31일 홉킨스-스탈린 제2~5차 연쇄 담판이 열려 5월 28일 스탈린이 '8월 8일 대일 참전 준비'를 최초로 시사하고 7월 15일경 포츠담 회담 개최에 합의했다. 동시에 5월 28일 미국 로버트 잭슨이 런던에 도착해 뉘른베르크 헌장 협상에 착수했고, 5월 31일 중국 쑹쯔원이 행정원장에 임명되었으며 샌프란시스코 UNCIO는 거부권 교착을 이어갔다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-47",
+          "anchor": "#evt-1945-05-27-47",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1398",
+            "ISS-1399",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-051",
+          "date": "1945-05-27",
+          "category": "과학기술·무기개발",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "맨해튼 '임시위원회·과학자 패널' 대일 원폭 무경고 투하 만장일치 권고 및 제509전대 티니안 도착",
+          "summary": "히로시마 투하 67일 전인 5월 31일, 맨해튼 계획 '임시위원회'와 과학자 패널 4인 합동회의가 일본에 대한 사전 경고 없는 이중 표적(군수시설·인접 주택) 원자폭탄 투하를 만장일치로 권고했다. 이틀 앞선 5월 29일에는 원폭 투하 전담 부대인 미 육군항공대 '제509혼성비행전대' 지상 선발대가 마리아나 티니안 기지에 도착했고, 유럽에서는 5월 31일 전후 노르트하우젠 미군 V-2 100기분 긴급 반출이 마감되었다. 이 합동회의 권고는 6월 1일 번스의 트루먼 보고, 7월 16일 트리니티 핵실험, 그리고 8월 6일 히로시마·8월 9일 나가사키 원폭 투하로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-51",
+          "anchor": "#evt-1945-05-27-51",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1398",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-05-046",
+          "date": "1945-05-27",
+          "category": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-28~31 · 프랑스 다마스쿠스 포격·영국군 무력 진주 개시 및 리엔츠 코사크 수용소 포위",
+          "title": "프랑스 레반트군 다마스쿠스 포격·영국 제9군 무력 진주 개시 및 리엔츠 코사크 군사 포위",
+          "summary": "5월 29~30일 프랑스 레반트군이 시리아 수도 다마스쿠스에 야포 포격과 공습을 감행하자 5월 31일~6월 1일 영국 중동군(제9군)이 무력 진주를 개시해 프랑스 레반트 지배가 군사적으로 종언을 고했다. 오스트리아에서는 5월 28~31일 영국 제5군단이 리엔츠 코사크 수용소를 군사 포위하고 장교단을 압송하며 6월 1일 강제 진압 송환으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-46",
+          "anchor": "#evt-1945-05-27-46",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-048",
+          "date": "1945-05-27",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-28~31 · 글로보츠니크 체포·자결, '호호' 조이스 체포, 처칠 과도내각 및 베를린 선언 조율",
+          "title": "라인하르트 작전 총책 글로보츠니크 자결, 윌리엄 조이스 체포, 처칠 과도내각 및 일본 내 갈등",
+          "summary": "5월 31일 홀로코스트 '라인하르트 작전' 실행 총책 오딜로 글로보츠니크가 영국군 체포 직후 청산가리로 자결했고, 5월 28일 나치 대영 선전가 '호호(윌리엄 조이스)'도 체포되었다. 같은 주 영국 처칠 보수당 과도내각 조각 완료·하원 재개원(05-28~29)과 4대국 독일 '베를린 선언(06-05)' 최종 문안 조율이 진행되었고, 일본에서는 대소 교섭 준비와 육군 '전쟁지도 기본대강' 초안이 충돌했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-48",
+          "anchor": "#evt-1945-05-27-48",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-049",
+          "date": "1945-05-27",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-29~31 · 뉴욕 다우 169선 돌파(7년 8개월 신고가), 요코하마 외항 궤멸 및 소련 설비 철거",
+          "title": "뉴욕 다우 7년 8개월 신고가(169선 돌파), 미국 민수 전환 가속, 요코하마 궤멸 및 독일 설비 철거",
+          "summary": "5월 29일 뉴욕 다우지수가 169선을 돌파해 1937년 9월 이후 7년 8개월 만의 신고가를 세우고 5월 31일 168선대로 월말 강세 마감했으며, 미국은 제7차 전시국채 모금 호조와 7월 1일 WPB CMP 개방으로 민수 전환을 가속했다. 반면 일본은 5월 29일 요코하마 외항이 궤멸되었고 독일 소련 점령지에서는 배상 설비 철거가 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-49",
+          "anchor": "#evt-1945-05-27-49",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1397"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-050",
+          "date": "1945-05-27",
+          "category": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-29~31 · B-29 '요코하마 주간 대공습'(17.9㎢·7.5만+ 채 파괴) 및 대만 타이베이 주간 폭격",
+          "title": "마리아나 B-29 요코하마 주간 대공습(Mission 186), 타이베이 군수시설 폭격 및 기뢰 보충",
+          "summary": "5월 29일 마리아나 B-29 약 517기(투하 454기)와 이오지마 P-51 101기 호위가 '요코하마 주간 대공습'을 감행해 약 2,570톤으로 약 17.9㎢와 가옥 약 7.5만~7.9만 채를 파괴하며 6월 오사카·고베 대공습으로 직결되었다. 이틀 뒤인 5월 31일에는 대만 타이베이 철도·군수시설 대규모 주간 폭격이 단행되었고 일본 연안 기아 작전 기뢰 보충도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-50",
+          "anchor": "#evt-1945-05-27-50",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1397",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-052",
+          "date": "1945-05-27",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-28~31 · 리엔츠 코사크 강제 송환·체코 '브르노 죽음의 행진' 및 요코하마·타이베이 참사",
+          "title": "리엔츠 코사크 강제 송환, 체코 브르노 독일계 강제 추방 및 요코하마·타이베이·다마스쿠스 피해",
+          "summary": "유럽에서는 5월 28일~6월 1일 오스트리아 리엔츠 코사크·백군 약 4만~5만 명 강제 송환 참사와 5월 30~31일 체코 '브르노 죽음의 행진'(독일계 민간인 약 2만~2.7만 명 강제 추방)이 개시되었다. 아시아·중동에서도 요코하마 주간 대공습(약 3,650~4,800명 이상 사망·약 31만 이상 이재민), 타이베이 대공습(약 3,000명 이상 사망), 다마스쿠스 포격(약 400명 이상 사망)과 오키나와 최남단 피란민 극한 위기가 겹쳤다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-52",
+          "anchor": "#evt-1945-05-27-52",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1397",
+            "ISS-1399",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-053",
+          "date": "1945-05-27",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-27~31 · 영국군 시리아 진주(레반트 점령 종언), 베를린 '울브리히트 그룹' 및 체코 추방 확산",
+          "title": "프랑스 레반트 점령 통치 종언, 독일 4대국 군정·'울브리히트 그룹' 장악 및 체코 야생 추방 확산",
+          "summary": "시리아·레바논 반불 항쟁 절정 속에 5월 31일 영국군의 시리아 무력 진주 개시로 프랑스 레반트 점령 통치가 종언을 고하며 1946년 완전 독립으로 이어졌다. 유럽에서는 독일 4대국 점령군정 정착과 베를린 소련군정 '울브리히트 그룹'의 행정 장악 가속, 그리고 체코 독일계 주민 자산 몰수·야생 추방 확산이 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-53",
+          "anchor": "#evt-1945-05-27-53",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-054",
+          "date": "1945-05-27",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-28~31 · 나치 선전가 '호호' 체포 보도, 영·불 레반트 선전전 및 맨해튼 극비·대일 전단",
+          "title": "윌리엄 조이스 체포 대서특필, 영·불 레반트 상호 비난전 및 맨해튼 보안·OWI 대일 심리전",
+          "summary": "5월 28~29일 나치 대영 선전방송 '호호' 윌리엄 조이스의 체포가 대서특필된 가운데 5월 29~31일 영·불 레반트 위기를 둘러싼 상호 비난 선전전이 폭발했다. 미국은 5월 31일 임시위원회의 맨해튼 계획 극비 보안을 유지하는 한편 OWI의 대일 본토 심리전 전단 살포를 강화했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-27-54",
+          "anchor": "#evt-1945-05-27-54",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1398",
+            "ISS-1399",
+            "ISS-1401"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-05-055",
+          "date": "1945-05-30",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-30 · 미국 유럽 승전 후 첫 현충일(Memorial Day) 추모식 및 1945년 5월 5부 월말 결산",
+          "title": "미국 유럽 승전 후 첫 현충일 추모식 및 1945년 5월(31일·전 5부) 월말 종합 결산",
+          "summary": "5월 30일 미국이 유럽 승전 후 첫 현충일(Memorial Day) 추모식을 거행한 가운데 베를린 함락·VE-Day·플렌스부르크 해체·오키나와 슈리성 함락·도쿄 최후 소이탄·맨해튼 임시위 원폭 무경고 권고가 응축된 1945년 5월(전 5부)이 마감되었다. 이 흐름은 6월 초 베를린 선언, 유엔 거부권 타결, 그리고 오사카·고베 대공습으로 직결된다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-05.md#evt-1945-05-30-55",
+          "anchor": "#evt-1945-05-30-55",
+          "origin_part": "1945-05_part5",
+          "linked_issues": [
+            "ISS-1395",
+            "ISS-1396",
+            "ISS-1397",
+            "ISS-1398",
+            "ISS-1399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

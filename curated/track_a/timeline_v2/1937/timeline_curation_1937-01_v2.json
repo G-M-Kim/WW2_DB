@@ -1,0 +1,733 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1937-01",
+  "doc_path": "content/track_a_timeline/1937/1937-01.md",
+  "source_digest_sha256": "6fa03e41c88b9026",
+  "month_label": "1937년 1월",
+  "summary_stats": {
+    "total_source_events": 38,
+    "total_output_events": 38,
+    "total_steps": 4,
+    "tier3_count": 12,
+    "tier2_count": 15,
+    "tier1_count": 11,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1937-01-W1",
+      "date_badge": "1937.01 W1",
+      "date_range": "1937-01-01 ~ 1937-01-07",
+      "start_date": "1937-01-01",
+      "end_date": "1937-01-07",
+      "spine_title": "영 전함 기공·신사협정·안개 전투",
+      "theaters": [
+        "유럽·지중해",
+        "대서양",
+        "미주",
+        "소련",
+        "중국"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-01-010",
+        "search_keywords": [
+          "HMS King George V battleship launch construction",
+          "Anglo-Italian Gentlemen Agreement Rome 1937",
+          "Spanish Civil War Madrid front January 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-01-010",
+          "date": "1937-01-01",
+          "cat": "군수산업·생산",
+          "importance": 3,
+          "title": "해군조약 건함 휴지기 종료 당일 영국 킹 조지 5세급 전함 2척 동시 기공",
+          "narrative_summary": "1월 1일 해군조약 '건함 휴지기' 종료와 동시에 영국이 신형 전함 'HMS 킹 조지 5세'와 'HMS 프린스 오브 웨일스' 2척을 동시 기공하며 대양함대 주력함 건함 경쟁에 실전 돌입했다. 이 두 전함의 기공은 1930년대 후반부터 제2차 세계대전 전 기간에 걸쳐 대서양 비스마르크 추격전과 태평양 말레이 해전을 누빈 신세대 고속전함 군비 경쟁의 공식적인 물리적 개시점이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-01-10",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-164",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-004",
+          "date": "1937-01-02",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "영국-이탈리아 '지중해 신사협정' 로마 서명과 이탈리아 스페인 파병 이중성",
+          "narrative_summary": "1월 2일 로마에서 영국과 이탈리아가 지중해 현상 유지를 약속한 '지중해 신사협정'에 정식 서명했으나, 이탈리아는 바로 같은 시점에 스페인 대규모 파병을 병행하는 이중성을 보였다. 영국이 에티오피아 합병을 사실상 묵인하며 화해를 시도했음에도 이탈리아를 독일에서 떼어내는 데 실패했고, 오히려 무솔리니에게 영국이 스페인 내 이탈리아의 대규모 군사 개입을 용인할 것이라는 결정적 오판을 심어주었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-02-04",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-001",
+          "date": "1937-01-03",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "스페인 내전 제3차 코루냐 도로 전투 개시 및 이탈리아 CTV 2차 4,000명 상륙",
+          "narrative_summary": "1월 3일부터 7일까지 스페인 국민파가 마드리드 서북쪽에서 '제3차 코루냐 도로 전투(안개 전투)' 대공세를 개시한 가운데, 1~3일에는 이탈리아 CTV 2차 병력 약 4,000명이 카디스에 상륙했다. 국민파는 코루냐 도로 약 10~11km 구간을 점령하는 전술적 성과를 거두었으나 막대한 출혈 끝에 수도 포위에는 실패해 2월 마드리드 동남방 하라마 전투로 축선을 전환하게 되었다. 동시에 이탈리아 CTV의 연초 대규모 상륙으로 스페인 내전은 외국 정규군 개입이 통제 불능 단계로 진입했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-03-01",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-164"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-01-002",
+          "date": "1937-01-01",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "독일 해군 '팔로스호 사건' 보복, 스페인 공화국 상선 연쇄 나포",
+          "summary": "1월 1~3일 독일 경순양함 '쾨니히스베르크'와 장갑함 '아드미랄 그라프 슈페'가 불간섭 초계 명분을 던지고 스페인 공화국 상선에 대한 사실상의 해상 무력 보복전을 감행했다. 이로써 지중해·비스케이만 해상 긴장이 급격히 고조되며 5월 도이칠란트호 피폭·알메리아 포격 사건의 직접적 전조가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-01-02",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-164",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-003",
+          "date": "1937-01-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "중국 홍군 서노군 가오타이 점령, 서진 중단 훈령 및 마부팡 포위망 개시",
+          "summary": "1월 1일 홍군 서노군 제5군이 가오타이 현성을 점령했으나 1월 5일 중공 중앙의 서진 중단 훈령이 내려지며 마부팡의 포위망이 개시되었다. 마지막 신장 탈출 기회가 상실되면서 1~3월 하서회랑에서 홍군 제4방면군 주력 약 2만여 명이 사실상 궤멸되는 비극적 결말이 결정되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-01-03",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-164",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-009",
+          "date": "1937-01-01",
+          "cat": "정부·정치",
+          "importance": 1,
+          "title": "영국 '1936년 공공질서법' 발효 및 미 제75대 의회 개원·연두교서",
+          "summary": "1월 1일 영국은 국내 파시스트 준군사 세력을 법제적으로 제압하는 '1936년 공공질서법'을 발효했다. 미국은 1월 5일 제75대 연방의회 개원과 6일 루스벨트 대통령 연두교서를 기점으로 뉴딜 2기 개혁과 고립주의 중립 입법 강화가 맞물린 정치적 격동기에 진입했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-01-09",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-164",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-007",
+          "date": "1937-01-04",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "장쉐량 특사 및 54년 연금 결정과 난징의 시안 행영 설치",
+          "summary": "1월 4일 장쉐량에 대한 특사와 '군사위원회 엄중 관속(사실상 54년 연금)'이 결정되고 5~7일 난징이 시안 행영을 설치하며 서북 갈등이 재연되었다. 장제스는 동북군·서북군 지방 군벌을 해체·흡수할 주도권을 회복했고 중공과의 항일 통일전선 교섭은 난징 주도의 상반기 공식 협상으로 넘어갔다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-04-07",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-005",
+          "date": "1937-01-06",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "미국 의회 '대스페인 무기 금수 특별 결의안' 압도적 통과",
+          "summary": "1월 6일 미국 제75대 연방의회가 중립법의 내전 공백을 봉쇄하는 대스페인 무기 금수 특별 결의안을 압도적으로 통과시켰다. 세계 최대 공업국 미국마저 스페인 제2공화국에 대한 무기 판매를 법적으로 원천 봉쇄하며 독일·이탈리아의 지원을 받는 국민파에 결정적으로 유리한 비대칭 구도가 고착되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-06-05",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-008",
+          "date": "1937-01-06",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "소련 '1937년 전연방 인구조사(처형된 인구조사)' 실시",
+          "summary": "1월 6일 실시된 소련 전연방 인구조사에서 농업 집단화·대기근으로 인한 인구 결손과 종교 신앙 비율이 그대로 노출되었다. 격노한 스탈린과 인민위원회는 1937년 9월 25일 조사를 공식 무효화해 1990년까지 53년간 극비 봉인했으며 중앙국민경제통계국장 이반 크라발 등 통계 책임자들을 숙청했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-06-08",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-165"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-006",
+          "date": "1937-01-07",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "독일·이탈리아, 영·불 스페인행 의용병 금지 각서에 조건부 지연 회신",
+          "summary": "1월 7일 독일과 이탈리아가 영·불의 스페인행 외국인 의용병 금지 각서에 조건부 지연 회신을 전달하며 시간 벌기 전술에 나섰다. 이로 인해 런던 불간섭 위원회 협상이 2월 20일 발효까지 지연되면서 이탈리아가 수만 명의 CTV 정규군 사단을 투입할 시간적 여유가 확보되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-07-06",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-01-W2",
+      "date_badge": "1937.01 W2",
+      "date_range": "1937-01-08 ~ 1937-01-14",
+      "start_date": "1937-01-08",
+      "end_date": "1937-01-14",
+      "spine_title": "중공 옌안 이전·미 금수·일 환통제",
+      "theaters": [
+        "중국",
+        "유럽·지중해",
+        "일본",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-01-015",
+        "search_keywords": [
+          "Yanan Chinese Communist Party headquarters 1937",
+          "Flint sit-down strike General Motors 1937",
+          "Leon Trotsky arrival Tampico Mexico 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-01-013",
+          "date": "1937-01-08",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "루스벨트 '대스페인 무기 금수 결의안' 발효 및 영국 외국인입대법 포고",
+          "narrative_summary": "1월 8일 미국 루스벨트 대통령이 대스페인 무기 금수 특별 결의안에 서명해 발효시켰고, 1월 10일에는 영국이 '1870년 외국인입대법'을 스페인 의용병에 적용한다고 포고했다. 서방 3대 민주국(미국·영국·프랑스)이 무기 수출과 자국민 의용병 참전을 일방적·선제적으로 봉쇄하는 사이, 독일과 이탈리아는 정규군 및 검은셔츠단(CTV) 파병을 계속 확대해 스페인 내전의 전력 불균형을 결정적으로 심화시켰다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-08-13",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-017",
+          "date": "1937-01-08",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "title": "일본 대장성 '수입환 허가제' 전격 발령 — 준전시 외환·무역 통제 개막",
+          "narrative_summary": "1월 8일 일본 대장성이 '바바 재정'에 따른 투기 수입을 억제하기 위해 '수입환 허가제(대장성령 제1호)'를 전격 발령하며 1937년 7월 전면 중일전쟁 발발보다 6개월 앞서 사실상의 준전시 외환·수입 통제경제에 진입했다. 그러나 급격한 수입 허가 규제는 면방직 등 평화산업과 재계의 극심한 불만을 촉발하며 불과 보름 뒤인 1월 23일 히로타 내각 붕괴의 경제적 배경이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-08-17",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-015",
+          "date": "1937-01-13",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "중국공산당 중앙, 바오안에서 '옌안'으로 공식 이전 — '옌안 시대' 개막",
+          "narrative_summary": "1월 13일 서북 군정 대치가 이어지는 가운데 중국공산당 중앙위원회와 중앙군사위원회가 바오안에서 옌안(延安)으로 공식 이전하며 1937~1947년 '옌안 시대'가 개막했다. 이로써 중국공산당은 1934~1936년 대장정 이후 비로소 안정적인 도시형 행정·군사·교육 수도를 확보해 1937년 제2차 국공합작과 8년 중일전쟁 기간 항일근거지 지휘 본부로 기능할 토대를 완성했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-13-15",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-01-011",
+          "date": "1937-01-08",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "코루냐 도로 전투 공화국 반격·포위 저지 및 남부 '말라가 공세' 개시",
+          "summary": "1월 11~14일 공화국군의 대규모 반격으로 국민파의 3차례에 걸친 마드리드 서북방 코루냐 도로 우회 포위 전략이 최종 좌절되며 공화국의 수도 방어 의지가 입증되었다. 반면 14일 남부 안달루시아에서 '말라가 공세' 1단계가 개시되어 에스테포나가 점령되면서 고립된 말라가 공화국 거점은 붕괴 초읽기에 들어갔다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-08-11",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-163",
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-014",
+          "date": "1937-01-08",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "'스페인령 모로코 독일군 진주설' 해명 및 괴링 로마 방문 개시",
+          "summary": "1월 8~11일 스페인령 모로코 독일군 진주설 파문에 히틀러가 신년 외교단 접견에서 해명하며 북아프리카에서 영·불과의 조기 무력 충돌을 회피했다. 이어 13~14일 괴링의 로마 공식 방문이 개시되며 추축 결속과 오스트리아 병합을 향한 대이탈리아 정지 작업이 시작되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-08-14",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-016",
+          "date": "1937-01-09",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "레온 트로츠키 멕시코 탐피코 상륙 및 망명 개시",
+          "summary": "1월 9~11일 구 소련 혁명 지도자 레온 트로츠키가 제2차 모스크바 공개재판 직전에 멕시코 탐피코 항에 상륙해 망명을 개시했다. 멕시코시티에 반스탈린 국제 공산주의 운동(제4인터내셔널)의 최후 거점이 마련되면서 스탈린 정권의 해외 공작·암살 작전이 미주 대륙까지 확장되는 계기가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-09-16",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-018",
+          "date": "1937-01-11",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "미국 플린트 GM 연좌파업 '황소들의 전투' 충돌 및 주방위군 평화 배치",
+          "summary": "1월 11일 미국 플린트 GM 연좌파업에서 '황소들의 전투' 유혈 충돌이 발생한 데 이어 12일 주방위군이 평화 배치되었다. 이 투쟁은 미국 자동차·철강 등 중공업 전반에 산별노조(CIO·UAW)가 정착하고 향후 제2차 세계대전 시 '무파업 협약'과 군수 전환을 뒷받침할 노사 협력 체제의 결정적 분수령이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-11-18",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-167"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-012",
+          "date": "1937-01-12",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "칭하이 마부팡군, 홍군 서노군 제5군 거점 가오타이 총공격 개시",
+          "summary": "1월 12~14일 칭하이 마부팡군이 홍군 서노군 제5군의 거점인 가오타이에 대한 총공격을 개시했다. 황하 동안의 시안사변 평화 정전 기류와 무관하게 황하 서안의 서노군 주력 제5군은 절체절명의 전멸 위기에 빠졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-12-12",
+          "origin_part": "1937-01_part1",
+          "linked_issues": [
+            "ISS-166",
+            "ISS-168"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-01-W3",
+      "date_badge": "1937.01 W3",
+      "date_range": "1937-01-15 ~ 1937-01-21",
+      "start_date": "1937-01-15",
+      "end_date": "1937-01-21",
+      "spine_title": "괴링 로마 회담·루스벨트 2기·할복문답",
+      "theaters": [
+        "유럽·지중해",
+        "미주",
+        "일본",
+        "소련",
+        "중국"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-01-024",
+        "search_keywords": [
+          "Franklin D Roosevelt second inauguration January 1937",
+          "Hermann Goring Benito Mussolini Rome 1937",
+          "Imperial Diet Japan Terauchi Hamada 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-01-021",
+          "date": "1937-01-15",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "독일 괴링-이탈리아 무솔리니 로마 정상급 회담 — 추축 결속과 오스트리아 타진",
+          "narrative_summary": "1월 15일 로마에서 독일 헤르만 괴링과 이탈리아 베니토 무솔리니가 1차 정상급 회담을 갖고 추축 결속 확인, 스페인 역할 조율 및 오스트리아에 대한 독일 주도권을 타진했다. 이로써 영국의 대이탈리아 유화 외교(지중해 신사협정)가 로마-베를린 추축을 분열시키는 데 완전히 실패했음이 드러났으며, 이탈리아가 스페인 내전에 깊숙이 빠지는 사이 독일이 1938년 3월 오스트리아 병합의 외교적 장애물을 허무는 결정적 정지 작업이 시작되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-15-21",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-171"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-024",
+          "date": "1937-01-20",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "루스벨트 대통령 제2기 취임식 — 수정헌법 제20조 첫 1월 20일 취임",
+          "narrative_summary": "1월 20일 미국 프랭클린 D. 루스벨트 대통령이 수정헌법 제20조에 따라 사상 처음으로 1월 20일 제2기 취임식을 갖고 '국민 3분의 1' 취임 연설을 발표했다. 공식 출범한 뉴딜 2기 행정부는 최저임금·사회보장·공공주택 등 국내 개혁을 밀어붙이는 한편, 대외적으로는 의회 내 강력한 고립주의 기류 속에서 서서히 반추축 방위 역량을 모색하는 시기에 진입했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-20-24",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-170"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-023",
+          "date": "1937-01-21",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "일본 제국의회 하마다-데라우치 '할복 문답' 폭발 — 히로타 내각 붕괴 직결",
+          "narrative_summary": "1월 21일 일본 제70회 제국의회에서 하마다 구니마쓰 의원과 데라우치 육군상 간 '할복 문답'이 폭발하며 의회 정회와 히로타 내각 붕괴로 직결되었다. 일본 정당 정치인이 육군의 파쇼화와 정치 개입에 공개 저항한 마지막 대표적 장면이었으나, 결과적으로 1936년 5월 부활된 '군부대신 현역무관제'를 무기로 한 육군의 내각 생사여탈권이 입증되며 일본의 군부 독재화가 돌이킬 수 없는 단계로 접어들었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-21-23",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-170"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-01-019",
+          "date": "1937-01-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "코루냐 도로 전투 최종 종결·전선 고착 및 말라가 공세 마르베야 점령",
+          "summary": "1월 15일 제3차 코루냐 도로 전투가 종결되면서 마드리드 서북부 전선은 1939년 3월 내전 종결까지 2년 2개월간 움직이지 않는 고정 참호선이 되었다. 전략적 공세의 중심은 17일 마르베야가 점령된 남부 말라가와 중부 동남방 하라마 계곡으로 이동했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-15-19",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-171"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-020",
+          "date": "1937-01-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "중국 홍군 서노군 제5군 가오타이 함락·전멸 및 둥전탕 군장 전사",
+          "summary": "1월 20일 가오타이 포위혈전 끝에 홍군 서노군 제5군이 함락·전멸하고 둥전탕 군장이 전사했으며, 21일 서노군은 린쩌로 철수했다. 황하 동안에서 제2차 국공합작 교섭이 진행되는 아이러니 속에 황하 서안의 서노군은 핵심 1개 군을 상실하며 돌이킬 수 없는 궤멸 국면에 빠졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-15-20",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-171"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-022",
+          "date": "1937-01-15",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "프랑스 대스페인 의용병 금지법 통과·발효 및 영 이든 외무장관 하원 연설",
+          "summary": "1월 15일과 21일 프랑스 의회가 대스페인 외국인 의용병 금지법을 통과·발효하고 19일 영국 이든 외무장관이 하원 외교 연설에 나섰다. 그러나 추축국의 CTV 대규모 상륙을 멈출 실효적 제재가 빠지면서 결과적으로 국제여단 모집 경로만 좁히는 불균형을 초래했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-15-22",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-171"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-026",
+          "date": "1937-01-15",
+          "cat": "기타 주요 사건",
+          "importance": 1,
+          "title": "미국 '1937년 오하이오 강 대홍수' 발생 및 연방 비상 구호 동원",
+          "summary": "1월 15~21일 미국 오하이오 강 대홍수가 발생·확산해 중서부 핵심 공업·철도·하천 물류망이 일시 마비되고 연방 비상 구호가 동원되었다. 이 재난은 1938년 홍수통제법 등 미 육군 공병대 주도의 대규모 연방 제방·홍수방어벽·다목적 댐 건설을 촉진하는 계기가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-15-26",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-171"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-025",
+          "date": "1937-01-19",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "소련 제2차 모스크바 공개재판 기소장 공표 — 산업·외교 엘리트 대숙청 개시",
+          "summary": "1월 19~20일 퍄타코프·라데크·소콜니코프 등 '17인 반소 트로츠키주의 센터' 기소장이 공표되며 중공업·철도·외교 실무 엘리트 전체를 독·일 간첩으로 모는 광란의 대숙청(예조프시나)이 본격화되었다. 이는 직후 중공업인민위원 오르조니키제의 의문 자살(2월 18일)과 5~6월 적군 최고 지휘부 숙청으로 이어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-19-25",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-01-W4",
+      "date_badge": "1937.01 W4",
+      "date_range": "1937-01-22 ~ 1937-01-31",
+      "start_date": "1937-01-22",
+      "end_date": "1937-01-31",
+      "spine_title": "모스크바 재판·우가키 유산·히틀러 연설",
+      "theaters": [
+        "소련",
+        "일본",
+        "유럽·지중해",
+        "중국",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-01-029",
+        "search_keywords": [
+          "Adolf Hitler Reichstag speech January 30 1937",
+          "Second Moscow Trial Vyshinsky 1937",
+          "Ohio River flood Cincinnati January 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-01-032",
+          "date": "1937-01-23",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "일본 히로타 내각 총사퇴 및 육군 현역무관제 거부로 '우가키 내각 유산'",
+          "narrative_summary": "1월 23일 히로타 고키 내각이 총사퇴한 뒤 우가키 가즈시게에게 조각 대명이 내려졌으나, 24~29일 육군 3장관이 현역무관제를 앞세워 육군상 추천을 거부하면서 우가키 내각이 유산되고 29일 하야시 센주로에게 대명이 강하되었다. 이는 일본 육군이 천황의 조각 대명까지 사실상 무력화하며 내각 생사여탈권을 완벽히 장악했음을 입증했고, 이후 7월 중일전쟁 전면화로 치닫는 군부 독주 체제를 최종 굳혔다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-23-32",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-174"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-033",
+          "date": "1937-01-23",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "소련 제2차 모스크바 공개재판 13명 사형 선고 — 공포 정치 전면화",
+          "narrative_summary": "1월 23일부터 30일까지 열린 소련 제2차 모스크바 공개재판('17인 반소 트로츠키주의 센터')에서 퍄타코프·세레브랴코프·무랄로프 등 13명에게 사형, 라데크·소콜니코프 등 4명에게 장기 징역이 선고되었다. 중공업·철도·외교의 최상위 실무 인력이 '간첩'으로 처형되면서 2~3월 당 중앙위 전원회의(부하린·리코프 체포 및 오르조니키제 의문 자살)와 5~6월 적군 최고 지휘부 대숙청('투하쳅스키 사건')으로 직결되는 공포 정치가 전면화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-23-33",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172",
+            "ISS-174"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-029",
+          "date": "1937-01-30",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "히틀러 집권 4주년 제국의회 연설 — 베르사유 231조 철회와 '기습 종결' 기만",
+          "narrative_summary": "1월 30일 아돌프 히틀러는 집권 4주년 제국의회 외교 연설에서 베르사유 조약 '전쟁책임 조항(231조)' 서명을 공식 철회하고 식민지 반환을 요구하는 동시에 '기습의 시대 종결'을 선언했다. 서방(특히 영국 보수당 유화파) 내에는 일시적 안도감이 감돌았으나, 실제로는 불과 1년 뒤 오스트리아 병합(1938년 3월)과 주데텐란트 위기(1938년 9월)로 나아가며 서방의 재군비를 지연시킨 전형적 외교 기만으로 기능했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-30-29",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-01-027",
+          "date": "1937-01-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "스페인 말라가 3면 포위 배치 완료 및 중부 '하라마 공세' 폭우 연기",
+          "summary": "1월 23일 알라마 데 그라나다가 점령되고 이탈리아 CTV의 3면 포위 배치가 완료되며 남부 말라가는 함락 직전의 고립 상태에 빠졌다. 중부에서는 폭우로 하라마 공세가 연기된 가운데 2월 하라마 전투를 앞둔 대규모 병력 집결이 완료되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-22-27",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-173"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-028",
+          "date": "1937-01-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "홍군 서노군 니자잉 40일 포위 혈전 개시 및 산시 대치·'2·2 사건' 전야",
+          "summary": "1월 22~31일 황하 동안 산시 웨이난·퉁관에서는 중앙군과 동북·서북군 간 전면 내전을 피하는 협상이 모색되었으나 동북군 내부 균열이 '2·2 사건' 전야의 임계점에 이르렀다. 한편 황하 서안의 홍군 서노군은 니자잉 40일 포위 혈전에 돌입해 2~3월 궤멸을 향한 비극적 소모전에 빠져들었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-22-28",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172",
+            "ISS-173"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-037",
+          "date": "1937-01-22",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "title": "소련 전국 대숙청(예조프시나) 확산 및 중국 하서회랑 포로 처형·촌락 전장화",
+          "summary": "1월 22~31일 제2차 모스크바 재판 사형 선고를 계기로 소련 전역에서 산업·행정 엘리트와 일반 시민에 대한 무차별 공포 숙청이 확산되었다. 같은 기간 중국 하서회랑에서는 가오타이 함락 직후 서노군 포로 처형과 니자잉 민간 촌락의 전장화·파괴가 이어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-22-37",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172",
+            "ISS-173"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-030",
+          "date": "1937-01-23",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "유고-불가리아 영구 우호조약 서명 및 괴링 로마 최종 회담·독/이 조건부 회신",
+          "summary": "1월 24일 베오그라드에서 유고슬라비아-불가리아 영구 우호조약이 서명되며 발칸에서 프랑스의 집단안보 체계가 눈에 띄게 해체되기 시작했다. 서유럽에서도 23일 괴링의 로마 최종 회담과 25일 독·이의 의용병 금지 조건부 회신 속에 스페인 내전 외국군 개입이 정점으로 치달았다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-23-30",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172",
+            "ISS-174"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-036",
+          "date": "1937-01-24",
+          "cat": "경제·무역·금융·자원",
+          "importance": 1,
+          "title": "미국 GM 플린트 연좌파업 연방 중재 결렬 및 핵심 공장 대치 격화",
+          "summary": "1월 24~31일 미국 GM 플린트 연좌파업의 연방 중재가 결렬되며 핵심 공장 대치가 격화되었다. 이 대치는 향후 '민주주의의 병기창' 주력 기반이 될 미국 중공업에서 산업별 노조(CIO) 합법화와 전시 노사 협력 체제 형성의 분수령을 마련했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-24-36",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-174"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-038",
+          "date": "1937-01-24",
+          "cat": "기타 주요 사건",
+          "importance": 2,
+          "title": "미국 오하이오 강 대홍수 '검은 일요일' 절정 — 신시내티 79.99피트 역대 최고 수위",
+          "summary": "1월 24~27일 '검은 일요일'과 신시내티 79.99피트 역대 최고 수위, 미 육군 공병대의 버즈 포인트-뉴마드리드 방수로 폭파 개방으로 대홍수가 절정에 달했다. 전 기간 약 385명 사망·100만 이재민·4억~5억 달러 피해 속에 중서부 물류가 극심한 차질을 빚었으며 1938년 연방 홍수통제법 확립의 계기가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-24-38",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172",
+            "ISS-174"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-034",
+          "date": "1937-01-26",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "독일 제국공무원법 공포, 수권법 4년 연장 및 노벨상 금지령",
+          "summary": "1월 26일 독일 제국공무원법(DBG) 공포에 이어 30일 집권 4주년에 수권법 4년 연장(1937~1941), 노벨상 수상 금지령 및 엘츠-뤼베나흐 교통·체신장관 사임이 이어졌다. 이로써 행정 관료·학술·내각 전반에서 바이마르 및 보수 비나치 세력의 마지막 제도적 자율성이 해체되고 총통 개인 독재가 완성되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-26-34",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-172"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-031",
+          "date": "1937-01-27",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "국제연맹 이사회, 프-터키 시리아 '알렉산드레타 산작(하타이)' 자치 원칙 합의",
+          "summary": "1월 27일 제96회 국제연맹 이사회에서 이탈리아의 동지중해 위협 속에 터키의 협력을 확보하려던 프랑스의 단계적 양보로 알렉산드레타 산작 독자 자치 지위 원칙이 합의되었다. 이는 1938년 하타이 공화국 분리와 1939년 6월 터키의 하타이 최종 병합으로 직결되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-27-31",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-169",
+            "ISS-172"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-01-035",
+          "date": "1937-01-30",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "독일 제국은행·제국철도 국제 통제 조항 폐기 선언 — 전시 금융·물류 주권 장악",
+          "summary": "1월 30일 독일이 제국은행(Reichsbank)과 독일 제국철도(Deutsche Reichsbahn)에 남아 있던 국제 통제 조항의 폐기를 선언했다. 이로써 독일의 화폐 발행권과 대륙 철도 수송망이 전시 총력전 동원 체제로 완전히 일원화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-01-30-35",
+          "origin_part": "1937-01_part2",
+          "linked_issues": [
+            "ISS-172"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    }
+  ]
+}

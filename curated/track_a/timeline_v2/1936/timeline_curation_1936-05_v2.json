@@ -1,0 +1,933 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-05",
+  "doc_path": "content/track_a_timeline/1936/1936-05.md",
+  "source_digest_sha256": "65153626908244fd",
+  "total_source_events": 42,
+  "validation": {
+    "source_event_count": 42,
+    "covered_event_count": 42,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 12,
+    "tier2_count": 19,
+    "tier1_count": 11,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-05-W1",
+      "granularity": "week",
+      "date_badge": "1936.05 W1",
+      "date_range": "1936-05-01 ~ 1936-05-07",
+      "start_date": "1936-05-01",
+      "end_date": "1936-05-07",
+      "spine_title": "아디스아바바 함락과 프랑스 인민전선",
+      "theaters": [
+        "동아프리카",
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 5월 5일 이탈리아군 아디스아바바 함락 및 5월 3일 프랑스 총선 좌파 인민전선 역사적 대승",
+        "search_keywords": [
+          "Pietro Badoglio Addis Ababa May 1936",
+          "Benito Mussolini Palazzo Venezia May 1936",
+          "Front Populaire French election May 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-05-001",
+          "date": "1936-05-02",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "하일레 셀라시에 황제 망명(05-02) 및 바돌리오 아디스아바바 함락(05-05)",
+          "summary": "5월 2일 하일레 셀라시에 1세 황제가 출국·망명한 데 이어 5월 5일 피에트로 바돌리오의 '철의 의지 행군'이 수도 아디스아바바를 함락하고 남부군이 지지가를 점령했다. 1935년 10월 3일 개전 이래 약 7개월 만에 에티오피아 정규군의 저항이 종결된 것이다. 같은 날 저녁 로마 베네치아 궁전 발코니에서 베니토 무솔리니가 \"전쟁은 끝났다, 에티오피아는 이탈리아의 것이다\"라고 승리 선언을 발표하며 5월 9일 공식 합병으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-02-01",
+          "anchor": "#evt-1936-05-02-01",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-068",
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-002",
+          "date": "1936-05-02",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국 홍군 동정작전 종료 및 '5·5 정전 의화·일치 항일 통전' 발표",
+          "summary": "중국공산당 홍군 제1방면군이 황하 서안 회군을 완료하며 동정작전을 종료하고, 5월 5일 '정전 의화·일치 항일 통전'을 발표했다. 홍군은 동정작전을 통해 수천 명의 신병과 군자금·식량을 확보하며 싼베이 근거지를 안정시켰다. 특히 중공의 공개 공식 노선이 기존의 무력 타도 구호인 '반장항일'에서 장제스 국민정부를 협상 상대로 인정하고 항일을 압박하는 '핍장항일(逼蔣抗日)'로 전환되는 중대한 정책 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-02-02",
+          "anchor": "#evt-1936-05-02-02",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-068",
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-006",
+          "date": "1936-05-03",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스 하원 총선 2차 결선 — 좌파 '인민전선' 역사적 대승 및 블룸 내각 확정",
+          "summary": "5월 3일 프랑스 제3공화국 하원 총선 2차 결선 투표에서 좌파 연합 '인민전선(Front Populaire)'이 역사적 대승을 거두며 레옹 블룸 내각 출범이 확정되었다. 선거 직후 프랑스 보수 재계의 극심한 자본 도피와 프랑화 투매가 촉발되는 한편, 승리에 고무된 노동계에서는 5월 중순부터 마티뇽 협정과 주40시간 노동제·유급휴가로 귀결되는 전국 공장 점거 파업이 폭발했다. 또한 좌파 인민전선 집권은 프랑스 국내의 좌·우 이념 양극화를 한층 심화시켰다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-03-06",
+          "anchor": "#evt-1936-05-03-06",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-05-003",
+          "date": "1936-05-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-01 · 일본 화북 '지나주둔군' 3배 증강 신편제 발효·다시로 사령관 취임",
+          "title": "일본 화북 '지나주둔군(支那駐屯軍)' 3배 증강 신편제 공식 발효 및 다시로 간이치로(田代皖一郎) 중장 사령관 취임",
+          "summary": "일본 육군이 베이핑·톈진·펑타이 철도 교차점에 독립 야전 작전이 가능한 혼성 여단급 정규 전력을 상시 배치하며 화북 군사 긴장이 폭발 직전 수위로 치솟았다. 이 신편제 부대는 1937년 7월 7일 루거우차오(노구교) 사건의 직접 주체가 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-01-03",
+          "anchor": "#evt-1936-05-01-03",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-007",
+          "date": "1936-05-02",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-02 · 이집트 하원 총선 와프드당 압승 및 파루크 1세 국왕 귀국(05-06)",
+          "title": "이집트 하원 총선 와프드당(Wafd Party) 압승(05-02) 및 파루크 1세 신임 국왕 귀국(05-06)",
+          "summary": "국민적 정통성을 갖춘 와프드당 단독 내각 출범이 확정되면서 영국 고등판무관 마일스 램프슨 경과의 군사·외교 조약 협상이 급진전되었다. 이는 8월 26일 수에즈 운하·이집트 전시 방위 거점을 보장하는 영국-이집트 동맹조약 체결로 결실을 맺었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-02-07",
+          "anchor": "#evt-1936-05-02-07",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-068",
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-011",
+          "date": "1936-05-02",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-02 · 아디스아바바 무정부 약탈·방화 폭동 및 이탈리아군 즉결 처형 개시",
+          "title": "하일레 셀라시에 황제 출국 직후 아디스아바바 무정부 약탈·방화 폭동(05-02~05) 및 이탈리아군 입성 직후 약식·즉결 처형 개시",
+          "summary": "황제 출국 직후 아디스아바바에서 무정부 약탈·방화 폭동이 벌어져 막대한 인명·재산 피해가 발생했다. 이어 입성한 이탈리아 파시스트 점령군이 점령 첫날부터 가혹한 무력 진압과 약식·즉결 처형을 개시했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-02-11",
+          "anchor": "#evt-1936-05-02-11",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-068",
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-005",
+          "date": "1936-05-04",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-04 · 아디스아바바 함락 직후 연맹 대이탈리아 제재 균열·황제 망명 외교",
+          "title": "아디스아바바 함락 직후 국제연맹 대이탈리아 제재 체제 균열 표면화 및 하일레 셀라시에 황제 망명 외교 개시",
+          "summary": "에티오피아 점령의 기정사실화 앞에서 하일레 셀라시에 황제가 망명 외교에 나섰으나 서방 열강과 국제연맹의 제재 전선이 급격히 와해되기 시작했다. 이로써 집단안보 붕괴와 추축국 결속이 가속화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-04-05",
+          "anchor": "#evt-1936-05-04-05",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-008",
+          "date": "1936-05-04",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-04 · 일본 제69회 특별제국의회 개원·사이토 다카오 '숙군 연설'(05-07)",
+          "title": "일본 제69회 특별제국의회 개원(05-04) 및 중의원 사이토 다카오(斎藤隆夫) 의원의 군부 정치 개입 정면 비판 '숙군 연설(粛軍演説)'(05-07)",
+          "summary": "중의원 사이토 다카오 의원이 군부의 정치 개입을 정면 비판하는 '숙군 연설'로 의원석과 방청석의 큰 박수를 받았다. 그러나 통제파 육군은 '숙군'과 '서정일신'을 역이용해 불과 열하루 뒤인 5월 18일 군부대신 현역무관제 부활을 관철시키며 정당 정치의 최후 저항을 무력화했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-04-08",
+          "anchor": "#evt-1936-05-04-08",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-009",
+          "date": "1936-05-05",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-05 · 중화민국 국민정부, '중화민국 헌법 초안(오오헌초)' 공식 공포",
+          "title": "중화민국 국민정부, '중화민국 헌법 초안(五五憲草, 오오헌초)' 공식 공포",
+          "summary": "직후 불거진 양광사변(6월), 시안 사건(12월), 중일전쟁 전면화로 국민대회 소집과 헌정 이행은 전시 내내 무기 연기되었다. 다만 이 초안은 전후 1946년 제정된 중화민국 헌법의 직접적 골격이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-05-09",
+          "anchor": "#evt-1936-05-05-09",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-068"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-004",
+          "date": "1936-05-07",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-07 · 영국 대독 '질의서(Cmd. 5175)' 베를린 전달 — 3·31 평화 계획 검증",
+          "title": "영국 정부의 대독 '질의서(British Questionnaire, Cmd. 5175)' 베를린 공식 전달 — 독일 3·31 평화 계획 검증 시도",
+          "summary": "영국이 독일 3·31 평화 계획 검증을 위해 질의서를 전달했으나 히틀러와 나치 수뇌부는 이를 심문서라며 격분해 공식 회신을 의도적으로 묵살·무기한 지연시켰다. 이로써 라인란트 재무장 이후 새로운 유럽 안보 협정('신 로카르노')을 추진하던 영국의 외교 타협 시도는 완전한 교착에 빠졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-07-04",
+          "anchor": "#evt-1936-05-07-04",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-010",
+          "date": "1936-05-07",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-07 · 팔레스타인 아랍 민족위원회 전국 대표자 회의 — '납세 거부' 결의",
+          "title": "팔레스타인 아랍 민족위원회 전국 대표자 회의 — 영국 위임통치 당국에 대한 '납세 거부(시민 불복종)' 결의",
+          "summary": "팔레스타인 아랍 민족위원회가 영국 위임통치 당국에 대한 납세 거부(시민 불복종)를 결의하며 반란이 격화되었다. 영국은 이집트·몰타에서 정규 보병 대대를 긴급 증파했고 아랍 농촌에서는 도로·철도·이라크-하이파 IPC 송유관 파괴와 무장 게릴라전이 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-07-10",
+          "anchor": "#evt-1936-05-07-10",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-069"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-05-W2",
+      "granularity": "week",
+      "date_badge": "1936.05 W2",
+      "date_range": "1936-05-08 ~ 1936-05-14",
+      "start_date": "1936-05-08",
+      "end_date": "1936-05-14",
+      "spine_title": "이탈리아 제국 선언과 프랑스 총파업",
+      "theaters": [
+        "동아프리카",
+        "유럽",
+        "동아시아",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 5월 9일 이탈리아 에티오피아 공식 합병·제국 선언 및 5월 11일 프랑스 군용기 제조사 공장 점거 파업 개시",
+        "search_keywords": [
+          "Benito Mussolini proclamation Italian Empire May 9 1936",
+          "Manuel Azaña Spanish President May 1936",
+          "French aircraft factory strike May 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-05-014",
+          "date": "1936-05-09",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "이탈리아 에티오피아 공식 합병 선포(칙령 제754호) 및 이탈리아 제국 선언",
+          "summary": "5월 9일 이탈리아가 칙령 제754호로 에티오피아 공식 합병을 선포하고 비토리오 에마누엘레 3세를 '에티오피아 황제'로 추대하며 이탈리아 제국을 선언했다. 국제연맹 회원국에 대한 일방적 무력 병합 선언으로 영국·프랑스·미국 등 주요국과의 외교적 파열이 극대화되었고 서방은 즉각적 법률상 승인을 거부했다. 그 결과 이탈리아는 10월 이탈리아 제국을 공식 승인하게 되는 나치 독일과의 전략적 밀착('로마-베를린 추축')으로 급속히 기울어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-09-14",
+          "anchor": "#evt-1936-05-09-14",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-070",
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-018",
+          "date": "1936-05-10",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 아사냐 대통령 선출(05-10) 및 카사레스 키로가 내각 출범(05-12~13)",
+          "summary": "5월 10일 마누엘 아사냐가 스페인 제2대 대통령으로 선출된 뒤 사회당 내분으로 프리에토 총리 지명이 무산되면서 5월 12~13일 산티아고 카사레스 키로가 내각이 출범했다. 공화파 최고의 정치적 역량을 지닌 아사냐가 실권이 제한된 대통령직으로 물러나고 사회당이 내각에 불참하면서 공화국 행정부가 극도로 취약해졌다. 반면 쿠데타 총책 에밀리오 몰라 장군의 음모는 더욱 대담해졌고 카사레스 키로가는 7월 17일 반란 직전까지도 군부 쿠데타 경고를 과소평가해 스페인 내전 위기를 키웠다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-10-18",
+          "anchor": "#evt-1936-05-10-18",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-070",
+            "ISS-071",
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-021",
+          "date": "1936-05-11",
+          "cat": "군수산업·생산",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스 군용기 제조사 연쇄 공장 점거 파업 개시 — 200만 총파업·방산 국유화 서막",
+          "summary": "5월 11일 프랑스 군용기 제조사에서 연쇄 공장 점거 파업(Grèves sur le tas)이 개시되며 전국 노동운동이 폭발적으로 확산되었다. 이 파업은 5월 말~6월 초 약 200만 명 규모의 전국 총파업으로 번져 6월 7일 마티뇽 협정과 블룸 내각의 항공·군수산업 국유화 입법으로 이어졌다. 그러나 단기적으로는 나치 독일 루프트바페가 급팽창하던 1936~1937년 프랑스 공군 군용기 양산 일정에 심각한 차질을 빚었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-11-21",
+          "anchor": "#evt-1936-05-11-21",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-05-012",
+          "date": "1936-05-08",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-08 · 이탈리아 남부군 하라르·디레다와 점령 및 북·남부 전선 연결 완료",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 이탈리아 남부군 하라르(Harar)·디레다와(Dire Dawa) 점령 및 북·남부 전선 전략 연결 완료",
+          "summary": "에티오피아 주요 도시와 철도 보급망이 모두 이탈리아 수중에 떨어지며 제2차 이탈리아-에티오피아 전쟁의 대규모 정규전 단계가 종결되었다. 그러나 서부 고레의 라스 임루 임시 저항정부와 중·북부 고원지대 에티오피아 애국 저항군('아르베뇨치')의 비정규 게릴라전은 계속 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-08-12",
+          "anchor": "#evt-1936-05-08-12",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-067",
+            "ISS-071"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-013",
+          "date": "1936-05-08",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-08 · 팔레스타인 아랍 대반란 무장 투쟁 확산 및 영국 정규군 긴급 증파",
+          "title": "팔레스타인 아랍 대반란 무장 투쟁 확산 및 영국군 이집트 주둔 정규 부대 긴급 증파 개시",
+          "summary": "팔레스타인 사태가 단순 도시 총파업에서 영국 이집트 주둔 정규 부대가 투입되는 장기 대반란전으로 전환되었다. 지중해·중동 위기 속에서 영국의 전략 예비 병력이 지속적으로 소모되는 구조가 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-08-13",
+          "anchor": "#evt-1936-05-08-13",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-071"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-017",
+          "date": "1936-05-09",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-09 · 이집트 무스타파 알나하스 와프드당 단독 내각 출범",
+          "title": "이집트 무스타파 알나하스(Mustafa el-Nahhas) 와프드당 단독 내각 출범",
+          "summary": "이집트 의회 절대다수의 지지를 받는 알나하스 협상 정부가 출범하면서 영국 고등판무관 마일스 램프슨 경과의 방위 조약 협상이 신속히 진전되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-09-17",
+          "anchor": "#evt-1936-05-09-17",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-022",
+          "date": "1936-05-09",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-09 · 그리스 테살로니키 담배 노동자 총파업 유혈 진압('피의 5월')",
+          "title": "그리스 테살로니키 담배 노동자 총파업 유혈 진압 사건('피의 5월', Bloody May of Thessaloniki)",
+          "summary": "테살로니키 파업 유혈 진압 이후 메탁사스 정부는 이를 '공산주의 혁명 임박'의 증거로 역선전하며 군부·치안 통제를 강화했다. 이 사건은 불과 석 달 뒤인 8월 4일 메탁사스 독재 체제('8월 4일 체제') 선포의 핵심 명분으로 악용되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-09-22",
+          "anchor": "#evt-1936-05-09-22",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-015",
+          "date": "1936-05-11",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-11 · 국제연맹 제92차 이사회 이탈리아 퇴장·제재 심의 6월 연기 결의",
+          "title": "국제연맹 제92차 이사회 — 이탈리아 대표단 퇴장(05-11)·철수(05-12) 및 대이탈리아 제재 심의 6월 연기 결의(05-12)",
+          "summary": "이탈리아의 공식 합병 선언과 대표단 퇴장·철수에도 국제연맹이 어떠한 추가 제재나 실질적 제동도 걸지 못하며 집단안보 체제가 사실상 사망 선고를 받았다. 이 연기 결의는 불과 두 달 뒤인 7월 대이탈리아 제재 전면 해제로 귀결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-11-15",
+          "anchor": "#evt-1936-05-11-15",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-070",
+            "ISS-072"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-016",
+          "date": "1936-05-12",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-12 · 일본 관동군 배후 내몽골 더왕 괴뢰 정권 '몽골군정부' 공식 수립",
+          "title": "일본 관동군 배후 내몽골 더왕(德王)의 괴뢰 정권 '몽골군정부(蒙古軍政府)' 공식 수립",
+          "summary": "허베이 동부 기동방공자치정부에 이어 내몽골 방면에도 일본 관동군의 직접 대리전 기지가 구축되었다. 이 몽골군정부는 6개월 뒤인 1936년 11월 쑤이위안 침공 사건(백령묘 전투)을 일으켜 중국 전역의 항일 여론을 폭발시켰다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-12-16",
+          "anchor": "#evt-1936-05-12-16",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-070",
+            "ISS-071"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-019",
+          "date": "1936-05-12",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-12 · 중국 국민당 원로 후한민 급서 — '양광사변(兩廣事變)' 도화선",
+          "title": "중국 국민당 원로·서남정무위원회 수장 후한민(胡漢民) 급서 — '양광사변(兩廣事變)' 발발 도화선",
+          "summary": "서남정무위원회 수장 후한민의 급서로 중앙의 숙청 위기에 몰린 광둥 천지탕과 광시 신계계(리쭝런·바이충시)가 항일 북상을 명분으로 결집했다. 이는 불과 3주 뒤인 6월 1일 반장 무장 거병('양광사변')의 직접적 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-12-19",
+          "anchor": "#evt-1936-05-12-19",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-071"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-020",
+          "date": "1936-05-14",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-14 · 오스트리아 슈슈니크 내각 개편 — 친이탈리아 슈타르헴베르크 축출",
+          "title": "오스트리아 쿠르트 슈슈니크(Kurt Schuschnigg) 총리 내각 개편 — 친이탈리아 부수상 슈타르헴베르크(Starhemberg) 축출",
+          "summary": "반독·친이탈리아 강경파 슈타르헴베르크 부수상의 실각으로 주오스트리아 독일 공사 폰 파펜이 추진하던 독·오 양자 협상의 최대 걸림돌이 제거되었다. 이는 두 달 뒤인 7월 11일 독·오 7월 협정 체결로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-14-20",
+          "anchor": "#evt-1936-05-14-20",
+          "origin_part": "1936-05_part1",
+          "linked_issues": [
+            "ISS-070"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-05-W3",
+      "granularity": "week",
+      "date_badge": "1936.05 W3",
+      "date_range": "1936-05-15 ~ 1936-05-21",
+      "start_date": "1936-05-15",
+      "end_date": "1936-05-21",
+      "spine_title": "일본 현역무관제 부활과 홍군 서정",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "지중해·중동",
+        "동아프리카"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 5월 18일 일본 군부대신 현역무관제 부활 및 5월 15일 폴란드 스콰드콥스키 최후 평시 내각 출범",
+        "search_keywords": [
+          "Koki Hirota cabinet Imperial Japanese Army 1936",
+          "Felicjan Sławoj Składkowski Poland 1936",
+          "Rodolfo Graziani Viceroy Ethiopia 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-05-028",
+          "date": "1936-05-15",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "폴란드 스콰드콥스키 내각 출범 — 개전 직전 최후 평시 정부 체제 확립",
+          "summary": "5월 15일 펠리치안 스와보이 스콰드콥스키 내각이 출범하며 개전 직전 폴란드 최후의 평시 정부 체제가 확립되었다. 이 내각은 폴란드 제2공화국 역사상 최장수 내각이자 1939년 9월 나치 독일과 소련의 폴란드 침공으로 정부가 루마니아로 망명할 때까지 재임한 최후의 평시·개전 내각이 되었다. 리츠-시미그위, 베크, 크비아트콥스키로 이어지는 지도체제는 개전 전야 폴란드의 외교·군사·군수 정책을 총괄했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-15-28",
+          "anchor": "#evt-1936-05-15-28",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-023",
+          "date": "1936-05-18",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "중국공산당 홍군 제1방면군 '서정작전' 개시 — 싼간닝 근거지 서부 확장",
+          "summary": "5월 18일 중국공산당 홍군 제1방면군이 싼간닝(陝甘寧) 근거지 서부 확장과 홍군 제2·4방면군 북상 합류 여건 조성을 목표로 '서정작전(西征戰役)'을 개시했다. 홍군 제1방면군은 약 2개월간의 작전을 통해 산시·간쑤·닝샤 접경에 광대한 싼간닝 변경 근거지를 확립했다. 이는 1936년 10월 간쑤 후이닝에서 홍군 3대 주력(제1·2·4방면군)이 최종 대합류해 장정을 완결하는 결정적 전략 거점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-18-23",
+          "anchor": "#evt-1936-05-18-23",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-027",
+          "date": "1936-05-18",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "일본 히로타 내각, '군부대신 현역무관제' 23년 만에 부활(칙령 제63·64호)",
+          "summary": "5월 18일 일본 히로타 내각이 칙령 제63호·제64호로 '군부대신 현역무관제'를 23년 만에 부활시켰다. 황도파 배제라는 당초 명분을 넘어, 일본 육·해군이 현역 장성 추천 거부나 현직 군부대신 사임만으로 문민 내각의 출범을 봉쇄하거나 현직 내각을 언제든 붕괴시킬 수 있는 절대적 생사여탈권이 제도화되었다. 실제로 불과 8개월 뒤인 1937년 1월 육군의 대신 추천 거부가 내각 조각을 좌초시키는 정치적 위력을 발휘하게 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-18-27",
+          "anchor": "#evt-1936-05-18-27",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-05-024",
+          "date": "1936-05-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-15 · 팔레스타인 5·15 전국 납세 거부 돌입·농촌 무장 게릴라전 본격화",
+          "title": "팔레스타인 아랍 대반란 격화 — 5·15 전국 납세 거부 돌입, 농촌 무장 게릴라전 본격화 및 영국 정규군 증원 확대",
+          "summary": "팔레스타인이 전국 납세 거부에 돌입하고 농촌 무장 게릴라전이 본격화되며 영국 정규군 증원이 확대되었다. 영국이 유럽·지중해에서 독일·이탈리아와 대치하던 결정적 시기에 대규모 정규군을 지속적으로 소모하는 장기 대반란 전선이 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-15-24",
+          "anchor": "#evt-1936-05-15-24",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-025",
+          "date": "1936-05-15",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-15 · 중국 외교부 일본 지나주둔군 증병 공식 항의 및 일본 측 일축",
+          "title": "중국 국민정부 외교부, 일본 화북 '지나주둔군(支那駐屯軍)' 대규모 증병에 공식 항의 각서 전달 및 일본 측 일축",
+          "summary": "중국의 공식 항의 각서가 일본에 의해 일축되면서 일본 육군의 화북 상시 타격 거점 구축이 완료되었다. 이에 따라 베이핑·톈진 일대의 대규모 반일 학생·시민 시위와 중·일 군사 충돌 위험이 임계치로 치솟았다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-15-25",
+          "anchor": "#evt-1936-05-15-25",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-026",
+          "date": "1936-05-15",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-15 · 이탈리아 의회 에티오피아 합병 비준 및 그라치아니 총독 임명 전환",
+          "title": "이탈리아 의회 에티오피아 합병 칙령 법률 비준(법률 제867호 공포) 및 로돌포 그라치아니(Rodolfo Graziani) 원수 신임 에티오피아 총독 임명 전환",
+          "summary": "이탈리아 의회가 합병 칙령을 법률로 비준하고 리비아 저항운동 강경 진압으로 악명 높았던 로돌포 그라치아니 원수를 신임 에티오피아 총독으로 임명 전환했다. 이로써 에티오피아 저항군('아르베뇨치')에 대한 무차별 토벌·화학전·집단 처형 정책의 막이 올랐다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-15-26",
+          "anchor": "#evt-1936-05-15-26",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-031",
+          "date": "1936-05-15",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-15 · 팔레스타인 예루살렘 에디슨 극장 총격(05-16)·에티오피아 강압 진압",
+          "title": "팔레스타인 예루살렘 에디슨 극장 총격(05-16) 등 민간인 습격 확산 및 에티오피아 점령 초기 이탈리아군 강압 진압 지속",
+          "summary": "예루살렘 에디슨 극장 총격 등 민간인 습격 확산으로 팔레스타인 양 공동체 피해가 장기 내전 양상으로 고착되었다. 에티오피아 점령지에서도 파시스트 이탈리아의 체계적 공포 통치와 인종 분리·보복 처형이 구조화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-15-31",
+          "anchor": "#evt-1936-05-15-31",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-029",
+          "date": "1936-05-18",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-18 · 영국 팔레스타인 왕립조사위원회(필 위원회) 파견·이민 쿼터 승인",
+          "title": "영국 정부, 팔레스타인 '왕립조사위원회(훗날 필 위원회)' 파견 방침 하원 발표 및 신규 유대인 이민 쿼터(4,500건) 승인",
+          "summary": "영국 정부가 왕립조사위원회 파견 방침과 신규 유대인 이민 쿼터(4,500건)를 승인했으나 정치적 유화책이 즉각 거부당했다. 그 결과 팔레스타인 총파업과 무장 봉기는 1936년 가을까지 더욱 거세게 확대되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-18-29",
+          "anchor": "#evt-1936-05-18-29",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-074",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-030",
+          "date": "1936-05-19",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-19 · 스페인 카사레스 키로가 내각 신임 가결 및 '대파시즘 교전 상태' 선언",
+          "title": "스페인 산티아고 카사레스 키로가(Santiago Casares Quiroga) 내각 코르테스 신임 가결 및 '대파시즘 교전 상태' 선언",
+          "summary": "카사레스 키로가 내각이 코르테스 신임을 얻으며 강경한 대파시즘 교전 상태를 선언했으나 사회당의 입각 불참으로 실질적 정치 기반이 취약했다. 총리 본인이 에밀리오 몰라 주도의 군부 쿠데타 임박성을 안이하게 과소평가하면서 치안·군 통제 공백이 두 달 뒤 내전 발발까지 치유되지 못했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-19-30",
+          "anchor": "#evt-1936-05-19-30",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-075"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-05-W4",
+      "granularity": "week",
+      "date_badge": "1936.05 W4",
+      "date_range": "1936-05-22 ~ 1936-05-31",
+      "start_date": "1936-05-22",
+      "end_date": "1936-05-31",
+      "spine_title": "스페인 쿠데타 지침과 파리 방산 파업",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "동아프리카",
+        "지중해·중동"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 5월 26일 프랑스 파리 금속·군수·자동차 대공장 연쇄 점거 파업 폭발 및 5월 25일 스페인 몰라 장군 작전 지침 배포",
+        "search_keywords": [
+          "French general strike May 1936 Renault factory",
+          "Léon Degrelle Rexist Party Belgium 1936",
+          "All-China National Salvation Association Shanghai 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-05-037",
+          "date": "1936-05-25",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 쿠데타 총책 에밀리오 몰라 장군 '5·25 작전 지침' 배포",
+          "summary": "5월 25일 스페인 군부 쿠데타 총책 에밀리오 몰라 장군이 마드리드 수렴 전국 동시 봉기 계획을 담은 '5·25 작전 지침'을 배포했다. 이를 통해 불과 두 달도 안 된 1936년 7월 17~18일 실제 스페인 내전 반란의 기본 작전 청사진이 완성되었다. 직후인 5월 말~6월 몰라 장군은 나바라의 카를리스타 민병대(레케테) 및 팔랑헤당 지하 조직과의 공동 봉기 협상에 본격 돌입했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-25-37",
+          "anchor": "#evt-1936-05-25-37",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-076"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-040",
+          "date": "1936-05-26",
+          "cat": "군수산업·생산",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "프랑스 파리 금속·군수·자동차 대공장 연쇄 점거 파업 폭발 — 방산 일시 마비",
+          "summary": "5월 26일 니외포르·오치키스·르노 등 파리 핵심 금속·군수·자동차 대공장에서 연쇄 점거 파업이 폭발하며 방산 생산이 일시 마비되었다. 노동계는 6월 7일 마티뇽 협정을 통해 임금 인상·주40시간 노동제·유급휴가라는 역사적 노동권 개선을 쟁취했다. 그러나 나치 독일이 전면 재군비를 질주하던 결정적 시기에 전차·항공기·군용 차량 생산라인의 가동 중단과 비용 상승·노사 갈등이 겹치며 프랑스 재군비 일정에 중대한 구조적 타격을 남겼다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-26-40",
+          "anchor": "#evt-1936-05-26-40",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-078"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-035",
+          "date": "1936-05-28",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "5·28 톈진 반일 시위 및 5·31 상하이 '전국각계구국연합회' 창립",
+          "summary": "일본의 화북 증병과 밀수('기동 특수무역')를 규탄하는 5·28 톈진 반일 시위에 이어 5월 31일 상하이에서 '전국각계구국연합회(全國各界救國聯合會)'가 창립되었다. 중국공산당의 5·5 정전의화 통전과 맞물려 중국 전역의 지식인·도시 시민·학생층이 '내전 중지·일치 항일' 통일전선 여론으로 강력히 결집했다. 이 대중 운동은 장제스 국민정부의 '선안내 후양외' 정책에 거대한 정치적 압박으로 작용하며 6개월 뒤 '칠군자 사건'으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-28-35",
+          "anchor": "#evt-1936-05-28-35",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-076"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-05-032",
+          "date": "1936-05-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-22 · 그라치아니 에티오피아 총독 취임 및 장기 대게릴라 소탕전 전환",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 로돌포 그라치아니(Rodolfo Graziani) 원수 제2대 에티오피아 총독 취임(05-22) 및 점령 대게릴라 소탕전 전환",
+          "summary": "무솔리니의 전쟁 종료 선언과 달리 5월 말에도 에티오피아 전토 약 2/3는 이탈리아의 실효 지배가 미치지 못한 상태였다. 그라치아니 부임과 함께 이탈리아군은 1941년 연합군 해방 때까지 막대한 주둔 병력과 재정을 소모하는 장기 대게릴라 점령전에 묶였다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-22-32",
+          "anchor": "#evt-1936-05-22-32",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-077"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-033",
+          "date": "1936-05-22",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22 · 중국 홍군 서정작전 간쑤 동부·닝샤 남부 진출 및 마가군 전초 교전",
+          "title": "중국 홍군 제1방면군 서정작전(西征戰役) 간쑤 동부·닝샤 남부 진출 및 서북 마가군 전초 교전 개시",
+          "summary": "홍군 제1방면군이 서북 마가군의 분산 배치를 틈타 간쑤 동부와 닝샤 접경 요충지를 신속히 잠식하기 시작했다. 이는 6월 대대적 점령 확장의 발판이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-22-33",
+          "anchor": "#evt-1936-05-22-33",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-077"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-034",
+          "date": "1936-05-22",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22 · 팔레스타인 영국 당국 아랍 지도자 대거 체포(05-23)·게릴라전 격화",
+          "title": "팔레스타인 영국 당국의 아랍 민족주의 지도자 대거 체포·구금(05-23) 및 무장 게릴라 교전 격화",
+          "summary": "영국 당국의 강경 체포·구금 조치가 오히려 농촌 아랍 무장대의 봉기 결속을 자극하면서 6월 이후 팔레스타인 전역의 본격적 대반란전으로 번져갔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-22-34",
+          "anchor": "#evt-1936-05-22-34",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-077"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-039",
+          "date": "1936-05-22",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "05-22 · 영국 식민지장관 토머스 예산 누설 사임·옴스비-고어 임명(05-28)",
+          "title": "영국 식민지장관 제임스 헨리 토머스(J. H. Thomas) 예산 누설 스캔들 사임(05-22) 및 윌리엄 옴스비-고어(William Ormsby-Gore) 신임 식민지장관 임명(05-28)",
+          "summary": "예산 누설 스캔들로 볼드윈 거국일치 내각의 정치적 신뢰가 흔들리는 가운데 신임 옴스비-고어 식민지장관이 임명되었다. 팔레스타인 아랍 대반란 수습과 1937년 필 위원회 분할안 추진의 중책이 그에게 넘어갔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-22-39",
+          "anchor": "#evt-1936-05-22-39",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-076",
+            "ISS-077"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-036",
+          "date": "1936-05-24",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-24 · 벨기에 총선 — 극우 '렉스당' 21석·플랑드르 'VNV' 16석 약진 충격",
+          "title": "벨기에 하원·상원 총선 — 극우 파시스트 성향 '렉스당(Rex)' 21석 및 플랑드르 민족주의 'VNV' 16석 약진 충격",
+          "summary": "기성 정당들이 6월 13일 반 제일란트 제2차 거국연립내각을 구성해 극우를 포위했으나 친프랑스 군사동맹에 반대하는 플랑드르 민족주의(VNV)와 렉스당의 급부상이 정국을 흔들었다. 이는 다섯 달 뒤 벨기에가 독자 중립 외교 노선으로 선회하는 국내 정치적 동력이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-24-36",
+          "anchor": "#evt-1936-05-24-36",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-076"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-038",
+          "date": "1936-05-26",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-26 · 일본 제69회 특별제국의회 폐회 — 준전시 국가통제 법안 일괄 통과",
+          "title": "일본 제69회 특별제국의회 폐회 — '불온문서임시취체법'·'자동차제조사업법' 등 준전시 국가통제 법안 일괄 통과",
+          "summary": "불온문서임시취체법과 자동차제조사업법 등 준전시 국가통제 법안이 일괄 통과되며 히로타 내각이 군부의 '국방 국가' 구상을 법률·제도적으로 뒷받침하는 기반을 확보했다. 이로써 일본의 언론 통제와 전시 계획경제 전환이 한 단계 더 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-26-38",
+          "anchor": "#evt-1936-05-26-38",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-076",
+            "ISS-078"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-041",
+          "date": "1936-05-29",
+          "cat": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-29 · 일본 '자동차제조사업법' 공포 — 국산 군용 트럭 육성·포드·GM 규제",
+          "title": "일본 '자동차제조사업법(自動車製造事業法)' 공포 — 국산 군용 트럭·자동차 산업 국가 육성 및 미계 포드·GM 규제",
+          "summary": "미국 국무부의 통상 차별 항의에도 일본이 국방 자립을 이유로 법안을 강행해 1939년 포드·GM의 일본 시장 철수를 초래했다. 도요타·닛산·이스즈 등이 중일전쟁과 태평양전쟁기 일본 육군 군용 트럭·차량 보급을 전담하는 핵심 군수 산업 기반으로 육성되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-29-41",
+          "anchor": "#evt-1936-05-29-41",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-076",
+            "ISS-078"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-05-042",
+          "date": "1936-05-29",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "05-29 · 스페인 예스테 민병대 발포 농민 17명 사망·팔레스타인/에티오피아 희생",
+          "title": "스페인 예스테(Yeste) 민병대(Guardia Civil) 발포 농민 17명 사망 사건(05-29) 및 팔레스타인·에티오피아 민간인 희생 누적",
+          "summary": "스페인 예스테에서 민병대 발포로 농민 17명이 사망하면서 사회당·농민조합(FNTT)과 카사레스 키로가 공화파 내각·치안군 간의 균열이 결정적으로 심화되었다. 팔레스타인과 에티오피아의 민간인 희생 역시 장기적 유혈 충돌로 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-05.md#evt-1936-05-29-42",
+          "anchor": "#evt-1936-05-29-42",
+          "origin_part": "1936-05_part2",
+          "linked_issues": [
+            "ISS-073",
+            "ISS-078"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

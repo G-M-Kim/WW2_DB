@@ -1,0 +1,975 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1945-01",
+  "doc_path": "content/track_a_timeline/1945/1945-01.md",
+  "source_digest_sha256": "03873bd236466d65",
+  "pipeline_version": "2.0-v1.3-compat",
+  "month_title": "1945년 1월 — 추축 양대 제국 붕괴의 개막",
+  "month_summary": "1945년 1월은 독일 루프트바페의 보덴플라테 자멸과 아르덴 벌지 전투 종결, 소련의 비스와-오데르·동프로이센 대공세 폭발로 바르샤바·아우슈비츠·상실레지아가 해방·석권되고 소련군이 베를린 동쪽 60km 오데르 강에 도달한 결정적 전환점이었다. 태평양과 아시아에서도 미 제6군의 루손 링가옌 만 상륙과 카바나투안 513명 구출, TF 38의 남중국해 44척 몰살, 영국 태평양함대의 팔렘방 정유 타격과 버마 스틸웰 도로 개통이 연쇄 전개되었다. 정치·인도적 측면에서는 소련의 루블린 임시정부 단독 승인, 루스벨트 4선 취임, 히틀러의 베를린 영구 귀환과 슈페어의 경제 패배 각서, 아우슈비츠 죽음의 행진과 빌헬름 구스틀로프호 격침 대참사가 겹치며 최후 종전연도의 막이 올랐다.",
+  "stats": {
+    "total_events": 44,
+    "step_count": 4,
+    "tier3_count": 12,
+    "tier2_count": 19,
+    "tier1_count": 13,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "validation_passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1945-01-W1",
+      "granularity": "week",
+      "date_badge": "1945.01 W1",
+      "date_range": "1945-01-01 ~ 1945-01-07",
+      "start_date": "1945-01-01",
+      "end_date": "1945-01-07",
+      "spine_title": "보덴플라테 자멸과 루블린 단독 승인",
+      "headline": "독일 보덴플라테 자멸·연합군 아르덴 반격, 루손 링가옌 만 가미카제 혈전 및 소련의 루블린 임시정부 단독 승인",
+      "theaters": [
+        "서유럽",
+        "동유럽",
+        "태평양",
+        "동남아시아",
+        "북미",
+        "동아시아"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-01-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 1월 1일 독일 루프트바페 최후 기습 '보덴플라테 작전'과 연합군의 아르덴 반격 총공세",
+        "search_keywords": [
+          "Operation Bodenplatte 1945 Luftwaffe",
+          "Battle of the Bulge January 1945 counterattack",
+          "Lingayen Gulf kamikaze January 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-01-001",
+          "date": "1945-01-01",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "독일 '보덴플라테 작전' 자멸, 아르덴 연합군 반격 및 부다페스트 '콘라트 I'",
+          "summary": "1월 1일 서부전선에서 독일 루프트바페가 감행한 최후의 대규모 기습 '보덴플라테 작전'은 연합군기 약 300~465기를 파괴·손상시켰으나 독일 조종사 약 213~237명과 기체 약 277~304기를 잃는 자멸로 끝났다. 알자스에서는 독일의 '노르트빈트 작전'이 격화되었으나 1월 1~3일 드골과 아이젠하워의 타결로 스트라스부르 사수가 결정되었고, 1월 3일 연합군은 아르덴 '벌지' 반격 총공세를 개시했다. 동부전선에서는 독일 제4SS기갑군단이 1월 1~7일 부다페스트 구원 '콘라트 I 작전'을 전개했으며, 1월 6~7일 처칠과 스탈린 간 비스와-오데르 조기 공세가 확약되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-01",
+          "anchor": "#evt-1945-01-01-01",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-002",
+          "date": "1945-01-01",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "미 해군 링가옌 만 북상 가미카제 혈전 및 버마 아키압 무혈 탈환",
+          "summary": "1월 3일부터 7일까지 필리핀 루손 '링가옌 만' 대공세를 향해 북상하던 미 해군 함대는 사상 최악의 가미카제 맹습을 받아 1월 4일 USS 오마니 베이, 1월 6일 USS 롱, 1월 7일 USS 호비와 팔머가 침몰하고 1월 6일 USS 뉴멕시코 피격으로 영국 허버트 럼스덴 중장이 전사했다. 같은 주 버마 전선에서는 영국군이 1월 3일 아라칸의 아키압 섬을 무혈 탈환하고 제14군이 1월 7일 슈웨보에 진입했다. 이러한 공세 준비는 불과 닷새에서 이레 뒤인 1월 9일 루손 링가옌 만 상륙과 1월 12~13일 소련의 비스와-오데르·동프로이센 대공세로 이어지며 추축 양대 제국의 심장부를 동시에 열게 되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-02",
+          "anchor": "#evt-1945-01-01-02",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1321",
+            "ISS-1322",
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-003",
+          "date": "1945-01-01",
+          "category": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련, 친소 폴란드 루블린 임시정부 단독 공식 승인 및 프랑스 유엔 선언 서명",
+          "summary": "1월 4일 소련이 미·영의 얄타 회담 전 유보 요청을 정면 거부하고 친소 폴란드 루블린 임시정부(RTRP)를 단독 공식 외교 승인하면서 미·영·소 3강 사이의 냉전 균열이 폭발했다. 한편 프랑스 임시정부(GPRF)는 1월 1일 '연합국 공동선언'에 공식 서명 가입해 유엔 창립 핵심국 지위를 확정했고, 1월 1~3일 베르사유 긴급 외교 담판에서 드골은 아이젠하워와 처칠을 상대로 스트라스부르 사수를 관철했다. 이어진 1월 6~7일 처칠-스탈린 정상 친서 외교 타결은 1월 12일 비스와-오데르 대공세, 1월 17일 바르샤바 해방 직후 루블린 정부의 입성, 그리고 2월 4일 얄타 회담 폴란드 담판으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-03",
+          "anchor": "#evt-1945-01-01-03",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1321",
+            "ISS-1322"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-01-004",
+          "date": "1945-01-01",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-01~06 · 루스벨트 1945년 연두교서·일본계 배제 해제·그리스 신내각",
+          "title": "루스벨트 1945년 연두교서, 일본계 배제 명령 해제 및 그리스 플라스티라스 내각 출범",
+          "summary": "루스벨트 대통령은 1월 6일 건강 악화 속 서면·라디오 요약으로 1945년 연두교서를 전달해 국민복무법·간호사 징집법과 1945년 완전 승전·유엔 창설을 천명했고, 1월 2일 미국 서부 해안 일본계 배제 명령 해제도 공식 발효되었다. 그리스에서는 1월 3일 니콜라오스 플라스티라스 반왕정 공화파 신내각이 출범하고 1월 5일 좌파 ELAS가 아테네 전면 철수를 개시해 1월 11일 그리스 휴전으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-04",
+          "anchor": "#evt-1945-01-01-04",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-005",
+          "date": "1945-01-01",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-01~06 · 뉴욕 다우 154~155선대 돌파 및 RAF 독일 2대 운하 재폭파",
+          "title": "뉴욕 다우 5년 만의 강세장 가속 및 영국 RAF 독일 2대 내륙 운하 재폭파",
+          "summary": "뉴욕 증시 다우존스 지수가 1944년 연말 종가 152.32에서 154~155선대로 상승하며 1940년 이후 5년 만의 강세장을 이어갔고, 루스벨트는 연두교서에서 전시 총력 동원과 전후 완전고용 비전을 제시했다. 반면 영국 RAF가 새해 첫날 독일의 도르트문트-엠스 운하와 미텔란트 운하를 재폭파하며 1945년 1월 독일의 석탄·전력·철강 경제 마비가 최종 단계로 접어들었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-05",
+          "anchor": "#evt-1945-01-01-05",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-006",
+          "date": "1945-01-01",
+          "category": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-01~07 · 사이판 B-29 나고야 최초 소이탄 폭격 및 유럽 대맹폭",
+          "title": "사이판 B-29 나고야 최초 대규모 소이탄 폭격 및 연합군 독일 신년 연속 대맹폭",
+          "summary": "1월 3일 마리아나 사이판 발진 B-29 97기가 일본 나고야 부두·시가지에 본토 최초의 주간 대규모 소이탄 폭격을 가해 1월 20일 커티스 르메이 취임과 2~3월 전면 소이탄 공습의 서막을 열었다. 유럽에서도 영국 RAF가 뉘른베르크(521기)·루트비히스하펜(389기)·하노버(664기)·뮌헨(654기)을 연속 대맹폭했고 미 제8공군이 아르덴 후방 철도·합성석유 시설을 연일 타격했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-06",
+          "anchor": "#evt-1945-01-01-06",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-007",
+          "date": "1945-01-01",
+          "category": "과학기술·무기개발",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-01~07 · 보덴플라테 아군 오사·VT 근접신관 대공방어·M69 소이탄 투하",
+          "title": "보덴플라테 IFF 부재 협조 실패, 미 해군 VT 근접신관 진화 및 M69 소이탄 투하",
+          "summary": "1월 1일 보덴플라테 작전에서 독일군은 피아식별(IFF) 체계 부재와 극단적 기밀주의로 자국 대공포에 수십~100기 가까이 격추당하며 이후 Me 262 소수 편대 외 조직적 제공권 대응력을 상실했다. 태평양에서는 미 해군이 링가옌 만에서 VT 근접신관 대공포탄과 레이더 피켓 구축함 방어 체계를 진화시켰고, 1월 3일 나고야에는 M69 네이팜 소이탄이 일본 본토 최초로 대량 투하되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-07",
+          "anchor": "#evt-1945-01-01-07",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1321",
+            "ISS-1322"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-008",
+          "date": "1945-01-01",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-01~07 · RAF 뉘른베르크 괴멸·아우슈비츠 여성 4인 처형·슈노뉴 사건",
+          "title": "RAF 뉘른베르크 구시가지 괴멸, 아우슈비츠 최후 공개 교수형 및 슈노뉴 포로 사살",
+          "summary": "1월 2일 영국 RAF 521기가 2,300톤 이상을 투하한 뉘른베르크 야간 대폭격으로 중세 구시가지 90%가 괴멸되고 민간인 약 1,800명 이상이 사망했으며 10만 명 이상의 이재민이 발생했다. 1월 5일 아우슈비츠-비르케나우에서는 존더코만도 봉기에 화약을 밀반입한 유대인 여성 수감자 4인(로자 로보타 등)이 소련군 해방 22일 전 최후 공개 교수형에 처해졌고, 벨기에 슈노뉴 독일 포로 보복 사살 사건과 그리스 ELAS의 민간인 혹한 인질 연행 비극도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-08",
+          "anchor": "#evt-1945-01-01-08",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-009",
+          "date": "1945-01-01",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-01~05 · 그리스 ELAS 아테네 철수·아우슈비츠 4인 저항·스트라스부르 사수",
+          "title": "그리스 ELAS 아테네 전면 철수, 아우슈비츠 여성 저항 처형 및 스트라스부르 사수",
+          "summary": "1월 5일 그리스 좌파 저항군 ELAS가 아테네·피레우스 전면 철수를 개시하며 33일간의 '데켐브리아나' 내전이 사실상 패퇴로 기울어 1월 11일 공식 휴전과 2월 12일 바르키자 협정으로 이어졌다. 같은 주 아우슈비츠 여성 저항 조직원 4인의 최후 처형과 1월 1~3일 프랑스 알자스 스트라스부르 사수(나치 재점령·보복 학살 공포 저지)가 교차했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-09",
+          "anchor": "#evt-1945-01-01-09",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1321",
+            "ISS-1322",
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-010",
+          "date": "1945-01-01",
+          "category": "정보전·선전·첩보",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-01~07 · 몽고메리 아르덴 기자회견 파문 및 히틀러 최후 신년 연설",
+          "title": "몽고메리 아르덴 기자회견 동맹 파문 및 루스벨트·히틀러 신년 라디오 연설",
+          "summary": "1월 7일 영국 버나드 몽고메리 원수가 아르덴 기자회견에서 자화자찬성 발언을 해 미·영 연합군 최고지휘부 최악의 언론·동맹 갈등이 폭발했으며, 이는 1월 17일 미 제1군 지휘권 원상 복귀와 1월 18일 처칠의 하원 진화 연설로 수습되었다. 앞서 1월 1일 히틀러는 \"1918년 항복은 결코 없다\"는 최후의 신년 라디오 연설을 했고, 1월 6일 루스벨트는 연두교서 라디오 대국민 연설에 나섰다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-01-10",
+          "anchor": "#evt-1945-01-01-10",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1321",
+            "ISS-1323"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-011",
+          "date": "1945-01-02",
+          "category": "기타 주요 사건",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-02 · 미 서부 일본계 배제 명령 해제 발효 및 영국 럼스덴 중장 전사",
+          "title": "미국 일본계 서부 해안 배제 명령 공식 해제 및 영국군 럼스덴 중장 전사",
+          "summary": "1월 2일 1942년 행정명령 9066호 이후 2년 9개월 만에 미국 서부 해안의 '일본계 미국인 배제 명령'이 공식 해제 발효되어 강제수용소 폐쇄와 귀환·시민권 회복의 첫걸음이 시작되었다. 한편 1월 6일 USS 뉴멕시코 함교에서 전사한 영국군 허버트 럼스덴 중장은 제2차 세계대전 태평양전선에서 전사한 최고위 영국군 장성으로 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-02-11",
+          "anchor": "#evt-1945-01-02-11",
+          "origin_part": "1945-01_part1",
+          "linked_issues": [
+            "ISS-1322"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-01-W2",
+      "granularity": "week",
+      "date_badge": "1945.01 W2",
+      "date_range": "1945-01-08 ~ 1945-01-14",
+      "start_date": "1945-01-08",
+      "end_date": "1945-01-14",
+      "spine_title": "비스와-오데르 폭발과 루손 상륙 성공",
+      "headline": "소련 비스와-오데르·동프로이센 최종 대공세 폭발, 미 제6군 루손 링가옌 만 상륙 및 TF 38 남중국해 44척 몰살",
+      "theaters": [
+        "동유럽",
+        "서유럽",
+        "태평양",
+        "동남아시아",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-01-012",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 1월 12일 개시된 소련 비스와-오데르 대공세 및 1월 9일 미 제6군 루손 링가옌 만 상륙",
+        "search_keywords": [
+          "Vistula-Oder Offensive January 1945 Red Army",
+          "Douglas MacArthur Lingayen Gulf landing 1945",
+          "Task Force 38 Operation Gratitude South China Sea 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-01-012",
+          "date": "1945-01-08",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련 '비스와-오데르'·'동프로이센' 최종 대공세 폭발 및 아르덴 철수 승인",
+          "summary": "1월 12일 코네프의 제1우크라이나전선군과 1월 14일 주코프의 제1벨라루스전선군이 220만 대군으로 독일군 45만 명을 덮치는 '비스와-오데르 대공세'를 개시하며 동부전선 최종 대공세가 폭발했다. 동시에 1월 13일 체르냐홉스키와 1월 14일 로코솝스키의 총 167만 대군이 독일 본토를 직격하는 '동프로이센 대공세'에 돌입했고, 1월 12일에는 헝가리 부다페스트 구원 '콘라트 II 작전'도 저지되었다. 서부전선에서도 1월 8일 히틀러가 아르덴 돌출부 최서단 철수를 공식 승인한 가운데 알자스 하텐-리터스호펜 기갑 격전(01-09~14)과 연합군의 우팔리즈 압축(01-13~14)이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-12",
+          "anchor": "#evt-1945-01-08-12",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-013",
+          "date": "1945-01-08",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "미 제6군 루손 '링가옌 만' 상륙 성공 및 TF 38 남중국해 44척 몰살",
+          "summary": "1월 9일 월터 크루거의 미 제6군이 필리핀 본토 루손의 '링가옌 만'에 첫날 6만 8,000명을 상륙시키며 대공세를 개시했고, 맥아더는 3년 만에 루손 본토에 귀환했다. 이어 1월 10~12일 윌리엄 홀시의 미 제3함대 TF 38이 사상 최초로 남중국해에 대진입한 '그래티튜드 작전'을 전개해 1월 12일 하루 만에 사이공·캄란만·퀴논 일대 일본 선단 44척(12.7~14만 톤)을 몰살시켰다. 버마에서도 영국 제14군이 1월 10~14일 슈웨보를 점령하고 이라와디 강 도하를 개시했으며 1월 12일 아라칸 미에본 상륙에 성공해 추축국의 전면적 패주가 시작되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-13",
+          "anchor": "#evt-1945-01-08-13",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-018",
+          "date": "1945-01-08",
+          "category": "과학기술·무기개발",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "미국 '맨해튼 계획' K-25 가동·핸포드 플루토늄 분리 착수 및 이동 함대 보급 정점",
+          "summary": "1945년 1월 미국의 극비 원자폭탄 개발 사업 '맨해튼 계획'이 오크리지 초대형 'K-25 기체확산 농축공장'의 최초 부분 가동과 핸포드 B·D 원자로 조사 연료봉의 최초 화학 분리(T-공장) 착수로 결정적 기술 돌파구를 열었다. 이로써 맨해튼 계획은 1945년 7월 16일 트리니티 핵실험 성공 및 8월 6일·9일 히로시마·나가사키 원폭 투하로 직결되는 최종 문턱을 통과했다. 한편 1월 10~12일 미 해군 '이동 함대 해상 보급 체계(Service Squadron 10)'는 정규항모 15척 이상 기동함대의 남중국해 적진 장거리 단독 작전과 해상 급유·탄약 재보급 기술의 정점을 입증했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-18",
+          "anchor": "#evt-1945-01-08-18",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325",
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-01-014",
+          "date": "1945-01-08",
+          "category": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-08~14 · 그리스 아테네 휴전 조인·유고 국왕 협정 거부·얄타/몰타 조율",
+          "title": "그리스 데켐브리아나 공식 휴전 조인, 유고 페타르 2세 반발 및 얄타·몰타 회담 조율",
+          "summary": "1월 11일 영국 스코비 중장과 ELAS 대표단이 1월 15일 00:01 발효되는 아테네 휴전 협정에 조인해 33일간의 유혈 시가전을 공식 종결했다. 같은 날 런던의 유고 망명 국왕 페타르 2세가 티토-슈바시치 협정을 거부해 처칠의 외교 최후통첩을 불렀으며, 미·영·소는 2월 초 크림반도 얄타 정상회담(아르고노트 작전)과 영·미 몰타 사전 회담 일정을 최종 조율했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-14",
+          "anchor": "#evt-1945-01-08-14",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1325"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-015",
+          "date": "1945-01-08",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-08~14 · 루스벨트 830억 달러 예산교서·히틀러 베를린 귀환·일본 본토 결전",
+          "title": "루스벨트 FY1946 830억 달러 예산교서, 히틀러 베를린 영구 귀환 결정 및 일본 본토 결전 심의",
+          "summary": "1월 9일 루스벨트 대통령이 전쟁비 700억 달러를 포함한 830억 달러 규모의 FY1946 최후 종전 예산교서를 제79대 의회에 제출했고, 일본 고이소 내각·대본영은 루손 상륙과 남중국해 44척 몰살 충격 속에 '본토 결전(제국 육해군 작전계획 대강)' 긴급 심의에 착수했다. 독일 히틀러는 서부 지휘소 '아들러호르스트'를 포기하고 베를린 총통관저 영구 귀환을 결정해 1월 16일 도착 이후 자살까지 떠나지 않게 된다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-15",
+          "anchor": "#evt-1945-01-08-15",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325",
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-016",
+          "date": "1945-01-08",
+          "category": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-08~13 · 일본 남방 원유 수송로 사망·미카와 지진 연타·다우 155선대 돌파",
+          "title": "일본 남방 원유 수송로 단절·미카와 지진 군수 연타, 독일 상실레지아 위기 및 다우 신고가",
+          "summary": "1월 12일 TF 38의 44척 몰살로 일본 제국의 남방 원유·자원 수송로가 사실상 영구 사망 선고를 받은 가운데 1월 13일 미카와 대지진(M 6.8)이 도난카이 지진 37일 만에 나고야·도카이 군수경제를 연타했다. 독일은 소련의 비스와-오데르 공세로 최후의 무피해 석탄·철강 지대 상실레지아 상실 초읽기에 들어갔고, 뉴욕 다우지수는 1월 11일 155.85 근접까지 치솟으며 4년 8개월 만의 신고가 랠리를 펼쳤다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-16",
+          "anchor": "#evt-1945-01-08-16",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325",
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-017",
+          "date": "1945-01-08",
+          "category": "군수산업·생산",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-08~14 · 미 제8공군 최대 공중전(독일기 100기+ 격추) 및 B-29 본토·대만 강타",
+          "title": "미 제8공군 1945년 최대 공중전·RAF 로이나 대맹폭 및 B-29 일본·대만·싱가포르 강타",
+          "summary": "1월 14일 미 제8공군 900기 이상이 독일 방공기 200기 이상과 1945년 최대 공중전을 벌여 독일 전투기 100기 이상을 격추하며 독일 본토 주간 조직 요격을 사실상 소멸시켰고, 같은 밤 영국 RAF 573기가 메르제부르크-로이나 합성석유 단지를 대맹폭했다. 태평양에서는 사이판 B-29가 1월 9일 도쿄 무사시노(72기)와 1월 14일 나고야 미쓰비시(73기)를 연타하고, 중국·인도 발진 B-29가 대만 기륭(46기)과 싱가포르 해군기지(47기)를 타격했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-17",
+          "anchor": "#evt-1945-01-08-17",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-019",
+          "date": "1945-01-08",
+          "category": "민간인 피해·인권침해",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-08~14 · 일본 미카와 대지진(2,306명 사망)·독일 동부 대피란·죽음의 행진 준비",
+          "title": "일본 미카와 대지진 강타, 독일 동부 민간인 혹한 대피란 개막 및 수용소 철수 준비",
+          "summary": "1월 13일 새벽 일본 중부를 강타한 M 6.8 미카와 대지진으로 약 2,306명이 사망·실종되고 가옥 약 7,200채 이상이 완파되었으나 일본 군부는 이를 전면 보도 통제했다. 동유럽에서는 1월 12~14일 소련 대공세 직후 영하 20도 폭설 속에 독일 동부 민간인 수백만 명의 혹한 대피란이 개막되었고, 아우슈비츠·그로스-로젠 등 나치 강제수용소에서는 SS의 '죽음의 행진' 철수 명령이 준비되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-19",
+          "anchor": "#evt-1945-01-08-19",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325",
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-020",
+          "date": "1945-01-08",
+          "category": "점령·저항운동",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-09~12 · 필리핀 게릴라 전면 총봉기·ELAS 철수 확정·인도차이나 정세 급변",
+          "title": "필리핀 항일 게릴라 전면 총봉기 합세, 그리스 휴전 및 인도차이나 정세 급변",
+          "summary": "1월 9일 미 제6군 루손 상륙 직후 볼크만 USAFFE 북부 루손 게릴라와 후크발라합 등 필리핀 항일 게릴라 수만 명이 전면 총봉기에 합세해 일본군 후방 교량·통신 차단과 포로수용소 첩보 제공에 나섰다. 한편 1월 11일 그리스 아테네 휴전으로 ELAS의 아티카 철수가 확정되었고, 1월 12일 TF 38의 인도차이나 공습은 비시 잔존 드쿠 총독부와 베트민 정세를 급변시켜 3월 9일 일본의 '명호 작전' 쿠데타 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-20",
+          "anchor": "#evt-1945-01-08-20",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-021",
+          "date": "1945-01-08",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-09~13 · 히틀러의 겔렌 경고 일축 오판·미카와 지진 은폐·맥아더 상륙 연출",
+          "title": "히틀러의 겔렌 소련 대공세 경고 일축, 일본 미카와 지진 통제 및 맥아더 상륙 심리전",
+          "summary": "1월 9일 히틀러는 독일 동부군 정보국장 라인하르트 겔렌 소장의 정확한 소련 비스와-오데르 대공세 경고를 \"징기스칸 이후 최대의 허풍\"이라며 일축해 동부전선 완전 붕괴를 자초하는 최후의 치명적 오판을 범했다. 극동에서는 일본 내각정보국·군부가 미카와 대지진을 2연속 전면 보도 통제한 반면, 1월 9일 맥아더의 링가옌 만 도보 상륙 연출 사진은 세계 언론을 장식하며 연합군 태평양 승전 심리전의 정점을 찍었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-08-21",
+          "anchor": "#evt-1945-01-08-21",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1324",
+            "ISS-1325",
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-022",
+          "date": "1945-01-10",
+          "category": "기타 주요 사건",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-10 · 미 반덴버그 상원의원 '고립주의 종언' 연설 및 일본 2연속 대지진 재난",
+          "title": "미국 아서 반덴버그 상원의원 '고립주의 종언' 연설 및 일본 2연속 대지진 복합 재난",
+          "summary": "1월 10일 미국 공화당 외교 거물 아서 반덴버그 상원의원이 '고립주의 종언'을 선언하는 역사적 상원 연설을 펼쳐 전후 초당파 국제주의와 1945년 6월 유엔 헌장 상원 압도적 비준(89 대 2)의 정치적 토대를 마련했다. 같은 주 1월 13일 일본은 도난카이 대지진(12-07) 이후 한 달 남짓 만에 미카와 대지진(M 6.8)을 연달아 맞는 유례없는 전시 복합 재난에 직면했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-10-22",
+          "anchor": "#evt-1945-01-10-22",
+          "origin_part": "1945-01_part2",
+          "linked_issues": [
+            "ISS-1326"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-01-W3",
+      "granularity": "week",
+      "date_badge": "1945.01 W3",
+      "date_range": "1945-01-15 ~ 1945-01-21",
+      "start_date": "1945-01-15",
+      "end_date": "1945-01-21",
+      "spine_title": "바르샤바 해방, 죽음의 행진과 4선 취임",
+      "headline": "바르샤바·부다페스트 페스트 해방, 아우슈비츠 '죽음의 행진', 루스벨트 4선 취임 및 히틀러 베를린 영구 귀환",
+      "theaters": [
+        "동유럽",
+        "서유럽",
+        "태평양",
+        "동남아시아",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-01-023",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 1월 17일 소련·폴란드군의 폐허가 된 바르샤바 해방과 1월 20일 루스벨트 제4대 대통령 취임식",
+        "search_keywords": [
+          "Liberation of Warsaw January 1945 ruins",
+          "Franklin D Roosevelt fourth inauguration January 20 1945",
+          "Auschwitz death march January 1945"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-01-023",
+          "date": "1945-01-15",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "바르샤바·크라쿠프·부다페스트 페스트 해방 및 서부전선 우팔리즈 합류",
+          "summary": "1월 17일 소련 제1벨라루스전선군과 폴란드 제1군이 폴란드 수도 바르샤바를 해방했고, 제1우크라이나전선군은 1월 18~19일 크라쿠프와 우치를 해방한 뒤 독일 실레지아 국경을 돌파했다. 헝가리에서는 1월 18일 제2우크라이나전선군이 부다페스트 페스트 지구를 완전 해방한 직후 독일 제4SS기갑군단이 '콘라트 III 작전'(01-18~21)을 개시했으며, 동프로이센에서는 1월 21일 타넨베르크가 점령되었다. 서부전선에서도 1월 16일 미 제1·3군이 벨기에 우팔리즈에서 합류해 아르덴 돌출부를 절단하고, 영국 제2군의 '블랙콕 작전'(01-16)과 프랑스 제1군의 알자스 '콜마르 포위망' 총공세(01-20)가 개시되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-23",
+          "anchor": "#evt-1945-01-15-23",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-026",
+          "date": "1945-01-15",
+          "category": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "루스벨트 미국 사상 유일 4선 취임, 히틀러 베를린 귀환 및 일본 본토 결전 재가",
+          "summary": "1월 20일 프랭클린 D. 루스벨트 대통령이 백악관 남쪽 현관 포티코에서 559단어의 최단급 취임사와 함께 미국 헌정사 최초이자 유일한 4선 취임식을 거행했으며, 해리 S. 트루먼 신임 부통령이 취임했다. 유럽에서는 아돌프 히틀러가 서부 지휘소 '아들러호르스트'에서 철수해 1월 16일 베를린 총통관저로 영구 귀환하며 4월 30일 자살까지 최후 105일간의 '베를린 벙커 시대'가 개막되었다. 같은 날인 1월 20일 일본 쇼와 천황은 대본영의 '제국 육해군 작전계획 대강(본토 결전 기본지침)'을 공식 재가했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-26",
+          "anchor": "#evt-1945-01-15-26",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1327",
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-030",
+          "date": "1945-01-15",
+          "category": "민간인 피해·인권침해",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "아우슈비츠 '죽음의 행진' 대참극, 발렌베리 실종 및 부다페스트 게토 구출",
+          "summary": "1월 17~18일 폴란드 아우슈비츠-비르케나우 강제수용소 수감자 약 5만 8,000~6만 명이 영하 15~20도의 눈보라 속에 보지스와프·글라이비츠까지 55~65km를 강제 행군하는 '죽음의 행진'에 내몰려 낙오자 SS 즉결 총살과 동사로 약 9,000~1만 5,000명이 희생되었다. 1월 17일 헝가리 부다페스트 유대인 수만 명을 구한 스웨덴 외교관 라울 발렌베리가 소련 NKVD(스메르시)에 연행되어 영구 실종되었으나, 이튿날 페스트 지구 해방으로 중앙 게토 유대인 약 7만 명 이상이 기적적으로 구출되었다. 한편 1월 16일에는 부다페스트 마로스 거리 유대인 병원 화살십자당 90여 명 학살과 영국 RAF의 마그데부르크 야간 대공습(구시가지 90% 괴멸, 민간인 약 2,000~2,500명 사망)도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-30",
+          "anchor": "#evt-1945-01-15-30",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-01-024",
+          "date": "1945-01-15",
+          "category": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-15~21 · TF 38 남중국해·대만 공습(타이콘데로가 대파) 및 버마 라므리 상륙",
+          "title": "TF 38 남중국해·대만·오키나와 공습, 루손 남진 및 버마 라므리 섬 상륙·남캄 점령",
+          "summary": "1월 15~21일 미 제3함대 TF 38이 홍콩·광저우·하이난·대만·오키나와를 연쇄 공습하던 중 1월 21일 정규항모 USS 타이콘데로가가 가미카제 공격으로 대파되어 143명이 전사했고, 미 제6군은 루손 중부 평원을 남진해 타를라크를 점령하고 클라크 비행장에 육박했다. 버마에서는 영국·인도 제26사단이 1월 21일 아라칸 라므리 섬에 상륙하고 북부 남캄이 1월 15일 점령되면서 스틸웰 도로 개통이 눈앞에 다가왔다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-24",
+          "anchor": "#evt-1945-01-15-24",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1327",
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-025",
+          "date": "1945-01-15",
+          "category": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-15~20 · 헝가리 모스크바 휴전조약 조인·그리스 휴전 발효·처칠 하원 연설",
+          "title": "헝가리 모스크바 휴전조약 정식 조인, 그리스 휴전 발효 및 처칠 하원 외교 연설",
+          "summary": "1월 20일 헝가리 임시국민정부와 연합국(소·미·영)이 1937년 국경 복귀·3억 달러 배상·대독 8개 사단 참전·소련 주도 연합국통제위원회(ACC) 설치를 담은 모스크바 휴전조약에 정식 조인했다. 앞서 1월 15일 그리스 아테네 휴전이 공식 발효되었고, 1월 18일 처칠 총리는 하원 연설에서 몽고메리 파문을 완전히 봉합하며 '무조건 항복' 원칙 불변과 그리스 개입을 천명했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-25",
+          "anchor": "#evt-1945-01-15-25",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-027",
+          "date": "1945-01-15",
+          "category": "경제·무역·금융·자원",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-15~20 · 다우 153~155 박스권·헝가리 3억 달러 배상·독일 합성석유 3연타",
+          "title": "뉴욕 다우 강세 숨고르기, 헝가리 현물 배상 확정 및 독일 합성석유·상실레지아 위기",
+          "summary": "뉴욕 다우지수가 신고가 돌파 이후 153~155선대 박스권 강세를 유지한 가운데, 1월 20일 헝가리 모스크바 휴전조약으로 확정된 3억 달러 현물 배상(소련 2억·체코/유고 1억)은 전후 헝가리 초인플레이션의 씨앗이 되었다. 독일은 1월 16~20일 잔존 합성석유 거점(브륏츠·차이츠·마그데부르크)이 RAF 3연타를 맞고 폴란드 우치·상실레지아 상실이 임박하며 나치 경제 최후의 산소호흡기가 절단되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-27",
+          "anchor": "#evt-1945-01-15-27",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-028",
+          "date": "1945-01-15",
+          "category": "군수산업·생산",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-16~20 · 커티스 르메이 제21폭격기사령관 취임 및 아카시 공장 정밀폭격",
+          "title": "커티스 르메이 제21폭격기사령관 취임, 아카시 공장 대파 및 RAF 독일 합성석유 3연타",
+          "summary": "1월 20일 커티스 르메이 소장이 헤이우드 한셀 준장의 후임으로 마리아나 미 제21폭격기사령관에 취임하며 일본 본토 폭격이 고고도 정밀폭격에서 야간 저공 소이탄 도시 초토화로 대전환하는 기점이 열렸다. 아이러니하게도 한셀 해임 직전인 1월 19일 사이판 B-29 80기가 고베 서쪽 아카시 가와사키 항공기 공장을 고고도 정밀폭격으로 대파해 항공기 생산을 90% 급감시켰고, 1월 16일 RAF는 독일 마그데부르크·차이츠·브륏츠를 야간 3연타했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-28",
+          "anchor": "#evt-1945-01-15-28",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-029",
+          "date": "1945-01-15",
+          "category": "과학기술·무기개발",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-15~21 · B-29 저공 소이탄 개조 구상·독일 XXIII형 시험 완료·V-2 타격",
+          "title": "B-29 야간 저공 소이탄 특화 개조 구상, 독일 XXIII형 최종 시험 완료 및 V-2 타격",
+          "summary": "1월 20일 르메이 부임에 따라 미 B-29의 방어기관총·탄약을 철거해 소이탄 탑재량을 2~3배 늘리고 제트기류를 피해 5,000~8,000피트로 하강하는 야간 저공 소이탄 특화 개조 구상이 착수되었다. 한편 독일은 신형 연안 고속 수중 잠수함 XXIII형의 최종 시험을 완료해 1월 29일 U-2324 첫 출항을 앞두고 있었으며, V-2 탄도미사일의 앤트워프·런던 집중 타격을 지속했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-29",
+          "anchor": "#evt-1945-01-15-29",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-031",
+          "date": "1945-01-15",
+          "category": "점령·저항운동",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-15~19 · 폴란드 국내군(AK) 공식 해산 명령 및 루블린 임시정부 바르샤바 입성",
+          "title": "폴란드 국내군(AK) 최후 총사령관 공식 해산 명령 및 루블린 임시정부 바르샤바 입성",
+          "summary": "1월 19일 폴란드 지하 저항군 국내군(AK) 최후 총사령관 레오폴트 오쿨리츠키 장군이 소련 NKVD의 체포·숙청을 회피하기 위해 1939년 이래 35만~40만 규모였던 유럽 최대 반나치 지하군의 공식 해산을 명령했다. 앞서 1월 17일 바르샤바 폐허 해방 직후 소련 지원 루블린 임시정부(RTRP)가 바르샤바에 입성했고, 1월 15일 그리스에서는 휴전 발효와 함께 ELAS의 아티카 철수가 완료되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-31",
+          "anchor": "#evt-1945-01-15-31",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1327",
+            "ISS-1328"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-032",
+          "date": "1945-01-15",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-17~21 · 발렌베리 스메르시 연행·아우슈비츠 증거 인멸·처칠 파문 진화",
+          "title": "발렌베리 소련 스메르시 연행·은폐, 아우슈비츠 SS 증거 인멸 및 처칠 하원 파문 진화",
+          "summary": "1월 17일 소련 방첩부 스메르시가 스웨덴 외교관 라울 발렌베리를 미국 OSS·전시난민위원회 스파이 혐의 의혹 속에 연행·은폐해 냉전기 대표적 인권·첩보 외교 현안으로 남았고, 아우슈비츠 SS는 1월 17~21일 수용자 명부 소각과 가스실·화장장 폭파 등 증거 인멸에 착수했다. 서방에서는 1월 18일 처칠의 하원 벌지 연설로 몽고메리 언론 파문이 진화되며 연합군 대독 선전 결속이 회복되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-15-32",
+          "anchor": "#evt-1945-01-15-32",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-033",
+          "date": "1945-01-20",
+          "category": "기타 주요 사건",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-20 · 루스벨트 서거 82일 전 최후 취임식 및 '유령 도시 바르샤바' 해방 충격",
+          "title": "루스벨트 서거 82일 전 최후 4선 취임식 및 건물 85% 소멸된 '유령 도시 바르샤바' 해방",
+          "summary": "1월 20일 루스벨트 대통령이 82일 뒤인 4월 12일 서거 직전 최후의 4선 취임식을 치르며 해리 트루먼 부통령이 공식 취임했다. 이에 앞서 1월 17일 해방된 바르샤바는 전쟁 전 인구 130만 대도시가 나치의 계획 폭파로 건물 85%가 소멸하고 해방 당일 시내 생존자가 수천 명 미만에 불과한 '유령 도시'로 드러나 전 세계에 충격을 안겼다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-20-33",
+          "anchor": "#evt-1945-01-20-33",
+          "origin_part": "1945-01_part3",
+          "linked_issues": [
+            "ISS-1327",
+            "ISS-1328",
+            "ISS-1329"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1945-01-W4",
+      "granularity": "week",
+      "date_badge": "1945.01 W4",
+      "date_range": "1945-01-22 ~ 1945-01-31",
+      "start_date": "1945-01-22",
+      "end_date": "1945-01-31",
+      "spine_title": "아우슈비츠 해방·오데르 도달·구스틀로프",
+      "headline": "아우슈비츠 해방·오데르 강 도달·벌지 전투 종결, 카바나투안 513명 구출·스틸웰 도로 개통 및 구스틀로프호 대참사",
+      "theaters": [
+        "동유럽",
+        "서유럽",
+        "태평양",
+        "동남아시아",
+        "지중해",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "featured_event_id": "EVT-1945-01-041",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1945년 1월 27일 소련 제60군의 아우슈비츠-비르케나우 해방과 1월 30일 빌헬름 구스틀로프호 격침 참사",
+        "search_keywords": [
+          "Liberation of Auschwitz January 27 1945",
+          "MV Wilhelm Gustloff sinking 1945",
+          "Cabanatuan raid January 30 1945 POW rescue"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1945-01-034",
+          "date": "1945-01-22",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련군 아우슈비츠 해방·상실레지아 석권·오데르 도달 및 아르덴 벌지 종결",
+          "summary": "동부전선에서 소련 제1우크라이나전선군은 1월 27일 아우슈비츠-비르케나우를 해방하고 1월 27~29일 독일 상실레지아 공업지대를 무파괴 석권했으며, 1월 31일 주코프의 제1벨라루스전선군은 베를린 동쪽 60km 오데르 강(퀴스트린·키니츠) 교두보에 도달했다. 북쪽에서는 1월 26일 로코솝스키의 제2벨라루스전선군이 발트해 엘빙에 도달해 동프로이센 육로를 완전 절단했고, 1월 28일 메멜 해방과 1월 26~27일 헝가리 독일 '콘라트 III' 최종 격퇴도 달성되었다. 서부전선 역시 1월 25~28일 아르덴 '벌지 전투'가 공식 종결되고 알자스 '노르트빈트' 종료(01-25)와 영국 '블랙콕' 완료(01-26)로 독일의 최후 반격이 완전히 진압되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-34",
+          "anchor": "#evt-1945-01-22-34",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-035",
+          "date": "1945-01-22",
+          "category": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "필리핀 카바나투안 513명 구출, 버마 스틸웰 도로 개통 및 팔렘방 '메리디언 작전'",
+          "summary": "1월 30일 미 육군 제6레인저대대와 필리핀 게릴라 합동 부대가 루손 적진의 카바나투안 포로수용소를 기습해 포로 513명을 완벽히 구출했고, 미군은 클라크 공군기지군 점령(01-25~30)과 수빅 만(01-29)·나수그부(01-31) 협공 상륙으로 마닐라 진격 태세를 완성했다. 버마에서는 1월 27~28일 인도-버마-중국을 잇는 '레도(스틸웰) 도로'가 2년 9개월 만에 공식 개통되었다. 동시에 1월 24일과 29일 영국 태평양함대(BPF)가 수마트라 팔렘방 정유단지를 대공습한 '메리디언 작전'을 감행해 2월 얄타·마닐라·이오지마 결전의 서막을 열었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-35",
+          "anchor": "#evt-1945-01-22-35",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1330",
+            "ISS-1331",
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-041",
+          "date": "1945-01-22",
+          "category": "민간인 피해·인권침해",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "아우슈비츠 해방, 발트해 '구스틀로프호' 9,000명 수장 및 팔름니켄 해변 학살",
+          "summary": "1월 27일 소련 제60군이 아우슈비츠-비르케나우 강제수용소를 해방해 생존자 약 7,000~7,600명을 구출하면서 1940~1945년 총 희생자 약 110만 명에 달하는 홀로코스트의 지옥이 전 세계에 폭로되었고, 이 날은 2005년 유엔 '국제 홀로코스트 희생자 추모의 날'로 제정되었다. 사흘 뒤인 1월 30일 밤 발트해에서는 독일 피란 여객선 빌헬름 구스틀로프호가 소련 잠수함 S-13의 어뢰에 격침되어 어린이 약 4,000~5,000명을 포함해 약 9,000~9,400명이 사망하고 단 1,239명만 구조되는 인류 역사상 최악의 단일 선박 해난 대참사가 발생했다. 이어 1월 31일 동프로이센에서는 SS 경비대가 슈투트호프 강제 행군 유대인 여성 수감자 약 3,000~5,000명을 발트해 얼음 바다로 몰아넣고 기관총으로 몰살(단 15명 생존)한 '팔름니켄 해변 학살' 참극까지 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-41",
+          "anchor": "#evt-1945-01-22-41",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1330",
+            "ISS-1331"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1945-01-036",
+          "date": "1945-01-22",
+          "category": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-23~30 · 영·미 몰타 사전 회담 개막, 유고 국왕 굴복 및 루스벨트 얄타 출항",
+          "title": "영·미 몰타 사전 정상회담 개막, 유고 국왕 굴복 및 루스벨트 USS 퀸시호 얄타 출항",
+          "summary": "1월 23일 루스벨트 대통령이 중순양함 USS 퀸시호에 승선해 얄타로 출항한 데 이어 1월 30일부터 2월 2일까지 영·미 몰타 사전 정상회담(크리켓)이 개막해 라인 강 전략·폴란드·독일 분할·대일 참전 공동 전선을 조율했다. 한편 1월 29일 유고 망명 국왕 페타르 2세가 영국 압박에 최종 굴복해 티토-슈바시치 협정을 수용했고, 1월 28일 장제스 총통은 개통된 레도 도로를 '스틸웰 도로'로 공식 명명했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-36",
+          "anchor": "#evt-1945-01-22-36",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-037",
+          "date": "1945-01-22",
+          "category": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-24~31 · 슈페어 경제 패배 각서·히틀러 최후 라디오 연설·힘러 비스와 사령관",
+          "title": "슈페어 경제 패배 최종 각서, 히틀러 최후 라디오 연설·힘러 임명 및 에디 슬로빅 처형",
+          "summary": "1월 30일 독일 군수장관 알베르트 슈페어가 상실레지아 상실로 \"전쟁은 경제적으로 이미 패배했다\"는 최종 각서를 올린 같은 날, 히틀러는 나치 집권 12주년 기념 최후의 라디오 육성 연설을 했으며 앞서 1월 24일에는 군사 경험이 전무한 SS 수장 힘러를 비스와 집단군 사령관에 임명했다. 한편 1월 31일에는 미 육군 이등병 에디 슬로빅이 1865년 남북전쟁 이후 미국 유일의 탈영죄 총살형으로 집행되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-37",
+          "anchor": "#evt-1945-01-22-37",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1330",
+            "ISS-1331",
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-038",
+          "date": "1945-01-22",
+          "category": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-24~31 · 독일 상실레지아·일본 팔렘방 상실, 스틸웰 도로 개통 및 다우 153.67",
+          "title": "독일 상실레지아·일본 팔렘방 상실로 추축 경제 사망선고, 스틸웰 도로 개통 및 다우 강세 마감",
+          "summary": "1월 27~29일 독일 최후 탄전·제철지대 상실레지아(석탄 25~30%+·강철·합성석유·아연) 상실과 1월 24·29일 수마트라 팔렘방 정유단지 파괴(일본 항공휘발유 공급 50~75% 급감)로 양 추축국의 전시경제와 연료 체계가 최종 사망선고를 받았다. 반면 1월 28일 버마 스틸웰 도로 개통으로 중국 육상 보급·송유관이 재연결되었고, 뉴욕 다우지수는 1월 31일 153.67(월간 +0.89%)로 견조하게 마감했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-38",
+          "anchor": "#evt-1945-01-22-38",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1330",
+            "ISS-1331",
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-039",
+          "date": "1945-01-22",
+          "category": "군수산업·생산",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-22~31 · BPF 팔렘방 정유 50~75% 파괴, 르메이 B-29 출격 및 RAF·미 8공군 연타",
+          "title": "영국 태평양함대 팔렘방 정유 파괴, 신임 르메이 B-29 출격 및 유럽 전략폭격 연타",
+          "summary": "1월 24일과 29일 영국 태평양함대 정규항모 4척이 수마트라 팔렘방 플라주·순게이 게롱 정유 핵심 설비의 50~75%를 파괴했고, 신임 커티스 르메이 지휘의 제21폭격기사령부는 1월 23일 나고야(73기)와 1월 27일 도쿄 무사시노(76기, 일본 방공기 요격으로 B-29 9기 손실)에 초기 출격했다. 유럽에서도 영국 RAF의 슈투트가르트(602기)·뒤스부르크/겔젠키르헨 공습과 미 제8공군의 베를린·카셀·철도 연타가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-39",
+          "anchor": "#evt-1945-01-22-39",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-040",
+          "date": "1945-01-22",
+          "category": "과학기술·무기개발",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-24~29 · 독일 XXIII형 잠수함 최초 출항·영 장갑항모 원정·2,900km 송유관 쾌거",
+          "title": "독일 XXIII형 고속 수중 잠수함 최초 초계, 영국 장갑항모 실전 검증 및 2,900km 송유관",
+          "summary": "1월 29일 독일 신형 연안 고속 수중 잠수함 XXIII형 1번 실전함 U-2324가 노르웨이 스타방에르를 출항하며 스노클·고속 수중항행 잠수함의 세계 최초 실전 초계에 돌입했다. 연합군 측에서는 메리디언 작전으로 영국 태평양함대 장갑 비행갑판 항모의 원정 능력이 실전 검증되었고, 1월 27~28일 개통된 스틸웰 도로와 병행해 2,900km(1,800마일) 세계 최장 전시 군용 송유관 건설 공병 쾌거가 달성되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-40",
+          "anchor": "#evt-1945-01-22-40",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-042",
+          "date": "1945-01-22",
+          "category": "점령·저항운동",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-23~31 · 필리핀 게릴라 카바나투안 헌신·독일 '한니발 작전'·폴란드 점령 종식",
+          "title": "필리핀 게릴라 카바나투안 구출 헌신, 독일 발트해 '한니발 작전' 및 폴란드 점령 종식",
+          "summary": "1월 30일 카바나투안 포로수용소 구출 작전에서 후안 파호타와 에두아르도 호스콘이 이끈 필리핀 항일 게릴라 250여 명이 목숨 건 외곽 차단과 물소 수레 후송으로 미·연합군 포로 513명 전원 생환을 이끌어냈다. 유럽에서는 1월 23일부터 독일 해군이 5월까지 약 150만~200만 명을 수송한 사상 최대 해상 피란 철수 '한니발 작전'을 개시했으며, 1월 27~31일 포즈난 등 고립 요새를 제외한 폴란드 전역에서 5년 4개월간의 나치 점령이 종식되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-42",
+          "anchor": "#evt-1945-01-22-42",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1330",
+            "ISS-1331",
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-043",
+          "date": "1945-01-22",
+          "category": "정보전·선전·첩보",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-27~31 · 소련 아우슈비츠 해방 영상 기록·구스틀로프 보도 통제·카바나투안 대서특필",
+          "title": "소련 종군팀 아우슈비츠 해방 영상 최초 기록, 구스틀로프 보도 통제 및 카바나투안 보도",
+          "summary": "1월 27~31일 알렉산드르 보론초프 등 소련 종군 촬영팀이 아우슈비츠-비르케나우 해방 현장을 최초로 영상 기록해 뉘른베르크 국제군사재판에서 나치 반인도 범죄를 입증하는 영구 증거로 남겼다. 반면 나치 선전부(괴벨스)는 동부 피란민 공황 방지를 위해 구스틀로프호 9,000명 수장 참사를 철저히 보도 통제했고, 미·연합국 언론은 카바나투안 포로 513명 구출을 팔라완 학살 충격을 씻어낸 영웅 서사로 대대적으로 보도했다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-22-43",
+          "anchor": "#evt-1945-01-22-43",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1331",
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1945-01-044",
+          "date": "1945-01-27",
+          "category": "기타 주요 사건",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-27 · 아우슈비츠 해방일(국제 홀로코스트 추모의 날 기원) 및 01-31 에디 슬로빅 총살",
+          "title": "아우슈비츠 해방일(유엔 국제 홀로코스트 추모의 날 기원) 및 미군 에디 슬로빅 총살 집행",
+          "summary": "1945년 1월 27일 아우슈비츠-비르케나우 해방일은 2005년 유엔 총회 결의(60/7)로 지정된 '국제 홀로코스트 희생자 추모의 날'의 역사적 기원이 되었다. 나흘 뒤인 1월 31일 미 육군 이등병 에디 슬로빅의 총살 집행은 1865년 남북전쟁 이후 미국 역사상 유일한 탈영죄 사형 집행 사례로 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1945/1945-01.md#evt-1945-01-27-44",
+          "anchor": "#evt-1945-01-27-44",
+          "origin_part": "1945-01_part4",
+          "linked_issues": [
+            "ISS-1332"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,31 +1,166 @@
 <!DOCTYPE html>
+<!--
+  WW2_Archive Interactive Timeline v2.1 (1919~1945+ Year/Month Single-Period Loader)
+  Visual scroll-timeline & monochrome backdrop concept inspired by:
+  CodePen "Timeline" by @knyttneve (https://codepen.io/knyttneve/pen/bgvmma, MIT License).
+  Extended into a 3-column archival layout (Spine Title | Featured Photo + Tier-3 Expanded | Tier 1-2 Accordion)
+  with single-period dynamic fetch(), Wikimedia Commons photo switching/verification, YAML export,
+  integrated Wiki Reader Drawer, live ISS-xxx status cards, and bidirectional Track B Wiki links.
+-->
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WW2_Archive — 인터랙티브 타임라인 (Track A · 2단계 예정)</title>
-  <link rel="stylesheet" href="../wiki/styles.css" />
+  <title>WW2_Archive — 제2차 세계대전 인터랙티브 타임라인 (1919~1945+)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Oswald:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <h1>WW2_Archive Timeline</h1>
-      <span class="subtitle">조사 A (1936~1945) 인터랙티브 연표 · 2단계 통합 대비 스캐폴딩</span>
+  <!-- Dynamic Full-Viewport Monochrome Archival Backdrop -->
+  <div id="backdrop" class="backdrop-layer"></div>
+  <div class="backdrop-vignette"></div>
+
+  <!-- Top Sticky Header + Chronological Selector Bar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-row topbar-primary">
+      <div class="brand">
+        <a href="./index.html" class="brand-link">
+          <span class="brand-title">WW2_Archive</span>
+          <span class="brand-badge">TIMELINE</span>
+        </a>
+        <nav class="site-switch" aria-label="사이트 영역 전환">
+          <a href="../index.html" class="switch-pill">위키 (조사 B)</a>
+          <a href="./index.html" class="switch-pill active" aria-current="page">인터랙티브 타임라인 (조사 A)</a>
+        </nav>
+      </div>
+
+      <div class="tool-actions">
+        <select id="theaterFilter" class="select-filter" aria-label="전구 필터" title="전구 필터">
+          <option value="ALL">전구: 전체</option>
+        </select>
+        <button class="btn btn-accent" id="btnFetchPhotos" type="button" title="현재 월 미수집 사진을 Wikimedia Commons에서 검색">
+          사진 자동 수집
+        </button>
+        <button class="btn" id="btnExportYaml" type="button" title="현재/검수 완료 사진 설정을 timeline_photos.yaml로 내보내기">
+          사진 YAML
+        </button>
+        <button class="btn desktop-only" id="btnExportJson" type="button" title="현재 월 타임라인 JSON 내보내기">
+          월 JSON
+        </button>
+      </div>
     </div>
-    <nav class="nav-links">
-      <a href="../wiki/index.html">위키 검색 (Track B)</a>
-      <a href="./index.html" class="active">인터랙티브 타임라인 (Track A)</a>
-    </nav>
+
+    <!-- Core UX: Single-Period Chronological Selector (Prologue | 1936~1945 | 01~12 | Epilogue) -->
+    <div class="topbar-row period-bar" role="navigation" aria-label="연도 및 월 선택">
+      <button class="nav-arrow" id="btnPrevPeriod" type="button" title="이전 달/구간" aria-label="이전 달/구간">◀</button>
+
+      <button class="period-pill special-pill" id="btnPrologue" type="button" data-period="PROLOGUE">
+        프롤로그 <span class="sub-yr">1919~1935</span>
+      </button>
+
+      <div class="year-selector-group">
+        <label for="yearSelect" class="sr-only">연도 선택</label>
+        <select id="yearSelect" class="select-year" aria-label="연도 선택">
+          <option value="1936">1936년</option>
+          <option value="1937">1937년</option>
+          <option value="1938">1938년</option>
+          <option value="1939">1939년</option>
+          <option value="1940">1940년</option>
+          <option value="1941">1941년</option>
+          <option value="1942">1942년</option>
+          <option value="1943">1943년</option>
+          <option value="1944">1944년</option>
+          <option value="1945">1945년</option>
+        </select>
+        <div class="year-tabs desktop-wide-only" id="yearTabs" role="tablist" aria-label="연도 탭"></div>
+      </div>
+
+      <div class="month-pills" id="monthPills" role="group" aria-label="월 선택"></div>
+
+      <button class="period-pill special-pill" id="btnEpilogue" type="button" data-period="EPILOGUE">
+        에필로그 <span class="sub-yr">1945~</span>
+      </button>
+
+      <button class="nav-arrow" id="btnNextPeriod" type="button" title="다음 달/구간" aria-label="다음 달/구간">▶</button>
+    </div>
+
+    <!-- Step Jump Strip for the currently loaded single period -->
+    <div class="topbar-row step-strip" id="stepNav" aria-label="현재 월 주간 이동"></div>
   </header>
-  <main class="container">
-    <section class="search-panel">
-      <h2>2단계 통합 대기 중 (Track A 완료 후 자동 활성화)</h2>
-      <p>
-        추후 조사 A 전체 ZIP이 투입되면 <code>--mode track-a --skip-track-b</code> 명령으로
-        <code>dist_data/timeline_steps.json</code>과 <code>dist_data/backlinks.json</code>(조사 A↔B 양방향 역링크)이
-        자동 생성되어 이 타임라인에 연동됩니다.
+
+  <main class="shell">
+    <section class="hero" id="heroSection">
+      <div class="hero-kicker" id="heroKicker">WW2_DB · Interactive Chronology</div>
+      <h1 id="heroTitle">타임라인 데이터를 불러오는 중…</h1>
+      <p id="heroDesc">
+        좌측 주간 헤드라인 · 중앙 대표 아카이브 사진 및 <b>3성급 핵심 사건(기본 펼침)</b> · 우측
+        <b>1~2성급 사건 시간순 아코디언</b> 구조입니다. 선택한 단일 월(또는 프롤로그·에필로그)만 동적으로 로드됩니다.
       </p>
+      <div class="hero-stats" id="heroStats"></div>
     </section>
+
+    <section class="timeline" id="timelineRoot" aria-live="polite"></section>
+
+    <nav class="bottom-pager" id="bottomPager" aria-label="이전/다음 기간 이동">
+      <button class="btn" id="btnBottomPrev" type="button">◀ 이전 구간</button>
+      <span id="bottomPagerLabel" class="pager-label"></span>
+      <button class="btn btn-accent" id="btnBottomNext" type="button">다음 구간 ▶</button>
+    </nav>
   </main>
+
+  <footer class="footer">
+    <div id="footerSourceInfo">
+      WW2_Archive Project (<code>G-M-Kim/WW2_DB</code>) · 조사 A(125개 정본) × 조사 B(163개 위키) 양방향 통합 아카이브
+    </div>
+    <div>
+      Visual scroll-timeline inspiration:
+      <a href="https://codepen.io/knyttneve/pen/bgvmma" target="_blank" rel="noopener noreferrer">CodePen @knyttneve/bgvmma</a>
+      (MIT License) · Archival Photos via
+      <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons API</a>
+    </div>
+  </footer>
+
+  <!-- Wiki Reader Slide-Over Drawer -->
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <aside id="wikiDrawer" class="wiki-drawer" aria-hidden="true" role="dialog" aria-label="위키 원문 서랍">
+    <div class="drawer-head">
+      <div style="min-width:0;">
+        <div id="drawerCode" class="drawer-code"></div>
+        <div id="drawerTitle" class="drawer-title"></div>
+      </div>
+      <button class="mini-btn" id="btnCloseDrawer" type="button">닫기 ✕</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+
+  <!-- Photo Override / Wrong-Citation Edit Modal -->
+  <div id="photoModal" class="modal" role="dialog" aria-modal="true" aria-label="대표 사진 교체 및 수정">
+    <h3>대표 사진 교체 / 인용 오류 수정</h3>
+    <div id="photoModalStepLabel" class="modal-step-label"></div>
+    <label for="inputPhotoUrl">이미지 URL (Wikimedia Commons / NARA / IWM 등 퍼블릭 도메인)</label>
+    <input id="inputPhotoUrl" type="url" placeholder="https://upload.wikimedia.org/wikipedia/commons/..." />
+    <label for="inputPhotoSource">원본 아카이브 페이지 URL</label>
+    <input id="inputPhotoSource" type="url" placeholder="https://commons.wikimedia.org/wiki/File:..." />
+    <label for="inputPhotoCredit">출처 / 크레딧 / 라이선스</label>
+    <input id="inputPhotoCredit" type="text" placeholder="예: Bundesarchiv, Bild ... / CC BY-SA 3.0 DE" />
+    <label for="inputPhotoCaption">캡션 (또는 교체 메모)</label>
+    <textarea id="inputPhotoCaption" rows="2"></textarea>
+    <label for="inputCustomSearch">새 Wikimedia 검색어로 즉시 재검색 (선택)</label>
+    <div class="modal-search-row">
+      <input id="inputCustomSearch" type="text" placeholder="예: Haile Selassie Geneva 1936" />
+      <button class="mini-btn" id="btnReSearchSingle" type="button" style="white-space:nowrap;">즉시 재검색</button>
+    </div>
+    <div class="modal-actions">
+      <button class="mini-btn" id="btnCancelPhotoModal" type="button">취소</button>
+      <button class="mini-btn ok" id="btnSavePhotoModal" type="button">적용 및 확정(verified)</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
 </body>
 </html>

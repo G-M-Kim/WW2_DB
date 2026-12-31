@@ -1,0 +1,809 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1937-04",
+  "doc_path": "content/track_a_timeline/1937/1937-04.md",
+  "source_digest_sha256": "fd6f3987601fcc52",
+  "month_label": "1937년 4월",
+  "summary_stats": {
+    "total_source_events": 43,
+    "total_output_events": 43,
+    "total_steps": 4,
+    "tier3_count": 12,
+    "tier2_count": 19,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1937-04-W1",
+      "date_badge": "1937.04 W1",
+      "date_range": "1937-04-01 ~ 1937-04-07",
+      "start_date": "1937-04-01",
+      "end_date": "1937-04-07",
+      "spine_title": "비스카야 격전·소협상 와해·마루3 계획",
+      "theaters": [
+        "유럽·지중해",
+        "태평양·일본",
+        "인도양·아시아",
+        "소련",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-04-011",
+        "search_keywords": [
+          "Condor Legion Spain Basque campaign 1937",
+          "Little Entente Belgrade conference April 1937",
+          "Battleship Yamato Shokaku Japanese Navy construction"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-04-001",
+          "date": "1937-04-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "스페인 북부 '비스카야 전역' 1주차 격전 — 오찬디아노 함락과 콘도르 군단 CAS 검증",
+          "narrative_summary": "4월 1일부터 7일까지 스페인 북부 '비스카야 전역' 1주차 격전이 전개되어 4월 4일 오찬디아노가 함락되고 우르키올라 고개가 압박받는 한편 남부 포소블랑코에서는 공화국 반격이 진전되었다. 바스크 자치정부의 남부 산악 방어선이 첫 주 만에 돌파되며 빌바오 외곽이 직접 위협받았고, 독일 콘도르 군단의 공지 합동 근접 항공 지원(CAS) 교리는 제2차 세계대전 전격전 항공 운용의 실질적 원형으로 검증되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-01",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-004",
+          "date": "1937-04-01",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "동유럽 '소협상' 베오그라드 이사회 — 대독 상호방위 거부·프랑스 동부 동맹망 와해",
+          "narrative_summary": "4월 1~2일 베오그라드에서 열린 동유럽 '소협상(Little Entente)' 정기 이사회에서 유고슬라비아와 루마니아가 대독 상호방위와 프랑스의 집단동맹안을 거부했다. 이로써 프랑스가 전간기 내내 독일 동부 포위망으로 유지해온 동부 동맹 체계가 대독 군사 억제력을 완전히 상실했음이 공개적으로 드러났으며, 체코슬로바키아는 1938년 뮌헨 위기를 앞두고 동남부 배후 지원 없이 외교적 고립 상태에 빠졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-04",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-011",
+          "date": "1937-04-01",
+          "cat": "군수산업·생산",
+          "importance": 3,
+          "title": "일본 해군 제3차 군비보충계획('마루3 계획') 집행 개시 — 야마토·쇼카쿠급 건조 착수",
+          "narrative_summary": "4월 1일 일본 제국 해군의 제3차 군비보충계획('마루3 계획')이 공식 집행에 들어가며 18.1인치 주포의 야마토급 초거함과 쇼카쿠급 정규항공모함 건조가 착수되었다. 태평양전쟁 개전 당시 일본 연합함대의 핵심 타격 전력(야마토급·쇼카쿠급·가게요급)을 탄생시킨 이 대규모 군수 투자는 동시에 일본 중공업의 특수강·조선·외화 자원을 막대하게 흡수하는 구조적 부담으로도 작용했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-11",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-04-002",
+          "date": "1937-04-01",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "빌바오 해상 봉쇄 강화 및 영국 상선 Thorpehall호-영국 해군 대치",
+          "summary": "4월 1~6일 비스케이만 빌바오 해상 봉쇄가 강화되는 가운데 6일 영국 상선 Thorpehall호와 영국 왕립해군 구축함의 대치 사건이 벌어졌다. 국민파 봉쇄로 바스크 주민 식량 위기가 극대화되고 영국의 '공해상 보호·영해 내 불개입' 원칙이 시험대에 오르며 영국 국내의 대스페인 유화 정책 비판이 격화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-02",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-003",
+          "date": "1937-04-01",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "제2차 런던 해군조약 '14인치 제한' 시한 만료 및 에스컬레이터 조항 확정",
+          "summary": "4월 1일 제2차 런던 해군군축조약의 14인치 주포 구경 제한 수락 시한이 만료되며 16인치 상향 '에스컬레이터 조항' 발동 요건이 공식 확정되었다. 이로써 1922년 워싱턴 조약 이래 15년간 유지된 국제 해군 군축 규범이 법적으로 종언을 고하고 16인치·18.1인치 신형 전함과 정규항모 중심의 전면 건함 경쟁이 개막했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-03",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-005",
+          "date": "1937-04-01",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "영국령 인도 '1935년 인도통치법' 주 자치제 발효 및 버마·아덴 분리 직할화",
+          "summary": "4월 1일 '1935년 인도통치법'의 주 자치제가 공식 발효되고 초대 총리 바 모가 이끄는 버마와 아덴이 인도에서 분리되어 영국 직할 식민지로 전환되었다. 대영제국의 아시아·인도양 전략 거점 통치 골격이 확정되며 향후 전시 인도 병력 250만 명 동원과 버마 전역·홍해 수송로 방위의 제도적 토대가 형성되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-05",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-006",
+          "date": "1937-04-01",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "소련 스탈린 3·5 연설 게재 및 전 NKVD 수장 야고다 공식 해임·수사 공표",
+          "summary": "4월 1일 스탈린의 3·5 결론 연설이 《프라우다》에 게재되고 3일 전 NKVD 수장 겐리흐 야고다의 공식 해임과 범죄 수사가 공표되었다. 소련의 대숙청은 당내 반대파 제거 단계를 넘어 비밀경찰 구 지도부와 국가 행정·군부 핵심층 전체를 집어삼키는 전면 '대테러(예조프시나)'로 진입했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-06",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-007",
+          "date": "1937-04-01",
+          "cat": "정부·정치",
+          "importance": 1,
+          "title": "나치 독일 '대함부르크법' 발효 — 엘베강 항만 통합·뤼베크 자치권 폐지",
+          "summary": "4월 1일 '대함부르크법'이 발효되어 엘베강 항만과 조선소가 통합되고 뤼베크 자유시의 711년 자치권이 폐지되었다. 독일 전통 연방주의 해체와 나치 중앙집권화가 북부 전략 거점에서 완성되며 전시 북해·발트해 해군 조선 및 해상 물류 통제 기반이 단일화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-07",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-008",
+          "date": "1937-04-01",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "일본 1937년도 전시 편향 예산 집행·총선전 돌입 및 최초 '방공법' 공포",
+          "summary": "4월 1일 일본 1937년도 전시 편향 예산 집행과 4·30 총선전이 시작된 데 이어 5일 일본 최초의 전시 민방위법인 '방공법'이 공포되었다. 중일전쟁 발발 석 달 전에 준전시 군비 예산과 본토 방공 법제가 동시에 출범했고, 의회 해산에 따른 정국 대립은 4·30 총선 반정부 압승과 6월 고노에 내각 출범으로 이어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-08",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-199",
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-009",
+          "date": "1937-04-01",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "영국 국방공채 자금 집행 개시 및 미 루스벨트 구리·강철 가격 급등 경고",
+          "summary": "4월 1일 영국의 '1937년 국방공채법'에 따른 평시 최대 규모 재무장 자금 집행이 개시된 가운데, 2일 미국 루스벨트 대통령은 구리·강철 가격 급등을 경고했다. 세계 최대 공업국 미국의 긴축 전환은 1937년 하반기~1938년 상반기 서방 자본주의권 전반의 경기 급냉('루스벨트 불황')과 실업 재급증의 전조가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-01-09",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-010",
+          "date": "1937-04-06",
+          "cat": "경제·무역·금융·자원",
+          "importance": 1,
+          "title": "미국 크라이슬러-CIO(전미자동차노조 UAW) 연좌파업 최종 타결",
+          "summary": "4월 6일 미국 크라이슬러와 전미자동차노조(UAW·CIO) 간의 연좌파업이 최종 타결되었다. 이로써 향후 제2차 세계대전에서 전차(디트로이트 조병창)·항공기 엔진·군용 트럭 대량생산의 핵심 축을 맡을 미국 자동차·철강 대기업군(GM·US스틸·크라이슬러)의 전시 노사 안정 기반이 형성되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-06-10",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-012",
+          "date": "1937-04-06",
+          "cat": "과학기술·무기개발",
+          "importance": 1,
+          "title": "일본 미쓰비시 Ki-15 '가미카제호' 도쿄-런던 장거리 고속 비행 출발",
+          "summary": "4월 6일 일본 미쓰비시 Ki-15(97식 사령부정찰기) 원형기 '가미카제호'가 도쿄-런던 최단기록 도전을 위해 출발했다. 이는 일본 항공산업을 서구 모방 수준으로 과소평가하던 유럽 항공계와 군사 정보 당국에 일본 자체 설계·제작 고속 군용기의 비약적 성장을 각인시키는 상징적 출발이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-06-12",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-200",
+            "ISS-201"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-04-W2",
+      "date_badge": "1937.04 W2",
+      "date_range": "1937-04-08 ~ 1937-04-14",
+      "start_date": "1937-04-08",
+      "end_date": "1937-04-14",
+      "spine_title": "휘틀 제트엔진·미 헌법혁명·볼드윈 은퇴",
+      "theaters": [
+        "유럽·지중해",
+        "미주",
+        "소련",
+        "일본"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-04-020",
+        "search_keywords": [
+          "Frank Whittle Power Jets WU turbojet engine 1937",
+          "US Supreme Court 1937 Wagner Act Jones Laughlin",
+          "Stanley Baldwin Neville Chamberlain 1937 Britain"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-04-018",
+          "date": "1937-04-10",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "영국 볼드윈 총리 정계 은퇴 천명 및 소련 전 NKVD 제1부위원 프로코피예프 체포",
+          "narrative_summary": "4월 10일 스탠리 볼드윈 영국 총리가 정계 은퇴를 공식 천명하면서 재무장과 외교를 직접 주도하는 적극적 유화정책의 네빌 체임벌린 시대로의 권력 이양이 공식화되었다. 바로 이튿날 소련에서는 전 NKVD 제1부인민위원 게오르기 프로코피예프가 체포되며 비밀경찰 내부 구 지도부 숙청이 완료되고 5~6월 적군 수뇌부 대숙청('투하쳅스키 사건')으로 진입했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-10-18",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-016",
+          "date": "1937-04-12",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "미국 연방대법원 와그너법 5 대 4 합헌 판결 — '1937년 뉴딜 헌법혁명' 완성",
+          "narrative_summary": "4월 12일 미국 연방대법원이 'NLRB 대 존스 앤드 로플린 철강' 사건에서 5 대 4로 전국노동관계법(와그너법) 합헌을 확정하며 미국 헌법사상 가장 중대한 판례 대전환인 '1937년 헌법혁명'을 완성했다. 이로써 연방정부가 전국 제조업·노동·경제를 포괄 규제하고 제2차 세계대전 전시 총동원 체제를 합헌적으로 운용할 법적 기반이 확립되었으며, 대법원이 스스로 뉴딜 입법을 수용함에 따라 루스벨트의 대법원 증원안은 동력을 잃게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-12-16",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-020",
+          "date": "1937-04-12",
+          "cat": "과학기술·무기개발",
+          "importance": 3,
+          "title": "영국 프랭크 휘틀, 세계 최초 터보제트 엔진 '파워 제츠 WU' 시운전 성공",
+          "narrative_summary": "4월 12일 영국 프랭크 휘틀이 세계 최초의 실물 터보제트 엔진 시제품 '파워 제츠 WU(Whittle Unit)'의 최초 지상 시운전에 성공하며 제트 항공 시대의 막을 열었다. 초기 연소 불안정에도 불구하고 이 돌파구는 영국 항공성의 공식 연구 지원을 이끌어내어 후속 W.1 엔진, 1941년 글로스터 E.28/39 실험기 초도비행, 그리고 연합군 최초 실전 제트전투기 글로스터 미티어로 이어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-12-20",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-04-013",
+          "date": "1937-04-08",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "스페인 마드리드 서부 견제 공세 좌절 및 북부 비스카야 폭우 소강·에이바르 공습",
+          "summary": "4월 9~14일 중부 마드리드 서부 카사 데 캄포·가라비타스 고지 공화국 견제 공세가 좌절되며 북부 비스카야 전선의 국민파·콘도르 군단 압력을 분산시키는 데 실패했다. 남부 포소블랑코 반격이 마무리되는 사이 북부에서는 폭우 소강 속 에이바르 공습이 이어지며 4월 하순 바스크 방어선 전면 붕괴 위기로 내몰렸다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-08-13",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202",
+            "ISS-203",
+            "ISS-204"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-019",
+          "date": "1937-04-08",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "국제 금융시장 '금 매입가 인하 공황(Gold Scare)' 파동 및 미 공식 부인",
+          "summary": "4월 8~9일 국제 금융시장에 '금 공황' 파동이 덮치자 미국 루스벨트 대통령과 모겐소 재무장관이 금 매입가 인하설을 공식 부인했다. 그러나 4월 2일 원자재 경고와 연쇄 작용하며 미국·유럽 원자재 및 주식시장 상승세가 꺾여 '1937~38년 경기후퇴(루스벨트 불황)'의 결정적 전조가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-08-19",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-203",
+            "ISS-204"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-017",
+          "date": "1937-04-09",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "벨기에 브뤼셀 보궐선거, 반 제일란트 총리 극우 렉스당 드그렐에 압승",
+          "summary": "4월 11일 벨기에 브뤼셀 하원 보궐선거에서 폴 반 제일란트 총리가 극우 파시스트 렉스당 당수 레옹 드그렐을 약 76% 대 19%로 압승했다. 벨기에 극우 세력의 합법 선거 정권 장악 시도가 결정적으로 좌절되며 렉스당은 급속 쇠퇴해 1940년 나치 침공 시 대독 부역 세력으로 전락했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-09-17",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-203"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-021",
+          "date": "1937-04-09",
+          "cat": "과학기술·무기개발",
+          "importance": 1,
+          "title": "일본 '가미카제호' 런던 도착 — 도쿄-런던 94시간 17분 세계 최단기록 수립",
+          "summary": "4월 9일 일본 미쓰비시 Ki-15 개조기 '가미카제호'가 94시간 17분 56초의 세계 최단기록으로 런던 크로이든 공항에 도착했다. 일본 자체 설계·제작 고속 군용기(미쓰비시 기체·나카지마 Ha-8 엔진)의 신뢰성과 고속 성능이 서방에 처음 공개 입증되었으며, 제식화된 97식 사령부정찰기는 중일전쟁과 태평양전쟁 초기 핵심 정찰기로 활약했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-09-21",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-203"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-022",
+          "date": "1937-04-10",
+          "cat": "정보전·선전·첩보",
+          "importance": 2,
+          "title": "멕시코 '듀이 위원회' 레온 트로츠키 공개 청문회 개막 — 모스크바 재판 조작 폭로",
+          "summary": "4월 10~17일 멕시코 코요아칸에서 '듀이 위원회'의 레온 트로츠키 공개 청문회가 개막해 스탈린 모스크바 공개재판의 조작 의혹을 국제 폭로했다. 서방 지식인 사회에서 소련 대숙청의 도덕적 정당성에 균열이 생기면서 격노한 소련 NKVD는 트로츠키와 제4인터내셔널 지지자들에 대한 해외 암살·침투 공작을 본격화했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-10-22",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-014",
+          "date": "1937-04-11",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "영국 '빌바오 3해리 영해 외 호위' 결정, '포테이토 존스' 파동 및 하원 불신임 부결",
+          "summary": "4월 11일 영국 긴급 각의의 '3해리 영해 외 호위' 결정과 '포테이토 존스' 파동 속에 14일 영국 하원 불신임안이 부결되었다. 영국의 불간섭·충돌 회피 노선이 국민파의 북부 해상 봉쇄에 사실상 유리하게 작동하는 구조가 폭로되며 영국 의회 내 반유화파의 비판이 한층 거세졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-11-14",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202",
+            "ISS-203",
+            "ISS-204"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-015",
+          "date": "1937-04-13",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "독일 샤흐트 경제장관 브뤼셀 방문 및 스페인 불간섭 국제감시체제 시행 연기",
+          "summary": "4월 13~14일 독일 얄마르 샤흐트 제국경제장관의 브뤼셀 방문과 반 제일란트 총리 회담에서 영·불 유화파가 기대한 대독 경제 타협의 구조적 한계가 드러났다. 동시에 런던 불간섭위원회의 4월 10일 국제감시체제 시행이 연기되면서 추축국의 북부 비스카야 공세 군수 지원은 사실상 제지 없이 지속되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-13-15",
+          "origin_part": "1937-04_part1",
+          "linked_issues": [
+            "ISS-202"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-04-W3",
+      "date_badge": "1937.04 W3",
+      "date_range": "1937-04-15 ~ 1937-04-21",
+      "start_date": "1937-04-15",
+      "end_date": "1937-04-21",
+      "spine_title": "프랑코 통합칙령·일 대중실행책·영미 예산",
+      "theaters": [
+        "유럽·지중해",
+        "일본",
+        "중국",
+        "소련",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-04-028",
+        "search_keywords": [
+          "Francisco Franco Falange Unification Decree 1937",
+          "Neville Chamberlain Budget Day 1937 London",
+          "Adolf Hitler birthday parade Berlin April 20 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-04-026",
+          "date": "1937-04-16",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "일본 4상회의 《대중국 실행책》·《북지 지도방책》 결정 — 화북 외교 선회 좌초",
+          "narrative_summary": "4월 16일 일본 하야시 내각의 외무·대장·육군·해군 4상회의가 《대중국 실행책》과 《북지 지도방책》을 공식 결정하며 화북 무력 팽창을 외교·경제 제휴로 선회하려는 마지막 제도적 시도에 나섰다. 그러나 이 방침은 군부 현지 강경파의 불복과 기동정부 해체 등 중국 측 주권 회복 요구 사이에 끼여 좌초되었으며, 불과 82일 뒤인 1937년 7월 7일 노구교 사건으로 전면 중일전쟁이 폭발했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-16-26",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-028",
+          "date": "1937-04-16",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "스페인 프랑코 '통합 칙령' 공포 — 단일 독재정당 창설과 공화국 내분 대조",
+          "narrative_summary": "4월 19일 스페인 국민파의 프란시스코 프랑코가 '통합 칙령'을 공포해 단일 독재정당 FET y de las JONS를 창설한 반면, 공화국 진영은 4월 16일 카탈루냐 자치정부 내각 위기를 임시 수습하는 데 그쳤다. 국민파가 내전 승리와 1975년까지 38년간 이어진 단일 정당 절대독재의 법적·정치적 골격을 완성한 사이 공화국 내부 균열은 폭발 직전으로 치달아 전쟁 수행 역량의 결정적 격차가 벌어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-16-28",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-031",
+          "date": "1937-04-20",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "title": "영국 체임벌린 재무장 증세 예산안(NDC) 및 미국 루스벨트 재정 긴축 특별 교서",
+          "narrative_summary": "4월 20일 영국 네빌 체임벌린 재무장관이 소득세 25% 인상과 '국방기여세(NDC)' 신설을 담은 1937/38년도 재무장 증세 예산안을 발표해 런던 증시가 급락하며 보수당 지지 기반인 재계와 첫 정면 충돌을 겪었다. 같은 날 미국 루스벨트 대통령이 발표한 연방 재정 긴축·지출 삭감 특별 교서는 5월 1일 연준 지급준비율 최종 인상 및 사회보장세 징수와 겹치면서 1937년 하반기 극심한 '1937~38년 경기후퇴'를 불러왔다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-20-31",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-206",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-04-023",
+          "date": "1937-04-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "포소블랑코 공화국 승리 종결 및 북부 비스카야 제2차 대공세(인초르타·엘게타) 개막",
+          "summary": "4월 16일 남부 포소블랑코 전투가 공화국 방어 승리로 종결되어 알마덴 전략 광산을 지켜냈고 이탈리아 CTV 지휘부도 바스티코로 개편되었다. 그러나 20일 기상 회복과 동시에 재개된 국민파·콘도르 군단의 비스카야 제2차 대공세가 바스크 동부 산악 방어선을 극한 소모전으로 몰아넣으며 4월 하순 전선 붕괴의 서막을 열었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-15-23",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-029",
+          "date": "1937-04-15",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "소련 스탈린 경호실장 카를 파우케르 해임·체포 및 NKVD 구 지도부 전면 해체",
+          "summary": "4월 15일 해임과 17일 체포로 스탈린 직속 경호실장 카를 파우케르마저 숙청되며 야고다 시대 NKVD 최고 간부층이 완전히 일소되었다. 예조프 직할 체제로 재편된 NKVD는 곧바로 5~6월 적군 최고 수뇌부 대숙청('투하쳅스키 사건')에 전면 착수했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-15-29",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-030",
+          "date": "1937-04-15",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "미국 하원 '개버건 반린치 법안' 가결 및 중공 《전당 동지들에게 고하는 서한》",
+          "summary": "4월 15일 미국 하원이 반린치 법안을 277 대 120으로 가결하며 뉴딜 연합 내 북부 진보파와 남부 보수파 간 구조적 균열이 드러났다. 같은 날 중국공산당 중앙은 《전당 동지들에게 고하는 서한》을 발표해 항일 민족통일전선 전환을 앞둔 내부 사상·조직 통일을 마무리했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-15-30",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-033",
+          "date": "1937-04-17",
+          "cat": "정보전·선전·첩보",
+          "importance": 1,
+          "title": "멕시코 '듀이 위원회' 폐막 및 히틀러 제48회 생일 베를린 군사 열병식",
+          "summary": "4월 17일 트로츠키의 '듀이 위원회' 공개 청문회가 폐막하며 소련 대숙청 조작 의혹이 서방 여론에 널리 확산되었다. 한편 20일 나치 독일은 히틀러 제48회 생일 베를린 대규모 군사 열병식으로 외교적 유화 제스처와 무력 과시를 교차 구사하며 유럽 열강의 심리적 위축을 유도했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-17-33",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-032",
+          "date": "1937-04-18",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "title": "바스크 빌바오·에이바르·엘로리오 시가지 공습과 해상 봉쇄 민간인 식량 위기",
+          "summary": "4월 18일 빌바오와 20일 에이바르·엘로리오 시가지에 추축 항공대의 공습이 가해지고 해상 봉쇄에 따른 민간인 식량 위기가 심화되었다. 방어력이 빈약한 후방 도시에 대한 조직적 폭격과 봉쇄가 결합되며 민간인 피해가 급증했고 6일 뒤 게르니카 대폭격으로 절정에 달했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-18-32",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-206"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-024",
+          "date": "1937-04-19",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "영국 상선 'SS 세븐 시즈 스프레이'호 최초 빌바오 해상 봉쇄 돌파 입항",
+          "summary": "4월 20일 영국 상선 'SS 세븐 시즈 스프레이'호가 국민파의 빌바오 해상 봉쇄를 최초로 돌파해 입항에 성공했다. 이로써 국민파 봉쇄의 실효성이 과장되었고 볼드윈 내각의 '진입 불가' 경고가 과도한 대프랑코 유화였음이 입증되며 영국 의회와 여론의 대정부 비판이 다시 고조되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-19-24",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-025",
+          "date": "1937-04-19",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "런던 불간섭위 '스페인 육상·해상 국제감시체제' 공식 발효 및 구조적 불균형",
+          "summary": "4월 19~20일 자정 런던 불간섭위원회의 스페인 육상·해상 국제감시체제가 공식 발효되었다. 그러나 프랑스 육상 국경만 엄격히 통제되고 추축국의 공중 수송과 포르투갈·카디스 경유 반입은 사실상 방치되어 공화국 보급만 봉쇄하는 기형적 구조로 작동했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-19-25",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-027",
+          "date": "1937-04-19",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "영국 전 노동당 당수 조지 램즈버리-히틀러 베를린 단독 면담",
+          "summary": "4월 19일 영국 전 노동당 당수 조지 램즈버리가 베를린에서 아돌프 히틀러와 단독 면담을 가졌다. 이 회동은 히틀러가 서방 민주진영의 평화주의 여론을 분열시키고 침략 준비의 책임을 서방의 '경제 봉쇄' 탓으로 돌리는 데 활용한 대표적 외교 선전 사례로 기록되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-19-27",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-205",
+            "ISS-207"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-04-W4",
+      "date_badge": "1937.04 W4",
+      "date_range": "1937-04-22 ~ 1937-04-30",
+      "start_date": "1937-04-22",
+      "end_date": "1937-04-30",
+      "spine_title": "게르니카 대폭격·베니스 회담·일 총선참패",
+      "theaters": [
+        "유럽·지중해",
+        "일본",
+        "중국",
+        "미주",
+        "소련"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-04-042",
+        "search_keywords": [
+          "Bombing of Guernica ruins April 1937",
+          "Benito Mussolini Kurt Schuschnigg Venice April 1937",
+          "Neutrality Act of 1937 United States Congress"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-04-036",
+          "date": "1937-04-22",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "베니스 이-오 정상회담 — 이탈리아 오스트리아 무력 보장 포기·'안슐루스' 청신호",
+          "narrative_summary": "4월 22~23일 베니스(베네치아)에서 열린 무솔리니-슈슈니크 이·오 정상회담에서 이탈리아가 오스트리아 독립에 대한 무력 보장을 사실상 포기했다. 1934년 이래 오스트리아 독립을 지탱해온 최후의 외부 군사 후견국이 손을 떼면서 오스트리아는 나치 독일 앞에 완전히 무방비로 고립되었고, 이는 불과 11개월 뒤인 1938년 3월 독일의 오스트리아 강제 병합(안슐루스)으로 직결되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-22-36",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-042",
+          "date": "1937-04-26",
+          "cat": "민간인 피해·인권침해",
+          "importance": 3,
+          "title": "스페인 '게르니카 대폭격(뤼겐 작전)' — 무방비 도시 소이탄 융단폭격 민간인 학살",
+          "narrative_summary": "4월 26일 독일 콘도르 군단과 이탈리아 공군이 바스크의 무방비 도시 게르니카에 소이탄 융단폭격('뤼겐 작전')을 감행해 대규모 민간인 학살을 저질렀다. 제2차 세계대전의 로테르담·코번트리·함부르크·드레스덴·도쿄 도시 초토화 폭격을 예고한 유럽 현대사 최초의 대표적 무방비 도시 공중 초토화 참극으로, 리히트호펜은 직후 진중일기에 '완전한 기술적 성공'이라 기록했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-26-42",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208",
+            "ISS-209",
+            "ISS-210"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-039",
+          "date": "1937-04-30",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "일본 제20회 중의원 총선거 — 하야시 군부·관료 내각 대참패·반정부 정당 압승",
+          "narrative_summary": "4월 30일 실시된 일본 제20회 중의원 총선거에서 하야시 군부·관료 내각이 대참패하고 입헌민정당·입헌정우회·사회대중당 등 반정부 정당이 압승을 거두었다. 하야시 총리는 재해산을 위협하며 한 달간 버텼으나 군부 내부마저 지지를 거두어 5월 31일 총사퇴로 내몰렸고, 6월 4일 출범한 제1차 고노에 후미마로 내각은 불과 한 달 뒤 중일전쟁 전면화를 맞게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-30-39",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208",
+            "ISS-209"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-04-034",
+          "date": "1937-04-22",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "바스크 동부 방어선 전면 붕괴, HMS 후드 봉쇄 돌파 및 전함 '에스파냐' 침몰",
+          "summary": "4월 23일 HMS 후드 엄호 하 영국 상선 3척이 빌바오 봉쇄를 돌파하고 30일 국민파 전함 '에스파냐'가 기뢰 피폭으로 침몰해 국민파 북부 함대가 큰 타격을 입었다. 그러나 육상에서는 24~29일 엘게타·에이바르·두랑고·게르니카로 이어지는 비스카야 동부 산악 방어선 전체가 붕괴되어 바스크 자치정부가 빌바오 '철의 벨트' 최종 방어선으로 밀려났다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-22-34",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-037",
+          "date": "1937-04-24",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "영·불-벨기에 공동선언 — 벨기에 로카르노 상호방위 면제·중립 정책 승인",
+          "summary": "4월 24일 영·불-벨기에 공동선언으로 벨기에의 로카르노 상호방위 의무가 면제되고 '독립·중립 정책'이 공식 승인되었다. 프랑스-벨기에 공식 참모 협력과 벨기에 영내 사전 방어선 구축이 불가능해지며, 프랑스는 1940년 5월 개전 직후 벨기에로 급거 진격하다 아르덴 기갑 돌파에 포위 섬멸되는 전략적 취약점을 안게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-24-37",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-040",
+          "date": "1937-04-25",
+          "cat": "정부·정치",
+          "importance": 1,
+          "title": "스페인 팔랑헤당 구 지도자 마누엘 에디야 체포 — 단일 독재정당 저항 진압",
+          "summary": "4월 25일 급진 파시스트 원리주의를 주장하던 팔랑헤당 구 지도자 마누엘 에디야가 체포되며 프랑코 단일 독재정당 내부의 저항 세력이 최종 진압되었다. 이로써 FET y de las JONS는 군부와 가톨릭·보수 기득권을 결합한 프랑코 개인의 완벽한 통제 도구로 자리 잡았다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-25-40",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208",
+            "ISS-210"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-041",
+          "date": "1937-04-26",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "미 연준 지준율 인상 직전 증시 급락 및 소련 제2차 5개년 계획 조기 달성 공표",
+          "summary": "4월 26~28일 미국 연준의 5·1 지급준비율 최종 인상 직전 뉴욕 증시와 원자재가 급락하며 서방권이 긴축 오판에 따른 1937~38년 경기후퇴 국면에 진입했다. 같은 28일 소련은 제2차 5개년 계획의 '4년 3개월 조기 달성'을 공표하고 제3차 계획 착수를 지시했으나 이면에서는 대숙청에 따른 산업 지휘부 공백과 전시 중공업 전환 압력을 동시에 안게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-26-41",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208",
+            "ISS-209",
+            "ISS-210"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-043",
+          "date": "1937-04-27",
+          "cat": "정보전·선전·첩보",
+          "importance": 1,
+          "title": "게르니카 폭격 조지 L. 스티어 특종 보도 대 국민파·독일 '자가 방화설' 역선전",
+          "summary": "4월 28일 조지 L. 스티어의 게르니카 현장 특종 보도와 27~30일 국민파·나치 독일의 조직적 '바스크 자가 방화설' 허위 역선전이 정면 충돌했다. 일부 서방 친프랑코 보수 언론이 역선전을 그대로 인용하면서 영국·프랑스 여론과 런던 불간섭위의 즉각 대응이 지연되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-27-43",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-035",
+          "date": "1937-04-28",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "홍군 서노군 좌지대 400여 명 신장 성싱싱샤 도달 — 서노군 원정 완전 종결",
+          "summary": "4월 28~30일 리셴녠이 이끄는 홍군 서노군 좌지대 최종 생존자 약 400여 명이 신장 성싱싱샤에 도달하며 서노군 원정이 완전 종결되었다. 1936년 10월 황하를 건넌 약 2만 1,800명 중 전사·동사 7,000명 이상, 포로·실종·이산 1만여 명 이상이라는 중공군 역사상 최악의 참패로 장궈타오(제4방면군)의 군사 기반이 완전히 소멸했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-28-35",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208",
+            "ISS-210"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-04-038",
+          "date": "1937-04-29",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "미국 의회 '1937년 신중립법(현금-수송·내전 적용)' 상·하원 최종 가결",
+          "summary": "4월 29일 미국 연방의회 상·하원 양원이 현금-수송 조항과 내전 적용 규정을 담은 '1937년 신중립법'을 최종 가결했다. 이 법률은 스페인 공화국·중국에 대한 무기 원조를 가로막는 동시에 현금과 상선대를 보유한 영국·프랑스·일본에는 원자재 구매 통로를 열어주는 비대칭 중립 체제를 고착시켰다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-04-29-38",
+          "origin_part": "1937-04_part2",
+          "linked_issues": [
+            "ISS-208"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    }
+  ]
+}

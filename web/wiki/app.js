@@ -553,21 +553,38 @@ function renderBacklinks(doc) {
     return;
   }
 
+  const limit = 15;
+  const renderItems = (list) =>
+    list
+      .map((ev) => {
+        const periodKey = ev.period_key || ev.track_a_doc || "1936-06";
+        const href = ev.timeline_url || `./timeline/index.html?period=${encodeURIComponent(periodKey)}&event=${encodeURIComponent(ev.event_id || "")}`;
+        return `
+        <a class="backlink-item" href="${escapeHtml(href)}" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">
+          <span class="badge badge-gold">${escapeHtml(ev.date || ev.track_a_doc)}</span>
+          <strong style="flex:1;min-width:180px;">${escapeHtml(ev.title || ev.event_id)}</strong>
+          <span class="badge">${escapeHtml(ev.track_a_doc || "")} ↗</span>
+        </a>`;
+      })
+      .join("");
+
+  const visible = events.slice(0, limit);
+  const overflow = events.slice(limit);
+
   sec.classList.remove("hidden");
   sec.innerHTML = `
-    <h3>관련 연표 사건 · 조사 A (${events.length}건)</h3>
+    <h3>관련 연표 사건 · 조사 A 타임라인 (${events.length}건)</h3>
     <div class="backlink-list">
-      ${events
-        .map(
-          (ev) => `
-        <div class="backlink-item">
-          <span class="badge badge-gold">${escapeHtml(ev.date || ev.track_a_doc)}</span>
-          <strong>${escapeHtml(ev.title || ev.event_id)}</strong>
-          <span class="badge">${escapeHtml(ev.track_a_doc || "")}</span>
-        </div>`
-        )
-        .join("")}
+      ${renderItems(visible)}
     </div>
+    ${
+      overflow.length
+        ? `<details style="margin-top:0.6rem;">
+             <summary style="cursor:pointer;font-size:0.85rem;color:var(--accent);">나머지 ${overflow.length}건 더 보기</summary>
+             <div class="backlink-list" style="margin-top:0.5rem;">${renderItems(overflow)}</div>
+           </details>`
+        : ""
+    }
   `;
 }
 

@@ -1,0 +1,848 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-04",
+  "source_doc_path": "content/track_a_timeline/1939/1939-04.md",
+  "source_digest_sha256": "2ef3161a2cc4cfd0",
+  "generated_at": "2026-12-30T05:22:24Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 14,
+      "tier_1": 10
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-04-W1",
+      "granularity": "week",
+      "date_badge": "1939.04 W1",
+      "date_range": "1939-04-01 ~ 1939-04-07",
+      "start_date": "1939-04-01",
+      "end_date": "1939-04-07",
+      "spine_title": "알바니아 기습 침공과 백색작전 지시",
+      "theaters": [
+        "유럽",
+        "중동",
+        "동아시아",
+        "북미",
+        "오세아니아"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 4월 7일 이탈리아의 알바니아 성금요일 기습 침공과 4월 1일 독일 전함 티르피츠 진수·일본 제로센 초도비행.",
+        "recommended_subject": "1939년 4월 7일 이탈리아군 알바니아 상륙, 4월 1일 독일 전함 티르피츠 진수식 또는 폴란드 베크 외상 런던 방문",
+        "search_keywords": [
+          "Italian invasion of Albania April 1939",
+          "Launch of German battleship Tirpitz April 1939",
+          "Jozef Beck London visit April 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-04-006",
+          "date": "1939-04-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "일본 '제로센' 초도비행·영국 '체인 홈' 24시간 감시 및 파리 3.5개 중성자 논문 투고",
+          "summary": "4월 1일 일본 미쓰비시 '영식 함상전투기(제로센 A6M1)'가 초도비행에 성공했고, 4월 7일에는 영국 공군 '체인 홈' 레이더망이 24시간 상시 감시 가동에 돌입했다. 같은 날 파리 졸리오-퀴리 팀은 핵분열당 평균 3.5개의 중성자가 방출된다는 제2논문을 《네이처》에 투고했으며 독일 핵물리계도 정부 건의에 착수했다. 단 한 주 사이에 제2차 세계대전의 공중전·방공전·핵무기 개발 3대 전선을 규정할 기술적 기준선이 일거에 확립되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-01-06",
+          "anchor": "#evt-1939-04-01-06",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-002",
+          "date": "1939-04-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·폴 상호원조 잠정협정 공표, 스페인 방공협정 공표 및 발칸 외교 충격",
+          "summary": "4월 3~6일 폴란드 베크 외상의 런던 방문 끝에 '영·폴 상호원조 잠정협정'이 발표되었고, 4월 1일 히틀러의 영·독 해군협정 파기 경고와 미국의 프랑코 승인, 4월 4일 헝가리-슬로바키아 최종 영토 협정이 잇따랐다. 이어 4월 7일 스페인의 방공협정 가입 공표와 이탈리아의 알바니아 침공이 겹치며 발칸 외교에 극심한 충격을 안겼다. 이로써 유럽은 영·불·폴 연합 대 독·이·스·헝 추축의 전면 진영 대결로 완전히 양분되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-03-02",
+          "anchor": "#evt-1939-04-03-02",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-001",
+          "date": "1939-04-07",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "이탈리아 알바니아 성금요일 기습 침공·독일 '백색작전' 지시 및 스페인 내전 종전",
+          "summary": "4월 1일 스페인 내전 공식 종전과 독일 전함 '티르피츠' 진수에 이어, 4월 3일 독일 OKW가 대폴란드 침공 계획인 '백색작전(Fall Weiss)' 지시를 하달했다. 불과 나흘 뒤인 4월 7일에는 이탈리아가 알바니아에 성금요일 기습 침공을 감행하고 영·불과 독·이 양 진영의 연합 참모회담도 본격화되었다. 3월 체코 위기에 이어 발칸·지중해와 폴란드 양면에서 유럽 전면전의 군사적 방아쇠가 동시에 당겨진 결정적 전환점이었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-07-01",
+          "anchor": "#evt-1939-04-07-01",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-04-004",
+          "date": "1939-04-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-01 · 뉴욕 다우 연중 최저점 추락·유럽 금괴 대탈출·열강 최대 군비 개시",
+          "summary": "뉴욕 다우가 121~124선대(04-08 연중 최저점 121.44)로 급락하고 유럽 금괴 대탈출이 최고조에 달하며 국제 자본시장이 평화 복귀 기대를 접었다. 4월 1일 영·독·일의 1939/40 회계연도 사상 최대 군비 집행이 개시되고 4월 7일 이탈리아는 알바니아의 석유·크롬 자원을 완전 장악했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-01-04",
+          "anchor": "#evt-1939-04-01-04",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-007",
+          "date": "1939-04-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-01 · 스페인 전후 숙청·알리칸테/귀르스 수용소·모술 영사 피살·알바니아 피해",
+          "summary": "스페인 종전 직후 알리칸테 수용소(알멘드로스·알바테라) 연행과 전국 대량 숙청이 개시(04-01~07)되고 남프랑스 '귀르스 수용소'가 개소하며 유럽 전역에 정치범·난민 수용소 시대가 고착되었다. 이라크 모술 영국 영사 피살(04-04), 알바니아 침공 사상·피난(04-07) 및 중국 황허 41주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-01-07",
+          "anchor": "#evt-1939-04-01-07",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-009",
+          "date": "1939-04-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-01 · 나치 '대독 포위 음모' 선전 전환·이탈리아 알바니아 기만 외교",
+          "summary": "히틀러와 괴벨스가 4월 1일 '영국의 대독 포위 음모'를 앞세운 반영 선전으로 대전환하고 이탈리아가 알바니아 침공 전야 대영 기만 외교(04-04~07)로 런던 정보 경보 실패를 유도했다. 스페인 종전·방공협정 추축 선전까지 겹치며 영·불 내부에서는 추축국 약속 불신 인식이 최종 각인되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-01-09",
+          "anchor": "#evt-1939-04-01-09",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-003",
+          "date": "1939-04-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-03 · 미국 국방법·기구개편법 서명, 프랑스 르브룅 재선 및 이라크·호주 수반 급서",
+          "summary": "미국 루스벨트 대통령의 '1939년 국방법·정부기구개편법' 서명(04-03)과 프랑스 르브룅 대통령 재선(04-05)이 서방 민주 진영의 전시 행정 안정성을 높였다. 반면 이라크 가지 1세 급서·친영 섭정 체제 전환(04-04)과 호주 라이언스 총리 급서(04-07)는 영제국 중동·태평양 안보망에 새 변수를 던졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-03-03",
+          "anchor": "#evt-1939-04-03-03",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-005",
+          "date": "1939-04-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-03 · 미국 6,000기 항공 증강 발효·독일 티르피츠 진수·열강 군수 가속",
+          "summary": "4월 3일 발효된 미국의 '1939년 국방법'은 항공기 6,000기 확보와 3,450만 달러 교육발주를 담아 서방 배후의 미국 중공업이 본격 군수 동원 준비에 들어가는 신호탄이 되었다. 독일 전함 '티르피츠' 진수(04-01)와 영·불·일의 전시 군수생산 가속도 맞물렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-03-05",
+          "anchor": "#evt-1939-04-03-05",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-008",
+          "date": "1939-04-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-07 · 알바니아 두러스 항 결사 저항·체코 지하망 및 스페인·중국 유격전",
+          "summary": "4월 7일 알바니아 두러스 항에서 아바즈 쿠피와 무요 울치나쿠 등이 대이탈리아 결사 저항을 벌이며 추축 점령하 유럽의 자생적 무장 저항 출발점을 열었다. 체코 '오브라나 나로다' 지하망·조종사 탈출, 프라하 킨더트란스포르트 및 스페인·중국 유격 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-07-08",
+          "anchor": "#evt-1939-04-07-08",
+          "origin_part": "1939-04_part1",
+          "linked_issues": [
+            "ISS-487",
+            "ISS-488",
+            "ISS-489"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-487",
+        "ISS-488",
+        "ISS-489"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-04-W2",
+      "granularity": "week",
+      "date_badge": "1939.04 W2",
+      "date_range": "1939-04-08 ~ 1939-04-14",
+      "start_date": "1939-04-08",
+      "end_date": "1939-04-14",
+      "spine_title": "백색작전 최종 서명과 발칸 안전보장",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "오세아니아"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 4월 8~10일 이탈리아군의 알바니아 티라나 점령 완료와 4월 13일 영·불의 그리스·루마니아 안전보장 동시 선언.",
+        "recommended_subject": "1939년 4월 이탈리아군 알바니아 티라나 입성, 4월 14일 루스벨트 평화 호소 또는 4월 13일 영국 하원 긴급 본회의",
+        "search_keywords": [
+          "Italian troops Tirana Albania April 1939",
+          "Franklin D Roosevelt Pan American Day April 1939",
+          "British Mediterranean Fleet 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-04-010",
+          "date": "1939-04-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "이탈리아 알바니아 정복 완료·히틀러 '백색작전' 최종 서명 및 중국군 4월 반격 개시",
+          "summary": "4월 8~10일 이탈리아군이 알바니아 수도 티라나를 점령하고 전역 정복을 완료한 데 이어, 4월 11일 히틀러가 대폴란드 침공 계획인 '백색작전(Fall Weiss)'에 최종 서명했다. 이로써 추축국의 1939년 전쟁 준비가 계획 단계에서 실행 카운트다운으로 넘어갔음이 확정되었고 영국 지중해 함대의 비상 집결을 촉발했다. 같은 시기 동아시아에서는 중국군이 '1939년 4월 반격 공세'를 개시하며 전선 반전에 나섰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-08-10",
+          "anchor": "#evt-1939-04-08-10",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-491",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-013",
+          "date": "1939-04-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "경제·무역·금융·자원",
+          "title": "뉴욕 다우 121.44 연중 최저점 폭락·유럽 금 유출 최고조 및 일본 임금통제령 시행",
+          "summary": "4월 8일 뉴욕 다우가 연중 최저점인 121.44(-20.3%)까지 폭락한 뒤 반등했고, 4월 한 달 6억 달러대에 이르는 유럽 금괴 대미 유출이 사상 최고조에 달하며 유럽 위기가 세계 금융 시스템을 완전히 압도했음을 드러냈다. 동아시아에서는 4월 10일 일본 국가총동원법에 따른 '임금통제령'이 시행되며 본격적인 전시 통제경제가 막을 올렸다. 한편 영국은 루마니아·그리스와의 경제 지원 협의에 착수했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-08-13",
+          "anchor": "#evt-1939-04-08-13",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-491",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-011",
+          "date": "1939-04-13",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·불 그리스·루마니아 안전보장, 루스벨트 31개국 평화 호소 및 영·불-소 협상 개시",
+          "summary": "4월 13일 영국과 프랑스가 그리스·루마니아에 대한 안전보장을 동시에 선언했고, 이튿날인 4월 14일에는 영·불-소련 안보 협상 개시와 미국 루스벨트 대통령의 대독·이 '31개국 10년 불가침 평화 호소'가 연달아 이루어졌다. 앞서 4월 11일 헝가리가 국제연맹을 탈퇴했고, 동아시아에서는 4월 9~14일 톈진 영국 조계를 둘러싼 영·일 외교 충돌이 시작되었다. 추축 팽창을 막을 최후의 외교 방벽이 세워졌으나 소련과의 신뢰 부재와 추축의 거부가 파국을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-13-11",
+          "anchor": "#evt-1939-04-13-11",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-04-015",
+          "date": "1939-04-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-08 · 미·불·독·영 4국 콩고 우라늄 확보·정부 건의 가속 및 체인 홈 안정화",
+          "summary": "미·불·독·영 4개국이 벨기에 콩고 우라늄 광석과 감속재(중수·흑연) 확보 및 정부·군부 보고에 동시 돌입하면서 원자력·핵무기 개발이 강대국 간 비밀 전략 경쟁의 장으로 진입했다. 영국 '체인 홈' 24시간 감시는 첫 주간 안정화에 성공했고 독일 Me 209 V1 속도 신기록 준비도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-08-15",
+          "anchor": "#evt-1939-04-08-15",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-491",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-016",
+          "date": "1939-04-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-08 · 스페인 알바테라 강제수용소 참극·알바니아 탄압·체코/독일 반유대 박해",
+          "summary": "스페인 '알바테라 강제수용소' 참극과 전후 정치 숙청(04-08~14), 이탈리아의 알바니아 점령 직후 반이탈리아 탄압, 체코·독일의 반유대 박해가 동시 확대되었다. 남프랑스 수용소와 중국 황허 42주차 참상까지 겹치며 유럽 대륙 전역이 광범위한 정치범·난민 수용소 지대로 뒤덮였다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-08-16",
+          "anchor": "#evt-1939-04-08-16",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-491",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-017",
+          "date": "1939-04-09",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-09 · 중국 톈진 영국 조계 친일 해관 감독 청시겅 암살 및 제2차 킨더트란스포르트 준비",
+          "summary": "4월 9일 중국 톈진 영국 조계에서 친일 해관 감독 청시겅이 항일 공작으로 암살되며 동아시아 영·일 대결의 도화선이 되었다. 유럽에서는 프라하 점령하 제2차 체코 킨더트란스포르트 최종 준비와 오브라나 나로다·알바니아 초기 저항 및 중국 유격전이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-09-17",
+          "anchor": "#evt-1939-04-09-17",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-491"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-014",
+          "date": "1939-04-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-10 · 일본 군수 임금통제령 시행·영국 보급부 신설 확정·독일 체코 병기창 풀가동",
+          "summary": "일본 군수 중공업 임금통제령 시행(04-10), 영국 '보급부(Ministry of Supply)' 신설 최종 확정 국면, 독일 '백색작전' 서명 후속 체코 병기창 풀가동(04-11~14) 및 미·불 항공 증산이 가속되었다. 개전 4개월 반을 앞두고 주요 참전 예정국들의 군수 동원 체계가 최종 형태를 갖추어 갔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-10-14",
+          "anchor": "#evt-1939-04-10-14",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-012",
+          "date": "1939-04-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-12 · 알바니아 동군연합 괴뢰 내각 출범·영국 하원 부활절 긴급 본회의",
+          "summary": "4월 12일 알바니아 제헌의회가 비토리오 에마누엘레 3세에게 왕관을 봉정하고 베를라지 괴뢰 내각을 출범시켰으며, 호주에서는 얼 페이지 임시 내각이 가동되었다. 4월 13일 영국 하원 부활절 긴급 본회의의 대정부 압박은 영국 내각이 보급부·징병제 금기를 깨는 정치적 전환점이 되었고, 4월 14일 루스벨트는 '범미주의의 날' 연설에 나섰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-12-12",
+          "anchor": "#evt-1939-04-12-12",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-018",
+          "date": "1939-04-14",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-14 · 루스벨트 평화 호소 심리전·코르푸 첩보 경보·모라베츠 백색작전 추적",
+          "summary": "루스벨트의 '31개국 평화 호소'(04-14)는 미국 대중이 유럽 위기를 자국의 도덕적·안보적 문제로 인식하게 하는 글로벌 심리전이 되었다. 이탈리아의 '자발적 왕관 봉정' 선전에 맞선 영·불 규탄과 코르푸 첩보 경보, 모라베츠-MI6의 '백색작전' 초기 징후 추적도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-14-18",
+          "anchor": "#evt-1939-04-14-18",
+          "origin_part": "1939-04_part2",
+          "linked_issues": [
+            "ISS-490",
+            "ISS-492"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-490",
+        "ISS-491",
+        "ISS-492"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-04-W3",
+      "granularity": "week",
+      "date_badge": "1939.04 W3",
+      "date_range": "1939-04-15 ~ 1939-04-21",
+      "start_date": "1939-04-15",
+      "end_date": "1939-04-21",
+      "spine_title": "소련 양면 외교와 난창 대반격 개시",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "태평양",
+        "북미",
+        "오세아니아"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 4월 20일 베를린에서 열린 히틀러 50세 생일 초대형 국방군 열병식과 사흘 앞서 가동된 소련의 양면 외교.",
+        "recommended_subject": "1939년 4월 20일 히틀러 50세 생일 베를린 열병식, 4월 15일 미 합동함대 태평양 복귀 또는 4월 중일전쟁 난창 반격전",
+        "search_keywords": [
+          "Adolf Hitler 50th birthday parade Berlin April 20 1939",
+          "Battle of Nanchang 1939 Chinese troops",
+          "US Fleet Pacific Panama Canal 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-04-020",
+          "date": "1939-04-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소련 '4월 17일 양면 외교'(3국 동맹 제안·독소 타전) 및 추축·발칸 외교 각축",
+          "summary": "4월 17일 소련이 모스크바에서 영·불·소 3국 동맹 8개항을 제안하는 동시에, 베를린에서는 메레칼로프 대사가 바이츠제커에게 독·소 관계 개선을 최초로 타전하는 '양면 외교'에 돌입했다. 이는 스탈린이 서방과 나치 양측 모두에 협상 카드를 열어두고 본격적인 경매 외교를 시작한 1939년 최고의 외교 분수령이었다. 같은 주 괴링의 로마 회담(04-15~16), 이·알 동군연합 왕관 수락(04-16), 루마니아 가펜쿠의 베를린 회담(04-18~19) 및 무솔리니의 루스벨트 평화 호소 거부(04-20)도 잇따랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-17-20",
+          "anchor": "#evt-1939-04-17-20",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-021",
+          "date": "1939-04-20",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영국 '보급부' 신설·프랑스 '마르샹도 법령' 공포 및 히틀러 50세 생일",
+          "summary": "4월 20일 영국 체임벌린 내각이 독립 '보급부(Ministry of Supply)' 신설을 발표하고, 4월 21일 프랑스는 2차 국방 포고령과 방첩·반선동 '마르샹도 법령'을 공포하며 서방 민주주의 양국이 본격적인 전시 행정·방첩 체제에 진입했다. 독일에서는 4월 17일 제국의회 소집 공고에 이어 4월 20일 히틀러 50세 생일이 국가경축일로 성대하게 치러졌다. 한편 오세아니아에서는 4월 18일 로버트 멘지스가 호주 여당 당수로 선출되며 전시 지도자의 집권이 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-20-21",
+          "anchor": "#evt-1939-04-20-21",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-019",
+          "date": "1939-04-21",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중국군 '난창 탈환 대반격' 개시, 미 합동함대 태평양 복귀 및 베를린 대열병식",
+          "summary": "4월 21일 중국군이 '난창 탈환 대반격 공세'를 개시하며 중일전쟁이 단순 방어전에서 대규모 전역급 반격·소모전으로 전환되었음을 입증했다. 앞서 4월 15일 미국은 합동함대(US Fleet)의 태평양 긴급 복귀를 공식 명령해 일본의 남진을 견제했고, 유럽에서는 4월 20일 히틀러 50세 생일을 맞아 베를린에서 초대형 국방군 열병식이 거행되었다. 알바니아·지중해의 군사 대치와 맞물려 대서양·태평양 양 대양의 군사 억지 대결이 한층 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-21-19",
+          "anchor": "#evt-1939-04-21-19",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-494",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-04-024",
+          "date": "1939-04-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-15 · 《피지컬 리뷰》 컬럼비아대 2차 중성자 쌍둥이 논문 출판·독일 건의서 탈고",
+          "summary": "4월 15일 《피지컬 리뷰》에 컬럼비아대(페르미·앤더슨·실라르드·진)의 2차 중성자 쌍둥이 논문이 공식 출판되고 독일 하르테크·요스 건의서가 최종 탈고되며 핵무기 경쟁이 각국 국방·군수 부처의 의제로 격상되었다. 파리의 콩고 우라늄 확보, 영국 티저드 위원회 협의 및 독일 Me 209 V1 고속 시험도 동시 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-15-24",
+          "anchor": "#evt-1939-04-15-24",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-025",
+          "date": "1939-04-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-15 · 스페인 알바테라 백색 테러·독일 '유대인의 집' 준비·황허 43주차 참상",
+          "summary": "스페인 알바테라 강제수용소와 전후 백색 테러 학살, 체코·독일의 반유대 박해('유대인의 집' 법령 준비), 남프랑스 수용소 사망이 이어졌다. 중국 황허 43주차와 난창 반격전 민간 피해까지 겹치며 세계대전 발발 수개월 전부터 민간인 인권 보호 질서가 완전히 무너졌음을 확인시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-15-25",
+          "anchor": "#evt-1939-04-15-25",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-026",
+          "date": "1939-04-19",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-19 · 프라하 점령 후 첫 구출 열차 '제2차 체코 킨더트란스포르트' 출발 성공",
+          "summary": "4월 19일 나치 점령 후 첫 철도 구출 열차인 '제2차 체코 킨더트란스포르트'가 프라하를 출발하는 데 성공하며 수백 명 아동을 홀로코스트에서 구할 생명선을 열었다. 체코 '오브라나 나로다' 지하망과 조종사들의 폴란드행 탈출이 확대되었고 스페인·중국 유격 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-19-26",
+          "anchor": "#evt-1939-04-19-26",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-494"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-023",
+          "date": "1939-04-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-20 · 영국 독립 보급부·일본 종업원고용제한령·프랑스 150억 프랑 군수 투입",
+          "summary": "영국 보급부 신설 발표(04-20), 일본 숙련공 이직을 묶는 '종업원고용제한령' 시행(04-20), 프랑스 2차 포고령 150억 프랑 군수 투입(04-21)이 이틀 만에 연달아 쏟아졌다. 독일의 체코 병기창 통합 가동과 맞물려 유럽·아시아 양 대륙의 군수산업이 완전한 전시 총동원 체제로 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-20-23",
+          "anchor": "#evt-1939-04-20-23",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-027",
+          "date": "1939-04-20",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-20 · 독일 유럽 소국 질의서 공작·히틀러 생일 무력 선전·프랑스 마르샹도 법령",
+          "summary": "독일의 유럽 소국 반강압 질의서 공작(04-15~21), 히틀러 생일 글로벌 무력 선전(04-20), 무솔리니의 루스벨트 조롱 연설(04-20)로 추축의 심리전 공세가 정점에 달했다. 이에 맞서 프랑스는 방첩·반선동 '마르샹도 법령'(04-21)을 공포했고 모라베츠-MI6의 대독 첩보 추적도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-20-27",
+          "anchor": "#evt-1939-04-20-27",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-022",
+          "date": "1939-04-21",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-21 · 프랑스 1% 군비거래세·이·알 통화 통합·뉴욕 다우 126~129선",
+          "summary": "프랑스 폴 레이노의 2차 비상 재정 포고령(1% 군비거래세·150억 프랑, 04-21), 일본 종업원고용제한령(04-20), 이·알 경제·통화 통합 협정(04-20) 및 미국 대독 25% 상계관세 발효 직전 상황이 맞물렸다. 뉴욕 다우 126~129선대와 최고조 금괴 유출 속에 세계 경제가 진영별 전시 통제경제로 완결되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-21-22",
+          "anchor": "#evt-1939-04-21-22",
+          "origin_part": "1939-04_part3",
+          "linked_issues": [
+            "ISS-493",
+            "ISS-494",
+            "ISS-495"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-493",
+        "ISS-494",
+        "ISS-495"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-04-W4",
+      "granularity": "week",
+      "date_badge": "1939.04 W4",
+      "date_range": "1939-04-22 ~ 1939-04-30",
+      "start_date": "1939-04-22",
+      "end_date": "1939-04-30",
+      "spine_title": "영국 평시 징병제·독일 2대 조약 폐기",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "오세아니아"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 4월 28일 제국의회 연설에서 영·독 해군협정과 독·폴 불가침선언 폐기를 선언한 히틀러와, 직전 가결된 영국의 사상 최초 평시 징병제.",
+        "recommended_subject": "1939년 4월 28일 히틀러 제국의회 연설, 4월 26~27일 영국 평시 징병제 또는 4월 30일 뉴욕 세계박람회 개막",
+        "search_keywords": [
+          "Adolf Hitler Reichstag speech April 28 1939",
+          "British Military Training Act conscription 1939",
+          "New York World Fair opening April 30 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-04-033",
+          "date": "1939-04-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "나치 '제1차 우라늄 클럽' 발족·우라늄 수출 금지 및 독일 Me 209 V1 세계신기록",
+          "summary": "4월 22일 파리 팀의 3.5개 중성자 《네이처》 공식 출판과 독일 요스·하르테크의 건의(04-22·24)에 이어, 4월 29일 나치 독일이 '제1차 우라늄 클럽(Uranverein)'을 발족하고 우라늄 수출을 금지했다. 이 조치는 몇 달 뒤 8월 2일 아인슈타인-실라르드 서한을 통해 미국 맨해튼 계획을 촉발하는 가장 직접적인 공포의 근원이 되었고, 영국 티저드 위원회도 콩고 우라늄 확보(04-26)에 착수했다. 한편 4월 26일 독일 메서슈미트 'Me 209 V1'이 시속 755.138 km/h 세계신기록을 세웠고 4월 30일 미국 NBC는 최초 정규 TV 생중계를 개시했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-22-33",
+          "anchor": "#evt-1939-04-22-33",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-028",
+          "date": "1939-04-26",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "영국 사상 최초 '평시 징병제' 가결·영·불 2단계 참모회담 및 중국군 가오안 탈환",
+          "summary": "4월 26~27일 영국이 사상 최초의 '평시 징병제(군사훈련법안)'를 발표·하원 가결하고 영·불 2단계 통합 참모회담(04-24~30)을 전개하며 유럽 양대 진영의 전면전 대비가 사실상 완결 단계에 도달했다. 독일 역시 해군 증강과 대폴란드 '백색작전' 준비를 가속했다. 동아시아에서는 중국군이 난창 대반격에서 가오안을 탈환하고 신비행장에 육박하는 격전(04-22~30)을 벌인 가운데 일본군은 다음 공세인 '쑤이셴-자오양 전역'을 위해 병력을 집결시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-26-28",
+          "anchor": "#evt-1939-04-26-28",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496",
+            "ISS-497"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-029",
+          "date": "1939-04-28",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "히틀러 영·독 해군협정·독·폴 불가침선언 일방 폐기 및 영국 대소련 답변 지연",
+          "summary": "4월 28일 히틀러는 제국의회 대연설에서 영·독 해군협정과 독·폴 불가침선언 2대 조약을 일방 폐기하고 단치히 요구를 공식화하는 한편 루스벨트의 평화 호소를 공개 조롱했다. 같은 주 헨더슨 주독 대사의 귀임(04-24)과 루마니아 가펜쿠 외상의 런던·파리 순방(04-23~29)이 진행되었으나, 영국이 소련의 3국 동맹 제안에 대한 답변을 지연시키면서 리트비노프 경질로 직결되는 치명적 틈이 벌어졌다. 이로써 유럽의 평화는 이제 '폴란드 위기'와 '모스크바의 선택'이라는 두 시한폭탄에 매달리게 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-28-29",
+          "anchor": "#evt-1939-04-28-29",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-04-031",
+          "date": "1939-04-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-22 · 미국 대독 25% 상계관세 발효·4월 순금 유입 6억 500만 달러 사상 최고",
+          "summary": "4월 22일 미국의 대독 '25% 상계관세'가 공식 발효되고 4월 25일 영국은 6억 3,000만 파운드 국방예산을 제출했으며 독일은 5월 1일 신재정계획 시행을 준비했다. 뉴욕 다우가 월말 128.45로 마감한 가운데 4월 미국 순금 유입이 사상 최고인 약 6억 500만 달러를 경신하며 대서양 금융 질서의 전시 재편을 입증했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-22-31",
+          "anchor": "#evt-1939-04-22-31",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-035",
+          "date": "1939-04-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-23 · 프라하 도린 워리너 게슈타포 체포 직전 탈출·제3차 킨더트란스포르트",
+          "summary": "4월 23일 프라하 BCRC의 도린 워리너가 게슈타포 체포 직전에 탈출한 뒤에도 트레버 채드윅과 니콜라스 윈턴의 릴레이로 제3차 체코 킨더트란스포르트가 연속 추진되었다. 체코 '오브라나 나로다' 조종사 탈출망과 중국·스페인·알바니아의 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-23-35",
+          "anchor": "#evt-1939-04-23-35",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496",
+            "ISS-498"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-030",
+          "date": "1939-04-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-26 · 영국 징병제·6억 3,000만 파운드 예산, 호주 멘지스 취임 및 뉴욕 박람회",
+          "summary": "영국이 6억 3,000만 파운드 전시 준예산(04-25)과 평시 징병제(04-26~27)로 전시 국가 전환을 완결하고 호주 역시 로버트 멘지스 총리(04-26)의 전시 내각을 세웠다. 반면 미국은 4월 30일 뉴욕 세계박람회를 개막했으나 의회의 중립법 만료 교착을 끝내 풀지 못했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-26-30",
+          "anchor": "#evt-1939-04-26-30",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496",
+            "ISS-497"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-032",
+          "date": "1939-04-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-28 · 독일 해군 건조 제약 해제·영국 징병제 연동 육군 조달 및 항공기 급반등",
+          "summary": "독일이 영·독 해군협정 폐기(04-28)로 해군 건조의 법적 제약을 해제했으나 원재료 병목이 이어졌고, 영국은 6억 3,000만 파운드 예산·징병제(04-25~27)와 연동해 항공기 월산량 급반등과 육군 대량 조달을 개시했다. 프랑스·일본·미국의 전시 생산 가속과 맞물려 장기 소모전의 산업력 격차가 예고되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-28-32",
+          "anchor": "#evt-1939-04-28-32",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-036",
+          "date": "1939-04-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-28 · 히틀러 연설 라디오 심리전·'Me 109R' 기만 선전·인류 최초 핵 첩보전",
+          "summary": "히틀러의 4월 28일 제국의회 대연설 글로벌 라디오 심리전과 독일의 'Me 109R(Me 209 V1)' 세계신기록 기만 선전(04-26)이 전개되었다. 나치의 우라늄 수출 금지·핵 극비 통제(04-29)와 모라베츠-MI6의 대독 첩보 추적으로 인류 최초의 '핵 첩보전'을 포함한 현대 정보전의 모든 차원이 동시 개막했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-28-36",
+          "anchor": "#evt-1939-04-28-36",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-04-034",
+          "date": "1939-04-30",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-30 · 나치 독일 '유대인의 집(Judenhäuser)' 강제 격리 법제화 및 각지 민간 피해",
+          "summary": "4월 30일 나치 독일이 '유대인 임차관계법(유대인의 집 강제 격리)'을 공포하며 반유대 정책이 법적 차별·재산 약탈을 넘어 물리적 공간 격리(게토화) 단계에 완전히 진입했다. 스페인 알바테라 강제수용소·백색 테러 숙청, 남프랑스 수용소 사망, 중국 황허 44주차·난창 교전 민간 피해도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-04.md#evt-1939-04-30-34",
+          "anchor": "#evt-1939-04-30-34",
+          "origin_part": "1939-04_part4",
+          "linked_issues": [
+            "ISS-496",
+            "ISS-498"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-496",
+        "ISS-497",
+        "ISS-498"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

@@ -28,10 +28,12 @@ jobs:
       - name: Run unit & integration tests (pytest)
         run: pytest
 
-      - name: Verify static wiki build
-        run: python web/wiki/build_wiki.py --check
+      - name: Verify static wiki & timeline build
+        run: |
+          python web/wiki/build_wiki.py --check
+          python web/timeline/build_timeline.py --check
 
-      - name: Run WW2_Archive 4-gate CI validator
+      - name: Run WW2_Archive 5-gate CI validator (including 122 curations 100% check)
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
         run: |

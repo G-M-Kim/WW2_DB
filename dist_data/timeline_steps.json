@@ -1,5 +1,4362 @@
 {
-  "generated_at": "2026-12-25T15:36:14Z",
-  "pipeline_version": "2.0-v1.3-compat",
-  "steps": []
+  "generated_at": "2026-12-31T15:36:24Z",
+  "summary": {
+    "total_periods": 122,
+    "total_steps": 483,
+    "total_events": 4683,
+    "photos_verified": 0,
+    "photos_auto_fetched": 387,
+    "photos_pending": 96,
+    "track_a_events_with_b_refs": 1927,
+    "track_b_docs_linked": 115
+  },
+  "steps": [
+    {
+      "period_key": "PROLOGUE",
+      "step_id": "PRE-01",
+      "date_badge": "1919–1935",
+      "spine_title": "베르사유 체제와 유럽 질서 붕괴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "PROLOGUE",
+      "step_id": "PRE-02",
+      "date_badge": "1931–1935",
+      "spine_title": "만주사변과 워싱턴 체제 붕괴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "PROLOGUE",
+      "step_id": "PRE-03",
+      "date_badge": "1933–1935",
+      "spine_title": "나치 권력 장악과 독일 재군비",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "PROLOGUE",
+      "step_id": "PRE-04",
+      "date_badge": "1935–1936",
+      "spine_title": "에티오피아 침공과 연맹 무력화",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-01",
+      "step_id": "1936-01-W1",
+      "date_badge": "1936.01 W1",
+      "spine_title": "스트레사 전선 종언과 중립 노선",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 4
+    },
+    {
+      "period_key": "1936-01",
+      "step_id": "1936-01-W2",
+      "date_badge": "1936.01 W2",
+      "spine_title": "런던 군축 결렬과 소련 군비 급증",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-01",
+      "step_id": "1936-01-W3",
+      "date_badge": "1936.01 W3",
+      "spine_title": "일본 군축 탈퇴와 조지 5세 서거",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-01",
+      "step_id": "1936-01-W4",
+      "date_badge": "1936.01 W4",
+      "spine_title": "라발 총사직과 런던 국장 외교",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-01",
+      "step_id": "1936-01-W5",
+      "date_badge": "1936.01 W5",
+      "spine_title": "소만 국경 충돌과 라인란트 전조",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-02",
+      "step_id": "1936-02-W1",
+      "date_badge": "1936.02 W1",
+      "spine_title": "동계올림픽 개막과 파리 안보 회동",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-02",
+      "step_id": "1936-02-W2",
+      "date_badge": "1936.02 W2",
+      "spine_title": "암바 아라담 개전과 미 중립법 가결",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-02",
+      "step_id": "1936-02-W3",
+      "date_badge": "1936.02 W3",
+      "spine_title": "암바 아라담 붕괴와 스페인 총선 승리",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-02",
+      "step_id": "1936-02-W4",
+      "date_badge": "1936.02 W4",
+      "spine_title": "일본 2·26 사건과 프·소 조약 비준",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1936-03",
+      "step_id": "1936-03-W1",
+      "date_badge": "1936.03 W1",
+      "spine_title": "독일 라인란트 재무장과 영국 재군비",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1936-03",
+      "step_id": "1936-03-W2",
+      "date_badge": "1936.03 W2",
+      "spine_title": "라인란트 기정사실화와 히로타 내각",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-03",
+      "step_id": "1936-03-W3",
+      "date_badge": "1936.03 W3",
+      "spine_title": "연맹 대독 규탄과 스페인 의회 격돌",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-03",
+      "step_id": "1936-03-W4",
+      "date_badge": "1936.03 W4",
+      "spine_title": "2차 런던 해군조약과 프·소 조약 발효",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-03",
+      "step_id": "1936-03-W5",
+      "date_badge": "1936.03 W5",
+      "spine_title": "마이추 결전 좌절과 독일 국민투표",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 3
+    },
+    {
+      "period_key": "1936-04",
+      "step_id": "1936-04-W1",
+      "date_badge": "1936.04 W1",
+      "spine_title": "아샹기 붕괴와 오스트리아 징병 부활",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-04",
+      "step_id": "1936-04-W2",
+      "date_badge": "1936.04 W2",
+      "spine_title": "옌안 비밀 회담과 터키 해협 개정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-04",
+      "step_id": "1936-04-W3",
+      "date_badge": "1936.04 W3",
+      "spine_title": "팔레스타인 대반란과 지나주둔군 증강",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-04",
+      "step_id": "1936-04-W4",
+      "date_badge": "1936.04 W4",
+      "spine_title": "인민전선 약진과 스페인 쿠데타 훈령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-05",
+      "step_id": "1936-05-W1",
+      "date_badge": "1936.05 W1",
+      "spine_title": "아디스아바바 함락과 프랑스 인민전선",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-05",
+      "step_id": "1936-05-W2",
+      "date_badge": "1936.05 W2",
+      "spine_title": "이탈리아 제국 선언과 프랑스 총파업",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-05",
+      "step_id": "1936-05-W3",
+      "date_badge": "1936.05 W3",
+      "spine_title": "일본 현역무관제 부활과 홍군 서정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-05",
+      "step_id": "1936-05-W4",
+      "date_badge": "1936.05 W4",
+      "spine_title": "스페인 쿠데타 지침과 파리 방산 파업",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-06",
+      "step_id": "1936-06-W1",
+      "date_badge": "1936.06 W1",
+      "spine_title": "블룸 내각 출범과 일본 국방방침 개정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-06",
+      "step_id": "1936-06-W2",
+      "date_badge": "1936.06 W2",
+      "spine_title": "치아노 취임과 스탈린 헌법 초안 공개",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-06",
+      "step_id": "1936-06-W3",
+      "date_badge": "1936.06 W3",
+      "spine_title": "힘러 경찰청장 임명과 연맹 제재 해제",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-06",
+      "step_id": "1936-06-W4",
+      "date_badge": "1936.06 W4",
+      "spine_title": "몽트뢰 회의와 셀라시에 제네바 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1936-07",
+      "step_id": "1936-07-W1",
+      "date_badge": "1936.07 W1",
+      "spine_title": "연맹 제재 해제와 2·26 사형 판결",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-07",
+      "step_id": "1936-07-W2",
+      "date_badge": "1936.07 W2",
+      "spine_title": "독·오 7월 협정과 스페인 암살 도화선",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-07",
+      "step_id": "1936-07-W3",
+      "date_badge": "1936.07 W3",
+      "spine_title": "스페인 내전 발발과 몽트뢰 협약 조인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-07",
+      "step_id": "1936-07-W4",
+      "date_badge": "1936.07 W4",
+      "spine_title": "추축 스페인 개입과 소련 대숙청 신호탄",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-08",
+      "step_id": "1936-08-W1",
+      "date_badge": "1936.08 W1",
+      "spine_title": "베를린 올림픽 개막과 일본 국책의 기준",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-08",
+      "step_id": "1936-08-W2",
+      "date_badge": "1936.08 W2",
+      "spine_title": "바다호스 함락과 프랑스 방산 국유화",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-08",
+      "step_id": "1936-08-W3",
+      "date_badge": "1936.08 W3",
+      "spine_title": "모스크바 1차 재판과 영·프 불간섭 각서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-08",
+      "step_id": "1936-08-W4",
+      "date_badge": "1936.08 W4",
+      "spine_title": "히틀러 4개년 각서와 영·이집트 동맹",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-09",
+      "step_id": "1936-09-W1",
+      "date_badge": "1936.09 W1",
+      "spine_title": "스페인 연립내각과 프랑스 재무장 계획",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-09",
+      "step_id": "1936-09-W2",
+      "date_badge": "1936.09 W2",
+      "spine_title": "독일 4개년 계획 선포와 불간섭 위원회",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-09",
+      "step_id": "1936-09-W3",
+      "date_badge": "1936.09 W3",
+      "spine_title": "코민테른 국제여단과 베이핑 펑타이 사건",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1936-09",
+      "step_id": "1936-09-W4",
+      "date_badge": "1936.09 W4",
+      "spine_title": "소련 예조프시나와 3국 통화협정 출범",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-10",
+      "step_id": "1936-10-W1",
+      "date_badge": "1936.10 W1",
+      "spine_title": "프랑코 국가원수 취임과 독일 2년제 시행",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-10",
+      "step_id": "1936-10-W2",
+      "date_badge": "1936.10 W2",
+      "spine_title": "벨기에 중립 선언과 스페인 국제여단 창설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-10",
+      "step_id": "1936-10-W3",
+      "date_badge": "1936.10 W3",
+      "spine_title": "독일 4개년 법령과 홍군 3대 주력 합류",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-10",
+      "step_id": "1936-10-W4",
+      "date_badge": "1936.10 W4",
+      "spine_title": "로마-베를린 추축과 일·독 방공 가조인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-11",
+      "step_id": "1936-11-W1",
+      "date_badge": "1936.11 W1",
+      "spine_title": "로마-베를린 추축과 마드리드 공방전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1936-11",
+      "step_id": "1936-11-W2",
+      "date_badge": "1936.11 W2",
+      "spine_title": "국제여단 투입과 독일 국제하천 파기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-11",
+      "step_id": "1936-11-W3",
+      "date_badge": "1936.11 W3",
+      "spine_title": "추축 프랑코 승인과 산청바오 최후전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-11",
+      "step_id": "1936-11-W4",
+      "date_badge": "1936.11 W4",
+      "spine_title": "일·독 방공협정과 바이링먀오 대첩",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1936-12",
+      "step_id": "1936-12-W1",
+      "date_badge": "1936.12 W1",
+      "spine_title": "이탈리아 CTV 파병과 스탈린 헌법 발효",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1936-12",
+      "step_id": "1936-12-W2",
+      "date_badge": "1936.12 W2",
+      "spine_title": "시안사변 발발과 영국 에드워드 8세 퇴위",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 3
+    },
+    {
+      "period_key": "1936-12",
+      "step_id": "1936-12-W3",
+      "date_badge": "1936.12 W3",
+      "spine_title": "시안 평화 교섭과 영·불 에티오피아 묵인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 4
+    },
+    {
+      "period_key": "1936-12",
+      "step_id": "1936-12-W4",
+      "date_badge": "1936.12 W4",
+      "spine_title": "시안사변 타결과 무조약 건함 시대 개막",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 4
+    },
+    {
+      "period_key": "1937-01",
+      "step_id": "1937-01-W1",
+      "date_badge": "1937.01 W1",
+      "spine_title": "영 전함 기공·신사협정·안개 전투",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-01",
+      "step_id": "1937-01-W2",
+      "date_badge": "1937.01 W2",
+      "spine_title": "중공 옌안 이전·미 금수·일 환통제",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-01",
+      "step_id": "1937-01-W3",
+      "date_badge": "1937.01 W3",
+      "spine_title": "괴링 로마 회담·루스벨트 2기·할복문답",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-01",
+      "step_id": "1937-01-W4",
+      "date_badge": "1937.01 W4",
+      "spine_title": "모스크바 재판·우가키 유산·히틀러 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1937-02",
+      "step_id": "1937-02-W1",
+      "date_badge": "1937.02 W1",
+      "spine_title": "말라가·하라마 개막·하야시 내각 출범",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-02",
+      "step_id": "1937-02-W2",
+      "date_badge": "1937.02 W2",
+      "spine_title": "하라마 격전·국공합작 통전·영 국방공채",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-02",
+      "step_id": "1937-02-W3",
+      "date_badge": "1937.02 W3",
+      "spine_title": "국민당 3중전회·오르조니키제·예카티트12",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-02",
+      "step_id": "1937-02-W4",
+      "date_badge": "1937.02 W4",
+      "spine_title": "소련 전원회의·하라마 종결·항일 전환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-03",
+      "step_id": "1937-03-W1",
+      "date_badge": "1937.03 W1",
+      "spine_title": "스탈린 대테러·미 신중립법·불 국방공채",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-03",
+      "step_id": "1937-03-W2",
+      "date_badge": "1937.03 W2",
+      "spine_title": "과달라하라 개막·서노군 궤멸·반나치 회칙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 4
+    },
+    {
+      "period_key": "1937-03",
+      "step_id": "1937-03-W3",
+      "date_badge": "1937.03 W3",
+      "spine_title": "과달라하라 대승·미 중립법·반나치 회칙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-03",
+      "step_id": "1937-03-W4",
+      "date_badge": "1937.03 W4",
+      "spine_title": "이-유고 협정·일 군축거부·비스카야",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-04",
+      "step_id": "1937-04-W1",
+      "date_badge": "1937.04 W1",
+      "spine_title": "비스카야 격전·소협상 와해·마루3 계획",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1937-04",
+      "step_id": "1937-04-W2",
+      "date_badge": "1937.04 W2",
+      "spine_title": "휘틀 제트엔진·미 헌법혁명·볼드윈 은퇴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-04",
+      "step_id": "1937-04-W3",
+      "date_badge": "1937.04 W3",
+      "spine_title": "프랑코 통합칙령·일 대중실행책·영미 예산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-04",
+      "step_id": "1937-04-W4",
+      "date_badge": "1937.04 W4",
+      "spine_title": "게르니카 대폭격·베니스 회담·일 총선참패",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-05",
+      "step_id": "1937-05-W1",
+      "date_badge": "1937.05 W1",
+      "spine_title": "미 신중립법·바르셀로나·힌덴부르크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-05",
+      "step_id": "1937-05-W2",
+      "date_badge": "1937.05 W2",
+      "spine_title": "조지 6세 대관식·적군 숙청·일 기획청",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 4
+    },
+    {
+      "period_key": "1937-05",
+      "step_id": "1937-05-W3",
+      "date_badge": "1937.05 W3",
+      "spine_title": "네그린 출범·스피트헤드·적군 숙청 가속",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-05",
+      "step_id": "1937-05-W4",
+      "date_badge": "1937.05 W4",
+      "spine_title": "체임벌린 취임·투하쳅스키·알메리아 포격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-06",
+      "step_id": "1937-06-W1",
+      "date_badge": "1937.06 W1",
+      "spine_title": "고노에 출범·적군 숙청·몰라 추락사",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-06",
+      "step_id": "1937-06-W2",
+      "date_badge": "1937.06 W2",
+      "spine_title": "투하쳅스키 총살·빌바오 돌파·일 5개년",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-06",
+      "step_id": "1937-06-W3",
+      "date_badge": "1937.06 W3",
+      "spine_title": "빌바오 함락·블룸 사퇴·소련 북극 횡단",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 5
+    },
+    {
+      "period_key": "1937-06",
+      "step_id": "1937-06-W4",
+      "date_badge": "1937.06 W4",
+      "spine_title": "독 전쟁지령·소 트로이카·간차즈섬 충돌",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 11
+    },
+    {
+      "period_key": "1937-07",
+      "step_id": "1937-07-W1",
+      "date_badge": "1937.07 W1",
+      "spine_title": "노구교 사건·소 대공포·팔레스타인 분할",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-07",
+      "step_id": "1937-07-W2",
+      "date_badge": "1937.07 W2",
+      "spine_title": "일 북지파병·브루네테·미 증원안 좌절",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-07",
+      "step_id": "1937-07-W3",
+      "date_badge": "1937.07 W3",
+      "spine_title": "장제스 루산성명·영독 해군·부헨발트",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-07",
+      "step_id": "1937-07-W4",
+      "date_badge": "1937.07 W4",
+      "spine_title": "베이핑 함락·00447 명령·괴링 공업",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-08",
+      "step_id": "1937-08-W1",
+      "date_badge": "1937.08 W1",
+      "spine_title": "국방회의·00447 집행·상하이 전야",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1937-08",
+      "step_id": "1937-08-W2",
+      "date_badge": "1937.08 W2",
+      "spine_title": "상하이 개전·폴란드 작전·피의 토요일",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 11
+    },
+    {
+      "period_key": "1937-08",
+      "step_id": "1937-08-W3",
+      "date_badge": "1937.08 W3",
+      "spine_title": "중소 불가침·고려인 강제이주·폭지응징",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-08",
+      "step_id": "1937-08-W4",
+      "date_badge": "1937.08 W4",
+      "spine_title": "팔로군 개편·양쯔강 상륙·산탄데르 함락",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1937-09",
+      "step_id": "1937-09-W1",
+      "date_badge": "1937.09 W1",
+      "spine_title": "바오산 옥쇄·일 20억 군비·뉘옹 초청",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 10
+    },
+    {
+      "period_key": "1937-09",
+      "step_id": "1937-09-W2",
+      "date_badge": "1937.09 W2",
+      "spine_title": "뉘옹 협정·다퉁 함락·고려인 강제수송",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1937-09",
+      "step_id": "1937-09-W3",
+      "date_badge": "1937.09 W3",
+      "spine_title": "난징 대공습·뉘옹 추가협정·하얼빈 작전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-09",
+      "step_id": "1937-09-W4",
+      "date_badge": "1937.09 W4",
+      "spine_title": "제2차 국공합작·핑싱관·무솔리니 방독",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-10",
+      "step_id": "1937-10-W1",
+      "date_badge": "1937.10 W1",
+      "spine_title": "루스벨트 격리연설·윈짜오방·아랍 불법화",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-10",
+      "step_id": "1937-10-W2",
+      "date_badge": "1937.10 W2",
+      "spine_title": "스자좡 함락·독 벨기에 보장·일 무역통제",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-10",
+      "step_id": "1937-10-W3",
+      "date_badge": "1937.10 W3",
+      "spine_title": "북부 전선 종결·검은 화요일·신커우",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-10",
+      "step_id": "1937-10-W4",
+      "date_badge": "1937.10 W4",
+      "spine_title": "다창 함락·고려인 이주·방공협정 타결",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1937-11",
+      "step_id": "1937-11-W1",
+      "date_badge": "1937.11 W1",
+      "spine_title": "진산웨이 상륙·호스바흐·3국 방공협정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1937-11",
+      "step_id": "1937-11-W2",
+      "date_badge": "1937.11 W2",
+      "spine_title": "상하이·타이위안 함락·브라질 쿠데타",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-11",
+      "step_id": "1937-11-W3",
+      "date_badge": "1937.11 W3",
+      "spine_title": "대본영·충칭 천도·핼리팩스 방독 회담",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-11",
+      "step_id": "1937-11-W4",
+      "date_badge": "1937.11 W4",
+      "spine_title": "시청선 붕괴·샤흐트 사임·이 만주국 승인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-12",
+      "step_id": "1937-12-W1",
+      "date_badge": "1937.12 W1",
+      "spine_title": "난징 공략 개막·트라우트만·영 군개편",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-12",
+      "step_id": "1937-12-W2",
+      "date_badge": "1937.12 W2",
+      "spine_title": "난징 함락·대학살 개막·이 연맹 탈퇴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-12",
+      "step_id": "1937-12-W3",
+      "date_badge": "1937.12 W3",
+      "spine_title": "테루엘 개막·난징 학살 절정·인스킵 전환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1937-12",
+      "step_id": "1937-12-W4",
+      "date_badge": "1937.12 W4",
+      "spine_title": "항저우·지난 함락·화평 파탄·35만 총살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-01",
+      "step_id": "1938-01-W1",
+      "date_badge": "1938.01 W1",
+      "spine_title": "테루엘 탈환·산둥 남하·반영 각서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-01",
+      "step_id": "1938-01-W2",
+      "date_badge": "1938.01 W2",
+      "spine_title": "어전회의·웰스 구상·블롬베르크 재혼",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-01",
+      "step_id": "1938-01-W3",
+      "date_badge": "1938.01 W3",
+      "spine_title": "제1차 고노에 성명·테루엘 국민파 반격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-01",
+      "step_id": "1938-01-W4",
+      "date_badge": "1938.01 W4",
+      "spine_title": "독일 군부 숙청·미 해군 20% 확장",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-02",
+      "step_id": "1938-02-W1",
+      "date_badge": "1938.02 W1",
+      "spine_title": "독일 2·4 대개편과 알팜브라 돌파",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-02",
+      "step_id": "1938-02-W2",
+      "date_badge": "1938.02 W2",
+      "spine_title": "베르히테스가덴 회담·루마니아 친정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-02",
+      "step_id": "1938-02-W3",
+      "date_badge": "1938.02 W3",
+      "spine_title": "이든 사임·히틀러 연설·테루엘 포위",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-02",
+      "step_id": "1938-02-W4",
+      "date_badge": "1938.02 W4",
+      "spine_title": "테루엘 함락·타이베이 공습·집단안보 포기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-03",
+      "step_id": "1938-03-W1",
+      "date_badge": "1938.03 W1",
+      "spine_title": "팔로스 곶 해전과 모스크바 3차 재판",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-03",
+      "step_id": "1938-03-W2",
+      "date_badge": "1938.03 W2",
+      "spine_title": "독일 안슐루스 병합과 아라곤 대붕괴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-03",
+      "step_id": "1938-03-W3",
+      "date_badge": "1938.03 W3",
+      "spine_title": "텅셴·린이 격전과 바르셀로나 대공습",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-03",
+      "step_id": "1938-03-W4",
+      "date_badge": "1938.03 W4",
+      "spine_title": "타이얼좡 개막·카탈루냐 진입·총동원법",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-04",
+      "step_id": "1938-04-W1",
+      "date_badge": "1938.04 W1",
+      "spine_title": "타이얼좡 대첩과 레리다 함락·영미 추인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-04",
+      "step_id": "1938-04-W2",
+      "date_badge": "1938.04 W2",
+      "spine_title": "안슐루스 투표·달라디에·미 재정 전환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-04",
+      "step_id": "1938-04-W3",
+      "date_badge": "1938.04 W3",
+      "spine_title": "스페인 양분·부활절 협정·그륀 계획",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-04",
+      "step_id": "1938-04-W4",
+      "date_badge": "1938.04 W4",
+      "spine_title": "카를스바트 강령·스킴 L·우한 대공중전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-05",
+      "step_id": "1938-05-W1",
+      "date_badge": "1938.05 W1",
+      "spine_title": "쉬저우 협공·총동원법 시행·로마 회담",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-05",
+      "step_id": "1938-05-W2",
+      "date_badge": "1938.05 W2",
+      "spine_title": "샤먼 함락·연맹 붕괴·헝가리 반유대법",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-05",
+      "step_id": "1938-05-W3",
+      "date_badge": "1938.05 W3",
+      "spine_title": "유럽 5월 위기·쉬저우 철수·빈슨법 발효",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-05",
+      "step_id": "1938-05-W4",
+      "date_badge": "1938.05 W4",
+      "spine_title": "체코 10·1 침공 훈령·서부방벽·광저우",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-06",
+      "step_id": "1938-06-W1",
+      "date_badge": "1938.06 W1",
+      "spine_title": "카이펑 함락·황허 폭파 착수·전함 상한",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-06",
+      "step_id": "1938-06-W2",
+      "date_badge": "1938.06 W2",
+      "spine_title": "화위안커우 결괴·우한 개막·도덕적 금수",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-06",
+      "step_id": "1938-06-W3",
+      "date_badge": "1938.06 W3",
+      "spine_title": "우한 작전 하명·미 부양법·베를린 폭동",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-06",
+      "step_id": "1938-06-W4",
+      "date_badge": "1938.06 W4",
+      "spine_title": "마당 요새 함락·런던 의정서·물자동원",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-07",
+      "step_id": "1938-07-W1",
+      "date_badge": "1938.07 W1",
+      "spine_title": "에비앙 회의·후커우 함락·장고봉 도화선",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-07",
+      "step_id": "1938-07-W2",
+      "date_badge": "1938.07 W2",
+      "spine_title": "장고봉 점거·이탈리아 인종 선언·에비앙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-07",
+      "step_id": "1938-07-W3",
+      "date_badge": "1938.07 W3",
+      "spine_title": "런시먼 사절단 합의·도쿄 올림픽 반납",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-07",
+      "step_id": "1938-07-W4",
+      "date_badge": "1938.07 W4",
+      "spine_title": "에브로 도하·주장 함락·장고봉 전면 발발",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-08",
+      "step_id": "1938-08-W1",
+      "date_badge": "1938.08 W1",
+      "spine_title": "장고봉 총반격·런시먼 도착·스핏파이어",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-08",
+      "step_id": "1938-08-W2",
+      "date_badge": "1938.08 W2",
+      "spine_title": "장고봉 정전·마우트하우젠·베르크호프",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-08",
+      "step_id": "1938-08-W3",
+      "date_badge": "1938.08 W3",
+      "spine_title": "독 8·15 동원·베크 사임·킹스턴 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-08",
+      "step_id": "1938-08-W4",
+      "date_badge": "1938.08 W4",
+      "spine_title": "우한 대륙명·블레드 협정·베리야 등극",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-09",
+      "step_id": "1938-09-W1",
+      "date_badge": "1938.09 W1",
+      "spine_title": "체코 협상 파탄·뉘른베르크·우한 혈전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-09",
+      "step_id": "1938-09-W2",
+      "date_badge": "1938.09 W2",
+      "spine_title": "체임벌린 플랜 Z·수데텐 폭동·푸진산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-09",
+      "step_id": "1938-09-W3",
+      "date_badge": "1938.09 W3",
+      "spine_title": "베르히테스가덴·체코 굴복·화남 대륙명",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-09",
+      "step_id": "1938-09-W4",
+      "date_badge": "1938.09 W4",
+      "spine_title": "뮌헨 협정 조인·유럽 대동원·톈자전 함락",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-10",
+      "step_id": "1938-10-W1",
+      "date_badge": "1938.10 W1",
+      "spine_title": "수데텐 점령·베네시 사임·J 스탬프",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1938-10",
+      "step_id": "1938-10-W2",
+      "date_badge": "1938.10 W2",
+      "spine_title": "광둥 다야완 상륙·자르브뤼켄·5배 공군",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-10",
+      "step_id": "1938-10-W3",
+      "date_badge": "1938.10 W3",
+      "spine_title": "광저우 함락·체코 청산 지령·하이드파크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-10",
+      "step_id": "1938-10-W4",
+      "date_badge": "1938.10 W4",
+      "spine_title": "우한 함락·단치히 요구·폴렌악치온",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-11",
+      "step_id": "1938-11-W1",
+      "date_badge": "1938.11 W1",
+      "spine_title": "제1차 빈 중재·동아신질서·폼 라트 저격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-11",
+      "step_id": "1938-11-W2",
+      "date_badge": "1938.11 W2",
+      "spine_title": "수정의 밤·창사 대화재·미 1만 기 증산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-11",
+      "step_id": "1938-11-W3",
+      "date_badge": "1938.11 W3",
+      "spine_title": "에브로 종결·소련 대공포 중단·영미 협정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1938-11",
+      "step_id": "1938-11-W4",
+      "date_badge": "1938.11 W4",
+      "spine_title": "단치히 기습 지령·베리야 취임·불 총파업",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1938-12",
+      "step_id": "1938-12-W1",
+      "date_badge": "1938.12 W1",
+      "spine_title": "일본 장기전·독·불 선언·페르미 망명",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1938-12",
+      "step_id": "1938-12-W2",
+      "date_badge": "1938.12 W2",
+      "spine_title": "그라프 체펠린·리마 회의·메멜 선거",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1938-12",
+      "step_id": "1938-12-W3",
+      "date_badge": "1938.12 W3",
+      "spine_title": "핵분열 최초 발견·왕징웨이 망명·흥아원",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1938-12",
+      "step_id": "1938-12-W4",
+      "date_badge": "1938.12 W4",
+      "spine_title": "카탈루냐 공세·핵분열 규명·리마 선언",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-01",
+      "step_id": "1939-01-W1",
+      "date_badge": "1939.01 W1",
+      "spine_title": "단치히 위기 개막과 핵분열 전파",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-01",
+      "step_id": "1939-01-W2",
+      "date_badge": "1939.01 W2",
+      "spine_title": "체임벌린 로마 실패와 핵분열 검출",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-01",
+      "step_id": "1939-01-W3",
+      "date_badge": "1939.01 W3",
+      "spine_title": "샤흐트 해임과 핵분열 미국 상륙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-01",
+      "step_id": "1939-01-W4",
+      "date_badge": "1939.01 W4",
+      "spine_title": "바르셀로나 함락과 히틀러 절멸 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-02",
+      "step_id": "1939-02-W1",
+      "date_badge": "1939.02 W1",
+      "spine_title": "영·불 연대 복원과 U-235 규명",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-02",
+      "step_id": "1939-02-W2",
+      "date_badge": "1939.02 W2",
+      "spine_title": "하이난섬 상륙과 비스마르크 진수",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-02",
+      "step_id": "1939-02-W3",
+      "date_badge": "1939.02 W3",
+      "spine_title": "영국 국방공채 확대와 핵분열 논문 완성",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-02",
+      "step_id": "1939-02-W4",
+      "date_badge": "1939.02 W4",
+      "spine_title": "영·불 프랑코 승인과 아사냐 사임",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-03",
+      "step_id": "1939-03-W1",
+      "date_badge": "1939.03 W1",
+      "spine_title": "2차 중성자 관측과 스페인 공화파 내전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-03",
+      "step_id": "1939-03-W2",
+      "date_badge": "1939.03 W2",
+      "spine_title": "스탈린 밤알 연설과 체코 연방 해체",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-03",
+      "step_id": "1939-03-W3",
+      "date_badge": "1939.03 W3",
+      "spine_title": "독일 프라하 점령과 뮌헨 체제 붕괴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-03",
+      "step_id": "1939-03-W4",
+      "date_badge": "1939.03 W4",
+      "spine_title": "메멜 병합·마드리드 함락·폴란드 보장",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-04",
+      "step_id": "1939-04-W1",
+      "date_badge": "1939.04 W1",
+      "spine_title": "알바니아 기습 침공과 백색작전 지시",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-04",
+      "step_id": "1939-04-W2",
+      "date_badge": "1939.04 W2",
+      "spine_title": "백색작전 최종 서명과 발칸 안전보장",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-04",
+      "step_id": "1939-04-W3",
+      "date_badge": "1939.04 W3",
+      "spine_title": "소련 양면 외교와 난창 대반격 개시",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-04",
+      "step_id": "1939-04-W4",
+      "date_badge": "1939.04 W4",
+      "spine_title": "영국 평시 징병제·독일 2대 조약 폐기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-05",
+      "step_id": "1939-05-W1",
+      "date_badge": "1939.05 W1",
+      "spine_title": "몰로토프 등장과 충칭 대폭격·핵특허",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-05",
+      "step_id": "1939-05-W2",
+      "date_badge": "1939.05 W2",
+      "spine_title": "노몬한 사건 발발과 세인트루이스 출항",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-05",
+      "step_id": "1939-05-W3",
+      "date_badge": "1939.05 W3",
+      "spine_title": "독·소 비밀 접촉과 불·폴 군사 의정서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-05",
+      "step_id": "1939-05-W4",
+      "date_badge": "1939.05 W4",
+      "spine_title": "독·이 강철조약 조인과 슈문트 의사록",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-06",
+      "step_id": "1939-06-W1",
+      "date_badge": "1939.06 W1",
+      "spine_title": "주코프 노몬한 급파와 세티스 침몰 참사",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-06",
+      "step_id": "1939-06-W2",
+      "date_badge": "1939.06 W2",
+      "spine_title": "조지 6세 방미와 일본 톈진 조계 봉쇄",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-06",
+      "step_id": "1939-06-W3",
+      "date_badge": "1939.06 W3",
+      "spine_title": "백색작전 전개지령·스트랭 회담 교착",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-06",
+      "step_id": "1939-06-W4",
+      "date_badge": "1939.06 W4",
+      "spine_title": "즈다노프 기고문과 미 무기금수 복원",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-07",
+      "step_id": "1939-07-W1",
+      "date_badge": "1939.07 W1",
+      "spine_title": "바인차간 참패·간접 침략 정면 충돌",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-07",
+      "step_id": "1939-07-W2",
+      "date_badge": "1939.07 W2",
+      "spine_title": "미 중립법 보류·바스티유 영·불 열병",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-07",
+      "step_id": "1939-07-W3",
+      "date_badge": "1939.07 W3",
+      "spine_title": "아인슈타인 면담과 독·소 협상 재개",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-07",
+      "step_id": "1939-07-W4",
+      "date_badge": "1939.07 W4",
+      "spine_title": "피리 에니그마 이양과 미·일 조약 폐기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-08",
+      "step_id": "1939-08-W1",
+      "date_badge": "1939.08 W1",
+      "spine_title": "아인슈타인 서한과 단치히 세관원 위기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-08",
+      "step_id": "1939-08-W2",
+      "date_badge": "1939.08 W2",
+      "spine_title": "모스크바 군사회담·리벤트로프 방소 제의",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-08",
+      "step_id": "1939-08-W3",
+      "date_badge": "1939.08 W3",
+      "spine_title": "노몬한 대포위전 개시와 독·소 공표 충격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-08",
+      "step_id": "1939-08-W4",
+      "date_badge": "1939.08 W4",
+      "spine_title": "독·소 불가침조약·노몬한 완승·개전 지령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-09",
+      "step_id": "1939-09-W1",
+      "date_badge": "1939.09 W1",
+      "spine_title": "제2차 세계대전 개전·영·불 선전포고",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-09",
+      "step_id": "1939-09-W2",
+      "date_badge": "1939.09 W2",
+      "spine_title": "브주라 반격·자르 공세·튜링 합류",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-09",
+      "step_id": "1939-09-W3",
+      "date_badge": "1939.09 W3",
+      "spine_title": "아브빌 공세 중단·노몬한 정전·창사 개막",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-09",
+      "step_id": "1939-09-W4",
+      "date_badge": "1939.09 W4",
+      "spine_title": "소련 동부 폴란드 침공·커리저스 격침",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-09",
+      "step_id": "1939-09-W5",
+      "date_badge": "1939.09 W5",
+      "spine_title": "바르샤바 항복·독소 국경·RSHA 창설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-10",
+      "step_id": "1939-10-W1",
+      "date_badge": "1939.10 W1",
+      "spine_title": "폴란드 종전·창사 대첩·핀란드 소환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-10",
+      "step_id": "1939-10-W2",
+      "date_badge": "1939.10 W2",
+      "spine_title": "로열 오크 격침과 미 원폭 연구 지시",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-10",
+      "step_id": "1939-10-W3",
+      "date_badge": "1939.10 W3",
+      "spine_title": "스코틀랜드 공습·앙카라 조약·PC 브뤼노",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-10",
+      "step_id": "1939-10-W4",
+      "date_badge": "1939.10 W4",
+      "spine_title": "현금수송제 상원 통과와 만슈타인 각서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-11",
+      "step_id": "1939-11-W1",
+      "date_badge": "1939.11 W1",
+      "spine_title": "미 현금수송제 발효와 오슬로 보고서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-11",
+      "step_id": "1939-11-W2",
+      "date_badge": "1939.11 W2",
+      "spine_title": "엘저 암살 미수·펜로 사건·소핀 결렬",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-11",
+      "step_id": "1939-11-W3",
+      "date_badge": "1939.11 W3",
+      "spine_title": "프라하 대학 탄압과 북해 자기기뢰 공세",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-11",
+      "step_id": "1939-11-W4",
+      "date_badge": "1939.11 W4",
+      "spine_title": "겨울전쟁 개전·난닝 함락·자기기뢰 해체",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-12",
+      "step_id": "1939-12-W1",
+      "date_badge": "1939.12 W1",
+      "spine_title": "만네르헤임 격전·하이젠베르크 핵보고서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-12",
+      "step_id": "1939-12-W2",
+      "date_badge": "1939.12 W2",
+      "spine_title": "라플라타강 해전·소련 국제연맹 제명",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-12",
+      "step_id": "1939-12-W3",
+      "date_badge": "1939.12 W3",
+      "spine_title": "그라프 슈페 자침·헬골란트 만·BCATP",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1939-12",
+      "step_id": "1939-12-W4",
+      "date_badge": "1939.12 W4",
+      "spine_title": "수오무살미·쿤룬관 대첩과 1939년 결산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-01",
+      "step_id": "1940-01-W1",
+      "date_badge": "1940.01 W1",
+      "spine_title": "라테 도로 승전과 에니그마 첫 돌파",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-01",
+      "step_id": "1940-01-W2",
+      "date_badge": "1940.01 W2",
+      "spine_title": "메헬렌 기밀 유출과 영국 배급제 개시",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-01",
+      "step_id": "1940-01-W3",
+      "date_badge": "1940.01 W3",
+      "spine_title": "황색작전 연기와 그라페네크·고도사건",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-01",
+      "step_id": "1940-01-W4",
+      "date_badge": "1940.01 W4",
+      "spine_title": "에니그마 레드 돌파와 미일 무조약 돌입",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-02",
+      "step_id": "1940-02-W1",
+      "date_badge": "1940.02 W1",
+      "spine_title": "숨마 대공세 개시와 파리 북유럽 원정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-02",
+      "step_id": "1940-02-W2",
+      "date_badge": "1940.02 W2",
+      "spine_title": "만네르헤임선 돌파와 독·소 경제협정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-02",
+      "step_id": "1940-02-W3",
+      "date_badge": "1940.02 W3",
+      "spine_title": "알트마르크·낫질 작전과 마그네트론",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-02",
+      "step_id": "1940-02-W4",
+      "date_badge": "1940.02 W4",
+      "spine_title": "낫질 최종 지령과 핀란드 강화 수락",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-03",
+      "step_id": "1940-03-W1",
+      "date_badge": "1940.03 W1",
+      "spine_title": "베저위붕 침공 지령과 카틴 학살 승인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-03",
+      "step_id": "1940-03-W2",
+      "date_badge": "1940.03 W2",
+      "spine_title": "모스크바 평화조약과 겨울전쟁 종전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-03",
+      "step_id": "1940-03-W3",
+      "date_badge": "1940.03 W3",
+      "spine_title": "브레너 회담·봄베 1호기와 레노 출범",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-03",
+      "step_id": "1940-03-W4",
+      "date_badge": "1940.03 W4",
+      "spine_title": "윌프레드·베저위붕 확정과 T-34 제식화",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-04",
+      "step_id": "1940-04-W1",
+      "date_badge": "1940.04 W1",
+      "spine_title": "베저위붕 북상과 카틴 총살·게토 착공",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-04",
+      "step_id": "1940-04-W2",
+      "date_badge": "1940.04 W2",
+      "spine_title": "노르웨이·덴마크 침공과 나르비크 해전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-04",
+      "step_id": "1940-04-W3",
+      "date_badge": "1940.04 W3",
+      "spine_title": "중부 노르웨이 패퇴와 미일 동인도 설전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-04",
+      "step_id": "1940-04-W4",
+      "date_badge": "1940.04 W4",
+      "spine_title": "중부 철수·아우슈비츠 설치와 우치 봉쇄",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-05",
+      "step_id": "1940-05-W1",
+      "date_badge": "1940.05 W1",
+      "spine_title": "노르웨이 대토론과 진주만 잔류 발표",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-05",
+      "step_id": "1940-05-W2",
+      "date_badge": "1940.05 W2",
+      "spine_title": "처칠 취임·서부 전격전과 로테르담 폭격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-05",
+      "step_id": "1940-05-W3",
+      "date_badge": "1940.05 W3",
+      "spine_title": "아브빌 해협 도달과 미국 5만 기 선언",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-05",
+      "step_id": "1940-05-W4",
+      "date_badge": "1940.05 W4",
+      "spine_title": "덩케르크 대철수와 영국 단독 항전 확정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-06",
+      "step_id": "1940-06-W1",
+      "date_badge": "1940.06 W1",
+      "spine_title": "덩케르크 완결·적색작전과 해변 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-06",
+      "step_id": "1940-06-W2",
+      "date_badge": "1940.06 W2",
+      "spine_title": "이탈리아 참전·파리 함락과 발트 최후통첩",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-06",
+      "step_id": "1940-06-W3",
+      "date_badge": "1940.06 W3",
+      "spine_title": "페탱 집권·드골 호소와 발트 3국 점령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-06",
+      "step_id": "1940-06-W4",
+      "date_badge": "1940.06 W4",
+      "spine_title": "콩피에뉴 휴전·베사라비아 점령과 단독항전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-07",
+      "step_id": "1940-07-W1",
+      "date_badge": "1940.07 W1",
+      "spine_title": "메르스엘케비르 비극과 미 수출통제법",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-07",
+      "step_id": "1940-07-W2",
+      "date_badge": "1940.07 W2",
+      "spine_title": "영국 본토 항공전 개막과 비시 체제 출범",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-07",
+      "step_id": "1940-07-W3",
+      "date_badge": "1940.07 W3",
+      "spine_title": "바다사자 발령·고노에 조각과 양대양 해군",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-07",
+      "step_id": "1940-07-W4",
+      "date_badge": "1940.07 W4",
+      "spine_title": "대소 침공 결정·항공유 금수·뤼틀리 보고",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-08",
+      "step_id": "1940-08-W1",
+      "date_badge": "1940.08 W1",
+      "spine_title": "독수리 공격·발트 병합과 대동아 공영권",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-08",
+      "step_id": "1940-08-W2",
+      "date_badge": "1940.08 W2",
+      "spine_title": "독수리의 날 개시·구축함 교환과 티저드",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-08",
+      "step_id": "1940-08-W3",
+      "date_badge": "1940.08 W3",
+      "spine_title": "검은 목요일·백단대전과 트로츠키 암살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-08",
+      "step_id": "1940-08-W4",
+      "date_badge": "1940.08 W4",
+      "spine_title": "베를린 첫 폭격·빈 중재와 미 평시징병",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-09",
+      "step_id": "1940-09-W1",
+      "date_badge": "1940.09 W1",
+      "spine_title": "구축함-기지 협정과 런던 대공습 개막",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-09",
+      "step_id": "1940-09-W2",
+      "date_badge": "1940.09 W2",
+      "spine_title": "미 평시징병 가결·이집트 침공과 제로센",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-09",
+      "step_id": "1940-09-W3",
+      "date_badge": "1940.09 W3",
+      "spine_title": "본토 항공전의 날 완승과 마그네트론 공개",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-09",
+      "step_id": "1940-09-W4",
+      "date_badge": "1940.09 W4",
+      "spine_title": "삼국동맹·인도차이나 진주와 퍼플 해독",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-10",
+      "step_id": "1940-10-W1",
+      "date_badge": "1940.10 W1",
+      "spine_title": "루마니아 진주·체임벌린 사임·비시 3법",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-10",
+      "step_id": "1940-10-W2",
+      "date_badge": "1940.10 W2",
+      "spine_title": "바다사자 연기·바르샤바 게토·대정익찬회",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-10",
+      "step_id": "1940-10-W3",
+      "date_badge": "1940.10 W3",
+      "spine_title": "대서양 이리떼 참극·미 징병·고철 금수",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-10",
+      "step_id": "1940-10-W4",
+      "date_badge": "1940.10 W4",
+      "spine_title": "이탈리아 그리스 침공과 본토 항공전 승리",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-11",
+      "step_id": "1940-11-W1",
+      "date_badge": "1940.11 W1",
+      "spine_title": "루스벨트 3선·저비스 베이와 핀두스 반격",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-11",
+      "step_id": "1940-11-W2",
+      "date_badge": "1940.11 W2",
+      "spine_title": "타란토 공습·코번트리 폭격과 독소 결렬",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-11",
+      "step_id": "1940-11-W3",
+      "date_badge": "1940.11 W3",
+      "spine_title": "게토 봉쇄·헝가리 가입과 첫 야간격추",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-11",
+      "step_id": "1940-11-W4",
+      "date_badge": "1940.11 W4",
+      "spine_title": "코르처 탈환·로디언 발언과 모스키토 비행",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-12",
+      "step_id": "1940-12-W1",
+      "date_badge": "1940.12 W1",
+      "spine_title": "오토 계획·펠릭스 거부와 바돌리오 경질",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-12",
+      "step_id": "1940-12-W2",
+      "date_badge": "1940.12 W2",
+      "spine_title": "시디 바라니 대승·플루토늄과 처칠 서한",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-12",
+      "step_id": "1940-12-W3",
+      "date_badge": "1940.12 W3",
+      "spine_title": "바르바로사 서명·정원 호스 비유와 OPM",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1940-12",
+      "step_id": "1940-12-W4",
+      "date_badge": "1940.12 W4",
+      "spine_title": "런던 제2차 대화재와 민주주의의 병기창",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-01",
+      "step_id": "1941-01-W1",
+      "date_badge": "1941.01 W1",
+      "spine_title": "바르디아 함락과 네 가지 자유 선언",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-01",
+      "step_id": "1941-01-W2",
+      "date_badge": "1941.01 W2",
+      "spine_title": "무기대여법 상정, 지령 22호와 주코프",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-01",
+      "step_id": "1941-01-W3",
+      "date_badge": "1941.01 W3",
+      "spine_title": "루스벨트 3선, 베르그호프 회담과 몰타",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-01",
+      "step_id": "1941-01-W4",
+      "date_badge": "1941.01 W4",
+      "spine_title": "토브루크 함락과 영·미 ABC-1 개막",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-02",
+      "step_id": "1941-02-W1",
+      "date_badge": "1941.02 W1",
+      "spine_title": "베다 폼 대승과 롬멜 리비아 임명",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-02",
+      "step_id": "1941-02-W2",
+      "date_badge": "1941.02 W2",
+      "spine_title": "하원 무기대여법 가결과 롬멜 상륙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-02",
+      "step_id": "1941-02-W3",
+      "date_badge": "1941.02 W3",
+      "spine_title": "아프리카군단 창설과 소련 당협의회",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-02",
+      "step_id": "1941-02-W4",
+      "date_badge": "1941.02 W4",
+      "spine_title": "모가디슈 점령과 네덜란드 총파업",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-03",
+      "step_id": "1941-03-W1",
+      "date_badge": "1941.03 W1",
+      "spine_title": "로포텐 기습과 불가리아 삼국동맹",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-03",
+      "step_id": "1941-03-W2",
+      "date_badge": "1941.03 W2",
+      "spine_title": "무기대여법 발효와 바르바로사 지침",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-03",
+      "step_id": "1941-03-W3",
+      "date_badge": "1941.03 W3",
+      "spine_title": "U보트 에이스 몰락과 춘계 대블리츠",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-03",
+      "step_id": "1941-03-W4",
+      "date_badge": "1941.03 W4",
+      "spine_title": "유고 쿠데타와 마타판 곶 해전 대승",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-04",
+      "step_id": "1941-04-W1",
+      "date_badge": "1941.04 W1",
+      "spine_title": "독일 발칸 침공과 아디스아바바 해방",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-04",
+      "step_id": "1941-04-W2",
+      "date_badge": "1941.04 W2",
+      "spine_title": "토브루크 포위전 개막과 일·소 중립조약",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-04",
+      "step_id": "1941-04-W3",
+      "date_badge": "1941.04 W3",
+      "spine_title": "유고 항복, 타리고 해전과 헐 4원칙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-04",
+      "step_id": "1941-04-W4",
+      "date_badge": "1941.04 W4",
+      "spine_title": "아테네 함락, 데몬 작전과 바르바로사",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-05",
+      "step_id": "1941-05-W1",
+      "date_badge": "1941.05 W1",
+      "spine_title": "하바니야 승전·스탈린 총리·뮌헨 나포",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-05",
+      "step_id": "1941-05-W2",
+      "date_badge": "1941.05 W2",
+      "spine_title": "U-110 나포·헤스 투항·블리츠 종막",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-05",
+      "step_id": "1941-05-W3",
+      "date_badge": "1941.05 W3",
+      "spine_title": "크레타 공수전 개막과 비스마르크 출격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-05",
+      "step_id": "1941-05-W4",
+      "date_badge": "1941.05 W4",
+      "spine_title": "비스마르크 격침·크레타 철수·비상사태",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-06",
+      "step_id": "1941-06-W1",
+      "date_badge": "1941.06 W1",
+      "spine_title": "크레타 종결·정치위원 명령·해군 해독",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-06",
+      "step_id": "1941-06-W2",
+      "date_badge": "1941.06 W2",
+      "spine_title": "시리아 침공·세인트제임스·타스 부인",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-06",
+      "step_id": "1941-06-W3",
+      "date_badge": "1941.06 W3",
+      "spine_title": "배틀액스 참패·다마스쿠스·침공 전야",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-06",
+      "step_id": "1941-06-W4",
+      "date_badge": "1941.06 W4",
+      "spine_title": "바르바로사 개전·스타브카·KV 전차 쇼크",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-06",
+      "step_id": "1941-06-W5",
+      "date_badge": "1941.06 W5",
+      "spine_title": "민스크 함락·소련 GKO·OSRD 창설",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-07",
+      "step_id": "1941-07-W1",
+      "date_badge": "1941.07 W1",
+      "spine_title": "일본 어전회의·스탈린 연설·아이슬란드",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-07",
+      "step_id": "1941-07-W2",
+      "date_badge": "1941.07 W2",
+      "spine_title": "스몰렌스크·영·소 협정·카츄샤 첫발",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-07",
+      "step_id": "1941-07-W3",
+      "date_badge": "1941.07 W3",
+      "spine_title": "지령 33호·MAUD 원폭·인도차이나",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-07",
+      "step_id": "1941-07-W4",
+      "date_badge": "1941.07 W4",
+      "spine_title": "대일 석유 금수·지령 34호·최종 해결책",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-08",
+      "step_id": "1941-08-W1",
+      "date_badge": "1941.08 W1",
+      "spine_title": "대일 석유 금수·우만 포위·갈렌 폭로",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-08",
+      "step_id": "1941-08-W2",
+      "date_badge": "1941.08 W2",
+      "spine_title": "대서양 헌장·미 1표 차 징병·우만 항복",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-08",
+      "step_id": "1941-08-W3",
+      "date_badge": "1941.08 W3",
+      "spine_title": "키예프 남하 확정·명령 270호·파비앵",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-08",
+      "step_id": "1941-08-W4",
+      "date_badge": "1941.08 W4",
+      "spine_title": "이란 침공·더비시 입항·카메네츠 학살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-09",
+      "step_id": "1941-09-W1",
+      "date_badge": "1941.09 W1",
+      "spine_title": "예르냐 해방·치클론 B·일본 어전회의",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-09",
+      "step_id": "1941-09-W2",
+      "date_badge": "1941.09 W2",
+      "spine_title": "레닌그라드 봉쇄·발견 즉시 발포·조르게",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-09",
+      "step_id": "1941-09-W3",
+      "date_badge": "1941.09 W3",
+      "spine_title": "키예프 함락·HX 150 호위·보복 명령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-09",
+      "step_id": "1941-09-W4",
+      "date_badge": "1941.09 W4",
+      "spine_title": "태풍 작전 개시·바비 야르·모스크바 회담",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-10",
+      "step_id": "1941-10-W1",
+      "date_badge": "1941.10 W1",
+      "spine_title": "뱌지마 포위·모스크바 의정서·조르게",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-10",
+      "step_id": "1941-10-W2",
+      "date_badge": "1941.10 W2",
+      "spine_title": "주코프 취임·미 원폭 승인·비르케나우",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-10",
+      "step_id": "1941-10-W3",
+      "date_badge": "1941.10 W3",
+      "spine_title": "모스크바 대공황·도조 내각·USS 커니",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-10",
+      "step_id": "1941-10-W4",
+      "date_badge": "1941.10 W4",
+      "spine_title": "루벤 제임스 침몰·오데사·군용기 2천기",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-11",
+      "step_id": "1941-11-W1",
+      "date_badge": "1941.11 W1",
+      "spine_title": "11·5 어전회의·붉은 광장·베우제츠",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-11",
+      "step_id": "1941-11-W2",
+      "date_badge": "1941.11 W2",
+      "spine_title": "중립법 해체·아크 로열 침몰·오르샤 회의",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-11",
+      "step_id": "1941-11-W3",
+      "date_badge": "1941.11 W3",
+      "spine_title": "태풍 2차 공세·크루세이더·바람 암호",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-11",
+      "step_id": "1941-11-W4",
+      "date_badge": "1941.11 W4",
+      "spine_title": "나구모 출격·헐 노트·로스토프 탈환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-12",
+      "step_id": "1941-12-W1",
+      "date_badge": "1941.12 W1",
+      "spine_title": "진주만 기습·모스크바 대반격·헤움노",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-12",
+      "step_id": "1941-12-W2",
+      "date_badge": "1941.12 W2",
+      "spine_title": "대미·대일 선전포고·말레이 해전·헤움노",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-12",
+      "step_id": "1941-12-W3",
+      "date_badge": "1941.12 W3",
+      "spine_title": "히틀러 친정·미 전시권한법·알렉산드리아",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1941-12",
+      "step_id": "1941-12-W4",
+      "date_badge": "1941.12 W4",
+      "spine_title": "아르카디아 회담·홍콩 함락·케르치 역습",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-01",
+      "step_id": "1942-01-W1",
+      "date_badge": "1942.01 W1",
+      "spine_title": "연합국 선언과 마닐라·창사 격전",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-01",
+      "step_id": "1942-01-W2",
+      "date_badge": "1942.01 W2",
+      "spine_title": "아르카디아 폐막과 미 동해안 U보트",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-01",
+      "step_id": "1942-01-W3",
+      "date_badge": "1942.01 W3",
+      "spine_title": "반제 회의·원폭 재가·롬멜 대반격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-01",
+      "step_id": "1942-01-W4",
+      "date_badge": "1942.01 W4",
+      "spine_title": "싱가포르 고립·미군 파병·샤크 전야",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-02",
+      "step_id": "1942-02-W1",
+      "date_badge": "1942.02 W1",
+      "spine_title": "마셜 기습·샤크 블랙아웃·압딘 사건",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-02",
+      "step_id": "1942-02-W2",
+      "date_badge": "1942.02 W2",
+      "spine_title": "케르베로스 돌파·슈페어 취임·지역폭격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-02",
+      "step_id": "1942-02-W3",
+      "date_badge": "1942.02 W3",
+      "spine_title": "싱가포르 항복·다윈 공습·EO 9066",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-02",
+      "step_id": "1942-02-W4",
+      "date_badge": "1942.02 W4",
+      "spine_title": "자바해 괴멸·상호원조협정·브뤼네발",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 6
+    },
+    {
+      "period_key": "1942-03",
+      "step_id": "1942-03-W1",
+      "date_badge": "1942.03 W1",
+      "spine_title": "자바·랑군 붕괴와 파리 르노 대공습",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-03",
+      "step_id": "1942-03-W2",
+      "date_badge": "1942.03 W2",
+      "spine_title": "자바 항복·맥아더 탈출·전구 3분할",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-03",
+      "step_id": "1942-03-W3",
+      "date_badge": "1942.03 W3",
+      "spine_title": "베우제츠·아우슈비츠 학살과 자우켈",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-03",
+      "step_id": "1942-03-W4",
+      "date_badge": "1942.03 W4",
+      "spine_title": "생나제르 강습·뤼베크 공습·인도양 출격",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-04",
+      "step_id": "1942-04-W1",
+      "date_badge": "1942.04 W1",
+      "spine_title": "청색작전·실론 공습·마셜 각서 승인",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-04",
+      "step_id": "1942-04-W2",
+      "date_badge": "1942.04 W2",
+      "spine_title": "바탄 항복·죽음의 행진·볼레로 합의",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-04",
+      "step_id": "1942-04-W3",
+      "date_badge": "1942.04 W3",
+      "spine_title": "두리틀 도쿄 공습·데먄스크 구원·WMC",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-04",
+      "step_id": "1942-04-W4",
+      "date_badge": "1942.04 W4",
+      "spine_title": "버마 로드 차단·로스토크·다우 대바닥",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-05",
+      "step_id": "1942-05-W1",
+      "date_badge": "1942.05 W1",
+      "spine_title": "산호해 개막·코레히도르 항복·소비보르",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-05",
+      "step_id": "1942-05-W2",
+      "date_badge": "1942.05 W2",
+      "spine_title": "산호해 결전·케르치·분트 보고서 발송",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-05",
+      "step_id": "1942-05-W3",
+      "date_badge": "1942.05 W3",
+      "spine_title": "케르치 궤멸·AF 담수 기만·몰로토프",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-05",
+      "step_id": "1942-05-W4",
+      "date_badge": "1942.05 W4",
+      "spine_title": "하르코프·쾰른 1천기·하이드리히 암살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-06",
+      "step_id": "1942-06-W1",
+      "date_badge": "1942.06 W1",
+      "spine_title": "미드웨이 대승·하이드리히 사망·세바스토폴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-06",
+      "step_id": "1942-06-W2",
+      "date_badge": "1942.06 W2",
+      "spine_title": "가잘라 붕괴·리디체 학살·A-4 첫 발사",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-06",
+      "step_id": "1942-06-W3",
+      "date_badge": "1942.06 W3",
+      "spine_title": "토브루크 함락·맨해튼 출범·프라하 혈전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-06",
+      "step_id": "1942-06-W4",
+      "date_badge": "1942.06 W4",
+      "spine_title": "청색작전·엘 알라메인·아이젠하워 취임",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-07",
+      "step_id": "1942-07-W1",
+      "date_badge": "1942.07 W1",
+      "spine_title": "엘 알라메인 저지·세바스토폴·PQ 17",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-07",
+      "step_id": "1942-07-W2",
+      "date_badge": "1942.07 W2",
+      "spine_title": "스탈린그라드 창설·유럽 우선·유제푸프",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-07",
+      "step_id": "1942-07-W3",
+      "date_badge": "1942.07 W3",
+      "spine_title": "스탈린그라드 개막·벨 디브·Me 262",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-07",
+      "step_id": "1942-07-W4",
+      "date_badge": "1942.07 W4",
+      "spine_title": "명령 227호·토치 확정·트레블링카",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-08",
+      "step_id": "1942-08-W1",
+      "date_badge": "1942.08 W1",
+      "spine_title": "과달카날 상륙·몽고메리 발탁·코르차크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-08",
+      "step_id": "1942-08-W2",
+      "date_badge": "1942.08 W2",
+      "spine_title": "사보섬 참패·인도 봉기·모스크바 회담",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-08",
+      "step_id": "1942-08-W3",
+      "date_badge": "1942.08 W3",
+      "spine_title": "디에프 참패·테나루 완승·오하이오 입항",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-08",
+      "step_id": "1942-08-W4",
+      "date_badge": "1942.08 W4",
+      "spine_title": "스탈린그라드 공습·동부 솔로몬·알람 할파",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-09",
+      "step_id": "1942-09-W1",
+      "date_badge": "1942.09 W1",
+      "spine_title": "알람 할파 완승·밀른만 격퇴·토치 확정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-09",
+      "step_id": "1942-09-W2",
+      "date_badge": "1942.09 W2",
+      "spine_title": "에드슨 능선·스탈린그라드 시가전·플루토늄",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-09",
+      "step_id": "1942-09-W3",
+      "date_badge": "1942.09 W3",
+      "spine_title": "와스프 침몰·그로브스 임명·바르샤바 종결",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-09",
+      "step_id": "1942-09-W4",
+      "date_badge": "1942.09 W4",
+      "spine_title": "톤수전 골든크로스·할더 해임·코코다 반격",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-10",
+      "step_id": "1942-10-W1",
+      "date_badge": "1942.10 W1",
+      "spine_title": "A-4 우주 돌파·경제안정법·스탈린그라드",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-10",
+      "step_id": "1942-10-W2",
+      "date_badge": "1942.10 W2",
+      "spine_title": "에스페란스 첫승·트랙터 공장·단일지휘제",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-10",
+      "step_id": "1942-10-W3",
+      "date_badge": "1942.10 W3",
+      "spine_title": "홀시 취임·오펜하이머 선임·특공대 사살령",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-10",
+      "step_id": "1942-10-W4",
+      "date_badge": "1942.10 W4",
+      "spine_title": "제2차 엘 알라메인·산타크루즈·U-559",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-11",
+      "step_id": "1942-11-W1",
+      "date_badge": "1942.11 W1",
+      "spine_title": "엘 알라메인 완승·코코다·미 중간선거",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-11",
+      "step_id": "1942-11-W2",
+      "date_badge": "1942.11 W2",
+      "spine_title": "토치 상륙·과달카날 해전·안톤 작전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-11",
+      "step_id": "1942-11-W3",
+      "date_badge": "1942.11 W3",
+      "spine_title": "천왕성 작전 개막·과달카날 완승·CP-1",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-11",
+      "step_id": "1942-11-W4",
+      "date_badge": "1942.11 W4",
+      "spine_title": "스탈린그라드 포위·툴롱 자침·도나우호",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-12",
+      "step_id": "1942-12-W1",
+      "date_badge": "1942.12 W1",
+      "spine_title": "CP-1 임계 성공·베버리지·테부르바",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-12",
+      "step_id": "1942-12-W2",
+      "date_badge": "1942.12 W2",
+      "spine_title": "샤크 암호 돌파·겨울폭풍·라친스키 각서",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-12",
+      "step_id": "1942-12-W3",
+      "date_badge": "1942.12 W3",
+      "spine_title": "소토성 작전·연합국 공동선언·아우슈비츠령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1942-12",
+      "step_id": "1942-12-W4",
+      "date_badge": "1942.12 W4",
+      "spine_title": "타친스카야·바렌츠해·과달카날 포기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-01",
+      "step_id": "1943-01-W1",
+      "date_badge": "1943.01 W1",
+      "spine_title": "코카서스 철수와 부나 함락·해군 파국",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-01",
+      "step_id": "1943-01-W2",
+      "date_badge": "1943.01 W2",
+      "spine_title": "링·불꽃 공세와 카사블랑카 회담 개막",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-01",
+      "step_id": "1943-01-W3",
+      "date_badge": "1943.01 W3",
+      "spine_title": "레닌그라드 봉쇄 돌파와 허스키 합의",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-01",
+      "step_id": "1943-01-W4",
+      "date_badge": "1943.01 W4",
+      "spine_title": "파울루스 항복, 트리폴리·무조건 항복",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-02",
+      "step_id": "1943-02-W1",
+      "date_badge": "1943.02 W1",
+      "spine_title": "스탈린그라드 완승과 과달카날 철수",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-02",
+      "step_id": "1943-02-W2",
+      "date_badge": "1943.02 W2",
+      "spine_title": "로스토프 해방과 시디 부 지드 참패",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-02",
+      "step_id": "1943-02-W3",
+      "date_badge": "1943.02 W3",
+      "spine_title": "카세린 돌파·하르코프 역습과 총력전 연설",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-02",
+      "step_id": "1943-02-W4",
+      "date_badge": "1943.02 W4",
+      "spine_title": "카세린 수복, 백장미 순국·베모르크 폭파",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-03",
+      "step_id": "1943-03-W1",
+      "date_badge": "1943.03 W1",
+      "spine_title": "비스마르크해·메데닌 완승과 루르 전투",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-03",
+      "step_id": "1943-03-W2",
+      "date_badge": "1943.03 W2",
+      "spine_title": "롬멜 귀국, 암살 미수와 불가리아 구출",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-03",
+      "step_id": "1943-03-W3",
+      "date_badge": "1943.03 W3",
+      "spine_title": "대서양 최대 위기와 하르코프 재함락",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-03",
+      "step_id": "1943-03-W4",
+      "date_badge": "1943.03 W4",
+      "spine_title": "엘 게타르·마레트 돌파와 하틴 학살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-04",
+      "step_id": "1943-04-W1",
+      "date_badge": "1943.04 W1",
+      "spine_title": "와디 아카리트·미영 합류와 이호 작전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-04",
+      "step_id": "1943-04-W2",
+      "date_badge": "1943.04 W2",
+      "spine_title": "카틴 숲 폭로, 야마모토 해독·쿠르스크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-04",
+      "step_id": "1943-04-W3",
+      "date_badge": "1943.04 W3",
+      "spine_title": "야마모토 격추·바르샤바 봉기·성채 명령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-04",
+      "step_id": "1943-04-W4",
+      "date_badge": "1943.04 W4",
+      "spine_title": "불칸 공세, 소-폴 단교·민스미트 투하",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-05",
+      "step_id": "1943-05-W1",
+      "date_badge": "1943.05 W1",
+      "spine_title": "튀니스·비제르테 해방과 ONS 5 반전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-05",
+      "step_id": "1943-05-W2",
+      "date_badge": "1943.05 W2",
+      "spine_title": "튀니지 대항복, 트라이던트·아투 상륙",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-05",
+      "step_id": "1943-05-W3",
+      "date_badge": "1943.05 W3",
+      "spine_title": "댐버스터즈·SC 130·코민테른 해산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-05",
+      "step_id": "1943-05-W4",
+      "date_badge": "1943.05 W4",
+      "spine_title": "검은 5월 종결, 아투 탈환·CNR 창립",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-06",
+      "step_id": "1943-06-W1",
+      "date_badge": "1943.06 W1",
+      "spine_title": "알제 CFLN·어시 완승·아르헨 정변",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-06",
+      "step_id": "1943-06-W2",
+      "date_badge": "1943.06 W2",
+      "spine_title": "판텔레리아 항복·무쓰 폭침과 포인트블랭크",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-06",
+      "step_id": "1943-06-W3",
+      "date_badge": "1943.06 W3",
+      "spine_title": "수체스카 탈출, 장 물랭 체포·디트로이트",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-06",
+      "step_id": "1943-06-W4",
+      "date_badge": "1943.06 W4",
+      "spine_title": "카트휠 개막, 루르 대단원·로베츠키 체포",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-07",
+      "step_id": "1943-07-W1",
+      "date_badge": "1943.07 W1",
+      "spine_title": "쿠르스크 개전, 시코르스키·쿨라만 해전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-07",
+      "step_id": "1943-07-W2",
+      "date_badge": "1943.07 W2",
+      "spine_title": "시칠리아 상륙·프로호로프카·성채 취소",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-07",
+      "step_id": "1943-07-W3",
+      "date_badge": "1943.07 W3",
+      "spine_title": "로마 대공습·펠트레 결렬·윈도우 승인",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-07",
+      "step_id": "1943-07-W4",
+      "date_badge": "1943.07 W4",
+      "spine_title": "무솔리니 실각, 함부르크 화염·팔레르모",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-08",
+      "step_id": "1943-08-W1",
+      "date_badge": "1943.08 W1",
+      "spine_title": "오룔·벨고로드 해방과 플로이에슈티 강습",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-08",
+      "step_id": "1943-08-W2",
+      "date_badge": "1943.08 W2",
+      "spine_title": "퀘벡 회담, 메시나 철수·돈바스 공세",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-08",
+      "step_id": "1943-08-W3",
+      "date_badge": "1943.08 W3",
+      "spine_title": "시칠리아 해방, 페네뮌데·퀘벡 핵협정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-08",
+      "step_id": "1943-08-W4",
+      "date_badge": "1943.08 W4",
+      "spine_title": "하르코프 해방, Hs 293·덴마크 계엄",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-09",
+      "step_id": "1943-09-W1",
+      "date_badge": "1943.09 W1",
+      "spine_title": "이탈리아 상륙·카시빌레 항복·라에 공세",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-09",
+      "step_id": "1943-09-W2",
+      "date_badge": "1943.09 W2",
+      "spine_title": "이탈리아 항복·살레르노·무솔리니 구출",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-09",
+      "step_id": "1943-09-W3",
+      "date_badge": "1943.09 W3",
+      "spine_title": "드네프르 도하, 살레르노 합류·라에 해방",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-09",
+      "step_id": "1943-09-W4",
+      "date_badge": "1943.09 W4",
+      "spine_title": "티르피츠 대파, 나폴리 봉기·절대국방권",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-10",
+      "step_id": "1943-10-W1",
+      "date_badge": "1943.10 W1",
+      "spine_title": "나폴리·코르시카 해방과 덴마크 구출",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-10",
+      "step_id": "1943-10-W2",
+      "date_badge": "1943.10 W2",
+      "spine_title": "검은 목요일, 소비보르 봉기·자포로제",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-10",
+      "step_id": "1943-10-W3",
+      "date_badge": "1943.10 W3",
+      "spine_title": "모스크바 회담, 로마 게토·스트렙토마이신",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-10",
+      "step_id": "1943-10-W4",
+      "date_badge": "1943.10 W4",
+      "spine_title": "모스크바 선언, 크림 봉쇄·카셀 화염폭풍",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-11",
+      "step_id": "1943-11-W1",
+      "date_badge": "1943.11 W1",
+      "spine_title": "키예프 해방, 부건빌 상륙·수확제 학살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-11",
+      "step_id": "1943-11-W2",
+      "date_badge": "1943.11 W2",
+      "spine_title": "UNRRA 창설·라바울 2차·레바논 위기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-11",
+      "step_id": "1943-11-W3",
+      "date_badge": "1943.11 W3",
+      "spine_title": "타라와 혈전, 베를린 전투·카이로 집결",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-11",
+      "step_id": "1943-11-W4",
+      "date_badge": "1943.11 W4",
+      "spine_title": "카이로·테헤란 회담, 타라와 점령·야이체",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-12",
+      "step_id": "1943-12-W1",
+      "date_badge": "1943.12 W1",
+      "spine_title": "테헤란 폐막·바리 항 참사·학도출진",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-12",
+      "step_id": "1943-12-W2",
+      "date_badge": "1943.12 W2",
+      "spine_title": "창더 재탈환, P-51B 호위·칼라브리타",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-12",
+      "step_id": "1943-12-W3",
+      "date_badge": "1943.12 W3",
+      "spine_title": "하르코프 전범재판·오르토나·매그너슨법",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1943-12",
+      "step_id": "1943-12-W4",
+      "date_badge": "1943.12 W4",
+      "spine_title": "샤른호르스트 격침·SHAEF·콜로서스",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-01",
+      "step_id": "1944-01-W1",
+      "date_badge": "1944.01 W1",
+      "spine_title": "구 폴란드 국경 돌파와 사이도르 상륙",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-01",
+      "step_id": "1944-01-W2",
+      "date_badge": "1944.01 W2",
+      "spine_title": "레닌그라드 대공세와 베로나 처형",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-01",
+      "step_id": "1944-01-W3",
+      "date_badge": "1944.01 W3",
+      "spine_title": "노브고로드 해방과 콜로서스 도착",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-01",
+      "step_id": "1944-01-W4",
+      "date_badge": "1944.01 W4",
+      "spine_title": "레닌그라드 완전 해방과 콰잘레인 상륙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-02",
+      "step_id": "1944-02-W1",
+      "date_badge": "1944.02 W1",
+      "spine_title": "마셜 제도 완승과 콜로서스 실전 해독",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-02",
+      "step_id": "1944-02-W2",
+      "date_badge": "1944.02 W2",
+      "spine_title": "니코폴·루가 해방과 아브베어 해체",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-02",
+      "step_id": "1944-02-W3",
+      "date_badge": "1944.02 W3",
+      "spine_title": "트루크 대공습, 몬테 카시노와 빅 위크",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-02",
+      "step_id": "1944-02-W4",
+      "date_badge": "1944.02 W4",
+      "spine_title": "빅 위크 완결, 행정 박스 완승과 렌틸",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-03",
+      "step_id": "1944-03-W1",
+      "date_badge": "1944.03 W1",
+      "spine_title": "우크라이나 춘계 공세·베를린 주간 공습",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-03",
+      "step_id": "1944-03-W2",
+      "date_badge": "1944.03 W2",
+      "spine_title": "우만·헤르손 해방과 베를린 주간 연타",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-03",
+      "step_id": "1944-03-W3",
+      "date_badge": "1944.03 W3",
+      "spine_title": "독일 헝가리 점령, 임팔 공세와 베수비오",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-03",
+      "step_id": "1944-03-W4",
+      "date_badge": "1944.03 W4",
+      "spine_title": "프루트 강 도달·뉘른베르크·을사건",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-04",
+      "step_id": "1944-04-W1",
+      "date_badge": "1944.04 W1",
+      "spine_title": "티르피츠 공습·코히마 개막·브르바 탈출",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-04",
+      "step_id": "1944-04-W2",
+      "date_badge": "1944.04 W2",
+      "spine_title": "크림 반도 석권, 교통 계획과 크롬 압박",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-04",
+      "step_id": "1944-04-W3",
+      "date_badge": "1944.04 W3",
+      "spine_title": "이치고 작전 개막, 외교 봉쇄와 봄베이",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-04",
+      "step_id": "1944-04-W4",
+      "date_badge": "1944.04 W4",
+      "spine_title": "홀란디아 대도약·IMF 성명·타이거 참극",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-05",
+      "step_id": "1944-05-W1",
+      "date_badge": "1944.05 W1",
+      "spine_title": "사푼 고지 돌파·아-고 작전·간디 석방",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-05",
+      "step_id": "1944-05-W2",
+      "date_badge": "1944.05 W2",
+      "spine_title": "세바스토폴 해방·석유 캠페인·크림 추방",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-05",
+      "step_id": "1944-05-W3",
+      "date_badge": "1944.05 W3",
+      "spine_title": "몬테 카시노 함락·헝가리 유대인 이송",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-05",
+      "step_id": "1944-05-W4",
+      "date_badge": "1944.05 W4",
+      "spine_title": "안치오 대돌파·비아크 상륙·브레턴우즈",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-06",
+      "step_id": "1944-06-W1",
+      "date_badge": "1944.06 W1",
+      "spine_title": "노르망디 D-Day 개막과 로마 해방",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-06",
+      "step_id": "1944-06-W2",
+      "date_badge": "1944.06 W2",
+      "spine_title": "카랑탕 연결·마리아나 공습·오라두르",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-06",
+      "step_id": "1944-06-W3",
+      "date_badge": "1944.06 W3",
+      "spine_title": "사이판 상륙·필리핀해 해전·6월 대폭풍",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-06",
+      "step_id": "1944-06-W4",
+      "date_badge": "1944.06 W4",
+      "spine_title": "바그라티온 대개막과 셰르부르 함락",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-07",
+      "step_id": "1944-07-W1",
+      "date_badge": "1944.07 W1",
+      "spine_title": "민스크 해방·브레턴우즈 개막·이송 중단",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-07",
+      "step_id": "1944-07-W2",
+      "date_badge": "1944.07 W2",
+      "spine_title": "사이판 점령·캉 북부 확보·발렌베리 부임",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-07",
+      "step_id": "1944-07-W3",
+      "date_badge": "1944.07 W3",
+      "spine_title": "히틀러 암살 미수·생로 함락·괌 상륙",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-07",
+      "step_id": "1944-07-W4",
+      "date_badge": "1944.07 W4",
+      "spine_title": "코브라 대돌파·브레턴우즈·마이다네크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-08",
+      "step_id": "1944-08-W1",
+      "date_badge": "1944.08 W1",
+      "spine_title": "바르샤바 봉기·패튼 제3군·볼라 대학살",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-08",
+      "step_id": "1944-08-W2",
+      "date_badge": "1944.08 W2",
+      "spine_title": "팔레즈 협공·괌 탈환·플루토 송유관 개통",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-08",
+      "step_id": "1944-08-W3",
+      "date_badge": "1944.08 W3",
+      "spine_title": "드래군 상륙·파리 총봉기·야시-키시뇨프",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1944-08",
+      "step_id": "1944-08-W4",
+      "date_badge": "1944.08 W4",
+      "spine_title": "파리 해방·루마니아 전향·슬로바키아 봉기",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-09",
+      "step_id": "1944-09-W1",
+      "date_badge": "1944.09 W1",
+      "spine_title": "브뤼셀·앤트워프 해방과 안네 프랑크 이송",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-09",
+      "step_id": "1944-09-W2",
+      "date_badge": "1944.09 W2",
+      "spine_title": "독일 본토 돌파·V-2 타격·2차 퀘벡",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-09",
+      "step_id": "1944-09-W3",
+      "date_badge": "1944.09 W3",
+      "spine_title": "마켓 가든 개막·펠렐리우·하이드 파크",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-09",
+      "step_id": "1944-09-W4",
+      "date_badge": "1944.09 W4",
+      "spine_title": "아른험 철수·울리시 점령·마르차보토 학살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-10",
+      "step_id": "1944-10-W1",
+      "date_badge": "1944.10 W1",
+      "spine_title": "바르샤바 항복·셸데 전투·덤바턴 오크스",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-10",
+      "step_id": "1944-10-W2",
+      "date_badge": "1944.10 W2",
+      "spine_title": "백분율 협정·대만 항공전·롬멜 자살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-10",
+      "step_id": "1944-10-W3",
+      "date_badge": "1944.10 W3",
+      "spine_title": "레이테 상륙·아헨 함락·판처파우스트",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-10",
+      "step_id": "1944-10-W4",
+      "date_badge": "1944.10 W4",
+      "spine_title": "레이테 만 해전·프랑스 승인·아리산마루",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-11",
+      "step_id": "1944-11-W1",
+      "date_badge": "1944.11 W1",
+      "spine_title": "루스벨트 4선·발헤런 상륙·가스실 중단",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-11",
+      "step_id": "1944-11-W2",
+      "date_badge": "1944.11 W2",
+      "spine_title": "티르피츠 격침·셸데 승전·오르모크 해전",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-11",
+      "step_id": "1944-11-W3",
+      "date_badge": "1944.11 W3",
+      "spine_title": "퀸 작전·라인 강 도달·전함 곤고 격침",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-11",
+      "step_id": "1944-11-W4",
+      "date_badge": "1944.11 W4",
+      "spine_title": "앤트워프 개항·도쿄 첫 폭격·시나노 침몰",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-12",
+      "step_id": "1944-12-W1",
+      "date_badge": "1944.12 W1",
+      "spine_title": "그리스 내전·시카고 협약·도난카이 지진",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-12",
+      "step_id": "1944-12-W2",
+      "date_badge": "1944.12 W2",
+      "spine_title": "프·소 동맹·미 5성 원수·팔라완 학살",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-12",
+      "step_id": "1944-12-W3",
+      "date_badge": "1944.12 W3",
+      "spine_title": "벌지 전투 기습·태풍 코브라·코레마츠",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1944-12",
+      "step_id": "1944-12-W4",
+      "date_badge": "1944.12 W4",
+      "spine_title": "바스토뉴 구출·부다페스트·1944 결산",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-01",
+      "step_id": "1945-01-W1",
+      "date_badge": "1945.01 W1",
+      "spine_title": "보덴플라테 자멸과 루블린 단독 승인",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-01",
+      "step_id": "1945-01-W2",
+      "date_badge": "1945.01 W2",
+      "spine_title": "비스와-오데르 폭발과 루손 상륙 성공",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-01",
+      "step_id": "1945-01-W3",
+      "date_badge": "1945.01 W3",
+      "spine_title": "바르샤바 해방, 죽음의 행진과 4선 취임",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-01",
+      "step_id": "1945-01-W4",
+      "date_badge": "1945.01 W4",
+      "spine_title": "아우슈비츠 해방·오데르 도달·구스틀로프",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-02",
+      "step_id": "1945-02-W1",
+      "date_badge": "1945.02 W1",
+      "spine_title": "얄타 회담 개막, 마닐라 전투와 콜마르",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 7
+    },
+    {
+      "period_key": "1945-02",
+      "step_id": "1945-02-W2",
+      "date_badge": "1945.02 W2",
+      "spine_title": "얄타 폐막, 부다페스트 함락과 드레스덴",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-02",
+      "step_id": "1945-02-W3",
+      "date_badge": "1945.02 W3",
+      "spine_title": "이오지마 상륙, 도쿄 공습과 원폭 설계",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-02",
+      "step_id": "1945-02-W4",
+      "date_badge": "1945.02 W4",
+      "spine_title": "수리바치 성조기, 그레네이드와 포르츠하임",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-03",
+      "step_id": "1945-03-W1",
+      "date_badge": "1945.03 W1",
+      "spine_title": "레마겐 철교 탈취, 마닐라 종결과 쾰른",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-03",
+      "step_id": "1945-03-W2",
+      "date_badge": "1945.03 W2",
+      "spine_title": "도쿄 대공습, 명호 작전과 그랜드 슬램",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-03",
+      "step_id": "1945-03-W3",
+      "date_badge": "1945.03 W3",
+      "spine_title": "네로 명령, 빈 대공세와 USS 프랭클린",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-03",
+      "step_id": "1945-03-W4",
+      "date_badge": "1945.03 W4",
+      "spine_title": "라인 강 전면 도하, 이오지마와 단치히",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-04",
+      "step_id": "1945-04-W1",
+      "date_badge": "1945.04 W1",
+      "spine_title": "오키나와 상륙, 야마토 침몰과 루르 포위",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-04",
+      "step_id": "1945-04-W2",
+      "date_badge": "1945.04 W2",
+      "spine_title": "루스벨트 급서, 빈 함락과 부헨발트 해방",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-04",
+      "step_id": "1945-04-W3",
+      "date_badge": "1945.04 W3",
+      "spine_title": "베를린 공세, 루르 항복과 베르겐-벨젠",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 9
+    },
+    {
+      "period_key": "1945-04",
+      "step_id": "1945-04-W4",
+      "date_badge": "1945.04 W4",
+      "spine_title": "히틀러 자결·무솔리니 처형과 유엔 창립",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-05",
+      "step_id": "1945-05-W1",
+      "date_badge": "1945.05 W1",
+      "spine_title": "베를린 함락·랭스 무조건 항복과 랑군",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-05",
+      "step_id": "1945-05-W2",
+      "date_badge": "1945.05 W2",
+      "spine_title": "VE-Day·철의 장막과 원폭 표적 선정",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-05",
+      "step_id": "1945-05-W3",
+      "date_badge": "1945.05 W3",
+      "spine_title": "하구로 격침·블라이부르크와 U-234",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-05",
+      "step_id": "1945-05-W4",
+      "date_badge": "1945.05 W4",
+      "spine_title": "히믈러 자결·다운폴 지령·도쿄 최후 소각",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-05",
+      "step_id": "1945-05-W5",
+      "date_badge": "1945.05 W5",
+      "spine_title": "슈리성 함락·원폭 무경고 권고·레반트",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-06",
+      "step_id": "1945-06-W1",
+      "date_badge": "1945.06 W1",
+      "spine_title": "베를린 선언·유엔 거부권·간사이 소각",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-06",
+      "step_id": "1945-06-W2",
+      "date_badge": "1945.06 W2",
+      "spine_title": "버크너 전사·올림픽 승인·프랑크 보고서",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-06",
+      "step_id": "1945-06-W3",
+      "date_badge": "1945.06 W3",
+      "spine_title": "오키나와 종결·유엔 헌장 서명·천황 전환",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-07",
+      "step_id": "1945-07-W1",
+      "date_badge": "1945.07 W1",
+      "spine_title": "서방군 베를린 진주·발릭파판·영국 총선",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-07",
+      "step_id": "1945-07-W2",
+      "date_badge": "1945.07 W2",
+      "spine_title": "트리니티 핵실험·포츠담 개막·본토 포격",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-07",
+      "step_id": "1945-07-W3",
+      "date_badge": "1945.07 W3",
+      "spine_title": "포츠담 선언·애틀리 압승·원폭 투하 지령",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-08",
+      "step_id": "1945-08-W1",
+      "date_badge": "1945.08 W1",
+      "spine_title": "히로시마·나가사키 원폭·소련 만주 공세",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-08",
+      "step_id": "1945-08-W2",
+      "date_badge": "1945.08 W2",
+      "spine_title": "일본 무조건 항복·한국 광복·38선 분할",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-08",
+      "step_id": "1945-08-W3",
+      "date_badge": "1945.08 W3",
+      "spine_title": "맥아더 일본 진주·무기대여 종료·충칭",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-09",
+      "step_id": "1945-09-W1",
+      "date_badge": "1945.09 W1",
+      "spine_title": "미주리호 항복 조인·남한 미군정·구젠코",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-09",
+      "step_id": "1945-09-W2",
+      "date_badge": "1945.09 W2",
+      "spine_title": "천황·맥아더 회동·사이공 충돌·벨젠 재판",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-10",
+      "step_id": "1945-10-W1",
+      "date_badge": "1945.10 W1",
+      "spine_title": "런던 결렬·일본 5대 개혁과 쌍십협정",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-10",
+      "step_id": "1945-10-W2",
+      "date_badge": "1945.10 W2",
+      "spine_title": "유엔 공식 창설·이승만 귀국·수라바야",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-11",
+      "step_id": "1945-11-W1",
+      "date_badge": "1945.11 W1",
+      "spine_title": "수라바야 전면전·워싱턴 선언·재벌 해체",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-11",
+      "step_id": "1945-11-W2",
+      "date_badge": "1945.11 W2",
+      "spine_title": "뉘른베르크 개막·유네스코 채택·김구 귀국",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-12",
+      "step_id": "1945-12-W1",
+      "date_badge": "1945.12 W1",
+      "spine_title": "전범 사형·미·영 차관과 유엔 본부 미국",
+      "photo_status": "pending_fetch",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "1945-12",
+      "step_id": "1945-12-W2",
+      "date_badge": "1945.12 W2",
+      "spine_title": "모스크바 3상회의·반탁운동·IMF 출범",
+      "photo_status": "auto_fetched",
+      "tier3_count": 3,
+      "tier12_count": 8
+    },
+    {
+      "period_key": "EPILOGUE",
+      "step_id": "POST-01-S1",
+      "date_badge": "1945–1955",
+      "spine_title": "유럽 국경 확정과 파리 평화조약",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 3
+    },
+    {
+      "period_key": "EPILOGUE",
+      "step_id": "POST-01-S2",
+      "date_badge": "1945–1952",
+      "spine_title": "일본 제국 해체와 대일 강화조약",
+      "photo_status": "pending_fetch",
+      "tier3_count": 1,
+      "tier12_count": 1
+    },
+    {
+      "period_key": "EPILOGUE",
+      "step_id": "POST-01-S3",
+      "date_badge": "1945–1949",
+      "spine_title": "뉘른베르크 · 도쿄 전범 재판",
+      "photo_status": "auto_fetched",
+      "tier3_count": 2,
+      "tier12_count": 0
+    },
+    {
+      "period_key": "EPILOGUE",
+      "step_id": "POST-01-S4",
+      "date_badge": "1945–1956",
+      "spine_title": "포로 송환 · 실향민 · 독일계 이주",
+      "photo_status": "pending_fetch",
+      "tier3_count": 1,
+      "tier12_count": 2
+    },
+    {
+      "period_key": "EPILOGUE",
+      "step_id": "POST-01-S5",
+      "date_badge": "1945–1990",
+      "spine_title": "전쟁 배상과 국제법적 최종 청산",
+      "photo_status": "pending_fetch",
+      "tier3_count": 1,
+      "tier12_count": 1
+    }
+  ]
 }

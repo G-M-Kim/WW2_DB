@@ -767,3 +767,106 @@ def test_real_repository_track_a_125_docs_hard_gate():
                 assert (ev.get("title") or "").strip(), f"Empty title in {dpath.name}: {ev.get('event_id')}"
 
 
+# ---------------------------------------------------------------------------
+# 5. Track A Curations 100% Validation, Backlinks, Verified Photo Lock & Timeline Build
+# ---------------------------------------------------------------------------
+
+def test_timeline_photos_verified_lock_preserved(tmp_path: Path):
+    """Ensure media/timeline_photos.yaml entries with status: verified are NEVER overwritten or deleted."""
+    from pipelines.track_a.fetch_timeline_photos import (
+        fetch_all_timeline_photos,
+        load_existing_timeline_photos,
+        write_timeline_photos_yaml,
+    )
+
+    repo = tmp_path / "repo"
+    ensure_workspace_dirs(repo)
+    cur_dir = repo / "curated" / "track_a" / "timeline_v2" / "1936"
+    cur_dir.mkdir(parents=True, exist_ok=True)
+    (cur_dir / "timeline_curation_1936-06_v2.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.0",
+                "doc_id": "1936-06",
+                "steps": [
+                    {
+                        "step_id": "1936-06-W1",
+                        "date_badge": "1936.06 W1",
+                        "spine_title": "테스트 주간",
+                        "theaters": ["유럽"],
+                        "media": {"status": "pending_fetch", "search_keywords": ["Leon Blum 1936"]},
+                        "featured_tier3": [],
+                        "accordion_tier12": [],
+                    }
+                ],
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    locked_entry = {
+        "1936-06-W1": {
+            "doc_id": "1936-06",
+            "date_badge": "1936.06 W1",
+            "spine_title": "테스트 주간",
+            "status": "verified",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/verified_sample.jpg",
+            "source_page_url": "https://commons.wikimedia.org/wiki/File:Verified.jpg",
+            "archive_id": "File:Verified.jpg",
+            "credit": "Curator",
+            "license": "Public Domain",
+            "caption": "Locked caption",
+        }
+    }
+    write_timeline_photos_yaml(locked_entry, repo / "media" / "timeline_photos.yaml")
+
+    res = fetch_all_timeline_photos(repo_root=repo, dry_run=True)
+    assert res["verified_kept"] == 1
+    after = load_existing_timeline_photos(repo / "media" / "timeline_photos.yaml")
+    assert after["1936-06-W1"] == locked_entry["1936-06-W1"]
+
+
+def test_live_markdown_edit_propagates_to_timeline_bundle(tmp_path: Path):
+    """Verify direct edits to content/track_a_timeline/*.md propagate automatically into timeline JSON."""
+    from web.timeline.build_timeline import parse_live_markdown_events
+
+    md_path = tmp_path / "1936-06.md"
+    md_path.write_text(
+        '<a id="evt-1936-06-04-07"></a>\n'
+        "#### [1936-06-04] 프랑스 블룸 내각\n"
+        "- **날짜·지역:** 1936-06-04 파리\n"
+        "- **사건명:** 프랑스 블룸 내각 출범\n"
+        "- **배경 및 원인:** 수정된 최신 배경 서술 [참조: FR_08-political-personnel]\n"
+        "- **결과:** 최신 결과 문장\n",
+        encoding="utf-8",
+    )
+    parsed = parse_live_markdown_events(md_path)
+    assert "evt-1936-06-04-07" in parsed
+    assert "수정된 최신 배경 서술" in parsed["evt-1936-06-04-07"]["background"]
+    assert parsed["evt-1936-06-04-07"]["result"] == "최신 결과 문장"
+
+
+def test_real_repository_122_curations_backlinks_and_timeline_dist():
+    """Verify all 122 curations pass 100% ID check, backlinks link A<->B, and timeline dist is complete."""
+    from pipelines.track_a.validate_all_curations import validate_all_curations
+    from web.timeline.build_timeline import build_timeline_site
+
+    rep = validate_all_curations(REPO_ROOT, write_report=False)
+    assert rep["all_pass"] is True
+    assert rep["pass_curations"] == 122
+    assert rep["summary"]["total_source_events"] == 4683
+    assert rep["summary"]["min_coverage_pct"] == 100.0
+    assert rep["summary"]["total_missing_ids"] == 0
+    assert rep["summary"]["total_fabricated_ids"] == 0
+
+    bl = json.loads((REPO_ROOT / "dist_data" / "backlinks.json").read_text(encoding="utf-8"))
+    assert bl["stats"]["track_a_events_with_b_refs"] > 1000
+    assert bl["stats"]["track_b_docs_referenced_by_a"] > 50
+
+    tl_res = build_timeline_site(REPO_ROOT, check_only=True, refresh_backlinks=False)
+    assert tl_res["periods"] == 122
+    assert tl_res["steps"] == 483
+
+
+
