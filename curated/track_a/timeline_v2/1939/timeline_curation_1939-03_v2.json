@@ -1,0 +1,847 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-03",
+  "source_doc_path": "content/track_a_timeline/1939/1939-03.md",
+  "source_digest_sha256": "0c6c8688ffd31430",
+  "generated_at": "2026-12-29T14:17:31Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 14,
+      "tier_1": 10
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-03-W1",
+      "granularity": "week",
+      "date_badge": "1939.03 W1",
+      "date_range": "1939-03-01 ~ 1939-03-07",
+      "start_date": "1939-03-01",
+      "end_date": "1939-03-07",
+      "spine_title": "2차 중성자 관측과 스페인 공화파 내전",
+      "theaters": [
+        "유럽",
+        "북아프리카",
+        "중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 3월 2일 교황 비오 12세 선출과 3월 3일 컬럼비아대 실라르드·진의 우라늄 핵분열 2차 중성자 최초 관측.",
+        "recommended_subject": "1939년 3월 2일 교황 비오 12세 선출, 컬럼비아대 레오 실라르드 연구 또는 스페인 카사도 쿠데타",
+        "search_keywords": [
+          "Pope Pius XII election March 1939",
+          "Leo Szilard Columbia University 1939",
+          "Segismundo Casado Madrid March 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-03-002",
+          "date": "1939-03-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "교황 비오 12세 선출·페탱 주스페인 대사 임명 및 베를린-슬로바키아 비밀 접촉",
+          "summary": "3월 2일 교황 비오 12세(에우제니오 파첼리)가 선출되며 전쟁 전야 바티칸 외교가 '신중한 중재와 침묵 외교' 기조로 전환되었고, 같은 날 프랑스 필리프 페탱 원수가 주스페인 대사에 임명되었다. 3월 1일 본격화된 베를린-슬로바키아 분리 비밀 접촉은 불과 1주일 뒤 뮌헨 협정의 완전 파기와 프라하 점령으로 직결되었다. 같은 주 루마니아 가펜쿠 외상의 바르샤바 방문(03-04~06)이 이어졌으며 런던 팔레스타인 회의는 결렬 수순을 밟았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-01-02",
+          "anchor": "#evt-1939-03-01-02",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-006",
+          "date": "1939-03-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "컬럼비아대 실라르드·진 '2차 중성자' 최초 관측 및 미·영 레이더 실전화",
+          "summary": "3월 1일 《피지컬 리뷰》에 카네기연구소의 '지연 중성자' 논문이 출판된 데 이어, 3월 3일 컬럼비아대의 실라르드와 진이 우라늄 핵분열 '2차 중성자'를 최초로 관측했다. 이 관측은 1939년 8월 아인슈타인-실라르드 편지와 맨해튼 프로젝트로 이어지는 핵시대의 진정한 개막점이 되었다. 한편 미 해군 'XAF 함상 레이더' 공식 채택 권고(03-01~04)와 영국 '체인 홈' 24시간 가동 최종 준비로 1940~45년 공중전·해전의 판도를 바꿀 비대칭 기술이 실전화 단계에 올라섰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-03-06",
+          "anchor": "#evt-1939-03-03-06",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-001",
+          "date": "1939-03-04",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 카르타헤나 봉기·마드리드 카사도 쿠데타 및 일본군 난창 최종 집결",
+          "summary": "3월 4~7일 스페인 카르타헤나 봉기와 공화국 주력 함대의 비제르테 망명·카스티요 데 올리테 침몰, 마드리드 카사도 쿠데타 및 공화파 내부 시가전이 연쇄 발생하며 제2공화국의 군사적 저항 능력이 완전히 해체되었다. 동아시아에서는 일본군이 3월 4일 장쑤 하이저우를 점령하고 화중 제11군이 난창 공략을 위해 슈수이 강변에 최종 집결하며 1939년 춘계 중국 대공세의 막을 올렸다. 한편 3월 1~4일에는 미 해군 'Fleet Problem XX' 강평이 종료되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-04-01",
+          "anchor": "#evt-1939-03-04-01",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-03-004",
+          "date": "1939-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-01 · 영란은행 금 시가 재평가·독일 귀금속 공출 연장·루마니아 석유 압박",
+          "summary": "3월 1일 영란은행이 '1939년 통화 및 은행권법' 최초 금 시가 재평가를 실행해 전시 통화·외환 탄력성을 완성했고 월가는 148~151선 강세·파운드는 $4.68~$4.69 안정을 보였다. 독일은 유대인 귀금속 공출 마감을 3월 31일로 연장(03-03)하고 루마니아 석유·경제 압박을 가속하며 외환·에너지 갈증이 임계점에 도달했음을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-01-04",
+          "anchor": "#evt-1939-03-01-04",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-005",
+          "date": "1939-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-01 · 영·미·일·소 사상 최대 군수 예산 및 방산 목표 동시다발 확정",
+          "summary": "영국의 1939~40년 사상 최대 평시 3군 군비예산안 제출, 미국 의회의 육군항공대 6,000기 증강 법안 심의 가속, 일본 46억 엔 임시군사비 및 소련 제3차 5개년계획 방산 목표 확정이 동시에 진행되었다. 이로써 세계 주요 산업국 경제는 개전 6개월 전에 이미 준전시 군수동원 체제로 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-01-05",
+          "anchor": "#evt-1939-03-01-05",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-009",
+          "date": "1939-03-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-01 · 체코 정보부(A-54) '3월 15일 침공' 첩보 및 나치 반체코 선전 격화",
+          "summary": "체코 군사정보부(모라베츠·A-54)의 '3월 15일 독일 체코 침공' 결정적 첩보 수집과 나치 선전성의 반체코 공세 격화로 3월 14~15일 체코 해체와 프라하 점령이 1주일 앞으로 다가왔음이 예고되었다. 3월 3일 비오 12세의 첫 라디오 평화 호소와 3월 5일 마드리드 쿠데타 방송도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-01-09",
+          "anchor": "#evt-1939-03-01-09",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-003",
+          "date": "1939-03-04",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-04 · 미 의회 150주년 루스벨트 연설·스페인 내각 망명·카르파티아 개편",
+          "summary": "스페인 제2공화국 합헌 내각 망명·국방평의회 쿠데타(03-05~06)와 체코 카르파티아 루테니아 자치정부 개편(03-06)이 유럽 두 취약 지대의 최종 붕괴를 불과 수일 앞으로 당겨놓았다. 한편 미국 연방의회 개원 150주년 루스벨트 연설(03-04), 영국 3군 예산안 제출, 소련 18차 당대회 개막 전야로 강대국의 전시 정치 합의도 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-04-03",
+          "anchor": "#evt-1939-03-04-03",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-477"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-008",
+          "date": "1939-03-05",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-05 · 마드리드 공화파 무장 충돌·프라하 킨더트란스포르트 03-14 최종 준비",
+          "summary": "마드리드 공화파 내부 무장 충돌(03-05~07)이 스페인 공화국의 마지막 조직적 저항을 무너뜨린 반면 중국 화북·하이난의 유격 항전은 지속되었다. 프라하에서는 3월 14일 첫 열차 출국을 앞둔 '체코 킨더트란스포르트' 최종 준비가 마무리되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-05-08",
+          "anchor": "#evt-1939-03-05-08",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-476"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-007",
+          "date": "1939-03-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-07 · 카스티요 데 올리테 침몰 대참사·독일 귀금속 수탈 연장·황허 37주차",
+          "summary": "3월 7일 스페인 '카스티요 데 올리테' 호 침몰 대참사와 마드리드 공화파 내전 민간인 포화가 인명 경시의 참극을 드러냈다. 독일 유대인 귀금속 강제 수탈 연장(03-03), 남프랑스 수용소 위기 및 중국 황허 37주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-07-07",
+          "anchor": "#evt-1939-03-07-07",
+          "origin_part": "1939-03_part1",
+          "linked_issues": [
+            "ISS-475",
+            "ISS-476"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-475",
+        "ISS-476",
+        "ISS-477"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-03-W2",
+      "granularity": "week",
+      "date_badge": "1939.03 W2",
+      "date_range": "1939-03-08 ~ 1939-03-14",
+      "start_date": "1939-03-08",
+      "end_date": "1939-03-14",
+      "spine_title": "스탈린 밤알 연설과 체코 연방 해체",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 3월 10일 소련 제18차 당대회에서의 스탈린 '밤알 연설'과 3월 14일 슬로바키아 독립·체코 연방 해체.",
+        "recommended_subject": "1939년 3월 10일 스탈린 제18차 당대회, 3월 13일 히틀러-티소 회담 또는 3월 14일 밤 하하 베를린 도착",
+        "search_keywords": [
+          "Joseph Stalin 18th Congress March 1939",
+          "Jozef Tiso Adolf Hitler March 1939",
+          "Emil Hacha Berlin March 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-03-015",
+          "date": "1939-03-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "파리 졸리오-퀴리 팀 '2차 중성자' 《네이처》 투고 및 실라르드 비밀유지 무산",
+          "summary": "3월 8일 파리 졸리오-퀴리 팀이 우라늄 핵분열 '2차 중성자' 논문을 《네이처》에 투고하고, 3월 8~14일 레오 실라르드의 '핵과학 자율 비밀유지' 시도가 무산되었다. 이로써 핵연쇄반응과 원폭의 물리적 실현 가능성은 영국·미국·프랑스뿐 아니라 독일(4월 '우라늄 클럽' 발족 직결)과 소련 물리학계 전체에 공유되는 돌이킬 수 없는 군비경쟁의 출발점이 되었다. 같은 주 영국은 RDF 방공망 예산을 강화(03-09)했고 일본군은 난창 작전에 투입할 화학탄을 준비했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-08-15",
+          "anchor": "#evt-1939-03-08-15",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-010",
+          "date": "1939-03-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "헝가리 카르파티아 침공·독일 모라비아 선제 월경 및 마드리드 내전 종결",
+          "summary": "체코의 슬로바키아 계엄령 '호몰라 쿠데타'(03-09~10)에 이어 3월 14일 헝가리군의 카르파티아 루테니아 침공과 독일군의 모라비아 선제 월경('차얀코바 병영' 유일 무장 저항 교전)으로 잔여 체코슬로바키아가 무력으로 해체되기 시작했다. 스페인에서는 마드리드 공화파 내전이 종결(03-08~12)되며 3월 말 프랑코 무조건 항복으로 가는 최후 수순이 확정되었다. 같은 주 영국은 BEF 19개 사단 편성을 발표(03-08)했고 일본 제11군은 난창 작전 최종 포진을 완료했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-09-10",
+          "anchor": "#evt-1939-03-09-10",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-011",
+          "date": "1939-03-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "스탈린 18차 당대회 '밤알 연설' 및 슬로바키아 독립 선포·하하 베를린 도착",
+          "summary": "3월 10일 스탈린이 제18차 당대회에서 행한 '밤알 연설'은 서방과 소련 간 집단안보 전선의 균열을 공개적으로 노출시켰다. 3월 13일 히틀러-티소 최후통첩을 거쳐 3월 14일 슬로바키아 독립 선포와 하하의 베를린 밤 도착이 이어지며 뮌헨 체제가 6개월도 못 되어 완전히 사망했음이 전 세계에 선고되었다. 한편 체임벌린·호어의 '황금시대' 오판 발언(03-09~10), 교황 비오 12세 대관식(03-12) 및 영·일 중국 통화 갈등도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-10-11",
+          "anchor": "#evt-1939-03-10-11",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-03-013",
+          "date": "1939-03-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-08 · 영국 대중국 500만 파운드 기금·다우 152.28 고점 후 체코 위기 하락",
+          "summary": "영국의 대중국 500만 파운드 법폐 안정 기금 발표(03-08)가 동아시아 금융 전선의 영·일 정면 대립을 촉발했다. 뉴욕 다우가 3월 10일 월간 고점 152.28을 기록한 뒤 체코 위기로 하락 전환(03-14)한 가운데 외환 고갈에 몰린 독일은 체코 금괴와 자산 노획 직전 단계에 다다랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-08-13",
+          "anchor": "#evt-1939-03-08-13",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-014",
+          "date": "1939-03-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-08 · 영·소·일 군비안 가속 및 체코 스코다·브르노 군수단지 피탈 직전",
+          "summary": "영국의 공군 2억 850만·육군 1억 6,100만 파운드 군비안 심의(03-08~09), 소련 제3차 5개년계획 방산 동부 이전 청사진, 일본 중의원 46억 엔 전비 통과(03-08)가 이어졌다. 그러나 3월 14일 체코 스코다·ČKD·브르노 군수단지의 나치 수중 편입 직전 상황이 전개되며 독일 기갑·화포 전력을 수년 앞당길 치명적 전략 자산 이전이 임박했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-08-14",
+          "anchor": "#evt-1939-03-08-14",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-016",
+          "date": "1939-03-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-08 · 체코 유대인 11만 8,000명 대탈출 공황·마드리드 피해·황허 38주차",
+          "summary": "3월 14일 체코 해체·침공 직전 보헤미아-모라비아 유대인 11만 8,000명과 반나치 난민의 대탈출 공황이 벌어지며 체코·슬로바키아 유대인 수십만 명이 홀로코스트 직접 영향권으로 편입될 분기점에 섰다. 마드리드 시가전 민간 피해, 독일 귀금속 강탈, 남프랑스 수용소 및 황허 38주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-08-16",
+          "anchor": "#evt-1939-03-08-16",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-012",
+          "date": "1939-03-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-10 · 소련 제18차 전당대회 개막·체코 연방 해체·스페인 카사도 단독 장악",
+          "summary": "소련 공산당 제18차 전당대회 개막과 스탈린 체제 재편(03-10), 영국 하원 3군 예산 심의·일본 중의원 전비 가결(03-08~09)로 강대국의 전시 정치 동원이 완료 단계에 진입했다. 반면 체코슬로바키아 연방 해체·슬로바키아 공화국 출범(03-09~14)과 스페인 카사도 국방평의회 단독 장악(03-12)은 중소·민주 방벽의 연쇄 붕괴를 상징했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-10-12",
+          "anchor": "#evt-1939-03-10-12",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-017",
+          "date": "1939-03-14",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-14 · 프라하 제1차 체코 킨더트란스포르트 20명 기적 탈출·차얀코바 항전",
+          "summary": "3월 14일 밤 나치 점령 직전에 프라하에서 '제1차 체코 킨더트란스포르트' 아동 20명이 기적적으로 탈출하며 중유럽 인도주의 구출의 정신적 원점을 세웠다. 같은 날 미스테크 '차얀코바 병영' 무장 저항과 카르파티아 시치 항전이 벌어졌고 중국 화북·하이난 유격전도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-14-17",
+          "anchor": "#evt-1939-03-14-17",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-479",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-018",
+          "date": "1939-03-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-14 · 체코 모라베츠 대령단 MI6 런던 극적 탈출 및 A-54 침공 확정 경보",
+          "summary": "이중간첩 A-54의 '3월 15일 침공 확정' 경보(03-11)에 이어 3월 14일 저녁 체코 군사정보부 프란티셰크 모라베츠 대령단이 MI6 항공기로 런던에 극적 탈출하며 연합군 초기 정보전의 주요 승리를 기록했다. 나치의 체코 폭동 조작 선전전은 불과 몇 시간 뒤 프라하 침공으로 현실화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-14-18",
+          "anchor": "#evt-1939-03-14-18",
+          "origin_part": "1939-03_part2",
+          "linked_issues": [
+            "ISS-478",
+            "ISS-479",
+            "ISS-480"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-478",
+        "ISS-479",
+        "ISS-480"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-03-W3",
+      "granularity": "week",
+      "date_badge": "1939.03 W3",
+      "date_range": "1939-03-15 ~ 1939-03-21",
+      "start_date": "1939-03-15",
+      "end_date": "1939-03-21",
+      "spine_title": "독일 프라하 점령과 뮌헨 체제 붕괴",
+      "theaters": [
+        "유럽",
+        "중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 3월 15일 독일 국방군의 프라하 점령과 3월 17일 체임벌린 영국 총리의 버밍엄 연설로 뮌헨 유화 시대가 종말을 맞았다.",
+        "recommended_subject": "1939년 3월 15일 독일 국방군 프라하 점령, 프라하 성의 히틀러 또는 3월 17일 체임벌린 버밍엄 연설",
+        "search_keywords": [
+          "German occupation of Prague March 15 1939",
+          "Adolf Hitler Prague Castle March 1939",
+          "Neville Chamberlain Birmingham speech March 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-03-019",
+          "date": "1939-03-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 국방군 프라하 무혈 점령·헝가리 카르파티아 점령 및 일본군 슈수이 강 돌파",
+          "summary": "3월 15일 독일 국방군이 보헤미아-모라비아를 전면 침공해 프라하를 무혈 점령하고, 헝가리군이 카르파티아 루테니아를 완전 점령(03-15~18)하면서 중유럽의 군사 균형이 결정적으로 붕괴되었다. 이로써 폴란드는 삼면 포위에 놓이고 독일의 기갑·화포 전력은 비약적으로 증강되었다. 동아시아에서는 3월 17~21일 일본 제11군이 '난창 작전'을 개시해 슈수이 강을 돌파하며 중국 제9전구 화중 전선에 심각한 위기를 초래했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-19",
+          "anchor": "#evt-1939-03-15-19",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-020",
+          "date": "1939-03-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "뮌헨 협정 파기·체임벌린 버밍엄 연설 및 독일 메멜·단치히 연속 압박",
+          "summary": "하하의 심야 협박 서명과 뮌헨 협정 파기(03-15~16) 직후인 3월 17일, 체임벌린 영국 총리가 '버밍엄 연설'로 유화정책 파기를 선언하고 미·영·불·소의 대독 항의와 소련 6개국 회의 제안(03-17~18)이 잇따랐다. 같은 주 '틸레아 사건'·4국 선언 교섭(03-17~21)과 런던 팔레스타인 회의 결렬(03-17)이 전개되는 가운데 독일은 리투아니아에 메멜 최후통첩(03-20), 폴란드에 단치히 최종 요구(03-21)를 보냈다. 단 7일 만에 뮌헨 유화 시대가 막을 내리고 개전 직전의 최종 대결 구도가 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-20",
+          "anchor": "#evt-1939-03-15-20",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-024",
+          "date": "1939-03-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "페르미 미 해군성 최초 원폭 브리핑·파리 팀 《네이처》 2차 중성자 세계 최초 출판",
+          "summary": "3월 16일 컬럼비아대 2차 중성자 쌍둥이 논문의 《피지컬 리뷰》 투고와 3월 18일 파리 팀 논문의 《네이처》 세계 최초 출판이 연달아 이루어졌다. 특히 3월 17일 엔리코 페르미가 미 해군성을 상대로 최초의 '우라늄 원폭' 공식 브리핑을 진행하면서 강대국 정부와 군부가 핵무기 개발 가능성을 인지하고 움직이기 시작한 진정한 '핵 군비경쟁 원년'이 열렸다. 한편 동아시아에서는 3월 20일 일본군이 슈수이 강에 대규모 화학전을 투입했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-16-24",
+          "anchor": "#evt-1939-03-16-24",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-03-022",
+          "date": "1939-03-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "03-15 · 프라하 침공 월가 급락·미 대독 25% 상계관세·체코 금괴 탈취",
+          "summary": "프라하 침공으로 뉴욕 다우가 152에서 140~141선으로 급락하며 금융시장에 '전쟁 공포 할인'이 각인되었고 미국은 대독 '25% 상계관세' 보복(03-18~20)에 나섰다. 독일은 체코 국립은행 금괴(프라하·BIS 계좌) 강제 탈취에 착수하고 풍크가 세금증서 방식의 '신재정계획'을 공포(03-20)했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-22",
+          "anchor": "#evt-1939-03-15-22",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-023",
+          "date": "1939-03-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-15 · 독일 스코다·ČKD·브르노 무혈 접수·프랑스 주 60시간 군수 포고령",
+          "summary": "독일이 체코 스코다·ČKD·즈브로요프카 브르노 군수단지를 무혈 접수(03-15~21)하며 1939~40년 전격전 능력을 완성시켰다. 프랑스 달라디에는 '주당 60시간 군수노동' 비상 포고령(03-20~21)으로 생산 반등을 이끌었고 소련은 제3차 5개년계획 방산 결의를 채택(03-21)했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-23",
+          "anchor": "#evt-1939-03-15-23",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-025",
+          "date": "1939-03-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-15 · 체코 게슈타포 '아크치온 기타' 4,600~6,000명 체포·슈수이 독가스",
+          "summary": "체코 보호령에서 게슈타포가 '아크치온 기타(Aktion Gitter)'로 4,600~6,000명을 대량 체포하고 유대인 박해와 시나고그 방화를 개시해 훗날 아인자츠그루펜 체제의 예행연습을 벌였다. 카르파티아 루테니아 포로·민간인 탄압, 일본군 슈수이 강 독가스·난창 피난, 독일 귀금속 강탈 절정도 동시 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-25",
+          "anchor": "#evt-1939-03-15-25",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-026",
+          "date": "1939-03-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-15 · 체코 지하저항 '오브라나 나로다' 태동·점령하 킨더트란스포르트 강행",
+          "summary": "점령 직후 체코에서 반나치 군사 지하저항조직 '오브라나 나로다'가 태동하며 나치 점령하 유럽 최초의 체계적 군사 지하저항 모델이 마련되었다. 나치 점령하 프라하 킨더트란스포르트 후속 구출이 강행되었고 카르파티아 시치의 '크라스네 폴레' 항전(03-15)과 중국 유격전도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-26",
+          "anchor": "#evt-1939-03-15-26",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-027",
+          "date": "1939-03-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-15 · 버밍엄 연설 여론 격돌·'틸레아 사건'·모라베츠-MI6 합동 첩보 개시",
+          "summary": "프라하 점령 나치 선전과 체임벌린 버밍엄 연설의 국제 여론 대격돌(03-15~17) 및 런던 '틸레아 사건' 파동(03-17)이 영·불 사회 내부의 뮌헨 유화론을 끝장냈다. 체코 모라베츠 대령단과 영국 MI6의 합동 대독 첩보 협력이 개시되며 개전 전야 연합군 최강의 대독 인간정보 자산이 가동되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-15-27",
+          "anchor": "#evt-1939-03-15-27",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481",
+            "ISS-482",
+            "ISS-483"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-021",
+          "date": "1939-03-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-16 · 독일 보호령 설치령·프랑스 비상 특별전권·소련 18차 당대회 폐막",
+          "summary": "독일 '보헤미아-모라비아 보호령' 설치령 공포(03-16), 프랑스 의회 달라디에 '국방 비상 특별전권' 가결(03-18~19), 소련 공산당 제18차 전당대회 폐막(03-21)으로 유럽 주요국이 전시 비상 통치 체제에 진입했다. 스페인에서는 카사도가 프랑코 측과 항복 접촉(03-19~21)을 진행했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-16-21",
+          "anchor": "#evt-1939-03-16-21",
+          "origin_part": "1939-03_part3",
+          "linked_issues": [
+            "ISS-481"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-481",
+        "ISS-482",
+        "ISS-483"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-03-W4",
+      "granularity": "week",
+      "date_badge": "1939.03 W4",
+      "date_range": "1939-03-22 ~ 1939-03-31",
+      "start_date": "1939-03-22",
+      "end_date": "1939-03-31",
+      "spine_title": "메멜 병합·마드리드 함락·폴란드 보장",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 3월 23일 독일의 메멜 무혈 점령, 3월 28일 마드리드 함락, 그리고 3월 31일 영국의 역사적 대폴란드 안전보장 선언.",
+        "recommended_subject": "1939년 3월 23일 독일군 메멜 점령·히틀러 연설, 3월 28일 마드리드 함락 또는 3월 31일 체임벌린 대폴란드 안전보장 선언",
+        "search_keywords": [
+          "German annexation of Memel March 1939",
+          "Fall of Madrid March 28 1939",
+          "Neville Chamberlain Polish guarantee March 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-03-028",
+          "date": "1939-03-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 메멜 점령·스페인 마드리드 함락·일본 난창 함락 및 영·불 참모회담 개막",
+          "summary": "3월 23일 독일의 메멜 무혈 점령과 헝가리-슬로바키아 '소전쟁'(03-23~26), 3월 28일 스페인 마드리드 함락과 공화국 최종 붕괴, 3월 27일 일본군의 난창 함락 및 스프래틀리 군도 편입(03-30~31)이 한 주에 몰아쳤다. 이에 맞서 폴란드가 비밀 부분 동원(03-23)에 들어가고 영국이 영토군 2배 증강(32개 사단)과 영·불 통합 참모회담 개막(03-29)을 단행했다. 이로써 유럽 연합전선의 실질적 군사 대비가 마침내 시동을 걸었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-23-28",
+          "anchor": "#evt-1939-03-23-28",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-485",
+            "ISS-486"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-031",
+          "date": "1939-03-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "경제·무역·금융·자원",
+          "title": "독일-루마니아 포괄 경제협정 서명 및 뉴욕 다우 -10.5% 폭락·유럽 금 대탈출",
+          "summary": "3월 23일 독일과 루마니아가 석유·자원을 포괄하는 '포괄 경제협정'에 서명하면서 독일의 장기전 에너지 생명선이 열렸다. 한편 국제 금융시장에서는 사상 최대급 유럽 금괴 대탈출 속에 뉴욕 다우가 월말 131.84(월간 -10.5%)로 폭락 마감하며 유럽 전면전 위험을 가격에 본격 반영하기 시작했다. 같은 주 영국의 체코 자산 동결법 발효(03-27)와 독일의 유대인 귀금속 강제 공출 최종 마감(03-31)도 마무리되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-23-31",
+          "anchor": "#evt-1939-03-23-31",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-485",
+            "ISS-486"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-029",
+          "date": "1939-03-31",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 체임벌린 '대폴란드 안전보장' 역사적 선언 및 개전 외교 구도 고정",
+          "summary": "독일이 메멜·슬로바키아 보호·루마니아 경제 3대 조약을 연쇄 체결(03-22~23)하고 폴란드가 단치히 요구를 최종 거부(03-26)한 데 이어 프랑코가 방공협정에 비밀 가입(03-27)했다. 이에 영국 체임벌린 총리는 영·불 런던 국빈 정상회담(03-22~24) 직후 3월 31일 역사적인 '대폴란드 안전보장'을 선언하며 뮌헨 유화 시대를 완전히 종결지었다. 무솔리니-달라디에 대치(03-26·29)와 일본 신난군도 외교 충돌(03-30~31) 속에서 9월 1일 폴란드 침공이 곧바로 영·불 대독 선전포고로 이어지는 외교 구도가 고정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-31-29",
+          "anchor": "#evt-1939-03-31-29",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-486"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-03-034",
+          "date": "1939-03-28",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "03-28 · 알리칸테 피난민 포위 참극·메멜 유대인 피난·귀금속 수탈 마감",
+          "summary": "스페인 알리칸테 항구에서 공화파 피난민 1만 5,000~2만 명이 포위되어 수용소로 연행(03-28~31)되며 내전 종결이 대규모 정치 보복·강제노동 시대로 이어졌음을 드러냈다. 메멜 유대인 6,000~9,000명 긴급 피난(03-23), 독일 귀금속 수탈 마감(03-31), 스피슈스카 노바 베스 폭격(03-24), 난창 함락·황허 40주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-28-34",
+          "anchor": "#evt-1939-03-28-34",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-485"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-035",
+          "date": "1939-03-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "03-28 · 영국선 스탠브룩 호 2,638명 기적 탈출·체코 지하망·조종사 탈출",
+          "summary": "3월 28일 밤 영국선 '스탠브룩(SS Stanbrook)' 호가 알리칸테에서 피난민 2,638명을 태우고 기적적으로 탈출했다. 체코 '오브라나 나로다' 지하망 확대와 조종사 탈출, 점령하 프라하 킨더트란스포르트 추진 및 중국 유격전도 반파시스트 저항의 인적 토대를 지켜냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-28-35",
+          "anchor": "#evt-1939-03-28-35",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-485"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-030",
+          "date": "1939-03-29",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "03-29 · 영국 폴란드 보장 초당적 지지·스페인 공화국 소멸·소련 신정치국",
+          "summary": "영국 하원의 영토군 2배 증강(03-29)·폴란드 보장 초당적 지지(03-31)와 스페인 제2공화국 완전 소멸(03-28~30)이 같은 주에 전개되었다. 소련 신정치국(즈다노프·흐루쇼프·베리야) 선출(03-22)과 일본 제74회 의회 폐회(03-26)로 세계 주요국의 정치 질서가 완전한 전쟁 전야 국면으로 재편되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-29-30",
+          "anchor": "#evt-1939-03-29-30",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-036",
+          "date": "1939-03-29",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "03-29 · 이언 콜빈 '폴란드 침공 임박' 긴급 보고·He 112U 기만 선전",
+          "summary": "이언 콜빈 특파원의 '폴란드 침공 임박' 런던 긴급 보고(03-29)가 3월 31일 대폴란드 안전보장 선언의 촉매로 작용하며 유럽 위기를 군사적 대치로 굳혔다. 3월 30일에는 독일이 'He 112U(He 100 V8)' 세계신기록 기만 선전을 전개하며 항공력 심리전을 벌였다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-29-36",
+          "anchor": "#evt-1939-03-29-36",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-033",
+          "date": "1939-03-30",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "03-30 · 독일 He 100 V8 속도 신기록·일본 제로센 시제 1호기 지상 시험 완료",
+          "summary": "3월 30일 독일 하인켈 'He 100 V8'의 시속 746.606 km/h 세계 절대속도 신기록과 3월 31일 일본 '영식 함상전투기(제로센 A6M1)' 시제 1호기 지상 시험 완료로 추축국 항공 기술이 정점에 도달했다. 3월 18일 《네이처》 출판 이후 미·영·불·독의 핵개발 군사화도 각국 국가안보 의제로 격상되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-30-33",
+          "anchor": "#evt-1939-03-30-33",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-485"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-03-032",
+          "date": "1939-03-31",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "03-31 · 일본 임금·고용 통제령·영국 32개 사단 조달·체코 병기창 통합",
+          "summary": "일본 국가총동원법 '임금통제령·종업원고용제한령' 공포(03-31), 영국 영토군 2배 증강에 따른 육군 조달 폭증(03-29), 독일의 체코 병기창 규격 통합·메멜 확보 및 프랑스 주 60시간 군수 가동이 맞물렸다. 이로써 세계 열강 군수산업이 완전히 총력전 궤도에 진입했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-03.md#evt-1939-03-31-32",
+          "anchor": "#evt-1939-03-31-32",
+          "origin_part": "1939-03_part4",
+          "linked_issues": [
+            "ISS-484",
+            "ISS-486"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-484",
+        "ISS-485",
+        "ISS-486"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

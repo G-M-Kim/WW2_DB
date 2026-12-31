@@ -35,8 +35,10 @@ REPO_ROOT = WIKI_DIR.parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+from pipelines.common.build_backlinks import build_all_backlinks
 from pipelines.common.markdown_utils import parse_yaml_frontmatter, sha256_short
 from pipelines.common.supplements import load_supplements
+from web.timeline.build_timeline import build_timeline_site
 
 EXT_COUNTRY_KO = {
     "germany": "독일",
@@ -364,14 +366,17 @@ def build_and_verify_wiki(repo_root: Path = REPO_ROOT, check_only: bool = False)
             f"Missing {len(missing_mds)} canonical Markdown file(s) referenced by index: {missing_mds[:10]}"
         )
 
-    # 4. Convert entity_photos.yaml & load supplements override layer
+    # 4. Convert entity_photos.yaml, load supplements override layer & refresh bidirectional backlinks
     photos_payload = _convert_entity_photos_yaml(photos_yaml)
     supplements_payload = _build_supplements_json(supplements_dir)
-    backlinks_payload = (
-        json.loads(backlinks_src.read_text(encoding="utf-8"))
-        if backlinks_src.exists()
-        else {"a_to_b": {}, "b_to_a": {}, "b_to_b": {}, "stats": {}}
-    )
+    if not check_only and (repo_root / "data" / "track_a" / "full_json").exists():
+        backlinks_payload = build_all_backlinks(repo_root, write_output=True)
+    else:
+        backlinks_payload = (
+            json.loads(backlinks_src.read_text(encoding="utf-8"))
+            if backlinks_src.exists()
+            else {"a_to_b": {}, "b_to_a": {}, "b_to_b": {}, "stats": {}}
+        )
 
     # 4b. Permanently merge Category 23 (espionage) docs & 64 agents into wiki_search_index.json
     data = merge_espionage_extension_into_index(repo_root, data, photos_payload)
@@ -407,10 +412,21 @@ def build_and_verify_wiki(repo_root: Path = REPO_ROOT, check_only: bool = False)
             shutil.copy2(wiki_dir / asset, dist_dir / asset)
         shutil.copy2(wiki_dir / "vendor" / "marked.min.js", dist_dir / "vendor" / "marked.min.js")
 
-        # Write subpath-safe timeline placeholder inside dist/timeline/
-        (dist_dir / "timeline" / "index.html").write_text(
-            _render_dist_timeline_placeholder(), encoding="utf-8"
+        # Build interactive Track A timeline directly into dist/timeline/ (or fallback placeholder if curations absent)
+        has_curations = (repo_root / "curated" / "track_a" / "timeline_v2").exists() and any(
+            (repo_root / "curated" / "track_a" / "timeline_v2").rglob("*.json")
         )
+        if has_curations:
+            build_timeline_site(
+                repo_root=repo_root,
+                out_dir=dist_dir / "timeline",
+                check_only=False,
+                refresh_backlinks=False,
+            )
+        else:
+            (dist_dir / "timeline" / "index.html").write_text(
+                _render_dist_timeline_placeholder(), encoding="utf-8"
+            )
 
         # Write lightweight search index, entity_photos.json, supplements.json, backlinks.json
         shutil.copy2(index_path, dist_dir / "data" / "wiki_search_index.json")
@@ -450,6 +466,16 @@ def build_and_verify_wiki(repo_root: Path = REPO_ROOT, check_only: bool = False)
         dist_md_count = len(list((dist_dir / "content" / "track_b_countries").rglob("*.md")))
         if dist_md_count != len(docs):
             raise ValueError(f"dist markdown count mismatch: {dist_md_count} != {len(docs)}")
+
+        # Also verify built interactive timeline if curations exist in repo
+        curated_dir = repo_root / "curated" / "track_a" / "timeline_v2"
+        if curated_dir.exists() and any(curated_dir.rglob("*.json")):
+            build_timeline_site(
+                repo_root=repo_root,
+                out_dir=dist_dir / "timeline",
+                check_only=True,
+                refresh_backlinks=False,
+            )
 
     return {
         "docs": len(docs),

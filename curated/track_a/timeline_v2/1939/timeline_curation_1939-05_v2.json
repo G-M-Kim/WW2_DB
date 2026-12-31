@@ -1,0 +1,842 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-05",
+  "source_doc_path": "content/track_a_timeline/1939/1939-05.md",
+  "source_digest_sha256": "232d09b3add51dca",
+  "generated_at": "2026-12-30T05:24:28Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 13,
+      "tier_1": 11
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-05-W1",
+      "granularity": "week",
+      "date_badge": "1939.05 W1",
+      "date_range": "1939-05-01 ~ 1939-05-07",
+      "start_date": "1939-05-01",
+      "end_date": "1939-05-07",
+      "spine_title": "몰로토프 등장과 충칭 대폭격·핵특허",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 5월 3일 소련 몰로토프 외무인민위원 임명과 5월 5일 폴란드 베크 외상의 '명예' 연설, 그리고 5·3/5·4 충칭 대폭격.",
+        "recommended_subject": "1939년 5월 3~4일 충칭 대폭격 피해, 5월 5일 폴란드 베크 외상 의회 연설 또는 5월 6~7일 밀라노 리벤트로프-치아노 회담",
+        "search_keywords": [
+          "Bombing of Chongqing May 1939",
+          "Jozef Beck Sejm speech May 5 1939",
+          "Vyacheslav Molotov Foreign Minister 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-05-001",
+          "date": "1939-05-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 쑤이셴-자오양 전역·5·3/5·4 충칭 대폭격 및 영·불 참모회담 보고서 채택",
+          "summary": "5월 1일 일본군의 후베이 '쑤이셴-자오양 전역' 개시와 5월 3~4일 일본 해군의 '5·3/5·4 충칭 대폭격'이 맞물리며 중일전쟁의 전선 교전과 후방 민간 파괴가 동시에 극대화되었고, 5월 6일 난창 대반격전에서는 천안바오 군장이 전사했다. 유럽에서는 5월 4일 영·불 제1차 통합 참모회담 최종 보고서가 채택되며 개전 초기 폴란드 방치라는 서방 전략의 구조적 딜레마가 확정되었다. 같은 시기 독일 OKH는 대폴란드 '백색작전' 배치 초안 작성을 진전시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-01-01",
+          "anchor": "#evt-1939-05-01-01",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-501"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-006",
+          "date": "1939-05-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "프랑스 파리 졸리오-퀴리 팀 인류 최초 '원자로·원자폭탄 원천 특허 3건' 출원",
+          "summary": "5월 1·2·4일 프랑스 파리 졸리오-퀴리 팀이 인류 최초로 원자로 및 원자폭탄 관련 원천 특허 3건(Case I~III)을 출원했다. 이로써 원자력과 핵무기 개발은 이론물리학 가설 단계를 넘어 구체적인 특허·공학 설계 단계로 넘어선 인류사의 결정적 이정표를 세웠다. 같은 주 독일 '제1차 우라늄 클럽'의 기초 실험 착수, 영국 티저드-생지에의 콩고 우라늄 접촉 및 미국 페르미·실라르드의 흑연 원자로 모색도 동시 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-01-06",
+          "anchor": "#evt-1939-05-01-06",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-501"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-002",
+          "date": "1939-05-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소련 리트비노프 해임·몰로토프 임명, 베크 '명예' 연설 및 독·이 '강철조약' 합의",
+          "summary": "5월 3일 소련이 리트비노프를 해임하고 몰로토프를 외무인민위원에 임명한 뒤 5월 5일 아스타호프-슈누레 접촉으로 대독 타협의 신호탄을 쏘아 올렸다. 같은 5월 5일 폴란드 베크 외상은 의회 '명예' 연설로 독일의 단치히 요구를 정면 거부했고, 독일은 5월 4일 북유럽·발트 6개국에 불가침조약을 제의했다. 이어 5월 6~7일 독·이 밀라노 회담에서 '강철조약' 체결에 합의하면서 유럽 외교 지형은 개전 직전의 최종 대결 구도로 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-03-02",
+          "anchor": "#evt-1939-05-03-02",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-500"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-05-004",
+          "date": "1939-05-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-01 · 독일 NF 세금증서 발행 시행·미 중립법 '현금-자국선박' 만료·금괴 대피",
+          "summary": "5월 1일 독일 '신재정계획' NF 세금증서가 공식 발행되며 나치 전시 재정이 평시 정상 국채 시장의 한계를 넘어섰음을 드러냈고, 같은 날 미국 중립법 '현금-자국선박' 조항이 만료되었다. 뉴욕 다우가 127~131선대에서 등락하는 가운데 유럽 금괴의 미국 대피가 이어졌고 프랑스·일본의 전시 재정·물자동원도 가동되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-01-04",
+          "anchor": "#evt-1939-05-01-04",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-501"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-005",
+          "date": "1939-05-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-01 · 독일 체코 Pz.Kpfw. 38(t) 인도 개시·영국 징병제 연동 육군 조달",
+          "summary": "독일이 체코 ČKD(BMM)의 'Pz.Kpfw. 38(t)' 첫 양산분 인도를 개시하고 NF 세금증서로 군수 대금을 지급(05-01~07)하며 체코 병합을 즉각 기갑 전력 증강으로 환원했다. 영국은 징병제 연동 육군 조달과 보급부 준비단을 가동했고 프랑스·일본·미국의 전시 증산도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-01-05",
+          "anchor": "#evt-1939-05-01-05",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-501"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-008",
+          "date": "1939-05-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-01 · 프라하 제3차 체코 킨더트란스포르트·'오브라나 나로다' 조종사 탈출 확대",
+          "summary": "프라하에서 '제3차 체코 킨더트란스포르트' 아동 구출 릴레이와 체코 '오브라나 나로다'의 조종사 탈출망 확대가 이어지며 나치 경찰 통제하에서도 지속 가능한 국제 구출·망명군 네트워크가 작동함을 입증했다. 중국·스페인·알바니아의 점령지 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-01-08",
+          "anchor": "#evt-1939-05-01-08",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-501"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-003",
+          "date": "1939-05-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "05-03 · 소련 외무부 숙청·헝가리 제2차 반유대법·영국 징병제 상정 및 국왕 북미 출항",
+          "summary": "소련 몰로토프의 외무 직할·외무부 숙청(05-03)과 헝가리 인종 기준 '제2차 반유대법' 공포(05-04)가 잇따른 반면, 영국에서는 평시 징병제 법안 상정·북아일랜드 제외 확약(05-01·04)과 조지 6세의 사상 최초 북미 순방 출항(05-06)이 이루어졌다. 미국에서는 5월 1일 중립법 '현금-자국선박' 만료로 정치적 교착이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-03-03",
+          "anchor": "#evt-1939-05-03-03",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-500"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-007",
+          "date": "1939-05-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-03 · 충칭 '5·3/5·4 대폭격' 4,000~5,000여 명 대학살 및 헝가리 반유대법 공포",
+          "summary": "5월 3~4일 일본군의 충칭 대폭격으로 민간인 4,000~5,000여 명이 희생되며 제2차 세계대전기 도시 무차별 소이폭격의 참혹한 전조가 되었다. 유럽에서는 헝가리 제2차 반유대법 공포(05-04)와 독일 '유대인의 집' 퇴거 개시, 스페인·남프랑스 수용소 및 중국 황허 45주차 참상이 겹쳤다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-03-07",
+          "anchor": "#evt-1939-05-03-07",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-500"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-009",
+          "date": "1939-05-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-03 · 쿨롱드르 독·소 화해 경고 묵살·괴벨스 반폴란드 선전 및 핵특허 극비 분류",
+          "summary": "리트비노프 경질(05-03)을 베를린이 정확히 해독한 반면, 5월 6~7일 쿨롱드르 프랑스 대사의 독·소 화해 경고는 파리·런던에서 묵살되며 1939년 여름 서방 정보 판단의 치명적 실책으로 남았다. 베크 연설에 맞선 괴벨스의 반폴란드 소수민족 선전 시동, 충칭 대폭격 국제 규탄 및 프랑스 핵특허 극비 분류도 동시 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-03-09",
+          "anchor": "#evt-1939-05-03-09",
+          "origin_part": "1939-05_part1",
+          "linked_issues": [
+            "ISS-499",
+            "ISS-500"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-499",
+        "ISS-500",
+        "ISS-501"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-05-W2",
+      "granularity": "week",
+      "date_badge": "1939.05 W2",
+      "date_range": "1939-05-08 ~ 1939-05-14",
+      "start_date": "1939-05-08",
+      "end_date": "1939-05-14",
+      "spine_title": "노몬한 사건 발발과 세인트루이스 출항",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 5월 11일 만몽 국경 노몬한 사건(할힌골 전투) 발발과 5월 13일 유대인 난민 937명을 태운 MS 세인트루이스 호의 함부르크 출항.",
+        "recommended_subject": "1939년 5월 13일 MS 세인트루이스 호 출항, 노몬한 사건(할힌골 전투) 또는 샤먼 구랑위 국제조계",
+        "search_keywords": [
+          "MS St Louis passengers Hamburg May 1939",
+          "Battles of Khalkhin Gol Nomonhan 1939",
+          "Gulangyu International Settlement 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-05-010",
+          "date": "1939-05-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "만몽 국경 '노몬한 사건(할힌골 전투)' 공식 발발 및 샤먼 구랑위 국제조계 기습 상륙",
+          "summary": "5월 11~14일 만주-몽골 국경에서 일본 관동군과 소련·몽골군이 충돌하는 '노몬한 사건(할힌골 전투)'이 공식 발발했고, 5월 12일에는 일본 해군이 샤먼의 '구랑위 국제조계'에 기습 상륙했다. 중일전쟁 전선에서는 난창 대반격전 철수 마감(05-09)과 쑤이셴-자오양 전역 절정(05-08~14)이 이어졌고, 유럽에서는 불·폴 파리 군사협약 회담(05-10~14)이 개시되었다. 일본군의 전선이 중국 본토를 넘어 소련 및 영·미·불 열강과 동시다발로 충돌하는 위험 국면이 열렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-11-10",
+          "anchor": "#evt-1939-05-11-10",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-503"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-011",
+          "date": "1939-05-12",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·터 지중해 상호원조 선언 발표 및 영·불·소 3국 협상 몰로토프 단호 거부",
+          "summary": "5월 12일 영국과 터키가 '지중해 상호원조 공동선언'을 동시 발표하며 서방이 동지중해 방벽을 굳혔고, 동아시아에서는 구랑위 상륙에 맞선 영·미·불 공동 항의(05-12~14)가 전개되었다. 반면 영·불·소 3국 협상에서는 5월 8일 영국의 제한적 회신에 대해 5월 14일 몰로토프가 단호한 거부 입장을 밝히며 동맹 조건 불양보를 못 박았다. 같은 주 스페인의 국제연맹 탈퇴(05-08)와 북유럽 4국 오슬로 회담(05-09)도 열렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-12-11",
+          "anchor": "#evt-1939-05-12-11",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-503"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-016",
+          "date": "1939-05-13",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "유대인 난민선 'MS 세인트루이스(937명)' 함부르크 출항 및 영국 팔레스타인 백서 승인",
+          "summary": "5월 13일 나치 독일의 박해를 피해 937명의 유대인 난민을 태운 여객선 'MS 세인트루이스' 호가 함부르크에서 비극적인 항해를 시작했다. 앞서 5월 10일 영국 내각이 유대인 이민을 대폭 제한하는 팔레스타인 백서를 승인하면서, 1938년 에비앙 회의 실패에 이어 국제사회가 유대인 난민 구출을 외면한 도덕적 파산이 상징적으로 드러났다. 같은 주 충칭의 5월 12일 야간 재공습과 독일·헝가리·스페인 및 중국 황허 46주차 참상도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-13-16",
+          "anchor": "#evt-1939-05-13-16",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-504"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-05-012",
+          "date": "1939-05-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "05-08 · 영국 징병제 2독회 가결·팔레스타인 백서 승인 및 프랑스 달라디에 신임",
+          "summary": "5월 8일 영국 평시 징병제 법안의 하원 2독회 387 대 145 가결과 프랑스 르브룅 2기 취임(05-10)·달라디에 내각 신임(05-11)이 영·불 국내 정치의 전시 결속을 굳혔다. 그러나 5월 10일 영국 내각의 팔레스타인 '맥도널드 백서' 최종 승인은 제국 전략이 유럽 유대인 난민 위기를 더욱 옥죄는 역설을 낳았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-08-12",
+          "anchor": "#evt-1939-05-08-12",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-014",
+          "date": "1939-05-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-08 · 영국 육군 대량 발주·프랑스 항공기 증산 및 일본 양면 군수 부담 가중",
+          "summary": "영국 평시 징병제 2독회 통과·보급부 법안 준비와 연동된 육군 대량 발주(05-08~14) 및 프랑스 항공기 양산 반등이 본격화되었고 독일의 체코 Pz.Kpfw. 38(t) 인도도 지속되었다. 반면 일본은 중일전쟁에 노몬한 사건 발발까지 겹치며 양면 군수 소모 부담이 가중되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-08-14",
+          "anchor": "#evt-1939-05-08-14",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-015",
+          "date": "1939-05-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-10 · 런던 티저드-생지에·파리 졸리오-퀴리 콩고 우라늄 5톤+ 공급 협정 합의",
+          "summary": "5월 10일 영국 헨리 티저드와 벨기에 에드가 생지에의 런던 비밀 회동에 이어 5월 13일 프랑스 졸리오-퀴리 CNRS와 유니온 미네르가 콩고 산화우라늄 5톤+ 공급 협정에 합의했다. 이로써 세계 최고 품위 우라늄 원광의 전략적 주도권이 나치 독일이 아닌 서방 연합국 쪽으로 기울었고 독·미의 핵개발 기초 연구도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-10-15",
+          "anchor": "#evt-1939-05-10-15",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-504"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-013",
+          "date": "1939-05-11",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-11 · 영국-루마니아 500만 파운드 경제 의정서·뉴욕 다우 반등·금괴 대탈출",
+          "summary": "5월 11일 영국과 루마니아가 500만 파운드 차관 및 밀 20만 톤 구매 경제 의정서에 서명하며 4월 13일 대루마니아 안전보장을 실질적 금융 지원으로 뒷받침했다. 뉴욕 다우가 131~133선대로 반등한 이면에서도 유럽 금괴의 대미 유입과 독일 NF 세금증서 2주차 압박은 멈추지 않았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-11-13",
+          "anchor": "#evt-1939-05-11-13",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-503"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-017",
+          "date": "1939-05-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-13 · 프라하 제4차 체코 킨더트란스포르트 성공·샤먼 구랑위 친일 훙리쉰 암살",
+          "summary": "5월 13일 프라하에서 '제4차 체코 킨더트란스포르트' 대규모 아동 구출 열차가 출발에 성공하며 닫혀가는 유럽 국경 속 인도주의 저항의 성과를 이어갔다. 동아시아에서는 5월 11일 중국 샤먼 구랑위에서 친일 인사 훙리쉰 항일 암살 거사가 발생해 서방 조계 수호 갈등으로 직결되었고 체코·중국·스페인 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-13-17",
+          "anchor": "#evt-1939-05-13-17",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-504"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-018",
+          "date": "1939-05-13",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-13 · 나치 MS 세인트루이스 선전 공작·힐거 대소 보고 및 무솔리니 토리노 연설",
+          "summary": "독일 외무부·힐거 참사관의 대소 화해 정밀 보고(05-09~10)와 반공 선전 억제가 5월 하순 독·소 비밀 협상 개시의 내부 합의를 이끌어냈다. 한편 나치의 MS 세인트루이스 호 반유대 선전 공작(05-13), 반폴란드 소수민족 선전 증폭, 무솔리니 토리노 연설(05-14) 및 모라베츠-MI6 첩보 추적도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-13-18",
+          "anchor": "#evt-1939-05-13-18",
+          "origin_part": "1939-05_part2",
+          "linked_issues": [
+            "ISS-502",
+            "ISS-504"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-502",
+        "ISS-503",
+        "ISS-504"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-05-W3",
+      "granularity": "week",
+      "date_badge": "1939.05 W3",
+      "date_range": "1939-05-15 ~ 1939-05-21",
+      "start_date": "1939-05-15",
+      "end_date": "1939-05-21",
+      "spine_title": "독·소 비밀 접촉과 불·폴 군사 의정서",
+      "theaters": [
+        "유럽",
+        "중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 5월 19일 불·폴 파리 군사 의정서 서명, 5월 20일 모스크바 몰로토프-슐렌부르크 비밀 회담 및 5월 17일 조지 6세의 캐나다 상륙.",
+        "recommended_subject": "1939년 5월 17일 조지 6세 캐나다 퀘벡 상륙, 5월 19일 마드리드 프랑코 승전 열병식 또는 5월 20일 팬아메리칸 보잉 314 양키 클리퍼",
+        "search_keywords": [
+          "King George VI Queen Elizabeth Canada May 1939",
+          "Franco Victory Parade Madrid May 19 1939",
+          "Boeing 314 Yankee Clipper May 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-05-021",
+          "date": "1939-05-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영국 팔레스타인 백서 공식 공표·징병제 3독회 통과 및 나치 유대인 혈통 인구조사",
+          "summary": "5월 17일 영국이 팔레스타인 '맥도널드 백서'를 공식 공표하고 5월 18일 평시 징병제 법안을 하원 3독회에서 통과시켰으며, 국왕 조지 6세는 캐나다 퀘벡 상륙(05-17)과 오타와 의회 친임 재가(05-19)로 영연방 전시 체제를 굳혔다. 같은 5월 17일 나치 독일은 '1939년 제국 인구조사'에서 유대인 혈통 카드를 전수 기재해 훗날 절멸 행정의 결정적 기초 자료를 축적했다. 한편 5월 19일 스페인 마드리드에서는 프랑코의 승전 열병식이 거행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-17-21",
+          "anchor": "#evt-1939-05-17-21",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-507"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-019",
+          "date": "1939-05-19",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "불·폴 '카스프시츠키-가믈랭 군사 의정서' 서명, 구랑위 3국 상륙 및 노몬한 공중전",
+          "summary": "5월 19일 파리에서 체결된 불·폴 '카스프시츠키-가믈랭 군사 의정서'는 1939년 9월 폴란드 방위 전략의 핵심 전제가 되었고, 같은 날 마드리드 승전 열병식도 열렸다. 동아시아에서는 5월 17일 샤먼 구랑위에 영·미·불 3국 해군 육전대가 동시 상륙하고 5월 15~21일 만몽 국경 노몬한에서 소련군 증원·야마가타 지대 출동과 함께 최초 공중전(05-20)이 벌어졌다. 또한 5월 19~20일 중국군이 '쑤이셴-자오양 전역' 탈환에 성공하며 일본의 팽창이 서방·소련·중국 전선 모두에서 강한 저항에 부딪혔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-19-19",
+          "anchor": "#evt-1939-05-19-19",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-507"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-020",
+          "date": "1939-05-20",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "모스크바 몰로토프-슐렌부르크 최초 비밀 회담('정치적 토대' 요구) 및 치아노 베를린행",
+          "summary": "5월 20일 모스크바에서 열린 몰로토프와 슐렌부르크 독일 대사의 최초 비밀 회담에서 몰로토프가 '정치적 토대'를 요구하며 독·소 정치 타협의 물꼬를 텄다. 이튿날인 5월 21일 이탈리아 치아노 외상이 '강철조약' 서명을 위해 베를린에 도착하고 단치히에서는 칼트호프 충돌(05-20~21)이 발생했다. 같은 주 북유럽 3국의 독일 불가침조약 공식 거부(05-17)와 영국 하원의 대소 동맹 촉구 외교 대토론(05-19)도 진행되었으나, 유럽은 강철조약 체결 및 독·소 정치 타협 시동이라는 이중의 파국 궤도에 진입했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-20-20",
+          "anchor": "#evt-1939-05-20-20",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-506"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-05-022",
+          "date": "1939-05-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-15 · 런던 '체코 금괴 600만 파운드 BIS 대독 이전' 폭로 파문 및 대소 통상 제의",
+          "summary": "런던에서 체코 금괴 600만 파운드가 BIS를 경유해 독일로 이전된 사실이 폭로(05-15~21)되며 나치의 체코 약탈이 고갈된 독일 외환에 숨통을 틔워준 실상이 큰 파문을 일으켰다. 독일의 대소 통상·차관 재개 제의(05-20), 영·폴 차관 협상 난항, 뉴욕 다우 128~131선대 관망 등락도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-15-22",
+          "anchor": "#evt-1939-05-15-22",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-023",
+          "date": "1939-05-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-15 · 영국 육군 조달 폭증 대 강철조약 전야 이탈리아 군수·원자재 취약성 노출",
+          "summary": "영국 평시 징병제 3독회 통과와 보급부 법안 제출 확정(05-18~21)에 연동된 육군 조달 폭증과 프랑스 항공기 증산이 속도를 내고 일본은 양면 보급 부담을 안았다. 반면 강철조약 체결 전야에 노출된 이탈리아 군수·원자재의 구조적 취약성은 독·이 동맹이 개전 시 즉각 참전을 지탱하기 어려운 '허약한 동맹'임을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-15-23",
+          "anchor": "#evt-1939-05-15-23",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-025",
+          "date": "1939-05-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-15 · 나치 최대 여성 강제수용소 '라벤스브뤼크' 개소·유대인 혈통 전수 강제 등록",
+          "summary": "5월 15·18일 나치 최대 여성 강제수용소 '라벤스브뤼크'가 공식 개소해 867명을 최초 수용하고 5월 17일 인구조사 '유대인 혈통 보조카드' 전수 강제 등록이 시행되며 대량 학살 인프라 단계에 진입했다. 팔레스타인 백서 공표에 따른 유대인 탈출구 차단과 스페인·남프랑스·중국 황허 47주차 참상도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-15-25",
+          "anchor": "#evt-1939-05-15-25",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-026",
+          "date": "1939-05-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-17 · 팔레스타인 유대인 총파업·'알리야 베트' 본격 가동 및 체코 구출·탈출망",
+          "summary": "팔레스타인 백서 공표에 맞선 유대인 총파업과 불법 이민 비밀 구출망 '알리야 베트'(05-17~21)가 본격 가동되었다. 프라하 체코 킨더트란스포르트 후속 수송과 '오브라나 나로다' 조종사 탈출, 중국·스페인 저항도 이중 장벽을 뚫는 저항 네트워크로 자리 잡았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-17-26",
+          "anchor": "#evt-1939-05-17-26",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-507"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-024",
+          "date": "1939-05-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-20 · 보잉 314 '양키 클리퍼' 최초 북대서양 항공우편 횡단·노몬한 공중전·원자로 실험",
+          "summary": "5월 20일 미국 팬아메리칸 보잉 314 '양키 클리퍼'가 사상 최초로 북대서양 정기 항공우편 횡단에 성공했고 5월 20~21일 노몬한 상공에서는 일본 Ki-27과 소련 I-15/I-16의 최초 공중전 실전 검증이 이루어졌다. 영·불·독·미 4대국의 톤 단위 초기 원자로 실험까지 가동되며 수송·항공·핵기술 3대 축이 동시 실전 궤도에 올랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-20-24",
+          "anchor": "#evt-1939-05-20-24",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-506"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-027",
+          "date": "1939-05-20",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-20 · 단치히 '칼트호프 충돌' 조작 선전·몰로토프 메시지 해독 및 체코 금괴 여론전",
+          "summary": "5월 20~21일 단치히 '칼트호프 세관 충돌'을 앞세운 괴벨스의 반폴란드 조작 선전과 몰로토프 '정치적 토대' 발언의 베를린 극비 해독·대소 선전 억제로 나치 독일의 이중 정보 전략이 본격 가동되었다. 영국 체코 금괴 이전 폭로 여론전과 조지 6세 캐나다 순방 홍보도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-20-27",
+          "anchor": "#evt-1939-05-20-27",
+          "origin_part": "1939-05_part3",
+          "linked_issues": [
+            "ISS-505",
+            "ISS-506"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-505",
+        "ISS-506",
+        "ISS-507"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-05-W4",
+      "granularity": "week",
+      "date_badge": "1939.05 W4",
+      "date_range": "1939-05-22 ~ 1939-05-31",
+      "start_date": "1939-05-22",
+      "end_date": "1939-05-31",
+      "spine_title": "독·이 강철조약 조인과 슈문트 의사록",
+      "theaters": [
+        "유럽",
+        "중동",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 5월 22일 베를린에서 정식 조인된 독·이 '강철조약'과 이튿날 히틀러의 폴란드 침공 의지를 기록한 '슈문트 의사록'.",
+        "recommended_subject": "1939년 5월 22일 베를린 독·이 강철조약 조인식(리벤트로프·치아노·히틀러), 5월 27일 아바나 항 MS 세인트루이스 호 또는 5월 31일 콘도르 군단 귀환",
+        "search_keywords": [
+          "Pact of Steel Berlin May 22 1939",
+          "MS St Louis Havana harbor May 1939",
+          "Condor Legion return Hamburg May 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-05-029",
+          "date": "1939-05-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "독·이 '강철조약' 정식 조인, 베를린 대소 협상 전환 및 몰로토프 05-31 연설",
+          "summary": "5월 22일 베를린에서 독일과 이탈리아가 공수 군사동맹 '강철조약'에 정식 조인한 가운데 무솔리니는 5월 30일 이탈리아의 전쟁 준비 부족을 알리는 '카발레로 각서'를 보냈다. 같은 5월 30일 독일이 대소 협상 개시로 전환하고 5월 31일 몰로토프가 최고소비에트 외교 연설에 나서면서, 5월 27일 영·불 수정안 전달에도 불구하고 유럽 외교의 축은 '독·소 비밀 타협 경주'로 급선회했다. 같은 주 미국 중립법 개정 추진(05-27)과 독·덴마크 불가침조약 체결(05-31)도 이루어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-22-29",
+          "anchor": "#evt-1939-05-22-29",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-030",
+          "date": "1939-05-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영국 팔레스타인 백서 가결·징병법 발효, 헝가리 극우 돌풍 및 일본 3국 동맹 교착",
+          "summary": "5월 23일 영국 하원이 '팔레스타인 백서'를 268 대 179로 가결하고 5월 26일 평시 징병법이 정식 발효되며 영국의 군사 동원 기반이 법적으로 완결되었고, 소련에서는 최고소비에트 3차 회기(05-25~31)가 열렸다. 반면 추축 진영에서는 5월 28~29일 헝가리 총선에서 극우 '화살십자당'이 돌풍을 일으킨 동시에 일본 오상회의가 독·이·일 3국 동맹 문제를 둘러싼 교착에 빠져 이념적 급진화와 전략적 분열이 동시에 노출되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-22-30",
+          "anchor": "#evt-1939-05-22-30",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-028",
+          "date": "1939-05-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "히틀러 극비 전쟁 회의 '슈문트 의사록', 노몬한 '아즈마 지대' 전멸 및 쑤이셴-자오양 종결",
+          "summary": "5월 23일 히틀러의 극비 전쟁 회의('슈문트 의사록')에서 독일의 폴란드 무력 침공 의지가 돌이킬 수 없는 실행 단계로 확정되었고, 5월 30~31일에는 독일 콘도르 군단이 함부르크로 귀환했다. 동아시아에서는 5월 24일 중국군이 '쑤이셴-자오양 전역' 방어에 성공해 종결지은 반면, 5월 28~29일 만몽 국경 노몬한에서는 일본 '아즈마 지대'가 소련군에 포위 전멸하며 주코프 투입과 7~8월 대규모 기갑전의 도화선이 되었다. 한편 5월 23~25일 미국 잠수함 'USS 스콸루스' 침몰·심해 구조와 5월 26일 영국 평시 징병제 발효도 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-23-28",
+          "anchor": "#evt-1939-05-23-28",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-05-032",
+          "date": "1939-05-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "05-22 · 독일 Pz. 38(t) 통합·영국 항공기 월산 600기+ 돌파·이탈리아 군수 한계",
+          "summary": "독일이 체코 군수단지(Pz. 38(t)) 통합으로 단기 기갑·포병 우위를 보강하고 백색작전 군수를 가속한 반면, 이탈리아는 군수 한계를 자인(05-22~31)하며 추축국의 아킬레스건을 드러냈다. 영국 항공기 월산 600기+ 돌파·보급부 출범 준비와 소련 전시 예산 군수 증산도 장기 총력전 격차를 부각시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-22-32",
+          "anchor": "#evt-1939-05-22-32",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-035",
+          "date": "1939-05-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "05-22 · 체코 지하군 '국가방위단' 본격 조직·팔레스타인 이르군 무장투쟁 격화",
+          "summary": "체코에서 유럽 최초의 체계적 반나치 지하군 모델인 '국가방위단(Obrana národa)'이 본격 조직되었고 중국 후방 항일 유격전도 지속되었다. 팔레스타인에서는 백서 가결에 반대한 유대인 저항과 이르군 무장투쟁(05-23~31)이 격화되며 영국 중동 주둔군을 분산시키는 부담으로 남았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-22-35",
+          "anchor": "#evt-1939-05-22-35",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-036",
+          "date": "1939-05-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "05-22 · 강철조약·콘도르 군단 귀환 나치 선전 및 조르게 첩보망·폴란드 암호국 활동",
+          "summary": "강철조약(05-22)과 콘도르 군단 귀환(05-31)을 앞세운 나치 대규모 선전, 단치히 반폴란드 심리전 및 MS 세인트루이스 선전 악용으로 독일 대중의 대폴란드 전쟁 심리 동원이 본격화되었다. 그 이면에서 조르게 첩보망과 폴란드 암호국의 비밀 활동은 향후 정보전 판도를 바꿀 핵심 자산으로 축적되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-22-36",
+          "anchor": "#evt-1939-05-22-36",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-033",
+          "date": "1939-05-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "05-24 · 미 맥캔 챔버 최초 심해 잠수함 33명 구조·4국 핵감속재 연구·보잉 314 왕복",
+          "summary": "5월 24~25일 미 해군이 맥캔 구조챔버와 헬륨잠수로 사상 최초 심해 잠수함 33명 구조에 성공해 잠수함 운용 신뢰도를 높였고, 5월 27일 보잉 314가 최초 북대서양 왕복을 완수했다. 미·영·불·독 4국의 흑연·중수 감속재 및 콩고 우라늄 대량 반입 연구가 핵공학 경쟁을 확정지었고 노몬한 Ki-27 대 I-16 실전 검증도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-24-33",
+          "anchor": "#evt-1939-05-24-33",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-509"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-031",
+          "date": "1939-05-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "05-25 · 소련 국방비 408.85억 루블(+76%) 폭증 가결·다우 138.18 반등·금괴 4.29억 달러",
+          "summary": "5월 25~29일 소련이 1939년 국방비를 전년 대비 76% 폭증한 408.85억 루블로 가결하고 영국 하원에서는 체코 금괴 BIS 대독 이전 추궁 파문(05-22~26)이 이어졌다. 뉴욕 다우존스는 월말 138.18(+7.6%)로 반등했으나 5월 한 달 4.29억 달러의 금괴가 미국으로 유입되며 세계 경제의 전면전 재정·금융 이행을 입증했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-25-31",
+          "anchor": "#evt-1939-05-25-31",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-05-034",
+          "date": "1939-05-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "05-27 · 유대인 난민선 'MS 세인트루이스' 아바나 하선 거부 참극 및 렉스 극장 테러",
+          "summary": "5월 27~31일 유대인 난민선 'MS 세인트루이스' 호가 쿠바 아바나에서 하선을 거부당하며 자유세계마저 유대인 난민 수용을 외면했음을 나치 선전에 드러내 보인 비극적 사건이 벌어졌다. 5월 25일 충칭 야간 공습, 5월 29일 예루살렘 렉스 극장 폭탄 테러 및 나치·프랑코 탄압도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-05.md#evt-1939-05-27-34",
+          "anchor": "#evt-1939-05-27-34",
+          "origin_part": "1939-05_part4",
+          "linked_issues": [
+            "ISS-508",
+            "ISS-510"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-508",
+        "ISS-509",
+        "ISS-510"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

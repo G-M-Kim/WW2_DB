@@ -1,0 +1,841 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-07",
+  "source_doc_path": "content/track_a_timeline/1939/1939-07.md",
+  "source_digest_sha256": "257bd3ae7ff8993c",
+  "generated_at": "2026-12-30T05:28:38Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 12,
+      "tier_1": 12
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-07-W1",
+      "granularity": "week",
+      "date_badge": "1939.07 W1",
+      "date_range": "1939-07-01 ~ 1939-07-07",
+      "start_date": "1939-07-01",
+      "end_date": "1939-07-07",
+      "spine_title": "바인차간 참패·간접 침략 정면 충돌",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 7월 1~5일 노몬한 바인차간 전투에서의 일본 관동군 도하 대공세 참패와 7월 3일 히틀러의 레흘린 항공기 시찰.",
+        "recommended_subject": "1939년 7월 노몬한 바인차간 전투 소련 BT-7 전차·일본 전차 잔해, 히틀러 레흘린 시찰 또는 USS 사우스다코타 기공",
+        "search_keywords": [
+          "Battle of Khalkhin Gol Bain Tsagan July 1939",
+          "Soviet BT-7 tanks Khalkhin Gol 1939",
+          "USS South Dakota BB-57 keel laid 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-07-001",
+          "date": "1939-07-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 '바인차간 전투' 일본 도하 공세 참패·산시 대소탕전 및 USS 사우스다코타 기공",
+          "summary": "7월 1~5일 만몽 국경 노몬한 '바인차간 전투'에서 일본 관동군의 도하 대공세가 참패하고 야스오카 제1전차단이 궤멸하며 일본 육군 기갑·포병 교리의 구조적 열세가 드러났다. 이 승리로 소련 주코프는 전차·보병 협동 교훈과 함께 8월 대포위섬멸전의 결정적 주도권을 확보했다. 같은 주 일본 북지나방면군의 산시 '제2차 진둥난 대소탕전'(07-03)과 충칭 야간 공습(07-06), 히틀러의 레흘린 시찰(07-03), 미국 신형 전함 'USS 사우스다코타' 기공(07-05)이 연달아 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-01-01",
+          "anchor": "#evt-1939-07-01-01",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-524",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-002",
+          "date": "1939-07-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "모스크바 영·불·소 '간접 침략' 정면 충돌·프랑스 단치히 경고 및 중일전쟁 2주년",
+          "summary": "7월 1~6일 모스크바에서 영·불·소 3국 협상이 '간접 침략' 정의 조항을 놓고 정면 충돌하면서 3국 동맹 협상의 최종 파국이 한층 앞당겨졌다. 7월 1일 프랑스 보네 외상의 대독 단치히 경고 각서에도 히틀러의 개전 결심은 흔들리지 않았으며, 독일은 불가리아 쿄세이바노프 총리 방독(07-05~06)을 맞아 발칸 영향력을 다졌다. 한편 7월 7일에는 시리아 알아타시 대통령 사임 파장과 함께 중일전쟁 2주년을 맞은 장제스의 국제 호소가 발표되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-01-02",
+          "anchor": "#evt-1939-07-01-02",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-524",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-006",
+          "date": "1939-07-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "실라르드-페르미 '흑연 감속재' 서한·소련 디젤 전차 교훈 및 히틀러 앞 He 176 시연",
+          "summary": "7월 3일 미국에서 레오 실라르드가 엔리코 페르미에게 '흑연 감속재'를 제안하는 서한을 보내며 미국 원자로 개발과 맨해튼 프로젝트의 과학적 이정표를 세웠다. 같은 날 독일 레흘린에서는 히틀러 앞에서 순수 로켓기 'He 176'과 시제 항공병기가 시연되었다. 한편 바인차간 전투(07-02~05)에서 소련 BT 전차의 가솔린 화재 취약점이 노출된 교훈은 디젤 엔진과 경사장갑을 갖춘 T-34 탄생을 가속하는 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-03-06",
+          "anchor": "#evt-1939-07-03-06",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-524",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-07-009",
+          "date": "1939-07-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-01 · 영국 처칠 입각 여론전·일본 바인차간 패배 은폐 및 피리 회의 최종 준비",
+          "summary": "영국 언론의 '처칠 입각' 공개 캠페인 확산은 체임벌린 유화 노선의 국내 정치적 수명이 다했음을 알렸고, 독일의 레흘린 무력 과시와 조르게 망·폴란드 암호국 피리 회의 최종 준비도 병행되었다. 반면 일본의 노몬한 바인차간 패배 은폐 선전(07-05~07)은 관동군이 현실을 외면한 채 8월 대참패로 직진하는 화근이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-01-09",
+          "anchor": "#evt-1939-07-01-09",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-524",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-003",
+          "date": "1939-07-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-04 · 독일 제국시민법 제10차 시행령 공포·미국 기구개편안 발효·시리아 헌법 정지",
+          "summary": "7월 4일 독일의 '제국시민법 제10차 시행령(유대인 국가연합 강제 설치)' 공포로 홀로코스트 시기 유대인 등록·이송 행정에 강제 동원될 통제 체제가 완성되었고, 7월 7일에는 시리아 알아타시 사임 직후 프랑스가 헌법을 정지했다. 한편 미국 '연방정부 기구개편안 1호' 발효(07-01)·상원 중립법 대치와 영국 '해외무역보증법안' 상정(07-06)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-04-03",
+          "anchor": "#evt-1939-07-04-03",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-007",
+          "date": "1939-07-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-04 · 나치 유대인 아동 학교 추방·충칭 공습 및 중일전쟁 2주년 누적 참상",
+          "summary": "7월 4일 제10차 시행령으로 독일 본토 유대인 아동의 일반 학교 추방과 강제 격리·감시가 완결되었고, 7월 6일 충칭 야간 공습과 7월 7일 중일전쟁 2주년은 아시아의 수백만 희생자 참상을 환기시켰다. 하타이 난민 유입과 7월 3일 하이파 카페 폭탄 테러도 중동 민간 피해를 키웠다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-04-07",
+          "anchor": "#evt-1939-07-04-07",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-005",
+          "date": "1939-07-05",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-05 · USS 사우스다코타 기공·바인차간 일본 기갑산업 충격·소련 기갑 보충 가동",
+          "summary": "바인차간 완패로 일본 육군 기갑산업의 구조적 열세와 소련의 압도적 전차 보충·생산 역량이 극명히 대비되었고, 7월 5일 미국의 신형 전함 'USS 사우스다코타' 기공은 대양 해전의 산업 우위를 예비했다. 독일은 레흘린 시찰(07-03) 후 단기 양산에 집중했고 영국은 보급부·수출신용 증액을 추진했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-05-05",
+          "anchor": "#evt-1939-07-05-05",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-004",
+          "date": "1939-07-06",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-06 · 영국 해외무역보증법안 6,000만 파운드 상정·파운드 방어·독일 청산무역",
+          "summary": "7월 6일 영국이 해외무역보증 한도를 1,000만에서 6,000만 파운드로 증액하는 법안을 상정했으나 파운드화($4.68) 방어 제약으로 즉각 전력화에 한계가 뚜렷했다. 뉴욕 다우 131~134선 관망과 대미 금 유입 속에 독일의 유대인 복지 재정 전가(07-04), 독-불가리아 청산무역(07-05~06) 및 중국 법폐 압박이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-06-04",
+          "anchor": "#evt-1939-07-06-04",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-524"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-008",
+          "date": "1939-07-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-07 · 시리아 헌법 정지 반대 반불 저항·팔로군 산시 진둥난 반소탕전",
+          "summary": "7월 7일 시리아 알아타시 사임과 프랑스 헌법 정지에 맞선 반불 저항이 프랑스의 중동 위임통치 정당성을 흔들었고, 7월 3~7일 중국 팔로군의 산시 '진둥난 반소탕전'은 일본군의 화북 후방 안정화 시도를 저지했다. 체코 '국가방위단' 지하망·망명 탈출과 팔레스타인 저항도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-07-08",
+          "anchor": "#evt-1939-07-07-08",
+          "origin_part": "1939-07_part1",
+          "linked_issues": [
+            "ISS-523",
+            "ISS-525"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-523",
+        "ISS-524",
+        "ISS-525"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-07-W2",
+      "granularity": "week",
+      "date_badge": "1939.07 W2",
+      "date_range": "1939-07-08 ~ 1939-07-14",
+      "start_date": "1939-07-08",
+      "end_date": "1939-07-14",
+      "spine_title": "미 중립법 보류·바스티유 영·불 열병",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 7월 14일 파리 바스티유 데이 150주년 영·불 연합 대열병식과 7월 11일 미국 상원 외교위의 중립법 개정 보류.",
+        "recommended_subject": "1939년 7월 14일 파리 바스티유 데이 150주년 영·불 연합 대열병식, 영국 RAF 대프랑스 비행 또는 치아노 스페인 방문",
+        "search_keywords": [
+          "Bastille Day parade Paris July 14 1939",
+          "British troops Paris Bastille Day 1939",
+          "RAF Vickers Wellington bomber 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-07-010",
+          "date": "1939-07-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 '야스오카 제1전차단' 해체 및 파리 바스티유 데이 영·불 연합 대열병식",
+          "summary": "7월 8~12일 노몬한에서 일본 제23사단의 동안 야간 공세가 돈좌되고 '야스오카 제1전차단'이 해체되면서 일본 육군은 현대 기갑전 독자 운용 능력을 상실하고 포병·보병 소모전으로 회귀했으며, 중국 산시 진둥난 소탕전도 격화되었다. 유럽에서는 7월 11~12일 영국 RAF의 대프랑스 장거리 시위 비행에 이어 7월 14일 파리 바스티유 데이 150주년 영·불 연합 대열병식이 성대히 거행되었다. 이 열병식은 서방 대중에게 강력한 방어 자신감을 심어주었으나 실제 독일의 기동전 준비 속도를 따라잡지는 못했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-08-10",
+          "anchor": "#evt-1939-07-08-10",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526",
+            "ISS-527",
+            "ISS-528"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-011",
+          "date": "1939-07-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "미국 상원 중립법 개정 12 대 11 보류·모스크바 동시 발효 충돌 및 단치히 경고",
+          "summary": "7월 11일 미국 상원 외교위가 중립법 개정을 12 대 11로 보류하면서 7월 14일 루스벨트의 재요청 교서에도 불구하고 베를린에 미국의 불개입 확신을 심어주었다. 모스크바에서는 7월 8~9일 '정치·군사 협정 동시 발효' 요구를 놓고 충돌이 벌어져 영·불·소 타결 시한이 8월로 밀리고 독·소 접근의 시간적 여유가 열렸다. 같은 주 체임벌린의 하원 단치히 대독 경고 성명(07-10), 이탈리아 치아노의 스페인 방문·프랑코 회담(07-10~12) 및 영·일 톈진 도쿄 회담 전야 위기(07-14)도 잇따랐다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-11-11",
+          "anchor": "#evt-1939-07-11-11",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526",
+            "ISS-527",
+            "ISS-528"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-012",
+          "date": "1939-07-13",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "영국 '보급부법' 발효·팔레스타인 이민 6개월 중단 발표 및 프랑스 '아베츠 사건'",
+          "summary": "7월 13~14일 영국 '보급부법' 발효와 버긴 장관 취임으로 육군 군수 동원의 제도적 전환점이 마련되었으나, 전날인 7월 12일 맥도널드 식민장관이 하원에서 '팔레스타인 유대인 이민 6개월 전면 중단'을 발표하며 중동 유대인 사회와 전면 대결이 촉발되었다. 미국 상원의 민주당 이탈 12 대 11 패배(07-11)에 이어 프랑스에서는 친독 뇌물 언론인이 체포된 '아베츠 사건'(07-12경)이 터지며 제3공화국 내부에 깊숙이 침투한 나치 제5열의 심각성이 드러났다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-13-12",
+          "anchor": "#evt-1939-07-13-12",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-07-013",
+          "date": "1939-07-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-08 · 뉴욕 다우 반등 랠리·독일 대소 2억 마르크 조율·상하이 법폐 한계 임박",
+          "summary": "뉴욕 다우존스가 7월 12~14일 135~138선으로 강하게 반등하며 개전 7주 전까지도 금융시장이 유럽 위기의 장기 교착을 점쳤음을 보여주었고 영국의 6,000만 파운드 해외무역보증법안 심의(07-11)도 진전되었다. 반면 독일의 대소 2억 마르크 신용협정 재개 조율과 중국 상하이 법폐 방어 한계 임박은 양 대륙 경제전의 임계점을 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-08-13",
+          "anchor": "#evt-1939-07-08-13",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526",
+            "ISS-527",
+            "ISS-528"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-015",
+          "date": "1939-07-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "07-12 · 실라르드·위그너 '07-16 아인슈타인 방문' 확정 및 RAF 장거리 항법 검증",
+          "summary": "7월 둘째 주 미국에서 실라르드와 위그너가 회동해 콩고 우라늄과 원폭 경고를 위한 '7월 16일 아인슈타인 방문'을 확정하며 맨해튼 프로젝트로 이어지는 인류사적 연쇄 고리를 완성했다. 영국 RAF 신형 폭격기군(웰링턴 등)의 장거리 항법 검증(07-11~12), HMS 세티스 인양·안전개량 및 독일 He 178 제트기 지상 시험도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-12-15",
+          "anchor": "#evt-1939-07-12-15",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-016",
+          "date": "1939-07-12",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-12 · 영국 팔레스타인 유대인 합법 이민 6개월 전면 중단·이탈리아 남티롤 추방 압박",
+          "summary": "7월 12일 영국의 팔레스타인 유대인 합법 이민 6개월 전면 중단 발표는 개전 직전 나치 치하 유럽 유대인의 마지막 대규모 합법 탈출구를 막아 홀로코스트 희생 규모를 키우는 비극적 결과를 낳았다. 나치 독일 제10차 시행령 집행 본격화, 이탈리아 남티롤 외국인 추방·강제 이주 압박(07-10경) 및 중국·시리아·스페인 민간 피해도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-12-16",
+          "anchor": "#evt-1939-07-12-16",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-017",
+          "date": "1939-07-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-12 · 팔레스타인 이슈브 저항·알리야 베트 강행 및 시리아 반불 총파업",
+          "summary": "팔레스타인의 유대인 이민 6개월 중단 반대 이슈브 저항·알리야 베트 강행(07-12~14)과 시리아 헌법 정지 반대 반불 총파업(07-08~14)이 동시 격화되며 개전 직전 영·불의 중동 치안 부담을 크게 높였다. 중국 산시 팔로군 반소탕전 격화와 체코 '국가방위단' 망명 탈출도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-12-17",
+          "anchor": "#evt-1939-07-12-17",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-018",
+          "date": "1939-07-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-12 · 프랑스 친독 언론인 '아베츠 사건' 파문·바스티유 연합 심리전·도쿄 반영 시위",
+          "summary": "프랑스 방첩당국의 친독 뇌물 언론인(오뱅·푸아리에) 체포('아베츠 사건', 07-12경)가 나치 제5열 선전 공작의 실체를 폭로했고, 파리 바스티유 데이 연합 열병과 RAF 시위 비행(07-11~14)은 개전 전 영·불 대중 결속의 정점을 기록했다. 도쿄 반영 시위(07-14)와 폴란드 암호국·조르게 망 첩보전도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-12-18",
+          "anchor": "#evt-1939-07-12-18",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-014",
+          "date": "1939-07-13",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-13 · 영국 보급부 공식 출범·프랑스 신형 기갑/항공 과시·일본 47mm포 전환",
+          "summary": "영국 보급부 공식 출범·육군 군수 동원 가동(07-13~14), 프랑스 바스티유 데이 신형 기갑·항공 증산 과시(07-14), 미국의 대영·불 항공기 출하 확대로 시간이 지날수록 독일에 불리한 산업 역학이 뚜렷해졌다. 일본은 노몬한 기갑 실패 이후 포병과 47mm포 전환을 모색했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-13-14",
+          "anchor": "#evt-1939-07-13-14",
+          "origin_part": "1939-07_part2",
+          "linked_issues": [
+            "ISS-526"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-526",
+        "ISS-527",
+        "ISS-528"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-07-W3",
+      "granularity": "week",
+      "date_badge": "1939.07 W3",
+      "date_range": "1939-07-15 ~ 1939-07-21",
+      "start_date": "1939-07-15",
+      "end_date": "1939-07-21",
+      "spine_title": "아인슈타인 면담과 독·소 협상 재개",
+      "theaters": [
+        "북미",
+        "유럽",
+        "동아시아",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 7월 16일 롱아일랜드 페코닉에서 열린 아인슈타인-실라르드-위그너 역사적 면담과 7월 15일 영국 최초 평시 징집병 입영 개시.",
+        "recommended_subject": "1939년 7월 16일 아인슈타인-실라르드 면담(롱아일랜드), 영국 평시 징집병 입영 또는 7월 17~21일 아이언사이드 대장 바르샤바 방문",
+        "search_keywords": [
+          "Albert Einstein Leo Szilard letter 1939",
+          "British conscription militia July 1939",
+          "Edmund Ironside Warsaw July 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-07-019",
+          "date": "1939-07-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "영국 최초 평시 징집병 입영·소련 노몬한 '제1집단군' 승격 및 바르샤바 군사회담",
+          "summary": "7월 15일 영국 근현대사 최초로 평시 징집병 1차 기수 입영이 개시되고 7월 17~21일 영국 아이언사이드 대장이 바르샤바 군사회담을 진행하며 유럽 개전 준비가 실행 단계에 진입했다. 동아시아에서는 7월 19일 소련이 노몬한 주둔군을 '제1집단군'으로 승격하고 주코프를 사령관에 정식 임명하며 노몬한 전역의 전략적 주도권을 완전히 장악했다. 같은 주 중국 산시 진둥난 소탕전도 한층 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-15-19",
+          "anchor": "#evt-1939-07-15-19",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-020",
+          "date": "1939-07-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "베를린 독·소 경제협상 전격 재개·미 중립법 최후 담판 결렬 및 영·일 도쿄 회담 개막",
+          "summary": "7월 18일 베를린에서 슈누레와 바바린 간 독·소 경제협상이 전격 재개되고 같은 날 미국 백악관의 중립법 최후 담판이 결렬되면서, 1939년 9월 개전을 막을 마지막 외교적·억지적 방파제가 무너졌다. 런던에서는 7월 18~21일 영·독 '월타트-윌슨/허드슨' 극비 접촉이 진행되었고 모스크바 협상(07-17)은 교착 끝에 군사사절단 파견 논의로 넘어갔다. 동아시아에서는 7월 15일 영·일 톈진 '도쿄 회담'이 공식 개막하며 영국의 극동 양보 협상이 시작되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-15-20",
+          "anchor": "#evt-1939-07-15-20",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-024",
+          "date": "1939-07-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "롱아일랜드 '아인슈타인-실라르드-위그너 면담' — 원자폭탄 경고 서한과 맨해튼 프로젝트 기원",
+          "summary": "7월 16일 미국 롱아일랜드 페코닉에서 알베르트 아인슈타인, 레오 실라르드, 유진 위그너가 역사적 면담을 갖고 루스벨트 대통령에게 보낼 원자폭탄 경고 서한 초안을 구술했다. 이 페코닉 면담은 핵물리학이 순수 학문을 넘어 미국 국가 안보의 최우선 과제로 격상되고 맨해튼 프로젝트로 이어지는 결정적 방아쇠가 되었다. 같은 시기 독일 'He 178' 제트기 지상 시험, 파리 우라늄 실험 및 영국 '체인 홈' 레이더 확충도 나란히 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-16-24",
+          "anchor": "#evt-1939-07-16-24",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-531"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-07-023",
+          "date": "1939-07-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-15 · 영국 보급부·징집병 조달 가동, 소련 노몬한 대병참 수송 및 독일 8월 비축",
+          "summary": "영국 신설 보급부의 1차 징집병 장비 조달 가동(07-15~21)과 소련 노몬한 제1집단군의 초대규모 기갑·포병 수송(07-19)은 전면전이 중공업 대량 보급과 수송망의 전쟁이 될 것임을 예고했다. 독일은 '백색작전' 8월 시한 총력 비축에 나섰고 일본은 7월 23일 포병 공세를 위해 탄약을 집결시켰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-15-23",
+          "anchor": "#evt-1939-07-15-23",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-027",
+          "date": "1939-07-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-15 · 폴란드 '피리 에니그마 회의' 최종 준비·런던 '월타트 접촉' 유출 직전",
+          "summary": "폴란드 암호국이 영·불 대표단 출발 직전 '7월 25~26일 피리 에니그마 비밀회의' 최종 준비를 마치며 훗날 블레츨리 파크 '울트라'의 토대를 놓았다. 반면 런던 '월타트-허드슨 접촉'(07-18~21)의 언론 유출 임박은 영·불·소 신뢰를 무너뜨리는 자충수가 되었고 독일 뮌헨 예술의 날 평화 위장 선전(07-15~16)과 조르게·독일 연구국 첩보전도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-15-27",
+          "anchor": "#evt-1939-07-15-27",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-021",
+          "date": "1939-07-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-18 · 미 중립법 회기 내 포기 확정·영국 팔레스타인 이민 중단 188 대 119 가결",
+          "summary": "7월 18일 미국 백악관의 중립법 회기 내 포기 확정과 7월 20일 영국 하원의 팔레스타인 유대인 이민 6개월 중단 188 대 119 가결은 각각 대독 억지 약화와 중동 유대인 사회와의 결별을 고착화했다. 프랑스 제5열 방첩 포고령 정비, 독일 뮌헨 예술의 날(07-15~16), 일본 오상회의 교착도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-18-21",
+          "anchor": "#evt-1939-07-18-21",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529",
+            "ISS-531"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-022",
+          "date": "1939-07-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-18 · 상하이 영·중 기금 방어 중단·중국 법폐 폭락 및 독·소 2억 마르크 교섭 재개",
+          "summary": "7월 18일 상하이 영·중 화폐안정기금 방어 중단으로 중국 법폐 폭락 쇼크가 터지며 중일전쟁 후방 경제의 취약성이 노출되었고, 같은 날 재개된 베를린 독·소 2억 마르크 신용협정 교섭은 향후 독일의 해상봉쇄 돌파 생명선으로 이어졌다. 런던 영·독 경제 타진(07-18~21) 속에 뉴욕 다우는 143~144선으로 급반등했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-18-22",
+          "anchor": "#evt-1939-07-18-22",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529",
+            "ISS-531"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-026",
+          "date": "1939-07-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-19 · 단치히 국경 폴란드 수비대원 피살 충돌 및 팔레스타인·시리아·산시·체코 저항",
+          "summary": "7월 19~20일 단치히-폴란드 국경에서 폴란드 수비대원 피살 충돌이 벌어지며 나치의 의도적 도발이 무력 교전 단계에 근접했음을 보여주었다. 팔레스타인 이민 중단 가결 반대 저항·알리야 베트 강행(07-20), 시리아 반불 시위, 중국 산시 반소탕전 및 체코 '국가방위단' 지하 활동도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-19-26",
+          "anchor": "#evt-1939-07-19-26",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529",
+            "ISS-530"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-025",
+          "date": "1939-07-20",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-20 · 팔레스타인 이민 봉쇄 가결·상하이 법폐 폭락 민생 파탄·하타이 난민 절정",
+          "summary": "7월 18일 상하이 법폐 폭락이 중일전쟁의 고통을 후방 민생 전체로 번지게 했고, 7월 20일 영국 하원의 팔레스타인 유대인 이민 6개월 중단 최종 가결과 하타이 합병 직전 아르메니아·아랍 난민 엑소더스 절정이 이어졌다. 나치와 프랑코 정권의 박해도 계속되며 방치된 난민 인권 참상이 드러났다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-20-25",
+          "anchor": "#evt-1939-07-20-25",
+          "origin_part": "1939-07_part3",
+          "linked_issues": [
+            "ISS-529"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-529",
+        "ISS-530",
+        "ISS-531"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-07-W4",
+      "granularity": "week",
+      "date_badge": "1939.07 W4",
+      "date_range": "1939-07-22 ~ 1939-07-31",
+      "start_date": "1939-07-22",
+      "end_date": "1939-07-31",
+      "spine_title": "피리 에니그마 이양과 미·일 조약 폐기",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 7월 25~26일 바르샤바 교외 피리(Pyry)에서의 영·불·폴 에니그마 이양 회의와 7월 26일 미국의 미·일 통상항해조약 폐기 통고.",
+        "recommended_subject": "1939년 7월 폴란드 암호국 에니그마 복제기(피리 회의), 7월 26일 아리타-크레이기·미일 통상조약 폐기 또는 7월 25일 영국 예비함대 소집",
+        "search_keywords": [
+          "Polish Cipher Bureau Enigma machine Pyry 1939",
+          "Royal Navy Reserve Fleet Weymouth 1939",
+          "Hachiro Arita Robert Craigie Tokyo July 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-07-028",
+          "date": "1939-07-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 일본 '제2차 총공세' 포탄 고갈 완패, 영국 예비함대 소집 및 독일 단치히 지령",
+          "summary": "7월 23~25일 노몬한에서 일본 관동군이 감행한 포병 화력 중심의 '제2차 총공세'가 포탄 고갈로 완패하며 일본 육군 화력·병참 체계의 치명적 한계를 폭로하고 8월 소련 대반격의 제물이 되었다. 유럽에서는 7월 25일 영국 예비함대 133척 소집 명령과 모스크바 군사사절단 파견 결정(07-24~25), 7월 27일 독일 OKH 단치히 작전 지령 하달로 실질적 전시 배치가 본격화되었다. 같은 주 터키군의 하타이 진주(07-23)와 일본군의 충칭 야간 공습(07-24~25)도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-23-28",
+          "anchor": "#evt-1939-07-23-28",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-533"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-033",
+          "date": "1939-07-25",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "바르샤바 교외 '피리 에니그마 이양 회의' 및 아인슈타인-실라르드 원폭 서한 최종 조율",
+          "summary": "7월 25~26일 바르샤바 교외 '피리(Pyry)'에서 열린 영·불·폴 에니그마 비밀회의에서 폴란드 암호국이 봄바 해독 기술과 에니그마 복제기를 영국·프랑스에 전면 이양했다. 나흘 뒤인 7월 30일에는 미국 롱아일랜드에서 실라르드·텔러와 아인슈타인의 2차 회동이 열려 루스벨트 대통령에게 보낼 원폭 경고 서한을 최종 조율했다. 에니그마 이양과 원폭 서한 확정은 독일 He 178 제트기·영국 레이더 개발과 함께 제2차 세계대전의 판도와 전후 인류사를 영구히 바꾼 2대 과학기술 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-25-33",
+          "anchor": "#evt-1939-07-25-33",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-533",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-029",
+          "date": "1939-07-26",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "베를린 '에베스 만찬' 독·소 3단계 정치타협 제시 및 미국 '미·일 통상조약' 폐기 통고",
+          "summary": "7월 26일 베를린 '에베스 만찬'에서 독일이 소련에 3단계 정치타협을 최초 제시하며 8월 23일 독·소 불가침조약으로 향하는 직행로를 열었고, 같은 날 워싱턴에서는 미국이 '1911년 미·일 통상항해조약' 폐기를 전격 통고해 태평양 경제전·개전의 방아쇠를 당겼다. 앞서 7월 22~24일 영·일 '아리타-크레이기 협정' 공표와 7월 22일 런던 '월타트 10억 파운드설' 폭로가 서방의 신뢰를 흔든 가운데 영·불 모스크바 군사사절단 파견 결정(07-24~27)과 하타이 터키 합병(07-23)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-26-29",
+          "anchor": "#evt-1939-07-26-29",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-07-032",
+          "date": "1939-07-23",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-23 · 노몬한 포탄 격차·미·일 조약 폐기 군수 위기 및 영·독 군수 대치",
+          "summary": "7월 23~25일 노몬한 포병전에서의 탄약 고갈과 7월 26일 미·일 통상조약 폐기로 일본은 이중 산업 위기에 직면했다. 유럽에서는 7월 28일 영국 6,000만 파운드 동맹국 군수 신용 발효와 영·불·소의 중공업 동원이 독일의 '백색작전' 최종 비축과 정면으로 맞섰다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-23-32",
+          "anchor": "#evt-1939-07-23-32",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-533"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-036",
+          "date": "1939-07-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-25 · 피리 회의 연합군 '울트라' 기원 대 런던 차관설 폭로·독일 연구국 감청",
+          "summary": "7월 25~26일 피리 회의의 에니그마 이양이 연합군 '울트라' 정보전의 백년대계를 세웠고 7월 29일 프랑스는 방첩 대포고령을 공포했다. 반면 7월 22일 런던 '월타트 10억 파운드설' 폭로와 독일 연구국 감청은 8월 독·소 야합으로 가는 마지막 외교 심리전에서 독일에 유리한 국면을 조성했고 일본의 노몬한 패배 은폐 선전과 조르게 망 첩보전도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-25-36",
+          "anchor": "#evt-1939-07-25-36",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-533",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-031",
+          "date": "1939-07-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-26 · 미·일 통상조약 폐기·독·소 신용협정 급진전·뉴욕 다우 143.26(+9.7%) 마감",
+          "summary": "7월 26일 미국의 미·일 통상항해조약 폐기 통고가 미·일 자원 봉쇄전의 서막을 열었고 같은 날 급진전된 독·소 2억 마르크 신용협정은 개전 초기 독일 전쟁경제의 약점을 메워주었다. 영국 6,000만 파운드 해외무역보증법 발효(07-28)에도 영·폴 현금 차관은 결렬되었으며 뉴욕 다우는 월말 143.26(+9.7%) 급반등·7월 대미 금 유입은 2.79억 달러를 기록했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-26-31",
+          "anchor": "#evt-1939-07-26-31",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-034",
+          "date": "1939-07-26",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-26 · 런던 킹스크로스·빅토리아 역 IRA 테러 및 하타이 4~5만 명 난민 참상",
+          "summary": "7월 26일 런던 킹스크로스·빅토리아 역 IRA 폭탄 테러가 영국 본토의 전시 치안 비상체제 가동을 앞당겼고, 하타이 터키 합병 완료 직후 아르메니아·아랍 4~5만 명 난민의 정착 참상(07-23~31)이 이어졌다. 충칭 야간 공습(07-24~25), 상하이 법폐 폭락 민생 파탄 및 나치·프랑코 박해도 전면화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-26-34",
+          "anchor": "#evt-1939-07-26-34",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-035",
+          "date": "1939-07-26",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-26 · 영국 본토 IRA S-Plan 진압 '폭력방지법' 가동 및 각 전구 저항 지속",
+          "summary": "7월 26일 IRA 본토 'S-Plan' 테러에 맞선 7월 28일 영국 '폭력방지법' 진압으로 전시 본토 내부 치안 통제가 막을 올렸다. 하타이 합병 직후 시리아 반불 저항과 팔레스타인 알리야 베트 강행, 중국 산시 팔로군 반소탕전 및 체코 '국가방위단' 지하 활동도 장기 저항 기반을 굳혔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-26-35",
+          "anchor": "#evt-1939-07-26-35",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532",
+            "ISS-534"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-07-030",
+          "date": "1939-07-29",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-29 · 프랑스 하원 임기 2년 연장·방첩 포고령, 영국 폭력방지법 및 히라누마 위기",
+          "summary": "7월 29일 프랑스 달라디에 내각의 방첩 대포고령·가족법전·하원 임기 2년 연장 일괄 공포와 7월 28일 영국 폭력방지법·해외무역보증법 발효(07-31 하원 외교 격론)로 서방 양대 민주국가마저 개전 한 달 전 준전시 비상 통치에 진입했다. 일본에서는 미·일 통상조약 폐기 충격 속에 히라누마 내각이 심각한 위기에 빠졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-07.md#evt-1939-07-29-30",
+          "anchor": "#evt-1939-07-29-30",
+          "origin_part": "1939-07_part4",
+          "linked_issues": [
+            "ISS-532"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-532",
+        "ISS-533",
+        "ISS-534"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    }
+  ]
+}

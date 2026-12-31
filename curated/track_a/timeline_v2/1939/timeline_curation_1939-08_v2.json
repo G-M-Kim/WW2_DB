@@ -1,0 +1,848 @@
+{
+  "schema_version": "timeline_curation_v2.0",
+  "doc_id": "1939-08",
+  "source_doc_path": "content/track_a_timeline/1939/1939-08.md",
+  "source_digest_sha256": "b23ead88bf899447",
+  "generated_at": "2026-12-30T05:30:51Z",
+  "curation_stats": {
+    "total_source_events": 36,
+    "covered_events": 36,
+    "missing_events": 0,
+    "fabricated_events": 0,
+    "coverage_pct": 100.0,
+    "steps_count": 4,
+    "importance_distribution": {
+      "tier_3": 12,
+      "tier_2": 14,
+      "tier_1": 10
+    }
+  },
+  "steps": [
+    {
+      "step_id": "1939-08-W1",
+      "granularity": "week",
+      "date_badge": "1939.08 W1",
+      "date_range": "1939-08-01 ~ 1939-08-07",
+      "start_date": "1939-08-01",
+      "end_date": "1939-08-07",
+      "spine_title": "아인슈타인 서한과 단치히 세관원 위기",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 8월 2일 공식 서명된 '아인슈타인-실라르드 서한'과 8월 4~7일 단치히 세관원 위기 및 영·불 군사사절단의 모스크바 출항.",
+        "recommended_subject": "1939년 8월 2일 아인슈타인-실라르드 서한 원문, 블레츨리 파크 GC&CS 본부 또는 8월 단치히 세관원 위기",
+        "search_keywords": [
+          "Einstein Szilard letter August 2 1939",
+          "Bletchley Park Mansion 1939",
+          "Danzig Free City customs crisis August 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-08-001",
+          "date": "1939-08-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 소련 '마스키로프카' 대집결·독일 '알트마르크' 출항 및 영·불 사절단 저속 항해",
+          "summary": "8월 4일 노몬한에서 일본 '제6군'이 창설된 가운데 소련 주코프의 '마스키로프카' 대집결이 은밀하게 완결 단계에 접어들었고, 8월 5일 독일 보급함 '알트마르크'가 대서양으로 사전 출항했다. 같은 8월 5일 영·불 모스크바 군사사절단이 6일이나 걸리는 저속 화객선으로 출항하면서 유럽 외교·군사 골든타임의 결정적 상실로 직결되었다. 한편 영국 예비함대 133척 소집과 8월 6일 폴란드 리츠-시미그위 원수의 결전 연설이 이어지며 개전 전야의 긴장이 치솟았다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-01-01",
+          "anchor": "#evt-1939-08-01-01",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-536",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-002",
+          "date": "1939-08-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "베를린 리벤트로프-아스타호프 첫 직접 회담 및 '단치히 세관원 위기' 최후통첩 충돌",
+          "summary": "8월 2일 베를린 리벤트로프-아스타호프 첫 직접 회담과 8월 3일 모스크바 슐렌부르크-몰로토프 면담으로 독·소 직통 접촉이 본격화된 반면, 8월 2일 영·불·소 모스크바 정치회담은 교착에 빠져 8월 7일 스트랭 특사가 귀국했다. 같은 주 8월 4~7일 폴란드의 최후통첩으로 단치히 그라이저 상원의장이 후퇴한 '단치히 세관원 위기'가 터지며 1939년 8월 유럽 대전 카운트다운의 양대 뇌관이 당겨졌다. 이 밖에 8월 2일 영·폴 800만 파운드 신용협정 체결 및 도쿄 톈진 은괴 교착도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-02-02",
+          "anchor": "#evt-1939-08-02-02",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-006",
+          "date": "1939-08-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "'아인슈타인-실라르드 서한' 공식 서명 및 블레츨리 파크·체인 홈 레이더 실전 배치",
+          "summary": "8월 2일 미국 루스벨트 대통령에게 원자폭탄 개발 가능성과 나치의 우라늄 확보 위험을 경고하는 '아인슈타인-실라르드 서한'이 공식 서명되며 훗날 맨해튼 프로젝트의 탄생 문서가 완성되었다. 영국에서는 암호해독본부 GC&CS의 블레츨리 파크 이동 착수와 '체인 홈' 레이더 방공 훈련 준비가 진행되었고, 독일에서는 세계 최초 제트기 'He 178'이 최종 지상 활주 시험에 돌입했다. 이 연쇄 움직임은 개전 직전 첨단 군사과학기술의 판도를 결정지은 역사적 이정표가 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-02-06",
+          "anchor": "#evt-1939-08-02-06",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-08-005",
+          "date": "1939-08-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-01 · 독일 백색작전 비축·소련 노몬한 대병참 절정 및 영국 RAF 월산 700기대 진입",
+          "summary": "독일의 '백색작전' 최종 군수 비축·'알트마르크' 연료 보급 출항(08-05)과 소련의 노몬한 650km 대병참 집적이 절정에 달하며 독·소의 단기 총력 집적이 완료 단계에 들어섰다. 영국 RAF가 월산 700기대에 진입했으나 대폴란드 납기 한계가 드러났고 일본은 대미 전략물자 선매입 비상에 돌입했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-01-05",
+          "anchor": "#evt-1939-08-01-05",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-536",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-008",
+          "date": "1939-08-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-01 · 단치히 세관원 무장 대치·체코 조종사 크라쿠프 탈출 및 이르군 PBS 폭파",
+          "summary": "단치히 폴란드 세관원 무장 대치(08-04~05)가 개전 첫날 베스테르플라테와 단치히 우체국 항전의 직접 전초가 되었고 체코 '국가방위단'의 크라쿠프 망명 탈출 가속은 향후 프랑스 전역·영국 본토 항공전의 연합군 조종사 전력으로 직결되었다. 영국 경찰의 IRA 추방 작전, 팔레스타인 이르군의 PBS 폭파(08-02)·알리야 베트 강행 및 중국 산시 반소탕전도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-01-08",
+          "anchor": "#evt-1939-08-01-08",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-536",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-009",
+          "date": "1939-08-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-01 · 주코프 '마스키로프카' 전략 기만·괴벨스 반폴란드 총공세·블레츨리 파크 전개",
+          "summary": "소련 주코프의 노몬한 '마스키로프카' 전략 기만작전이 8월 20일 완승의 결정적 열쇠를 닦았고 영국 블레츨리 파크 GC&CS 위장 전개 착수가 연합국 신호정보 승리의 영구 본부를 열었다. 독일 괴벨스의 단치히 세관원 위기 반폴란드 선전 총공세(08-04~07)와 조르게 망·독일 연구국 첩보전도 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-01-09",
+          "anchor": "#evt-1939-08-01-09",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-536",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-003",
+          "date": "1939-08-02",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "08-02 · 영국 하원 2개월 휴회 강행·미국 의회 폐회 및 일본 오상회의 극한 교착",
+          "summary": "영국 하원의 2개월 하계 휴회 245 대 129 강행·처칠의 격렬한 반발(08-02·04)과 미국 '해치법' 서명(08-02)·제76대 의회 폐회(08-05)로 민주 진영의 즉각적 입법 대응 공백이 생겼다. 8월 7일 일본 오상회의가 70회 가까운 3국 동맹 교착에 빠진 것은 베를린이 소련과 손을 잡는 결정적 배경이 되었고 스페인 프랑코의 당·정 독재 개편(08-04)도 이루어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-02-03",
+          "anchor": "#evt-1939-08-02-03",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-004",
+          "date": "1939-08-02",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-02 · 영·폴 800만 파운드 수출신용 조인·현금 차관 결렬·BOAC 설립법 발효",
+          "summary": "8월 2일 영·폴 '800만 파운드(£8.163M) 수출신용 협정'이 조인되었으나 현금 차관은 끝내 결렬되었고 파운드($4.68) 방어 한계 심화로 개전 전야 영국 금융 제국의 취약성이 드러났다. 8월 4일 영국 국영 항공사 'BOAC' 설립법이 발효되었으며 뉴욕 다우 140~143선 관망, 단치히 통상 보복 및 중국 법폐 약세가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-02-04",
+          "anchor": "#evt-1939-08-02-04",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-535",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-007",
+          "date": "1939-08-05",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-05 · 마드리드 '13송이 장미' 등 56명 집단 총살·예루살렘 방송국 테러·충칭 공습",
+          "summary": "8월 5일 스페인 마드리드에서 프랑코 정권이 공화파 여성 13명('13송이 장미')을 포함해 56명을 집단 총살하며 내전 종전 후에도 정치적 대량 처형이 지속되었음을 드러냈다. 8월 2일 팔레스타인 예루살렘 방송국(PBS) 이르군 폭탄 테러, 8월 3~4일 충칭 야간 공습 및 나치 반유대 탄압·난민 고통도 악화되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-05-07",
+          "anchor": "#evt-1939-08-05-07",
+          "origin_part": "1939-08_part1",
+          "linked_issues": [
+            "ISS-536",
+            "ISS-537"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-535",
+        "ISS-536",
+        "ISS-537"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    },
+    {
+      "step_id": "1939-08-W2",
+      "granularity": "week",
+      "date_badge": "1939.08 W2",
+      "date_range": "1939-08-08 ~ 1939-08-14",
+      "start_date": "1939-08-08",
+      "end_date": "1939-08-14",
+      "spine_title": "모스크바 군사회담·리벤트로프 방소 제의",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 8월 11~13일 독·이 잘츠부르크 회담 대충돌, 8월 12~14일 모스크바 영·불·소 군사회담 충돌 및 8월 9일 영국 예비함대 133척 사열.",
+        "recommended_subject": "1939년 8월 11~13일 리벤트로프-치아노 잘츠부르크 회담, 8월 9일 웨이머스 만 영국 예비함대 사열 또는 영국 체인 홈 레이더",
+        "search_keywords": [
+          "Ribbentrop Ciano Salzburg August 1939",
+          "Royal Navy Reserve Fleet Weymouth Bay August 1939",
+          "Chain Home radar station Britain 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-08-015",
+          "date": "1939-08-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "영국 '다우딩 통합 방공 시스템' 1,300기 실전 검증 및 폴란드 에니그마 복제기 반출",
+          "summary": "8월 8~11일 영국이 '체인 홈' 레이더와 '다우딩 통합 방공 시스템'에 항공기 1,300기를 투입한 대규모 실전 검증을 완수했고, 8월 14일경 폴란드 암호국의 에니그마 복제기 2대가 파리와 런던으로 극비 반출되었다. 개전 불과 2~3주 전에 연합국이 향후 전쟁의 승패를 가를 2대 핵심 기술 자산을 손에 넣은 결정적 분기점이었다. 한편 독일에서는 'He 178' 제트기가 초도비행 2주 전 시험에 들어갔고 미·불 핵물리 연구도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-08-15",
+          "anchor": "#evt-1939-08-08-15",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-011",
+          "date": "1939-08-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "리벤트로프 '모스크바 직접 방소' 전격 제의, 독·이 잘츠부르크 충돌 및 단치히 각서 대치",
+          "summary": "8월 11~13일 독·이 잘츠부르크 회담에서 이탈리아의 이탈 움직임으로 강철조약에 균열이 생긴 반면, 8월 11일 모스크바의 대독 정치협상 수락에 이어 8월 14일 밤 리벤트로프가 '모스크바 직접 방소'를 전격 제의하며 영·불·소 3국 협상을 완전히 추월했다. 같은 주 단치히에서는 8월 9~10일 독·폴 경고 각서 충돌과 8월 11일 히틀러-부르크하르트 면담이 이어졌고 도쿄 톈진 회담도 결렬 위기(08-11~14)에 몰렸다. 단 나흘 만에 유럽 개전의 최종 문이 열렸다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-11-11",
+          "anchor": "#evt-1939-08-11-11",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-010",
+          "date": "1939-08-12",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "모스크바 영·불·소 군사회담 '폴란드 통과권' 정면 충돌 및 히틀러 오베르잘츠베르크 회의",
+          "summary": "8월 12~14일 모스크바에서 개막한 영·불·소 군사회담이 소련군의 '폴란드 통과권' 문제를 놓고 정면 충돌에 빠진 바로 그날인 8월 14일, 히틀러는 오베르잘츠베르크 군 수뇌부 회의에서 대폴란드 개전 의지를 굳혔다. 같은 주 영국은 웨이머스 만 예비함대 133척 사열(08-09)과 RAF 1,300기 본토 방공 대훈련(08-08~11)으로 전시 대비를 점검했고, 동아시아에서는 8월 10일 노몬한 일본 제6군이 지휘권을 인수했다. 이로써 유럽의 군사적 시계는 9월 개전을 향해 되돌릴 수 없이 돌아갔다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-12-10",
+          "anchor": "#evt-1939-08-12-10",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-08-012",
+          "date": "1939-08-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "08-08 · 일본 5상회의 3국 동맹 결렬 위기·이탈리아 동요 및 미국 '전시자원위원회' 신설",
+          "summary": "8월 8일 일본 히라누마 내각 5상회의의 3국 동맹 결렬 위기와 8월 13~14일 이탈리아 무솔리니 정권 동요가 추축 진영 내부의 심각한 균열을 노출했고 스페인 프랑코는 중앙국가행정법(08-08)·제2차 내각(08-09)을 출범시켰다. 반면 8월 9일 미국은 '전시자원위원회(WRB)'를 신설해 의회 고립주의 속에서도 행정부 차원의 전시 경제 동원 준비를 개시했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-08-12",
+          "anchor": "#evt-1939-08-08-12",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-013",
+          "date": "1939-08-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-08 · 런던 파운드 투매·금 유출 임계치 임박 및 독·소 2억 마르크 신용협정 타결 임박",
+          "summary": "런던 파운드($4.68) 투매와 영란은행 금 유출 임계치 임박, 뉴욕 다우의 138~140선 반락은 국제 금융시장이 9월 개전을 가격에 반영하기 시작했음을 보여주었고 상하이 법폐도 3~4펜스대로 추락했다. 반면 8월 10~14일 베를린 독·소 2억 마르크 신용협정이 최종 타결 단계에 들어서며 독일 전시경제의 해상봉쇄 공포를 크게 덜어주었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-08-13",
+          "anchor": "#evt-1939-08-08-13",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-016",
+          "date": "1939-08-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-08 · 단치히 국경 소수민족 탄압·영국 야간 블랙아웃 점검 및 각지 난민 고통",
+          "summary": "단치히·독폴 국경 소수민족 탄압·추방 격화(08-08~14)와 영국의 대규모 야간 블랙아웃·민간 대피 최종 점검(08-08~11)으로 유럽 수천만 민간인의 일상이 이미 전시 체제에 편입되었다. 나치 유대인 박해, 지중해 난민선 고통, 중국 법폐 추락 및 스페인 정치범 처형도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-08-16",
+          "anchor": "#evt-1939-08-08-16",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-017",
+          "date": "1939-08-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-08 · 팔로군 산시 진둥난 철수 압박·폴란드 내 체코 군단 편성·영국 IRA 진압",
+          "summary": "중국 팔로군의 산시 '진둥난 반소탕전'이 일본군 철수를 압박하며 화북 유격 근거지의 생존력을 입증했고, 체코 '국가방위단'의 망명 탈출과 폴란드 내 체코 군단 편성 추진이 유럽 최초의 반나치 연합 망명 무장 저항 토대를 놓았다. 영국의 IRA '폭력방지법' 대규모 추방 진압과 팔레스타인·시리아 저항도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-08-17",
+          "anchor": "#evt-1939-08-08-17",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-539",
+            "ISS-540"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-014",
+          "date": "1939-08-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-09 · 미국 WRB 출범·영국 실전 보급 검증·독일 백색작전 점검·소련 대병참 완료",
+          "summary": "미국 '전시자원위원회(WRB)' 출범(08-09)과 소련 노몬한 650km 대병참 완료 단계는 향후 제2차 세계대전이 대륙급 중공업·물류 동원전이 될 것임을 예고했다. 영국 예비함대 133척·RAF 1,300기 실전 보급 검증과 독일 '백색작전' 최종 군수 집적 점검(08-14)도 마무리되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-09-14",
+          "anchor": "#evt-1939-08-09-14",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-018",
+          "date": "1939-08-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-10 · 하이드리히 '글라이비츠 자작극' 극비 지시·주코프 기만·에니그마 복제기 반출",
+          "summary": "8월 10일경 나치 하이드리히가 나우요크스에게 '글라이비츠 방송국 자작극(히믈러 작전)'을 극비 지시하고 괴벨스가 '폴란드 독일계 학살' 흑색선전 총공세를 벌이며 침략전쟁의 범죄적 기만성을 드러냈다. 반면 소련 주코프의 '마스키로프카' 완벽 기만과 폴란드 에니그마 복제기 반출(08-14경), 조르게 망 보고는 전장과 신호정보 양면의 첩보전 승리가 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-10-18",
+          "anchor": "#evt-1939-08-10-18",
+          "origin_part": "1939-08_part2",
+          "linked_issues": [
+            "ISS-538",
+            "ISS-539"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-538",
+        "ISS-539",
+        "ISS-540"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-08-W3",
+      "granularity": "week",
+      "date_badge": "1939.08 W3",
+      "date_range": "1939-08-15 ~ 1939-08-21",
+      "start_date": "1939-08-15",
+      "end_date": "1939-08-21",
+      "spine_title": "노몬한 대포위전 개시와 독·소 공표 충격",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "대서양",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 8월 20일 노몬한 소련 주코프의 '8월 대포위섬멸전' 개시, 8월 21일 독일 포켓전함 그라프 슈페 출항 및 심야 독·소 불가침조약 전격 공표.",
+        "recommended_subject": "1939년 8월 20일 노몬한 소련군 대공세, 8월 21일 독일 포켓전함 그라프 슈페 출항 또는 8월 19일 독·소 통상협정 서명",
+        "search_keywords": [
+          "Battle of Khalkhin Gol Soviet offensive August 1939",
+          "Admiral Graf Spee departure August 1939",
+          "German Soviet Trade Agreement August 19 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-08-020",
+          "date": "1939-08-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "독·소 외교 초고속 돌파·8월 21일 심야 불가침조약 공표 및 모스크바 3국 회담 파탄",
+          "summary": "8월 19일 독·소 통상협정과 8월 20일 히틀러 친서에 이어 8월 21일 스탈린이 리벤트로프의 8월 23일 방소를 수락하고 그날 밤 독·소 불가침조약 체결 방침이 전격 공표되었다. 반면 폴란드 베크 외상의 소련군 통과권 거부와 함께 모스크바 3국 군사회담은 8월 21일 파탄을 맞았고 도쿄 톈진 회담도 8월 20일 중단되었다. 이 심야 공표는 영·불의 대독 억지 전략을 하룻밤에 무력화하고 독일-일본 방공협정에 치명타를 가하며 9월 1일 폴란드 침공의 최종 외교적 장애물을 제거했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-15-20",
+          "anchor": "#evt-1939-08-15-20",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-024",
+          "date": "1939-08-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "과학기술·무기개발",
+          "title": "폴란드 에니그마 복제기 런던 MI6 인도 및 '아인슈타인-실라르드 서한' 삭스 전달",
+          "summary": "8월 16일 런던 빅토리아 역에서 폴란드 암호국의 에니그마 복제기가 영국 MI6에 전격 인도되었고, 전날인 8월 15일 미국에서는 '아인슈타인-실라르드 서한'이 루스벨트 대통령 전달을 맡은 알렉산더 삭스에게 공식 전달되었다. 두 사건은 연합군이 개전 직전 정보전과 미래 핵기술 경쟁에서 결정적 출발선을 선점하게 한 이정표가 되었다. 같은 주 8월 20일 노몬한에서는 소련 공군 557기가 대규모 합동 타격에 나섰고 독일 'He 178' 제트기는 초도비행을 1주 앞두게 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-16-24",
+          "anchor": "#evt-1939-08-16-24",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-542",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-019",
+          "date": "1939-08-20",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 주코프 '8월 대포위섬멸전' 개시 및 독일 U-보트·'그라프 슈페' 대서양 출항",
+          "summary": "8월 20일 노몬한에서 소련 주코프 사령관이 '8월 대포위섬멸전'을 개시하며 동북아의 군사 균형을 소련의 일방적 우세로 뒤집었고, 화북 산시 진둥난 작전은 종료된 반면 일본군은 선전·홍콩 접경 압박에 나섰다. 유럽과 대서양에서는 독일 U-보트 14척(08-19)과 포켓전함 '그라프 슈페'(08-21)가 사전 출항하고 '백색작전' 전개가 완료되었다. 같은 8월 21일 모스크바 3국 군사회담이 무기한 휴회에 들어가며 제2차 세계대전 개전 직전의 모든 군사적 퍼즐이 맞춰졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-20-19",
+          "anchor": "#evt-1939-08-20-19",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-542"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-08-026",
+          "date": "1939-08-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-15 · 중국 팔로군 산시 진둥난 반소탕전 승리·체코 군단 편성·'파리타' 호 상륙",
+          "summary": "중국 팔로군이 산시 '진둥난 반소탕전'(~08-20)에서 일본군 철수를 이끌어내며 후방 유격전의 장기 지속성을 입증했고, 체코 '국가방위단'의 망명 탈출과 체코 군단 편성 진전은 개전과 동시에 반나치 망명군이 전선에 서는 발판이 되었다. 8월 21일 팔레스타인 '파리타' 호 강행 상륙과 영국 IRA 진압·시리아 저항도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-15-26",
+          "anchor": "#evt-1939-08-15-26",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-022",
+          "date": "1939-08-19",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-19 · '독·소 2억 RM 7년 무역신용협정' 타결·런던 파운드 금 고갈 위기",
+          "summary": "8월 19일 '독·소 2억 라이히스마르크 7년 무역신용협정'이 공식 타결되며 독일 전시경제의 최악 취약점이던 해상봉쇄 공포가 크게 완화되었다. 반면 런던 파운드($4.68)의 금 준비 고갈 위기와 뉴욕 월가 하락 압력은 개전 10일 전 국제 금융시장의 패닉을 예고했고 도쿄 톈진 은괴 교섭도 8월 20일 중단되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-19-22",
+          "anchor": "#evt-1939-08-19-22",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-023",
+          "date": "1939-08-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-19 · 독·소 자원 협정·백색작전 전방 집적 및 소련 노몬한 트럭 4,000대+ 가동",
+          "summary": "독·소 2억 RM 자원 협정(08-19)과 '백색작전' 군수 전방 집적 완료로 독일이 단기 자원 숨통을 틔웠고 영국도 비상 군수 준비에 돌입했다. 한편 8월 20일 노몬한에서 소련이 트럭 4,000대 이상을 투입한 대병참을 실전 가동하며 일본의 물류 열세를 폭로하고 추축 진영이 마주할 산업적 장벽을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-19-23",
+          "anchor": "#evt-1939-08-19-23",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-021",
+          "date": "1939-08-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "08-21 · 독·소 공표 충격 속 영·불 비상 각의 준비 및 일본 히라누마 내각 붕괴 초읽기",
+          "summary": "8월 19일 소련 정치국의 대독 전환에 이은 8월 21일 밤 독·소 불가침 공표 충격으로 일본 히라누마 내각의 붕괴가 확정되었고, 영국과 프랑스는 휴회 중이던 의회·정치 체제를 전시 비상 통치로 급전환할 수밖에 없게 되었다. 같은 주 히틀러의 8월 22일 지휘관 연설 소집과 유고슬라비아 '츠베트코비치-마체크' 협상 막바지 타결도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-21-21",
+          "anchor": "#evt-1939-08-21-21",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-025",
+          "date": "1939-08-21",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-21 · 유대인 난민선 '파리타' 호 텔아비브 강행 좌초·체포 및 국경 탄압 격화",
+          "summary": "8월 21일 유대인 난민선 '파리타(Parita)' 호가 텔아비브 해안에 절망적으로 강행 좌초한 뒤 체포되며 개전 직전 유럽 유대인 난민이 내몰린 사방 봉쇄의 현실을 세계 언론에 각인시켰다. 단치히·독폴 국경 소수민족 탄압 격화, 나치 반유대 법령 집행 및 중국·스페인·하타이 민간 피해도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-21-25",
+          "anchor": "#evt-1939-08-21-25",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-027",
+          "date": "1939-08-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-21 · 독·소 DNB/TASS 전격 공표 심리전·나우요크스 글라이비츠 파견·에니그마 인도",
+          "summary": "8월 21일 밤 DNB와 TASS의 독·소 불가침조약 전격 공표는 개전 직전 국제 여론의 모든 균형을 단숨에 무너뜨렸고, 나우요크스의 글라이비츠 현장 파견(~08-15)과 노몬한 기습 달성(08-20)도 이어졌다. 한편 8월 16일 폴란드 에니그마 복제기의 영국 MI6 인도는 향후 6년간 연합군 정보 우위의 가장 확실한 보험이 되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-21-27",
+          "anchor": "#evt-1939-08-21-27",
+          "origin_part": "1939-08_part3",
+          "linked_issues": [
+            "ISS-541",
+            "ISS-543"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-541",
+        "ISS-542",
+        "ISS-543"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 3,
+        "tier_1": 3
+      }
+    },
+    {
+      "step_id": "1939-08-W4",
+      "granularity": "week",
+      "date_badge": "1939.08 W4",
+      "date_range": "1939-08-22 ~ 1939-08-31",
+      "start_date": "1939-08-22",
+      "end_date": "1939-08-31",
+      "spine_title": "독·소 불가침조약·노몬한 완승·개전 지령",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1939년 8월 23일 모스크바에서 조인된 독·소 불가침조약과 8월 31일 노몬한 소련 완승·히틀러 '전쟁 수행 지령 제1호' 서명.",
+        "recommended_subject": "1939년 8월 23일 모스크바 독·소 불가침조약 조인(몰로토프·리벤트로프·스탈린), 하인켈 He 178 최초 비행 또는 영국 파이드 파이퍼 대피",
+        "search_keywords": [
+          "Molotov Ribbentrop Pact signing Moscow August 23 1939",
+          "Heinkel He 178 first jet flight August 1939",
+          "Operation Pied Piper evacuation Britain 1939"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1939-08-028",
+          "date": "1939-08-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "노몬한 소련 완승·일본 제23사단 궤멸 및 히틀러 '전쟁 수행 지령 제1호'(09-01 개전 확정)",
+          "summary": "8월 25일 포위에서 8월 31일 종결까지 노몬한 소련 주코프의 '8월 대포위섬멸전'이 일본 제23사단을 궤멸시키며 완승으로 끝나, 일본이 대소 북진 대신 남진 노선으로 선회하는 세계사적 분기점이 확정되었다. 유럽에서는 히틀러의 8월 22일 오베르잘츠베르크 연설과 8월 25일 개전 연기('야블룬코프 사건')·'슐레스비히-홀슈타인' 단치히 입항, 8월 30일 폴란드 총동원이 숨 가쁘게 교차했다. 마침내 8월 31일 히틀러가 '전쟁 수행 지령 제1호'에 서명하며 불과 몇 시간 뒤인 9월 1일 새벽 4시 45분 폴란드 침공 개시가 최종 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-22-28",
+          "anchor": "#evt-1939-08-22-28",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-029",
+          "date": "1939-08-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "모스크바 '독·소 불가침조약 및 비밀 의정서' 조인, 런던 '영·폴 동맹' 및 최후 결렬",
+          "summary": "8월 23~24일 모스크바에서 독일과 소련이 '독·소 불가침조약 및 동유럽 분할 비밀 의정서'에 전격 조인하며 히틀러에게 양면전 공포 없는 대폴란드 침공의 자유를 안겨주었다. 그러나 8월 25일 무솔리니의 참전 불가 통보와 같은 날 런던에서 조인된 '영·폴 정식 상호원조조약'으로 폴란드 침공은 9월 3일 유럽 대전으로 직결되는 구도가 확정되었다. 이어 히틀러의 8월 29일 최후통첩과 8월 30일 자정 리벤트로프의 '16개항' 사본 거부 끝에 8월 31일 외교 교섭은 최종 결렬되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-23-29",
+          "anchor": "#evt-1939-08-23-29",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-036",
+          "date": "1939-08-31",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정보전·선전·첩보",
+          "title": "나치 SD '글라이비츠 방송국 자작극' 실행 및 독·소 조약 직후 180도 선전 급선회",
+          "summary": "8월 31일 밤 20시 나치 SD가 '글라이비츠 방송국 자작극(히믈러 작전)'을 실행해 폴란드 침공의 허위 구실을 조작했고, 불과 8시간 뒤인 9월 1일 새벽 4시 45분 제2차 세계대전의 막이 올랐다. 앞서 8월 23~31일 독·소 불가침조약 직후 괴벨스 선전부와 소련 《프라우다》가 180도 선전 급선회를 단행한 가운데, 히틀러의 8월 22일 오베르잘츠베르크 연설 내용은 AP통신과 영국에 극비 유출되었다. 개전 직전 블레츨리 파크와 도쿄 조르게 망의 첩보전도 최고 긴장 상태로 가동되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-31-36",
+          "anchor": "#evt-1939-08-31-36",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544",
+            "ISS-546"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1939-08-030",
+          "date": "1939-08-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "08-24 · 영국 비상전권법 발효·일본 히라누마 총사직·독일 방위각료회의·소련 비준",
+          "summary": "8월 24일 영국 의회의 '비상전권(방위)법' 427 대 4 발효, 프랑스 공산당 기관지 금지(08-25~26), 독일 '제국방위각료회의' 설치(08-30), 소련 최고소비에트 조약 비준(08-31)으로 유럽 주요 교전 예정국이 전시 통치체제 전환을 완료했다. 일본에서는 8월 28일 히라누마 내각이 \"복잡괴기\"를 남기고 총사직해 8월 30일 아베 내각이 출범했고 유고에서는 '츠베트코비치-마체크 협정'(08-26)이 타결되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-24-30",
+          "anchor": "#evt-1939-08-24-30",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-031",
+          "date": "1939-08-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-24 · 영란은행 금리 4% 인상·파운드 고정 포기 및 독일 전 국민 배급제 실시",
+          "summary": "8월 24일 영란은행의 금리 2%→4% 전격 인상과 8월 25일 파운드 $4.68 고정 방어 포기·급락에 이어 8월 27일 독일이 전 국민 식량·의류 배급제를 실시하며 첫 포성이 울리기 전에 전면적인 금융·물자 통제전이 개막했다. 뉴욕 다우는 8월 24일 131.33 급락 후 월말 134.41(-6.2%)로 마감했고 상하이 법폐는 3펜스대에 머물렀다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-24-31",
+          "anchor": "#evt-1939-08-24-31",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-035",
+          "date": "1939-08-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-25 · 독·소 조약 유럽 반파시스트 저항권 대혼란·독일 정변 무산·IRA 지하망 진압",
+          "summary": "독·소 불가침조약 충격(08-23~31)으로 유럽 반파시스트·공산당 저항권이 대혼란에 빠지고 독일 반나치 저항권의 정변 가능성도 봉쇄되며 히틀러가 내부 저항 없이 폴란드 침공을 개시할 환경이 열렸다. 코번트리 테러 직후 영국 IRA 지하망 진압(08-25~31), 체코 군단·단치히 우체국 전투 대비 및 중국 반소탕전 마무리도 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-25-35",
+          "anchor": "#evt-1939-08-25-35",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544",
+            "ISS-545"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-032",
+          "date": "1939-08-26",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-26 · 이탈리아 '몰리브덴 목록' 군수 요구·독일 전시 총동원 마감·소련 대병참 완수",
+          "summary": "8월 26일 이탈리아가 독일에 제시한 천문학적 군수 요구서 '몰리브덴 목록'은 추축국 산업 연대의 허상을 드러냈다. 반면 소련의 노몬한 대병참 완수, 영국 비상전권법 군수 전환(08-24) 및 독일 '제국방위각료회의' 전시 총동원 마감(08-30)은 장기 총력전의 산업적 서막을 열었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-26-32",
+          "anchor": "#evt-1939-08-26-32",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544",
+            "ISS-546"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-033",
+          "date": "1939-08-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "08-27 · 세계 최초 터보제트기 '하인켈 He 178' 최초 비행 및 소련 RS-82 첫 실전 격추",
+          "summary": "8월 27일 독일의 세계 최초 터보제트기 '하인켈 He 178'이 인류 사상 최초 비행에 성공했으나 독일 군부의 단기전 맹신으로 개전 초기 실전화되지 못했고, 노몬한에서는 소련이 'RS-82 공대공 로켓'으로 인류 최초 실전 격추를 기록했다. 영국 블레츨리 파크와 '체인 홈' 레이더의 전시 가동 및 미국 원폭 서한 전달 대기도 개전 직전 완료되었다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-27-33",
+          "anchor": "#evt-1939-08-27-33",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-546"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1939-08-034",
+          "date": "1939-08-31",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-31 · 글라이비츠 호니오크 살해·코번트리 IRA 테러·영국 '파이드 파이퍼' 대피 명령",
+          "summary": "8월 31일 글라이비츠 자작극 민간인 '프란치셰크 호니오크'의 계획적 살해와 영국 정부의 수백만 아동 대피 명령('오퍼레이션 파이드 파이퍼')은 제2차 세계대전이 민간인의 생명과 일상을 정면으로 삼키는 총력전임을 예고했다. 앞서 8월 25일 영국 코번트리 IRA 폭탄 테러(5명 사망·70명 부상), 8월 27일 독일 배급제 및 독폴 국경·아시아·지중해 민간 고통도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1939/1939-08.md#evt-1939-08-31-34",
+          "anchor": "#evt-1939-08-31-34",
+          "origin_part": "1939-08_part4",
+          "linked_issues": [
+            "ISS-544",
+            "ISS-546"
+          ],
+          "has_unverified_sources": null,
+          "merged_event_ids": []
+        }
+      ],
+      "related_issues": [
+        "ISS-544",
+        "ISS-545",
+        "ISS-546"
+      ],
+      "counts": {
+        "total": 9,
+        "tier_3": 3,
+        "tier_2": 4,
+        "tier_1": 2
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-name: Deploy WW2_Archive Wiki to GitHub Pages
+name: Deploy WW2_Archive Wiki & Interactive Timeline to GitHub Pages
 
 on:
   push:
@@ -7,9 +7,12 @@ on:
       - "web/wiki/**"
       - "web/timeline/**"
       - "content/**"
-      - "dist_data/**"
-      - "media/**"
+      - "curated/**"
+      - "data/track_a/**"
       - "data/track_b/**"
+      - "dist_data/**"
+      - "issues/master_issues_all.json"
+      - "media/**"
       - "pipelines/**"
       - "requirements.txt"
       - ".github/workflows/deploy_pages.yml"
@@ -41,10 +44,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Build static wiki bundle (web/wiki/dist)
+      - name: Validate Track A curations (100% event ID coverage)
+        run: python pipelines/track_a/validate_all_curations.py --no-report
+
+      - name: Build unified Wiki + Interactive Timeline bundle (web/wiki/dist)
         run: python web/wiki/build_wiki.py
 
-      - name: Verify built wiki & subpath integrity
+      - name: Verify built Wiki, Timeline & subpath integrity
         run: python web/wiki/build_wiki.py --check
 
       - name: Setup GitHub Pages

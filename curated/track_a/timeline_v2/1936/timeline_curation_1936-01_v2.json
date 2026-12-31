@@ -1,0 +1,960 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1936-01",
+  "doc_path": "content/track_a_timeline/1936/1936-01.md",
+  "source_digest_sha256": "fde06e1e171eb82e",
+  "total_source_events": 40,
+  "validation": {
+    "source_event_count": 40,
+    "covered_event_count": 40,
+    "missing_event_ids": [],
+    "fabricated_event_ids": [],
+    "duplicate_count": 0,
+    "tier3_count": 13,
+    "tier2_count": 17,
+    "tier1_count": 10,
+    "merged_count": 0,
+    "coverage_pct": 100.0,
+    "passed": true
+  },
+  "steps": [
+    {
+      "step_id": "1936-01-W1",
+      "granularity": "week",
+      "date_badge": "1936.01 W1",
+      "date_range": "1936-01-01 ~ 1936-01-07",
+      "start_date": "1936-01-01",
+      "end_date": "1936-01-07",
+      "spine_title": "스트레사 전선 종언과 중립 노선",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 1월 6일 무솔리니-폰 하셀 로마 비밀 회담 및 스트레사 전선 종언 신호",
+        "search_keywords": [
+          "Benito Mussolini Ulrich von Hassell Rome 1936",
+          "Benito Mussolini Palazzo Venezia 1936",
+          "Franklin D Roosevelt State of the Union 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-01-001",
+          "date": "1936-01-01",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "에티오피아 북부군 크리스마스 공세 둔화 및 이탈리아 공군 화학전 공세",
+          "summary": "에티오피아 북부군의 크리스마스 공세가 기세를 잃고 북부 전선 돌파 시도가 저지되면서 전선이 교착 상태로 전환되었다. 이탈리아 왕립공군(Regia Aeronautica)의 화학전 공세로 개활지 주간 이동이 마비된 에티오피아군은 심각한 화학 화상·실명 피해와 보급 단절을 겪었다. 이로 인해 에티오피아군은 1월 하순 바돌리오의 제1차 템비엔 공세를 앞두고 수세로 몰리게 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-01-01",
+          "anchor": "#evt-1936-01-01-01",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-004",
+          "date": "1936-01-06",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "무솔리니-폰 하셀 로마 비밀 회담 — 스트레사 전선 종언·오스트리아 노선 전환",
+          "summary": "무솔리니가 주이탈리아 독일 대사 울리히 폰 하셀과의 로마 비밀 회담에서 스트레사 전선의 종언과 오스트리아 노선 전환 신호를 보냈다. 1934년 7월 오스트리아 나치 쿠데타 당시 브레너 고개에 병력을 집결시켜 히틀러를 저지했던 이탈리아의 대오스트리아 방어선이 공식 철회된 것이다. 이 회담은 히틀러가 1936년 3월 라인란트 비무장지대 재무장을 결행하고 향후 독·이 접근('로마-베를린 추축')으로 나아가는 결정적 외교 전환점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-06-04",
+          "anchor": "#evt-1936-01-06-04",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-01-002",
+          "date": "1936-01-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-01 · 차하르 동부 6현 점령 고착 및 화북 군사·정치 압박",
+          "title": "차하르 동부 6현 실질 점령 고착 및 기동방공자치정부를 매개로 한 화북 군사·정치 압박",
+          "summary": "차하르 동부 6현의 실질 점령이 고착되고 기동방공자치정부를 매개로 한 화북 군사·정치 압박이 강화되었다. 장자커우 등 차하르성 잔여 지역과 베이핑·톈진 일대가 북방·동방 양면에서 일본 위성 세력에 포위되는 전선 지형이 굳어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-01-02",
+          "anchor": "#evt-1936-01-01-02",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-003",
+          "date": "1936-01-03",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-03 · 루스벨트 1936년 연두교서 발표 및 대외 중립 천명",
+          "title": "루스벨트 대통령 1936년 연두교서(State of the Union) 발표 및 대외 중립 노선 천명",
+          "summary": "루스벨트 대통령이 연두교서에서 대외 중립 노선을 천명하며 미국이 국제연맹의 대이탈리아 제재나 석유 강제 금수에 합류할 가능성이 낮음을 재확인했다. 이는 영국·프랑스 집단안보의 실효성 약화와 추축 성향 국가들의 현상 타파 심리를 간접적으로 자극했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-03-03",
+          "anchor": "#evt-1936-01-03-03",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-005",
+          "date": "1936-01-03",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-03 · 앙리 드 케릴리스 공개 비판과 프랑스 라발 내각 위기 심화",
+          "title": "앙리 드 케릴리스의 공개 비판과 피에르 라발 프랑스 내각의 국내 정치적 위기 심화",
+          "summary": "앙리 드 케릴리스의 공개 비판으로 피에르 라발 프랑스 내각의 국내 정치적 위기가 심화되었다. 프랑스 대외 외교 지도력이 마비되면서 두 달 뒤 라인란트 재무장 위기 시 독자적 군사 대응을 결단하지 못하는 취약성이 깊어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-03-05",
+          "anchor": "#evt-1936-01-03-05",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-006",
+          "date": "1936-01-06",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-06 · 미 연방대법원 '미국 대 버틀러' 판결 — 농업조정법(AAA) 위헌",
+          "title": "미국 연방대법원의 '미국 대 버틀러(United States v. Butler)' 판결 및 농업조정법(AAA) 위헌 선언",
+          "summary": "1935년 5월 국가산업부흥법(NIRA)에 이어 뉴딜 농업조정법(AAA)까지 위헌으로 무효화되었다. 1936년 대선을 앞둔 루스벨트 행정부의 국정 에너지가 국내 입법 재편과 대법원 갈등에 집중되며 대외 개입 여력이 더욱 제약되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-06-06",
+          "anchor": "#evt-1936-01-06-06",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-01-W2",
+      "granularity": "week",
+      "date_badge": "1936.01 W2",
+      "date_range": "1936-01-08 ~ 1936-01-14",
+      "start_date": "1936-01-08",
+      "end_date": "1936-01-14",
+      "spine_title": "런던 군축 결렬과 소련 군비 급증",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "북미",
+        "글로벌"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 1월 제2차 런던 해군군축회의 일본 '공통 상한제' 요구 결렬 및 탈퇴 결정",
+        "search_keywords": [
+          "Second London Naval Conference 1936",
+          "Osami Nagano London Naval Conference",
+          "Vyacheslav Molotov 1936 Soviet Union"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-01-009",
+          "date": "1936-01-08",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 런던 해군군축회의 일본 '공통 상한제' 결렬 및 탈퇴 훈령 결정",
+          "summary": "제2차 런던 해군군축회의에서 일본의 '공통 상한제' 요구가 최종 결렬되었고, 도쿄 내각은 1월 12일 회의 탈퇴 훈령을 결정했다. 1월 15일 공식 탈퇴 통고가 사실상 확정되면서 태평양 해군 군축 체제가 최종 붕괴 국면에 진입했다. 이는 1937년 이후 '무조약 시대'의 전함·항공모함 건함 경쟁으로 이어지는 서막이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-08-09",
+          "anchor": "#evt-1936-01-08-09",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-013",
+          "date": "1936-01-10",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소련 1936년도 예산안 상정 — 공식 국방예산 148억 루블 급증 발표",
+          "summary": "소련이 1936년도 국가예산안을 상정하며 공식 국방예산이 148억 루블로 대폭 증가했음을 발표했다. 소련의 공식 군사비 폭증은 독일과 일본 군부에 강력한 자극제로 작용해 1936년 유럽과 극동 전역의 군비 경쟁을 가속했다. 나아가 독일은 이를 프랑스의 소련 조약 비준 움직임과 결합해 라인란트 재무장의 선전 명분으로 활용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-10-13",
+          "anchor": "#evt-1936-01-10-13",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-007",
+          "date": "1936-01-12",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제2차 이탈리아-에티오피아 전쟁: 가날레 도리아 전투 개시",
+          "summary": "에티오피아 남부 전선에서 가날레 도리아 전투(Battle of Ganale Doria)가 개시되었다. 1월 12~14일 사이 에티오피아 남부군 전방 방어선은 이탈리아군의 화력·제공권·화학전 우위와 극심한 식수난, 이질 전염병 속에 급속히 와해되기 시작했다. 방어선이 무너진 에티오피아 남부군은 네겔레 방면으로 후퇴에 돌입했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-12-07",
+          "anchor": "#evt-1936-01-12-07",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014",
+            "ISS-016",
+            "ISS-017",
+            "ISS-020"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-01-008",
+          "date": "1936-01-08",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-08 · 에티오피아 북부 전선 이탈리아 증원 완료 및 항공·화학전 압박",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 북부 전선 증원 배치 완료 및 제1차 템비엔 전투 직전 항공·화학전 압박 지속",
+          "summary": "이탈리아군이 북부 전선 증원 배치를 완료하고 제1차 템비엔 전투 직전까지 항공·화학전 압박을 지속했다. 에티오피아 북부군의 추가 공세 여력이 소진되며 북부 전선 주도권이 이탈리아군으로 완전히 이동했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-08-08",
+          "anchor": "#evt-1936-01-08-08",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-014",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-014",
+          "date": "1936-01-08",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-08 · 미 상원 나이 위원회(Nye Committee) 월스트리트 전시 금융 청문회",
+          "title": "미국 상원 군수산업 특별조사위원회(Nye Committee)의 월스트리트(J.P. 모건 등) 전시 금융 청문회 집중 진행",
+          "summary": "미 상원 군수산업 특별조사위원회가 J.P. 모건 등 월스트리트의 전시 금융 청문회를 집중 진행하며 언론의 대대적 조명을 받았다. 의회 내 고립주의 정서가 한층 강화되어 '1936년 중립법'에 교전국 금융 차관·신용 공여 금지 조항이 추가되는 직접 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-08-14",
+          "anchor": "#evt-1936-01-08-14",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-011",
+          "date": "1936-01-10",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-10 · 프랑스 인민전선(Front Populaire) 공동 강령 확정 및 공표",
+          "title": "프랑스 인민전선(Front Populaire) 공동 강령 확정 및 공표",
+          "summary": "프랑스 좌파·중도좌파가 단일 공동 강령 아래 결속하면서 급진당 각료들의 라발 내각 이탈이 가속화되었다. 이는 1월 22일 라발 내각 총사직과 1936년 5월 레옹 블룸 인민전선 정부 출범의 정치적 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-10-11",
+          "anchor": "#evt-1936-01-10-11",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-012",
+          "date": "1936-01-10",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-10 · 소련 중앙집행위 개막 및 몰로토프 대독·대일 이중 위협 경고",
+          "title": "소련 중앙집행위원회 제7기 제2차 회의 개막 및 몰로토프 의장의 대독·대일 이중 군사 위협 경고 연설",
+          "summary": "소련 중앙집행위원회 제7기 제2차 회의 개막에서 몰로토프 의장이 독일·일본의 이중 군사 위협을 경고했다. 소련이 서방 집단안보(프·소 상호원조조약 비준)와 병행한 대규모 자체 군비 확충 및 붉은군대 상비 병력 증강으로 전면 이동했음이 공식화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-10-12",
+          "anchor": "#evt-1936-01-10-12",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-015",
+          "date": "1936-01-12",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-12 · 이탈리아 공군 가날레 도리아 공세 연계 겨자가스 공중 살포 확대",
+          "title": "이탈리아 왕립공군의 가날레 도리아 공세 연계 겨자가스(이페리트) 무차별 공중 살포 확대",
+          "summary": "이탈리아 왕립공군이 가날레 도리아 공세와 연계해 겨자가스(이페리트) 무차별 공중 살포를 확대했다. 방독면과 의료 구호 수단이 전무한 에티오피아 병사·수행원·현지 민간인이 심각한 화상·실명 피해와 수원지 오염을 겪으며 남부 전선 붕괴가 가속화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-12-15",
+          "anchor": "#evt-1936-01-12-15",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-017",
+            "ISS-020"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-010",
+          "date": "1936-01-13",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-13 · 일본 육군성 '제1차 북지처리요강(北支処理要綱)' 하달",
+          "title": "일본 육군성 '제1차 북지처리요강(北支処理要綱)' 하달",
+          "summary": "현지 군벌·특무기관의 공작으로 출발한 화북 분리 정책이 일본 육군 중앙의 공식 대륙 전략으로 제도화되었다. 중·일 타협 여지가 더욱 축소되며 1936년 봄 지나주둔군 증강과 1937년 노구교 사건으로 이어지는 구조적 긴장이 고착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-13-10",
+          "anchor": "#evt-1936-01-13-10",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-01-W3",
+      "granularity": "week",
+      "date_badge": "1936.01 W3",
+      "date_range": "1936-01-15 ~ 1936-01-21",
+      "start_date": "1936-01-15",
+      "end_date": "1936-01-21",
+      "spine_title": "일본 군축 탈퇴와 조지 5세 서거",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "글로벌"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 1월 15일 일본 제2차 런던 해군군축회의 공식 탈퇴 및 1월 20일 영국 국왕 조지 5세 서거",
+        "search_keywords": [
+          "King George V funeral proclamation 1936",
+          "Edward VIII accession proclamation 1936",
+          "London Naval Conference 1936 Japanese delegation"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-01-018",
+          "date": "1936-01-15",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "일본 제국, 제2차 런던 해군군축회의 공식 탈퇴 통고 및 대표단 철수",
+          "summary": "일본 제국이 제2차 런던 해군군축회의에서 공식 탈퇴를 통고하고 대표단을 철수시켰다. 1922년 워싱턴 조약 이래 유지되어 온 태평양 및 세계 해군의 양적 군축 체제가 사실상 해체되었다. 잔류한 미·영·프·이 4개국은 양적 제한을 포기한 질적 제한 협정으로 선회했고, 일본은 1937년 1월 1일 '무조약 시대' 개시를 향해 나아갔다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-15-18",
+          "anchor": "#evt-1936-01-15-18",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-020",
+          "date": "1936-01-15",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "스페인 인민전선(Frente Popular) 공동 선거 연합 협정 공식 서명",
+          "summary": "스페인 좌파 정당들이 인민전선(Frente Popular) 공동 선거 연합 협정에 공식 서명하며 결속을 성사시켰다. 이 연합은 불과 한 달 뒤인 1936년 2월 16일 총선에서 인민전선이 승리하는 결정적 토대가 되었다. 그러나 동시에 CEDA·왕당파·팔랑헤당과 군부 강경파의 쿠데타 음모를 자극하며 스페인의 정치적 분극화가 한층 심화되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-15-20",
+          "anchor": "#evt-1936-01-15-20",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-018",
+            "ISS-019"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-022",
+          "date": "1936-01-20",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "영국 국왕 조지 5세 서거(01-20) 및 에드워드 8세 즉위 선포(01-21)",
+          "summary": "영국 국왕 조지 5세가 1월 20일 서거하고 이튿날 에드워드 8세의 즉위가 선포되면서 대영제국 전역이 국가 애도 기간에 돌입했다. 1월 28일 국장 참석을 위해 유럽 각국 수반·외무장관·군 수뇌부가 런던에 모이게 되면서 라인란트·오스트리아·소련 조약 현안을 둘러싼 비공식 외교 접촉이 촉진되었다. 동시에 친독 성향을 띤 에드워드 8세의 즉위는 영국 왕실과 정계에 새로운 변수를 드리웠다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-20-22",
+          "anchor": "#evt-1936-01-20-22",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-019",
+            "ISS-021",
+            "ISS-023"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-01-016",
+          "date": "1936-01-15",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-15 · 가날레 도리아 전투 종결 및 이탈리아 남부군 네겔레 점령",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 가날레 도리아 전투(Battle of Ganale Doria) 종결 및 이탈리아 남부군의 네겔레 점령",
+          "summary": "에티오피아 남부군이 보급 붕괴·이질·공습·화학전 피해 속에 수천~1만여 명 규모의 병력과 보급품을 잃고 와다라 등 내륙 산악으로 분산 후퇴했다. 이탈리아군은 네겔레를 점령하며 남부 소말릴란드 방면 위협을 제거하고 남부 전선 주도권을 확고히 장악했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-15-16",
+          "anchor": "#evt-1936-01-15-16",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-023",
+          "date": "1936-01-15",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-15 · 투하쳅스키 원수, 붉은군대 상비 병력 130만 명 확충 공식 발표",
+          "title": "소련 국방인민위원 제1대리 투하쳅스키 원수의 붉은군대 평시 상비 병력 130만 명 확충 공식 발표",
+          "summary": "소련 국방인민위원 제1대리 투하쳅스키 원수가 나치 독일 평시 목표(55만 명)의 2배를 넘는 붉은군대 평시 상비 병력 130만 명 확충을 공식 발표했다. 독일 나치 선전 기구와 군부는 이를 프·소 상호원조조약 비준 반대와 3월 라인란트 재무장 정당화 논리로 즉각 활용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-15-23",
+          "anchor": "#evt-1936-01-15-23",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018",
+            "ISS-019"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-024",
+          "date": "1936-01-15",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-15 · 이탈리아 공군 네겔레 추격·템비엔 전투 연계 겨자가스 살포 지속",
+          "title": "이탈리아 왕립공군의 남부 네겔레 추격전 및 북부 템비엔 전투 연계 겨자가스(이페리트) 공중 살포 지속",
+          "summary": "이탈리아 왕립공군이 남부 네겔레 추격전과 북부 템비엔 전투에 연계해 겨자가스(이페리트) 공중 살포를 지속했다. 방호 장비가 없는 에티오피아 병사와 수행 민간인이 대량 화학 화상·실명·호흡기 피해와 식수원 오염으로 비전투 희생이 급증했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-15-24",
+          "anchor": "#evt-1936-01-15-24",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-018"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-021",
+          "date": "1936-01-19",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-19 · 프랑스 급진사회당 연정 탈퇴 의결 — 라발 내각 붕괴 직전",
+          "title": "프랑스 급진사회당 집행위원회의 연정 탈퇴 의결(01-19) 및 피에르 라발 내각 붕괴 직전 상황",
+          "summary": "프랑스 급진사회당 집행위원회가 연정 탈퇴를 의결하면서 피에르 라발 내각이 붕괴 직전 상황에 놓였다. 프랑스 제3공화국의 만성적 내각 불안정이 재연되어 알베르 사로 과도내각 출범과 3월 라인란트 위기 직전 외교·군사 결단력 약화로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-19-21",
+          "anchor": "#evt-1936-01-19-21",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-017",
+          "date": "1936-01-20",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-20 · 제1차 템비엔 전투 개시 및 워리에우 고개 포위 교전",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 제1차 템비엔 전투(First Battle of Tembien) 개시 및 워리에우 고개 포위 교전",
+          "summary": "에티오피아 북부 전선에서 제1차 템비엔 전투가 개시되며 개전 이후 가장 치열한 격전이 전개되었다. 개전 이틀째인 1월 21일 워리에우 고개 수비대가 에티오피아군에 포위되어 탄약·식수 고갈 위기에 직면했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-20-17",
+          "anchor": "#evt-1936-01-20-17",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-021",
+            "ISS-023"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-019",
+          "date": "1936-01-20",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-20 · 국제연맹 제90차 이사회 개막 — 대이탈리아 석유 제재 재보류",
+          "title": "국제연맹 이사회 제90차 정기 회기 개막 및 대이탈리아 석유 제재 표결 재차 보류",
+          "summary": "국제연맹 이사회 제90차 정기 회기가 개막했으나 무솔리니의 전쟁 수행을 실질적으로 차단할 석유 제재와 수에즈 운하 봉쇄 표결이 재차 보류되었다. 이탈리아의 동아프리카 정복 작전은 국제연맹의 실질적 방해 없이 계속 추진되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-20-19",
+          "anchor": "#evt-1936-01-20-19",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-021",
+            "ISS-023"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-01-W4",
+      "granularity": "week",
+      "date_badge": "1936.01 W4",
+      "date_range": "1936-01-22 ~ 1936-01-28",
+      "start_date": "1936-01-22",
+      "end_date": "1936-01-28",
+      "spine_title": "라발 총사직과 런던 국장 외교",
+      "theaters": [
+        "유럽",
+        "동아프리카",
+        "동아시아",
+        "북미"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 1월 28일 영국 국왕 조지 5세 국장 계기 유럽 각국 수뇌 런던 집결 및 안보 회동",
+        "search_keywords": [
+          "Funeral of King George V London 1936",
+          "Pierre Laval French Prime Minister 1936",
+          "First Battle of Tembien Ethiopia 1936"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-01-025",
+          "date": "1936-01-22",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "제1차 템비엔 전투 결말 및 워리에우 고개 포위 돌파",
+          "summary": "제1차 템비엔 전투에서 이탈리아군은 약 1,000~1,100명대의 전사상자를 내며 워리에우 고개 포위 위기를 가까스로 돌파해 마칼레-아두와 보급선 절단을 저지했다. 에티오피아군은 약 4,000~8,000명 추산의 큰 손실을 입고 북부 전선 공세 주도권을 상실했다. 전술적으로는 결정적 섬멸에 실패한 소모전이었으나, 이탈리아군이 2월 대공세로 나아갈 전선 기반을 확보하는 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-22-25",
+          "anchor": "#evt-1936-01-22-25",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-021"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-029",
+          "date": "1936-01-22",
+          "cat": "정부·정치",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "피에르 라발 프랑스 내각 총사직(01-22) 및 알베르 사로 과도내각 출범(01-24)",
+          "summary": "피에르 라발 프랑스 내각이 1월 22일 총사직하고 이틀 뒤 알베르 사로(Albert Sarraut) 과도내각이 출범했다. 1936년 4~5월 총선까지 임시로 국정을 운영하는 취약한 과도내각 체제가 들어서면서 프랑스는 심각한 정치적 리더십 공백에 빠졌다. 프랑스는 2월 프·소 상호원조조약 비준은 추진하면서도 정작 3월 독일의 라인란트 재무장 도발 시 단독 총동원·군사 개입을 결단하지 못하게 된다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-22-29",
+          "anchor": "#evt-1936-01-22-29",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-021"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-028",
+          "date": "1936-01-27",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "조지 5세 국장(01-28) 계기 유럽 수뇌 런던 집결 및 라인란트 비공식 회동",
+          "summary": "영국 국왕 조지 5세 국장(1월 28일)을 계기로 유럽 각국 수뇌와 외교 수장들이 런던에 집결해 라인란트 및 유럽 안보 현안을 논의했다. 영국 지도부가 대독 무력 제재보다 광범위한 협상 타결을 선호하며 프랑스 역시 단독 군사 행동 의지가 취약하다는 정황이 베를린에 보고되었다. 이는 히틀러가 불과 5주 뒤인 1936년 3월 7일 라인란트 비무장지대 재무장을 결행하는 핵심 정세 근거로 작용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-27-28",
+          "anchor": "#evt-1936-01-27-28",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-019",
+            "ISS-022",
+            "ISS-024"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-01-026",
+          "date": "1936-01-22",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-22 · 국제연맹 석유 금수 전문가위 설치 의결 및 영 지중해 각서 등록",
+          "title": "국제연맹 제재조정위원회(18인 위원회), 대이탈리아 석유 금수 '전문가위원회' 설치 의결 및 영국의 지중해 상호원조 각서 등록",
+          "summary": "국제연맹 18인 위원회가 석유 금수 전문가위원회 설치를 의결해 제재 결의를 2월 중순 이후로 재차 지연시키며 무솔리니 저지 적기를 실기했다. 함께 등록된 영국의 지중해 상호원조 각서는 이탈리아의 대영 적대감과 대독 경사를 한층 자극했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-22-26",
+          "anchor": "#evt-1936-01-22-26",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-021",
+            "ISS-022"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-027",
+          "date": "1936-01-22",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-22 · 국제연맹 이사회, 단치히 자유시 나치 시정부 헌법 위반 규탄",
+          "title": "국제연맹 제90차 이사회, 단치히 자유시 나치 시정부의 헌법 위반 규탄 및 시정 권고 결의",
+          "summary": "국제연맹 제90차 이사회가 단치히 자유시 나치 시정부의 헌법 위반을 규탄하고 시정을 권고했다. 그라이저는 외교적 고립을 피하려 표면적 순응 의사만 밝혔을 뿐 단치히의 실질적 나치화는 멈추지 않아 1939년 단치히 위기의 장기 복선이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-22-27",
+          "anchor": "#evt-1936-01-22-27",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-021",
+            "ISS-022"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-032",
+          "date": "1936-01-22",
+          "cat": "민간인 피해·인권침해",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-22 · 제1차 템비엔 포위 돌파 중 이탈리아 공군 겨자가스 집중 살포",
+          "title": "제1차 템비엔 전투 포위 돌파 작전 중 이탈리아 왕립공군의 대규모 겨자가스(이페리트) 집중 살포",
+          "summary": "이탈리아 왕립공군이 제1차 템비엔 전투 포위 돌파 작전 중 대규모 겨자가스(이페리트)를 집중 살포했다. 방독면과 화상 치료 수단이 전무한 에티오피아 병사·수행원 및 인근 마을 민간인 다수가 심각한 화학 피해와 식수 오염으로 대량의 비전투 희생을 겪었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-22-32",
+          "anchor": "#evt-1936-01-22-32",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-021"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-030",
+          "date": "1936-01-24",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-24 · 미 1차대전 참전군인 '보너스 법안' 대통령 거부권 번복 통과",
+          "title": "미국 제1차 세계대전 참전군인 보상금 조기지급법('보너스 법안', Adjusted Compensation Payment Act) 대통령 거부권 번복 통과",
+          "summary": "미국 의회가 대통령 거부권을 번복해 참전군인 보상금 조기지급법을 통과시키며 하반기 약 15억~17억 달러 이상의 현금 유동성이 내수에 풀리게 되었다. 연방 재정 여력이 국내 경기 부양·복지에 집중되면서 미국의 평시 국방예산은 여전히 보수적 수준에 머물렀다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-24-30",
+          "anchor": "#evt-1936-01-24-30",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-022"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-031",
+          "date": "1936-01-28",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-28 · 아이자와 사부로 중좌 군법회의 제1회 공개 공판 개시",
+          "title": "아이자와 사부로(相澤三郎) 중좌 군법회의 제1회 공개 공판 개시 및 일본 육군 파벌 갈등 격화",
+          "summary": "아이자와 사부로 중좌 군법회의 제1회 공개 공판이 개시되며 일본 육군 내 파벌 갈등이 격화되었다. 공판 보도가 급진 청년장교들을 강하게 자극해 제1사단 만주 파견 명령과 맞물리며 불과 4주 뒤 2·26 사건 반란이 폭발하는 직접 도화선이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-28-31",
+          "anchor": "#evt-1936-01-28-31",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-021",
+            "ISS-022"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1936-01-W5",
+      "granularity": "partial_week",
+      "date_badge": "1936.01 W5",
+      "date_range": "1936-01-29 ~ 1936-01-31",
+      "start_date": "1936-01-29",
+      "end_date": "1936-01-31",
+      "spine_title": "소만 국경 충돌과 라인란트 전조",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "동아프리카"
+      ],
+      "media": {
+        "status": "pending",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1936년 1월 말 소만 국경 진창거우 무력 충돌 및 런던·파리 연쇄 외교 회동",
+        "search_keywords": [
+          "Albert Sarraut France 1936",
+          "Soviet Japanese border clash Manchukuo 1936",
+          "1936 Winter Olympics Garmisch-Partenkirchen Nazi propaganda"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1936-01-033",
+          "date": "1936-01-29",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "소만 국경 진창거우 사건(金廠溝事件) 무력 충돌",
+          "summary": "소련과 만주국 국경에서 진창거우 사건 무력 충돌이 발생해 일본·만주국 측에서 전사·부상 약 10~30여 명대(출처별 집계 편차 존재)의 손실이 나며 추격이 좌절되었다. 사건 직후 1월 말~2월 초 도쿄와 모스크바 사이에 상호 영토 침범을 비난하는 격렬한 외교 항의가 교환되었다. 이 충돌은 극동 국경 긴장을 고조시키며 1936년 3월 소련-몽골 상호원조의정서 체결로 이어지는 배경이 되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-29-33",
+          "anchor": "#evt-1936-01-29-33",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-025",
+            "ISS-026",
+            "ISS-027"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-035",
+          "date": "1936-01-29",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "default_expanded": true,
+          "title": "조지 5세 국장 후속 런던·파리 연쇄 외교 — 프·소 조약 비준 및 라인란트 타진",
+          "summary": "조지 5세 국장 후속으로 런던과 파리에서 연쇄 외교 회동이 열려 프랑스-소련 상호원조조약 비준과 라인란트 현안이 타진되었다. 프랑스 과도내각이 2월 하원에서 프·소 조약 비준을 추진하는 방향으로 가닥을 잡은 반면 영국의 대독 유화 기류가 확인되었다. 이에 히틀러는 프·소 조약 비준을 '로카르노 조약 위반' 명분으로 삼아 1936년 3월 라인란트 재무장을 감행하는 전략 일정을 구체화했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-29-35",
+          "anchor": "#evt-1936-01-29-35",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-022",
+            "ISS-025",
+            "ISS-026",
+            "ISS-027"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1936-01-039",
+          "date": "1936-01-28",
+          "cat": "점령·저항운동",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-28 · 탕위안 회의 개최 — 동북항일연군 통일 지휘체계 결의",
+          "title": "동북반일연군 군정확대연석회의(탕위안 회의) 개최 및 동북항일연군(東北抗日聯軍) 통일 지휘체계 결의",
+          "summary": "동북반일연군 군정확대연석회의(탕위안 회의)에서 동북항일연군(東北抗日聯軍) 통일 지휘체계가 결의되었다. 만주국 내 항일 무장 저항이 반일 민족통일전선 유격전 체계로 재편되어 1936~1940년 관동군 후방의 철도·광산·치안을 지속적으로 교란했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-28-39",
+          "anchor": "#evt-1936-01-28-39",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-021",
+            "ISS-025"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-034",
+          "date": "1936-01-29",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-29 · 이탈리아 북부군 암바 아라담 대규모 공세 준비 및 사전 타격",
+          "title": "제2차 이탈리아-에티오피아 전쟁: 제1차 템비엔 전투 직후 이탈리아 북부군의 암바 아라담 대규모 공세 준비 및 항공·화학전 사전 타격",
+          "summary": "제1차 템비엔 전투 직후 이탈리아 북부군이 항공·화학전 사전 타격으로 에티오피아 북부 중앙군(라스 물루게타 휘하)의 보급과 사기를 잠식했다. 이탈리아군은 2월 중순 엔데르타·암바 아라담 전면 공세를 개시할 압도적 화력 집중을 사실상 완료했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-29-34",
+          "anchor": "#evt-1936-01-29-34",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016",
+            "ISS-026",
+            "ISS-027"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-038",
+          "date": "1936-01-29",
+          "cat": "정부·정치",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-29 · 그리스 1·26 총선 최종 결과 확정 및 의회 교착 심화",
+          "title": "1936년 1월 26일 그리스 총선 최종 결과 확정 및 의회 교착 심화",
+          "summary": "1월 26일 그리스 총선의 최종 결과가 확정되었으나 의회 연정 협상이 장기 마비에 빠졌다. 이 교착은 데메르치스 과도내각을 거쳐 1936년 4월 이오아니스 메탁사스 총리 임명 및 8월 4일 독재 체제 수립으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-29-38",
+          "anchor": "#evt-1936-01-29-38",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-025",
+            "ISS-026",
+            "ISS-027"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-036",
+          "date": "1936-01-30",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-30 · 알베르 사로 프랑스 과도내각 시정방침 연설 및 신임 통과(01-31)",
+          "title": "알베르 사로(Albert Sarraut) 프랑스 과도내각의 시정방침 연설 및 하원 신임 투표 통과(01-31)",
+          "summary": "알베르 사로 과도내각이 시정방침 연설 후 1월 31일 하원 신임 투표를 통과해 4~5월 총선까지 임시 정권을 유지하게 되었다. 이질적인 의회 지지 기반과 단명 과도내각의 태생적 한계는 3월 라인란트 위기 시 단호한 군사 대응을 가로막는 구조적 취약성으로 안착되었다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-30-36",
+          "anchor": "#evt-1936-01-30-36",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-013",
+            "ISS-016"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-037",
+          "date": "1936-01-30",
+          "cat": "정부·정치",
+          "importance": 1,
+          "default_expanded": false,
+          "short_title": "01-30 · 아이자와 사부로 중좌 군법회의 제2회 공개 공판 속행",
+          "title": "아이자와 사부로 중좌 군법회의 제2회 공개 공판 속행 및 육군 파벌 긴장 고조",
+          "summary": "아이자와 사부로 중좌 군법회의 제2회 공개 공판이 속행되며 일본 육군 내 파벌 긴장이 더욱 고조되었다. 공판의 정치화가 2월 총선 및 제1사단 만주 파견 일정과 맞물리며 불과 4주 뒤 2·26 사건 군사 반란 폭발의 임계 압력을 형성했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-30-37",
+          "anchor": "#evt-1936-01-30-37",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-022"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1936-01-040",
+          "date": "1936-01-30",
+          "cat": "정보전·선전·첩보",
+          "importance": 2,
+          "default_expanded": false,
+          "short_title": "01-30 · 나치 집권 3주년 총력 선전 및 동계올림픽 연계 '평화 국가' 공작",
+          "title": "나치 정권 집권 3주년(Tag der Machtergreifung) 기념 총력 선전 및 동계올림픽 연계 대외 '평화 국가' 이미지 공작",
+          "summary": "나치 정권이 집권 3주년 기념 총력 선전과 동계올림픽 연계 대외 '평화 국가' 이미지 공작을 전개했다. 국내 결속을 유지하는 동시에 서방 민주주의 국가들의 경계심을 일시 완화해 한 달여 뒤 라인란트 재무장의 기습 효과를 극대화하는 여론전 배경으로 작용했다.",
+          "wiki_link": "content/track_a_timeline/1936/1936-01.md#evt-1936-01-30-40",
+          "anchor": "#evt-1936-01-30-40",
+          "origin_part": "1936-01",
+          "linked_issues": [
+            "ISS-025"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

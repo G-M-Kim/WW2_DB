@@ -1,0 +1,943 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-01",
+  "doc_path": "content/track_a_timeline/1938/1938-01.md",
+  "source_digest_sha256": "7b5c8ba6616e1087",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 42,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 42,
+    "tier3_count": 12,
+    "tier2_count": 18,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-01-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.01 W1",
+      "date_range": "1938-01-01 ~ 1938-01-07",
+      "start_date": "1938-01-01",
+      "end_date": "1938-01-07",
+      "label": "1938년 1월 1주",
+      "spine_title": "테루엘 탈환·산둥 남하·반영 각서",
+      "theaters": [
+        "스페인",
+        "동아시아",
+        "유럽",
+        "북미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-01-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 1월 초 영하 18~20℃ 대폭설과 혹한 속에 전개되어 공화국의 성도 탈환으로 이어진 스페인 테루엘 전투",
+        "search_keywords": [
+          "Battle of Teruel 1938 Spanish Civil War snow",
+          "Teruel Republican soldiers winter 1938",
+          "Joachim von Ribbentrop 1938 Berlin"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-01-001",
+          "date": "1938-01-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "테루엘 전투 3단계: 혹한 속 수비대 항복과 공화국 성도 탈환",
+          "summary": "1월 1~4일 영하 18~20℃의 혹한과 대폭설로 국민파 구원 작전이 마비된 끝에, 1월 7일 테루엘 수비대장 레이 다르쿠르가 공식 항복했다. 이로써 스페인 제2공화국은 내전 발발 이후 처음이자 마지막으로 국민파가 점령 중이던 성도를 공세로 탈환하는 최대 군사·선전 승리를 거두었다. 그러나 직후 기상 호전과 함께 프랑코의 압도적 물량 반격(알팜브라 전투 및 2월 말 재탈환)을 불러들이는 동계 소모전의 서막이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-01",
+          "anchor": "#evt-1938-01-01-01",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-002",
+          "date": "1938-01-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본 제2군 산둥 진푸철도 고속 남하 및 한커우 공중전",
+          "summary": "일본 제2군이 새해 첫 주 만에 취푸(4일)·옌저우(5일)·저우셴(7일) 등 산둥 중남부 진푸철도 간선을 연쇄 점령하며 쉬저우 북방 관문을 압박했다. 공중에서는 1월 4일 한커우 상공에서 일본 해군항공대와 중·소 연합 항공대가 교전하면서 우한 방공 대결이 본격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-02",
+          "anchor": "#evt-1938-01-01-02",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-003",
+          "date": "1938-01-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "리벤트로프 '총통 각서' 제출 및 영·중·일 외교 지형 급변",
+          "summary": "1월 2일 주영 독일 대사 요아힘 폰 리벤트로프가 반영 노선과 독·이·일 3국 동맹을 진언하는 '총통을 위한 각서(Notiz für den Führer)'를 제출하며 독일 외교가 급선회했다. 같은 시기 영국 외무부는 1월 1일 수뇌부 개편으로 대독·대이 유화 체제로 재편되었고, 동아시아의 마지막 강화 통로였던 트라우트만 화평 공작은 최후 교착 국면에 진입했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-02-03",
+          "anchor": "#evt-1938-01-02-03",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-01-004",
+          "date": "1938-01-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "01-01 · 중국 우한 전시 내각 개편, 미 루들로안 저지 및 영·루마니아 정국 변동",
+          "title": "중국 우한 전시 내각 대개편(01-01), 미국 루스벨트 1938년 연두교서(01-03)·루들로 개헌안 저지 서한(01-06), 영국 밴시타트 전보·카도건 취임(01-01) 및 루마니아 고가 극우 내각 반유대 통치 본격화(01-01~07)",
+          "summary": "중국이 1월 1일 장기 항전 내각을 완비한 가운데, 루스벨트는 연두교서(3일)와 루들로 개헌안 저지 서한(6일)으로 불황과 고립주의에 동시 대응했다. 영국 외무부의 대독 강경파 퇴조(밴시타트 전보·카도건 취임)와 루마니아 고가 극우 내각의 반유대 통치 본격화가 1938년 유럽 위기의 서막을 알렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-04",
+          "anchor": "#evt-1938-01-01-04",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-006",
+          "date": "1938-01-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "01-01 · 미국 신형 함정 건함 가속화 및 영국 그림자 공장 전투기 증산",
+          "title": "미국 1939회계연도 예산교서(01-05) 신형 전함·순양함·구축함·잠수함 건함 가속화 및 영국 항공기 그림자 공장(Shadow Factory) 전투기 생산 확대",
+          "summary": "1월 5일 미국 1939회계연도 예산교서로 신형 전함·순양함·구축함·잠수함 건함이 가속화되었고, 영국은 항공기 그림자 공장(Shadow Factory)의 전투기 생산을 확대했다. 이로써 미·영 양국은 각각 양대양 해군 건함과 본토 방공 전투기·레이더 양산이라는 핵심 전력 생산 축선을 확립했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-06",
+          "anchor": "#evt-1938-01-01-06",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-007",
+          "date": "1938-01-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "01-01 · 영국 RAF 허리케인 Mk I 초기 전력화 및 한커우 일·소 전투기 대결",
+          "title": "영국 RAF 제111비행대대 신형 단엽 전투기 '호커 허리케인(Hawker Hurricane) Mk I' 초기 전력화 본격화 및 한커우 공중전(01-04) 96식 함전(A5M) vs 소련 I-16·I-15bis 성능 대결",
+          "summary": "영국 RAF 제111비행대대가 신형 단엽 전투기 호커 허리케인 Mk I 초기 전력화에 본격 착수했고, 1월 4일 한커우 공중전에서는 일본 96식 함전(A5M)과 소련 I-16·I-15bis가 성능 대결을 벌였다. 이는 다가올 대전의 항공 기술 패러다임 전환을 뚜렷이 보여주었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-07",
+          "anchor": "#evt-1938-01-01-07",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-008",
+          "date": "1938-01-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "01-01 · 난징 대학살 새해 지속, 루마니아 반유대 배제 및 소련 대공포 처형",
+          "title": "'난징 대학살' 1938년 새해 지속(자치위 발족일에도 성폭력·약탈·등록 색출 계속), 루마니아 고가 내각 반유대 배제 조치 확대 및 소련 대공포 1938년 새해 처형 지속",
+          "summary": "난징에서는 괴뢰 자치위원회 발족일에도 성폭력·약탈·등록 색출이 계속되었으며, 루마니아 고가 내각의 제도적 반유대 배제 확대와 소련 대공포 처형이 새해 벽두부터 동시 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-08",
+          "anchor": "#evt-1938-01-01-08",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-009",
+          "date": "1938-01-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "01-01 · 난징 괴뢰 자치위 발족, 팔레스타인 우드헤드 위원회 및 화북 항일 준비",
+          "title": "일본군 괴뢰 '난징 자치위원회' 공식 발족(01-01), 영국 팔레스타인 분할 재검토 '우드헤드 위원회' 발표(01-04) 및 화북 진차지 변구 항일정권 수립 최종 준비(01-01~07)",
+          "summary": "일본군 괴뢰 난징 자치위원회 발족(1일)과 화북 진차지 변구 항일정권 수립 최종 준비로 장기 점령-저항 구도가 고착되었고, 영국의 팔레스타인 우드헤드 위원회 발표(4일)로 유대·아랍 무장 충돌이 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-09",
+          "anchor": "#evt-1938-01-01-09",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-010",
+          "date": "1938-01-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "01-01 · 테루엘 탈환 대선전, 미 파나이호 뉴스릴 및 난징 역선전 공방",
+          "title": "스페인 공화국 테루엘 탈환(01-07) 대선전, 미국 파나이호 뉴스릴 상영·루들로 개헌안 여론전(01-01~07) 및 일본 난징 '평화 회복' 역선전 vs 서방 언론 학살 후속 폭로",
+          "summary": "공화국의 테루엘 탈환(7일) 대선전이 일시적 사기 진작을 이끌었고, 미국 내 파나이호 뉴스릴 상영과 루들로 개헌안 여론전, 일본의 난징 '평화 회복' 역선전과 서방 언론의 학살 폭로가 맞부딪혔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-10",
+          "anchor": "#evt-1938-01-01-10",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-011",
+          "date": "1938-01-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "기타 주요 사건",
+          "short_title": "01-01 · 테루엘 고원 영하 18~20℃ 대폭설·혹한 장기화 및 대규모 동상",
+          "title": "스페인 테루엘 고원 영하 18~20℃ 대폭설·혹한 장기화(01-01~04)에 따른 작전 마비 및 대규모 동상 비전투 재난",
+          "summary": "1월 1~4일 스페인 테루엘 고원을 덮친 영하 18~20℃의 대폭설과 혹한이 작전을 마비시키며 수비대 항복이라는 1차 승패를 갈랐고, 양측 병력에 막대한 동상 비전투 인명 손실을 남겼다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-01-11",
+          "anchor": "#evt-1938-01-01-11",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-308"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-005",
+          "date": "1938-01-05",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "01-05 · 미국 예산교서 국방비 10억 달러 증액 및 중국 전략 광물 통제",
+          "title": "미국 루스벨트 1939회계연도 예산교서 제출—긴축 기조 속 국방비 약 10억 달러 증액(01-05) 및 중국 경제부 전시 전략 광물 통제 개시(01-01)",
+          "summary": "루스벨트는 연초 재정 긴축 기조 속에서도 평시 최대 규모인 약 10억 달러 국방비 증액 예산교서를 제출했고, 중국 경제부는 1월 1일 전시 전략 광물 통제를 개시해 장기 항전의 외화·무기 조달 기반을 모색했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-05-05",
+          "anchor": "#evt-1938-01-05-05",
+          "origin_part": "1938-01_part1",
+          "linked_issues": [
+            "ISS-307",
+            "ISS-309"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-01-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.01 W2",
+      "date_range": "1938-01-08 ~ 1938-01-14",
+      "start_date": "1938-01-08",
+      "end_date": "1938-01-14",
+      "label": "1938년 1월 2주",
+      "spine_title": "어전회의·웰스 구상·블롬베르크 재혼",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "소련"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-01-015",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 1월 12일 독일 블롬베르크-프리치 위기의 발단이 된 블롬베르크 원수의 비밀 재혼 및 일본 어전회의",
+        "search_keywords": [
+          "Werner von Blomberg Adolf Hitler 1938",
+          "Japanese Imperial Conference Gozen Kaigi 1938",
+          "Qingdao Japanese Navy landing January 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-01-012",
+          "date": "1938-01-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 칭다오 무혈 상륙·지닝 함락 및 중국 한푸쥐 전격 체포",
+          "summary": "일본 해군이 1월 10일 칭다오에 무혈 상륙하고 제2군이 11일 산둥 지닝을 함락하며 산둥성 주요 항만과 진푸·교제 철도망을 모두 장악했다. 그러나 중국군이 11일 카이펑에서 지방군벌 한푸쥐를 전격 체포해 명령 불복종을 응징하고 제5전구 지휘 체계를 일원화하면서 1938년 춘계 쉬저우·타이얼좡 반격전의 기틀이 마련되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-08-12",
+          "anchor": "#evt-1938-01-08-12",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-015",
+          "date": "1938-01-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "미 루들로안 부결, 독일 블롬베르크 비밀 재혼 및 프랑스 내각 붕괴",
+          "summary": "1월 10일 미국 하원이 루들로 전쟁 국민투표 개헌안을 209 대 188로 부결해 행정부의 외교·전쟁 권한을 아슬아슬하게 지켰다. 반면 12일 독일 블롬베르크 원수의 비밀 재혼은 국방군 보수파 일소와 히틀러 친정 체제 구축의 도화선('블롬베르크-프리치 위기')이 되었고, 14일 프랑스 제3차 쇼탕 내각이 붕괴하며 오스트리아 합병 위기를 두 달 앞두고 인민전선이 크게 흔들렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-10-15",
+          "anchor": "#evt-1938-01-10-15",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310",
+            "ISS-311",
+            "ISS-312"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-014",
+          "date": "1938-01-11",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "일본 어전회의 강경방침 확정 및 영국 체임벌린의 미 '웰스 구상' 거절",
+          "summary": "1월 11일 일본 최초의 어전회의가 대국민정부 강경방침을 확정하며 대중국 장기 총력전 노선을 공식화했다. 같은 날 루스벨트가 전달한 비밀 국제평화구상(Welles Plan)을 영국 체임벌린이 13~14일 냉담히 거절하면서 영·미 대추축국 공동전선 형성 기회가 유실되었고, 부다페스트 로마 의정서 회의와 폴란드 베크 베를린 회담은 오스트리아의 완전한 외교적 고립을 노출했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-11-14",
+          "anchor": "#evt-1938-01-11-14",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310",
+            "ISS-311",
+            "ISS-312"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-01-013",
+          "date": "1938-01-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "01-08 · 테루엘 전투 4단계: 신학교 최종 항복 및 국민파 대반격 준비",
+          "title": "스페인 내전 '테루엘 전투(Battle of Teruel)' 4단계: 신학교 최종 항복으로 공화국 완전 점령(01-08) 및 국민파 외곽 대반격 준비(01-09~14)",
+          "summary": "1월 8일 신학교 최종 항복으로 공화국이 테루엘 점령을 완결했으나, 9~14일 프랑코가 병력·화력 우위를 앞세워 외곽 고지 포위 반격 태세를 갖추면서 공화국 인민군은 방어에 불리한 동계 돌출부 소모전에 갇혔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-08-13",
+          "anchor": "#evt-1938-01-08-13",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-018",
+          "date": "1938-01-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "01-08 · 소련 프로젝트 23 초노급 전함 추진 및 테루엘 혹한기 장비 검증",
+          "title": "소련 '프로젝트 23(소베츠키 소유즈급)' 초노급 전함·406mm 함포 개발 추진 및 스페인 테루엘 혹한기(영하 18~20℃) 전차·항공기 동계 운용 한계 검증",
+          "summary": "소련이 자국 조선·야금 한계를 초과하는 프로젝트 23(소베츠키 소유즈급) 초노급 전함과 406mm 함포 개발을 추진했고, 독·소 양군은 테루엘 영하 18~20℃ 실전에서 전차·항공기의 동계 운용 취약점을 확인하며 기술 자료를 축적했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-08-18",
+          "anchor": "#evt-1938-01-08-18",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-019",
+          "date": "1938-01-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "01-08 · 난징 대학살 5주차 국제위 경고, 루마니아 박해 항의 및 소련 대공포",
+          "title": "'난징 대학살' 5주차 지속 및 국제위원회 절박 경고(01-14), 루마니아 고가 내각 반유대 박해 국제 항의 및 소련 대공포 1월 처형 지속",
+          "summary": "난징 함락 한 달째에도 조직적 잔학행위가 계속되어 1월 14일 국제위원회가 절박한 경고를 보냈고, 루마니아 반유대 박해에 대한 국제 항의와 소련 대공포 1월 처형도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-08-19",
+          "anchor": "#evt-1938-01-08-19",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-021",
+          "date": "1938-01-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "01-08 · 서방 외교관 난징 학살 극비 타전 및 베를린 블롬베르크 경찰 파일 공작",
+          "title": "미·독 외교관 난징 복귀 및 대학살 극비 외교 보고서 타전(01-08~14), 존 매기 16mm 필름 반출 준비 및 베를린 '블롬베르크 경찰 파일' 내부 첩보 공작 개시(01-12~14)",
+          "summary": "1월 8~14일 난징에 복귀한 미·독 외교관들이 학살 극비 보고서를 타전해 일본의 은폐 선전을 무력화했고, 12~14일 베를린에서는 블롬베르크 경찰 파일 내부 첩보 공작이 개시되어 2월 군부 권력 재편의 뇌관이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-08-21",
+          "anchor": "#evt-1938-01-08-21",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-016",
+          "date": "1938-01-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "01-10 · 프랑스 프랑화 투매·외환 위기, 미 불황 교착 및 산둥 경제권 장악",
+          "title": "프랑스 프랑화 투매·외환 위기 및 쇼탕 내각 붕괴(01-14), 미국 루스벨트 백악관 재계·노동 회동 교착(01-11~14) 및 일본 산둥 칭다오 항만·철도 경제권 장악(01-10~11)",
+          "summary": "프랑화 투매와 외환 위기에 따른 1월 14일 쇼탕 내각 붕괴는 봄철 독일의 중부유럽 팽창에 대한 프랑스의 군사·외교 대응 능력을 치명적으로 약화시켰으며, 미국 경기 침체도 백악관 재계·노동 회동 교착 속에 반등 동력을 찾지 못했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-10-16",
+          "anchor": "#evt-1938-01-10-16",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310",
+            "ISS-311",
+            "ISS-312"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-020",
+          "date": "1938-01-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "01-10 · 화북 팔로군 '진차지 변구' 대표대회—최초 적후 항일정권 수립",
+          "title": "화북 팔로군 '진차지(晉察冀) 변구 군정민 대표대회' 개막—중국공산당 최초 적후 항일정권 수립(01-10~14) 및 일본 칭다오 점령 치안유지회 착수(01-10)",
+          "summary": "1월 10~14일 화북 팔로군이 진차지 변구 군정민 대표대회를 열어 중국공산당 최초의 적후 항일정권을 수립했다. 이로써 화북 전선은 일본의 도시·철도 점령과 팔로군의 농촌·산악 근거지가 대치하는 비대칭 장기전 구도로 자리 잡았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-10-20",
+          "anchor": "#evt-1938-01-10-20",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310",
+            "ISS-311",
+            "ISS-312"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-017",
+          "date": "1938-01-11",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "01-11 · 소련 해군인민위원부 독립·대양함대 건조 본격화 및 일본 총동원법 정비",
+          "title": "소련 제1차 최고소비에트 해군인민위원부(NKVMF) 독립 추인 및 몰로토프 '대양함대(Big Fleet)' 건조 본격화(01-12~14), 일본 국가총동원법안 정비",
+          "summary": "1월 12~14일 소련 제1차 최고소비에트가 해군인민위원부(NKVMF) 독립을 추인하고 몰로토프의 대양함대 건조를 본격화해 막대한 중공업 자원을 조선에 투입하기 시작했고, 일본은 국가총동원법안 입법 직전 단계에 진입했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-11-17",
+          "anchor": "#evt-1938-01-11-17",
+          "origin_part": "1938-01_part2",
+          "linked_issues": [
+            "ISS-310",
+            "ISS-311",
+            "ISS-312"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-01-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.01 W3",
+      "date_range": "1938-01-15 ~ 1938-01-21",
+      "start_date": "1938-01-15",
+      "end_date": "1938-01-21",
+      "label": "1938년 1월 3주",
+      "spine_title": "제1차 고노에 성명·테루엘 국민파 반격",
+      "theaters": [
+        "동아시아",
+        "스페인",
+        "유럽",
+        "북미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-01-024",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 1월 16일 국민정부 상대 불가를 선언하며 중·일 화평 통로를 완전히 닫은 일본 '제1차 고노에 성명'",
+        "search_keywords": [
+          "Fumimaro Konoe 1938 Prime Minister Japan",
+          "Battle of Teruel January 1938 Nationalist counteroffensive",
+          "Barcelona bombing January 1938 Italian Air Force"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-01-024",
+          "date": "1938-01-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "일본 '제1차 고노에 성명' 발표 및 영·미 웰스 구상 좌초·유럽 지형 변동",
+          "summary": "1월 16일 일본 정부가 국민정부를 상대로 하지 않겠다고 선언한 '제1차 고노에 성명'을 발표하면서 트라우트만 화평 공작이 최종 파탄 나고 중·일 전쟁의 외교적 출구가 완전히 닫혔다. 유럽에서도 웰스 구상을 둘러싼 이든-체임벌린 격돌 속에 영·미 공조 기회가 좌초했고, 유고슬라비아 스토야디노비치의 베를린 회담(안슐루스 묵인)과 영·아 조약항 협상 개시가 1938~40년 전략 지형을 뒤바꾸었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-16-24",
+          "anchor": "#evt-1938-01-16-24",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-315"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-022",
+          "date": "1938-01-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "테루엘 전투 5단계: 프랑코 국민파 대반격 개시 및 바르셀로나 공습",
+          "summary": "1월 17~19일 프랑코 국민파가 '라스 셀라다스·엘 물레톤' 대반격을 개시해 테루엘 북서 핵심 고지를 탈환하며 전략 주도권을 되찾았다. 19일에는 바르셀로나 도심 공습이 가해졌고, 19~21일 공화국 국제여단과 정예 사단의 필사적 역습으로 전선이 일시 교착되며 양측 주력이 동계 소모전에 더욱 깊이 묶였다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-17-22",
+          "anchor": "#evt-1938-01-17-22",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-314"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-025",
+          "date": "1938-01-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "프랑스 제4차 쇼탕 내각 출범, 루마니아 반유대 법령 및 독일 군부 위기 심화",
+          "summary": "1월 18일 사회당을 배제한 프랑스 제4차 쇼탕 내각 출범으로 인민전선이 붕괴했고, 루마니아에서는 의회 해산(18일)과 유대인 국적 박탈 법령 제169호 공포(21일)로 국가 반유대 법제화가 단행되었다. 동시에 소련 공산당 1월 전원회의 결의·포스티셰프 해임(19일)과 독일 블롬베르크-프리치 막후 공작의 성숙이 맞물리며 2~3월 유럽 대격변의 조건이 모두 갖춰졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-18-25",
+          "anchor": "#evt-1938-01-18-25",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-01-023",
+          "date": "1938-01-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "01-15 · 일본군 산둥 교제철도 연결, 중국 지닝 반격 및 한푸쥐 군법회의",
+          "title": "중일전쟁 일본군 산둥 교제철도 연결 완료(01-19), 중국 제3집단군 지닝 외곽 반격·화중 밍광 대치 및 한푸쥐(韓復榘) 군법회의 개시(01-19)",
+          "summary": "일본군이 1월 19일 산둥 교제철도 연결을 완료했으나, 중국 제3집단군의 지닝 외곽 반격과 화중 밍광 대치로 진푸철도 남북 연결(쉬저우 전역)이 봄까지 지연되었고 같은 날 한푸쥐 군법회의가 개시되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-15-23",
+          "anchor": "#evt-1938-01-15-23",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-314"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-026",
+          "date": "1938-01-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "01-15 · 프랑스 프랑화 약세 고착, 루마니아 금융 마비 및 영·아 관세전쟁 교섭",
+          "title": "프랑스 제4차 쇼탕 내각 프랑화 약세 고착(01-18~21), 루마니아 반유대 정책발 금융·상업 마비(01-21), 미국 불황 지속·BAC 회동(01-18~19) 및 영·아 관세전쟁 종결 교섭(01-17~19)",
+          "summary": "제4차 쇼탕 내각의 프랑화 약세와 루마니아 반유대 정책발 금융·상업 마비가 대독 대응력을 약화시켰고, 미국 불황이 지속되는 가운데 영·아 관세전쟁 종결 교섭(17~19일)이 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-15-26",
+          "anchor": "#evt-1938-01-15-26",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-314"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-030",
+          "date": "1938-01-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "01-15 · 화북 진차지 변구 임시행정위 공식 수립 및 칭다오 치안유지회 발족",
+          "title": "화북 팔로군 '진차지(晉察冀) 변구 임시행정위원회' 공식 수립 완료(01-15), 일본군 점령지 '칭다오 치안유지회' 발족(01-17) 및 팔레스타인 아랍 대봉기 지속",
+          "summary": "1월 15일 팔로군 진차지 변구 임시행정위원회가 공식 수립되고 17일 일본 점령지 칭다오 치안유지회가 발족하며 중국의 장기 점령·저항 국면이 고착되었고, 팔레스타인 아랍 대봉기도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-15-30",
+          "anchor": "#evt-1938-01-15-30",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-314"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-027",
+          "date": "1938-01-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "01-16 · 일본 '국가총동원법안(50조)' 확정 및 영·아 조약항 병참 파장",
+          "title": "일본 제1차 고노에 성명(01-16) 직후 '국가총동원법안(총 50조)'·물자동원계획 최종 확정 및 영·아 조약항 반환 협상(01-17~19)의 대서양 해군 병참 파장",
+          "summary": "일본이 제1차 고노에 성명 직후 총 50조의 국가총동원법안과 물자동원계획을 최종 확정해 총력전 산업 통제 입법 문턱에 섰으며, 17~19일 영·아 조약항 반환 협상은 훗날 대서양 해상 수송전의 구조적 약점으로 작용했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-16-27",
+          "anchor": "#evt-1938-01-16-27",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-315"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-028",
+          "date": "1938-01-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "01-17 · 독일 콘도르 군단 테루엘 CAS 고도화 및 이탈리아 S.M.79 도심 폭격",
+          "title": "독일 콘도르 군단 테루엘 고밀도 근접항공지원(CAS) 전술 고도화(01-17~21) 및 이탈리아 S.M.79 3발 고속폭격기 바르셀로나 장거리 도심 폭격 실전 검증(01-19)",
+          "summary": "1월 17~21일 독일 콘도르 군단이 테루엘에서 육·공 합동 근접항공지원(CAS) 교리를 고도화했고, 19일 이탈리아 S.M.79 3발 고속폭격기가 바르셀로나 장거리 도심 폭격에 실전 검증되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-17-28",
+          "anchor": "#evt-1938-01-17-28",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-314"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-029",
+          "date": "1938-01-19",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "01-19 · 이탈리아 공군 바르셀로나 주간 공습 참극 및 루마니아 반유대 법령",
+          "title": "이탈리아 공군 바르셀로나 도심 주간 공습 민간인 참극(01-19), 루마니아 '유대인 시민권 재심사 법령 제169호' 공포(01-21), 난징 대학살 6주차 지속 및 소련 대공포 처형 계속",
+          "summary": "1월 19일 이탈리아 공군의 바르셀로나 도심 주간 공습과 21일 루마니아 유대인 시민권 재심사 법령 제169호 공포는 무차별 도시 공습과 국가 주도 반유대 박해가 유럽 본토에서 본격화되었음을 드러냈다. 난징 대학살 6주차와 소련 대공포 처형도 멈추지 않았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-19-29",
+          "anchor": "#evt-1938-01-19-29",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-313",
+            "ISS-314",
+            "ISS-315"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-031",
+          "date": "1938-01-19",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "01-19 · 난징 '존 매기 16mm 필름' 상하이 밀반출 및 게슈타포 프리치 공작",
+          "title": "난징 대학살 유일 동영상 증거 '존 매기 16mm 필름' 조지 피치 외투 안감 상하이 밀반출 성공(01-19~20) 및 독일 게슈타포 '프리치 동성애 조작 파일' 첩보 공작(01-15~21)",
+          "summary": "1월 19~20일 조지 피치가 외투 안감에 숨겨 난징 대학살의 유일한 동영상 증거인 존 매기 16mm 필름을 상하이로 밀반출하는 데 성공했다. 같은 주간 독일 게슈타포의 프리치 동성애 조작 파일 공작은 2월 독일 국방군 독립성 해체로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-19-31",
+          "anchor": "#evt-1938-01-19-31",
+          "origin_part": "1938-01_part3",
+          "linked_issues": [
+            "ISS-314",
+            "ISS-315"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-01-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.01 W4",
+      "date_range": "1938-01-22 ~ 1938-01-31",
+      "start_date": "1938-01-22",
+      "end_date": "1938-01-31",
+      "label": "1938년 1월 4주",
+      "spine_title": "독일 군부 숙청·미 해군 20% 확장",
+      "theaters": [
+        "유럽",
+        "북미",
+        "동아시아",
+        "스페인",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-01-035",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 1월 말 독일 블롬베르크 해임과 프리치 직무정지로 폭발한 '블롬베르크-프리치 위기'",
+        "search_keywords": [
+          "Werner von Fritsch 1938 German Army",
+          "Franklin D Roosevelt Naval Expansion 1938",
+          "Barcelona bombing January 30 1938 Sant Felip Neri"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-01-035",
+          "date": "1938-01-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "독일 '블롬베르크-프리치 위기' 폭발 및 각국 전시·독재 체제 재편",
+          "summary": "1월 25~27일 블롬베르크 해임이 확정되고 26일 조작 대질심문으로 프리치 육군총사령관이 직무정지되면서 독일 국방군 보수파가 무너져 히틀러의 침략 전쟁 제어장치가 사라졌다. 같은 주간 일본 제73회 의회의 국가총동원법안 격돌(22일), 미국 10억 달러 해군 확장 특별교서(28일), 스페인 프랑코 제1차 정규 내각 출범(30일), 소련 정치국의 대공포 추가 할당 결의(31일)가 연쇄적으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-22-35",
+          "anchor": "#evt-1938-01-22-35",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-037",
+          "date": "1938-01-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군수산업·생산",
+          "title": "미국 루스벨트 '해군 20% 대확장' 특별교서 및 일본 총동원 입법 착수",
+          "summary": "1월 28일 루스벨트 대통령이 제출한 해군 20% 대확장(제2차 빈슨법안) 특별교서는 1941~43년 태평양전쟁 초반을 지탱한 미 해군 신예 주력함·항공모함 건조의 결정적 시발점이 되었다. 일본 역시 1월 22~31일 국가총동원법안과 전력국가관리법안 입법에 착수하며 민수 경제의 전면 전시 통제 전환을 예고했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-22-37",
+          "anchor": "#evt-1938-01-22-37",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-039",
+          "date": "1938-01-30",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "바르셀로나 성 필립 네리 광장 대공습 및 소련 대공포 57,200명 추가 할당",
+          "summary": "1월 30일 이탈리아 공군이 바르셀로나 성 필립 네리 광장을 대공습해 아동을 포함해 150~210여 명이 희생되는 참극이 벌어졌다. 이어 31일 소련 정치국이 대공포 57,200명 추가 처형·유형 할당을 결의하고 28일 일본군이 난징 안전지대 강제 귀가령을 내리면서, 1938년 한 해 유럽·소련·아시아 전역의 민간인·비전투원 희생 심화가 예고되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-30-39",
+          "anchor": "#evt-1938-01-30-39",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-01-032",
+          "date": "1938-01-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "01-22 · 중국 한푸쥐 사형 집행(01-24), 일본 화이허 북상 및 지닝 반격전",
+          "title": "중일전쟁 중국 제3집단군 총사령 '한푸쥐(韓復榘)' 사형 집행(01-24), 일본 중지나방면군 제13사단 화이허(淮河) 북상 공세 및 산둥 지닝 반격전(01-22~31)",
+          "summary": "1월 24일 한푸쥐 처형으로 중국 제5전구 지휘 체계가 정비되어 산둥 북단의 일본군 쉬저우 직진이 지연되었으나, 남쪽 안후이성 화이허 전선에서는 일본 중지나방면군 제13사단이 돌파구를 열며 쉬저우 전역의 양면 압박이 가시화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-22-32",
+          "anchor": "#evt-1938-01-22-32",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-036",
+          "date": "1938-01-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "01-22 · 일본 1938년도 전시 예산안 상정, 미 다우존스 저점 및 유럽 외환 불안",
+          "title": "일본 1938년도 전시 예산안(일반회계 28.67억 엔 + 거액 임시군사비) 의회 상정(01-22), 미국 1월 말 다우존스 121.57 저점 마감·철강 30~32%대 침체 지속 및 유럽 외환 불안",
+          "summary": "일본이 1월 22일 일반회계 28.67억 엔과 거액 임시군사비 중심의 적자 국채 전시 재정에 깊숙이 진입한 반면, 미국(다우존스 121.57 저점·철강 30~32%대)과 프랑스는 침체와 통화 약세의 족쇄를 안은 채 2월 유럽 위기를 맞았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-22-36",
+          "anchor": "#evt-1938-01-22-36",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-040",
+          "date": "1938-01-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "01-22 · 난징 안전지대 강제 귀가령, 화북 진차지 가동 및 오스트리아 나치 적발",
+          "title": "일본군 난징 안전지대 해체 압박(01-28 강제 귀가령), 화북 팔로군 진차지 변구 행정 본격 가동, 오스트리아 나치 지하 폭동 음모 적발(01-25) 및 팔레스타인 아랍 대봉기 지속",
+          "summary": "1월 28일 일본군의 난징 안전지대 해체 압박과 화북 팔로군 진차지 행정 가동이 대비를 이루었고, 25일 오스트리아 지하 나치 폭동 음모 적발은 역설적으로 독일의 2~3월 합병 개입을 앞당기는 기폭제가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-22-40",
+          "anchor": "#evt-1938-01-22-40",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-317"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-041",
+          "date": "1938-01-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "01-24 · 게슈타포 프리치 대질심문 공작 성공, 매기 필름 시사 및 앨리슨 파장",
+          "title": "독일 게슈타포 '프리치 조작 대질심문' 첩보 공작 성공(01-24~26), 난징 '존 매기 16mm 필름' 상하이 현상·서방 외교단 시사 및 '앨리슨 구타 사건' 미국 여론 파장(01-26~31)",
+          "summary": "1월 24~26일 게슈타포의 프리치 조작 대질심문 공작이 성공해 2월 4일 히틀러의 국방군 직접 통수 체제로 귀결되었고, 난징 존 매기 16mm 필름의 상하이 현상·시사와 앨리슨 사건 보도는 일본의 대외 선전을 크게 약화시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-24-41",
+          "anchor": "#evt-1938-01-24-41",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-318"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-033",
+          "date": "1938-01-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "01-25 · 테루엘 싱글라 역습 실패, 바르셀로나 2차 공습 및 영 상선 격침",
+          "title": "스페인 내전 테루엘 공화국 싱글라(Singra) 역습 실패(01-25~27), 이탈리아 공군 바르셀로나 2차 대공습(01-30) 및 영국 상선 'SS 엔디미온' 지중해 격침(01-31)",
+          "summary": "1월 25~27일 공화국의 싱글라 역습 실패로 테루엘 북측 측면이 노출되어 2월 초 알팜브라 대붕괴의 빌미를 제공했고, 30일 바르셀로나 2차 대공습과 31일 영국 상선 SS 엔디미온 지중해 격침이 서방의 대추축국 반감을 크게 자극했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-25-33",
+          "anchor": "#evt-1938-01-25-33",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-034",
+          "date": "1938-01-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "01-25 · 오스트리아 나치 '타프스 계획' 압수, 제100차 연맹 및 앨리슨 사건",
+          "title": "오스트리아 경찰 빈 나치 '타프스 계획(Tavs Plan)' 압수(01-25), 제네바 제100차 국제연맹 이사회 개막(01-26) 및 난징 미국 외교관 '앨리슨 구타 사건'(01-26)",
+          "summary": "1월 25일 오스트리아 경찰의 빈 나치 타프스 계획 압수가 안슐루스 카운트다운의 신호탄이 되었고, 26일 개막한 제100차 국제연맹 이사회는 집단안보의 한계를 노출했으며 같은 날 난징 앨리슨 구타 사건은 미국의 반일 감정을 고조시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-25-34",
+          "anchor": "#evt-1938-01-25-34",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-042",
+          "date": "1938-01-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "기타 주요 사건",
+          "short_title": "01-25 · 20세기 최강급 지자기 폭풍 '1938년 1월 대오로라' 및 통신 교란",
+          "title": "20세기 최강급 태양 지자기 폭풍 '1938년 1월 대오로라(파티마의 폭풍)' 발생 및 유럽·대서양 무선·전신 통신 교란(01-25~26)",
+          "summary": "1월 25~26일 20세기 최강급 태양 지자기 폭풍('파티마의 폭풍')이 대서양·유럽 군·민간 단파 무선 및 전신 통신망을 일시 교란시키며 무선통신 취약성을 노출했고, 대전 전야 유럽 사회의 심리적 불안을 증폭시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-25-42",
+          "anchor": "#evt-1938-01-25-42",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-01-038",
+          "date": "1938-01-28",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "01-28 · 미국 실험 함정(PT 보트) 1,500만 달러 예산 및 45,000톤급 전함 검토",
+          "title": "미국 1월 28일 특별교서 내 1,500만 달러 실험 함정(고속어뢰정 PT 보트 등) 개발 예산 및 일본 45,000톤급 초과 전함 첩보 대응 에스컬레이터 설계 검토",
+          "summary": "1월 28일 특별교서에 실험 함정(고속어뢰정 PT 보트 등) 1,500만 달러 개발 예산이 반영되고 일본 45,000톤급 초과 전함 첩보에 대응한 에스컬레이터 설계 검토가 이뤄지며 미 해군이 현대전 함정 기술 개발로 공식 전환했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-01.md#evt-1938-01-28-38",
+          "anchor": "#evt-1938-01-28-38",
+          "origin_part": "1938-01_part4",
+          "linked_issues": [
+            "ISS-316",
+            "ISS-318"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

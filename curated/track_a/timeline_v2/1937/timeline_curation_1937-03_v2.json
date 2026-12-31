@@ -1,0 +1,656 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1937-03",
+  "doc_path": "content/track_a_timeline/1937/1937-03.md",
+  "source_digest_sha256": "5386ae4e96204086",
+  "month_label": "1937년 3월",
+  "summary_stats": {
+    "total_source_events": 33,
+    "total_output_events": 33,
+    "total_steps": 4,
+    "tier3_count": 12,
+    "tier2_count": 13,
+    "tier1_count": 8,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1937-03-W1",
+      "date_badge": "1937.03 W1",
+      "date_range": "1937-03-01 ~ 1937-03-07",
+      "start_date": "1937-03-01",
+      "end_date": "1937-03-07",
+      "spine_title": "스탈린 대테러·미 신중립법·불 국방공채",
+      "theaters": [
+        "소련",
+        "미주",
+        "유럽·지중해",
+        "중국",
+        "일본"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-03-005",
+        "search_keywords": [
+          "Joseph Stalin Central Committee Plenum 1937",
+          "US Senate Neutrality Act 1937 Pittman",
+          "Leon Blum Popular Front France 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-03-005",
+          "date": "1937-03-01",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "소련 '2~3월 전원회의' 폐막 및 스탈린 3·3 연설 — 대테러 교리 확정",
+          "narrative_summary": "3월 1일부터 5일까지 절정에 달해 폐막한 소련 공산당 중앙위원회 '2~3월 전원회의'에서 스탈린이 3월 3일 '계급투쟁 격화론' 연설을 천명하며 대테러(예조프시나) 교리를 공식 확정했다. 이 전원회의와 3·3 연설은 1937년 여름부터 1938년 가을까지 소련 전역을 휩쓴 대테러의 공식 개시 선언이자 법적·이념적 면허장으로 기능했으며, 직후 당 중앙위원 대다수와 5~6월 적군 최고 지휘부 숙청으로 직결되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-01-05",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-188",
+            "ISS-189"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-004",
+          "date": "1937-03-03",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "미국 상원 '1937년 신중립법안(현금-수송 조항)' 63 대 6 압도적 가결",
+          "narrative_summary": "3월 3일 미국 연방 상원이 '현금-수송(Cash and Carry)' 조항을 도입한 '1937년 신중립법안(피트먼 결의안)'을 63 대 6의 압도적 찬성으로 가결했다. 미국 고립주의 입법의 정점이었던 이 법안은 대서양 제해권과 외환을 보유한 영국·프랑스에는 유리하고 독일·이탈리아에는 불리했던 반면, 태평양에서는 일본이 미국의 석유와 고철을 합법 구매하고 중국은 배제되는 모순적 전략 구조를 낳았다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-03-04",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-007",
+          "date": "1937-03-05",
+          "cat": "경제·무역·금융·자원",
+          "importance": 3,
+          "title": "프랑스 블룸 내각 금융 급선회 — 자유 금시장 회복·105억 프랑 국방공채",
+          "narrative_summary": "3월 5일 프랑스 레옹 블룸 인민전선 내각이 사적 금 보유 처벌 폐지와 자유 금시장 회복, 그리고 105억 프랑 규모의 '국방공채' 발행을 발표하며 금융 정책을 급선회했다. 이로써 즉각적인 국고 파탄 위기를 넘기고 마지노선 보강과 항공·기갑 생산 등 대독 재무장용 긴급 재원을 확보했으나, 정통 보수 금융계에 결정적으로 양보하면서 좌파 연정 내부 균열이 깊어져 석 달 뒤인 6월 블룸 1차 내각 붕괴로 이어졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-05-07",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-188"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-03-001",
+          "date": "1937-03-01",
+          "cat": "군사 작전·전투",
+          "importance": 2,
+          "title": "스페인 마치차코 곶 해전·오비에도 공방전 좌절 및 과달라하라 집결 완료",
+          "summary": "3월 4일경 북부 제2차 오비에도 공방전이 최종 좌절되고 5일 비스케이만 마치차코 곶 해전에서 갈다메스호가 나포되며 바스크·아스투리아스의 고립이 심화되었다. 동시에 중부에서는 1~7일 스페인 내전 사상 최대 규모의 이탈리아 기계화 공세인 과달라하라 공세의 추축 대군 집결이 완료되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-01-01",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-188",
+            "ISS-189"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-002",
+          "date": "1937-03-01",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "홍군 서노군 싼다오류거우 추격 혈전 및 치롄산맥 남하 퇴각 개시",
+          "summary": "3월 1~7일 홍군 서노군이 싼다오류거우 포위 추격 혈전 끝에 치롄산맥 남하 퇴각을 개시했으나 '원서군'의 구원은 끝내 도달하지 못했다. 황하 동안에서 제2차 국공합작 실무 교섭이 진전되는 것과 극명한 대조 속에 황하 서안 서노군의 최후 조직적 전력은 완전 와해 직전에 몰렸다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-01-02",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-188",
+            "ISS-189"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-008",
+          "date": "1937-03-01",
+          "cat": "군수산업·생산",
+          "importance": 1,
+          "title": "이탈리아 파시스트 대평의회 '아우타르키' 최우선화 및 전면 군비 확장 결의",
+          "summary": "3월 1일 이탈리아 파시스트 대평의회가 독일 4개년 계획에 호응해 경제 자급자족('아우타르키') 최우선화와 전면 군비 확장·전 국민 군사훈련 강화를 결의했다. 그러나 석탄·석유·철광석 등 기초 전략자원이 빈약한 구조적 한계와 스페인·에티오피아 동시 지출 부담이 겹쳐 실제 중공업·기갑·항공 생산력은 영·독·미·소에 크게 뒤처졌다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-01-08",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-188",
+            "ISS-189"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-006",
+          "date": "1937-03-02",
+          "cat": "경제·무역·금융·자원",
+          "importance": 2,
+          "title": "미국 최대 철강기업 US스틸, CIO 철강노조조직위원회(SWOC) 전격 인정",
+          "summary": "3월 2일 미국 최대 철강기업 US스틸이 유혈 충돌 없이 CIO 철강노조조직위원회(SWOC)를 전격 공식 인정하며 자동차(GM)에 이어 기초 중공업 산업별 노조화의 결정적 돌파구를 열었다. 반면 리퍼블릭·베슬리헴·영스타운 등 '리틀 스틸' 중견 철강사들은 이를 거부하며 5월 유혈 파업 충돌의 불씨를 남겼다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-02-06",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-189"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-003",
+          "date": "1937-03-03",
+          "cat": "외교·국제관계",
+          "importance": 1,
+          "title": "일본 사토 나오타케 신임 외무대신 취임 — 일시적 '대중 유화 외교' 시도",
+          "summary": "3월 3일 일본 하야시 내각의 신임 외무대신으로 사토 나오타케가 취임해 일시적 '대중 유화·평등 외교(사토 외교)'를 시도했다. 중일전쟁 전면 발발 직전 일본 외무성이 대륙 팽창 제동과 영·미 협조 회복을 모색한 마지막 시도였으나, 군부의 정치적 헤게모니 앞에서 실질적 정책 전환을 이루지 못했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-03-03",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-03-W2",
+      "date_badge": "1937.03 W2",
+      "date_range": "1937-03-08 ~ 1937-03-14",
+      "start_date": "1937-03-08",
+      "end_date": "1937-03-14",
+      "spine_title": "과달라하라 개막·서노군 궤멸·반나치 회칙",
+      "theaters": [
+        "유럽·지중해",
+        "중국",
+        "북아프리카",
+        "일본",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-03-009",
+        "search_keywords": [
+          "Battle of Guadalajara March 1937 Spanish Civil War",
+          "Mit brennender Sorge Pope Pius XI 1937",
+          "Via Balbia Benito Mussolini Libya 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-03-009",
+          "date": "1937-03-08",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "스페인 '과달라하라 전투' 개막·전세 역전 — 이탈리아 기계화 속전 교리 위기",
+          "narrative_summary": "3월 8일부터 14일까지 스페인 중부에서 이탈리아 CTV 기계화 4개 사단이 초기 돌파에 나서며 '과달라하라 전투'가 개막했으나, 악천후 정체 속에 공화국군과 소련 T-26 전차·항공대 및 국제여단의 반격이 시작되며 전세가 역전되었다. 무솔리니가 과시하려던 이탈리아 기계화 '속전 교리(Guerra Celere)'는 공중 엄호 부재와 빈약한 경전차(CV-33) 화력, 도로 정체라는 구조적 결함을 드러내며 일주일 만에 역전 위기에 몰렸고 프랑코의 마드리드 북동방 포위 구상 역시 좌초 국면에 접어들었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-08-09",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-190",
+            "ISS-191",
+            "ISS-192"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-010",
+          "date": "1937-03-11",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "중국 홍군 서노군 리위안커우 혈전·'스워 회의' 해산 — 제4방면군 주력 궤멸",
+          "narrative_summary": "3월 11~12일 치롄산맥 '리위안커우' 최후 혈전 끝에 14일 '스워 회의'에서 군정위원회가 해산되며 홍군 제4방면군 주력인 서노군이 사실상 궤멸되었다. 1936년 10월 말 황하를 도하한 약 2만 1,800명의 병력이 불과 4개월 반 만에 전사 약 7,000여 명과 포로·실종 약 9,000~1만여 명에 달하는 참혹한 손실로 막을 내렸으며, 중공 내부에서는 장궈타오 계열의 기반이 무너지는 계기가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-11-10",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-190",
+            "ISS-192"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-013",
+          "date": "1937-03-14",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "교황 비오 11세, 독일어 반나치 회칙 《불타는 근심으로》 공식 서명",
+          "narrative_summary": "3월 14일 교황 비오 11세가 독일어 반나치 회칙 《불타는 근심으로(Mit brennender Sorge)》에 공식 서명하며 바티칸이 인종·국가 우상화라는 나치 이데올로기의 본질을 공식 교리 차원에서 정면 비판했다. 불과 닷새 뒤 반공산주의 회칙 《신성한 구세주》 공포로 이어진 이 조치를 계기로 나치 정권과 독일 가톨릭 교회 간의 대립은 회복 불능의 긴장 상태로 접어들었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-14-13",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-190"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-03-011",
+          "date": "1937-03-08",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "일본 사토 외무대신 의회 '대중 평등 외교' 연설 및 육군 반발 속 조기 후퇴",
+          "summary": "3월 8일 사토 나오타케 일본 외무대신이 제70회 의회에서 '대중 평등·유화 외교(사토 외교)' 연설에 나섰으나 육군의 거센 반발 속에 불과 사흘 만인 11일 조기 후퇴했다. 중일전쟁 발발 직전 일본 외무성의 마지막 대륙 유화 제스처가 좌초되면서 난징 국민정부는 일본과의 외교적 타협 기대를 사실상 접게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-08-11",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187",
+            "ISS-190",
+            "ISS-191",
+            "ISS-192"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-014",
+          "date": "1937-03-09",
+          "cat": "정부·정치",
+          "importance": 1,
+          "title": "미 루스벨트 '대법원 개편' 노변정담 및 상원 사법위 공청회 개막",
+          "summary": "3월 9일 루스벨트 대통령의 제9차 라디오 노변정담에 이어 10일 연방 상원 사법위원회 공식 공청회가 개막하며 미국 정국이 사법부 개편 논쟁에 휘말렸다. 1937년 상반기 내내 국내 정치 역량이 이 논쟁에 극심하게 소모되면서 루스벨트 행정부가 스페인·중국 등 대외 위기에 적극 대응하기 어려운 제약이 심화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-09-14",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-190"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-015",
+          "date": "1937-03-09",
+          "cat": "경제·무역·금융·자원",
+          "importance": 1,
+          "title": "프랑스 105억 프랑 국방공채 1차 완판 및 미 UAW 크라이슬러 연좌파업 개시",
+          "summary": "3월 9~10일 프랑스 의회가 105억 프랑 국방공채법을 신속 가결·공포해 12일 1차 50억 프랑이 당일 완판되며 긴급 재무장 재원 조달에 일시 성공했다. 같은 시기 미국에서는 8일 UAW(CIO)가 크라이슬러 6만 명 연좌파업을 개시하며 자동차·철강 핵심 제조업 전반의 산별노조 정착을 가속했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-09-15",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-187"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-012",
+          "date": "1937-03-10",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "무솔리니 리비아 '비아 발비아' 군용도로 개통 및 독·이 신로카르노 회신",
+          "summary": "3월 10~14일 무솔리니가 리비아를 순방하며 이집트 국경까지 직결되는 1,822km '비아 발비아' 해안 군용 대간선도로를 개통하고 아랍권 반영 선전전에 돌입해 영·이 지중해 긴장이 재고조되었다. 한편 12일 독일과 이탈리아가 영국의 '서부조약(신로카르노)' 질의서에 동시 회신하며 로카르노 체제 대체 외교는 사실상 사망 선고를 받았다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-10-12",
+          "origin_part": "1937-03_part1",
+          "linked_issues": [
+            "ISS-190"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-03-W3",
+      "date_badge": "1937.03 W3",
+      "date_range": "1937-03-15 ~ 1937-03-21",
+      "start_date": "1937-03-15",
+      "end_date": "1937-03-21",
+      "spine_title": "과달라하라 대승·미 중립법·반나치 회칙",
+      "theaters": [
+        "유럽·지중해",
+        "미주",
+        "북아프리카"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-03-016",
+        "search_keywords": [
+          "Brihuega Battle of Guadalajara 1937",
+          "Benito Mussolini Sword of Islam Tripoli 1937",
+          "New London School explosion Texas 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-03-016",
+          "date": "1937-03-15",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "스페인 '과달라하라 전투' 결정적 대반격 — 브리우에가 탈환과 이탈리아 CTV 대패주",
+          "narrative_summary": "3월 15일 이바라 궁전 함락과 18일 브리우에가 탈환에 이어 18~21일 이탈리아 CTV가 대패주하며 스페인 공화국이 '과달라하라 전투'에서 결정적 대승을 거두었다. 이는 스페인 내전과 전간기 유럽을 통틀어 파시스트 이탈리아 기계화 대군단이 반파시스트 연합군에 당한 최초의 공개적 대참패로, 리비아에서 '이슬람의 검'을 과시하던 무솔리니가 급거 로마로 귀국하는 국제적 수모를 겪었고 로아타 사령관은 4월 해임되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-15-16",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-194"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-019",
+          "date": "1937-03-18",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "미국 하원 '1937년 신중립법안(맥레이놀즈 결의안)' 376 대 13 압도적 가결",
+          "narrative_summary": "3월 18일 미국 연방 하원이 현금-수송 조항을 포함한 '1937년 신중립법안(맥레이놀즈 결의안)'을 376 대 13이라는 압도적 표차로 가결했다. 상·하원 양원 모두가 압도적 다수로 고립주의 신중립법을 통과시킴으로써, 유럽과 극동의 침략국들은 1937년 중 미국이 군사·외교적 집단안보 제재에 참여하지 않을 것이라는 확신을 더욱 굳히게 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-18-19",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-194",
+            "ISS-195"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-020",
+          "date": "1937-03-19",
+          "cat": "정부·정치",
+          "importance": 3,
+          "title": "교황 《신성한 구세주》 공포 및 《불타는 근심으로》 독일 전역 낭독·나치 보복",
+          "narrative_summary": "3월 19일 교황 비오 11세가 반공산주의 회칙 《신성한 구세주(Divini Redemptoris)》를 공포한 데 이어, 3월 21일 독일 전역 성당에서 반나치 회칙 《불타는 근심으로》가 일제히 낭독되자 나치 정권의 거센 보복 탄압이 즉각 개시되었다. 이로써 바티칸과 나치 독일 간의 관계는 사실상 파탄 국면에 들어섰으며, 나치 정권은 1937년 하반기까지 가톨릭 신앙학교 폐지와 교회 보조금 삭감 등 국내 교회 무력화 정책을 한층 가속화했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-19-20",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-03-017",
+          "date": "1937-03-15",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "스페인 남부 '포소블랑코 전투' — 국민파 알마덴 수은 광산 공세 저지",
+          "summary": "3월 15~21일 스페인 남부 안달루시아 포소블랑코 전투에서 공화국군이 국민파의 알마덴 수은 광산 공세를 저지하고 역습으로 전환했다. 중부 과달라하라 대승과 맞물려 공화국 사기가 크게 고조되었으며, 공화국은 내전 말기까지 외화·군수 핵심 자산인 알마덴 수은 광산을 확보 유지했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-15-17",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-194"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-018",
+          "date": "1937-03-16",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "무솔리니 트리폴리 '이슬람의 검' 수여식 및 과달라하라 패보로 급거 귀국",
+          "summary": "3월 16일 트리폴리에 입성해 18일 '이슬람의 검'을 수여받으며 '이슬람의 수호자'를 선포한 무솔리니가 아랍권 반영 공작을 본격화하며 1월 영·이 지중해 신사협정 약속을 정면 위반해 양국 관계가 급랭했다. 그러나 직후 스페인 과달라하라 대패 소식이 날아들며 20~21일 로마로 급거 귀국하면서 무솔리니의 지중해 패권 과시는 국제 외교가의 조롱거리가 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-16-18",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-195"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-021",
+          "date": "1937-03-16",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "프랑스 파리 근교 '클리시 유혈 충돌 사건' — 블룸 인민전선 내각 균열 심화",
+          "summary": "3월 16일 파리 근교 클리시에서 인민전선 좌파 시위대와 경찰이 충돌해 5~6명이 사망하는 유혈 사건이 발생했다. 좌파 정부 하의 경찰 총격은 블룸 내각의 도덕적·정치적 권위에 깊은 상처를 남겼고 연정 내 사회당·급진사회당과 공산당 간 불신이 악화되어 6월 블룸 1차 내각 붕괴의 결정적 배경이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-16-21",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-195"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-023",
+          "date": "1937-03-16",
+          "cat": "경제·무역·금융·자원",
+          "importance": 1,
+          "title": "미국 US스틸-CIO 최종 본협정 서명 및 프랑스 2차 국방공채 30억 프랑 완판",
+          "summary": "3월 17일 미국 US스틸(카네기-일리노이 철강)과 CIO(SWOC)의 최종 본협정이 공식 서명되며 기초 철강산업 최대 기업의 산업별 노조 협약이 발효되었다. 하루 앞선 16일에는 프랑스의 2차 국방공채 30억 프랑이 당일 완판되며 긴급 재무장 공채 총 80억 프랑이 확보되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-16-23",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-195"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-024",
+          "date": "1937-03-18",
+          "cat": "기타 주요 사건",
+          "importance": 2,
+          "title": "미국 텍사스 '뉴런던 학교 천연가스 폭발 대참사' — 부취제 의무화 전환점",
+          "summary": "3월 18일 미국 텍사스 뉴런던 학교에서 천연가스 폭발 대참사가 발생해 약 295~300명이 사망했다. 이 비극은 1937년 5월 텍사스주 의회를 시작으로 미국 연방 및 전 세계 공업국이 천연가스에 악취 부취제(에틸 메르캅탄/티올)를 강제 첨가하도록 법제화하는 현대 산업안전사의 중대 전환점이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-18-24",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-194",
+            "ISS-195"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-022",
+          "date": "1937-03-19",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "영국 '1937년 국방공채법' 국왕 조지 6세 재가 및 공식 발효",
+          "summary": "3월 19일 국왕 조지 6세의 재가로 '1937년 국방공채법(Defence Loans Act 1937)'이 공식 발효되었다. 이로써 대영제국의 평시 사상 최대 재무장 재원 조달 체계가 완전한 법적 효력을 발휘하며 4월 개시되는 1937/38 회계연도 군수 예산 집행으로 직결되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-19-22",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    },
+    {
+      "step_id": "1937-03-W4",
+      "date_badge": "1937.03 W4",
+      "date_range": "1937-03-22 ~ 1937-03-31",
+      "start_date": "1937-03-22",
+      "end_date": "1937-03-31",
+      "spine_title": "이-유고 협정·일 군축거부·비스카야",
+      "theaters": [
+        "유럽·지중해",
+        "태평양·일본",
+        "중국",
+        "소련",
+        "미주"
+      ],
+      "media": {
+        "featured_event_id": "EVT-1937-03-028",
+        "search_keywords": [
+          "Bombing of Durango March 31 1937 Basque",
+          "Second London Naval Treaty 1937 battleships",
+          "Galeazzo Ciano Milan Stojadinovic Belgrade 1937"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1937-03-025",
+          "date": "1937-03-22",
+          "cat": "군사 작전·전투",
+          "importance": 3,
+          "title": "과달라하라 종결·마드리드 포위 포기 및 몰라 북부 '비스카야 전역' 개막",
+          "narrative_summary": "3월 23일 과달라하라 전투가 최종 종결되며 국민파가 마드리드 포위를 포기한 데 이어, 3월 31일 에밀리오 몰라 장군이 북부 '비스카야 전역(북부 대침공)'을 개막했다. 이로써 스페인 내전의 전략적 무게중심이 마드리드 중부 전선에서 바스크·산탄데르·아스투리아스 북부 공업 지대로 완전히 이동했으며, 독일 콘도르 군단(볼프람 폰 리히트호펜)의 대규모 근접 항공 지원(CAS)과 후방 도시 폭격 교리가 실전에서 본격 체계화되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-22-25",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-196",
+            "ISS-198"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-027",
+          "date": "1937-03-25",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "이탈리아-유고슬라비아 '베오그라드 협정' 서명 — 프랑스 동유럽 동맹망 균열",
+          "narrative_summary": "3월 25일 제1차 세계대전 이후 아드리아해 영토 문제로 극심하게 대립하던 이탈리아와 유고슬라비아가 5년 우호·불가침조약인 '베오그라드 협정'에 공식 서명하며 전격 화해했다. 이 협정으로 프랑스가 구축한 반독·반수정주의 동유럽 동맹망인 소협상(유고·체코·루마니아)과 발칸 협상이 치명적으로 와해되고 체코슬로바키아가 외교적으로 급속히 고립되는 결정적 균열이 발생했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-25-27",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-028",
+          "date": "1937-03-27",
+          "cat": "외교·국제관계",
+          "importance": 3,
+          "title": "일본, 제2차 런던 해군군축조약 '14인치 주포 제한' 거부 — 초거함 경쟁 개막",
+          "narrative_summary": "3월 27일 일본이 제2차 런던 해군군축조약의 '전함 주포 14인치 구경 제한'을 최종 거부 통보하면서 '에스컬레이터 조항'이 발동되었다. 이로써 1922년 워싱턴 해군군축조약 이래 15년간 이어진 국제 해군 질적·양적 군축 체제가 완전히 사망하고, 태평양과 대서양 전역에서 16인치·18.1인치 초거함 건함 경쟁이 본격 개막했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-27-28",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196"
+          ],
+          "has_unverified_sources": false
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1937-03-026",
+          "date": "1937-03-22",
+          "cat": "군사 작전·전투",
+          "importance": 1,
+          "title": "홍군 서노군 분산 사투 종료·원서군 서진 중단 및 장궈타오 비판 결의",
+          "summary": "3월 22~31일 홍군 서노군 분산 지대의 치롄산맥 설산 사투와 원서군(류보청)의 서진 중단·전위안 주둔으로 5개월간의 서노군 작전이 사실상 완전 종결되었다. 중공 중앙은 3월 31일 정치국 확대회의에서 장궈타오의 과오를 공식 비판하는 결의를 채택했다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-22-26",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196",
+            "ISS-198"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-032",
+          "date": "1937-03-22",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "미 연방대법원 '패리시 판결' 최저임금 합헌 선회('때맞춘 한 땀의 전환')",
+          "summary": "3월 22일 휴스 대법원장의 반박 서한에 이어 29일 연방대법원이 '웨스트 코스트 호텔 대 패리시' 판결로 최저임금제를 합헌으로 선회했다. 루스벨트는 대법원 증원 법안의 입법 명분을 잃어 7월 의회 표결에서 패배했으나, 뉴딜 핵심 입법의 전면 합헌화로 향후 전시 연방정부의 광범위한 경제 통제·동원 권한의 법적 토대가 확립되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-22-32",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196",
+            "ISS-198"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-029",
+          "date": "1937-03-23",
+          "cat": "외교·국제관계",
+          "importance": 2,
+          "title": "이탈리아 그란디 \"스페인 철군 불가\" 공언 및 저우언라이-장제스 항저우 회담",
+          "summary": "3월 23일 런던 불간섭위원회에서 이탈리아 그란디 대사가 \"승리 전 스페인 철군 불가\"를 공언하며 불간섭 외교가 완전히 공허해졌다. 반면 동아시아에서는 26~29일 저우언라이와 장제스의 항저우 직접 회담이 열리며 중일전쟁 직전 국공 양측 최고 수뇌부 간 항일 합작 실무가 본궤도에 올랐다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-23-29",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-196",
+            "ISS-197"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-031",
+          "date": "1937-03-28",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "소련 전 NKVD 수장 야고다 체포 및 스탈린 3·3 연설 《프라우다》 게재",
+          "summary": "3월 28일 전 NKVD 인민위원 겐리흐 야고다가 체포되고 이튿날 스탈린의 3·3 '계급투쟁 격화론' 연설이 《프라우다》에 공식 게재되었다. 비밀경찰 구 지도부 제거와 전국적 고발 선동 개시로 5~6월 적군 최고 지휘부 숙청과 7~8월 '쿨라크 작전(명령 제00447호)' 대량 학살로 이어지는 예조프시나 대테러의 최종 발사 장치가 가동되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-28-31",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-030",
+          "date": "1937-03-31",
+          "cat": "정부·정치",
+          "importance": 2,
+          "title": "일본 하야시 내각 제70회 제국의회 최종일 기습 중의원 해산('먹튀 해산')",
+          "summary": "3월 31일 하야시 센주로 내각이 제70회 제국의회 최종일에 기습 중의원 해산('먹튀 해산')을 단행했다. 이는 4·30 총선 반정부 압승이라는 의회정치 최후의 정당 반격을 촉발했으나, 정국 불안 타개를 위해 6월 고노에 후미마로 공작이 총리에 추대되며 불과 한 달 뒤 중일전쟁 전면화로 치닫는 정치적 경로를 열었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-31-30",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-196",
+            "ISS-197",
+            "ISS-198"
+          ],
+          "has_unverified_sources": false
+        },
+        {
+          "event_id": "EVT-1937-03-033",
+          "date": "1937-03-31",
+          "cat": "민간인 피해·인권침해",
+          "importance": 2,
+          "title": "스페인 바스크 '두랑고 대폭격' 민간인 대량 학살 — 게르니카 폭격 전초전",
+          "summary": "3월 31일 방어 시설이 전무한 바스크 후방 도시 두랑고에 국민파와 이탈리아 공군의 대규모 무차별 폭격이 가해져 성당과 사제·수녀 등 민간인이 대량 학살되었다. 이 참극은 국제 가톨릭계와 유럽 여론에 큰 충격을 주었으며, 불과 26일 뒤인 4월 26일 게르니카 폭격의 직접적 전초전이 되었다.",
+          "merged_event_ids": [],
+          "anchor": "#evt-1937-03-31-33",
+          "origin_part": "1937-03_part2",
+          "linked_issues": [
+            "ISS-193",
+            "ISS-196",
+            "ISS-197",
+            "ISS-198"
+          ],
+          "has_unverified_sources": false
+        }
+      ]
+    }
+  ]
+}

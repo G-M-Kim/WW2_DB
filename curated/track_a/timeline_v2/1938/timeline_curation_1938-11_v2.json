@@ -1,0 +1,880 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-11",
+  "doc_path": "content/track_a_timeline/1938/1938-11.md",
+  "source_digest_sha256": "eba749b9ffb68bf3",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 38,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 38,
+    "tier3_count": 12,
+    "tier2_count": 14,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-11-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.11 W1",
+      "date_range": "1938-11-01 ~ 1938-11-07",
+      "start_date": "1938-11-01",
+      "end_date": "1938-11-07",
+      "label": "1938년 11월 1주",
+      "spine_title": "제1차 빈 중재·동아신질서·폼 라트 저격",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-11-003",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 11월 2일 독·이 제1차 빈 중재와 3일 일본 동아신질서 성명, 7일 파리 독일 대사관 폼 라트 저격 사건",
+        "search_keywords": [
+          "First Vienna Award Belvedere Palace November 2 1938",
+          "Hungarian troops entering Slovakia Kosice November 1938",
+          "Vickers Wellesley RAF long range flight November 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-11-001",
+          "date": "1938-11-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 '모라 데브로' 함락, 헝가리군 남부 슬로바키아 진주 및 팔레스타인 소탕",
+          "summary": "11월 1~7일 스페인 에브로 전투에서 국민파가 모라 데브로를 함락하며 스페인 제2공화국 마지막 정예 야전군의 패망이 확정되었다. 중유럽에서는 5~7일 헝가리군의 남부 슬로바키아 진주가 개시되면서 체코-슬로바키아가 한 달 만에 독일·폴란드·헝가리 3국에 국토의 약 30%를 연쇄 상실했고, 팔레스타인에서는 영국군의 통행증 통제 소탕전이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-01-01",
+          "anchor": "#evt-1938-11-01-01",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-003",
+          "date": "1938-11-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "독·이 '제1차 빈 중재', 일본 '동아신질서' 성명 및 파리 폼 라트 저격 사건",
+          "summary": "11월 2일 독·이 '제1차 빈 중재'와 3일 일본의 '동아신질서' 성명(및 2일 국제연맹 완전 절연)은 유럽과 아시아의 1919~22년 국제질서(트리아농·워싱턴 체제)가 완전히 사문화되었음을 공식화했다. 같은 주간 2일 영국 하원이 영·이 협정 발효를 승인한 가운데, 7일 파리 독일 대사관에서 일어난 폼 라트 저격 사건은 나치 정권의 반유대 폭력을 국가 차원의 전국 파괴·집단 수용소 구금 단계로 끌어올리는 도화선이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-02-03",
+          "anchor": "#evt-1938-11-02-03",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-006",
+          "date": "1938-11-07",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군수산업·생산",
+          "title": "영국 내각 '스킴 M' 최종 승인, 독일 5배 공군 실무안 및 중국 '이창 대철퇴' 절정",
+          "summary": "11월 7일 영국 내각이 자원·생산 현실에 맞춘 전투기 집중 투자 계획인 '스킴 M(Scheme M)'을 최종 승인하며 1940년 본토 방공 승리의 기반을 담보했다. 같은 날 보고된 독일 RLM의 '5배 공군 실무안(2만 1,000기)'은 과도한 목표와 원자재 한계로 1939년 독일 군수경제 병목을 심화시켰고, 중국에서는 쓰촨 내륙으로 향하는 '이창 대철퇴' 군수 수송이 절정에 달했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-07-06",
+          "anchor": "#evt-1938-11-07-06",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-11-002",
+          "date": "1938-11-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "11-01 · 일본 제11군 후난 '웨양' 남진 개시 및 화남 주강 삼각주 소탕전",
+          "title": "중일전쟁 일본 제11군 우한 이후 후난 '웨양(岳陽)' 남진 개시(11-01~07) 및 화남 주강 삼각주 소탕전",
+          "summary": "11월 1~7일 일본 제11군의 웨양 방면 남진은 1938년 대규모 화중 공세의 마지막 여진이 되었고, 이후 신창허 일대에서 중·일 양군은 1939년 9월 제1차 창사 전역까지 장기 대치선에 고착되었으며 화남 주강 삼각주 소탕전도 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-01-02",
+          "anchor": "#evt-1938-11-01-02",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-004",
+          "date": "1938-11-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "11-01 · 프랑스 레이노 취임, 중공 6기 6중전회 폐막 및 영 다트퍼드 보궐선거",
+          "title": "프랑스 폴 레이노 재무장관 취임(11-01), 중공 6기 6중전회 폐막·마오쩌둥 체제 확립(11-06), 영국 내각 스킴 M 승인·다트퍼드 보궐선거 노동당 탈환(11-07) 및 수데텐 SdP 나치당 합병(11-05)",
+          "summary": "프랑스 폴 레이노 재무장관 취임(1일)과 영국의 스킴 M 승인·다트퍼드 보궐선거 노동당 탈환(7일)은 영·불이 재군비와 유화 정치 피로에 따른 국내 균열을 동시에 맞았음을 보여주었고, 6일 폐막한 중공 6기 6중전회는 권력 지형을 마오쩌둥 중심으로 재편했으며 5일 수데텐 SdP는 나치당에 합병되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-01-04",
+          "anchor": "#evt-1938-11-01-04",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-005",
+          "date": "1938-11-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-01 · 프랑스 레이노 비상재정 착수, 일본 엔 블록 선언 및 뉴욕 다우 154.91",
+          "title": "프랑스 레이노 비상재정·자본 환류 플랜 착수(11-01~07), 빈 중재 체코 남부 곡창·철도 상실(11-02), 일본 일·만·지 경제블록 선언(11-03) 및 뉴욕 다우 154.91 강세(11-07)",
+          "summary": "프랑스 레이노 비상재정·자본 환류 플랜 착수(1~7일)가 1938년 말~1939년 상반기 자본 환류와 군수 반등의 출발점이 되었고, 일본의 일·만·지 경제블록 선언(3일)은 미·일 경제 제재전의 서막이 되었으며 빈 중재 체코 남부 곡창·철도 상실(2일)과 뉴욕 다우 154.91 강세(7일)가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-01-05",
+          "anchor": "#evt-1938-11-01-05",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-007",
+          "date": "1938-11-05",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-05 · 영 RAF '빅커스 웰즐리' 11,520km 논스톱 신기록 및 영·독 중폭격기 분기",
+          "title": "영국 RAF '빅커스 웰즐리' 이집트→호주 11,520km 논스톱 세계 장거리 비행 신기록(11-05~07) 및 영·독 차세대 중폭격기 기술 분기(11-07)",
+          "summary": "11월 5~7일 영국 RAF 빅커스 웰즐리의 이집트→호주 11,520km 논스톱 세계 신기록이 반스 월리스의 지오데틱 항공공학을 세계에 각인시켰고, 7일 영·독 차세대 중폭격기 설계 분기는 1942~45년 연합군 전략폭격 우세의 기술적 초석이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-05-07",
+          "anchor": "#evt-1938-11-05-07",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-009",
+          "date": "1938-11-05",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-05 · 수데텐 NSDAP 통합·헝가리 접수, 팔레스타인 통행증 통제 및 중공 유격 전략",
+          "title": "수데텐 NSDAP 완전 통합(11-05)·헝가리 남부 슬로바키아 접수 개시(11-05~07), 팔레스타인 영국군 통행증 통제(11-01) 및 중공 적후 유격전 전략 확정(11-06)",
+          "summary": "수데텐 NSDAP 완전 통합(5일)·헝가리 남부 슬로바키아 접수(5~7일)와 팔레스타인 영국군 통행증 통제(1일)로 점령 고착·반군 위축이 뚜렷해진 가운데, 6일 중공 적후 유격전 전략 확정으로 1945년까지 일본군을 괴롭힐 농촌 저항망이 제도화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-05-09",
+          "anchor": "#evt-1938-11-05-09",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-008",
+          "date": "1938-11-07",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-07 · 폼 라트 저격 직후 헤센·카셀 선행 반유대 폭동, 즈봉신 억류 및 황허 21주차",
+          "title": "독일 폼 라트 저격 직후 헤센·카셀 선행 반유대 폭동 개시(11-07 밤), 즈봉신 국경 유대인 억류 참극, 빈 중재 할양지 난민·유대인 박해 및 중국 황허 21주차·우한/광저우 피난 참상",
+          "summary": "11월 7일 밤 폼 라트 저격 직후 헤센·카셀에서 시작된 선행 반유대 폭동과 4일 슬로바키아의 유대인 국경 추방·즈봉신 억류 참극은 중유럽 전역이 물리적 테러와 대량 추방 시대로 넘어갔음을 보여주었고, 중국 황허 21주차·우한/광저우 피난 참상도 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-07-08",
+          "anchor": "#evt-1938-11-07-08",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-010",
+          "date": "1938-11-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-07 · 괴벨스 전국 반유대 선동, 일본 '동아신질서' 심리전 및 영국 웰즐리 선전",
+          "title": "독일 괴벨스 폼 라트 저격 계기 전국 반유대 선동 개시(11-07), 일본 '동아신질서' 대중국 분열 심리전(11-03) 및 영국 웰즐리 장거리 비행 항공 선전(11-05~07)",
+          "summary": "11월 7~8일 괴벨스의 폼 라트 저격 계기 언론 선동이 9~10일 '수정의 밤' 대참극의 여론적 발화점이 되었고, 3일 일본의 동아신질서 대중국 분열 심리전은 12월 왕징웨이 이탈로 직결되었으며 영국의 웰즐리 비행 선전(5~7일)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-07-10",
+          "anchor": "#evt-1938-11-07-10",
+          "origin_part": "1938-11_part1",
+          "linked_issues": [
+            "ISS-427",
+            "ISS-428",
+            "ISS-429"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-11-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.11 W2",
+      "date_range": "1938-11-08 ~ 1938-11-14",
+      "start_date": "1938-11-08",
+      "end_date": "1938-11-14",
+      "label": "1938년 11월 2주",
+      "spine_title": "수정의 밤·창사 대화재·미 1만 기 증산",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "북미",
+        "스페인",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-11-018",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 11월 9~10일 독일 전역의 유대인 회당·상점을 파괴하고 3만 명을 강제수용소에 구금한 '수정의 밤' 대포그롬",
+        "search_keywords": [
+          "Kristallnacht November 1938 synagogue burning Germany",
+          "Changsha fire November 1938 China ruins",
+          "Otto Hahn Lise Meitner 1938 nuclear fission"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-11-014",
+          "date": "1938-11-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "미 중간선거 공화당 약진, 프랑스 레이노 비상법령 및 독일 반유대 경제 말소령",
+          "summary": "11월 8일 미국 중간선거의 공화당 대약진·'보수 연합' 부상으로 뉴딜 국내 입법이 종결되고 12일 프랑스 '레이노 비상법령'이 공포되면서 서방 양대 민주국이 전시·국방 체제로 우경 재편되었다. 같은 12일 독일 괴링의 '반유대 경제 말소령'이 독일 유대인의 경제적 생존 기반을 법적으로 완전히 말소했고, 10일 이탈리아 인종방위법 각의 승인과 11일 터키 이뇌뉘 취임도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-08-14",
+          "anchor": "#evt-1938-11-08-14",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-018",
+          "date": "1938-11-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "독일 '수정의 밤(Kristallnacht)' 대포그롬 및 중국 '창사 대화재' 민간 대참사",
+          "summary": "11월 9~10일 독일 전역에서 자행된 '수정의 밤(Kristallnacht)' 반유대 대포그롬과 3만 명 강제수용소 구금 참극은 독일 유대인 공동체를 물리적·경제적으로 궤멸시키며 전 세계에 나치 체제의 야만성을 폭로했다. 동아시아에서는 11월 12~13일 중국 '창사 대화재(文夕大火)'가 중일전쟁 중 중국 측이 자초한 최대 민간인 참사로 남았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-09-18",
+          "anchor": "#evt-1938-11-09-18",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-016",
+          "date": "1938-11-14",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군수산업·생산",
+          "title": "미국 '11·14 백악관 국방회의' 1만 기 항공 대증산 및 프랑스 주 40시간제 폐기",
+          "summary": "11월 14일 백악관 국방회의에서 루스벨트 대통령이 1만 기 항공 대증산을 선언하고, 앞서 12일 프랑스 레이노 법령이 군수공장 주 40시간제를 폐기했다. 두 조치는 미·불 양국이 1939~41년 전시 항공기 대량생산 경쟁에 본격 뛰어드는 결정적 산업 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-14-16",
+          "anchor": "#evt-1938-11-14-16",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-11-012",
+          "date": "1938-11-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "11-08 · 스페인 에브로 공화국 남안 교두보 붕괴·철수 및 헝가리 빈 중재 점령 완결",
+          "title": "스페인 에브로 전투 공화국 남안 교두보 최종 붕괴·철수 개시(11-08~14) 및 헝가리군 빈 중재 점령 완결(11-10~11)",
+          "summary": "11월 8~14일 에브로 남안 교두보 붕괴와 철수 개시로 스페인 공화국이 최후 기동 예비전력을 소진해 12월 카탈루냐 함락을 막을 수 없게 되었고, 10~11일 헝가리군의 점령 완결로 제1차 빈 중재의 군사적 이행이 마감되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-08-12",
+          "anchor": "#evt-1938-11-08-12",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-017",
+          "date": "1938-11-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-08 · 독일 한·슈트라스만 우라늄 논문·코펜하겐 한-마이트너 극비 회동(핵분열 직결)",
+          "title": "독일 오토 한·프리츠 슈트라스만 우라늄 중성자 조사 논문 투고(11-08) 및 코펜하겐 한-마이트너 극비 회동(11-13, 12월 핵분열 발견 직결) · 미국 항공 대량생산 공학 전환(11-14)",
+          "summary": "11월 8일 우라늄 중성자 조사 논문 투고에 이어 13일 코펜하겐에서 마이트너가 한에게 던진 과학적 의심은 12월 핵분열 발견과 맨해튼 프로젝트로 이어지는 핵시대의 직접 방아쇠가 되었고, 14일 미국은 항공 대량생산 공학 전환에 착수했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-08-17",
+          "anchor": "#evt-1938-11-08-17",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-019",
+          "date": "1938-11-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-09 · '수정의 밤' 이후 독일 저항 침묵·영국 '킨더트란스포르트' 태동 및 헝가리 군정",
+          "title": "'수정의 밤' 이후 독일 내부 저항의 침묵·영국 '킨더트란스포르트' 구출 운동 태동(11-10~14) 및 헝가리 남부 슬로바키아 군정 확립(11-10)",
+          "summary": "수정의 밤이 독일 국내 저항의 고립을 심화시킨 동시에 영국 '킨더트란스포르트'라는 대표적 반나치 인도주의 구출 운동(10~14일)을 탄생시켰으며, 10일에는 헝가리의 남부 슬로바키아 군정이 확립되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-09-19",
+          "anchor": "#evt-1938-11-09-19",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-020",
+          "date": "1938-11-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-10 · 히틀러 언론인 400명 '전쟁 심리 전환' 극비 연설, 수정의 밤 역풍 및 창사 오보",
+          "title": "히틀러 11-10 언론인 400명 대상 '전쟁 심리 전환' 극비 연설, 괴벨스 '수정의 밤' 선전 역풍(11-09~11) 및 중국 창사 오보 참극(11-12~14)",
+          "summary": "11월 10일 히틀러의 언론인 비밀 연설이 1939년 폴란드 침공을 향한 독일 국내 심리 동원의 신호탄이 된 반면, 수정의 밤에 대한 영·미 언론의 충격 보도는 서방 대중을 대독 항전 의지로 완전히 돌려놓았고 12~14일 중국에서는 창사 오보 참극이 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-10-20",
+          "anchor": "#evt-1938-11-10-20",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-011",
+          "date": "1938-11-11",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "11-11 · 일본 제11군 후난 '웨양' 함락, 신창허 장기 대치 및 '창사 대화재' 오판",
+          "title": "중일전쟁 일본 제11군 후난 '웨양(岳陽)' 함락(11-11), 신창허(新墻河) 장기 대치선 고착 및 '창사 대화재' 초토화 오판(11-12~13)",
+          "summary": "11월 11일 일본 제11군의 웨양 점령으로 중일전쟁 화중 전선이 신창허 대치 국면에 진입했고, 12~13일 창사 대화재 초토화 오판은 중국 국민정부의 민심과 지휘 체계에 막대한 타격을 주었으나 창사 자체는 1944년까지 중국군이 계속 사수했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-11-11",
+          "anchor": "#evt-1938-11-11-11",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-015",
+          "date": "1938-11-12",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-12 · 뉴욕 다우 연중 최고 158.41, 독일 유대인 10억 RM 강탈 및 프랑스 금 재평가",
+          "title": "뉴욕 다우존스 1938년 최고치 158.41 달성(11-12), 독일 유대인 10억 RM 강탈·강제 아리아화(11-12) 및 프랑스 금 재평가·자본 환류 전환(11-12)",
+          "summary": "11월 12일 뉴욕 다우존스가 1938년 최고치 158.41을 달성한 가운데, 독일은 유대인 10억 RM 강탈·강제 아리아화로 군비 재정 고갈을 일시 메웠고 프랑스는 금 재평가·자본 환류 전환으로 개전 전 마지막 금융 안정 기반을 마련했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-12-15",
+          "anchor": "#evt-1938-11-12-15",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-431",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-013",
+          "date": "1938-11-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "11-14 · 미 '수정의 밤' 항의 주독 대사 소환, 영 우드헤드 보고서 및 아타튀르크 서거",
+          "title": "미국 '수정의 밤' 항의 주독 대사 휴 윌슨 소환(11-14), 영국 '우드헤드 보고서' 팔레스타인 분할 포기(11-09), 터키 아타튀르크 서거·이뇌뉘 승계(11-10~11) 및 일본 양쯔강 개방 거부(11-14)",
+          "summary": "11월 14일 미국의 주독 대사 휴 윌슨 소환은 서방 주요국이 나치 독일을 정상적 외교 상대로 인정하기 어렵다는 첫 공식 외교 제재가 되었고, 9일 영국 우드헤드 보고서의 팔레스타인 분할 포기는 친아랍 전환을 예고했으며 터키 아타튀르크 서거(10일)와 일본의 양쯔강 개방 거부(14일)가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-14-13",
+          "anchor": "#evt-1938-11-14-13",
+          "origin_part": "1938-11_part2",
+          "linked_issues": [
+            "ISS-430",
+            "ISS-432"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-11-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.11 W3",
+      "date_range": "1938-11-15 ~ 1938-11-21",
+      "start_date": "1938-11-15",
+      "end_date": "1938-11-21",
+      "label": "1938년 11월 3주",
+      "spine_title": "에브로 종결·소련 대공포 중단·영미 협정",
+      "theaters": [
+        "스페인",
+        "소련",
+        "유럽",
+        "북미",
+        "동아시아",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-11-021",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 11월 15~16일 115일간의 최대 혈전 끝에 공화국군의 패퇴로 종결된 스페인 내전 에브로 전투",
+        "search_keywords": [
+          "Battle of the Ebro November 1938 Spanish Civil War",
+          "Anglo-American Trade Agreement Washington November 17 1938",
+          "Kindertransport Jewish children UK 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-11-021",
+          "date": "1938-11-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 '에브로 전투' 115일 만에 공화국 패퇴·종결 및 신창허 대치·창사 처형",
+          "summary": "11월 15~16일 115일간 이어진 스페인 내전 최대 결전 '에브로 전투'가 공화국군의 패퇴로 종결되면서 스페인 제2공화국의 군사적 패망이 돌이킬 수 없는 기정사실이 되었다. 동아시아에서는 20일 창사 대화재 책임자 처형 속에 신창허 대치선을 축으로 한 장기 지구전 국면에 완전 진입했고, 팔레스타인에서는 영국군 지방 소탕전이 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-15-21",
+          "anchor": "#evt-1938-11-15-21",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-022",
+          "date": "1938-11-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·미·캐나다 상호호혜무역협정 조인, 영·이 협정 발효 및 미·독/미·일/독·폴 파국",
+          "summary": "11월 16일 영·이 '부활절 협정'이 공식 발효되고 17일 영·미·캐나다 상호호혜무역협정이 조인되면서 대서양 민주 연대가 통상협정으로 첫 공식 결속을 이루었다. 동시에 18일 독일의 주미 대사 소환과 일본의 문호개방 부인 회신, 19일 독·폴 2차 베를린 회담이 잇따르며 미·독, 미·일, 독·폴 3대 전선의 외교적 파국 궤도가 선명히 확정되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-16-22",
+          "anchor": "#evt-1938-11-16-22",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-023",
+          "date": "1938-11-17",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "소련 '대공포' 공식 중단 결의, 이탈리아 인종방위법 서명 및 영·불 뮌헨 후폭풍",
+          "summary": "11월 17일 소련이 '대공포(Great Terror)' 공식 중단 합동 결의를 채택하면서 1939년 이후 붉은군대와 산업 체제의 최소 안정화가 가능해졌고, 같은 날 이탈리아에서는 국왕이 인종방위법에 서명했다. 서방에서는 영국 브리지워터 보궐선거 반유화 승리(17일)·하원 킨더트란스포르트 승인(21일)과 프랑스 CGT 총파업 결의(17일)로 뮌헨 후폭풍이 정점에 달했으며, 19일 체코는 연방 자치헌법을 통과시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-17-23",
+          "anchor": "#evt-1938-11-17-23",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-11-027",
+          "date": "1938-11-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-15 · 독 유대인 공립학교 추방·사회부조 박탈, 이 인종방위법 및 소련 대공포 결산",
+          "title": "독일 유대인 공립학교 전면 추방(11-15)·공적 사회부조 박탈(11-19)·수용소 3만 명 고문, 이탈리아 인종방위법 공포(11-17), 소련 대공포 중단 결산(11-17) 및 중국 창사 이재민·황허 23주차 참상",
+          "summary": "독일의 유대인 공립학교 전면 추방(15일)·공적 사회부조 박탈(19일)·수용소 3만 명 고문과 이탈리아 인종방위법 공포(17일)가 중·남부 유럽 유대인을 완전한 법외 무권리 상태로 전락시켰고, 17일 소련 대공포 중단 결산과 중국 창사 이재민·황허 23주차 참상이 겹쳤다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-15-27",
+          "anchor": "#evt-1938-11-15-27",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-029",
+          "date": "1938-11-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-15 · 루스벨트 수정의 밤 공개 규탄·미·독 선전전 격화 및 영·미 연대·창사 수습 선전",
+          "title": "루스벨트 11-15 수정의 밤 공개 규탄·미·독 선전전 격화(11-15~18), 영·미 통상협정 대서양 민주 연대 선전(11-17) 및 중국 창사 민심 수습 선전(11-16~20)",
+          "summary": "11월 15~18일 루스벨트의 수정의 밤 공개 규탄과 미·독 선전 충돌로 나치 독일이 미국 여론 속에서 완전히 고립되었고, 17일 영·미 통상협정 민주 연대 선전과 16~20일 중국 창사 민심 수습 선전이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-15-29",
+          "anchor": "#evt-1938-11-15-29",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-024",
+          "date": "1938-11-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-17 · 영·미·캐나다 무역협정 조인, 프랑스 자본 환류 반전 및 파운드 $4.69 약세",
+          "title": "영·미·캐나다 상호호혜무역협정 조인(11-17), 프랑스 자본 환류 반전·런던 파운드 $4.69~$4.72 약세 및 뉴욕 다우 150~155선 조정(11-15~21)",
+          "summary": "영·미·캐나다 상호호혜무역협정이 대서양 경제 동맹의 제도적 토대를 놓았고 프랑스 자본 환류 반전이 1939년 재군비 재정 여력을 극적으로 회복시킨 가운데, 런던 파운드 약세($4.69~$4.72)와 뉴욕 다우 150~155선 조정이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-17-24",
+          "anchor": "#evt-1938-11-17-24",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-434",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-025",
+          "date": "1938-11-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-18 · 독일 괴링 '제국국방평의회 1차 총회' 군비 점검 및 미 항공·불 노사 대치",
+          "title": "독일 괴링 '제국국방평의회 제1차 총회' 총력 군비 점검(11-18), 미국 11-14 후속 항공 증강 실무 편성 및 프랑스 군수공장 노사 대치 격화(11-15~21)",
+          "summary": "11월 18일 독일 제국국방평의회 제1차 총회가 독일 전시경제의 자원·재정 한계점을 노출시켰고, 미국이 11·14 후속 항공 증강 실무 편성에 나선 가운데 프랑스는 군수공장 노사 대치 격화로 11월 말 총파업 분쇄 문턱에 섰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-18-25",
+          "anchor": "#evt-1938-11-18-25",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-026",
+          "date": "1938-11-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-18 · 한·슈트라스만 우라늄 논문 《자연과학》 게재 및 바륨-라듐 정밀 분별결정 착수",
+          "title": "오토 한·프리츠 슈트라스만 우라늄 중성자 논문 《자연과학》 공식 게재(11-18) 및 바륨-라듐 정밀 분별결정 검증 착수(핵분열 발견 4주 전)",
+          "summary": "11월 18일 오토 한·프리츠 슈트라스만의 우라늄 중성자 논문 게재 직후 베를린에서 시작된 바륨-라듐 분별결정 재검증 실험은 인류를 핵무기와 원자력 시대로 이끈 12월 17일 핵분열 발견의 직접 전단계가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-18-26",
+          "anchor": "#evt-1938-11-18-26",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-028",
+          "date": "1938-11-21",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-21 · 영국 하원 '킨더트란스포르트' 승인 및 독일 율리우스 폰 얀 목사 규탄 설교",
+          "title": "영국 하원 '킨더트란스포르트' 유대인 아동 구출 승인(11-21) 및 독일 율리우스 폰 얀 목사 수정의 밤 공개 규탄 저항 설교(11-16)",
+          "summary": "11월 21일 영국 하원의 킨더트란스포르트 승인은 나치 박해에 맞선 2차 대전 직전 가장 성공적인 서방 인도주의 구출 작전이 되었고, 16일 독일 율리우스 폰 얀 목사의 수정의 밤 공개 규탄 설교는 침묵하던 독일 교회사 속 희귀한 도덕적 저항으로 남았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-21-28",
+          "anchor": "#evt-1938-11-21-28",
+          "origin_part": "1938-11_part3",
+          "linked_issues": [
+            "ISS-433",
+            "ISS-435"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-11-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.11 W4",
+      "date_range": "1938-11-22 ~ 1938-11-30",
+      "start_date": "1938-11-22",
+      "end_date": "1938-11-30",
+      "label": "1938년 11월 4주",
+      "spine_title": "단치히 기습 지령·베리야 취임·불 총파업",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "소련",
+        "스페인",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-11-030",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 11월 24일 독일 OKW의 단치히 기습 점령 보충 지령 및 30일 이탈리아 의회의 반프랑스 영토 도발·프랑스 총파업 분쇄",
+        "search_keywords": [
+          "Danzig Gdansk Free City 1938 Germany Poland",
+          "Lavrentiy Beria NKVD 1938 Soviet Union",
+          "French general strike November 30 1938 Daladier"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-11-031",
+          "date": "1938-11-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·불 파리 회담, 이탈리아 반프랑스 영토 도발 및 일본 어전회의 '일지신관계'",
+          "summary": "11월 23~24일 영·불 파리 정상회담, 25일 독·일 문화협정, 26일 소·폴 불가침 재확인에 이어 30일 이탈리아 의회에서 반프랑스 영토 시위가 터지며 지중해 유화 환상이 산산조각 났다. 같은 30일 일본 어전회의는 '일지신관계 조정방침'을 의결하며 중국 내 친일 괴뢰정권 수립 공작을 공식 국가 정책으로 확정했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-23-31",
+          "anchor": "#evt-1938-11-23-31",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-030",
+          "date": "1938-11-24",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 OKW '단치히 기습 점령' 보충 지령, 중국 '난웨 군사회의' 및 카탈루냐 집결",
+          "summary": "11월 24일 독일 국방군 최고사령부(OKW)가 '단치히 기습 점령' 보충 지령을 하달하며 대폴란드 군사 대비의 출발점을 열었다. 동아시아에서는 25~28일 중국 '제1차 난웨 군사회의'가 1939~45년 7년 장기 항전의 전략적·조직적 청사진을 완성했고, 스페인에서는 국민파가 카탈루냐 공세를 위한 재집결에 들어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-24-30",
+          "anchor": "#evt-1938-11-24-30",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-032",
+          "date": "1938-11-25",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "소련 베리야 NKVD 취임, 프랑스 총파업 분쇄, 코드레아누 처형 및 체코 하하 선출",
+          "summary": "11월 25일 소련 라브렌티 베리야의 NKVD 인민위원 취임과 30일 체코 에밀 하하 대통령 선출로 1939년 대격변의 최종 무대가 갖춰졌고, 29~30일 루마니아에서는 코드레아누가 처형되었다. 프랑스에서는 24~30일 달라디에가 전국 총파업을 완승 분쇄하며 1939년 재군비 생산 정상화를 가능케 했으나 깊은 좌우 사회 균열을 남겼다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-25-32",
+          "anchor": "#evt-1938-11-25-32",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-437"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-11-035",
+          "date": "1938-11-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "11-22 · 한·슈트라스만 '지시약 분별결정' 핵분열 직전 검증 및 독 Bf 109E 양산 전환",
+          "title": "한·슈트라스만 베를린 '지시약 분별결정' 핵분열 직전 정밀 검증 착수(11-22~30) 및 독일 Bf 109E 연료분사 전투기 양산 전환",
+          "summary": "11월 22~30일 베를린의 지시약 분별결정 실험 설계가 12월 핵분열 발견의 결정적 실험 수단이 되었고, 독일 Bf 109E 직접 연료분사 전투기 양산 전환은 1939~40년 독일 공군의 전술적 우세를 열어 주었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-22-35",
+          "anchor": "#evt-1938-11-22-35",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-437"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-036",
+          "date": "1938-11-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "11-23 · 독일 '유대인 통행 제한령(Judenbann)', 루마니아 초법 처형 및 중국 혹한 참상",
+          "title": "독일 '유대인 통행 제한령(Judenbann)'(11-28)·강제 청산 시행(11-23), 루마니아 철위대 14명 초법 처형(11-29~30) 및 중국 황허 24주차·창사 이재민 혹한 참상",
+          "summary": "11월 23일 강제 청산 시행과 28일 유대인 통행 제한령(Judenbann)은 독일 유대인을 사실상 '보이지 않는 게토'에 가두는 전단계가 되었고, 29~30일 루마니아 철위대 14명 초법 처형과 중국 황허 24주차·창사 이재민 혹한 참상이 겹치며 11월은 전간기 인권 참사의 정점으로 기록되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-23-36",
+          "anchor": "#evt-1938-11-23-36",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-034",
+          "date": "1938-11-24",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "11-24 · 프랑스 르노 진압 군수 주 45~48시간 관철, 독 해군 'Z 계획' 및 이창 막바지",
+          "title": "프랑스 르노 공장 진압·총파업 분쇄로 군수 주 45~48시간 체제 관철(11-24~30), 독일 해군 'Z 계획' 초안 구체화 및 중국 이창 대철퇴 막바지",
+          "summary": "프랑스가 르노 공장 진압·총파업 분쇄(24~30일)로 1939년 전시 군수 증산의 마지막 정치적 장애물을 제거한 반면, 독일은 공군 5배 확장과 해군 'Z 계획' 초안 구체화라는 동시 과부하를 떠안게 되었고 중국 이창 대철퇴는 막바지에 접어들었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-24-34",
+          "anchor": "#evt-1938-11-24-34",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-037",
+          "date": "1938-11-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "11-25 · 중국 난웨 적후 유격전구·훈련반 창설 및 '킨더트란스포르트' 첫 수송단 편성",
+          "title": "중국 난웨 회의 적후 유격전구·국공 합작 유격훈련반 창설 확정(11-25~28) 및 '킨더트란스포르트' 첫 구출 수송단 편성(11-22~30)",
+          "summary": "11월 25~28일 중국 난웨 회의의 적후 유격전구·국공 합작 유격훈련반 창설 확정과 22~30일 영국 킨더트란스포르트 첫 구출 수송단 편성은 1938년 11월의 암흑 속에서도 조직적 저항과 인도주의 연대가 살아 있음을 입증했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-25-37",
+          "anchor": "#evt-1938-11-25-37",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436",
+            "ISS-437"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-038",
+          "date": "1938-11-30",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "11-30 · 이탈리아 의회 도발 역풍, 일본 '중광당 비밀 공작' 추인 및 불 총파업 라디오",
+          "title": "이탈리아 11-30 의회 반프랑스 영토 연출 시위 역풍, 일본 '중광당(重光堂) 비밀 공작' 어전회의 추인(11-30, 왕징웨이 이탈 직결) 및 프랑스 달라디에 총파업 저지 라디오 선전",
+          "summary": "11월 30일 로마 의회의 반프랑스 영토 연출 시위가 영·불 결속을 촉진한 선전 자충수가 되었고, 같은 날 일본 어전회의의 '중광당 비밀 공작' 추인은 12월 왕징웨이 이탈과 중국 국민당 내부 대분열의 방아쇠를 당겼으며 프랑스 달라디에는 총파업 저지 라디오 선전을 펼쳤다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-30-38",
+          "anchor": "#evt-1938-11-30-38",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436",
+            "ISS-438"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-11-033",
+          "date": "1938-11-30",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "11-30 · 프랑스 총파업 분쇄발 자본 환류 급반등, 뉴욕 다우 149.82 및 파운드 5년 최저권",
+          "title": "프랑스 11-30 총파업 분쇄 직후 자본 환류 급반등, 뉴욕 다우 149.82(-1.3%) 월말 조정 마감 및 런던 파운드 5년 최저권($4.62~$4.68) 압박",
+          "summary": "11월 말 금융 지형은 프랑스 총파업 분쇄 직후의 극적 자본 환류, 뉴욕 다우 149.82(-1.3%) 조정 속 미국 달러·금 패권 지속, 런던 파운드의 5년 최저권($4.62~$4.68) 압박이라는 3국 간 명암을 선명히 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-11.md#evt-1938-11-30-33",
+          "anchor": "#evt-1938-11-30-33",
+          "origin_part": "1938-11_part4",
+          "linked_issues": [
+            "ISS-436",
+            "ISS-438"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

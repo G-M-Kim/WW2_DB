@@ -1,0 +1,928 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-07",
+  "doc_path": "content/track_a_timeline/1938/1938-07.md",
+  "source_digest_sha256": "68512d363d896c25",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 40,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 40,
+    "tier3_count": 12,
+    "tier2_count": 16,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-07-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.07 W1",
+      "date_range": "1938-07-01 ~ 1938-07-07",
+      "start_date": "1938-07-01",
+      "end_date": "1938-07-07",
+      "label": "1938년 7월 1주",
+      "spine_title": "에비앙 회의·후커우 함락·장고봉 도화선",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "중동",
+        "북미",
+        "소련"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-07-003",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 7월 6일 유럽 유대인 난민 수용을 사실상 거부하며 개막한 프랑스 에비앙 32개국 난민 국제회의",
+        "search_keywords": [
+          "Evian Conference July 1938 Hotel Royal refugees",
+          "Battle of Wuhan Hukou Yangtze River July 1938",
+          "LNER Class A4 4468 Mallard July 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-07-003",
+          "date": "1938-07-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "프랑스 에비앙 32개국 난민 회의 수용 거부, 영·독 외채협정 및 독일 고문단 철수",
+          "summary": "7월 6일 개막한 프랑스 에비앙 32개국 '난민 국제회의'에서 각국이 수용을 거부하면서 유럽 유대인들에게 세계의 문이 닫혀 있음을 드러낸 결정적 분기점이 되었다. 같은 주간 영·독 외채협정 조인(1일), 불·터키 알렉산드레타 조약(4일), 런던 불간섭위원회(NIC) '영국 플랜' 채택(5일), 독일 군사고문단의 중국 철수(5일)가 잇따르며 서방 민주주의 진영의 연속 양보 외교 지형이 압축적으로 드러났다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-01-03",
+          "anchor": "#evt-1938-07-01-03",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-001",
+          "date": "1938-07-04",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 장강 '후커우' 함락·우한 공략 전투서열 발령 및 소·만 '장고봉' 도화선",
+          "summary": "7월 4일 일본군이 장강 요충 후커우를 함락하고 대본영이 우한 공략용 제11군·제2군 전투서열을 발령하면서, 중일전쟁 7·7 항전 1주년(7일)을 기점으로 우한 전역이 본격 대규모 회전체계 단계에 진입했다. 한편 7월 6일 소·만 국경 장고봉(하산 호) 일대의 정찰과 긴장 고조는 극동 소·일 무력 충돌의 직접적 시발점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-04-01",
+          "anchor": "#evt-1938-07-04-01",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-380"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-008",
+          "date": "1938-07-06",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "독일 영업법 유대인 생계 박탈·에비앙 차단, 하이파 시장 테러 및 한신 대수해",
+          "summary": "7월 6일 독일 '제국 영업법' 개정으로 유대인 생계 박탈이 확대된 날 에비앙 회의의 탈출로마저 막히면서 홀로코스트 전야 유대인의 고립이 한층 심화되었다. 같은 날 팔레스타인 하이파 아랍 시장 폭탄 테러는 민간인 대상 무차별 폭탄 테러 시대의 비극적 전환점이 되었고, 일본 본토에서는 3~5일 한신 대수해가 발생했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-06-08",
+          "anchor": "#evt-1938-07-06-08",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-380",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-07-005",
+          "date": "1938-07-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-01 · 독 노동 징발·일 순면 민수 금지 발효 및 미 FY1939·증시 138선 안착",
+          "title": "독일 노동 강제징발·일본 순면 민수 금지 동시 발효(07-01), 미국 FY1939 개시·뉴욕 증시 138선 안착(07-01~07) 및 영·독 외채 조인(07-01)",
+          "summary": "7월 1일 독일의 노동 강제징발과 일본의 순면 민수 금지가 동시 발효되고 영·독 외채가 조인된 반면, 미국은 FY1939 개시와 뉴욕 증시 138선 안착으로 추축권의 강제 통제와 미국의 경기 회복 간 거시경제 분기가 선명해졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-01-05",
+          "anchor": "#evt-1938-07-01-05",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-006",
+          "date": "1938-07-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-01 · 독 서부방벽 강제 징발, 미 제2차 빈슨법 집행 및 일본 한신 대수해 타격",
+          "title": "독일 일반 노동의무령 발효 서부방벽 대규모 징발 개시(07-01), 미국 FY1939 제2차 빈슨법 예산 집행 개시(07-01) 및 일본 한신 대수해 고베 조선·철도망 타격(07-03~05)",
+          "summary": "독일이 일반 노동의무령 발효(1일)로 서부방벽 공정을 밀어붙이고 미국이 제2차 빈슨법 예산 집행에 착수한 가운데, 일본은 3~5일 한신 대수해로 고베 조선·철도망이 타격을 입어 우한 전역 소모전과 겹친 물류 압박이 커졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-01-06",
+          "anchor": "#evt-1938-07-01-06",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-004",
+          "date": "1938-07-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-03 · 중국 국민참정회 한커우 개막(07-06) 및 미 루스벨트 게티즈버그 연설·유세",
+          "title": "중국 제1기 '국민참정회' 한커우 개막(07-06), 미국 루스벨트 게티즈버그 75주년 연설(07-03) 및 대륙 횡단 '숙청' 유세 출발(07-07)",
+          "summary": "7월 6일 한커우 제1기 국민참정회 개막이 우한 결전을 앞둔 제2차 국공합작의 제도적 정점을 이루었고, 루스벨트의 게티즈버그 75주년 연설(3일)과 대륙 횡단 '숙청' 유세 출발(7일)은 뉴딜 재편과 반전체주의 메시지가 교차한 하반기 미국 정국을 열었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-03-04",
+          "anchor": "#evt-1938-07-03-04",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-007",
+          "date": "1938-07-03",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "07-03 · 영국 '말라드' 126mph 세계 최고속도 수립 및 '체인 홈' 레이더망 확충",
+          "title": "영국 유선형 증기기관차 '말라드(Mallard)' 세계 최고속도 126mph 수립(07-03) 및 영국 '체인 홈' 레이더망 1938년 여름 가동 확충(07-01~07)",
+          "summary": "7월 3일 유선형 증기기관차 말라드호가 시속 126마일 기록으로 영국 기계공학의 정점을 입증했고, 같은 주간 가동이 확충된 체인 홈 레이더망은 1940년 영국 본토 항공전 승리의 결정적 기술 자산으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-03-07",
+          "anchor": "#evt-1938-07-03-07",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-002",
+          "date": "1938-07-05",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "07-05 · 스페인 국민파 XYZ선 총공세 재개 및 터키군 알렉산드레타(하타이) 진주",
+          "title": "스페인 내전 국민파 '레반테 공세' XYZ 방어선 정면 총공세 재개(07-05~07) 및 터키군 알렉산드레타(하타이) 진주(07-05)",
+          "summary": "7월 5~7일 스페인 국민파의 레반테 재공세가 XYZ 방어선에 발목 잡히며 발렌시아 조기 점령 구상이 차질을 빚었고, 5일 터키군의 알렉산드레타 진주는 동지중해 안보 협력의 대가로 시리아 영토 분할을 기정사실화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-05-02",
+          "anchor": "#evt-1938-07-05-02",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-380"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-009",
+          "date": "1938-07-06",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-06 · 팔레스타인 하이파 테러발 전역 충돌·영 해군 진압 및 항전 1주년 중국 저항",
+          "title": "팔레스타인 하이파 테러발 전역 유혈 충돌·영국 해군 육전 진압(07-06~07), 항전 1주년 중국 적후 저항(07-07) 및 시리아 알렉산드레타 양보 항의",
+          "summary": "하이파 테러 직후 팔레스타인 전역의 삼각 유혈 충돌(6~7일)로 영국이 정규군·해군 자산을 중동 치안에 묶어두게 되었고, 중국 적후 저항 근거지는 항전 1주년(7일)을 기점으로 화북·화중 전역에 뿌리내렸으며 시리아에서는 알렉산드레타 양보 항의가 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-06-09",
+          "anchor": "#evt-1938-07-06-09",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-380",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-010",
+          "date": "1938-07-06",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-06 · 일본군 소련 장고봉 암호 해독, 나치 에비앙 조롱 선전 및 7·7 여론전",
+          "title": "일본군 소련 장고봉 암호 전보 해독(07-06), 나치의 에비앙 회의 서방 위선 조롱 선전(07-06~07) 및 중·일 7·7 1주년 여론전(07-07)",
+          "summary": "7월 6일 소련 장고봉 암호 전보 해독과 류시코프 첩보의 결합이 7월 말 일본군의 강경 대응을 촉발했고, 에비앙 회의의 무력함을 조롱한 나치 선전(6~7일)은 서방 불개입 확신을 굳혔으며 중·일 7·7 1주년 여론전(7일)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-06-10",
+          "anchor": "#evt-1938-07-06-10",
+          "origin_part": "1938-07_part1",
+          "linked_issues": [
+            "ISS-379",
+            "ISS-380",
+            "ISS-381"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-07-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.07 W2",
+      "date_range": "1938-07-08 ~ 1938-07-14",
+      "start_date": "1938-07-08",
+      "end_date": "1938-07-14",
+      "label": "1938년 7월 2주",
+      "spine_title": "장고봉 점거·이탈리아 인종 선언·에비앙",
+      "theaters": [
+        "소련",
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-07-011",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 7월 9~11일 소련군의 하산 호 장고봉 진지 구축·실효 점거로 촉발된 극동 소·일 국경 위기",
+        "search_keywords": [
+          "Battle of Lake Khasan Changkufeng July 1938 Soviet",
+          "Manifesto of Race Manifesto della razza Italy 1938",
+          "Howard Hughes Lockheed 14 world flight July 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-07-012",
+          "date": "1938-07-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 국민파 누레스·사리온 점령 및 공화국 'XYZ 방어선' 정면 혈전 돌입",
+          "summary": "7월 8일 누레스와 13일 사리온을 점령한 스페인 국민파가 공화국의 'XYZ 방어선' 정면 혈전에 돌입했다. 국민파가 발렌시아 북방 방어선 소모전에 발목이 잡히면서, 불과 열흘 남짓 뒤인 7월 25일 카탈루냐 공화국 에브로군의 기습 도하 대반격을 허용하는 결정적 전략 틈새가 열렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-08-12",
+          "anchor": "#evt-1938-07-08-12",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-383"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-011",
+          "date": "1938-07-09",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "소련군 하산 호 '장고봉' 실효 점거 및 중일전쟁 주장 동방 소해·우한 대공습",
+          "summary": "7월 9~11일 소련군이 하산 호 서안 장고봉에 진지를 구축하고 실효 점거하면서 우한 결전을 앞둔 일본군에 북방 소·만 국경 양면 위기를 안겼다. 같은 주간 화중에서는 일본 제11군이 장강 주장 동방 소해와 12일 우한 대공습을 전개하며 7월 하순 주장 상륙 점령(26일)의 발판을 다졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-09-11",
+          "anchor": "#evt-1938-07-09-11",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-383"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-013",
+          "date": "1938-07-14",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "에비앙 회의 수용 무산 최종 결의, 이탈리아 '인종 선언' 공표 및 장고봉 외교 위기",
+          "summary": "7월 14일 에비앙 32개국 난민 회의가 IGCR 설치만 합의한 채 유대인 수용 무산으로 귀결되고, 같은 날 이탈리아가 '인종 선언'을 공표하면서 유럽 유대인의 국제적 고립과 추축국 이념 결속이 동시에 확정되었다. 앞서 12일 프랑스 달라디에가 대체코 조약 준수를 천명한 가운데, 극동에서는 소·일 장고봉 국경 외교 결렬과 무력 충돌의 초읽기가 시작되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-14-13",
+          "anchor": "#evt-1938-07-14-13",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-384"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-07-014",
+          "date": "1938-07-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-08 · 중국 국민참정회 결의, 영 샌디스 특권 판정 및 독 베크 집단 저항 구상",
+          "title": "중국 국민참정회 《항전건국강령》 결의(07-08~14), 미국 루스벨트 대륙 횡단 '숙청' 유세(07-08~14), 영국 하원 샌디스 특권 침해 결론(07-11~14) 및 독일 베크 참모총장 집단 저항 구상",
+          "summary": "중국 국민참정회의 《항전건국강령》 결의가 우한 결전 거국 체제를 다졌고 영국 하원 샌디스 특권 침해 결론(11~14일)이 의회의 재군비 감시권을 지켜냈으며, 독일 베크 참모총장의 저항 구상은 8월 사임과 9월 군부 쿠데타 음모로 이어졌고 미국에서는 루스벨트 '숙청' 유세가 계속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-08-14",
+          "anchor": "#evt-1938-07-08-14",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-383"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-015",
+          "date": "1938-07-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-08 · 일본 '1940 도쿄·삿포로 올림픽 반납' 내부 확정, 미 증시 안착 및 독 병목",
+          "title": "일본 '1940년 도쿄·삿포로 올림픽 반납' 내부 확정(군수 물자 전용), 미국 월가 136~138선 안착 및 독일 강제 징발·철도 병목 심화(07-08~14)",
+          "summary": "일본의 군수 물자 전용을 위한 1940년 올림픽 반납 내부 확정은 장기 총력전이 평시 국제 행사 수행 능력마저 소진시켰음을 드러냈고, 독일의 강제 징발·철도 병목이 심화된 반면 미국 월가는 136~138선에 안착하며 완연한 회복 국면에 자리 잡았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-08-15",
+          "anchor": "#evt-1938-07-08-15",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-383"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-019",
+          "date": "1938-07-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-08 · 팔레스타인 하이파 후속 삼각 충돌·영국군 증파 준비 및 수데텐·중국 저항",
+          "title": "팔레스타인 하이파 테러 후속 삼각 유혈 충돌·영국군 증파 준비(07-08~14) 및 수데텐·중국 적후 저항 지속",
+          "summary": "팔레스타인의 치안 붕괴로 영국이 유럽 체코 위기 고조기에 본토·지중해 핵심 정규군을 중동 진압전에 대거 분산 투입할 준비에 나섰으며, 체코 수데텐과 중국 적후 저항도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-08-19",
+          "anchor": "#evt-1938-07-08-19",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-383"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-016",
+          "date": "1938-07-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-10 · 하워드 휴즈 록히드 14 세계일주발 미 항공 수출 신뢰 폭증 및 일·독 자재 집중",
+          "title": "하워드 휴즈 '록히드 14' 세계일주 성공에 따른 미국 항공산업 수출·양산 신뢰도 폭증(07-10~14) 및 일·독 전시 자재/인력 집중",
+          "summary": "7월 10~14일 하워드 휴즈의 록히드 14 세계일주 성공이 미국 민간·군수 겸용 항공기 신뢰도를 폭증시켜 서방 연합국 항공 조달의 핵심 기지로 자리매김했고, 일·독은 평시 자원을 깎아 군수 공정에 투입하는 소모적 동원을 심화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-10-16",
+          "anchor": "#evt-1938-07-10-16",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-384"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-017",
+          "date": "1938-07-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "07-10 · 하워드 휴즈 '3일 19시간 세계일주' 항법 실증 및 미 태평양 함대 대사열",
+          "title": "하워드 휴즈 '3일 19시간 세계일주 비행' 장거리 통합 항법·항공전자 기술 실증(07-10~14) 및 미 태평양 함대 샌프란시스코 대사열(07-14)",
+          "summary": "하워드 휴즈의 장거리 통합 항법·항공전자 기술 실증이 2차 대전기 연합군 장거리 항공·통신·관제 기술의 실용적 우위를 입증했고, 14일에는 미 태평양 함대의 샌프란시스코 대사열이 열렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-10-17",
+          "anchor": "#evt-1938-07-10-17",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-384"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-020",
+          "date": "1938-07-13",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-13 · 도쿄 '류시코프 대장 망명' 공개 기자회견, 이탈리아 인종 선전 및 휴즈 홍보",
+          "title": "도쿄 '겐리히 류시코프 대장 망명' 전 세계 공식 공개 기자회견(07-13), 이탈리아 '인종 선언' 언론 선전(07-14) 및 하워드 휴즈 세계일주 홍보전(07-14)",
+          "summary": "7월 13일 도쿄의 류시코프 공개 폭로 기자회견이 소·일 장고봉 대치를 심리적·외교적 정면충돌로 몰아넣는 기폭제가 되었고, 14일 이탈리아 '인종 선언' 언론 선전은 독일과의 반유대 공조를 굳혔으며 하워드 휴즈 세계일주 홍보전도 펼쳐졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-13-20",
+          "anchor": "#evt-1938-07-13-20",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-384"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-018",
+          "date": "1938-07-14",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-14 · 이탈리아 '인종 선언' 반유대 박해 개막, 에비앙 문호 폐쇄 및 우한·황허 참상",
+          "title": "이탈리아 파시스트 '인종 선언' 반유대 박해 개막(07-14), 에비앙 회의 난민 문호 폐쇄 확정(07-14), 우한 7·12 공습 및 황허 대홍수 5주차 참상(07-08~14)",
+          "summary": "7월 14일 이탈리아 파시스트 인종 선언과 에비앙 회의 문호 폐쇄 확정이 유럽 대륙 전역의 반유대 국가 박해 확산 신호탄이 되었고, 동아시아의 우한 7·12 공습과 황허 대홍수 5주차 참사는 전시 민간인 고통을 극대화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-14-18",
+          "anchor": "#evt-1938-07-14-18",
+          "origin_part": "1938-07_part2",
+          "linked_issues": [
+            "ISS-382",
+            "ISS-384"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-07-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.07 W3",
+      "date_range": "1938-07-15 ~ 1938-07-21",
+      "start_date": "1938-07-15",
+      "end_date": "1938-07-21",
+      "label": "1938년 7월 3주",
+      "spine_title": "런시먼 사절단 합의·도쿄 올림픽 반납",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "소련",
+        "북미",
+        "중남미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-07-023",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 7월 20일 영·불 파리 정상회담의 체코 런시먼 중재 사절단 파견 합의 및 7월 19~22일 영국 국왕 파리 국빈 방문",
+        "search_keywords": [
+          "King George VI Paris visit July 1938",
+          "Walter Runciman Czechoslovakia 1938",
+          "Ludwig Beck German Army Chief of Staff 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-07-024",
+          "date": "1938-07-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "일본 '1940 도쿄·삿포로 올림픽 반납' 의결, 아사냐 연설 및 영 샌디스 보고서 승인",
+          "summary": "7월 15일 일본 각의가 아시아 최초 올림픽 개최를 전쟁 수행을 위해 포기하는 '1940년 도쿄·삿포로 올림픽 반납'을 공식 의결하며 총력전 체제의 실상을 드러냈고, 같은 날 중국 국민참정회가 폐막했다. 유럽에서는 18일 스페인 아사냐 대통령의 '평화·연민·용서' 2주년 연설이 공화국 내부 균열을 노출했고, 19일 영국 하원은 샌디스 특권 보고서를 승인했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-15-24",
+          "anchor": "#evt-1938-07-15-24",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-022",
+          "date": "1938-07-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 'XYZ 방어선' 절정 혈전 사수 및 독일 베크 '집단 사임 항명' 비망록 제출",
+          "summary": "7월 18~21일 스페인 공화국이 'XYZ 방어선' 정면 총공세 절정 혈전을 사수해 프랑코의 1938년 여름 발렌시아 조기 함락을 좌절시키며 에브로 대반격의 무대를 열었다. 이에 앞선 7월 16일 독일 육군참모총장 루트비히 베크가 '집단 사임 항명' 비망록을 제출하면서 독일 군부 반히틀러 저항 운동의 사상적·실천적 분수령이 마련되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-18-22",
+          "anchor": "#evt-1938-07-18-22",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-023",
+          "date": "1938-07-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·불 파리 회담 '런시먼 사절단' 파견 합의, 소·일 외교 결렬 및 차코 평화조약",
+          "summary": "7월 20일 영·불 파리 정상 회담에서 체코슬로바키아에 영국 런시먼 중재 사절단을 파견하기로 합의(18일 독일 비데만 대위 런던 극비 회담과 맞물림)하면서 체코 주권 해체와 9월 뮌헨 협정으로 이어지는 외교 전환점이 열렸다. 같은 20일 모스크바에서 소·일 장고봉 외교가 결렬되어 무력 충돌이 임박했고, 21일 남미에서는 차코 전쟁 최종 평화조약이 조인되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-18-23",
+          "anchor": "#evt-1938-07-18-23",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-07-021",
+          "date": "1938-07-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "07-15 · 장고봉 일 헌병 피살·쇼와 일왕 질책 불허 및 주장 상륙 직전·우한 공습",
+          "title": "소·만 국경 장고봉 일본 헌병 피살(07-15)·쇼와 일왕 무력 행사 질책 불허(07-20) 및 중일전쟁 주장(九江) 상륙 직전 전개·우한 7·19 대공습(07-15~21)",
+          "summary": "7월 15일 장고봉 일본 헌병 피살 뒤 20일 쇼와 일왕의 무력 행사 질책 불허로 소·일 전면 충돌이 약 1주일 지연되었으나 현장 긴장은 해소되지 못했고, 화중에서는 19일 우한 대공습 속에 일본 제11군의 주장 상륙 공략이 초읽기에 들어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-15-21",
+          "anchor": "#evt-1938-07-15-21",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-028",
+          "date": "1938-07-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-15 · 예루살렘 '다비드 거리 시장 테러', 에비앙 무성과 폐막 및 우한·황허 참상",
+          "title": "팔레스타인 예루살렘 '다비드 거리 아랍 시장 폭탄 테러'(07-15), 에비앙 회의 무성과 폐막(07-15) 및 우한 7·19 공습·황허 대홍수 6주차 참상(07-15~21)",
+          "summary": "7월 15일 예루살렘 다비드 거리 아랍 시장 폭탄 테러가 팔레스타인 민간인 폭력 악순환을 극도로 악화시켰고, 같은 날 에비앙 회의 무성과 폐막 이후 나치 유대인 정책은 전문직·생계 완전 배제로 직진했으며 우한 7·19 공습과 황허 6주차 참사도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-15-28",
+          "anchor": "#evt-1938-07-15-28",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-029",
+          "date": "1938-07-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-15 · 중국 허베이 '지둥 항일 무장 대봉기' 확산 및 팔레스타인·수데텐 소요",
+          "title": "중국 허베이 '지둥(冀東) 항일 무장 대봉기' 확산(07-15~21), 팔레스타인 예루살렘 테러 후속 치안 붕괴 및 체코 수데텐 SdP 공세 격화",
+          "summary": "7월 15~21일 허베이 지둥 항일 무장 대봉기 확산은 일본군이 베이핑·톈진·탕산 탄광 등 화북 핵심 후방을 안정시키지 못했음을 드러내며 주둔 병력을 묶어두었고, 팔레스타인 치안 붕괴와 수데텐 SdP 공세도 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-15-29",
+          "anchor": "#evt-1938-07-15-29",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-026",
+          "date": "1938-07-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-15 · 일 올림픽 철강 전용·외국환기금 방어, 독 서부방벽 동원 및 영 방공 증산",
+          "title": "일본 올림픽 철강 전용(07-15)·외국환기금 군수 원료 조달 방어(07-19), 독일 서부방벽 대동원 및 영국 방공장비 증산 압박(07-19)",
+          "summary": "영국이 19일 샌디스 파동 이후 방공 무기 증산에 속도를 내기 시작한 반면, 일본(15일 올림픽 철강 전용·19일 군수 원료 방어)과 독일은 평시 비축금과 강제 노동력을 소모하며 전시 군수 생산을 떠받치는 구조에 깊이 묶였다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-15-26",
+          "anchor": "#evt-1938-07-15-26",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-027",
+          "date": "1938-07-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "07-17 · 코리건 대서양 단독 무착륙 횡단 및 스페인 XYZ선 역경사 축성 공학 입증",
+          "title": "더글러스 '롱 웨이' 코리건 대서양 단독 무착륙 횡단(07-17~18) 및 스페인 XYZ선 역경사 야전 축성 공학 실전 입증(07-18~21)",
+          "summary": "스페인 XYZ 방어선의 역경사 종심 축성 공학(18~21일)이 2차 대전기 야전 방어 교리에 중요한 선례를 남겼고, 17~18일 더글러스 '롱 웨이' 코리건의 대서양 단독 무착륙 횡단은 민간 대서양 항공 시대의 임박을 상징했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-17-27",
+          "anchor": "#evt-1938-07-17-27",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-025",
+          "date": "1938-07-18",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-18 · 미 월가 다우존스 143.67 돌파 폭등 및 일본 정화 3억 엔 '외국환기금' 창설",
+          "title": "미국 월가 다우존스 143.67 돌파 폭등(07-18~21) 및 일본 정화 3억 엔 전용 '외국환기금' 창설 발표(07-19)",
+          "summary": "미국 자본시장의 다우존스 143.67 돌파(18~21일)가 확실한 경제 회복 신호탄이 된 반면, 19일 발표된 일본의 정화 3억 엔 전용 '외국환기금' 창설은 전시 외환 조달 체계가 임계 수위에 다다랐음을 방증했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-18-25",
+          "anchor": "#evt-1938-07-18-25",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-030",
+          "date": "1938-07-19",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-19 · 영국 국왕 파리 국빈 방문 결속 선전, 휴즈 카퍼레이드 및 스페인 2주년 선전",
+          "title": "영국 국왕 파리 국빈 방문 영·불 결속 선전(07-19~22), 뉴욕 하워드 휴즈 100만 카퍼레이드(07-15) 및 스페인 2주년·에비앙 폐막 선전전",
+          "summary": "7월 19~22일 영국 국왕 파리 방문의 화려한 영·불 결속 과시와 막후 런시먼 유화 합의의 괴리가 대독 외교의 딜레마를 상징적으로 드러냈으며, 15일 뉴욕 휴즈 100만 카퍼레이드와 스페인 2주년·에비앙 폐막 선전전도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-19-30",
+          "anchor": "#evt-1938-07-19-30",
+          "origin_part": "1938-07_part3",
+          "linked_issues": [
+            "ISS-385",
+            "ISS-386",
+            "ISS-387"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-07-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.07 W4",
+      "date_range": "1938-07-22 ~ 1938-07-31",
+      "start_date": "1938-07-22",
+      "end_date": "1938-07-31",
+      "label": "1938년 7월 4주",
+      "spine_title": "에브로 도하·주장 함락·장고봉 전면 발발",
+      "theaters": [
+        "스페인",
+        "동아시아",
+        "소련",
+        "유럽",
+        "중동",
+        "북미"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-07-031",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 7월 25일 스페인 공화국 8만 대군의 야간 기습 도하로 개막한 스페인 내전 최대 결전 '에브로 전투'",
+        "search_keywords": [
+          "Battle of the Ebro July 1938 Republican Army crossing",
+          "Battle of Lake Khasan July 1938 Soviet Japanese",
+          "Battle of Wuhan Jiujiang Japanese Army July 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-07-032",
+          "date": "1938-07-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본군 장시성 '주장' 함락 및 소·일 국경 '장고봉 사건(하산 호 전투)' 전면 발발",
+          "summary": "7월 26일 일본 제11군이 구탕 상륙 끝에 장시성 주장을 함락하고 26~27일 타이후를 점령하며 우한 공략의 핵심 전진기지를 확보했다. 그러나 불과 사흘 뒤인 7월 29~31일 소·일 국경 '장고봉 사건(하산 호 전투)'이 전면 발발하면서, 일본군은 북방 소련군의 압도적 기계화 반격(8월 초)에 직면하는 심각한 전략적 과부하에 빠졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-22-32",
+          "anchor": "#evt-1938-07-22-32",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-033",
+          "date": "1938-07-23",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 '런시먼 사절단' 파견 공식 발표, 발칸 '테살로니키 협정' 및 스페인 영국 플랜 수락",
+          "summary": "7월 23일 체코 베네시 대통령의 수용에 이어 26일 영국 체임벌린 총리가 '체코 런시먼 중재 사절단' 파견을 공식 발표하면서 체코슬로바키아 주권 해체와 9월 뮌헨 위기의 공식 서막이 올랐다. 같은 주간 26일 스페인 공화국이 '영국 플랜'을 수락했고, 31일 발칸 '테살로니키 협정'으로 불가리아 재군비가 합법화되며 동남유럽 군축 체제가 법적 종언을 고했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-23-33",
+          "anchor": "#evt-1938-07-23-33",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-031",
+          "date": "1938-07-25",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "스페인 최대 결전 '에브로 전투' 개막—공화국 8만 야간 기습 도하 및 간데사 교착",
+          "summary": "7월 25일 스페인 공화국 8만 대군이 에브로 강을 야간 기습 도하해 발렌시아를 구출하고 프랑코의 1938년 여름 조기 종전을 4개월 이상 지연시키는 전략적 성공을 거두었다. 그러나 27~31일 간데사 돌파 실패와 국민파의 제공권·부교 차단 속에 공화국 최후 정예 병력이 에브로 만곡부 소모전에 묶이는 치명적 함정이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-25-31",
+          "anchor": "#evt-1938-07-25-31",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389",
+            "ISS-390"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-07-038",
+          "date": "1938-07-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "07-22 · 독 유대인 신분증·의사 면허 박탈(07-25), 하이파 2차 테러 및 코무나르카 총살",
+          "title": "독일 '유대인 의무 신분증'(07-22/23)·'유대인 의사 면허 전면 박탈'(07-25), 팔레스타인 하이파 '2차 아랍 시장 폭탄 테러'(07-25) 및 소련 코무나르카 138명 대량 총살(07-28~29)",
+          "summary": "독일의 유대인 의무 신분증(22/23일)·의사 면허 전면 박탈(25일)이 유대인의 신분과 생계를 법률로 말소하는 단계를 열었고, 25일 하이파 2차 아랍 시장 폭탄 테러는 팔레스타인을 전면 군사 진압 국면으로 몰아넣었으며 28~29일 소련 코무나르카 138명 대량 총살이 자행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-22-38",
+          "anchor": "#evt-1938-07-22-38",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-036",
+          "date": "1938-07-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "07-22 · 일본 우한·장고봉 양면 군수 압박, 독일 서부방벽 자재 한계 및 불가리아 재군비",
+          "title": "일본 우한·장고봉 양면 소모전 군수 압박 및 외국환기금 가동(07-23), 독일 서부방벽 자재 한계 도달 및 불가리아 재군비 합법화(07-31)",
+          "summary": "일본의 우한·장고봉 양면 소모전 군수 압박과 외국환기금 가동(23일), 독일 서부방벽 자재 한계 도달, 불가리아 재군비 합법화(31일)가 맞물리며 세계가 군비 제한 붕괴와 전면 재군비 체제로 들어섰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-22-36",
+          "anchor": "#evt-1938-07-22-36",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-035",
+          "date": "1938-07-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "07-23 · 일본은행 3억 엔 외국환기금 가동, 미 다우존스 144.91 고점 및 불 전권 만료",
+          "title": "일본은행 3억 엔 '외국환기금' 정식 가동(07-23), 미국 월가 다우존스 144.91 고점 돌파·7월 마감(07-25~31) 및 프랑스 전권 만료(07-31)",
+          "summary": "미국이 다우존스 144.91 고점 돌파(25~31일)로 금융·실물 동반 회복을 확정한 반면, 일본은 23일 3억 엔 외국환기금 가동으로, 독일은 강제 노동·유대인 재산 몰수로 전시 과열 경제를 떠받치는 불균형이 심화되었고 31일 프랑스 전권이 만료되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-23-35",
+          "anchor": "#evt-1938-07-23-35",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-039",
+          "date": "1938-07-25",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "07-25 · 팔레스타인 영 정규군 증파, 허베이 지둥 대봉기 확산 및 브레슬라우 친나치 결집",
+          "title": "팔레스타인 07-25 대테러발 영국 정규군 증파, 중국 허베이 '지둥 대봉기' 정점 확산 및 브레슬라우 체조대회 수데텐 친나치 결집(07-28~31)",
+          "summary": "7월 28~31일 브레슬라우 체조대회의 수데텐 친나치 시위가 8월 3일 런시먼 사절단 프라하 도착 직전 체코 분열 위기를 최고조로 끌어올렸고, 팔레스타인 25일 대테러발 영국 정규군 증파와 허베이 지둥 대봉기 정점 확산이 영·일 양국의 후방 병력 분산을 심화시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-25-39",
+          "anchor": "#evt-1938-07-25-39",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389",
+            "ISS-390"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-037",
+          "date": "1938-07-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "07-25 · 에브로 도하 차단전, 장고봉 T-26 대 37mm 교전 및 스핏파이어 최종 시험",
+          "title": "에브로 강 대하천 야간 도하 대 댐 방류·급강하 폭격 차단전(07-25~31), 장고봉 T-26 대 37mm 속사포 실전 충돌(07-29~31) 및 영국 스핏파이어 Mk I 전력화 직전 최종 수락 시험",
+          "summary": "에브로 강 야간 도하 대 댐 방류·급강하 폭격 차단전(25~31일)과 장고봉의 T-26 대 37mm 속사포 실전 충돌(29~31일)이 제병협동과 제공권의 중요성을 입증했고, 영국 스핏파이어 Mk I은 전력화 직전 최종 수락 시험에 들어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-25-37",
+          "anchor": "#evt-1938-07-25-37",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389",
+            "ISS-390"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-040",
+          "date": "1938-07-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "07-25 · 에브로 기습 기만 성공, 소련 138명 극비 은폐 처형 및 장고봉·브레슬라우 선전",
+          "title": "스페인 공화국 '에브로 기습 도하' 완벽한 기만 보안 성공(07-25), 소련 코무나르카 138명 극비 은폐 처형(07-28~29) 및 장고봉·브레슬라우 선전전(07-28~31)",
+          "summary": "스페인 공화국의 에브로 기습 도하 기만 보안 성공(25일)이 전술적 놀라움을 극대화한 반면, 소련의 코무나르카 138명 극비 처형 은폐(28~29일)는 대숙청이 완전히 암묵적 국가 테러 단계로 전환되었음을 보여주었으며 장고봉·브레슬라우 선전전(28~31일)도 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-25-40",
+          "anchor": "#evt-1938-07-25-40",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-389",
+            "ISS-390"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-07-034",
+          "date": "1938-07-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "07-26 · 소련 고위 군·정 138명 처형(코무나르카 총살), 체코 민족법 거부 및 영 의회 휴회",
+          "title": "소련 스탈린·몰로토프 고위 군·정 수뇌부 138명 처형 승인·코무나르카 대량 총살(07-26~29), 체코 '민족법' 초안 거부(07-26), 영국 의회 휴회(07-29) 및 프랑스 전권 시한 종료(07-31)",
+          "summary": "7월 26~29일 스탈린·몰로토프의 승인으로 집행된 코무나르카 138명 대량 처형이 소련 공군·해군·군사정보부 지휘 계통을 뿌리째 도려내 치명적 지휘력 저하를 낳았고, 26일 체코 민족법 초안 거부는 8월 런시먼 사절단 본격 개입으로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-07.md#evt-1938-07-26-34",
+          "anchor": "#evt-1938-07-26-34",
+          "origin_part": "1938-07_part4",
+          "linked_issues": [
+            "ISS-388",
+            "ISS-390"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-04",
+  "doc_path": "content/track_a_timeline/1938/1938-04.md",
+  "source_digest_sha256": "39c4b8526b0700b5",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 41,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 41,
+    "tier3_count": 12,
+    "tier2_count": 17,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-04-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.04 W1",
+      "date_range": "1938-04-01 ~ 1938-04-07",
+      "start_date": "1938-04-01",
+      "end_date": "1938-04-07",
+      "label": "1938년 4월 1주",
+      "spine_title": "타이얼좡 대첩과 레리다 함락·영미 추인",
+      "theaters": [
+        "동아시아",
+        "스페인",
+        "유럽",
+        "북미",
+        "중남미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-04-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 4월 1~7일 일본군 '황군 불패' 신화를 깨뜨리고 중국군이 최종 대승을 거둔 타이얼좡 대첩",
+        "search_keywords": [
+          "Battle of Taierzhuang April 1938 Chinese victory",
+          "Lleida Lerida Spanish Civil War April 1938",
+          "Wuhan Kuomintang Congress Chiang Kai-shek April 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-04-001",
+          "date": "1938-04-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "중일전쟁 '타이얼좡 대첩' 중국군 최종 대승 및 일본 쉬저우 대포위 하명",
+          "summary": "4월 1~7일 중국군이 산둥 타이얼좡에서 최종 대승리를 완결하며 '황군 불패' 신화를 깨뜨리고 장기 항전 의지와 국제적 위상을 극적으로 끌어올렸다. 그러나 같은 4월 7일 일본 대본영이 막대한 증원군을 투입하는 '쉬저우 대규모 포위 작전'을 공식 하명하면서, 전쟁은 쉬저우 대포위전(4~5월)과 우한 공략전으로 전면 확대되는 전환점을 맞았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-01",
+          "anchor": "#evt-1938-04-01-01",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-002",
+          "date": "1938-04-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "아라곤 대공세 카탈루냐 성도 '레리다' 함락 및 수력발전소 상실",
+          "summary": "4월 2일 간데사와 3일 카탈루냐 첫 성도 레리다, 4일 모렐라가 잇달아 국민파에 돌파된 데 이어 6~7일에는 카탈루냐 핵심 수력발전소까지 장악되었다. 전력원을 잃고 지중해 영토 양분 직전에 몰린 스페인 제2공화국에서는 4월 5일 프리에토 국방장관 경질과 네그린의 전면 결사항전 내각 개편이 촉발되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-02",
+          "anchor": "#evt-1938-04-01-02",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-003",
+          "date": "1938-04-02",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영·미 빈 공사관 폐쇄로 안슐루스 사실상 승인 및 영·이 협정 타결 임박",
+          "summary": "영국(2일)과 미국(6일)이 안슐루스 불과 3주 만에 빈 공사관을 폐쇄하고 총영사관으로 전환 통보함으로써 독일의 오스트리아 무력 합병을 사실상 승인(De Facto Recognition)했다. 같은 주간 영·이 로마 '부활절 협정'이 막바지 타결 단계에 이른 가운데, 히틀러는 서방 열강이 체코슬로바키아 문제에서도 군사 개입하지 않을 것이라는 확신을 굳히게 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-02-03",
+          "anchor": "#evt-1938-04-02-03",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-344"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-04-004",
+          "date": "1938-04-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-01 · 중국 《항전건국강령》·장제스 총재 추대, 일 총동원법 공포 및 불·스페인 정국",
+          "title": "중국국민당 우창 임전대 폐막·《항전건국강령》 채택 및 장제스 총재 추대(04-01), 일본 '국가총동원법'(04-01)·'전력국가관리법'(04-06) 공포, 스페인 프리에토 경질·제2차 네그린 내각(04-05), 프랑스 블룸 재정전권법 하원 통과·상원 충돌(04-06~07) 및 바티칸 이니처 성명(04-06)",
+          "summary": "중국국민당 우창 임전대의 《항전건국강령》 채택·장제스 총재 추대(1일)와 일본의 국가총동원법(1일)·전력국가관리법(6일) 공포로 동아시아 전면전 체제가 고착되었다. 유럽에서는 스페인 제2차 네그린 내각 출범(5일), 프랑스 블룸 재정전권법의 상·하원 충돌(6~7일), 바티칸 이니처 성명(6일)이 교차했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-04",
+          "anchor": "#evt-1938-04-01-04",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-006",
+          "date": "1938-04-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-01 · 프랑스 파리 금속·항공기 공장 대규모 연좌파업 및 일본 총동원법 공포",
+          "title": "프랑스 파리 금속·항공기 공장 대규모 연좌파업 확산으로 군용기 생산 마비(04-01~07) 및 일본 국가총동원·전력국가관리법 공포(04-01·06)",
+          "summary": "4월 1~7일 프랑스 파리 금속·항공기 공장의 대규모 연좌파업 확산으로 군용기 생산이 마비되어 훗날 뮌헨 위기 당시 대독 공중전 불능의 핵심 산업적 약점이 되었고, 일본은 국가총동원·전력국가관리법 공포(1·6일)로 전시 통제를 제도화했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-06",
+          "anchor": "#evt-1938-04-01-06",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-008",
+          "date": "1938-04-01",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-01 · 오스트리아 최초 다하우 이송 열차(프로미넨텐트란스포르트) 및 스페인·소련 피해",
+          "title": "오스트리아 최초 다하우 강제수용소 이송 열차 '프로미넨텐트란스포르트(Prominententransport)' 출발·도착(04-01~02), 스페인 레리다·간데사 피난민·포로 피해 및 소련 대공포 지속",
+          "summary": "4월 1~2일 오스트리아 최초 다하우 강제수용소 이송 열차('프로미넨텐트란스포르트')의 출발·도착은 나치 강제수용소 체제가 독일 국경 밖 병합 영토로 공식 확장된 상징적 사건이 되었고, 스페인 레리다·간데사 피난민·포로 피해와 소련 대공포도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-08",
+          "anchor": "#evt-1938-04-01-08",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-005",
+          "date": "1938-04-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-01 · 미 대멕시코 은 매입 중단 발효, 카탈루냐 전력 마비 및 일·영 전시 예산 개시",
+          "title": "미국 대멕시코 은 매입 중단 공식 발효(04-01), 스페인 카탈루냐 트렘프·카마라사 수력발전소 상실 전력 마비(04-06~07), 일·영 1938회계연도 전시 예산 개시(04-01) 및 미·불 경제 위기 지속",
+          "summary": "카탈루냐 트렘프·카마라사 수력발전소 상실(6~7일)에 따른 전력 마비와 프랑스 파업이 서유럽 반파시즘 산업 기반을 흔드는 사이, 미국의 대멕시코 은 매입 중단 발효(1일)와 일·영 1938회계연도 전시 예산 개시(1일)가 진행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-01-05",
+          "anchor": "#evt-1938-04-01-05",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-009",
+          "date": "1938-04-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-04 · 일본 북지나방면군 산시 '9로 포위 토벌' 개시 및 팔로군 반포위 기동전",
+          "title": "일본 북지나방면군 산시 동남부 '9로 포위 토벌(晋東南九路圍攻)' 개시(04-04) 및 팔로군 제129사단 반포위 기동전 돌입, 오스트리아 저항 탄압 및 팔레스타인 유격전 지속",
+          "summary": "일본 북지나방면군이 4월 4일 산시 동남부 '9로 포위 토벌'을 개시했으나 오히려 팔로군 제129사단의 타이항 산맥 기동 유격전 역량을 입증하며 일본군 후방 병력을 고착시켰고, 오스트리아 저항 탄압과 팔레스타인 유격전도 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-04-09",
+          "anchor": "#evt-1938-04-04-09",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-007",
+          "date": "1938-04-06",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-06 · 미국 듀폰 로이 플렁킷 세계 최초 '테플론(PTFE)' 우연 발견",
+          "title": "미국 듀폰 연구원 로이 플렁킷 세계 최초 '테플론(PTFE)' 우연 발견(04-06 — 훗날 맨해튼 계획 우라늄 농축·근접신관 핵심 전략소재) 및 중·스페인 전선 전술 교훈",
+          "summary": "4월 6일 미국 듀폰 연구원 로이 플렁킷이 훗날 맨해튼 계획 우라늄 농축과 근접신관의 핵심 전략소재가 된 테플론(PTFE)을 우연히 발견하며 화학·핵공학·전시 병기 소재사의 기념비적 돌파구를 열었고, 중·스페인 전선 전술 교훈도 축적되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-06-07",
+          "anchor": "#evt-1938-04-06-07",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-344",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-010",
+          "date": "1938-04-07",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-07 · 중국 타이얼좡 승전 대선전·한커우 경축 및 독일 4·10 국민투표 선전",
+          "title": "중국 '타이얼좡 대첩' 승전 대선전 및 한커우 횃불 경축(04-07), 독일 4월 10일 국민투표 최후 총력 선전·이니처 성명 검열(04-01~07) 및 스페인 네그린 결사항전 선전(04-05~07)",
+          "summary": "4월 7일 한커우 횃불 경축과 타이얼좡 승전 대선전이 중화민국의 항전 의지를 각인시킨 결정적 심리전 승리가 되었고, 독일의 4·10 국민투표 총력 선전·이니처 성명 검열과 스페인 네그린 결사항전 선전(5~7일)이 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-07-10",
+          "anchor": "#evt-1938-04-07-10",
+          "origin_part": "1938-04_part1",
+          "linked_issues": [
+            "ISS-343",
+            "ISS-344",
+            "ISS-345"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-04-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.04 W2",
+      "date_range": "1938-04-08 ~ 1938-04-14",
+      "start_date": "1938-04-08",
+      "end_date": "1938-04-14",
+      "label": "1938년 4월 2주",
+      "spine_title": "안슐루스 투표·달라디에·미 재정 전환",
+      "theaters": [
+        "유럽",
+        "북미",
+        "스페인",
+        "동아시아",
+        "중남미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-04-014",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 4월 10일 99%대 조작 통과로 오스트리아 병합을 추인한 독일·오스트리아 국민투표 및 프랑스 달라디에 내각 출범",
+        "search_keywords": [
+          "Anschluss referendum April 10 1938 ballot Austria",
+          "Edouard Daladier Prime Minister France April 1938",
+          "Franklin D Roosevelt fireside chat April 14 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-04-011",
+          "date": "1938-04-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "아라곤 대공세 지중해 분할 직전—'산 마테오' 함락 및 비나로스 돌파 초읽기",
+          "summary": "4월 12~13일 스페인 국민파 갈리시아 군단이 산 마테오(Sant Mateu)를 함락하고 14일 비나로스 해안 돌파 초읽기에 들어갔다. 국민파가 지중해 해안 직전까지 진출함으로써, 스페인 제2공화국의 육상 영토·병참·통신망이 하루 뒤(4월 15일) 완전히 두 동강 나는 치명적 전략 국면이 완성되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-11",
+          "anchor": "#evt-1938-04-08-11",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-014",
+          "date": "1938-04-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "독·오 '4·10 안슐루스 국민투표' 조작 통과 및 프랑스 달라디에 내각 출범",
+          "summary": "4월 10일 독일·오스트리아 안슐루스 국민투표가 99%대로 조작 통과된 가운데, 프랑스에서는 8일 블룸 내각이 붕괴하고 10~13일 달라디에 내각 출범과 재정전권법 통과로 인민전선이 종언을 고하며 보수 선회가 이뤄졌다. 같은 주간 미국 하원의 행정개편법안 부결(8일)은 루스벨트가 엿새 뒤 대규모 재정지출과 노변정담으로 정면 돌파에 나서는 계기가 되었고, 일본 고노에 내각도 정국 위기(10~14일)를 겪었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-14",
+          "anchor": "#evt-1938-04-08-14",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-015",
+          "date": "1938-04-14",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "경제·무역·금융·자원",
+          "title": "미국 루스벨트 '30억~37.5억 달러 경기부양(Spend-Lend)' 재정·통화 대전환",
+          "summary": "4월 14일 루스벨트 대통령이 30억~37.5억 달러 규모의 대규모 경기부양 재정전환 특별교서를 제출하고, 재무부의 14억 달러 금 불태화 해제와 연준 지급준비율 인하를 단행했다. 케인스주의적 재정·통화 팽창으로의 이 역사적 대전환은 대공황 2차 침체를 저지하고 1939~41년 '민주주의의 병기창' 산업 회복으로 이어지는 거시경제적 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-14-15",
+          "anchor": "#evt-1938-04-14-15",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-04-012",
+          "date": "1938-04-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "04-08 · 일본군 '쉬저우 대포위전' 남북 8개 사단 집결 및 허난 구이더 공중전",
+          "title": "중일전쟁 타이얼좡 대첩 직후 이셴·짜오좡 추격전, 일본군 '쉬저우(徐州) 대포위전' 남북 8개 사단 대집결 개시(04-08~14) 및 허난 '구이더(歸德) 공중전'(04-10)",
+          "summary": "타이얼좡 직후 이셴·짜오좡 추격전으로 중국군 주력이 쉬저우 일대에 집중되는 동안 일본군이 남북 8개 사단 대포위망 구축에 착수해 5월 쉬저우 포위 탈출전의 거대한 구도가 형성되었고, 10일에는 허난 구이더 공중전이 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-12",
+          "anchor": "#evt-1938-04-08-12",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-013",
+          "date": "1938-04-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "외교·국제관계",
+          "short_title": "04-08 · 프랑스 보네 외무장관 취임(04-10), 영·이 협정 확정 및 영·멕시코 충돌",
+          "title": "프랑스 유화파 조르주 보네 외무장관 취임(04-10), 영·이 로마 '부활절 협정' 문안 최종 확정(04-08~14) 및 영-멕시코 석유 반환 요구 외교 정면충돌(04-08·04-12)",
+          "summary": "4월 10일 프랑스 유화파 조르주 보네 외무장관 취임과 영·이 로마 '부활절 협정' 문안 최종 확정으로 뮌헨 유화 체제의 외교 진용이 완성되었으며, 8일과 12일의 영-멕시코 석유 반환 외교 충돌은 추축국의 중남미 원유 조달 공간을 넓혔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-13",
+          "anchor": "#evt-1938-04-08-13",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-018",
+          "date": "1938-04-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-08 · 독·오 4·10 국민투표 유대인·반대파 36만~40만 명 참정권 박탈·강압",
+          "title": "독일·오스트리아 '4월 10일 국민투표' 유대인·반대파 36만~40만 명 참정권 박탈 및 강압 통제(04-10), 스페인 에브로·지중해 연안 공습 민간 희생 및 소련 대공포 지속(04-08~14)",
+          "summary": "4월 10일 국민투표 과정에서 유대인·반대파 36만~40만 명의 참정권이 박탈되면서 오스트리아 유대인 사회는 안슐루스 한 달 만에 법적·시민적 권리를 완전히 상실했고, 스페인 에브로·지중해 연안 공습 희생과 소련 대공포도 가속화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-18",
+          "anchor": "#evt-1938-04-08-18",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-019",
+          "date": "1938-04-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-08 · 팔로군 산시 반9로 외선 기동·우샹 역습 준비 및 오스트리아 'Nein' 저항",
+          "title": "중국 팔로군 제129사단 산시 '반(反)9로 포위전' 외선 기동 및 우샹 역습 준비(04-08~14), 오스트리아 국민투표 'Nein' 저항(11,929표) 및 팔레스타인 유격전 지속",
+          "summary": "팔로군 제129사단의 외선 기동 전술과 우샹 역습 준비가 일본 제1군의 대규모 산악 포위 토벌을 무력화시켰고, 오스트리아 국민투표 'Nein' 저항(11,929표)과 팔레스타인 유격전 등 비대칭 저항도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-08-19",
+          "anchor": "#evt-1938-04-08-19",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346",
+            "ISS-347",
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-020",
+          "date": "1938-04-09",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-09 · 괴벨스 '대독일 제국의 날' 선전(04-09) 및 미 제12차 노변정담(04-14)",
+          "title": "나치 괴벨스 '대독일 제국의 날' 총력 선전 극치(04-09) 및 미국 루스벨트 '제12차 노변정담' 대국민 경제·반독재 경고 연설(04-14)",
+          "summary": "독일의 4월 9일 '대독일 제국의 날' 총력 선전이 이튿날 99%대 조작 투표의 외피를 완성했고, 14일 루스벨트의 제12차 노변정담은 미국 의회와 여론을 대규모 경기부양 입법으로 돌려세우는 결정적 계기가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-09-20",
+          "anchor": "#evt-1938-04-09-20",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-346"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-016",
+          "date": "1938-04-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-10 · 프랑스 달라디에 파리 항공 파업 타결·'자코메 중재안(주 45시간제)'",
+          "title": "프랑스 달라디에 내각 파리 항공·금속 공장 파업 타결 및 '자코메 중재안(국유 항공공장 주 45시간제)' 도입(04-13~14) — 주 40시간제 최초 돌파",
+          "summary": "4월 13~14일 달라디에 내각이 파리 항공·금속 파업을 타결하고 국유 항공공장에 주 45시간제(주 40시간제 최초 돌파)를 도입했으나, 이미 벌어진 대독 항공기 생산 격차는 가을 뮌헨 위기 전까지 회복하기 어려운 수준에 머물렀다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-10-16",
+          "anchor": "#evt-1938-04-10-16",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-017",
+          "date": "1938-04-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-10 · 허난 구이더 공중전—일본 육군 신형 '97식 단엽전투기(Ki-27)' 실전 검증",
+          "title": "중국 허난 '구이더(歸德) 공중전'(04-10) — 일본 육군 신형 '97식 단엽전투기(Ki-27)' 실전 성능 검증 및 복엽기 시대 종언 가속",
+          "summary": "4월 10일 구이더 공중전을 기점으로 화북·쉬저우 전선에서 일본 육군 신형 Ki-27 단엽 전투기의 제공권 장악력이 급상승했으며, 전 세계 항공전은 복엽기 시대를 마감하고 고속 금속제 단엽기 시대로 완전히 재편되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-10-17",
+          "anchor": "#evt-1938-04-10-17",
+          "origin_part": "1938-04_part2",
+          "linked_issues": [
+            "ISS-348"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-04-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.04 W3",
+      "date_range": "1938-04-15 ~ 1938-04-21",
+      "start_date": "1938-04-15",
+      "end_date": "1938-04-21",
+      "label": "1938년 4월 3주",
+      "spine_title": "스페인 양분·부활절 협정·그륀 계획",
+      "theaters": [
+        "스페인",
+        "유럽",
+        "동아시아",
+        "북미",
+        "중남미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-04-021",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 4월 15일 스페인 국민파의 지중해 연안 비나로스 도달로 공화국 영토가 완전히 양분된 아라곤 대공세 대단원",
+        "search_keywords": [
+          "Vinaros Mediterranean Spanish Civil War April 1938",
+          "Anglo-Italian Easter Accords Rome April 16 1938",
+          "Adolf Hitler Wilhelm Keitel Fall Gruen 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-04-021",
+          "date": "1938-04-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "아라곤 대공세 대단원: 국민파 '비나로스' 도달로 공화국 영토 완전 양분",
+          "summary": "4월 15일 스페인 국민파가 지중해 연안 비나로스(Vinaròs)에 도달하며 공화국 영토를 완전히 두 동강 냈고, 19일 아라곤 대공세를 종결지었다. 육상 연락·병참·전력 체계의 영구 양분으로 공화국 패배의 전략적 분수령이 확정되었으나, 프랑코가 카탈루냐 대신 발렌시아 남하를 선택하면서 전쟁은 1939년 4월까지 약 1년 더 연장되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-15-21",
+          "anchor": "#evt-1938-04-15-21",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-024",
+          "date": "1938-04-16",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국-이탈리아 로마 '부활절 협정' 정식 조인 및 영-멕시코 2차 충돌",
+          "summary": "4월 16일 로마에서 정식 조인된 영·이 '부활절 협정(Easter Accords)'은 영국이 국제연맹 원칙(에티오피아 불승인)과 스페인 공화국을 사실상 희생하고도 추축국 결속을 흔들지 못한 유화 외교의 상징이 되었다. 이 협정은 소련과 체코의 서방 불신을 크게 심화시켰으며, 같은 주간 20일에는 영국과 멕시코 간 석유 2차 외교 충돌도 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-16-24",
+          "anchor": "#evt-1938-04-16-24",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-350",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-023",
+          "date": "1938-04-21",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "히틀러-카이텔 OKW 총장 대체코 전격 침공 '그륀 계획(Fall Grün)' 극비 회의",
+          "summary": "4월 21일 히틀러와 카이텔 국방군 최고사령부(OKW) 총장이 체코슬로바키아 전격 침공 작전인 '그륀 계획(Fall Grün)' 개정을 위한 극비 회의를 열었다. 안슐루스 완료 불과 한 달 남짓 만에 나치 독일 최고통수부가 체코 무력 침공을 공식 군사 계획 단계로 전환하면서 1938년 유럽 대전 위기의 카운트다운이 시작되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-21-23",
+          "anchor": "#evt-1938-04-21-23",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-04-022",
+          "date": "1938-04-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "04-15 · 팔로군 산시 '창러춘 매복전' 대승(04-16), 일 린이 점령 및 쉬저우 전초전",
+          "title": "중일전쟁 팔로군 제129사단 산시 '창러춘(長樂村) 매복전' 대승(04-16), 일본 제5사단 산둥 '린이(臨沂)' 최종 점령(04-19~20) 및 '쉬저우 대포위전' 남북 전초전 개시(04-15~21)",
+          "summary": "4월 16일 팔로군 제129사단이 산시 창러춘 매복전 대승으로 일본군 9로 토벌을 좌절시키며 적후 근거지를 공고히 한 반면, 산둥·안후이 정규전선에서는 일본 제5사단의 린이 점령(19~20일)과 남북 증원으로 쉬저우 중국군 주력이 거대한 포위망 속에 놓였다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-15-22",
+          "anchor": "#evt-1938-04-15-22",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-027",
+          "date": "1938-04-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "04-15 · 프랑스 금속 파업 타결, 미 상원 빈슨법 보고(04-18) 및 영 '스킴 L' 성안",
+          "title": "프랑스 파리 민간 금속공장 파업 최종 타결(04-15~20), 미국 상원 해군위 '제2차 빈슨법' 통과 보고(04-18) 및 영국 '스킴 L' 항공 대증산안 성안(04-15~21)",
+          "summary": "프랑스 파리 민간 금속공장 파업의 최종 타결(15~20일), 미국 상원 해군위의 제2차 빈슨법 통과 보고(18일), 영국 '스킴 L' 항공 대증산안 성안이 맞물리며 서방 연합국의 항공·해군 증산 기반이 본격 형성되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-15-27",
+          "anchor": "#evt-1938-04-15-27",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-029",
+          "date": "1938-04-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-15 · 스페인 양분 카탈루냐 기아·피난 참상 및 빈 유대인 체계적 추방·대공포",
+          "title": "스페인 공화국 양분(04-15)에 따른 카탈루냐 피난민 기아·이산 참상, 오스트리아 빈 유대인 체계적 추방·생계 박탈 및 소련 대공포 지속(04-15~21)",
+          "summary": "4월 15일 공화국 양분에 따른 카탈루냐 피난민 기아·이산 참상과 오스트리아 빈 유대인의 체계적 추방·생계 박탈은 1938년 유럽 난민 위기(7월 에비앙 회의)를 전 세계적 현안으로 격상시켰고 소련 대공포도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-15-29",
+          "anchor": "#evt-1938-04-15-29",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-031",
+          "date": "1938-04-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-15 · 독일 OKW '도발 사건 조작' 검토(04-21), 비나로스 대선전 및 영·이 이중 선전",
+          "title": "독일 OKW '그륀 계획' 회의 '도발 사건 조작' 기만 공작 검토(04-21), 스페인 국민파 성금요일 비나로스 대선전(04-15) 및 영·이 부활절 협정 이중 선전(04-16)",
+          "summary": "4월 21일 독일 그륀 계획 회의의 도발 조작 구상은 수데텐 위기와 1939년 폴란드 침공 개전 공작의 직접적 원형이 되었고, 스페인 국민파의 성금요일 비나로스 대선전(15일)과 영·이 부활절 협정(16일)의 상반된 해석은 유화 외교의 착시를 드러냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-15-31",
+          "anchor": "#evt-1938-04-15-31",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-026",
+          "date": "1938-04-16",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-16 · 미 연준 지준율 인하·다우존스 121.00 반등 및 카탈루냐 보급 단절 기근",
+          "title": "미국 연준 지급준비율 인하 발효 및 뉴욕 다우존스 121.00 반등(04-16), 스페인 카탈루냐 보급 단절 기근 위기 및 멕시코 대추축국 원유 교섭(04-15~21)",
+          "summary": "미국 연준 지급준비율 인하 발효와 다우존스 121.00 반등(16일)으로 미국 자본시장이 공황 국면에서 벗어나기 시작한 반면, 스페인 공화국 경제는 영토 분단으로 생존 임계점에 내몰렸고 멕시코는 대추축 원유 교섭에 나섰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-16-26",
+          "anchor": "#evt-1938-04-16-26",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-350",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-030",
+          "date": "1938-04-16",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-16 · 팔로군 창러춘 대승·진둥난 현성 연쇄 탈환 및 팔레스타인 봉기 격화",
+          "title": "중국 팔로군 제129사단 산시 '창러춘 대승'(04-16) 및 진둥난 현성 연쇄 탈환 개시(04-17~21), 위임통치령 팔레스타인 아랍 대봉기 격화",
+          "summary": "팔로군 제129사단의 창러춘 대승(16일)과 진둥난 현성 연쇄 탈환(17~21일)은 일본군 화북 점령이 도시·철도에 갇히고 농촌이 항일 근거지로 고착되는 장기전 구도를 확정지었으며, 팔레스타인 아랍 대봉기도 격화되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-16-30",
+          "anchor": "#evt-1938-04-16-30",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-350",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-028",
+          "date": "1938-04-18",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-18 · 미 45,000톤 고속전함 예산 보고 및 독일 그륀 계획 '4일 돌파' 요새 전술",
+          "title": "미 상원 해군위 45,000톤 고속전함·실험 함정 예산 통과 보고(04-18) 및 독일 OKW '그륀 계획' 4일 돌파 요새 공략 전술 구상(04-21)",
+          "summary": "미 상원 해군위의 45,000톤 고속전함·실험 함정 예산 통과 보고(18일)에 이어 21일 구상된 독일 OKW 그륀 계획의 4일 돌파 요새 공략 전술은 1940년 벨기에 에방에마엘 요새 공수 강습과 서부전선 전격전의 직접적 교리 토대가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-18-28",
+          "anchor": "#evt-1938-04-18-28",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [
+            "ISS-349",
+            "ISS-350",
+            "ISS-351"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-025",
+          "date": "1938-04-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-20 · 히틀러 49세 열병식·카를스바트 강령 준비 및 불·미·일 행정권 강화",
+          "title": "독일 히틀러 49세 생일 대독일 열병식(04-20), 체코 수데텐 SdP 카를스바트 강령 준비, 프랑스 달라디에 칙령 체제 가동, 미국 경기부양·조세법 절충 및 일본 '대지나원' 주도권 갈등(04-15~21)",
+          "summary": "4월 20일 히틀러 49세 생일 대독일 열병식과 수데텐 SdP의 카를스바트 강령 준비로 유럽 위기 중심축이 체코로 완전히 이동했고, 프랑스 달라디에 칙령 체제·미국 경기부양 절충·일본 '대지나원' 주도권 갈등 등 각국이 전시·불황 대응 행정권 강화에 박차를 가했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-20-25",
+          "anchor": "#evt-1938-04-20-25",
+          "origin_part": "1938-04_part3",
+          "linked_issues": [],
+          "has_unverified_sources": false,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-04-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.04 W4",
+      "date_range": "1938-04-22 ~ 1938-04-30",
+      "start_date": "1938-04-22",
+      "end_date": "1938-04-30",
+      "label": "1938년 4월 4주",
+      "spine_title": "카를스바트 강령·스킴 L·우한 대공중전",
+      "theaters": [
+        "유럽",
+        "동아시아",
+        "스페인",
+        "북미",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-04-034",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 4월 24일 체코 수데텐 헨라인의 카를스바트 8개항 강령 선포 및 28~29일 런던 영·불 정상회담의 대체코 압박 합의",
+        "search_keywords": [
+          "Konrad Henlein Karlsbad Eight Points April 1938",
+          "Anglo-French conference London April 1938 Chamberlain Daladier",
+          "Battle of Wuhan April 29 1938 air battle"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-04-034",
+          "date": "1938-04-24",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "카를스바트 8개항 강령 선포, 영·아 조약항 반환 및 런던 영·불 정상회담",
+          "summary": "4월 24일 체코 수데텐 독일인당(SdP) 헨라인의 '카를스바트 8개항 강령' 선포에 이어 28~29일 런던 영·불 정상회담에서 대체코 양보 압박이 합의되면서 5개월 뒤 뮌헨 협정의 외교 구조가 확정되었다. 한편 4월 25일 영국-아일랜드 런던 협정으로 '조약 항구'가 무상 반환되면서 영국 대서양 전략에 심각한 장기 취약점이 남게 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-24-34",
+          "anchor": "#evt-1938-04-24-34",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-037",
+          "date": "1938-04-27",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군수산업·생산",
+          "title": "영국 내각 RAF 2년 12,000기 대증산 '스킴 L' 승인 및 대미 구매 사절단 파견",
+          "summary": "4월 27일 영국 내각이 향후 2년간 RAF 항공기 12,000기를 대증산하는 '스킴 L(Scheme L)'을 공식 승인하고 미국·캐나다 항공기 구매 사절단을 파견했다. 이 결정은 1940년 여름 영국 본토 항공전(Battle of Britain)에서 영국이 전투기 수적 열세를 버텨내고 생산량으로 독일을 추월할 수 있게 만든 핵심 군수사적 분기점이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-27-37",
+          "anchor": "#evt-1938-04-27-37",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-354"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-032",
+          "date": "1938-04-29",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "우한 '4·29 천장절 대공중전', 일본 쉬저우 대포위 공세 및 팔로군 반9로 완승",
+          "summary": "4월 29일 우한 천장절 대공중전에서 중국·소련 연합 공군이 조직적 방공 역량을 입증했고, 27일에는 팔로군이 산시 동남부 반9로 포위전을 완승으로 종결지었다. 그러나 지상 정규전선에서는 4월 22~30일 일본군 8개 사단 규모의 쉬저우 남북 양익 대포위 공세가 본격화되면서 5월 중순 쉬저우 포위 돌파전의 위기가 임박했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-29-32",
+          "anchor": "#evt-1938-04-29-32",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-353"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-04-033",
+          "date": "1938-04-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "04-23 · 스페인 국민파 '레반테(발렌시아) 공세' 개막 및 산악·폭우 속 둔화",
+          "title": "스페인 내전 국민파 '레반테(발렌시아) 공세(Levante Offensive)' 개막(04-23) 및 마에스트라스고 산악·폭우 속 진격 둔화(04-23~30)",
+          "summary": "4월 23일 개막한 국민파의 발렌시아 남하 공세가 마에스트라스고 산악·폭우와 공화국 방어 재편에 부딪혀 장기 소모전으로 둔화되면서, 북쪽 카탈루냐 공화국군이 7월 에브로 대반격을 위해 에브로군을 재건할 귀중한 시간을 얻었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-23-33",
+          "anchor": "#evt-1938-04-23-33",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-353"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-035",
+          "date": "1938-04-23",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "04-23 · 독 뷔르켈 전권위원·재산 신고령, 영 증세, 미 반독점 교서 및 네그린 13개항",
+          "title": "독일 뷔르켈 오스트리아 전권위원 임명(04-23)·유대인 재산 신고령(04-26), 영국 전시형 증세 예산(04-26), 미국 루스벨트 반독점 특별교서(04-29) 및 스페인 네그린 '13개항 강령'(04-30)",
+          "summary": "독일 뷔르켈의 오스트리아 전권위원 임명(23일)·직할 통치 완성 및 유대인 재산 신고령(26일), 영국 전시형 증세 예산(26일), 미국 루스벨트 반독점 특별교서(29일), 스페인 네그린의 온건 민주 '13개항 강령'(30일)이 4월 말 각국 정치 지형을 규정했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-23-35",
+          "anchor": "#evt-1938-04-23-35",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-353"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-036",
+          "date": "1938-04-25",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "04-25 · 독일 5,000 RM 재산 신고령, 영국 소득세 27.5% 증세 및 영·아 관세전 종결",
+          "title": "독일 '유대인 재산 신고령(5,000 RM 초과)' 공포(04-26), 영국 재군비 증세 예산안(표준 소득세 27.5%, 04-26), 영·아 관세전쟁 종결(04-25) 및 미국 다우존스 111.28 월말 마감(04-30)",
+          "summary": "독일이 5,000 RM 초과 유대인 재산 등록제로 전시 재정·아리아화 수탈 틀을 완성하고 영국이 표준 소득세 27.5%의 평시 최고 수준 증세(26일)로 재군비 국면에 들어섰으며, 영·아 관세전쟁 종결(25일)과 미 다우존스 111.28 월말 마감(30일)이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-25-36",
+          "anchor": "#evt-1938-04-25-36",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-039",
+          "date": "1938-04-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "04-26 · 독일 '유대인 재산 신고령' 공포—조직적 경제 말살·아리아화 제도화",
+          "title": "독일 '유대인 재산 신고령(RGBl. 1938 I, S. 414)' 공포로 조직적 경제 말살 제도화(04-26), 스페인 연안 폭격 민간 피해 및 소련 대공포 지속(04-22~30)",
+          "summary": "4월 26일 공포된 독일 유대인 재산 신고령(RGBl. 1938 I, S. 414)은 나치 반유대 정책이 법적 배제(뉘른베르크법)에서 전면 경제 약탈과 강제 추방 단계로 넘어간 핵심 법적 이정표가 되었으며, 스페인 연안 폭격 민간 피해와 소련 대공포도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-26-39",
+          "anchor": "#evt-1938-04-26-39",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-354"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-040",
+          "date": "1938-04-27",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "04-27 · 팔로군 반9로 11개 현성 수복 완승, 영 우드헤드 위원회 도착 및 수데텐 소요",
+          "title": "팔로군 산시 동남부 '반(反)9로 포위전' 11개 현성 수복 완승(04-27), 영국 '우드헤드 위원회' 예루살렘 도착·아랍 보이콧(04-27) 및 체코 수데텐 소요 격화(04-24~30)",
+          "summary": "팔로군의 산시 동남부 11개 현성 수복 완승(27일)으로 중일전쟁 후방 전선이 영구화되었고, 같은 날 영국 우드헤드 위원회 예루살렘 도착에 맞선 아랍 보이콧과 체코 수데텐 소요 격화(24~30일)가 영국의 제국·유럽 동시 위기 부담을 급증시켰다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-27-40",
+          "anchor": "#evt-1938-04-27-40",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-354"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-038",
+          "date": "1938-04-29",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "04-29 · 우한 4·29 다층 고도 요격 검증 및 영국 스킴 L 본토 통합 방공체계 가속",
+          "title": "우한 4·29 대공중전 다층 고도 요격 전술 실전 검증(04-29) 및 영국 '스킴 L' 본토 통합 방공체계(단엽 전투기+레이더) 투자 가속(04-27)",
+          "summary": "우한 4·29 대공중전의 다층 고도 요격 전술 실전 검증과 영국 스킴 L의 단엽 전투기·레이더 통합 방공체계 투자 가속(27일)으로 동서 양 전구에서 현대적 통합 방공 요격 교리가 본격적으로 자리 잡기 시작했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-29-38",
+          "anchor": "#evt-1938-04-29-38",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-353"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-04-041",
+          "date": "1938-04-29",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "04-29 · 중국 4·29 천화이민 충각 대선전, 독 카를스바트 선전 및 네그린 13개항 선전",
+          "title": "중국 우한 '4·29 대공중전'·천화이민 충각 대선전(04-29~30), 독일·SdP 카를스바트 반체코 선전 캠페인 개막(04-24~30) 및 스페인 네그린 '13개항 강령' 대서방 선전(04-30)",
+          "summary": "중국의 우한 4·29 승전·천화이민 충각 대선전(29~30일)이 국민적 항전 의지를 고취시켰고, 독일·SdP의 카를스바트 반체코 선전 캠페인(24~30일)과 스페인 네그린 13개항 강령 대서방 선전(30일)이 5월 위기를 앞두고 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-04.md#evt-1938-04-29-41",
+          "anchor": "#evt-1938-04-29-41",
+          "origin_part": "1938-04_part4",
+          "linked_issues": [
+            "ISS-352",
+            "ISS-353"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+{
+  "schema_version": "2.0",
+  "doc_id": "1938-08",
+  "doc_path": "content/track_a_timeline/1938/1938-08.md",
+  "source_digest_sha256": "61ce33e965f1c0b1",
+  "pipeline_version": "2.0-v1.3-compat",
+  "total_source_events": 40,
+  "summary_stats": {
+    "total_steps": 4,
+    "total_events": 40,
+    "tier3_count": 12,
+    "tier2_count": 16,
+    "tier1_count": 12,
+    "merged_count": 0,
+    "coverage_verified": true
+  },
+  "steps": [
+    {
+      "step_id": "1938-08-W1",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.08 W1",
+      "date_range": "1938-08-01 ~ 1938-08-07",
+      "start_date": "1938-08-01",
+      "end_date": "1938-08-07",
+      "label": "1938년 8월 1주",
+      "spine_title": "장고봉 총반격·런시먼 도착·스핏파이어",
+      "theaters": [
+        "소련",
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "중남미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-08-001",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 8월 2~7일 소련 제39소총군단의 대규모 제병협동 총반격으로 전면 격화된 소·일 국경 장고봉 사건(하산 호 전투)",
+        "search_keywords": [
+          "Battle of Lake Khasan August 1938 Red Army",
+          "Supermarine Spitfire Mk I 19 Squadron Duxford 1938",
+          "Lord Runciman Prague arrival August 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-08-001",
+          "date": "1938-08-01",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "소·일 국경 '장고봉 사건(하산 호 전투)' 전면 격화—소련 제39소총군단 총반격",
+          "summary": "8월 2~7일 소련 제39소총군단이 항공·포격·전차를 동원한 대규모 제병협동 총반격을 개시하면서 소·일 국경 '장고봉 사건(하산 호 전투)'이 전면 격화되었다. 특히 8월 6~7일 소련군의 압도적 화력 공세에 일본 제19사단이 한계에 직면하면서, 도쿄 정부는 외교적 조기 정전(8월 10일 합의) 외에 선택지가 없게 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-01-01",
+          "anchor": "#evt-1938-08-01-01",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-003",
+          "date": "1938-08-03",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "영국 '런시먼 사절단' 프라하 도착, 모스크바 정전 교섭 난항 및 '헐 공식' 충돌",
+          "summary": "8월 3~7일 영국 '런시먼 중재 사절단'이 프라하에 공식 도착해 활동을 개시함으로써 체코 문제의 국제화와 영국 주도가 확정되었다. 같은 주간 모스크바의 소·일 장고봉 정전 교섭(4·7일)은 난항 끝에 둘째 주 최후 혈전으로 이어졌으며, 3일 미·멕시코 '헐 공식' 배상 외교 충돌은 현대 국제투자법의 핵심 원칙 논쟁을 남겼다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-03-03",
+          "anchor": "#evt-1938-08-03-03",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-392",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-004",
+          "date": "1938-08-04",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "독일 육군 '8·4 베를린 군단장 회의' 집단 항명 무산 및 이탈리아 반유대 통제",
+          "summary": "8월 4일 독일 육군 베를린 군단장 회의에서 베크 참모총장의 반전 비망록이 낭독되었으나 집단 항명이 무산되면서 브라우히치 이하 정규 군부의 히틀러 굴복이 확정되었다. 이에 베크·오스터·할더 등 일부 인사들은 비밀 쿠데타 모의('9월 음모')로 방향을 틀었고, 같은 주간 이탈리아의 반유대 국가 통제 착수(3~5일)와 일본 5상회의의 장고봉 불확대 기조가 병행되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-04-04",
+          "anchor": "#evt-1938-08-04-04",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-08-009",
+          "date": "1938-08-01",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-01 · 일본군 허베이 지둥 보복 토벌, 수데텐 기획 시위 및 팔레스타인 증원 전개",
+          "title": "일본군 허베이 '지둥 항일 대봉기' 보복 토벌 개시, 체코 수데텐 런시먼 방체코 맞춤 분리 시위 및 팔레스타인 영국 증원군 전개(08-01~07)",
+          "summary": "일본군의 지둥 항일 대봉기 보복 토벌이 화북 치안에 정규 병력을 대거 묶어두었고, 수데텐 SdP의 런시먼 방체코 맞춤 기획 시위는 사절단 판단을 친독일 분리 쪽으로 기울게 했으며 팔레스타인에는 영국 증원군이 전개되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-01-09",
+          "anchor": "#evt-1938-08-01-09",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-002",
+          "date": "1938-08-02",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "08-02 · 일본군 후베이 '황메이' 함락·우한 8·3 공중전 및 스페인 에브로 방어 전환",
+          "title": "중일전쟁 일본 제6사단 후베이 '황메이(黃梅)' 함락(08-02)·우한 '8·3 공중전'(08-03) 및 스페인 '에브로 전투' 공화국 방어 전환·국민파 북부 교두보 소탕(08-01~07)",
+          "summary": "8월 2일 일본 제6사단의 황메이 함락이 우한 북동부 방어선을 후베이 본토 안쪽으로 밀어 넣고 3일 우한 공중전이 벌어졌으며, 스페인 에브로 전투는 공화국 공세 종료와 국민파의 3개월간 소모적 반격(북부 교두보 소탕) 국면으로 전환되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-02-02",
+          "anchor": "#evt-1938-08-02-02",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-392"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-008",
+          "date": "1938-08-03",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-03 · 이탈리아 외국인 유대인 교육 배제·《인종 수호》 창간 및 마우트하우젠 준비",
+          "title": "이탈리아 '외국인 유대인 교육 배제'(08-03)·《인종 수호》 창간(08-05), 오스트리아 마우트하우젠 강제수용소 개소 직전 준비 및 중국 황허 대홍수 8주차 참상(08-01~07)",
+          "summary": "8월 3일 이탈리아의 외국인 유대인 교육 배제와 5일 《인종 수호》 창간은 파시즘이 법적 반유대 차별을 현실화한 첫 공식 조치가 되었고, 오스트리아 마우트하우젠 강제수용소 개소 직전 준비와 중국 황허 대홍수 8주차 참상이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-03-08",
+          "anchor": "#evt-1938-08-03-08",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-392",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-006",
+          "date": "1938-08-04",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-04 · 영국 RAF 제19비행대대 최초 양산형 '스핏파이어 Mk I' 실전 인수",
+          "title": "영국 RAF 제19비행대대 최초 양산형 '스핏파이어 Mk I' 실전 인수(08-04) 및 독일 서부방벽 대규모 동원(08-01~07)",
+          "summary": "8월 4일 스핏파이어 Mk I의 RAF 일선 최초 배치는 앞서 전력화된 허리케인과 함께 1940년 영국 본토 항공전을 승리로 이끈 영국 전투기사령부 핵심 양대 기종의 실전 체제 출범을 알렸으며, 독일은 서부방벽 대규모 동원을 이어갔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-04-06",
+          "anchor": "#evt-1938-08-04-06",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-007",
+          "date": "1938-08-04",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "08-04 · '스핏파이어 Mk I' 기술 사양 및 장고봉 소련 제병협동 대 일본 대전차전",
+          "title": "'슈퍼마린 스핏파이어 Mk I' 실전 배치 기술 사양(08-04) 및 장고봉 전투 소련 제병협동 대 일본 보병 대전차전 실전 교훈(08-02~07)",
+          "summary": "스핏파이어 Mk I의 일선 배치 기술 사양(4일)과 장고봉 전투의 소련 제병협동 대 일본 보병 대전차전 실전 교훈(2~7일)은 각각 1940년 항공전과 노몬한·독소전 기갑 교리의 핵심 기술 전조가 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-04-07",
+          "anchor": "#evt-1938-08-04-07",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-010",
+          "date": "1938-08-05",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-05 · 이탈리아 《인종 수호》 선전, 메흘리스 밀고 및 독일 클라이스트 사절 준비",
+          "title": "이탈리아 반유대 선전지 《인종 수호》 창간(08-05), 소련 메흘리스의 블류헤르 원수 비밀 고발 및 독일 반히틀러파 '클라이스트-슈멘친' 런던 극비 사절 준비(08-01~07)",
+          "summary": "《인종 수호》 창간(5일)으로 이탈리아 대중 반유대 선전이 개막한 가운데, 소련 메흘리스의 비밀 고발은 블류헤르 원수 숙청으로, 독일 반히틀러파 클라이스트-슈멘친의 런던 사절 준비는 8~9월 군부 저항 외교로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-05-10",
+          "anchor": "#evt-1938-08-05-10",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-005",
+          "date": "1938-08-06",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-06 · 미 다우존스 145.67 신기록·철강 40% 회복 및 불·일·독 경제 압박 심화",
+          "title": "미국 월가 다우존스 145.67 신기록(08-06)·철강 40% 회복, 프랑스 프랑화 투매 재발 압박 및 일·독 전시 통제경제 압박 심화(08-01~07)",
+          "summary": "미국이 다우존스 145.67 신기록(6일)과 철강 40% 회복으로 대침체 극복을 숫자로 입증한 반면, 프랑스는 프랑화 투매 재발과 주 40시간제·재정 불안에 발목 잡혔고 독일·일본은 전시 통제경제의 임계 압박을 키웠다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-06-05",
+          "anchor": "#evt-1938-08-06-05",
+          "origin_part": "1938-08_part1",
+          "linked_issues": [
+            "ISS-391",
+            "ISS-392",
+            "ISS-393"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-08-W2",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.08 W2",
+      "date_range": "1938-08-08 ~ 1938-08-14",
+      "start_date": "1938-08-08",
+      "end_date": "1938-08-14",
+      "label": "1938년 8월 2주",
+      "spine_title": "장고봉 정전·마우트하우젠·베르크호프",
+      "theaters": [
+        "소련",
+        "동아시아",
+        "유럽",
+        "스페인",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-08-011",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 8월 8~9일 최후 혈전 끝에 8월 10일 모스크바 정전 합의 및 11일 발효로 종결된 소·일 장고봉 사건",
+        "search_keywords": [
+          "Battle of Lake Khasan August 1938 Soviet victory",
+          "Mauthausen concentration camp quarry Austria 1938",
+          "Focke-Wulf Fw 200 Condor New York August 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-08-011",
+          "date": "1938-08-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "소·일 '장고봉 사건(하산 호 전투)' 최후 혈전 및 8월 11일 정전 발효·종결",
+          "summary": "8월 8~9일 최후 혈전을 거쳐 8월 11일 정전이 발효되면서 소·일 국경 장고봉 사건이 종결되었다. 소련이 높은 전술적 출혈에도 장고봉 고지 실효 지배와 1886년 국경선 주장을 관철한 전략적 승리를 거둔 가운데, 일본 육군은 소련 극동군의 화력·기계화 저력을 체감했고 소련 내부에서는 초기 지휘 부진을 이유로 바실리 블류헤르 원수 숙청으로 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-08-11",
+          "anchor": "#evt-1938-08-08-11",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-018",
+          "date": "1938-08-08",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "민간인 피해·인권침해",
+          "title": "오스트리아 '마우트하우젠 강제수용소' 개소, 뉘른베르크 시나고그 철거 및 우한 공습",
+          "summary": "8월 8일 오스트리아 마우트하우젠 강제수용소가 공식 개소되고 10일 뉘른베르크 중앙 대시나고그가 강제 철거되면서, 나치의 강제노역 학살 체계와 반유대 공간 파괴가 대독일 제국 전역으로 본격 제도화되었다. 동아시아에서도 8월 12일 일본군의 우한 대공습으로 대규모 민간 참상이 빚어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-08-18",
+          "anchor": "#evt-1938-08-08-18",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-013",
+          "date": "1938-08-10",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "모스크바 '장고봉 정전 협정' 타결, 프라하 협상 교착 및 영·독 8·15 동원 충돌",
+          "summary": "8월 10일 모스크바에서 소·일 장고봉 정전 협정이 타결되며 극동 전면전 위기는 1939년 노몬한까지 1년간 유예되었다. 반면 유럽에서는 프라하 런시먼 사절단 협상 교착과 독일의 8월 15일 대규모 군사동원을 둘러싼 영·독 외교 충돌(8~14일)이 체코 위기를 무력 충돌 직전 단계로 밀어 올렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-10-13",
+          "anchor": "#evt-1938-08-10-13",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-08-015",
+          "date": "1938-08-08",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-08 · 독 8·15 동원발 베를린 증시 투매·징발 마비, 스페인 국유화 및 미 증시 조정",
+          "title": "독일 8·15 대규모 동원발 '베를린 증시 투매'·철도/차량 징발 마비, 스페인 군수 국유화(08-11) 및 뉴욕 증시 136선 조정(08-08~14)",
+          "summary": "독일 8·15 대규모 동원에 따른 베를린 증시 투매·철도/차량 징발 마비, 파리 자본 도피, 뉴욕 증시 136선 조정은 체코 위기가 대서양 금융시장 전체를 흔드는 실질적 전쟁 리스크로 전이되었음을 입증했고, 스페인은 11일 군수 국유화를 단행했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-08-15",
+          "anchor": "#evt-1938-08-08-15",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-019",
+          "date": "1938-08-08",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-08 · 체코 반나치 DSAP 외면·SdP 선동, 허베이 지둥 항전 및 팔레스타인 토벌 격화",
+          "title": "체코 수데텐 반나치 DSAP 호소 외면·SdP 분리 선동, 허베이 지둥 유격 항전 및 팔레스타인 영국 증원군 토벌전 격화(08-08~14)",
+          "summary": "수데텐 반나치 독일계 민주 세력(DSAP) 호소의 외면이 런시먼 사절단의 9월 영토 할양 권고로 흐르는 배경이 되었고, 허베이 지둥 유격 항전과 팔레스타인 영국 증원군 토벌전 격화는 일·영 양군의 후방 부담을 계속 키웠다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-08-19",
+          "anchor": "#evt-1938-08-08-19",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-012",
+          "date": "1938-08-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "08-10 · 스페인 '시에라 데 판돌스' 2차 반격, 우한 8·12 공습 및 독 8·15 동원 완료",
+          "title": "스페인 에브로 전투 국민파 '시에라 데 판돌스' 2차 반격 개막(08-10~14), 중일전쟁 루이창·난쉰선 전초전·우한 '8·12 대공습'(08-12) 및 독일 8·15 대규모 예비군 동원 완료",
+          "summary": "스페인 국민파의 시에라 데 판돌스 2차 반격(10~14일)이 에브로 전투를 베르됭식 산악 소모전으로 고착시켰고, 독일의 8월 15일 대규모 예비군 동원 완료는 체코 침공의 임박을 유럽 열강에 각인시켰으며 중국에서는 루이창·난쉰선 전초전과 우한 8·12 대공습이 벌어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-10-12",
+          "anchor": "#evt-1938-08-10-12",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-014",
+          "date": "1938-08-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "정부·정치",
+          "short_title": "08-10 · 히틀러 '베르크호프 참모장교 회동', 미 반즈빌 숙청 충돌 및 네그린 내각 위기",
+          "title": "독일 히틀러 '8월 10일 베르크호프 참모장교 회동'(08-10), 미국 루스벨트 조지아 반즈빌 '월터 조지 숙청' 정면 충돌(08-11) 및 스페인 네그린 내각 균열 위기(08-11)",
+          "summary": "8월 10일 히틀러의 베르크호프 참모장교 회동으로 독일 군부 제도권 내 반전 저항이 사실상 붕괴되었고, 11일 조지아 반즈빌에서 터진 루스벨트-월터 조지 숙청 정면 충돌은 보수 연대 결집과 중간선거 고전의 서막을 열었으며 같은 날 스페인 네그린 내각도 균열 위기를 맞았다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-10-14",
+          "anchor": "#evt-1938-08-10-14",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-017",
+          "date": "1938-08-10",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "08-10 · 독일 'Fw 200 콘도르' 최초 베를린-뉴욕 무착륙 왕복 및 장고봉 실전 교훈",
+          "title": "독일 '포케불프 Fw 200 콘도르' 베를린-뉴욕 사상 최초 대서양 무착륙 왕복 성공(08-10~14) 및 장고봉 전투 기갑·화력 실전 기술 교훈(08-08~11)",
+          "summary": "8월 10~14일 독일 포케불프 Fw 200 콘도르의 사상 최초 베를린-뉴욕 대서양 무착륙 왕복 성공은 4발 대형 장거리 항공기 시대와 대서양 해상 항공전의 서막을 알린 기술 이정표가 되었고, 장고봉 전투의 기갑·화력 교훈도 축적되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-10-17",
+          "anchor": "#evt-1938-08-10-17",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-020",
+          "date": "1938-08-10",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-10 · 독일 Fw 200·시나고그 철거 선전 및 소·일 장고봉 정전 '승리 선전' 공방",
+          "title": "독일 'Fw 200 콘도르' 대서양 왕복 기술 선전(08-10~14), 뉘른베르크 시나고그 철거 쇼(08-10) 및 장고봉 정전 소·일 '승리 선전' 공방(08-10~11)",
+          "summary": "독일의 항공 신기록·동원 심리전과 뉘른베르크 시나고그 철거 쇼(10일)가 유럽 유화 여론을 더욱 위축시켰고, 소·일 장고봉 정전(10~11일) 직후 소련의 승리 선전은 대숙청으로 실추된 붉은군대 위신 회복에 활용되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-10-20",
+          "anchor": "#evt-1938-08-10-20",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395",
+            "ISS-396"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-016",
+          "date": "1938-08-11",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-11 · 스페인 카탈루냐 500여 군수공장 중앙 국유화, 서부방벽 정점 및 일본 우한 집중",
+          "title": "스페인 카탈루냐 500여 군수공장 중앙 국유화(08-11), 독일 서부방벽 징발 정점 및 일본 장고봉 정전 후 우한 군수 집중(08-08~14)",
+          "summary": "8월 11일 스페인 카탈루냐 500여 군수공장 중앙 국유화가 단기 탄약 통제력을 높였으나 정치적 분열을 낳았고, 독일 서부방벽 징발이 정점에 달한 가운데 일본은 장고봉 정전으로 우한 전역 군수 집중의 숨통을 틔웠다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-11-16",
+          "anchor": "#evt-1938-08-11-16",
+          "origin_part": "1938-08_part2",
+          "linked_issues": [
+            "ISS-394",
+            "ISS-395"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-08-W3",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.08 W3",
+      "date_range": "1938-08-15 ~ 1938-08-21",
+      "start_date": "1938-08-15",
+      "end_date": "1938-08-21",
+      "label": "1938년 8월 3주",
+      "spine_title": "독 8·15 동원·베크 사임·킹스턴 연설",
+      "theaters": [
+        "유럽",
+        "북미",
+        "스페인",
+        "동아시아",
+        "소련",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-08-021",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 8월 15일 독일 대규모 예비군 부분 동원 개시 및 8월 18일 루스벨트의 캐나다 킹스턴 방위 보장 연설",
+        "search_keywords": [
+          "Franklin D Roosevelt Kingston Ontario Queen's University August 18 1938",
+          "Wehrmacht maneuvers August 1938 Germany",
+          "Miklos Horthy Adolf Hitler Kiel August 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-08-021",
+          "date": "1938-08-15",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "독일 '8·15 대규모 예비군 동원'·베크 참모총장 사임 및 스페인 에브로 3차 반격",
+          "summary": "8월 15일 독일의 대규모 예비군 기동훈련(부분 동원) 개시와 18~21일 베크 육군참모총장의 사임은 히틀러의 10월 1일 체코 침공 준비가 군부 내부 견제 없이 가속되는 분기점이 되었다. 한편 스페인에서는 19~21일 국민파의 에브로 3차 반격('빌랄바·가에타')이 개막하며 공화국 교두보 북부 전선에 첫 중대 균열을 냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-15-21",
+          "anchor": "#evt-1938-08-15-21",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-398",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-023",
+          "date": "1938-08-18",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "루스벨트 킹스턴 '방위 보장' 연설, 클라이스트 런던 경고 묵살 및 프랑코 플랜 거부",
+          "summary": "8월 18일 루스벨트 대통령의 캐나다 킹스턴 '방위 보장' 연설이 영·미·캐나다 북대서양 안보 연대의 서막을 열었으나, 같은 18~19일 런던을 찾은 독일 반히틀러 특사 클라이스트-슈멘친의 극비 경고는 체임벌린에 의해 일축되었다. 체코 호자-SdP 협상 결렬(17일), 프랑코의 '영국 플랜' 거부(21일), 헝가리 호르티의 방독 개막(21일)까지 겹치며 9월 뮌헨 파국이 가속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-18-23",
+          "anchor": "#evt-1938-08-18-23",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-398"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-024",
+          "date": "1938-08-21",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "프랑스 달라디에 '주 40시간제 폐기' 대국민 연설, 스페인 개각 및 소련 최고소비에트 폐막",
+          "summary": "8월 21일 프랑스 달라디에 총리의 '주 40시간제 폐기' 대국민 연설은 프랑스의 노사·정치 지형을 보수 전시 생산 우선 노선으로 완전히 전환시키며 11월 총파업 진압으로 이어졌다. 같은 주간 스페인 네그린의 개각 돌파(16~17일)와 소련 제1차 최고소비에트 제2회기 폐막(21일) 역시 각국의 전시 중앙집권 통제를 굳혔다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-21-24",
+          "anchor": "#evt-1938-08-21-24",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-08-025",
+          "date": "1938-08-15",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-15 · 소련 1938 국방예산 270억 루블(+50%+), 불 40시간제 개편 및 미 141선 반등",
+          "title": "소련 1938년도 국방예산 270억 루블 확정(전년 대비 +50%+), 프랑스 프랑화 위기·40시간제 개편(08-21) 및 미국 월가 141선 반등(08-19~20)",
+          "summary": "소련의 국방예산 270억 루블 확정(전년 대비 +50% 이상)과 프랑스의 프랑화 위기 속 주 40시간제 포기(21일)는 유럽 주요국 재정·노동 체제가 이미 준전시 총동원 단계에 접어들었음을 증명했고, 미국 월가는 19~20일 141선으로 반등했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-15-25",
+          "anchor": "#evt-1938-08-15-25",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-398",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-027",
+          "date": "1938-08-15",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "08-15 · 독일 쥐터보크 체코 요새 돌파 실사 및 영 RAF '체인 홈'·다우딩 합동 훈련",
+          "title": "독일 쥐터보크(Jüterbog) 체코 요새 돌파 화력 실사 시연(08-15) 및 영국 RAF '체인 홈' 레이더·다우딩 방공 관제 하계 합동 훈련(08-15~21)",
+          "summary": "8월 15일 독일 쥐터보크의 8.8cm 직사·공병 요새 돌파 화력 실사 시연과 15~21일 영국 RAF '체인 홈' 레이더·다우딩 방공 관제 하계 합동 훈련은 1940년 서부전역과 영국 본토 항공전의 핵심 기술 교리로 직결되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-15-27",
+          "anchor": "#evt-1938-08-15-27",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-398",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-028",
+          "date": "1938-08-17",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-17 · 독일 유대인 강제 중간이름 '이스라엘/사라' 법령 공포 및 마우트하우젠·황허",
+          "title": "독일 유대인 강제 중간이름 '이스라엘/사라' 법령 공포(08-17), 마우트하우젠 초기 강제노역 및 중국 황허 대홍수 10주차 참상(08-15~21)",
+          "summary": "8월 17일 공포된 독일의 유대인 강제 중간이름 '이스라엘/사라' 법령은 개인의 정체성까지 국가 법령으로 낙인찍으며 1938년 여름 나치 반유대 입법 공세의 정점을 이루었고, 마우트하우젠 초기 강제노역과 중국 황허 대홍수 10주차 참상이 이어졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-17-28",
+          "anchor": "#evt-1938-08-17-28",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-029",
+          "date": "1938-08-17",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-17 · 체코 호자-SdP 협상 결렬·런시먼-헨라인 회담(08-18) 및 지둥·팔레스타인 대치",
+          "title": "체코 호자-SdP 공식 협상 결렬(08-17)·런시먼-헨라인 첫 회담(08-18) 및 지둥·팔레스타인 토벌/저항 대치 지속(08-15~21)",
+          "summary": "8월 17일 체코 호자-SdP 공식 협상 결렬과 18일 런시먼-헨라인 로텐하우스 첫 회담을 기점으로 런시먼 사절단은 체코 정부에 카를스바트 8개항 수용안을 강요하는 방향으로 급격히 기울었고, 지둥·팔레스타인 토벌 대치도 지속되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-17-29",
+          "anchor": "#evt-1938-08-17-29",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-030",
+          "date": "1938-08-18",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-18 · 독일 클라이스트 극비 경고 묵살, 베크 사임 은폐 및 루스벨트·달라디에 여론전",
+          "title": "독일 반히틀러 특사 클라이스트 런던 극비 첩보 경고·체임벌린 묵살(08-18~19), 베크 사임 극비 은폐(08-21) 및 루스벨트/달라디에 대외·대내 여론전",
+          "summary": "클라이스트 극비 경고(18~19일)의 체임벌린 묵살과 베크 사임의 철저한 은폐(21일)는 히틀러가 9월 뮌헨 위기에서 서방 굴복을 이끌어내는 심리전 우위를 지켜준 결정적 첩보 변수가 되었으며, 루스벨트·달라디에 여론전도 펼쳐졌다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-18-30",
+          "anchor": "#evt-1938-08-18-30",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-398"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-022",
+          "date": "1938-08-20",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "08-20 · 일본 제101사단 포양호 '싱쯔' 점령, 루이창·다볘산 집결 및 8·18 공중전",
+          "title": "중일전쟁 일본 제101사단 포양호 '싱쯔(星子)' 상륙 점령(08-20~21), 루이창 공세 개시·제2군 다볘산 북록 집결 완료 및 '8·18 공중전'(08-18)",
+          "summary": "8월 18일 공중전에 이어 20~21일 일본 제101사단의 포양호 싱쯔 상륙 점령, 제9사단의 루이창 진출, 제2군의 다볘산 북록 집결 완료로 8월 하순~10월 우한 회전체계의 본격 남북 협공 결전이 개막되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-20-22",
+          "anchor": "#evt-1938-08-20-22",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-397",
+            "ISS-398"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-026",
+          "date": "1938-08-21",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-21 · 프랑스 국방·항공공장 주 48시간 연장근로 선언, 소련 270억 루블 및 독일 동원",
+          "title": "프랑스 국방·항공공장 주 48시간 연장근로 전환 선언(08-21), 소련 270억 루블 군수 예산 확정 및 독일 서부방벽·병기 동원(08-15~21)",
+          "summary": "프랑스의 8월 21일 국방·항공공장 주 48시간 연장근로 전환 선언은 1939~40년 증산의 늦깎이 출발점이 되었으나 9월 뮌헨 위기 전에 대독 전력 격차를 메우기에는 역부족이었고, 소련 270억 루블 군수 예산과 독일 서부방벽·병기 동원도 속도를 냈다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-21-26",
+          "anchor": "#evt-1938-08-21-26",
+          "origin_part": "1938-08_part3",
+          "linked_issues": [
+            "ISS-399"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    },
+    {
+      "step_id": "1938-08-W4",
+      "granularity": "week",
+      "split_recommended": false,
+      "date_badge": "1938.08 W4",
+      "date_range": "1938-08-22 ~ 1938-08-31",
+      "start_date": "1938-08-22",
+      "end_date": "1938-08-31",
+      "label": "1938년 8월 4주",
+      "spine_title": "우한 대륙명·블레드 협정·베리야 등극",
+      "theaters": [
+        "동아시아",
+        "유럽",
+        "소련",
+        "스페인",
+        "북미",
+        "중동"
+      ],
+      "media": {
+        "status": "pending_curation",
+        "featured_event_id": "EVT-1938-08-033",
+        "image_url": null,
+        "source_page_url": null,
+        "credit": null,
+        "license": null,
+        "caption": "1938년 8월 22일 독일 중순양함 프린츠 오이겐 진수 및 22~23일 헝가리 재군비를 합법화한 블레드 협정·히틀러-호르티 회담",
+        "search_keywords": [
+          "Prinz Eugen launch Kiel August 22 1938",
+          "Adolf Hitler Westwall inspection August 1938",
+          "CNAC Kweilin DC-2 attack August 1938"
+        ]
+      },
+      "featured_tier3": [
+        {
+          "event_id": "EVT-1938-08-031",
+          "date": "1938-08-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "군사 작전·전투",
+          "title": "일본 '우한 공략 대륙명'·루이창/루안 함락, 구이린호 격추 및 소련 블류헤르 해임",
+          "summary": "8월 22일 일본 대본영의 '우한 공략 대륙명' 발령에 이어 24일 장시성 루이창과 28일 안후이성 루안이 연쇄 함락되며 우한 회전체계가 본격 결전 단계로 진입했고, 24일에는 CNAC 민항기 '구이린호'가 격추되었다. 소련에서는 8월 31일 바실리 블류헤르 원수가 해임되면서 1935년 서임된 초대 소련 원수 5명 중 3명이 제거되는 대숙청 군부 재편의 정점을 찍었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-31",
+          "anchor": "#evt-1938-08-22-31",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-033",
+          "date": "1938-08-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "외교·국제관계",
+          "title": "소협상국-헝가리 '블레드 협정' 가조인, 히틀러-호르티 회담 및 영 긴급 각의",
+          "summary": "8월 22~23일 소협상국과 헝가리의 '블레드 협정' 가조인으로 1919~20년 파리강화조약 군비 제한 체제가 완전히 종언을 고했고, 23·25일에는 킬과 베를린에서 히틀러-호르티 회담이 열렸다. 한편 영국은 사이먼의 라나크 연설(27일)에 이어 30일 다우닝가 긴급 각의에서 대독 강경 경고를 거부하며 9월 뮌헨 위기 수세의 복선을 깔았고, 미국은 26일 CNAC 격추에 대일 항의했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-33",
+          "anchor": "#evt-1938-08-22-33",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-034",
+          "date": "1938-08-22",
+          "importance": 3,
+          "default_expanded": true,
+          "category": "정부·정치",
+          "title": "소련 '베리야' NKVD 제1부인민위원 임명, 프랑스 40시간제 완화령 및 미 숙청 패배",
+          "summary": "8월 22일 라브렌티 베리야의 NKVD 제1부인민위원 임명과 31일 블류헤르 해임은 소련 대공포 종결 및 베리야 15년 비밀경찰 체제의 서막을 열었다. 서방에서는 프랑스 달라디에의 개각(22일)과 30일 주 40시간제 완화령 공포로 1936년 인민전선 노동 개혁이 법적으로 종결되었고, 같은 날 미국 사우스캐롤라이나에서는 루스벨트의 숙청 유세가 패배했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-34",
+          "anchor": "#evt-1938-08-22-34",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ],
+      "accordion_tier12": [
+        {
+          "event_id": "EVT-1938-08-032",
+          "date": "1938-08-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군사 작전·전투",
+          "short_title": "08-22 · 스페인 에브로 '가에타 진지' 함락, 독 할더 참모총장 인계 및 서부방벽 시찰",
+          "title": "스페인 에브로 전투 국민파 3차 반격 '가에타 진지(Vértice Gaeta)' 함락(08-22), 독일 베크→할더 참모총장 직무 인계(08-27) 및 히틀러 서부방벽 시찰(08-28~30)",
+          "summary": "8월 22일 스페인 국민파의 가에타 진지 점령이 에브로 교두보 붕괴의 첫 신호탄이 되었고, 27일 독일 베크→할더 육군참모총장 직무 인계와 28~30일 히틀러의 서부방벽 시찰은 9월 뉘른베르크 전당대회와 뮌헨 위기를 향한 최종 군사 태세를 완성했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-32",
+          "anchor": "#evt-1938-08-22-32",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-036",
+          "date": "1938-08-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "군수산업·생산",
+          "short_title": "08-22 · 독일 중순양함 '프린츠 오이겐' 진수·서부방벽 50만 동원 및 헝가리 재군비",
+          "title": "독일 중순양함 '프린츠 오이겐' 진수(08-22)·서부방벽 50만 명 동원 독려(08-28~30), 프랑스 군수공장 40시간제 완화령(08-30) 및 헝가리 재군비 합법화(08-22~23)",
+          "summary": "8월 22일 독일 중순양함 프린츠 오이겐 진수와 서부방벽 50만 명 동원 독려(28~30일), 30일 프랑스 군수공장 40시간제 완화령, 22~23일 헝가리 재군비 합법화는 유럽 대륙의 군축 제한 소멸과 전면 군수 경쟁 전환을 확정지었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-36",
+          "anchor": "#evt-1938-08-22-36",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-038",
+          "date": "1938-08-22",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "민간인 피해·인권침해",
+          "short_title": "08-22 · 이탈리아 유대인 특별 인구조사, 일본 CNAC '구이린호' 격추 및 야파 시장 테러",
+          "title": "이탈리아 전국 유대인 특별 인구조사(08-22), 일본 해군 CNAC 민항기 '구이린호' 격추 학살(08-24) 및 팔레스타인 야파 아랍 시장 폭탄 테러(08-26)",
+          "summary": "8월 22일 이탈리아 전국 유대인 특별 인구조사가 훗날 이탈리아 홀로코스트의 비극적 기반이 되었고, 24일 일본 해군의 CNAC 민항기 구이린호 격추 학살은 미국 내 반일 여론을 크게 악화시켰으며 26일에는 팔레스타인 야파 아랍 시장 폭탄 테러가 발생했다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-38",
+          "anchor": "#evt-1938-08-22-38",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-035",
+          "date": "1938-08-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "경제·무역·금융·자원",
+          "short_title": "08-22 · 전쟁 공포발 파운드·프랑화 약세·뉴욕 금 대피 및 미 철강 44%·다우 139.27",
+          "title": "유럽 전쟁 공포발 파운드·프랑화 약세 및 뉴욕 금·달러 대피 가속, 미국 철강 44%대 돌파·다우존스 139.27 8월 마감(08-22~31)",
+          "summary": "유럽 전쟁 공포에 따른 파운드·프랑화 약세와 뉴욕 금·달러 대피 가속 속에 미국 철강 가동률 44%대 돌파와 다우존스 139.27 마감이 맞물리며, 세계 금융 중심축이 런던에서 뉴욕으로 이동하는 전조가 드러났다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-35",
+          "anchor": "#evt-1938-08-22-35",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-037",
+          "date": "1938-08-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "과학기술·무기개발",
+          "short_title": "08-22 · '프린츠 오이겐' 조약 초과 설계, 영 '선더볼트' 345.49mph 및 레겔바우 공법",
+          "title": "독일 '프린츠 오이겐' 조약 초과 대형 중순양함 설계(08-22), 영국 조지 아이스턴 '선더볼트' 지상 345.49mph 신기록(08-27) 및 서부방벽 '레겔바우' 대량 축성 공법(08-28~30)",
+          "summary": "독일 프린츠 오이겐의 고압 기관·조약 초과 중순양함 설계(22일)와 서부방벽 레겔바우 대량 축성 공법(28~30일), 영국 조지 아이스턴 '선더볼트'의 지상 345.49mph 신기록(27일)에 담긴 고출력 엔진 기술은 곧 다가올 해·공전의 핵심 자산이 되었다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-37",
+          "anchor": "#evt-1938-08-22-37",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-040",
+          "date": "1938-08-22",
+          "importance": 1,
+          "default_expanded": false,
+          "category": "정보전·선전·첩보",
+          "short_title": "08-22 · 독 프린츠 오이겐·서부방벽 무력 선전, 베크 교체 은폐 및 CNAC 국제 여론전",
+          "title": "독일 '프린츠 오이겐'·'서부방벽' 대외 무력 과시 선전(08-22~30), 베크→할더 교체 극비 은폐·코르트 비밀 공작 준비(08-27~31) 및 CNAC 격추 국제 여론전(08-24~26)",
+          "summary": "독일의 서부방벽 과장 선전과 베크→할더 교체 극비 은폐·코르트 비밀 공작 준비(27~31일)가 9월 뮌헨 위기의 심리전 토대가 되었고, CNAC 민항기 격추 국제 여론전(24~26일)은 미국의 대일 강경 여론을 한층 끌어올렸다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-22-40",
+          "anchor": "#evt-1938-08-22-40",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-401",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        },
+        {
+          "event_id": "EVT-1938-08-039",
+          "date": "1938-08-26",
+          "importance": 2,
+          "default_expanded": false,
+          "category": "점령·저항운동",
+          "short_title": "08-26 · 체코 헨라인 '자위권' 무장 선동 지령, 팔레스타인 반군 확대 및 지둥 유격전",
+          "title": "체코 수데텐 SdP 헨라인 '자위권' 무장 선동 지령(08-26), 팔레스타인 야파 테러발 아랍 반군 통제 확대 및 중국 지둥 유격 항전(08-22~31)",
+          "summary": "8월 26일 수데텐 SdP 헨라인의 '자위권' 무장 선동 지령이 9월 수데텐 유혈 폭동과 독일 무력 개입 명분 조작의 직접 도화선이 되었고, 야파 테러발 팔레스타인 아랍 반군 통제 확대와 중국 지둥 유격 항전이 영·일 양국의 부담을 키웠다.",
+          "wiki_link": "content/track_a_timeline/1938/1938-08.md#evt-1938-08-26-39",
+          "anchor": "#evt-1938-08-26-39",
+          "origin_part": "1938-08_part4",
+          "linked_issues": [
+            "ISS-400",
+            "ISS-402"
+          ],
+          "has_unverified_sources": true,
+          "merged_event_ids": []
+        }
+      ]
+    }
+  ]
+}
