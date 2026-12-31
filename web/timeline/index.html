@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <!--
-  WW2_Archive Interactive Timeline v2.1 (1919~1945+ Year/Month Single-Period Loader)
-  Visual scroll-timeline & monochrome backdrop concept inspired by:
+  WW2_Archive Interactive Timeline v3.0 — Editorial Monochrome Redesign
+  Visual theme, full-bleed monochrome backdrop, scroll focus blur, and typography inspired by:
   CodePen "Timeline" by @knyttneve (https://codepen.io/knyttneve/pen/bgvmma, MIT License).
-  Extended into a 3-column archival layout (Spine Title | Featured Photo + Tier-3 Expanded | Tier 1-2 Accordion)
-  with single-period dynamic fetch(), Wikimedia Commons photo switching/verification, YAML export,
-  integrated Wiki Reader Drawer, live ISS-xxx status cards, and bidirectional Track B Wiki links.
+  Extended into a 3-column archival layout per project specification:
+    Left of Spine  : Concise step headline (요약 JSON 제목)
+    Center         : Borderless archival photograph + oversized white date numeral + Tier-3 expanded serif narrative
+    Right          : Chronological Tier 1–2 crisp white titles (click-to-expand)
+  Powered by single-period dynamic fetch(), Wikimedia Commons photo switching/verification,
+  integrated Wiki Reader Drawer, live ISS-xxx issue cards, and bidirectional Track B Wiki links.
 -->
 <html lang="ko">
 <head>
@@ -15,101 +18,91 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Oswald:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Pathway+Gothic+One&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Dynamic Full-Viewport Monochrome Archival Backdrop -->
-  <div id="backdrop" class="backdrop-layer"></div>
-  <div class="backdrop-vignette"></div>
+  <!-- Full-Viewport Cinematic Monochrome Archival Backdrop (@knyttneve/bgvmma theme) -->
+  <div id="backdrop" class="backdrop-layer" aria-hidden="true"></div>
+  <div class="backdrop-veil" aria-hidden="true"></div>
 
-  <!-- Top Sticky Header + Chronological Selector Bar -->
+  <!-- Sleek Minimal Floating Navigation Bar -->
   <header class="topbar" id="topbar">
-    <div class="topbar-row topbar-primary">
-      <div class="brand">
+    <div class="topbar-inner">
+      <div class="topbar-left">
         <a href="./index.html" class="brand-link">
-          <span class="brand-title">WW2_Archive</span>
-          <span class="brand-badge">TIMELINE</span>
+          <span class="brand-title">WW2_ARCHIVE</span>
         </a>
         <nav class="site-switch" aria-label="사이트 영역 전환">
-          <a href="../index.html" class="switch-pill">위키 (조사 B)</a>
-          <a href="./index.html" class="switch-pill active" aria-current="page">인터랙티브 타임라인 (조사 A)</a>
+          <a href="../index.html" class="switch-link">위키 (조사 B)</a>
+          <span class="switch-sep">/</span>
+          <a href="./index.html" class="switch-link active" aria-current="page">타임라인 (조사 A)</a>
         </nav>
       </div>
 
-      <div class="tool-actions">
-        <select id="theaterFilter" class="select-filter" aria-label="전구 필터" title="전구 필터">
+      <!-- Core UX: Single-Period Selector (Prologue | Year 1936~1945 | Months 01~12 | Epilogue) -->
+      <nav class="period-nav" aria-label="연도 및 월 선택">
+        <button class="nav-arrow" id="btnPrevPeriod" type="button" title="이전 달/구간" aria-label="이전 달/구간">◀</button>
+        <button class="ghost-pill special-pill" id="btnPrologue" type="button" data-period="PROLOGUE">프롤로그</button>
+
+        <label for="yearSelect" class="sr-only">연도 선택</label>
+        <select id="yearSelect" class="select-ghost select-year" aria-label="연도 선택">
+          <option value="1936">1936</option>
+          <option value="1937">1937</option>
+          <option value="1938">1938</option>
+          <option value="1939">1939</option>
+          <option value="1940">1940</option>
+          <option value="1941">1941</option>
+          <option value="1942">1942</option>
+          <option value="1943">1943</option>
+          <option value="1944">1944</option>
+          <option value="1945">1945</option>
+        </select>
+
+        <div class="month-pills" id="monthPills" role="group" aria-label="월 선택"></div>
+
+        <button class="ghost-pill special-pill" id="btnEpilogue" type="button" data-period="EPILOGUE">에필로그</button>
+        <button class="nav-arrow" id="btnNextPeriod" type="button" title="다음 달/구간" aria-label="다음 달/구간">▶</button>
+      </nav>
+
+      <!-- Right: Minimal Theater Filter + Photo/Export Tools Popover -->
+      <div class="topbar-right">
+        <select id="theaterFilter" class="select-ghost select-theater" aria-label="전구 필터" title="전구 필터">
           <option value="ALL">전구: 전체</option>
         </select>
-        <button class="btn btn-accent" id="btnFetchPhotos" type="button" title="현재 월 미수집 사진을 Wikimedia Commons에서 검색">
-          사진 자동 수집
-        </button>
-        <button class="btn" id="btnExportYaml" type="button" title="현재/검수 완료 사진 설정을 timeline_photos.yaml로 내보내기">
-          사진 YAML
-        </button>
-        <button class="btn desktop-only" id="btnExportJson" type="button" title="현재 월 타임라인 JSON 내보내기">
-          월 JSON
-        </button>
+
+        <details class="tools-menu" id="toolsMenu">
+          <summary class="ghost-pill" title="사진 수집 및 데이터 내보내기">도구 ▾</summary>
+          <div class="tools-dropdown">
+            <button class="dropdown-btn" id="btnFetchPhotos" type="button">Wikimedia 사진 자동 수집</button>
+            <button class="dropdown-btn" id="btnExportYaml" type="button">사진 매핑 YAML 내보내기</button>
+            <button class="dropdown-btn" id="btnExportJson" type="button">현재 월 JSON 내보내기</button>
+          </div>
+        </details>
       </div>
     </div>
-
-    <!-- Core UX: Single-Period Chronological Selector (Prologue | 1936~1945 | 01~12 | Epilogue) -->
-    <div class="topbar-row period-bar" role="navigation" aria-label="연도 및 월 선택">
-      <button class="nav-arrow" id="btnPrevPeriod" type="button" title="이전 달/구간" aria-label="이전 달/구간">◀</button>
-
-      <button class="period-pill special-pill" id="btnPrologue" type="button" data-period="PROLOGUE">
-        프롤로그 <span class="sub-yr">1919~1935</span>
-      </button>
-
-      <div class="year-selector-group">
-        <label for="yearSelect" class="sr-only">연도 선택</label>
-        <select id="yearSelect" class="select-year" aria-label="연도 선택">
-          <option value="1936">1936년</option>
-          <option value="1937">1937년</option>
-          <option value="1938">1938년</option>
-          <option value="1939">1939년</option>
-          <option value="1940">1940년</option>
-          <option value="1941">1941년</option>
-          <option value="1942">1942년</option>
-          <option value="1943">1943년</option>
-          <option value="1944">1944년</option>
-          <option value="1945">1945년</option>
-        </select>
-        <div class="year-tabs desktop-wide-only" id="yearTabs" role="tablist" aria-label="연도 탭"></div>
-      </div>
-
-      <div class="month-pills" id="monthPills" role="group" aria-label="월 선택"></div>
-
-      <button class="period-pill special-pill" id="btnEpilogue" type="button" data-period="EPILOGUE">
-        에필로그 <span class="sub-yr">1945~</span>
-      </button>
-
-      <button class="nav-arrow" id="btnNextPeriod" type="button" title="다음 달/구간" aria-label="다음 달/구간">▶</button>
-    </div>
-
-    <!-- Step Jump Strip for the currently loaded single period -->
-    <div class="topbar-row step-strip" id="stepNav" aria-label="현재 월 주간 이동"></div>
   </header>
 
   <main class="shell">
+    <!-- Minimalist Editorial Hero (@knyttneve/bgvmma header style) -->
     <section class="hero" id="heroSection">
-      <div class="hero-kicker" id="heroKicker">WW2_DB · Interactive Chronology</div>
-      <h1 id="heroTitle">타임라인 데이터를 불러오는 중…</h1>
-      <p id="heroDesc">
-        좌측 주간 헤드라인 · 중앙 대표 아카이브 사진 및 <b>3성급 핵심 사건(기본 펼침)</b> · 우측
-        <b>1~2성급 사건 시간순 아코디언</b> 구조입니다. 선택한 단일 월(또는 프롤로그·에필로그)만 동적으로 로드됩니다.
-      </p>
-      <div class="hero-stats" id="heroStats"></div>
+      <h1 id="heroTitle">타임라인을 불러오는 중…</h1>
+      <div class="hero-subtitle" id="heroKicker">WW2_ARCHIVE · INTERACTIVE CHRONOLOGY</div>
+      <p class="hero-desc" id="heroDesc"></p>
+      <div class="hero-meta-line" id="heroStats"></div>
+      <div class="step-jump-row" id="stepNav" aria-label="현재 구간 주간 이동"></div>
     </section>
 
+    <!-- 3-Column Cinematic Spine Timeline -->
     <section class="timeline" id="timelineRoot" aria-live="polite"></section>
 
+    <!-- Minimal Previous / Next Period Pager -->
     <nav class="bottom-pager" id="bottomPager" aria-label="이전/다음 기간 이동">
-      <button class="btn" id="btnBottomPrev" type="button">◀ 이전 구간</button>
+      <button class="pager-btn" id="btnBottomPrev" type="button">◀ 이전 구간</button>
       <span id="bottomPagerLabel" class="pager-label"></span>
-      <button class="btn btn-accent" id="btnBottomNext" type="button">다음 구간 ▶</button>
+      <button class="pager-btn" id="btnBottomNext" type="button">다음 구간 ▶</button>
     </nav>
   </main>
 
@@ -118,10 +111,10 @@
       WW2_Archive Project (<code>G-M-Kim/WW2_DB</code>) · 조사 A(125개 정본) × 조사 B(163개 위키) 양방향 통합 아카이브
     </div>
     <div>
-      Visual scroll-timeline inspiration:
+      Timeline theme &amp; scroll-backdrop design inspired by
       <a href="https://codepen.io/knyttneve/pen/bgvmma" target="_blank" rel="noopener noreferrer">CodePen @knyttneve/bgvmma</a>
       (MIT License) · Archival Photos via
-      <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons API</a>
+      <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
     </div>
   </footer>
 
