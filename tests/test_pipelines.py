@@ -869,4 +869,209 @@ def test_real_repository_122_curations_backlinks_and_timeline_dist():
     assert tl_res["steps"] == 483
 
 
+# ---------------------------------------------------------------------------
+# 6. Stage 4 Deep Research Brief Generator & Stage 5 Patch Applicator Tests
+# ---------------------------------------------------------------------------
+
+def test_dr_brief_generator_tiers_batch_caps_and_patch_apply(tmp_path: Path):
+    """Verify T1/T2/T3 classification, batch caps (4/6/5), applied auto-detection, and Stage 5 patch apply."""
+    from pipelines.common.apply_dr_patch import apply_incoming_patches
+    from pipelines.common.generate_dr_briefs import classify_dr_tier, generate_dr_briefs
+
+    repo = tmp_path / "repo"
+    ensure_workspace_dirs(repo)
+    (repo / "issues").mkdir(parents=True, exist_ok=True)
+    (repo / "data" / "track_a" / "full_json" / "1936").mkdir(parents=True, exist_ok=True)
+    (repo / "content" / "track_a_timeline" / "1936").mkdir(parents=True, exist_ok=True)
+
+    # Sentinel canonical Track A .md that must NEVER be modified by Stage 4 or Stage 5!
+    canon_md = repo / "content" / "track_a_timeline" / "1936" / "1936-01.md"
+    canon_md.write_text("# Sentinel Canonical 1936-01\n", encoding="utf-8")
+
+    # Minimal Track A full_json with 1 event + 1 source + 1 discrepancy
+    (repo / "data" / "track_a" / "full_json" / "1936" / "1936-01.json").write_text(
+        json.dumps(
+            {
+                "meta": {"doc_id": "1936-01"},
+                "periods": [
+                    {
+                        "categories": [
+                            {
+                                "events": [
+                                    {
+                                        "event_id": "EVT-1936-01-001",
+                                        "start_date": "1936-01-20",
+                                        "category": "1. 군사 작전·전투",
+                                        "title": "제1차 템비엔 전투",
+                                        "date_region": "1936-01-20 에티오피아",
+                                        "background": "병력 충돌 배경",
+                                        "development": "전개 요약",
+                                        "result": "결과 요약",
+                                        "sources": ["S1"],
+                                        "linked_issues": ["ISS-001"],
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "verification": {
+                    "sources": [
+                        {
+                            "source_id": "S1",
+                            "title": "The Ethiopian War",
+                            "author": "Angelo Del Boca",
+                            "date": "1965",
+                            "url_or_id": "ISBN-1",
+                            "locator": "p.10",
+                            "read_status": "2차 인용",
+                        }
+                    ],
+                    "discrepancies": [
+                        {"항목": "템비엔 병력", "출처별 수치": "3만 vs 5만", "차이 원인 분석": "증원 포함 여부"}
+                    ],
+                },
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    # 5 T1 open issues on same doc -> must split into 2 briefs (4 + 1)
+    # 1 T2 archive photo issue, 1 T3 bulk unverified issue, 1 already resolved, 1 hold
+    sample_issues = [
+        {
+            "issue_id": f"ISS-00{n}",
+            "issue_type": "수치불일치",
+            "track": "조사 A",
+            "track_code": "A",
+            "related_doc": "1936-01",
+            "topic": f"템비엔 병력 수치 충돌 #{n}",
+            "detail": "3만 vs 5만 명",
+            "method": "전사 대조",
+            "status": "open",
+            "raw_status": "미해결",
+            "backlog_group": "수치불일치",
+        }
+        for n in range(1, 6)
+    ] + [
+        {
+            "issue_id": "ISSUE-010",
+            "issue_type": "검증 대기",
+            "track": "조사 B",
+            "track_code": "B",
+            "related_doc": "DE_01-tanks",
+            "topic": "중전차 아카이브 사진 식별자 미확인",
+            "detail": "Bundesarchiv(BArch Bild) 공식 카탈로그 ID 미기재",
+            "method": "Bundesarchiv 조회",
+            "status": "open",
+            "raw_status": "미해결",
+            "backlog_group": "원문미열람",
+        },
+        {
+            "issue_id": "ISS-099",
+            "issue_type": "원문검증필요",
+            "track": "조사 A",
+            "track_code": "A",
+            "related_doc": "1936-01",
+            "topic": "1936-01 핵심 1차·공식 전사 원문 대조",
+            "detail": "본 구간은 외부 아카이브 원문 직접 열람 제한 세션에서 작성됨 — P1-S1~S10",
+            "method": "1차 아카이브 대조",
+            "status": "open",
+            "raw_status": "미해결",
+            "backlog_group": "원문미열람",
+        },
+        {
+            "issue_id": "ISS-100",
+            "issue_type": "수치불일치",
+            "track": "조사 A",
+            "track_code": "A",
+            "related_doc": "1936-01",
+            "topic": "이미 해결된 이슈",
+            "detail": "확정됨",
+            "method": "",
+            "status": "resolved",
+            "raw_status": "해결",
+            "backlog_group": "수치불일치",
+        },
+        {
+            "issue_id": "ISS-101",
+            "issue_type": "원문검증필요",
+            "track": "조사 A",
+            "track_code": "A",
+            "related_doc": "1936-01",
+            "topic": "보류 이슈",
+            "detail": "오프라인 필요",
+            "method": "",
+            "status": "hold",
+            "raw_status": "보류(오프라인 사료 필요)",
+            "backlog_group": "원문미열람",
+        },
+    ]
+    assert classify_dr_tier(sample_issues[0]) == "T1_discrepancy_fact"
+    assert classify_dr_tier(sample_issues[5]) == "T2_archive_media"
+    assert classify_dr_tier(sample_issues[6]) == "T3_bulk_unverified"
+
+    (repo / "issues" / "master_issues_all.json").write_text(
+        json.dumps({"issues": sample_issues}, ensure_ascii=False), encoding="utf-8"
+    )
+
+    m1 = generate_dr_briefs(repo)
+    assert m1["summary"]["total_open_issues"] == 7
+    assert m1["summary"]["skipped_resolved_issues"] == 1
+    assert m1["summary"]["skipped_hold_issues"] == 1
+    # 5 T1 -> 2 briefs (4 + 1), 1 T2 -> 1 brief, 1 T3 -> 1 brief = 4 briefs total
+    assert m1["summary"]["total_briefs"] == 4
+    t1_briefs = [b for b in m1["briefs"] if b["tier"] == "T1_discrepancy_fact"]
+    assert [b["issue_count"] for b in t1_briefs] == [4, 1]
+    assert (repo / "tools" / "brief_launcher.html").exists()
+
+    # Check brief content includes targeted excerpt & mandatory 4 rules
+    b1_md = (repo / "tools" / "briefs" / "T1_discrepancy_fact" / "DR-T1-A-0001.md").read_text(encoding="utf-8")
+    assert "EVT-1936-01-001" in b1_md
+    assert "Angelo Del Boca" in b1_md
+    assert "템비엔 병력" in b1_md
+    assert "### [ISS-001] 최종 검증 패치" in b1_md
+
+    # Simulate completed Deep Research report placed in patches/incoming/DR-T1-A-0002.md (for ISS-005)
+    (repo / "patches" / "incoming" / "DR-T1-A-0002.md").write_text(
+        "### [ISS-005] 최종 검증 패치\n"
+        "- **판정:** `resolved`\n"
+        "- **검증 요약:** 1차 전사 대조로 3만 5천 명 확인.\n"
+        "- **수정·보강 문구:**\n  > 확정 병력 35,000명.\n",
+        encoding="utf-8",
+    )
+    patch_res = apply_incoming_patches(repo_root=repo, dry_run=False, refresh_briefs=True)
+    assert patch_res["files_applied"] == 1
+    assert patch_res["patches_resolved"] == 1
+    assert (repo / "content" / "supplements" / "track_a" / "ISS-005_verified.md").exists()
+    assert (repo / "patches" / "applied" / "DR-T1-A-0002.md").exists()
+    # Canonical .md is 100% untouched!
+    assert canon_md.read_text(encoding="utf-8") == "# Sentinel Canonical 1936-01\n"
+
+    # Re-generated manifest automatically excluded newly resolved ISS-005 (7 -> 6 open issues, 4 -> 3 briefs)
+    m2 = json.loads((repo / "tools" / "briefs_manifest.json").read_text(encoding="utf-8"))
+    assert m2["summary"]["total_open_issues"] == 6
+    assert m2["summary"]["skipped_resolved_issues"] == 2
+    assert m2["summary"]["total_briefs"] == 3
+
+
+def test_real_repository_dr_briefs_and_launcher():
+    """Verify real generated tools/briefs/, briefs_manifest.json, and brief_launcher.html meet all caps & rules."""
+    manifest_path = REPO_ROOT / "tools" / "briefs_manifest.json"
+    launcher_path = REPO_ROOT / "tools" / "brief_launcher.html"
+    assert manifest_path.exists()
+    assert launcher_path.exists()
+
+    m = json.loads(manifest_path.read_text(encoding="utf-8"))
+    s = m["summary"]
+    assert s["total_open_issues"] == 2328
+    assert s["total_briefs"] > 500
+    caps = {"T1_discrepancy_fact": 4, "T2_archive_media": 6, "T3_bulk_unverified": 5}
+    for b in m["briefs"]:
+        assert b["issue_count"] <= caps[b["tier"]], f"Batch cap exceeded in {b['brief_id']}"
+        assert (REPO_ROOT / b["brief_file"]).exists()
+
+
+
 
