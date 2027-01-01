@@ -1065,7 +1065,8 @@ def test_real_repository_dr_briefs_and_launcher():
 
     m = json.loads(manifest_path.read_text(encoding="utf-8"))
     s = m["summary"]
-    assert s["total_open_issues"] == 2328
+    assert 0 < s["total_open_issues"] <= 2328
+    assert s["skipped_resolved_issues"] >= 70
     assert s["total_briefs"] > 500
     caps = {"T1_discrepancy_fact": 4, "T2_archive_media": 6, "T3_bulk_unverified": 5}
     for b in m["briefs"]:

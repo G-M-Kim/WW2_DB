@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-31T17:16:30Z",
+  "generated_at": "2027-01-01T14:15:28Z",
   "schema_version": "dr_briefs_v1.0",
   "summary": {
     "total_master_issues": 2410,
-    "total_open_issues": 2328,
-    "skipped_resolved_issues": 70,
+    "total_open_issues": 2325,
+    "skipped_resolved_issues": 73,
     "skipped_hold_issues": 12,
     "total_briefs": 770,
-    "applied_briefs": 0,
+    "applied_briefs": 8,
     "by_tier_briefs": {
       "T1_discrepancy_fact": 430,
       "T2_archive_media": 111,
       "T3_bulk_unverified": 229
     },
     "by_tier_issues": {
-      "T1_discrepancy_fact": 1428,
+      "T1_discrepancy_fact": 1425,
       "T2_archive_media": 255,
       "T3_bulk_unverified": 645
     },
@@ -23,7 +23,7 @@
       "B": 373
     },
     "by_track_issues": {
-      "A": 1456,
+      "A": 1453,
       "B": 872
     }
   },
@@ -47,7 +47,7 @@
       "preview": "1931년 9월 만주사변 발발 당시 일본 관동군 정규 병력 규모 차이 · 1931~1933년 만주사변·열하작전 기간 중·일 양측 인명 피해 집계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0001.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0001.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0002",
@@ -61,14 +61,13 @@
       "group_key": "PRE",
       "group_label": "프롤로그 (PRE)",
       "issue_ids": [
-        "ISS-008",
-        "ISS-009"
+        "ISS-008"
       ],
-      "issue_count": 2,
-      "preview": "1933~1935년 독일 공식 국방예산 vs 실질 재군비 지출 및 실업 통계 차이 · 1934년 장검의 밤 희생자 수 및 1933년 수권법 표결 집계 차이",
+      "issue_count": 1,
+      "preview": "1933~1935년 독일 공식 국방예산 vs 실질 재군비 지출 및 실업 통계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0002.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0002.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0003",
@@ -89,7 +88,7 @@
       "preview": "이탈리아군·에티오피아군 동원 및 투입 병력 규모 차이 · 이탈리아군 화학무기 투하량(초기·전 기간) 및 전쟁 인명 피해 집계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0003.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0003.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0004",
@@ -105,14 +104,14 @@
       "issue_ids": [
         "ISS-014",
         "ISS-017",
-        "ISS-018",
-        "ISS-020"
+        "ISS-020",
+        "ISS-021"
       ],
       "issue_count": 4,
       "preview": "1936년 1월 초 에티오피아 북부 전선 양측 병력 및 차하르 동부 리서우신 부대 규모 집계 차이 · 가날레 도리아 전투 양측 투입 병력 및 남부 전선 겨자가스 투하량 집계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0004.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0004.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0005",
@@ -126,16 +125,15 @@
       "group_key": "1936",
       "group_label": "1936년",
       "issue_ids": [
-        "ISS-021",
         "ISS-023",
         "ISS-026",
         "ISS-027"
       ],
-      "issue_count": 4,
-      "preview": "제1차 템비엔 전투(워리에우 고개 포위전) 개시 시점 양측 투입 병력 및 전체 손실 검증 · 제1차 템비엔 전투 최종 양측 사상자·겨자가스 투하량 및 미국 보너스 법안 실제 지출 규모 차이",
+      "issue_count": 3,
+      "preview": "제1차 템비엔 전투 최종 양측 사상자·겨자가스 투하량 및 미국 보너스 법안 실제 지출 규모 차이 · 1936-01-29~30 소만 국경 진창거우(金廠溝) 사건 반란 규모 및 일·소 사상자 집계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0005.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0005.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0006",
@@ -150,15 +148,15 @@
       "group_label": "1936년",
       "issue_ids": [
         "ISS-029",
-        "ISS-030",
         "ISS-032",
-        "ISS-033"
+        "ISS-033",
+        "ISS-035"
       ],
       "issue_count": 4,
-      "preview": "오라호도가 외몽골-만주국 국경 충돌 개시일·사상자 및 암바 아라담 공세 집결 병력 차이 · 1936년 동계올림픽 참가 선수단 인원 기준 및 구스틀로프 암살·석유 전문가위원회 원문 수치 검증",
+      "preview": "오라호도가 외몽골-만주국 국경 충돌 개시일·사상자 및 암바 아라담 공세 집결 병력 차이 · 암바 아라담 전투(1936-02-10 개시) 이탈리아군 포병·항공 지원 규모 및 양측 병력 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0006.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0006.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0007",
@@ -172,16 +170,15 @@
       "group_key": "1936",
       "group_label": "1936년",
       "issue_ids": [
-        "ISS-035",
         "ISS-036",
         "ISS-038",
         "ISS-039"
       ],
-      "issue_count": 4,
-      "preview": "암바 아라담 전투 최종 사상자·화학전 투하량 및 중국 홍군 동정 도하 병력 집계 차이 · 스페인 2·16 총선 시점별 의석수 및 파리 2·16 반파시스트 시위 참가 인원 집계 차이",
+      "issue_count": 3,
+      "preview": "스페인 2·16 총선 시점별 의석수 및 파리 2·16 반파시스트 시위 참가 인원 집계 차이 · 제2차 템비엔·시레 전투 양측 병력·손실 및 홍군 관상촌 전투 손실 집계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0007.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0007.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0008",
@@ -204,7 +201,7 @@
       "preview": "영국 하원 국방백서·프랑스 상원 프-소 조약 표결 수치, 스페인 03-08 장성 회동 명단 및 도쿄 증시 하 · 1936-03-25 창링쯔(長嶺子) 소만 국경 충돌 사상자 및 산시성 홍군 남부 기동전 교전 통계 차이",
       "brief_file": "tools/briefs/T1_discrepancy_fact/DR-T1-A-0008.md",
       "expected_patch_file": "patches/incoming/DR-T1-A-0008.md",
-      "applied": false
+      "applied": true
     },
     {
       "brief_id": "DR-T1-A-0009",

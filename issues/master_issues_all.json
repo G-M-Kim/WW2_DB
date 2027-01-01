@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:32:20Z",
+  "generated_at": "2027-01-01T14:15:28Z",
   "source_workbooks_priority_low_to_high": [
     "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22.xlsx",
     "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24.xlsx",
@@ -27,7 +27,7 @@
       "open": 2328,
       "resolved": 70
     },
-    "unverified_open_plus_hold": 2340,
+    "unverified_open_plus_hold": 2337,
     "unverified_by_group": {
       "원문미열람": 1111,
       "수치불일치": 1160,
@@ -38,6 +38,11 @@
       "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22": 1104,
       "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-24": 486,
       "WW2_Archive_MASTER_CONTROL": 920
+    },
+    "status_counts": {
+      "open": 2325,
+      "hold": 12,
+      "resolved": 73
     }
   },
   "issues": [
@@ -119,7 +124,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0001",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-005_verified.md"
     },
     {
       "issue_id": "ISS-006",
@@ -135,7 +144,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0001",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-006_verified.md"
     },
     {
       "issue_id": "ISS-007",
@@ -167,7 +180,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0002",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-008_verified.md"
     },
     {
       "issue_id": "ISS-009",
@@ -178,12 +195,15 @@
       "topic": "1934년 장검의 밤 희생자 수 및 1933년 수권법 표결 집계 차이",
       "detail": "장검의 밤: 히틀러 공식 발표 77명 vs 전후 뮌헨 재판·학계 확인 최소 85명~150~200명 추산; 수권법 표결: 공식 444 대 94 vs 일부 문헌 441 대 94 표기 여부",
       "method": "나치 정권의 처형 기록 소각·지방 사적 보복 포함 범위 차이 및 의회 출석·찬성 집계 교차 확인 필요. 제국의회 의사록 및 전후 재판 기록 원문 대조 필요",
-      "raw_status": "미해결",
-      "status": "open",
-      "resolved_date": "",
+      "raw_status": "해결",
+      "status": "resolved",
+      "resolved_date": "2027-01-01",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "resolved",
+      "dr_brief_id": "DR-T1-A-0002",
+      "supplement_file": "content/supplements/track_a/ISS-009_verified.md"
     },
     {
       "issue_id": "ISS-010",
@@ -215,7 +235,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0003",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-011_verified.md"
     },
     {
       "issue_id": "ISS-012",
@@ -231,7 +255,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0003",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-012_verified.md"
     },
     {
       "issue_id": "ISS-013",
@@ -263,7 +291,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0004",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-014_verified.md"
     },
     {
       "issue_id": "ISS-015",
@@ -311,7 +343,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0004",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-017_verified.md"
     },
     {
       "issue_id": "ISS-018",
@@ -322,12 +358,15 @@
       "topic": "1936년 1월 소련 국방예산 증가율 기준 및 붉은군대 130만 명 발표 일자 검증",
       "detail": "1936년 공식 국방예산 148억 1,550만 루블(1935년 계획 65억 대비 +128% vs 1935년 결산 약 82억 대비 +81%, 민간 부처 은닉 군수 투자 제외); 상비 병력 130만 명 발표 시점(01-10 몰로토프 vs 01-14 그린코 vs 01-15 투하쳅스키) 교차 확인 필요",
       "method": "1935년 예산 편성액 vs 결산액 비교 기준 차이 및 중공업인민위원회·NKVD 분산 계상 구조. 1936년 1월 소련 공식 관보·《프라우다》 원문 대조 필요",
-      "raw_status": "미해결",
-      "status": "open",
-      "resolved_date": "",
+      "raw_status": "해결",
+      "status": "resolved",
+      "resolved_date": "2027-01-01",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "resolved",
+      "dr_brief_id": "DR-T1-A-0004",
+      "supplement_file": "content/supplements/track_a/ISS-018_verified.md"
     },
     {
       "issue_id": "ISS-019",
@@ -359,7 +398,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0004",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-020_verified.md"
     },
     {
       "issue_id": "ISS-021",
@@ -375,7 +418,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0005",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-021_verified.md"
     },
     {
       "issue_id": "ISS-022",
@@ -407,7 +454,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0005",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-023_verified.md"
     },
     {
       "issue_id": "ISS-024",
@@ -455,7 +506,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0005",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-026_verified.md"
     },
     {
       "issue_id": "ISS-027",
@@ -471,7 +526,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "원문미열람"
+      "backlog_group": "원문미열람",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0005",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-027_verified.md"
     },
     {
       "issue_id": "ISS-028",
@@ -503,7 +562,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0006",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-029_verified.md"
     },
     {
       "issue_id": "ISS-030",
@@ -514,12 +577,15 @@
       "topic": "1936년 동계올림픽 참가 선수단 인원 기준 및 구스틀로프 암살·석유 전문가위원회 원문 수치 검증",
       "detail": "제4회 동계올림픽 참가국 28개국 일치, 참가 선수 646명(IOC 현대 집계) vs 668~755명(1936 조직위 보고서·문헌 표기); 구스틀로프 공판 판결문 및 석유 전문가위원회 산출 이탈리아 석유 비축량(3~3.5개월분) 원문 확인 필요",
       "method": "시범종목(군사순찰·아이스스톡) 및 미출전 보결 선수 포함 여부에 따른 통계 범위 차이. 1936년 동계올림픽 공식 보고서, 스위스 연방형사재판소 판결문 및 국제연맹 위원회 원문 대조 필요",
-      "raw_status": "미해결",
-      "status": "open",
-      "resolved_date": "",
+      "raw_status": "해결",
+      "status": "resolved",
+      "resolved_date": "2027-01-01",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "resolved",
+      "dr_brief_id": "DR-T1-A-0006",
+      "supplement_file": "content/supplements/track_a/ISS-030_verified.md"
     },
     {
       "issue_id": "ISS-031",
@@ -551,7 +617,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0006",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-032_verified.md"
     },
     {
       "issue_id": "ISS-033",
@@ -567,7 +637,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0006",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-033_verified.md"
     },
     {
       "issue_id": "ISS-034",
@@ -599,7 +673,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0007",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-035_verified.md"
     },
     {
       "issue_id": "ISS-036",
@@ -615,7 +693,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0007",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-036_verified.md"
     },
     {
       "issue_id": "ISS-037",
@@ -647,7 +729,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0007",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-038_verified.md"
     },
     {
       "issue_id": "ISS-039",
@@ -663,7 +749,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0007",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-039_verified.md"
     },
     {
       "issue_id": "ISS-045",
@@ -679,7 +769,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0008",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-045_verified.md"
     },
     {
       "issue_id": "ISS-049",
@@ -711,7 +805,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0008",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-050_verified.md"
     },
     {
       "issue_id": "ISS-051",
@@ -727,7 +825,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0008",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-051_verified.md"
     },
     {
       "issue_id": "ISS-052",
@@ -759,7 +861,11 @@
       "resolved_date": "",
       "source_sheet": "WW2_Archive_MASTER_CONTROL_ARCHIVE_2026-12-22",
       "track_code": "A",
-      "backlog_group": "수치불일치"
+      "backlog_group": "수치불일치",
+      "dr_patch_status": "in_progress",
+      "dr_brief_id": "DR-T1-A-0008",
+      "last_verified_at": "2027-01-01",
+      "supplement_file": "content/supplements/track_a/ISS-053_verified.md"
     },
     {
       "issue_id": "ISS-054",

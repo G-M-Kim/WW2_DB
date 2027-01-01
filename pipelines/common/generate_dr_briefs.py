@@ -851,17 +851,21 @@ def render_brief_markdown(
 """
 
 
-def _scan_applied_brief_ids(repo_root: Path) -> Set[str]:
-    """Detect Brief IDs already reflected in patches/applied/."""
+def _scan_applied_patches(repo_root: Path) -> Tuple[Set[str], Set[str]]:
+    """Detect Brief IDs and Issue IDs already reflected in patches/applied/."""
     applied_dir = repo_root / "patches" / "applied"
     if not applied_dir.exists():
-        return set()
-    ids: Set[str] = set()
+        return set(), set()
+    brief_ids: Set[str] = set()
+    issue_ids: Set[str] = set()
     for p in applied_dir.glob("*.md"):
         m = re.match(r"^(DR-T[123]-[AB]-\d{4})", p.stem, re.IGNORECASE)
         if m:
-            ids.add(m.group(1).upper())
-    return ids
+            brief_ids.add(m.group(1).upper())
+        txt = p.read_text(encoding="utf-8", errors="ignore")
+        for im in re.finditer(r"(?:^#{2,4}\s+\*{0,2}\[?((?:ISS|ISSUE)-\d+)\]?\s*최종\s*검증\s*패치)", txt, re.M | re.I):
+            issue_ids.add(im.group(1).upper())
+    return brief_ids, issue_ids
 
 
 def _render_launcher_html(manifest: Dict[str, Any], prompts_by_id: Dict[str, str]) -> str:
@@ -1678,7 +1682,7 @@ def generate_dr_briefs(
     # Ensure patches/ directories exist cleanly
     (root / "patches" / "incoming").mkdir(parents=True, exist_ok=True)
     (root / "patches" / "applied").mkdir(parents=True, exist_ok=True)
-    applied_brief_ids = _scan_applied_brief_ids(root)
+    applied_brief_ids, applied_issue_ids = _scan_applied_patches(root)
 
     # Group open issues by (tier, track, canonical_doc_id)
     grouped: Dict[Tuple[str, str, str], List[Tuple[Dict[str, Any], Dict[str, str]]]] = defaultdict(list)
@@ -1730,7 +1734,10 @@ def generate_dr_briefs(
             preview_topics = " · ".join(
                 str(i.get("topic") or i.get("detail") or "")[:60].strip() for i in chunk[:2]
             )
-            is_applied = brief_id in applied_brief_ids
+            chunk_iids = [str(i["issue_id"]) for i in chunk]
+            is_applied = (brief_id in applied_brief_ids) or (
+                bool(chunk_iids) and all(iid.upper() in applied_issue_ids for iid in chunk_iids)
+            )
             brief_records.append(
                 {
                     "brief_id": brief_id,
@@ -1743,7 +1750,7 @@ def generate_dr_briefs(
                     "doc_path": target["doc_path"],
                     "group_key": target["group_key"],
                     "group_label": target["group_label"],
-                    "issue_ids": [str(i["issue_id"]) for i in chunk],
+                    "issue_ids": chunk_iids,
                     "issue_count": len(chunk),
                     "preview": preview_topics,
                     "brief_file": brief_rel,
