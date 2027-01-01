@@ -38,7 +38,7 @@ from pipelines.common.build_backlinks import (
     load_track_b_catalog,
     resolve_track_b_ref,
 )
-from pipelines.common.markdown_utils import strip_md_bold
+from pipelines.common.markdown_utils import parse_yaml_frontmatter, strip_md_bold
 from pipelines.track_a.validate_all_curations import discover_curation_files
 
 REQUIRED_TIMELINE_ASSETS = ("index.html", "styles.css", "app.js")
@@ -416,6 +416,24 @@ def build_timeline_site(
                     "related_doc": str(it.get("related_doc") or ""),
                 }
 
+    # 4b. Load Track A verified Deep Research supplements (content/supplements/track_a/*_verified.md)
+    supplements_by_issue: Dict[str, Dict[str, Any]] = {}
+    ta_supp_dir = root / "content" / "supplements" / "track_a"
+    if ta_supp_dir.exists():
+        for sp in sorted(ta_supp_dir.glob("*_verified.md")):
+            s_meta, s_body = parse_yaml_frontmatter(sp.read_text(encoding="utf-8"))
+            iid = str(s_meta.get("issue_id") or "").strip().upper()
+            if not iid:
+                continue
+            supplements_by_issue[iid] = {
+                "issue_id": iid,
+                "brief_id": str(s_meta.get("brief_id") or ""),
+                "target_doc": str(s_meta.get("target_doc") or ""),
+                "verdict": str(s_meta.get("verdict") or "resolved"),
+                "verified_at": str(s_meta.get("verified_at") or ""),
+                "body_markdown": s_body.strip()[:3200],
+            }
+
     curation_files = discover_curation_files(curated_root)
     if not curation_files:
         raise FileNotFoundError(f"No curation JSON files found in {curated_root}")
@@ -588,6 +606,15 @@ def build_timeline_site(
             )
 
         period_issues_lookup = {iid: issues_by_id[iid] for iid in sorted(period_issue_ids) if iid in issues_by_id}
+        period_supplements = {
+            iid: supplements_by_issue[iid]
+            for iid in sorted(period_issue_ids)
+            if iid in supplements_by_issue
+        }
+        # Also include any supplement whose target_doc belongs to this period (e.g. PRE-02/03/04 -> PROLOGUE)
+        for iid, srec in supplements_by_issue.items():
+            if srec.get("target_doc") in source_doc_ids and iid not in period_supplements:
+                period_supplements[iid] = srec
         period_title = _default_period_title(period_key, raw)
         period_summary = str(raw.get("month_summary") or "")
         total_src_ev = len(period_wiki_events) or (t3_cnt + t2_cnt + t1_cnt + merged_cnt)
@@ -618,6 +645,7 @@ def build_timeline_site(
             "wiki_events": period_wiki_events,
             "wiki_sources": period_wiki_sources,
             "issues_lookup": period_issues_lookup,
+            "supplements_by_issue": period_supplements,
         }
 
         if not check_only:

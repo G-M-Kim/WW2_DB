@@ -727,6 +727,30 @@ function openWikiDrawer(eventId) {
        </div>`
     : "";
 
+  const suppMap = STATE.currentData.supplements_by_issue || {};
+  const matchedSupps = (ev.linked_issues || [])
+    .map((iid) => suppMap[iid])
+    .filter(Boolean);
+  const suppHtml = matchedSupps.length
+    ? `<div class="drawer-field">
+         <div class="drawer-field-label">✓ 딥리서치 1차 사료 검증 보충 패치 (${matchedSupps.length}건)</div>
+         ${matchedSupps
+           .map((sp) => {
+             const vCls = sp.verdict === "resolved" ? "resolved" : "hold";
+             const vLbl = sp.verdict === "resolved" ? "확정 resolved" : "1차 보강 in_progress";
+             return `<details class="issue-card" style="border-color:rgba(110,231,183,0.4);">
+               <summary style="cursor:pointer;list-style:none;">
+                 <span class="issue-badge ${vCls}">${escapeHtml(vLbl)}</span>
+                 <b>${escapeHtml(sp.issue_id)}</b>
+                 <span style="color:var(--text-muted);"> · ${escapeHtml(sp.brief_id)} (${escapeHtml(sp.verified_at)}) ▾</span>
+               </summary>
+               <div class="drawer-field-text" style="margin-top:8px;font-size:12.5px;">${formatSafeRichText(sp.body_markdown || "")}</div>
+             </details>`;
+           })
+           .join("")}
+       </div>`
+    : "";
+
   const ghEditUrl = ev.source_md_path ? `${GITHUB_BLOB_BASE}${ev.source_md_path}` : "";
 
   const sections = [];
@@ -748,6 +772,7 @@ function openWikiDrawer(eventId) {
   if (ev.military_details) {
     sections.push(`<div class="drawer-field"><div class="drawer-field-label">군사 사건 기재 요소</div><div class="drawer-field-text">${formatSafeRichText(ev.military_details)}</div></div>`);
   }
+  if (suppHtml) sections.push(suppHtml);
   if (tbHtml) sections.push(tbHtml);
   if (srcCards) {
     sections.push(`<div class="drawer-field"><div class="drawer-field-label">출처 및 사료 검증 (${(ev.sources || []).length}건)</div>${srcCards}</div>`);
